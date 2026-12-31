@@ -36,7 +36,7 @@ The evolution list is approved. The others have defaults.
    - Most Digimon get at least two evolutions.
    - **DNA Digivolution** is a party menu option that shows when both partners are in the party and at the level. It asks first and uses up the partner. The result keeps the leader's nature, nickname, shininess, moves and item, the higher level and the better of each IV. The partner's item goes to the bag. Fusion is the only way to get its results. Splitting waits until de-digivolution comes up.
    - Other methods: level, Digimentals (the old evolution stones), friendship, neglect, time of day, Attack against Defense, and battles won (only battles the Digimon took part in).
-   - Moon=Millenniummon comes from a Millenniummon that is still fainted when you win. It evolves into ZeedMilleniummon by level.
+   - Moon=Millenniummon comes from a Millenniummon (level 60 or higher) that is still fainted when you win. It wakes up with full HP. It evolves into ZeedMilleniummon by level.
    - **Aquilamon** is number 189 in Kangaskhan's slot (Flying/Fighting, Champion, from Hawkmon by level). It shows the `?` placeholder until it has a front sprite.
    - **Rapidmon Armor** is number 190 in Lickilicky's slot (Steel/Electric, Mega, from Terriermon with the Digimental of Fate). It is a different Digimon from the green Rapidmon, but shares its design, so it uses the same sprite in gold and red.
 2. **Stage as a power level.** Slots carry unsuitable stats: Mega slots range from 250 to 680 BST. *Default: new stats per stage* (Fresh 200, In-Training 260, Rookie 330, Champion 430, Ultimate 510, Mega 590, Ultra 670; roughly ±20).

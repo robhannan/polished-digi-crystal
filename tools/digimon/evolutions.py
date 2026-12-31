@@ -21,8 +21,6 @@ GOLDEN = {'digimental Miracles', 'digimental Fate'}
 LEVEL = re.compile(r'L(\d+)((?: (?:day|night|atk|def|friend|neglect|faint|wins\d+))*)')
 CONDITIONS = {'day': 'EVO_DAY', 'night': 'EVO_NIGHT', 'friend': 'EVO_FRIENDLY', 'neglect': 'EVO_NEGLECTED'}
 STATS = {'atk': ['ATK_GT_DEF'], 'def': ['ATK_LT_DEF', 'ATK_EQ_DEF']}
-# Routes the game does not have yet.
-PENDING = re.compile(r'faint')
 
 EVOS = 'data/pokemon/evos_attacks.asm'
 EGG_POINTERS = 'data/pokemon/egg_move_pointers.asm'
@@ -85,12 +83,14 @@ def evo_lines(links, constants):
 	for name, method, result in links:
 		result = constants[result]
 		kind, *rest = method.split(' ')
-		if kind == 'dna' or PENDING.search(method):
+		if kind == 'dna':
 			continue
 		if kind == 'digimental':
 			lines[name].append(f'EVOLVE_ITEM, DIGIMENTAL_{rest[0].upper()}, {result}')
 		elif not rest:
 			lines[name].append(f'EVOLVE_LEVEL, {kind[1:]}, {result}')
+		elif rest == ['faint']:
+			lines[name].append(f'EVOLVE_FAINTED, {kind[1:]}, {result}')
 		elif rest[0] in STATS:
 			lines[name] += [f'EVOLVE_STAT, {kind[1:]}, {stat}, {result}' for stat in STATS[rest[0]]]
 		else:

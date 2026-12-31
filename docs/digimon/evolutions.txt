@@ -1,6 +1,5 @@
 # How Digimon evolve. After changing this, run tools/digimon/evolutions.py apply.
-# The faint route is not in the game yet, and dna routes live in
-# data/pokemon/dna_fusions.asm.
+# The dna routes live in data/pokemon/dna_fusions.asm.
 # Checked against the evolutions listed on Wikimon, December 2026.
 #
 # Digimon: method > result; method > result

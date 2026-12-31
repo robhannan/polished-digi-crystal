@@ -322,6 +322,7 @@ DEF NUM_HOF_TEAMS EQU 10
 	const EVOLVE_CRIT ; only for Galarian Farfetch'd
 	const EVOLVE_PARTY ; only for Mantyke
 	const EVOLVE_LEVEL_IF ; a level, and an EVO_* condition
+	const EVOLVE_FAINTED ; only for Millenniummon
 ; multi_evo types for Lyra's info (used in data/pokemon/multi_evos.asm)
 	const EVOLVE_EGG
 	const EVOLVE_SEVERAL
