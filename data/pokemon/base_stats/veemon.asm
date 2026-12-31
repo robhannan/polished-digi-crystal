@@ -1,4 +1,4 @@
-	bst 405,  55,  40,  85,  80, 105,  40
+	bst 405,  55,  61,  64,  80, 105,  40
 	;   bst   hp  atk  def  sat  sdf  spe
 
 	db FAIRY, FLYING ; type
