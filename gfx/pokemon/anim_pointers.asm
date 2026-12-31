@@ -321,39 +321,39 @@ AnimationPointers:
 	dw UnownExclamationAnimation
 	dw UnownQuestionAnimation
 
-	dw EtemonKantoAnimation
-	dw EtemonOrangeAnimation
-	dw EtemonKogaAnimation
-	dw EtemonAgathaAnimation
-	dw EtemonArianaAnimation
+	dw EtemonJohtoAnimation
+	dw EtemonJohtoAnimation
+	dw EtemonJohtoAnimation
+	dw EtemonJohtoAnimation
+	dw EtemonJohtoAnimation
 
-	dw GatomonFlyAnimation
-	dw GatomonSurfAnimation
-	dw GatomonPikaAnimation
-	dw GatomonChuchuAnimation
-	dw GatomonSparkAnimation
+	dw GatomonPlainAnimation
+	dw GatomonPlainAnimation
+	dw GatomonPlainAnimation
+	dw GatomonPlainAnimation
+	dw GatomonPlainAnimation
 
-	dw MtlgreymonSpikyAnimation
+	dw MtlgreymonPlainAnimation
 
-	dw SwimmonSkellyAnimation
-	dw SwimmonCalico1Animation
-	dw SwimmonCalico2Animation
-	dw SwimmonCalico3Animation
-	dw SwimmonTwoToneAnimation
-	dw SwimmonOrcaAnimation
-	dw SwimmonDapplesAnimation
-	dw SwimmonTigerAnimation
-	dw MagikarpZebraAnimation
-	dw SwimmonStripeAnimation
-	dw SwimmonBubblesAnimation
-	dw SwimmonDiamondsAnimation
-	dw SwimmonPatchesAnimation
-	dw SwimmonForehead1Animation
-	dw SwimmonMask1Animation
-	dw SwimmonForehead2Animation
-	dw SwimmonMask2Animation
-	dw SwimmonSaucyAnimation
-	dw SwimmonRaindropAnimation
+	dw SwimmonPlainAnimation
+	dw SwimmonPlainAnimation
+	dw SwimmonPlainAnimation
+	dw SwimmonPlainAnimation
+	dw SwimmonPlainAnimation
+	dw SwimmonPlainAnimation
+	dw SwimmonPlainAnimation
+	dw SwimmonPlainAnimation
+	dw SwimmonPlainAnimation
+	dw SwimmonPlainAnimation
+	dw SwimmonPlainAnimation
+	dw SwimmonPlainAnimation
+	dw SwimmonPlainAnimation
+	dw SwimmonPlainAnimation
+	dw SwimmonPlainAnimation
+	dw SwimmonPlainAnimation
+	dw SwimmonPlainAnimation
+	dw SwimmonPlainAnimation
+	dw SwimmonPlainAnimation
 
 	assert_table_length NUM_SPECIES + NUM_COSMETIC_FORMS
 
@@ -363,46 +363,46 @@ AnimationPointers:
 
 	dw DudunsparceThreeSegmentAnimation
 
-	dw MotimonAlolanAnimation
-	dw GabumonAlolanAnimation
-	dw AngewomonAlolanAnimation
-	dw NefertimonAlolanAnimation
-	dw MammothmonAlolanAnimation
-	dw GkuwagamonAlolanAnimation
-	dw ValkyrimonAlolanAnimation
-	dw RosemonAlolanAnimation
-	dw WargreymonAlolanAnimation
-	dw MtlgarurmnAlolanAnimation
-	dw OmnimonAlolanAnimation
-	dw GotsumonAlolanAnimation
-	dw MonocromonAlolanAnimation
-	dw GolemonAlolanAnimation
-	dw NumemonAlolanAnimation
-	dw RaremonAlolanAnimation
-	dw DigmonAlolanAnimation
-	dw MtlseadrmnAlolanAnimation
+	dw MotimonPlainAnimation
+	dw GabumonPlainAnimation
+	dw AngewomonPlainAnimation
+	dw NefertimonPlainAnimation
+	dw MammothmonPlainAnimation
+	dw GkuwagamonPlainAnimation
+	dw ValkyrimonPlainAnimation
+	dw RosemonPlainAnimation
+	dw WargreymonPlainAnimation
+	dw MtlgarurmnPlainAnimation
+	dw OmnimonPlainAnimation
+	dw GotsumonPlainAnimation
+	dw MonocromonPlainAnimation
+	dw GolemonPlainAnimation
+	dw NumemonPlainAnimation
+	dw RaremonPlainAnimation
+	dw DigmonPlainAnimation
+	dw MtlseadrmnPlainAnimation
 
-	dw MtlgarurmnGalarianAnimation
-	dw TriceramonGalarianAnimation
-	dw SklgreymonGalarianAnimation
-	dw OtamamonGalarianAnimation
-	dw GekomonGalarianAnimation
-	dw AndromonGalarianAnimation
-	dw MyotismonGalarianAnimation
+	dw MtlgarurmnPlainAnimation
+	dw TriceramonPlainAnimation
+	dw SklgreymonPlainAnimation
+	dw OtamamonPlainAnimation
+	dw GekomonPlainAnimation
+	dw AndromonPlainAnimation
+	dw MyotismonPlainAnimation
 	dw MrMimeGalarianAnimation
-	dw MileniumonGalarianAnimation
-	dw MmileniumnGalarianAnimation
-	dw ZmileniumnGalarianAnimation
+	dw MileniumonPlainAnimation
+	dw MmileniumnPlainAnimation
+	dw ZmileniumnPlainAnimation
 	dw SlowkingGalarianAnimation
 	dw CorsolaGalarianAnimation
 
-	dw RenamonHisuianAnimation
-	dw KyubimonHisuianAnimation
-	dw InfermonHisuianAnimation
-	dw DiaboromonHisuianAnimation
-	dw GreymonHisuianAnimation
-	dw SubmarimonHisuianAnimation
-	dw SilphymonHisuianAnimation
+	dw RenamonPlainAnimation
+	dw KyubimonPlainAnimation
+	dw InfermonPlainAnimation
+	dw DiaboromonPlainAnimation
+	dw GreymonPlainAnimation
+	dw SubmarimonPlainAnimation
+	dw SilphymonPlainAnimation
 
 	dw WooperPaldeanAnimation
 	dw TaurosPaldeanAnimation

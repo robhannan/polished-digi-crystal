@@ -300,46 +300,46 @@ PokedexDataPointerTable:
 
 	dba DudunsparcePokedexEntry
 
-	dba MotimonAlolanPokedexEntry
-	dba GabumonAlolanPokedexEntry
-	dba AngewomonAlolanPokedexEntry
-	dba NefertimonAlolanPokedexEntry
-	dba MammothmonAlolanPokedexEntry
-	dba GkuwagamonAlolanPokedexEntry
-	dba ValkyrimonAlolanPokedexEntry
-	dba RosemonAlolanPokedexEntry
-	dba WargreymonAlolanPokedexEntry
-	dba MtlgarurmnAlolanPokedexEntry
-	dba OmnimonAlolanPokedexEntry
-	dba GotsumonAlolanPokedexEntry
-	dba MonocromonAlolanPokedexEntry
-	dba GolemonAlolanPokedexEntry
-	dba NumemonAlolanPokedexEntry
-	dba RaremonAlolanPokedexEntry
-	dba DigmonAlolanPokedexEntry
-	dba MtlseadrmnAlolanPokedexEntry
+	dba MotimonPlainPokedexEntry
+	dba GabumonPlainPokedexEntry
+	dba AngewomonPlainPokedexEntry
+	dba NefertimonPlainPokedexEntry
+	dba MammothmonPlainPokedexEntry
+	dba GkuwagamonPlainPokedexEntry
+	dba ValkyrimonPlainPokedexEntry
+	dba RosemonPlainPokedexEntry
+	dba WargreymonPlainPokedexEntry
+	dba MtlgarurmnPlainPokedexEntry
+	dba OmnimonPlainPokedexEntry
+	dba GotsumonPlainPokedexEntry
+	dba MonocromonPlainPokedexEntry
+	dba GolemonPlainPokedexEntry
+	dba NumemonPlainPokedexEntry
+	dba RaremonPlainPokedexEntry
+	dba DigmonPlainPokedexEntry
+	dba MtlseadrmnPlainPokedexEntry
 
-	dba MtlgarurmnGalarianPokedexEntry
-	dba TriceramonGalarianPokedexEntry
-	dba SklgreymonGalarianPokedexEntry
-	dba OtamamonGalarianPokedexEntry
-	dba GekomonGalarianPokedexEntry
-	dba AndromonGalarianPokedexEntry
-	dba MyotismonGalarianPokedexEntry
+	dba MtlgarurmnPlainPokedexEntry
+	dba TriceramonPlainPokedexEntry
+	dba SklgreymonPlainPokedexEntry
+	dba OtamamonPlainPokedexEntry
+	dba GekomonPlainPokedexEntry
+	dba AndromonPlainPokedexEntry
+	dba MyotismonPlainPokedexEntry
 	dba MrMimeGalarianPokedexEntry
-	dba MileniumonGalarianPokedexEntry
-	dba MmileniumnGalarianPokedexEntry
-	dba ZmileniumnGalarianPokedexEntry
+	dba MileniumonPlainPokedexEntry
+	dba MmileniumnPlainPokedexEntry
+	dba ZmileniumnPlainPokedexEntry
 	dba SlowkingGalarianPokedexEntry
 	dba CorsolaGalarianPokedexEntry
 
-	dba RenamonHisuianPokedexEntry
-	dba KyubimonHisuianPokedexEntry
-	dba InfermonHisuianPokedexEntry
-	dba DiaboromonHisuianPokedexEntry
-	dba GreymonHisuianPokedexEntry
-	dba SubmarimonHisuianPokedexEntry
-	dba SilphymonHisuianPokedexEntry
+	dba RenamonPokedexEntry
+	dba KyubimonPokedexEntry
+	dba InfermonPokedexEntry
+	dba DiaboromonPokedexEntry
+	dba GreymonPlainPokedexEntry
+	dba SubmarimonPokedexEntry
+	dba SilphymonPokedexEntry
 
 	dba WooperPaldeanPokedexEntry
 	dba TaurosPaldeanPokedexEntry

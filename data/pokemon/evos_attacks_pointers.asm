@@ -303,46 +303,46 @@ EvosAttacksPointers::
 
 	dw DudunsparceEvosAttacks
 
-	dw MotimonAlolanEvosAttacks
+	dw MotimonPlainEvosAttacks
 	dw GabumonPlainEvosAttacks  ; GabumonAlolan
-	dw AngewomonAlolanEvosAttacks
-	dw NefertimonAlolanEvosAttacks
-	dw MammothmonAlolanEvosAttacks
-	dw GkuwagamonAlolanEvosAttacks
-	dw ValkyrimonAlolanEvosAttacks
-	dw RosemonAlolanEvosAttacks
-	dw WargreymonAlolanEvosAttacks
-	dw MtlgarurmnAlolanEvosAttacks
-	dw OmnimonAlolanEvosAttacks
-	dw GotsumonAlolanEvosAttacks
-	dw MonocromonAlolanEvosAttacks
-	dw GolemonAlolanEvosAttacks
-	dw NumemonAlolanEvosAttacks
-	dw RaremonAlolanEvosAttacks
-	dw DigmonAlolanEvosAttacks
-	dw MtlseadrmnAlolanEvosAttacks
+	dw AngewomonPlainEvosAttacks
+	dw NefertimonPlainEvosAttacks
+	dw MammothmonPlainEvosAttacks
+	dw GkuwagamonPlainEvosAttacks
+	dw ValkyrimonPlainEvosAttacks
+	dw RosemonPlainEvosAttacks
+	dw WargreymonPlainEvosAttacks
+	dw MtlgarurmnPlainEvosAttacks
+	dw OmnimonPlainEvosAttacks
+	dw GotsumonPlainEvosAttacks
+	dw MonocromonPlainEvosAttacks
+	dw GolemonPlainEvosAttacks
+	dw NumemonPlainEvosAttacks
+	dw RaremonPlainEvosAttacks
+	dw DigmonPlainEvosAttacks
+	dw MtlseadrmnPlainEvosAttacks
 
-	dw MtlgarurmnGalarianEvosAttacks
-	dw TriceramonGalarianEvosAttacks
-	dw SklgreymonGalarianEvosAttacks
-	dw OtamamonGalarianEvosAttacks
-	dw GekomonGalarianEvosAttacks
-	dw AndromonGalarianEvosAttacks
-	dw MyotismonGalarianEvosAttacks
+	dw MtlgarurmnPlainEvosAttacks
+	dw TriceramonPlainEvosAttacks
+	dw SklgreymonPlainEvosAttacks
+	dw OtamamonPlainEvosAttacks
+	dw GekomonPlainEvosAttacks
+	dw AndromonPlainEvosAttacks
+	dw MyotismonPlainEvosAttacks
 	dw MrMimeGalarianEvosAttacks
-	dw MileniumonGalarianEvosAttacks
-	dw MmileniumnGalarianEvosAttacks
-	dw ZmileniumnGalarianEvosAttacks
+	dw MileniumonPlainEvosAttacks
+	dw MmileniumnPlainEvosAttacks
+	dw ZmileniumnPlainEvosAttacks
 	dw SlowkingGalarianEvosAttacks
 	dw CorsolaGalarianEvosAttacks
 
-	dw RenamonHisuianEvosAttacks
-	dw KyubimonHisuianEvosAttacks
-	dw InfermonHisuianEvosAttacks
-	dw DiaboromonHisuianEvosAttacks
-	dw GreymonHisuianEvosAttacks
-	dw SubmarimonHisuianEvosAttacks
-	dw SilphymonHisuianEvosAttacks
+	dw RenamonPlainEvosAttacks
+	dw KyubimonPlainEvosAttacks
+	dw InfermonPlainEvosAttacks
+	dw DiaboromonPlainEvosAttacks
+	dw GreymonPlainEvosAttacks
+	dw SubmarimonPlainEvosAttacks
+	dw SilphymonPlainEvosAttacks
 
 	dw WooperPaldeanEvosAttacks
 	dw TaurosPaldeanEvosAttacks
