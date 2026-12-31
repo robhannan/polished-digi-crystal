@@ -273,9 +273,7 @@ DNADigivolve::
 	pop af
 	pop de
 	cp e
-	jr c, .got_slot
-	dec a
-.got_slot
+	adc -1 ; the leader moves up if it was not above the partner
 	ld [wCurPartyMon], a
 	jr .remove_loop
 
