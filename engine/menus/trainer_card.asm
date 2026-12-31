@@ -410,7 +410,7 @@ TrainerCard_Page1_PrintDexCaught_GameTime:
 	jr .star_loop
 
 .Dex_PlayTime_BP:
-	text "#dex"
+	text "Digivice"
 	next "Play Time"
 	next "Battle Pts"
 	next "          Badges"

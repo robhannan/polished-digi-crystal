@@ -189,22 +189,22 @@ else
 	line "for you."
 
 	para "Oh! I almost for-"
-	line "got! Your #mon"
+	line "got! Your"
 
-	para "Gear is back from"
-	line "the repair shop."
+	para "D-Terminal is back"
+	line "from the repair"
+	cont "shop."
 
 	para "Here you go!"
 	done
 endc
 
 MomPokegearText:
-	text "#mon Gear, or"
-	line "just #gear."
+	text "Your D-Terminal is"
+	line "essential if you"
 
-	para "It's essential if"
-	line "you want to be a"
-	cont "good trainer."
+	para "want to be a good"
+	line "trainer."
 
 	para "Oh, the day of the"
 	line "week isn't set."

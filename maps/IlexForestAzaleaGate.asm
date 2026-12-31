@@ -46,8 +46,8 @@ ProfOaksAide1Script:
 	line "without even"
 	cont "battling."
 
-	para "Use it to com-"
-	line "plete the #dex!"
+	para "Use it to complete"
+	line "the Digivice!"
 	done
 
 .NoRoom

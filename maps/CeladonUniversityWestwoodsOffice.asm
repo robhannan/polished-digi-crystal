@@ -63,7 +63,7 @@ CeladonUniversityWestwoodsOfficeBookText:
 	para "My work compiling"
 	line "entries for the"
 
-	para "#dex continues"
+	para "Digivice continues"
 	line "to be well-recei-"
 	cont "ved."
 

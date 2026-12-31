@@ -228,7 +228,7 @@ Route22PastLyraIlexForestDisappearedText:
 
 Route22PastLyraPokeGearText:
 	text "Lyra: <PLAYER>, my"
-	line "#gear radio"
+	line "D-Terminal radio"
 
 	para "said the date is"
 	line "from three years"

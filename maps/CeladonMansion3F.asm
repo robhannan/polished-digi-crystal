@@ -126,14 +126,14 @@ GameFreakGameDesignerText:
 	line "Designer!"
 
 	para "Filling up your"
-	line "#dex is tough,"
+	line "Digivice is tough,"
 	cont "but don't give up!"
 	done
 
 GameFreakGameDesignerCompletedPokedexText:
 	text "Wow! Excellent!"
 	line "You completed your"
-	cont "#dex!"
+	cont "Digivice!"
 
 	para "Congratulations!"
 	done
@@ -161,7 +161,7 @@ GameFreakGameDesignerDiplomaSentText:
 GameFreakDesignerGaveDiplomaText:
 	text "Congratulations"
 	line "for completing"
-	cont "your #dex!"
+	cont "your Digivice!"
 
 	para "You should show"
 	line "off that Diploma!"
@@ -179,7 +179,7 @@ GameFreakGraphicArtistPrintDiplomaText:
 	line "Arist."
 
 	para "Oh, you completed"
-	line "your #dex?"
+	line "your Digivice?"
 
 	para "Want me to print"
 	line "out your Diploma?"

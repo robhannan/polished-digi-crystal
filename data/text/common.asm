@@ -2758,7 +2758,7 @@ _PokecenterOaksPCText::
 	text "Prof.Oak's PC"
 	line "accessed."
 
-	para "#dex Rating"
+	para "Digivice Rating"
 	line "System opened."
 	prompt
 
@@ -2771,12 +2771,12 @@ _PokecenterPCOaksClosedText::
 SECTION "_OakPCText1", ROMX
 _OakPCText1::
 	text "Want to get your"
-	line "#dex rated?"
+	line "Digivice rated?"
 	done
 
 SECTION "_OakPCText2", ROMX
 _OakPCText2::
-	text "Current #dex"
+	text "Current Digivice"
 	line "completion level:"
 	prompt
 
@@ -2816,7 +2816,7 @@ _OakRating03::
 SECTION "_OakRating04", ROMX
 _OakRating04::
 	text "You need to fill"
-	line "up the #dex."
+	line "up the Digivice."
 
 	para "Catch different"
 	line "kinds of #mon!"
@@ -2827,7 +2827,7 @@ _OakRating05::
 	text "You're trying--I"
 	line "can see that."
 
-	para "Your #dex is"
+	para "Your Digivice is"
 	line "coming together."
 	done
 
@@ -2867,7 +2867,7 @@ _OakRating09::
 
 SECTION "_OakRating10", ROMX
 _OakRating10::
-	text "Your #dex is"
+	text "Your Digivice is"
 	line "filling up. Keep"
 	cont "up the good work!"
 	done
@@ -2893,7 +2893,7 @@ _OakRating13::
 	text "Wow. You've found"
 	line "more #mon than"
 
-	para "the last #dex"
+	para "the last Digivice"
 	line "research project."
 	done
 
@@ -2909,7 +2909,7 @@ _OakRating14::
 SECTION "_OakRating15", ROMX
 _OakRating15::
 	text "Wow! You've hit"
-	line "200! Your #dex"
+	line "200! Your Digivice"
 	cont "is looking great!"
 	done
 
@@ -2933,7 +2933,7 @@ _OakRating17::
 
 SECTION "_OakRating18", ROMX
 _OakRating18::
-	text "Your #dex is"
+	text "Your Digivice is"
 	line "amazing! You're"
 
 	para "ready to turn"
@@ -2943,7 +2943,7 @@ _OakRating18::
 SECTION "_OakRating19", ROMX
 _OakRating19::
 	text "Whoa! A perfect"
-	line "#dex! I've"
+	line "Digivice! I've"
 
 	para "dreamt about this!"
 	line "Congratulations!"
@@ -3998,7 +3998,7 @@ _NewDexDataText::
 	text_ram wEnemyMonNickname
 	text "'s data"
 	wrap "was newly added to"
-	wrap "the #dex."
+	wrap "the Digivice."
 	text_sound SFX_SLOT_MACHINE_START
 	text_promptbutton
 	text_end
@@ -4272,9 +4272,8 @@ _TimesetAskAdjustDSTText::
 
 SECTION "_MomLostGearBookletText", ROMX
 _MomLostGearBookletText::
-	text "I lost the in-"
-	line "struction booklet"
-	cont "for the #gear."
+	text "I lost the"
+	line "D-Terminal manual."
 
 	para "Come back again in"
 	line "a while."

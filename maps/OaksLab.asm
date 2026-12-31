@@ -238,8 +238,8 @@ OakLabPartyAndBoxFullText:
 	done
 
 OakLabDexCheckText:
-	text "How is your #-"
-	line "dex coming?"
+	text "How is your"
+	line "Digivice coming?"
 
 	para "Let's see…"
 	done
@@ -250,7 +250,7 @@ OakLabCatchMoreText:
 
 	para "such help with"
 	line "filling out the"
-	cont "#dex."
+	cont "Digivice."
 
 	para "Take this as a"
 	line "reward for your"
@@ -298,7 +298,7 @@ OakLabCaughtAllText:
 	line "justified in"
 
 	para "giving you that"
-	line "#dex."
+	line "Digivice."
 
 	para "It is a testament"
 	line "to your effort…"
@@ -479,11 +479,12 @@ OaksAssistant1Text:
 
 OaksAssistant2Text:
 	text "Thanks to your"
-	line "work on the #-"
-	cont "dex, the Prof's"
+	line "work on the"
+	cont "Digivice, the"
 
-	para "research is coming"
-	line "along great."
+	para "Prof's research is"
+	line "coming along"
+	cont "great."
 	done
 
 OaksAssistant3Text:
@@ -572,5 +573,5 @@ EeveeDollSentText:
 
 OaksLabPokedexText:
 	text "It's Prof.Oak's"
-	line "#dex."
+	line "Digivice."
 	done

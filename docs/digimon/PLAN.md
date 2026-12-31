@@ -28,6 +28,7 @@ Source: `Digidex.xlsx`. Every row is captured in [`roster.csv`](roster.csv), whi
 - **Gargomon is a Champion**, between Terriermon and Rapidmon.
 - **`???` is a real type** for Kimeramon, the three Millenniummon and Eater: neutral both ways, with no resistances, weaknesses or immunities. Use the existing `UNKNOWN_T`, which already has a name, icon and colours. It has no entries in either type chart, and missing entries count as neutral.
 - **No new moves for now.** Existing moves are likely to be rebranded later, so learnsets use the current moves as they are, and `???` Digimon go without a same-type attack until then.
+- **The Digivice replaces the Pokédex and the D-Terminal replaces the Pokégear.** Names and dialogue are done. The start menu fits 7 characters, so it says `D-Vice` and `D-Term`. Internal names such as `ENGINE_POKEDEX` stay, as does the staff credit for Pokédex text. Screen art comes later.
 
 ## Still open
 

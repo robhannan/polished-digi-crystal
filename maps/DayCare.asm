@@ -242,7 +242,7 @@ DayCareLyraForgotText:
 	line "I almost forgot!"
 
 	para "Here! This is my"
-	line "#gear number!"
+	line "D-Terminal number!"
 	done
 
 GotLyrasNumberText:

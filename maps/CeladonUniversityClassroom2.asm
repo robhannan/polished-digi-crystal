@@ -57,7 +57,7 @@ CeladonUniversityClassroom2ChildText:
 
 	para "Westwood's contri-"
 	line "butions to the"
-	cont "#dex."
+	cont "Digivice."
 
 	para "I heard that"
 	line "towards the end"

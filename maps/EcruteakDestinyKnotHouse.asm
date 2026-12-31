@@ -72,7 +72,7 @@ EcruteakDestinyKnotHouseCooltrainerFScript:
 	cont "caught them?!"
 
 	para "Let me see your"
-	line "#dex… Wow!"
+	line "Digivice… Wow!"
 
 	para "It must have been"
 	line "your destiny."

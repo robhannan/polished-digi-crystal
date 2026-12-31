@@ -486,7 +486,8 @@ BuenaPhoneFavoriteSlotMachineAnswerText:
 
 BuenaPhonePokegearAnswerText:
 	text "Hey, <PLAYER>. You"
-	line "use your #gear"
+	line "use your"
+	cont "D-Terminal"
 
 	para "to listen to the"
 	line "radio, right?"
@@ -495,13 +496,13 @@ BuenaPhonePokegearAnswerText:
 	line "can even display"
 
 	para "town maps with"
-	line "#gear."
+	line "a D-Terminal."
 
 	para "I have a bad sense"
 	line "of direction, so"
 
-	para "#gear would be"
-	line "handy…"
+	para "a D-Terminal would"
+	line "be handy…"
 
 	para "Anyway, thanks for"
 	line "calling! Later!"

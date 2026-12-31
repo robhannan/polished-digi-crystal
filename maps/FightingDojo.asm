@@ -559,7 +559,7 @@ AgathaText_Greeting:
 	text "Hello, child."
 
 	para "You're still"
-	line "filling a #dex"
+	line "filling a Digivice"
 
 	para "for that old duff"
 	line "Oak?"

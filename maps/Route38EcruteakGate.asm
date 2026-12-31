@@ -47,8 +47,8 @@ ProfOaksAide2Script:
 	para "that may help"
 	line "them evolve."
 
-	para "Use it to com-"
-	line "plete the #dex!"
+	para "Use it to complete"
+	line "the Digivice!"
 	done
 
 .NoRoom

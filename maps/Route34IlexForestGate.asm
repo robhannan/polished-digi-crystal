@@ -88,7 +88,8 @@ Route34IlexForestGateTeacherReturnsMovement:
 
 Route34IlexForestGateTeacherText:
 	text "Oh, hello. You're"
-	line "making a #dex?"
+	line "filling up a"
+	cont "Digivice?"
 
 	para "It must be hard to"
 	line "catch all those"

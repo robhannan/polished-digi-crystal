@@ -40,4 +40,4 @@ OptionNames:
 .ClockFormat:
 	db "Clock Format@"
 .PokedexUnits:
-	db "#dex Units@"
+	db "Digivice Units@"

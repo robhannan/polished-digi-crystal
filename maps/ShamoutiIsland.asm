@@ -69,7 +69,7 @@ ShamoutiIslandAlolanExeggutorScript:
 	end
 
 .PokeFluteText:
-	text "The #gear was"
+	text "The D-Terminal was"
 	line "placed near the"
 	cont "weird tree…"
 	done
