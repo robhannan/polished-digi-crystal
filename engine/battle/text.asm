@@ -25,21 +25,18 @@ _StdBattleTextbox:
 	jr nc, .done
 
 	; See if the name is long enough.
-	ld b, 0
+	ld b, 12 ; the space between the names, and any punctuation after them
 	ld hl, wOTClassName
-	call .CountCharacters
+	farcall GetNarrowTextWidth
 
 	push bc
 	farcall Battle_GetTrainerName
 	ld h, d
 	ld l, e
 	pop bc
-	call .CountCharacters
+	farcall GetNarrowTextWidth
 	ld a, b
-
-	; 19 rather than 18 because .CountCharacters include terminators. Not 20,
-	; because we also want to fit a space.
-	cp 19
+	cp TEXTBOX_INNERW * TILE_WIDTH + 1
 	jr c, .done
 	ld hl, wTextboxFlags
 	set NEWLINE_ENEMY_F, [hl]
@@ -48,14 +45,6 @@ _StdBattleTextbox:
 	pop de
 	pop hl
 	jmp BattleTextbox
-
-.CountCharacters:
-	; Returns length including terminator.
-	inc b
-	ld a, [hli]
-	cp '@'
-	jr nz, .CountCharacters
-	ret
 
 .EnemyLinebreakTable:
 	dw TiedAgainstText

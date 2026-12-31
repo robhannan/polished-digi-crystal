@@ -1595,6 +1595,11 @@ SlotPayoutText:
 	ldcoord_a 3, 13
 	inc a
 	ldcoord_a 3, 14
+	; these aren't part of the text line
+	hlcoord 2, 14, wAttrmap
+	res B_BG_BANK1, [hl]
+	inc hl
+	res B_BG_BANK1, [hl]
 	hlcoord 18, 17
 	ld [hl], '▼'
 	ld hl, .Text_LinedUpWonCoins

@@ -423,6 +423,7 @@ ApplyPals:
 	jmp FarCopyColorWRAM
 
 ApplyAttrMap:
+	farcall KeepNarrowTextCells
 	ldh a, [rLCDC]
 	bit B_LCDC_ENABLE, a
 	jr nz, ApplyAttrMapVBank0

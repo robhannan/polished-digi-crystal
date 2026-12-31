@@ -1,0 +1,301 @@
+#!/usr/bin/env python3
+"""Check that message box lines fit in 144 pixels with the narrow font.
+
+Usage: python3 tools/digimon/text_width.py [--top N] [--strict] [--chars]
+
+Names and numbers put in while the game runs count as the widest they can be.
+Exits 1 on any problem.
+"""
+
+import argparse
+import re
+import subprocess
+from collections import Counter
+
+from PIL import Image
+
+from roster import load_roster, read
+
+CHARMAP = 'constants/charmap.asm'
+NGRAMS = 'data/text/ngrams.asm'
+# In the order that engine/gfx/vwf.asm joins them, starting from the space
+FONT = ('gfx/font/space.png', 'gfx/font/vwf.png')
+MAX_WIDTH = 144
+
+# The widest things that can fill a gap in a message
+MOVE = 'Transcendent Sword'
+TYPED_LENGTH = 7  # the player, the rival and the trendy phrase
+WEEKDAY = 'Wednesday'
+NAMES = ('data/moves/names.asm', 'data/items/names.asm', 'data/items/key_names.asm',
+	'data/abilities/names.asm', 'data/maps/landmarks.asm')
+SPECIES = re.compile(r'Nickname|Species|MonOrItem')
+
+# Text shown on its own screen, or in a list or menu, instead of a message box
+MENUS = re.compile(r'data/pokemon/dex_entries|data/(items|moves|abilities)/descriptions|data/options/'
+	r'|engine/pokemon/summary/|data/credits_strings|engine/movie/bsod')
+
+# Texts where RAM only ever holds something shorter than a name
+SHORT = {
+	('BrentAnswerPhoneText', 'wStringBuffer3'): 'Brent',
+	('BrentAnswerPhoneDayText', 'wStringBuffer3'): 'Brent',
+	('BrentAnswerPhoneNiteText', 'wStringBuffer3'): 'Brent',
+	('ErinMonIsMuchStrongerText', 'wStringBuffer3'): 'Erin',
+	('_PnP_Text4', 'wStringBuffer2'): '<CLASS>',
+	('_PnP_Text4', 'wStringBuffer1'): '<TRAINER>',
+	('TMMartCostsThisMuchText', 'wStringBuffer2'): 'TM00',
+	('ContestResults_PlayerWonAPrizeText', 'wStringBuffer3'): '1',
+}
+
+LABEL = re.compile(r'(\w+|(?=\.))(\.\w+)?:')
+STRING = re.compile(r'(text|line|cont|para|next1?|page|done|prompt)\b\s*(.*)')
+QUOTED = re.compile(r'"([^"]*)"')
+ARGS = re.compile(r'("[^"]*"[\s,]*)*')
+COMMAND = re.compile(r'(text_\w+)\s*([^;]*)')
+BREAK = re.compile('<LNBRK>|<NEXT>|<LINE>|<CONT>|<PARA>')
+# These do not move the cursor
+SILENT = ('text_start', 'text_pause', 'text_sound', 'text_promptbutton')
+
+problems = []
+
+
+class Font:
+	def __init__(self):
+		quoted = re.findall(r'^\s*charmap "([^"]+)", *\$([0-9a-f]+)', read(CHARMAP), re.M)
+		self.ids = {char: int(value, 16) for char, value in quoted}
+		self.token = re.compile('|'.join(map(re.escape, sorted(self.ids, key=len, reverse=True))) + '|.')
+		self.widths = [w for path in FONT for w in self.read_widths(path)]
+		self.inserts = {}
+		self.used = Counter()
+
+	@staticmethod
+	def read_widths(path):
+		"""Gray columns mark the unused right side of each tile, like in tools/vwf.c."""
+		with Image.open(path) as image:
+			image = image.convert('L')
+			for y in range(0, image.height, 8):
+				for x in range(0, image.width, 8):
+					row = [image.getpixel((x + i, y)) for i in range(8)]
+					yield next((i for i, shade in enumerate(row) if 0 < shade < 255), 8)
+
+	def expand(self, text):
+		"""Replace the characters that stand for a longer string."""
+		return ''.join(self.inserts.get(char, char) for char in self.token.findall(text))
+
+	def width(self, text):
+		total = 0
+		for char in self.token.findall(self.expand(text)):
+			if char == '@':
+				continue
+			self.used[char] += 1
+			value = self.ids[' ' if char == '¯' else char] if char in self.ids else -1
+			if value < self.ids[' ']:
+				raise ValueError(f'{char} has no narrow glyph')
+			total += self.widths[value - self.ids[' ']]
+		return total
+
+	def widest(self, texts):
+		return max(texts, key=self.width)
+
+
+def set_inserts(font):
+	"""Fill in what the n-grams and name characters print."""
+	roster = load_roster()
+	species = font.widest([row['digimon'] for row in roster if row['digimon']])
+	typed = font.widest('ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz') * TYPED_LENGTH
+	strings = dict(re.findall(r'^(\.\w+): *rawchar "([^"]*)@"', read(NGRAMS), re.M))
+	order = re.findall(r'^\tdr (\.\w+)', read(NGRAMS), re.M)
+	chars = {value: char for char, value in font.ids.items()}
+	first = font.ids['#']
+	for i, name in enumerate(order):
+		font.inserts[chars[first + i]] = strings.get(name, typed)
+	for name in ('<USER>', '<TARGET>'):
+		font.inserts[name] = 'Foe ' + species
+	classes = re.findall(r'^\tli "([^"]*)"', read('data/trainers/class_names.asm'), re.M)
+	trainers = re.findall(r'^\tdef_trainer \w+, *"([^"]*)"', read('data/trainers/parties.asm'), re.M)
+	font.inserts['<CLASS>'] = font.expand(font.widest(classes))
+	font.inserts['<TRAINER>'] = font.widest(trainers)
+	font.inserts['<ENEMY>'] = font.inserts['<CLASS>'] + ' ' + font.inserts['<TRAINER>']
+	return species
+
+
+def all_names():
+	"""Every name that a string buffer could hold, apart from those of Digimon and people."""
+	return [name for path in NAMES for name in re.findall(r'\b(?:li|rawchar) "([^"@]+)', read(path))]
+
+
+class Line:
+	"""A line of a message, as far as it has been printed."""
+	def __init__(self, path='', number=0, text=''):
+		self.path, self.number, self.text = path, number, text
+
+	def add(self, path, number, text):
+		return Line(path, number, text) if not self.text else Line(self.path, self.number, self.text + text)
+
+
+class Checker:
+	def __init__(self, font, species, other):
+		self.font, self.species, self.other = font, species, other
+		self.files, self.labels, self.done = {}, {}, {}
+		# Endings that change the word instead of adding to it grow less
+		self.plural = max((new.removeprefix(old) for old, new in
+			re.findall(r'^\tplural "([^"]*)", *"([^"]*)"', read('data/text/plural_table.asm'), re.M)
+			if new.startswith(old)), key=font.width)
+		self.numbers = {}
+
+	def load(self, path):
+		scope, lines = '', []
+		for i, line in enumerate(read(path).splitlines()):
+			label = LABEL.match(line)
+			if label:
+				scope = label[1] or scope
+				self.labels[scope + (label[2] or '')] = path, i
+				line = line[label.end():].lstrip(':')
+			lines.append((scope, line.strip()))
+		self.files[path] = lines
+
+	def constant(self, name):
+		if name not in self.numbers:
+			command = ['git', 'grep', '-hE', rf'^DEF {name} +EQU +[0-9]+', '--', 'constants', 'maps', 'engine']
+			found = subprocess.run(command, capture_output=True, text=True, check=False).stdout
+			self.numbers[name] = found.split()[3] if found else '000'
+		return self.numbers[name]
+
+	def finish(self, lines):
+		for line in lines:
+			if line.text:
+				self.done[line.path, line.number, line.text] = self.width(line)
+
+	def width(self, line):
+		try:
+			return self.font.width(line.text)
+		except ValueError as error:
+			problems.append(f'{line.path}:{line.number}: {error}: {line.text}')
+			return 0
+
+	def print_string(self, path, number, kind, args, lines):
+		if kind not in ('text', 'done', 'prompt'):
+			self.finish(lines)
+			lines = [Line()]
+		text = ''.join(QUOTED.findall(ARGS.match(args)[0]))
+		text = re.sub(r'\{d:(\w+)\}', lambda m: self.constant(m[1]), text)
+		first, *rest = BREAK.split(self.font.expand(text))
+		lines = [line.add(path, number, first) for line in lines]
+		for part in rest:
+			self.finish(lines)
+			lines = [Line(path, number, part)]
+		return lines
+
+	def print_command(self, scope, name, args, lines):
+		"""Return the text that a command prints, or the lines after another block."""
+		args = [arg.strip() for arg in args.split(',')]
+		if name == 'text_ram':
+			if (scope, args[0]) in SHORT:
+				text = SHORT[scope, args[0]]
+				return self.font.inserts.get(text, text)
+			return self.species if SPECIES.search(args[0]) else self.other
+		if name == 'text_decimal':
+			return '0' * int(args[2])
+		if name == 'text_today':
+			return WEEKDAY
+		if name == 'text_plural':
+			return self.plural
+		if name in ('text_far', 'text_farend'):
+			return self.run_label(scope, args[0], lines)
+		return ''
+
+	def run_label(self, scope, label, lines):
+		start = self.labels.get(scope + label if label.startswith('.') else label)
+		return self.run(*start, lines)[1] if start else [Line()]
+
+	def run_asm(self, path, i, lines):
+		"""Follow the texts that code in the middle of a message can carry on with."""
+		for scope, line in self.files[path][i:]:
+			if STRING.match(line) or COMMAND.match(line):
+				return
+			found = re.match(r'ld hl, (\.?\w+)$', line)
+			if found and any(line.text for line in lines):
+				self.finish(self.run_label(scope, found[1], lines))
+
+	def run(self, path, i, lines):
+		"""Print a message from its first line. Return the line after it and the unfinished text."""
+		source, branches = self.files[path], []
+		while i < len(source):
+			scope, line = source[i]
+			i += 1
+			string, command = STRING.match(line), COMMAND.match(line)
+			if string:
+				lines = self.print_string(path, i, string[1], string[2], lines)
+				if string[1] in ('done', 'prompt'):
+					self.finish(lines)
+					lines = [Line()]
+					break
+			elif command and command[1] == 'text_end':
+				break
+			elif command and command[1] == 'text_asm':
+				self.run_asm(path, i, lines)
+				break
+			elif command and command[1] not in SILENT:
+				printed = self.print_command(scope, command[1], command[2], lines)
+				lines = [part.add(path, i, printed) for part in lines] if isinstance(printed, str) else printed
+				if command[1] == 'text_farend':
+					break
+			elif re.match(r'if\b', line):
+				branches.append((lines, []))
+			elif branches and re.match(r'(else|elif)\b', line):
+				start, ends = branches.pop()
+				branches.append((start, ends + lines))
+				lines = start
+			elif branches and line.startswith('endc'):
+				lines = branches.pop()[1] + lines
+			elif line and not line.startswith(';') and not command:
+				break
+		return i, lines
+
+	def run_file(self, path):
+		i = 0
+		while i < len(self.files[path]):
+			line = self.files[path][i][1]
+			if STRING.match(line) or COMMAND.match(line):
+				i, lines = self.run(path, i, [Line()])
+				self.finish(lines)
+			else:
+				i += 1
+
+
+def main():
+	parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
+	parser.add_argument('--top', type=int, default=0, metavar='N', help='also list the N widest lines')
+	parser.add_argument('--strict', action='store_true',
+		help='count every string from RAM as the widest name of any kind, instead of an 18-letter move')
+	parser.add_argument('--chars', action='store_true', help='also list the characters that messages use')
+	args = parser.parse_args()
+
+	font = Font()
+	species = set_inserts(font)
+	checker = Checker(font, species, font.widest(all_names() + [species]) if args.strict else MOVE)
+	paths = subprocess.check_output(['git', 'ls-files', 'data', 'engine', 'home', 'maps', '*.asm'], text=True)
+	paths = sorted({path for path in paths.splitlines() if path.endswith('.asm')})
+	for path in paths:
+		checker.load(path)
+	font.used.clear()
+	for path in paths:
+		if not MENUS.search(path):
+			checker.run_file(path)
+
+	widest = sorted(checker.done.items(), key=lambda item: (-item[1], item[0]))
+	for (path, number, text), width in widest:
+		if width > MAX_WIDTH:
+			problems.append(f'{path}:{number}: {width} pixels: {text}')
+	if args.top:
+		for (path, number, text), width in widest[:args.top]:
+			print(f'{path}:{number}: {width} pixels: {text}')
+	if args.chars:
+		print(' '.join(f'{char}:{count}' for char, count in sorted(font.used.items(), key=lambda c: font.ids[c[0]])))
+	for problem in problems:
+		print(problem)
+	print(f'{len(widest)} lines, longest name {species}, {len(problems)} problems')
+	raise SystemExit(bool(problems))
+
+
+if __name__ == '__main__':
+	main()

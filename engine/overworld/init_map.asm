@@ -1,4 +1,5 @@
 ReanchorBGMap_NoOAMUpdate::
+	call FinishLoadingTilesetGFX
 	ldh a, [hOAMUpdate]
 	push af
 
@@ -64,6 +65,7 @@ LoadFonts_NoOAMUpdate::
 	ret
 
 ReanchorBGMap_NoOAMUpdate_NoDelay::
+	call FinishLoadingTilesetGFX
 	ldh a, [hOAMUpdate]
 	push af
 

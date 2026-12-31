@@ -150,8 +150,10 @@ RadioScroll:
 	ld [wCurRadioLine], a
 	ld a, [wNumRadioLinesPrinted]
 	dec a
-	call nz, CopyBottomLineToTopLine
-	jmp ClearBottomLine
+	jr z, .one_line
+	farjp ScrollRadioText
+.one_line
+	farjp ClearBottomRadioLine
 
 OaksPkmnTalk1:
 	ld a, 5
@@ -497,7 +499,7 @@ OaksPkmnTalk11:
 	ld hl, wRadioTextDelay
 	dec [hl]
 	ret nz
-	hlcoord 9, 14
+	hlcoord 7, 14
 	ld de, .pokemon_string
 	ld a, OAKS_POKEMON_TALK_12
 	jr PlaceRadioString
@@ -530,8 +532,7 @@ PlaceRadioString:
 	ld [wCurRadioLine], a
 	ld a, 100
 	ld [wRadioTextDelay], a
-	rst PlaceString
-	ret
+	jmp PlaceNarrowString
 
 OaksPkmnTalk14:
 	ld hl, wRadioTextDelay
@@ -551,23 +552,6 @@ OaksPkmnTalk14:
 	ld [wRadioTextDelay], a
 	ret
 
-CopyBottomLineToTopLine:
-	hlcoord 0, 15
-	decoord 0, 13
-	ld bc, SCREEN_WIDTH * 2
-	rst CopyBytes
-	ret
-
-ClearBottomLine:
-	hlcoord 1, 15
-	ld bc, SCREEN_WIDTH - 2
-	ld a, ' '
-	rst ByteFill
-	hlcoord 1, 16
-	ld bc, SCREEN_WIDTH - 2
-	ld a, ' '
-	rst ByteFill
-	ret
 
 BenMonMusic1:
 	call StartPokemonMusicChannel

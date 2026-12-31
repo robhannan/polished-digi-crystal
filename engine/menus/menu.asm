@@ -675,6 +675,8 @@ _ExitMenu::
 	ld d, h
 	ld e, l
 	call RestoreTileBackup
+	; The window came with its attributes, so just look for line tiles.
+	farcall CheckNarrowTextCells
 
 .loop
 	call GetWindowStackTop
