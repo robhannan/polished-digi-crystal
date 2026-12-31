@@ -89,6 +89,7 @@ ElmPhoneScript_EvolutionMethodsTable:
 	dw .EvolveCrit
 	dw .EvolveParty
 	dw .EvolveSeveral ; EVOLVE_LEVEL_IF
+	dw .EvolveFainted
 	dw .EvolveEgg
 	dw .EvolveSeveral
 	dw .EvolvePikachu
@@ -162,6 +163,9 @@ ElmPhoneScript_EvolutionMethodsTable:
 	end
 .EvolveParty:
 	farwritetext ElmPhoneEvoText_Party
+	end
+.EvolveFainted:
+	farwritetext ElmPhoneEvoText_Fainted
 	end
 .EvolveSeveral:
 	farwritetext ElmPhoneEvoText_Several

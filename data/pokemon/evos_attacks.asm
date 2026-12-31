@@ -2886,6 +2886,7 @@ endc
 	learnset 57, GIGA_IMPACT
 
 	evos_attacks MileniumonPlain
+	evo_data EVOLVE_FAINTED, 60, MMILENIUMN
 	learnset 1, SCRATCH
 	learnset 1, LEER
 	learnset 6, NIGHT_SHADE
