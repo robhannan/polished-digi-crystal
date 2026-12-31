@@ -39,94 +39,94 @@ ENDM
 
 .Shore_Old:
 	fishentry  70 percent + 1, SWIMMON,    10
-	fishentry  85 percent + 1, SWIMMON,    10
+	fishentry  85 percent + 1, BUKAMON,    10
 	fishentry 100 percent,     CRABMON,    10
 .Shore_Good:
 	fishentry  35 percent,     SWIMMON,    20
 	fishentry  70 percent,     CRABMON,    20
-	fishentry  90 percent + 1, CRABMON,    20
+	fishentry  90 percent + 1, CORALMON,   20
 	fishentry 100 percent,     CORSOLA,    20
 .Shore_Super:
 	fishentry  40 percent,     CRABMON,    40
 	fishentry  70 percent,     CORSOLA,    40
-	fishentry  90 percent + 1, CRABMON,    40
+	fishentry  90 percent + 1, SHELLMON,   40
 	fishentry 100 percent,     COELAMON,   40
 
 .Ocean_Old:
 	fishentry  70 percent + 1, SWIMMON,    10
-	fishentry  85 percent + 1, SWIMMON,    10
-	fishentry 100 percent,     LALAMON,    10
+	fishentry  85 percent + 1, BUKAMON,    10
+	fishentry 100 percent,     GOMAMON,    10
 .Ocean_Good:
 	fishentry  35 percent,     SWIMMON,    20
-	fishentry  70 percent,     LALAMON,    20
-	fishentry  90 percent + 1, ENDIGOMON,  20
-	fishentry 100 percent,     HAGURUMON,  20
+	fishentry  70 percent,     GOMAMON,    20
+	fishentry  90 percent + 1, CORALMON,   20
+	fishentry 100 percent,     GESOMON,    20
 .Ocean_Super:
-	fishentry  40 percent,     ENDIGOMON,  40
-	fishentry  70 percent,     HAGURUMON,  40
-	fishentry  90 percent + 1, PLESIOMON,  40
+	fishentry  40 percent,     GOMAMON,    40
+	fishentry  70 percent,     GESOMON,    40
+	fishentry  90 percent + 1, IKKAKUMON,  40
 	fishentry 100 percent,     ZUDOMON,    40
 
 .Lake_Old:
 .River_Old:
 .Well_Old:
 	fishentry  70 percent + 1, SWIMMON,    10
-	fishentry  85 percent + 1, SWIMMON,    10
+	fishentry  85 percent + 1, BUKAMON,    10
 	fishentry 100 percent,     GIZAMON,    10
 .Lake_Good:
 .River_Good:
 .Well_Good:
 	fishentry  35 percent,     SWIMMON,    20
 	fishentry  70 percent,     GIZAMON,    20
-	fishentry  90 percent + 1, GIZAMON,    20
-	fishentry 100 percent,     GIZAMON,    20
+	fishentry  90 percent + 1, BETAMON,    20
+	fishentry 100 percent,     GEKOMON,    20
 .Lake_Super:
 .River_Super:
 	fishentry  40 percent,     GIZAMON,    40
-	fishentry  70 percent,     GIZAMON,    40
-	fishentry  90 percent + 1, SWIMMON,    40
+	fishentry  70 percent,     BETAMON,    40
+	fishentry  90 percent + 1, GEKOMON,    40
 	fishentry 100 percent,     SEAKING,    40
 
 .Well_Super:
 	fishentry  40 percent,     GIZAMON,    40
-	fishentry  70 percent,     GIZAMON,    40
-	fishentry  90 percent + 1, HAGURUMON,  40
+	fishentry  70 percent,     OTAMAMON,   40
+	fishentry  90 percent + 1, GEKOMON,    40
 	fishentry 100 percent,     SEAKING,    40
 
 .Pond_Old:
 	fishentry  70 percent + 1, SWIMMON,    10
-	fishentry  85 percent + 1, SWIMMON,    10
+	fishentry  85 percent + 1, BUKAMON,    10
 	fishentry 100 percent,     BETAMON,    10
 .Pond_Good:
 	fishentry  35 percent,     SWIMMON,    20
 	fishentry  70 percent,     BETAMON,    20
-	fishentry  90 percent + 1, BETAMON,    20
-	fishentry 100 percent,     BETAMON,    20
+	fishentry  90 percent + 1, OTAMAMON,   20
+	fishentry 100 percent,     GEKOMON,    20
 .Pond_Super:
 	fishentry  40 percent,     BETAMON,    40
-	fishentry  70 percent,     BETAMON,    40
-	fishentry  90 percent + 1, SWIMMON,    40
-	fishentry 100 percent,     BETAMON,    40
+	fishentry  70 percent,     OTAMAMON,   40
+	fishentry  90 percent + 1, GEKOMON,    40
+	fishentry 100 percent,     SHGNGKOMON, 40
 
 .Dratini_Old:
 	fishentry  70 percent + 1, SWIMMON,    10
-	fishentry  85 percent + 1, SWIMMON,    10
-	fishentry 100 percent,     SWIMMON,    10
+	fishentry  85 percent + 1, BUKAMON,    10
+	fishentry 100 percent,     BETAMON,    10
 .Dratini_Good:
 	fishentry  35 percent,     SWIMMON,    20
-	fishentry  70 percent,     SWIMMON,    20
-	fishentry  90 percent + 1, SWIMMON,    20
+	fishentry  70 percent,     BETAMON,    20
+	fishentry  90 percent + 1, BETAMON,    20
 	fishentry 100 percent,     DRATINI,    20
 .Dratini_Super:
 	fishentry  40 percent,     SWIMMON,    40
 	fishentry  70 percent,     DRATINI,    40
-	fishentry  90 percent + 1, SWIMMON,    40
+	fishentry  90 percent + 1, SEADRAMON,  40
 	fishentry 100 percent,     DRAGONAIR,  40
 
 .Qwilfish_Swarm_Old:
 	fishentry  70 percent + 1, SWIMMON,    5
-	fishentry  85 percent + 1, SWIMMON,    5
-	fishentry 100 percent,     SUBMARIMON, 5
+	fishentry  85 percent + 1, BUKAMON,    5
+	fishentry 100 percent,     CRABMON,    5
 .Qwilfish_Swarm_Good:
 	fishentry  35 percent,     SWIMMON,    20
 	fishentry  70 percent,     SUBMARIMON, 20
@@ -140,7 +140,7 @@ ENDM
 
 .Remoraid_Swarm_Old:
 	fishentry  70 percent + 1, SWIMMON,    10
-	fishentry  85 percent + 1, SWIMMON,    10
+	fishentry  85 percent + 1, BUKAMON,    10
 	fishentry 100 percent,     REMORAID,   10
 .Remoraid_Swarm_Good:
 	fishentry  35 percent,     SWIMMON,    20
@@ -155,37 +155,37 @@ ENDM
 
 .Gyarados_Old:
 	fishentry  70 percent + 1, SWIMMON,    10
-	fishentry  85 percent + 1, SWIMMON,    10
-	fishentry 100 percent,     SWIMMON,    10
+	fishentry  85 percent + 1, BUKAMON,    10
+	fishentry 100 percent,     BETAMON,    10
 .Gyarados_Good:
 	fishentry  35 percent,     SWIMMON,    20
-	fishentry  70 percent,     SWIMMON,    20
-	fishentry  90 percent + 1, SWIMMON,    20
+	fishentry  70 percent,     BETAMON,    20
+	fishentry  90 percent + 1, BETAMON,    20
 	fishentry 100 percent,     GYARADOS,   20
 .Gyarados_Super:
 	fishentry  40 percent,     SWIMMON,    40
 	fishentry  70 percent,     GYARADOS,   40
-	fishentry  90 percent + 1, SWIMMON,    40
-	fishentry 100 percent,     SWIMMON,    40
+	fishentry  90 percent + 1, SEADRAMON,  40
+	fishentry 100 percent,     SEADRAMON,  40
 
 .Dratini_2_Old:
 	fishentry  70 percent + 1, SWIMMON,    10
-	fishentry  85 percent + 1, SWIMMON,    10
-	fishentry 100 percent,     SWIMMON,    10
+	fishentry  85 percent + 1, BUKAMON,    10
+	fishentry 100 percent,     BETAMON,    10
 .Dratini_2_Good:
 	fishentry  35 percent,     SWIMMON,    10
-	fishentry  70 percent,     SWIMMON,    10
-	fishentry  90 percent + 1, SWIMMON,    10
+	fishentry  70 percent,     BETAMON,    10
+	fishentry  90 percent + 1, BETAMON,    10
 	fishentry 100 percent,     DRATINI,    10
 .Dratini_2_Super:
 	fishentry  40 percent,     SWIMMON,    10
 	fishentry  70 percent,     DRATINI,    10
-	fishentry  90 percent + 1, SWIMMON,    10
+	fishentry  90 percent + 1, BETAMON,    10
 	fishentry 100 percent,     DRAGONAIR,  10
 
 .WhirlIslands_Old:
 	fishentry  70 percent + 1, SWIMMON,    10
-	fishentry  85 percent + 1, SWIMMON,    10
+	fishentry  85 percent + 1, BUKAMON,    10
 	fishentry 100 percent,     CRABMON,    10
 .WhirlIslands_Good:
 	fishentry  35 percent,     SWIMMON,    20
@@ -200,60 +200,60 @@ ENDM
 
 .Qwilfish_Old:
 	fishentry  70 percent + 1, SWIMMON,    10
-	fishentry  85 percent + 1, SWIMMON,    10
-	fishentry 100 percent,     LALAMON,    10
+	fishentry  85 percent + 1, BUKAMON,    10
+	fishentry 100 percent,     GOMAMON,    10
 .Qwilfish_Good:
 	fishentry  35 percent,     SWIMMON,    20
-	fishentry  70 percent,     LALAMON,    20
-	fishentry  90 percent + 1, LALAMON,    20
-	fishentry 100 percent,     LALAMON,    20
+	fishentry  70 percent,     GOMAMON,    20
+	fishentry  90 percent + 1, CRABMON,    20
+	fishentry 100 percent,     SHELLMON,   20
 .Qwilfish_Super:
-	fishentry  40 percent,     LALAMON,    40
-	fishentry  70 percent,     LALAMON,    40
-	fishentry  90 percent + 1, SWIMMON,    40
-	fishentry 100 percent,     SUBMARIMON, 40
+	fishentry  40 percent,     GOMAMON,    40
+	fishentry  70 percent,     SHELLMON,   40
+	fishentry  90 percent + 1, COELAMON,   40
+	fishentry 100 percent,     GESOMON,    40
 
 .Remoraid_Old:
 	fishentry  70 percent + 1, SWIMMON,    10
-	fishentry  85 percent + 1, SWIMMON,    10
+	fishentry  85 percent + 1, BUKAMON,    10
 	fishentry 100 percent,     BETAMON,    10
 .Remoraid_Good:
 	fishentry  35 percent,     SWIMMON,    20
 	fishentry  70 percent,     BETAMON,    20
-	fishentry  90 percent + 1, BETAMON,    20
+	fishentry  90 percent + 1, OTAMAMON,   20
 	fishentry 100 percent,     BETAMON,    20
 .Remoraid_Super:
 	fishentry  40 percent,     BETAMON,    40
 	fishentry  70 percent,     BETAMON,    40
-	fishentry  90 percent + 1, SWIMMON,    40
+	fishentry  90 percent + 1, SEADRAMON,  40
 	fishentry 100 percent,     REMORAID,   40
 
 .Hisuian_Qwilfish_Old:
 	fishentry  70 percent + 1, SWIMMON,    10
-	fishentry  85 percent + 1, SWIMMON,    10
-	fishentry 100 percent,     LALAMON,    10
+	fishentry  85 percent + 1, BUKAMON,    10
+	fishentry 100 percent,     CORALMON,   10
 .Hisuian_Qwilfish_Good:
 	fishentry  35 percent,     SWIMMON,    20
-	fishentry  70 percent,     LALAMON,    20
+	fishentry  70 percent,     CORALMON,   20
 	fishentry  90 percent + 1, HORSEA,     20
-	fishentry 100 percent,     SUBMARIMON, HISUIAN_FORM,   20
+	fishentry 100 percent,     GESOMON,    20
 .Hisuian_Qwilfish_Super:
-	fishentry  40 percent,     PLESIOMON,  40
+	fishentry  40 percent,     GESOMON,    40
 	fishentry  70 percent,     SEADRA,     40
-	fishentry  90 percent + 1, SUBMARIMON, HISUIAN_FORM,   40
+	fishentry  90 percent + 1, MRNKIMERAM, 40
 	fishentry 100 percent,     OVERQWIL,   40
 
 .Staryu_Old:
 	fishentry  70 percent + 1, SWIMMON,    10
-	fishentry  85 percent + 1, SWIMMON,    10
+	fishentry  85 percent + 1, BUKAMON,    10
 	fishentry 100 percent,     CRABMON,    10
 .Staryu_Good:
 	fishentry  35 percent,     SWIMMON,    20
 	fishentry  70 percent,     CRABMON,    20
-	fishentry  90 percent + 1, CRABMON,    20
+	fishentry  90 percent + 1, CORALMON,   20
 	fishentry 100 percent,     STARYU,     20
 .Staryu_Super:
 	fishentry  40 percent,     CRABMON,    40
 	fishentry  70 percent,     STARYU,     40
-	fishentry  90 percent + 1, CRABMON,    40
+	fishentry  90 percent + 1, SHELLMON,   40
 	fishentry 100 percent,     COELAMON,   40

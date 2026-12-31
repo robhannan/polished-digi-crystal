@@ -10,6 +10,7 @@ import struct
 import subprocess
 from collections import Counter
 
+import encounters
 import evolutions
 from roster import LINE_WIDTH, label, load_roster, read, species_by_id, width
 from species import FIELDS, stats, stats_file
@@ -107,6 +108,8 @@ if __name__ == '__main__':
 	done = check_names(roster, species)
 	check_text()
 	links = check_evolutions(roster)
+	for problem in encounters.find_problems(roster, evolutions.load_evolutions()):
+		check(False, problem)
 	check_species_data(roster)
 	check_art()
 	for problem in problems:
