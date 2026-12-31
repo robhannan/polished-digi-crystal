@@ -5,18 +5,18 @@ GalarianArticunoEvent:
 	xor a
 	ld [wStateFlags], a
 
-	ld a, PAL_OW_PURPLE
+	ld a, PAL_OW_BLUE
 	farcall CopySpritePalToOBPal7
 
 	call ClearSpriteAnims
-	ld hl, MileniumonGalarianIcon
+	ld hl, SeraphimonIcon
 	ld de, vTiles0 tile $84
-	lb bc, BANK(MileniumonGalarianIcon), 4 * 2
+	lb bc, BANK(SeraphimonIcon), 4 * 2
 	call DecompressRequest2bpp
 
-	ld hl, MileniumonGalarianIcon
+	ld hl, SeraphimonIcon
 	ld de, vTiles0 tile $8c
-	lb bc, BANK(MileniumonGalarianIcon), 4 * 2
+	lb bc, BANK(SeraphimonIcon), 4 * 2
 	call DecompressRequest2bpp
 	jr DoCelebiEvent
 
@@ -27,18 +27,18 @@ GalarianMoltresEvent:
 	xor a
 	ld [wStateFlags], a
 
-	ld a, PAL_OW_RED
+	ld a, PAL_OW_BROWN
 	farcall CopySpritePalToOBPal7
 
 	call ClearSpriteAnims
-	ld hl, ZmileniumnGalarianIcon
+	ld hl, OphanimonIcon
 	ld de, vTiles0 tile $84
-	lb bc, BANK(ZmileniumnGalarianIcon), 4 * 2
+	lb bc, BANK(OphanimonIcon), 4 * 2
 	call DecompressRequest2bpp
 
-	ld hl, ZmileniumnGalarianIcon
+	ld hl, OphanimonIcon
 	ld de, vTiles0 tile $8c
-	lb bc, BANK(ZmileniumnGalarianIcon), 4 * 2
+	lb bc, BANK(OphanimonIcon), 4 * 2
 	call DecompressRequest2bpp
 	jr DoCelebiEvent
 
@@ -49,18 +49,18 @@ GalarianZapdosEvent:
 	xor a
 	ld [wStateFlags], a
 
-	ld a, PAL_OW_RED
+	ld a, PAL_OW_PURPLE
 	farcall CopySpritePalToOBPal7
 
 	call ClearSpriteAnims
-	ld hl, MmileniumnGalarianIcon
+	ld hl, CherubimonIcon
 	ld de, vTiles0 tile $84
-	lb bc, BANK(MmileniumnGalarianIcon), 4 * 2
+	lb bc, BANK(CherubimonIcon), 4 * 2
 	call DecompressRequest2bpp
 
-	ld hl, MmileniumnGalarianIcon
+	ld hl, CherubimonIcon
 	ld de, vTiles0 tile $8c
-	lb bc, BANK(MmileniumnGalarianIcon), 4 * 2
+	lb bc, BANK(CherubimonIcon), 4 * 2
 	call DecompressRequest2bpp
 	jr DoCelebiEvent
 

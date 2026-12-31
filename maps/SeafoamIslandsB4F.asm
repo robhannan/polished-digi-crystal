@@ -143,7 +143,7 @@ SeafoamIslandsB4FLawrenceSpeechText:
 
 	para "resources, have"
 	line "not found"
-	cont "ZMileniumn…"
+	cont "Phoenixmon…"
 
 	para "Why have you"
 	line "succeeded where I"
