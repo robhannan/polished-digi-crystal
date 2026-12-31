@@ -1,15 +1,16 @@
-; DNA Digivolution fuses the selected party Digimon (the leader) with another
-; one in the party. The leader becomes the result and the partner is used up.
+; DNA Digivolution fuses the selected party Digimon (the leader) with one or
+; more others in the party. The leader becomes the result and the partners are
+; used up. Partners are passed around as a mask of party slots (bit 0 = slot 0).
 
 GetDNAFusion::
 ; Look up fusion number e (from 0) that wCurPartyMon can lead right now.
-; Returns carry if there is one, with the partner's party slot in d and the
+; Returns carry if there is one, with the partners' slot mask in d and the
 ; resulting species + form in bc.
 	ld hl, DNAFusions
 .entry
 	ld a, [hli]
 	and a
-	ret z
+	jr z, .groups
 	ld b, a
 	ld a, [wCurPartyMon]
 	call .CheckSlot
@@ -46,6 +47,75 @@ GetDNAFusion::
 .found
 	inc hl
 	inc hl
+	ld a, [hli]
+	ld c, a
+	ld b, [hl]
+	ld a, d
+	call DNASlotMask
+	ld d, a
+	scf
+	ret
+
+; Groups fuse all at once, and any member can lead.
+.groups
+	ld hl, DNAGroupFusions
+.group
+	ld a, [hli]
+	and a
+	ret z
+	ld b, a
+	ld a, [hli]
+	push de
+	ld e, a
+	ld d, 0
+.member
+	ld a, [wCurPartyMon]
+	call .CheckSlot
+	ld a, 1 << 7 ; the leader is one of them
+	jr c, .got_member
+	ld a, [wPartyCount]
+	ld c, a
+.find_member
+	ld a, c
+	and a
+	jr z, .got_member ; not in the party
+	dec c
+	ld a, c
+	call .CheckSlot
+	jr nc, .find_member
+	ld a, c
+	call DNASlotMask
+.got_member
+	; A missing member voids the group.
+	and a
+	jr nz, .add_member
+	ld b, -1
+.add_member
+	or d
+	ld d, a
+	inc hl
+	inc hl
+	dec e
+	jr nz, .member
+
+	ld a, d
+	pop de
+	inc b
+	jr z, .next_group
+	add a
+	jr nc, .next_group
+	inc e
+	dec e
+	jr z, .got_group
+	dec e
+.next_group
+	inc hl
+	inc hl
+	jr .group
+
+.got_group
+	srl a
+	ld d, a
 	ld a, [hli]
 	ld c, a
 	ld b, [hl]
@@ -96,6 +166,38 @@ GetDNAFusion::
 	pop hl
 	ret
 
+DNASlotMask:
+; Returns the mask of party slot a in a.
+	push bc
+	ld b, a
+	inc b
+	xor a
+	scf
+.loop
+	rla
+	dec b
+	jr nz, .loop
+	pop bc
+	ret
+
+NextDNAPartner:
+; Take the last party slot out of the mask in d and return it in e, with carry.
+; Returns no carry if the mask is empty. Preserves bc and hl.
+	ld a, d
+	and a
+	ret z
+	ld e, 8
+.loop
+	dec e
+	add a
+	jr nc, .loop
+	ld a, e
+	call DNASlotMask
+	xor d
+	ld d, a
+	scf
+	ret
+
 INCLUDE "data/pokemon/dna_fusions.asm"
 
 DNADigivolve::
@@ -113,7 +215,8 @@ DNADigivolve::
 .got_fusion
 	push de
 	push bc
-	ld a, d
+	call NextDNAPartner
+	ld a, e
 	ld hl, wPartyMonNicknames
 	call GetNickname
 	call CopyName1
@@ -124,7 +227,17 @@ DNADigivolve::
 	ld [hli], a
 	ld [hl], b
 	call GetPokemonName
+	pop bc
+	pop de
+	push de
+	push bc
 	ld hl, .AskText
+	ld a, d
+	dec a
+	and d
+	jr z, .got_text
+	ld hl, .AskSeveralText
+.got_text
 	call MenuTextbox
 	call YesNoBox
 	call ExitMenu
@@ -137,17 +250,69 @@ DNADigivolve::
 
 .accepted
 	pop hl
-	; The partner's item goes to the bag, so make sure that it fits.
-	ld a, d
-	ld hl, wPartyMon1Item
-	call GetPartyLocation
-	ld a, [hl]
-	ld [wCurItem], a
-	and a
-	jr z, .fuse
+	call StoreDNAItems
+	ld a, 3
+	ret nc
+
+	push de
+	call PrepareDNAFusion
+	farcall TryToEvolve
+	pop de
+	jr c, .canceled
+
+	; The partners' slots close up, which can move the leader.
+.remove_loop
+	call NextDNAPartner
+	jr nc, .removed
+	push de
+	ld a, [wCurPartyMon]
+	push af
+	ld a, e
+	ld [wCurPartyMon], a
+	farcall RemoveMonFromParty
+	pop af
+	pop de
+	cp e
+	jr c, .got_slot
+	dec a
+.got_slot
+	ld [wCurPartyMon], a
+	jr .remove_loop
+
+.removed
+	ld a, [wCurPartyMon]
+	inc a
+	ld [wPartyMenuCursor], a
+	jr .done
+
+.canceled
+	push de
+	farcall CancelEvolution
+	pop de
+	call TakeBackDNAItems
+.done
+	call RestartMapMusic
+	xor a
+	ret
+
+.AskText:
+	text_farend _DNADigivolveText
+.AskSeveralText:
+	text_farend _DNADigivolveSeveralText
+
+StoreDNAItems:
+; Put the items of the partners in d into the bag. Preserves bc and de.
+; If one can't go there, say why, take the others back, and return no carry.
+	push bc
+	push de
+	ld b, 0 ; the partners whose item is in the bag
+.loop
+	call NextDNAPartner
+	jr nc, .stored
+	call GetDNAPartnerItem
+	jr z, .loop
 	call ItemIsMail_a
-	ld hl, .MailText
-	jr c, .refuse
+	jr c, .mail
 	push de
 	push bc
 	ld a, 1
@@ -156,63 +321,73 @@ DNADigivolve::
 	call ReceiveItem
 	pop bc
 	pop de
-	jr c, .fuse
 	ld hl, .BagFullText
-.refuse
-	call MenuTextboxBackup
-	ld a, 3
+	jr nc, .refuse
+	ld a, e
+	call DNASlotMask
+	or b
+	ld b, a
+	jr .loop
+
+.stored
+	pop de
+	pop bc
+	scf
 	ret
 
-.fuse
-	push de
-	call PrepareDNAFusion
-	farcall TryToEvolve
+.mail
+	push bc
+	ld a, e
+	ld hl, wPartyMonNicknames
+	call GetNickname
+	call CopyName1
+	pop bc
+	ld hl, .MailText
+.refuse
+	push hl
+	ld d, b
+	call TakeBackDNAItems
+	pop hl
+	call MenuTextboxBackup
 	pop de
-	jr c, .canceled
-
-	; The partner's slot closes up, which can move the leader.
-	ld a, [wCurPartyMon]
-	push af
-	ld a, d
-	ld [wCurPartyMon], a
-	push de
-	farcall RemoveMonFromParty
-	pop de
-	pop af
-	cp d
-	jr c, .got_slot
-	dec a
-.got_slot
-	ld [wCurPartyMon], a
-	inc a
-	ld [wPartyMenuCursor], a
-	jr .done
-
-.canceled
-	farcall CancelEvolution
-	ld a, [wCurItem]
+	pop bc
 	and a
-	jr z, .done
+	ret
+
+.MailText:
+	text_farend _DNARemoveMailText
+.BagFullText:
+	text_farend _ItemStorageFullText
+
+TakeBackDNAItems:
+; Take the items of the partners in d out of the bag again.
+	call NextDNAPartner
+	ret nc
+	call GetDNAPartnerItem
+	jr z, TakeBackDNAItems
+	push de
 	ld a, 1
 	ld [wItemQuantityChangeBuffer], a
 	ld a, -1
 	ld [wCurItemQuantity], a
 	ld hl, wNumItems
 	call TossItem
-.done
-	call RestartMapMusic
-	xor a
+	pop de
+	jr TakeBackDNAItems
+
+GetDNAPartnerItem:
+; Load the item of the Digimon in party slot e into a and wCurItem.
+; Returns z if there is none.
+	ld a, e
+	ld hl, wPartyMon1Item
+	call GetPartyLocation
+	ld a, [hl]
+	ld [wCurItem], a
+	and a
 	ret
 
-.AskText:
-	text_farend _DNADigivolveText
-.MailText:
-	text_farend _DNARemoveMailText
-.BagFullText:
-	text_farend _ItemStorageFullText
-
 PrepareDNAFusion:
-; Load the leader into wTempMon, combined with the partner in party slot d,
+; Load the leader into wTempMon, combined with the partners in the slot mask d,
 ; and set it up to evolve into the species + form in bc. The party itself does
 ; not change until TryToEvolve succeeds.
 	push bc
@@ -223,9 +398,13 @@ PrepareDNAFusion:
 	farcall CopyPkmnToTempMon
 	pop de
 
-	; Use the better of the two for each IV.
+.partner_loop
+	call NextDNAPartner
+	jr nc, .got_stats
+
+	; Use the best of them for each IV.
 	push de
-	ld a, d
+	ld a, e
 	ld hl, wPartyMon1DVs
 	call GetPartyLocation
 	ld de, wTempMonDVs
@@ -251,22 +430,26 @@ PrepareDNAFusion:
 	jr nz, .dv_loop
 	pop de
 
-	; Use the higher level, with its experience.
-	ld a, d
+	; Use the highest level, with its experience.
+	ld a, e
 	ld hl, wPartyMon1Level
 	call GetPartyLocation
 	ld a, [wTempMonLevel]
 	cp [hl]
-	jr nc, .got_level
+	jr nc, .partner_loop
 	ld a, [hl]
 	ld [wTempMonLevel], a
-	ld a, d
+	ld a, e
 	ld hl, wPartyMon1Exp
 	call GetPartyLocation
+	push de
 	ld de, wTempMonExp
 	ld bc, 3
 	rst CopyBytes
-.got_level
+	pop de
+	jr .partner_loop
+
+.got_stats
 	ld a, [wTempMonLevel]
 	ld [wCurPartyLevel], a
 

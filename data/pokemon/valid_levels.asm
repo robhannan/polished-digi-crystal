@@ -255,7 +255,7 @@ endc
 	db  50, 100 ; Ebonwumon
 	db  50, 100 ; Azulongmon
 	db  50, 100 ; Zhuqiaomon
-	db  50, 100 ; Hanglngmon
+	db  55, 100 ; Hanglngmon
 	db   1,  19 ; Azurill
 	db   1,  19 ; Wynaut
 	db  35, 100 ; Ambipom
