@@ -222,7 +222,7 @@ ItemIconPointers:
 	dba MagmarizerIcon
 	dba RazorFangIcon
 	dba RazorClawIcon
-	dba OvalStoneIcon
+	dba FateDigimentalIcon
 	dba OddSouvenirIcon
 	dba LinkingCordIcon
 	dba SilverLeafIcon

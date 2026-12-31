@@ -6,7 +6,7 @@ Source: `Digidex.xlsx`. Every row is captured in [`roster.csv`](roster.csv), whi
 
 | | Count |
 |---|---|
-| Digimon | 189 (188 in the sheet, plus Aquilamon) |
+| Digimon | 190 (188 in the sheet, plus Aquilamon and Rapidmon Armor) |
 | Already in the right slot | 16 |
 | In the game, but in a different slot from the sheet | 4 |
 | Still to add | 168 |
@@ -38,6 +38,7 @@ The evolution list is approved. The others have defaults.
    - Other methods: level, Digimentals (the old evolution stones), friendship, neglect, time of day, Attack against Defense, and battles won (only battles the Digimon took part in).
    - Moon=Millenniummon comes from a Millenniummon that is still fainted when you win. It evolves into ZeedMilleniummon by level.
    - **Aquilamon** is number 189 in Kangaskhan's slot (Flying/Fighting, Champion, from Hawkmon by level). It shows the `?` placeholder until it has a front sprite.
+   - **Rapidmon Armor** is number 190 in Lickilicky's slot (Steel/Electric, Mega, from Terriermon with the Digimental of Fate). It is a different Digimon from the green Rapidmon, but shares its design, so it uses the same sprite in gold and red.
 2. **Stage as a power level.** Slots carry unsuitable stats: Mega slots range from 250 to 680 BST. *Default: new stats per stage* (Fresh 200, In-Training 260, Rookie 330, Champion 430, Ultimate 510, Mega 590, Ultra 670; roughly ±20).
 3. **Unassigned Pokémon.** *Default: leave them in place and decide later.*
 4. **Regional forms.** At least 35 target slots also have an alternate form (Alolan, Galarian, cosmetic Magikarp and so on). *Default: stop them appearing and give them the Digimon's data and art, so no old Pokémon shows up under a Digimon name.*

@@ -269,7 +269,7 @@ PokemonPicPointers::
 	pics Mantyke
 	pics Weavile
 	pics Magnezone
-	pics Lickilicky
+	pics RapidmonA
 	pics Rhyperior
 	pics Tangrowth
 	pics Electivire

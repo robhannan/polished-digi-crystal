@@ -265,7 +265,7 @@ EggSpeciesMovesPointers::
 	dw MantykeEggSpeciesMoves           ; Mantyke
 	dw SilphymonEggSpeciesMoves         ; Weavile
 	dw HagurumonEggSpeciesMoves         ; Magnezone
-	dw GesomonEggSpeciesMoves           ; Lickilicky
+	dw GummymonEggSpeciesMoves          ; RapidmonA
 	dw MrnkimeramEggSpeciesMoves        ; Rhyperior
 	dw ShurimonEggSpeciesMoves          ; Tangrowth
 	dw KiwimonEggSpeciesMoves           ; Electivire

@@ -227,8 +227,8 @@ WhitneyGroup:
 	end_trainer
 
 	def_trainer 2, "Whitney"
-	tr_mon 71, LICKILICKY @ LEFTOVERS, FEMALE
-		tr_extra OBLIVIOUS, DEF_UP_SATK_DOWN
+	tr_mon 71, RAPIDMON_A @ LEFTOVERS, FEMALE
+		tr_extra MEGA_LAUNCHER, DEF_UP_SATK_DOWN
 		tr_evs 252 HP, 252 Def, 4 SDf
 		tr_moves KNOCK_OFF, ATTRACT, BODY_SLAM, SWORDS_DANCE
 	tr_mon 72, LEOMON @ ASSAULT_VEST, FEMALE

@@ -272,7 +272,7 @@ PokemonCries::
 	mon_cry CRY_MANTYKE,        0,   256 ; Mantyke (needs improvement)
 	mon_cry CRY_WEAVILE,        2,   256 ; Weavile
 	mon_cry CRY_MAGNEZONE,    -16,   256 ; Magnezone
-	mon_cry CRY_LICKILICKY,     0,   256 ; Lickilicky
+	mon_cry CRY_LICKILICKY,     0,   256 ; RapidmonA
 	mon_cry CRY_RHYPERIOR,      0,   256 ; Rhyperior
 	mon_cry CRY_TANGROWTH,      0,   256 ; Tangrowth
 	mon_cry CRY_ELECTIVIRE,     0,   256 ; Electivire

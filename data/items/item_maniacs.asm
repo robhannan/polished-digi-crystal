@@ -59,7 +59,7 @@ OreManiacItemRewards:
 	dbw DIGIMENTAL_MIRACLES,    3000
 	dbw EVERSTONE,     3000
 	dbw HARD_STONE,    1000
-	dbw OVAL_STONE,    1500
+	dbw DIGIMENTAL_FATE,        3000
 	dbw DAMP_ROCK,     4000
 	dbw HEAT_ROCK,     4000
 	dbw SMOOTH_ROCK,   4000

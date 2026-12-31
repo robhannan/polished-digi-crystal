@@ -188,3 +188,4 @@ dex,id,slot,digimon,constant,ingame_name,type1,type2,stage,hp,atk,def,sat,sdf,sp
 187,70,RHYDON,Apocalymon,APOCALYMON,Apocalymon,Dark,Ghost,5 Mega,120,85,120,120,115,40,3,252,2 HP 1 Def,PRESSURE,CURSED_BODY,PERISH_BODY,todo,direct,,sheet,,,
 188,71,CHANSEY,Eater,EATER,Eater,UNKNOWN,,6 Ultra,140,120,85,140,85,100,3,255,2 HP 1 SAt,UNAWARE,REGENERATOR,SHADOW_TAG,todo,direct,,sheet,,,
 189,73,KANGASKHAN,Aquilamon,AQUILAMON,Aquilamon,Fighting,Flying,3 Champion,75,95,65,60,65,90,75,155,2 Atk,KEEN_EYE,GUTS,DEFIANT,todo,direct,,MISSING,,,
+190,10a,LICKILICKY,Rapidmon Armor,RAPIDMON_A,Rapidmon A,Steel,Electric,5 Mega,75,100,95,110,90,120,3,252,3 Spe,LIGHTNING_ROD,MEGA_LAUNCHER,SPEED_BOOST,todo,direct,,RAPIDMON,,,Same design as Rapidmon in gold and red

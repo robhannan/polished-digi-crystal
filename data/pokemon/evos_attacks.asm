@@ -3309,6 +3309,7 @@ endc
 	learnset 32, HYPER_VOICE
 
 	evos_attacks Terriermon
+	evo_data EVOLVE_ITEM, DIGIMENTAL_FATE, RAPIDMON_A
 	evo_data EVOLVE_LEVEL_IF, 28, EVO_FRIENDLY, ENDIGOMON
 	evo_data EVOLVE_LEVEL, 28, GARGOMON
 	learnset 1, TACKLE
@@ -5038,23 +5039,19 @@ endc
 	learnset 59, THUNDER ; Gyro Ball → TM move
 	learnset 63, ZAP_CANNON
 
-	evos_attacks Lickilicky
-	learnset 1, LICK
-	learnset 5, SUPERSONIC
-	learnset 9, DEFENSE_CURL
-	learnset 13, KNOCK_OFF
-	learnset 17, WRAP
-	learnset 21, STOMP
-	learnset 25, DISABLE
-	learnset 29, HEADBUTT ; Slam → TM move
-	learnset 33, ROLLOUT
-	learnset 37, SCREECH ; Chip Away → Screech
-	learnset 41, AMNESIA ; Me First → egg move
-	learnset 45, BODY_SLAM ; Refresh → egg move
-	learnset 49, CURSE ; Screech → egg move
-	learnset 53, POWER_WHIP
-	learnset 57, BELLY_DRUM ; Wring Out → egg move
-	learnset 61, GYRO_BALL
+	evos_attacks RapidmonA
+	learnset 1, BULLET_PUNCH
+	learnset 1, LEER
+	learnset 6, PIN_MISSILE
+	learnset 11, QUICK_ATTACK
+	learnset 16, SWIFT
+	learnset 21, THUNDERSHOCK
+	learnset 26, TRI_ATTACK
+	learnset 32, AGILITY
+	learnset 38, FLASH_CANNON
+	learnset 44, THUNDERBOLT
+	learnset 50, EXTREMESPEED
+	learnset 57, ZAP_CANNON
 
 	evos_attacks Rhyperior
 	learnset 1, OUTRAGE ; Hammer Arm → HGSS tutor move ; evolution move

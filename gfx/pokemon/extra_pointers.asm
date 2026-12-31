@@ -265,7 +265,7 @@ AnimationExtraPointers:
 	dw MantykeAnimationExtra
 	dw WeavileAnimationExtra
 	dw MagnezoneAnimationExtra
-	dw LickilickyAnimationExtra
+	dw RapidmonAAnimationExtra
 	dw RhyperiorAnimationExtra
 	dw TangrowthAnimationExtra
 	dw ElectivireAnimationExtra

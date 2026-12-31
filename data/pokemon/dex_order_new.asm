@@ -103,6 +103,7 @@ NewPokedexOrder:
 	dp WASPMON
 	dp MEGADRAMON
 	dp RAPIDMON
+	dp RAPIDMON_A
 	dp ANTYLAMON
 	dp MGNANGEMON
 	dp OKUWAMON
@@ -201,7 +202,6 @@ NewPokedexOrder:
 	dp ALGOMON
 	dp WHAMON
 	dp GESOMON
-	dp LICKILICKY
 	dp SHURIMON
 	dp TANGROWTH
 	dp EEVEE

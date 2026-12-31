@@ -266,7 +266,7 @@ PokemonNames::
 	rawchar "Mantyke@@@"
 	rawchar "Weavile@@@"
 	rawchar "Magnezone@"
-	rawchar "Lickilicky"
+	rawchar "Rapidmon A"
 	rawchar "Rhyperior@"
 	rawchar "Tangrowth@"
 	rawchar "Electivire"

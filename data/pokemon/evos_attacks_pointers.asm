@@ -269,7 +269,7 @@ EvosAttacksPointers::
 	dw MantykeEvosAttacks
 	dw WeavileEvosAttacks
 	dw MagnezoneEvosAttacks
-	dw LickilickyEvosAttacks
+	dw RapidmonAEvosAttacks
 	dw RhyperiorEvosAttacks
 	dw TangrowthEvosAttacks
 	dw ElectivireEvosAttacks

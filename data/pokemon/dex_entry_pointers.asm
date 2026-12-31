@@ -266,7 +266,7 @@ PokedexDataPointerTable:
 	dba MantykePokedexEntry
 	dba WeavilePokedexEntry
 	dba MagnezonePokedexEntry
-	dba LickilickyPokedexEntry
+	dba RapidmonAPokedexEntry
 	dba RhyperiorPokedexEntry
 	dba TangrowthPokedexEntry
 	dba ElectivirePokedexEntry
