@@ -4,7 +4,7 @@
 	db STEEL, DRAGON ; type
 	db 45 ; catch rate
 	db 204 ; base exp
-	db LEPPA_BERRY, MOON_STONE ; held items
+	db LEPPA_BERRY, DIGIMENTAL_LOVE ; held items
 	dn GENDER_F75, HATCH_FASTER ; gender ratio, step cycles to hatch
 
 	abilities_for MTLTYRNMON, BATTLE_ARMOR, INTIMIDATE, MEGA_LAUNCHER

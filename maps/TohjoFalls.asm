@@ -13,4 +13,4 @@ TohjoFalls_MapScriptHeader:
 	def_bg_events
 
 	def_object_events
-	itemball_event  2,  8, MOON_STONE, 1, EVENT_TOHJO_FALLS_MOON_STONE
+	itemball_event  2,  8, DIGIMENTAL_LOVE, 1, EVENT_TOHJO_FALLS_MOON_STONE

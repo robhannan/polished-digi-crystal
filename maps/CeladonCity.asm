@@ -385,5 +385,5 @@ CeladonCityTrainerTips2Text:
 	line "many different"
 	cont "locations, times"
 	cont "of day, and"
-	cont "Evolution stones."
+	cont "Digimentals."
 	done

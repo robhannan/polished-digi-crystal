@@ -21,7 +21,7 @@ SpecialOmanyteChamber:
 	eventflagcheck EVENT_WALL_OPENED_IN_OMANYTE_CHAMBER
 	ret nz
 
-	ld a, WATER_STONE
+	ld a, DIGIMENTAL_RELIABILITY
 	ld [wCurItem], a
 	ld hl, wNumItems
 	call CheckItem
@@ -40,7 +40,7 @@ SpecialOmanyteChamber:
 	ld a, MON_ITEM
 	call GetPartyParamLocationAndValue
 	pop bc
-	cp WATER_STONE
+	cp DIGIMENTAL_RELIABILITY
 	jr nz, .loop
 
 .open

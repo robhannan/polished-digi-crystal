@@ -143,10 +143,10 @@ BugContestJudging:
 	ret
 
 .FirstPlacePrizes:
-	db SHINY_STONE ; morn
-	db SUN_STONE   ; day
-	db DUSK_STONE  ; eve
-	db MOON_STONE  ; nite
+	db DIGIMENTAL_LIGHT ; morn
+	db DIGIMENTAL_HOPE   ; day
+	db DIGIMENTAL_KNOWLEDGE  ; eve
+	db DIGIMENTAL_LOVE  ; nite
 
 MapRadio:
 	ldh a, [hScriptVar]

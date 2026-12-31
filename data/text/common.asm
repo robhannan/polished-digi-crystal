@@ -2863,7 +2863,7 @@ _OakRating06::
 	line "#mon grow,"
 
 	para "others use the"
-	line "effects of Stones."
+	line "Digimentals."
 	done
 
 SECTION "_OakRating07", ROMX

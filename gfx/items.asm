@@ -187,35 +187,35 @@ PokeDollIcon:: INCBIN "gfx/items/poke_doll.2bpp.lzp"
 SECTION "AbilityCapIcon", ROMX
 AbilityCapIcon:: INCBIN "gfx/items/ability_cap.2bpp.lzp"
 
-SECTION "LeafStoneIcon", ROMX
-LeafStoneIcon:: INCBIN "gfx/items/leaf_stone.2bpp.lzp"
+SECTION "SincerityDigimentalIcon", ROMX
+SincerityDigimentalIcon:: INCBIN "gfx/items/digimental_sincerity.2bpp.lzp"
 
-SECTION "FireStoneIcon", ROMX
-FireStoneIcon:: INCBIN "gfx/items/fire_stone.2bpp.lzp"
+SECTION "CourageDigimentalIcon", ROMX
+CourageDigimentalIcon:: INCBIN "gfx/items/digimental_courage.2bpp.lzp"
 
-SECTION "WaterStoneIcon", ROMX
-WaterStoneIcon:: INCBIN "gfx/items/water_stone.2bpp.lzp"
+SECTION "ReliabilityDigimentalIcon", ROMX
+ReliabilityDigimentalIcon:: INCBIN "gfx/items/digimental_reliability.2bpp.lzp"
 
-SECTION "ThunderStoneIcon", ROMX
-ThunderStoneIcon:: INCBIN "gfx/items/thunderstone.2bpp.lzp"
+SECTION "FriendshipDigimentalIcon", ROMX
+FriendshipDigimentalIcon:: INCBIN "gfx/items/digimental_friendship.2bpp.lzp"
 
-SECTION "MoonStoneIcon", ROMX
-MoonStoneIcon:: INCBIN "gfx/items/moon_stone.2bpp.lzp"
+SECTION "LoveDigimentalIcon", ROMX
+LoveDigimentalIcon:: INCBIN "gfx/items/digimental_love.2bpp.lzp"
 
-SECTION "SunStoneIcon", ROMX
-SunStoneIcon:: INCBIN "gfx/items/sun_stone.2bpp.lzp"
+SECTION "HopeDigimentalIcon", ROMX
+HopeDigimentalIcon:: INCBIN "gfx/items/digimental_hope.2bpp.lzp"
 
-SECTION "DuskStoneIcon", ROMX
-DuskStoneIcon:: INCBIN "gfx/items/dusk_stone.2bpp.lzp"
+SECTION "KnowledgeDigimentalIcon", ROMX
+KnowledgeDigimentalIcon:: INCBIN "gfx/items/digimental_knowledge.2bpp.lzp"
 
 SECTION "OvalStoneIcon", ROMX
 OvalStoneIcon:: INCBIN "gfx/items/oval_stone.2bpp.lzp"
 
-SECTION "ShinyStoneIcon", ROMX
-ShinyStoneIcon:: INCBIN "gfx/items/shiny_stone.2bpp.lzp"
+SECTION "LightDigimentalIcon", ROMX
+LightDigimentalIcon:: INCBIN "gfx/items/digimental_light.2bpp.lzp"
 
-SECTION "IceStoneIcon", ROMX
-IceStoneIcon:: INCBIN "gfx/items/ice_stone.2bpp.lzp"
+SECTION "MiraclesDigimentalIcon", ROMX
+MiraclesDigimentalIcon:: INCBIN "gfx/items/digimental_miracles.2bpp.lzp"
 
 SECTION "EverstoneIcon", ROMX
 EverstoneIcon:: INCBIN "gfx/items/everstone.2bpp.lzp"

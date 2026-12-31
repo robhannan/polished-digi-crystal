@@ -80,7 +80,6 @@ Museum2FMoonStoneSignpostScript:
 
 	text "Meteorite that"
 	line "fell on Mt.Moon."
-	cont "(Moon Stone)"
 	done
 
 Museum2FScientistText:

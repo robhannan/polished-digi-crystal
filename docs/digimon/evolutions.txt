@@ -12,7 +12,7 @@
 #   L28 friend     reach level 28 with high friendship
 #   L28 neglect    reach level 28 with low friendship
 #   L28 wins20     reach level 28 having taken part in 20 won battles
-#   egg Courage    use the Digi-Egg of Courage
+#   digimental Courage  use the Digimental of Courage
 #   dna Stingmon 40  fuse with Stingmon, both level 40 or higher; the first Digimon leads
 #   L60 faint      still fainted at the end of a battle you win, level 60 or higher
 
@@ -43,12 +43,12 @@ Kokomon: L16 neglect > Demidevimon; L16 > Lopmon
 Agumon: L28 neglect > Numemon; L28 friend > Meramon; L28 wins40 > Tyrannomon; L28 > Greymon
 Palmon: L32 neglect > Sukemon; L32 friend > Kiwimon; L32 night > Woodmon; L32 > Togemon
 Gomamon: L30 neglect > Numemon; L30 friend > Coelamon; L30 > Ikkakumon
-Veemon: egg Courage > Flamedramon; egg Friendship > Raidramon; L30 atk > ExVeemon; L30 def > Veedramon
-Hawkmon: egg Love > Halsemon; egg Sincerity > Shurimon; L26 > Aquilamon
-Armadillomon: egg Knowledge > Digmon; egg Reliability > Submarimon; L26 > Ankylomon
-Patamon: egg Hope > Pegasusmon; L28 neglect > Devimon; L28 > Angemon
-Salamon: egg Light > Nefertimon; L26 friend > Angemon; L26 > Gatomon
-Wormmon: egg Courage > Shadramon; L26 night > Kuwagamon; L26 > Stingmon
+Veemon: digimental Courage > Flamedramon; digimental Friendship > Raidramon; L30 atk > ExVeemon; L30 def > Veedramon
+Hawkmon: digimental Love > Halsemon; digimental Sincerity > Shurimon; L26 > Aquilamon
+Armadillomon: digimental Knowledge > Digmon; digimental Reliability > Submarimon; L26 > Ankylomon
+Patamon: digimental Hope > Pegasusmon; L28 neglect > Devimon; L28 > Angemon
+Salamon: digimental Light > Nefertimon; L26 friend > Angemon; L26 > Gatomon
+Wormmon: digimental Courage > Shadramon; L26 night > Kuwagamon; L26 > Stingmon
 Guilmon: L28 neglect > Tyrannomon; L28 wins40 > Strikedramon; L28 > Growlmon
 Gabumon: L28 neglect > Numemon; L28 friend > Frigimon; L28 > Garurumon
 Tentomon: L26 friend > Waspmon; L26 night > Kuwagamon; L26 > Kabuterimon
@@ -56,7 +56,7 @@ Biyomon: L26 friend > Aquilamon; L26 night > Kiwimon; L26 > Birdramon
 Terriermon: L28 friend > Endigomon; L28 > Gargomon
 Lopmon: L28 friend > Gargomon; L28 night > Wizardmon; L28 > Endigomon
 Renamon: L28 night > Garurumon; L28 > Kyubimon
-Kudamon: egg Hope > Pegasusmon; L28 friend > Angemon; L28 > Kyubimon
+Kudamon: digimental Hope > Pegasusmon; L28 friend > Angemon; L28 > Kyubimon
 Impmon: L26 wins40 > Meramon; L26 night > Devimon; L26 > Wizardmon
 Demidevimon: L26 neglect > Raremon; L26 friend > Wizardmon; L26 > Devimon
 Gazimon: L26 neglect > Raremon; L26 friend > Leomon; L26 night > Devimon; L26 > Tyrannomon
@@ -77,7 +77,7 @@ Betamon: L28 friend > Coelamon; L28 night > Gekomon; L28 > Seadramon
 Otamamon: L26 neglect > Raremon; L26 friend > Seadramon; L26 > Gekomon
 Crabmon: L26 friend > Shellmon; L26 night > Gesomon; L26 > Coelamon
 Gizamon: L26 neglect > Raremon; L26 wins40 > Seadramon; L26 > Gesomon
-Swimmon: egg Reliability > Submarimon; L28 > Coelamon
+Swimmon: digimental Reliability > Submarimon; L28 > Coelamon
 Coralmon: L26 night > Seadramon; L26 > Shellmon
 
 ## Champion
@@ -87,8 +87,8 @@ Ikkakumon: L40 friend > Whamon; L40 > Zudomon
 ExVeemon: dna Stingmon 40 > Paildramon; L40 friend > MagnaAngemon; L40 > Aeroveedramon
 Stingmon: dna ExVeemon 40 > Dinobeemon; L40 friend > Megakabuterimon; L40 > Okuwamon
 Veedramon: L40 wins60 > Cyberdramon; L40 > Aeroveedramon
-Flamedramon: egg Miracles > Magnamon; L40 > Aeroveedramon
-Raidramon: egg Miracles > Magnamon; L40 > Cyberdramon
+Flamedramon: digimental Miracles > Magnamon; L40 > Aeroveedramon
+Raidramon: digimental Miracles > Magnamon; L40 > Cyberdramon
 Aquilamon: dna Gatomon 40 > Silphymon; L40 friend > Aeroveedramon; L40 > Garudamon
 Halsemon: L40 night > Parrotmon; L40 > Garudamon
 Shurimon: L40 night > Taomon; L40 > Lilymon

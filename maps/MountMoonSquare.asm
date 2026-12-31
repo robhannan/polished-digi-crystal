@@ -14,7 +14,7 @@ MountMoonSquare_MapScriptHeader:
 	coord_event 21, 11, SCENE_MOUNTMOONSQUARE_CLEFAIRY_DANCE, ClefairyDance
 
 	def_bg_events
-	bg_event 21,  7, BGEVENT_ITEM + MOON_STONE, EVENT_MOUNT_MOON_SQUARE_HIDDEN_MOON_STONE
+	bg_event 21,  7, BGEVENT_ITEM + DIGIMENTAL_LOVE, EVENT_MOUNT_MOON_SQUARE_HIDDEN_MOON_STONE
 	bg_event 13,  7, BGEVENT_JUMPTEXT, DontLitterSignText
 
 	def_object_events

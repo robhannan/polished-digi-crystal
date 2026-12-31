@@ -10,8 +10,7 @@ import re
 from roster import load_roster, read
 
 LIST = 'docs/digimon/evolutions.txt'
-PLANNED = {'Aquilamon': 3}  # agreed, but not in the roster yet
-EGGS = {'Courage', 'Friendship', 'Love', 'Sincerity', 'Knowledge', 'Reliability', 'Hope', 'Light', 'Miracles'}
+DIGIMENTALS = {'Courage', 'Friendship', 'Love', 'Sincerity', 'Knowledge', 'Reliability', 'Hope', 'Light', 'Miracles'}
 LEVEL = re.compile(r'L(\d+)((?: (?:day|night|atk|def|friend|neglect|faint|wins\d+))*)')
 
 
@@ -40,15 +39,15 @@ def find_problems(links, stages):
 	for name, method, result in links:
 		routes[name].append((method, result))
 		if stages[result] != stages[name] + 1 and not (
-				method == 'egg Miracles' or method.startswith('dna') or stages[name] >= 5):
+				method == 'digimental Miracles' or method.startswith('dna') or stages[name] >= 5):
 			problems.append(f'{name} skips a stage to {result}')
 		if method.startswith('dna '):
 			partner, level = method[4:].rsplit(' ', 1)
 			if not any(a == partner and m == f'dna {name} {level}' for a, m, _ in links):
 				problems.append(f'{partner} is missing its side of the fusion with {name}')
-		elif method.startswith('egg '):
-			if method[4:] not in EGGS:
-				problems.append(f'{name}: unknown Digi-Egg {method}')
+		elif method.startswith('digimental '):
+			if method[11:] not in DIGIMENTALS:
+				problems.append(f'{name}: unknown Digimental {method}')
 		elif not LEVEL.fullmatch(method):
 			problems.append(f'{name}: unknown method {method}')
 	for name, found in routes.items():
@@ -63,7 +62,7 @@ def find_problems(links, stages):
 
 
 def main():
-	stages = {row['digimon']: int(row['stage'][0]) for row in load_roster()} | PLANNED
+	stages = {row['digimon']: int(row['stage'][0]) for row in load_roster()}
 	links = load_evolutions()
 	problems = find_problems(links, stages)
 	print('\n'.join(problems) or f'{len(links)} links, 0 problems')
