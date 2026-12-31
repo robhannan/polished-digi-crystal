@@ -67,7 +67,8 @@ SpeechTextbox::
 	lb bc, TEXTBOX_INNERH, TEXTBOX_INNERW
 Textbox::
 ; Draw a text box at hl with room for b lines of c characters each.
-; Places a border around the textbox, then switches the palette to 7.
+; Places a border around the textbox, then switches the palette to 7, or to 0 in
+; the Pokégear, where 7 belongs to the town map.
 	push bc
 	push hl
 	call TextboxBorder
@@ -79,6 +80,10 @@ Textbox::
 	inc b
 	inc c
 	inc c
+	ld a, [wInPokegear]
+	and a
+	ld a, 0 ; no-optimize a = 0
+	jr nz, FillBoxWithByte
 	ld a, PAL_BG_TEXT
 	jr FillBoxWithByte
 

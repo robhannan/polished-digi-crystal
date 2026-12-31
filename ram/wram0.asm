@@ -1502,6 +1502,11 @@ wPaletteSwapNeedsReload:: db
 wPaletteSwapReloadMask:: db
 
 
+SECTION "In Pokegear", WRAM0
+
+wInPokegear:: db ; whether message boxes use the Pokégear interface palette
+
+
 SECTION "Narrow Text", WRAM0
 
 wNarrowTextEnabled:: db ; whether PlaceString is printing to a message box

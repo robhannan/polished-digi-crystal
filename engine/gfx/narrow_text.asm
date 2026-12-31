@@ -587,6 +587,12 @@ ClearBottomRadioLine::
 	hlcoord TEXTBOX_INNERX, TEXTBOX_INNERY + 1
 	lb bc, 2, TEXTBOX_INNERW
 	call ClearBox
+	; The next line gets the tiles that the top one has on screen, so take them
+	; off first.
+	ld a, [wNarrowTextCells]
+	and a
+	ret z
+	farcall CopyTextboxRowsWithoutTransfer
 	jmp _NextNarrowTextLine
 
 CheckNarrowTextCells::
