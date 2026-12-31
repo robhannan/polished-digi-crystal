@@ -4,6 +4,8 @@
 Usage: python3 tools/digimon/text_width.py [--top N] [--strict] [--chars]
 
 Names and numbers put in while the game runs count as the widest they can be.
+The game only prints a `wrap` as a space when what follows it fits on the line,
+so the text between two of them is checked as if it had a line of its own.
 Exits 1 on any problem.
 """
 
@@ -47,11 +49,11 @@ SHORT = {
 }
 
 LABEL = re.compile(r'(\w+|(?=\.))(\.\w+)?:')
-STRING = re.compile(r'(text|line|cont|para|next1?|page|done|prompt)\b\s*(.*)')
+STRING = re.compile(r'(text|line|cont|para|wrap|next1?|page|done|prompt)\b\s*(.*)')
 QUOTED = re.compile(r'"([^"]*)"')
 ARGS = re.compile(r'("[^"]*"[\s,]*)*')
 COMMAND = re.compile(r'(text_\w+)\s*([^;]*)')
-BREAK = re.compile('<LNBRK>|<NEXT>|<LINE>|<CONT>|<PARA>')
+BREAK = re.compile('<WRAP>|<LNBRK>|<NEXT>|<LINE>|<CONT>|<PARA>')
 # These do not move the cursor
 SILENT = ('text_start', 'text_pause', 'text_sound', 'text_promptbutton')
 
@@ -125,11 +127,18 @@ def all_names():
 
 class Line:
 	"""A line of a message, as far as it has been printed."""
-	def __init__(self, path='', number=0, text=''):
+	def __init__(self, path='', number=0, text='', wrap=False, wrapped=False):
 		self.path, self.number, self.text = path, number, text
+		self.wrap = wrap  # the game is still measuring this text
+		self.wrapped = wrapped  # there was a `wrap` earlier in the paragraph
 
 	def add(self, path, number, text):
-		return Line(path, number, text) if not self.text else Line(self.path, self.number, self.text + text)
+		start = (self.path, self.number, self.text + text) if self.text else (path, number, text)
+		return Line(*start, self.wrap, self.wrapped)
+
+	def stop(self):
+		"""Go on past something that the game can't look beyond."""
+		return Line(self.path, self.number, self.text, 'stopped' if self.wrap else False, self.wrapped)
 
 
 class Checker:
@@ -175,10 +184,15 @@ class Checker:
 	def print_string(self, path, number, kind, args, lines):
 		if kind not in ('text', 'done', 'prompt'):
 			self.finish(lines)
-			lines = [Line()]
+			wrapped = kind != 'para' and any(line.wrapped for line in lines)
+			if wrapped and kind != 'wrap':
+				problems.append(f'{path}:{number}: `{kind}` after a `wrap` in the same paragraph')
+			lines = [Line(path, number, '', kind == 'wrap', wrapped or kind == 'wrap')]
 		text = ''.join(QUOTED.findall(ARGS.match(args)[0]))
 		text = re.sub(r'\{d:(\w+)\}', lambda m: self.constant(m[1]), text)
 		first, *rest = BREAK.split(self.font.expand(text))
+		if first and any(line.wrap == 'stopped' for line in lines):
+			problems.append(f'{path}:{number}: the `wrap` before this can\'t measure it: {first}')
 		lines = [line.add(path, number, first) for line in lines]
 		for part in rest:
 			self.finish(lines)
@@ -200,7 +214,7 @@ class Checker:
 		if name == 'text_plural':
 			return self.plural
 		if name in ('text_far', 'text_farend'):
-			return self.run_label(scope, args[0], lines)
+			return [line.stop() for line in self.run_label(scope, args[0], [line.stop() for line in lines])]
 		return ''
 
 	def run_label(self, scope, label, lines):
@@ -209,6 +223,7 @@ class Checker:
 
 	def run_asm(self, path, i, lines):
 		"""Follow the texts that code in the middle of a message can carry on with."""
+		lines = [line.stop() for line in lines]
 		for scope, line in self.files[path][i:]:
 			if STRING.match(line) or COMMAND.match(line):
 				return
@@ -236,6 +251,9 @@ class Checker:
 				break
 			elif command and command[1] not in SILENT:
 				printed = self.print_command(scope, command[1], command[2], lines)
+				if isinstance(printed, str) and printed and any(
+						part.wrap == 'stopped' or part.wrap and command[1] == 'text_today' for part in lines):
+					problems.append(f'{path}:{i}: the `wrap` before this can\'t measure it: {line}')
 				lines = [part.add(path, i, printed) for part in lines] if isinstance(printed, str) else printed
 				if command[1] == 'text_farend':
 					break
@@ -262,17 +280,11 @@ class Checker:
 				i += 1
 
 
-def main():
-	parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
-	parser.add_argument('--top', type=int, default=0, metavar='N', help='also list the N widest lines')
-	parser.add_argument('--strict', action='store_true',
-		help='count every string from RAM as the widest name of any kind, instead of an 18-letter move')
-	parser.add_argument('--chars', action='store_true', help='also list the characters that messages use')
-	args = parser.parse_args()
-
+def find_problems(font, strict=False):
+	"""Fill in the problems, and return the longest name and every line from the widest."""
 	font = Font()
 	species = set_inserts(font)
-	checker = Checker(font, species, font.widest(all_names() + [species]) if args.strict else MOVE)
+	checker = Checker(font, species, font.widest(all_names() + [species]) if strict else MOVE)
 	paths = subprocess.check_output(['git', 'ls-files', 'data', 'engine', 'home', 'maps', '*.asm'], text=True)
 	paths = sorted({path for path in paths.splitlines() if path.endswith('.asm')})
 	for path in paths:
@@ -286,6 +298,19 @@ def main():
 	for (path, number, text), width in widest:
 		if width > MAX_WIDTH:
 			problems.append(f'{path}:{number}: {width} pixels: {text}')
+	return species, widest
+
+
+def main():
+	parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
+	parser.add_argument('--top', type=int, default=0, metavar='N', help='also list the N widest lines')
+	parser.add_argument('--strict', action='store_true',
+		help='count every string from RAM as the widest name of any kind, instead of an 18-letter move')
+	parser.add_argument('--chars', action='store_true', help='also list the characters that messages use')
+	args = parser.parse_args()
+
+	font = Font()
+	species, widest = find_problems(font, args.strict)
 	if args.top:
 		for (path, number, text), width in widest[:args.top]:
 			print(f'{path}:{number}: {width} pixels: {text}')
