@@ -1,4 +1,4 @@
-	bst 470,  60, 110,  70,  60,  60, 110
+	bst 590, 100,  70, 100, 120, 115,  85
 	;   bst   hp  atk  def  sat  sdf  spe
 
 	db PSYCHIC, DARK ; type

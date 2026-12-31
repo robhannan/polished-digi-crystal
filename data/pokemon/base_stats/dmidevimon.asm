@@ -1,4 +1,4 @@
-	bst 455,  75,  80,  70,  65,  75,  90
+	bst 330,  35,  50,  35,  75,  50,  85
 	;   bst   hp  atk  def  sat  sdf  spe
 
 	db DARK, FLYING ; type

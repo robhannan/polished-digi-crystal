@@ -1,4 +1,4 @@
-	bst 525,  50,  95, 180,  85,  45,  70
+	bst 590, 100, 120, 115,  70,  85, 100
 	;   bst   hp  atk  def  sat  sdf  spe
 
 	db STEEL, FIGHTING ; type

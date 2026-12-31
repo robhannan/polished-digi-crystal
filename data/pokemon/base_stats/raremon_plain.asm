@@ -1,4 +1,4 @@
-	bst 500, 105, 105,  75,  65, 100,  50
+	bst 420,  90,  75,  75,  75,  85,  20
 	;   bst   hp  atk  def  sat  sdf  spe
 
 	db POISON, STEEL ; type

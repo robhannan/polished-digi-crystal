@@ -1,4 +1,4 @@
-	bst 535, 130,  85,  80,  85,  95,  60
+	bst 430,  75,  70,  70,  85,  60,  70
 	;   bst   hp  atk  def  sat  sdf  spe
 
 	db WATER, DRAGON ; type

@@ -1,4 +1,4 @@
-	bst 385,  65,  65,  65,  50,  50,  90
+	bst 510,  85,  40,  85, 110, 110,  80
 	;   bst   hp  atk  def  sat  sdf  spe
 
 	db PSYCHIC, GRASS ; type

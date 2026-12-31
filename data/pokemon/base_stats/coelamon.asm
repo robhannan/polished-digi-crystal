@@ -1,4 +1,4 @@
-	bst 475,  55, 130, 115,  50,  50,  75
+	bst 430,  90,  75, 105,  50,  75,  35
 	;   bst   hp  atk  def  sat  sdf  spe
 
 	db WATER, STEEL ; type

@@ -1,4 +1,4 @@
-	bst 600, 100, 100, 100, 100, 100, 100
+	bst 610, 120, 100, 120, 100, 100,  70
 	;   bst   hp  atk  def  sat  sdf  spe
 
 	db DRAGON, PSYCHIC ; type

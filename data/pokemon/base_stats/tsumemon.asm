@@ -1,4 +1,4 @@
-	bst 310,  30,  35,  30, 100,  35,  80
+	bst 260,  30,  40,  30,  65,  30,  65
 	;   bst   hp  atk  def  sat  sdf  spe
 
 	db GHOST, POISON ; type

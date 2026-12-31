@@ -1,4 +1,4 @@
-	bst 325,  65,  45,  55,  45,  70,  45
+	bst 590, 105,  85, 105, 120, 105,  70
 	;   bst   hp  atk  def  sat  sdf  spe
 
 	db DARK, GRASS ; type

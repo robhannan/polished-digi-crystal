@@ -1,4 +1,4 @@
-	bst 530,  95,  95,  85, 125,  75,  55
+	bst 430,  65, 110,  95,  40,  65,  55
 	;   bst   hp  atk  def  sat  sdf  spe
 
 	db GROUND, STEEL ; type

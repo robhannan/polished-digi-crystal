@@ -11,7 +11,10 @@ import subprocess
 from collections import Counter
 
 from roster import LINE_WIDTH, label, load_roster, read, species_by_id, width
-from species import stats_file, types
+from species import stat_line, stats, stats_file, types
+
+# Stat total of each stage, give or take 20
+STAGE_TOTALS = {0: 200, 1: 260, 2: 330, 3: 430, 4: 510, 5: 590, 6: 670}
 
 problems = []
 
@@ -89,6 +92,14 @@ def check_types(roster):
 		check(found == {tuple(types(row))}, f"types: {row['digimon']} is {found}, not {types(row)}")
 
 
+def check_stats(roster):
+	for row in roster:
+		name, total = row['digimon'], STAGE_TOTALS[int(row['stage'][0])]
+		check(abs(sum(stats(row)) - total) <= 20, f'stats: {name} adds up to {sum(stats(row))}, not about {total}')
+		found = set(re.findall(r'\tbst .*\n', read(stats_file(row))))
+		check(found == {stat_line(row)}, f'stats: {name} does not match the roster')
+
+
 def check_art():
 	for path in tracked('gfx/pokemon'):
 		if path.endswith('/back.png'):
@@ -109,6 +120,7 @@ if __name__ == '__main__':
 	check_text()
 	links = check_families(species)
 	check_types(roster)
+	check_stats(roster)
 	check_art()
 	for problem in problems:
 		print(problem)

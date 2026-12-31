@@ -1,4 +1,4 @@
-	bst 490,  65,  90, 120,  85,  70,  60
+	bst 520,  80,  80,  75, 105,  90,  90
 	;   bst   hp  atk  def  sat  sdf  spe
 
 	db POISON, DARK ; type

@@ -1,10 +1,5 @@
-if DEF(FAITHFUL)
-	bst 305,  45,  30,  15,  85,  65,  65
+	bst 330,  55,  35,  45,  80,  70,  45
 	;   bst   hp  atk  def  sat  sdf  spe
-else
-	bst 360,  50,  35,  45,  90,  65,  75
-	;   bst   hp  atk  def  sat  sdf  spe
-endc
 
 	db GRASS, POISON ; type
 	db 45 ; catch rate

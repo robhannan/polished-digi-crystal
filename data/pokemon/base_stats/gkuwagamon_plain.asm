@@ -1,4 +1,4 @@
-	bst 299,  38,  41,  40,  50,  65,  65
+	bst 590,  90, 125, 105,  55,  90, 125
 	;   bst   hp  atk  def  sat  sdf  spe
 
 	db BUG, DRAGON ; type

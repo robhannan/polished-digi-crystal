@@ -1,4 +1,4 @@
-	bst 305,  70,  80,  50,  35,  35,  35
+	bst 590, 105, 120,  90, 120,  70,  85
 	;   bst   hp  atk  def  sat  sdf  spe
 
 	db DARK, DRAGON ; type

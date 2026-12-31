@@ -1,10 +1,5 @@
-if DEF(FAITHFUL)
-	bst 360,  45,  63,  37,  65,  55,  95
+	bst 430,  65,  90,  60,  50,  60, 105
 	;   bst   hp  atk  def  sat  sdf  spe
-else
-	bst 370,  50,  63,  37,  65,  55, 100
-	;   bst   hp  atk  def  sat  sdf  spe
-endc
 
 	db GRASS, FLYING ; type
 	db 45 ; catch rate

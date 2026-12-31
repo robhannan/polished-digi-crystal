@@ -1,4 +1,4 @@
-	bst 680, 106, 130,  90, 110, 154,  90
+	bst 600, 100,  85,  85, 115, 100, 115
 	;   bst   hp  atk  def  sat  sdf  spe
 
 	db FIRE, FLYING ; type

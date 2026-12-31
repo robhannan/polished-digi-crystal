@@ -1,4 +1,4 @@
-	bst 325,  25,  35,  70,  95,  55,  45
+	bst 330,  45,  45,  80,  70,  55,  35
 	;   bst   hp  atk  def  sat  sdf  spe
 
 	db ELECTRIC, STEEL ; type

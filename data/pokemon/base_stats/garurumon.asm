@@ -1,4 +1,4 @@
-	bst 314,  44,  48,  65,  50,  64,  43
+	bst 430,  60,  85,  60,  70,  60,  95
 	;   bst   hp  atk  def  sat  sdf  spe
 
 	db ICE, ICE ; type

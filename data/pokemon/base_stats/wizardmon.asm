@@ -1,4 +1,4 @@
-	bst 310,  25,  20,  15, 105,  55,  90
+	bst 440,  50,  40,  50, 110,  95,  95
 	;   bst   hp  atk  def  sat  sdf  spe
 
 	db PSYCHIC, PSYCHIC ; type

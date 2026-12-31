@@ -1,4 +1,4 @@
-	bst 450,  90, 120,  75,  60,  60,  45
+	bst 430,  85, 100,  75,  35,  60,  75
 	;   bst   hp  atk  def  sat  sdf  spe
 
 	db FIGHTING, FIGHTING ; type

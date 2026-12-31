@@ -1,10 +1,5 @@
-if DEF(FAITHFUL)
-	bst 452, 100,  50,  50,  86,  96,  70
+	bst 330,  45,  70,  45,  55,  45,  70
 	;   bst   hp  atk  def  sat  sdf  spe
-else
-	bst 462, 100,  50,  50,  96,  96,  70
-	;   bst   hp  atk  def  sat  sdf  spe
-endc
 
 if DEF(FAITHFUL)
 	db FIGHTING, FLYING ; type

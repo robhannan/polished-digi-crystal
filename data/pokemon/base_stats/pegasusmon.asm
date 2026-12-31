@@ -1,10 +1,5 @@
-if DEF(FAITHFUL)
-	bst 479,  83,  80,  75,  70,  70, 101
+	bst 430,  70,  70,  70,  70,  70,  80
 	;   bst   hp  atk  def  sat  sdf  spe
-else
-	bst 499,  83,  60,  70, 115,  70, 101
-	;   bst   hp  atk  def  sat  sdf  spe
-endc
 
 	db FLYING, STEEL ; type
 	db 45 ; catch rate
