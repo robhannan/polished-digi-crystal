@@ -9,7 +9,7 @@ AnimationPointers:
 	dw SquirtleAnimation
 	dw WartortleAnimation
 	dw BlastoiseAnimation
-	dw CaterpieAnimation
+	dw WormmonAnimation
 	dw MetapodAnimation
 	dw ButterfreeAnimation
 	dw WeedleAnimation
@@ -18,8 +18,8 @@ AnimationPointers:
 	dw PidgeyAnimation
 	dw PidgeottoAnimation
 	dw PidgeotAnimation
-	dw RattataPlainAnimation
-	dw RaticatePlainAnimation
+	dw PunimonPlainAnimation
+	dw TsunomonPlainAnimation
 	dw SpearowAnimation
 	dw FearowAnimation
 	dw EkansAnimation
@@ -91,9 +91,9 @@ AnimationPointers:
 	dw MukPlainAnimation
 	dw ShellderAnimation
 	dw CloysterAnimation
-	dw GastlyAnimation
-	dw HaunterAnimation
-	dw GengarAnimation
+	dw TsumemonAnimation
+	dw KeramonAnimation
+	dw InfermonAnimation
 	dw OnixAnimation
 	dw DrowzeeAnimation
 	dw HypnoAnimation
@@ -151,18 +151,18 @@ AnimationPointers:
 	dw DragoniteAnimation
 	dw MewtwoPlainAnimation
 	dw MewAnimation
-	dw ChikoritaAnimation
-	dw BayleefAnimation
-	dw MeganiumAnimation
-	dw CyndaquilAnimation
-	dw QuilavaAnimation
+	dw TanemonAnimation
+	dw PalmonAnimation
+	dw TogemonAnimation
+	dw KoromonAnimation
+	dw AgumonAnimation
 	dw TyphlosionPlainAnimation
-	dw TotodileAnimation
-	dw CroconawAnimation
+	dw BukamonAnimation
+	dw GomamonAnimation
 	dw FeraligatrAnimation
 	dw SentretAnimation
 	dw FurretAnimation
-	dw HoothootAnimation
+	dw PoromonAnimation
 	dw NoctowlAnimation
 	dw LedybaAnimation
 	dw LedianAnimation
@@ -174,12 +174,12 @@ AnimationPointers:
 	dw PichuPlainAnimation
 	dw CleffaAnimation
 	dw IgglybuffAnimation
-	dw TogepiAnimation
-	dw TogeticAnimation
-	dw NatuAnimation
-	dw XatuAnimation
-	dw MareepAnimation
-	dw FlaaffyAnimation
+	dw DemiveemonAnimation
+	dw VeemonAnimation
+	dw VeedramonAnimation
+	dw ExveemonAnimation
+	dw FlamedrmonAnimation
+	dw RaidramonAnimation
 	dw AmpharosAnimation
 	dw BellossomAnimation
 	dw MarillAnimation
@@ -363,8 +363,8 @@ AnimationPointers:
 
 	dw DudunsparceThreeSegmentAnimation
 
-	dw RattataAlolanAnimation
-	dw RaticateAlolanAnimation
+	dw PunimonAlolanAnimation
+	dw TsunomonAlolanAnimation
 	dw RaichuAlolanAnimation
 	dw SandshrewAlolanAnimation
 	dw SandslashAlolanAnimation

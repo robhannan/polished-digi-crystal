@@ -1,14 +1,14 @@
 ElmPhoneScript1:
 	readvar VAR_SPECIALPHONECALL
 	ifequalfwd SPECIALCALL_POKERUS, .pokerus
-	checkevent EVENT_SHOWED_TOGEPI_TO_ELM
+	checkevent EVENT_SHOWED_DEMIVEEMON_TO_ELM
 	iftruefwd .discovery
-	checkevent EVENT_GOT_TOGEPI_EGG_FROM_ELMS_AIDE
+	checkevent EVENT_GOT_DEMIVEEMON_EGG_FROM_ELMS_AIDE
 	iffalsefwd .next
-	checkevent EVENT_TOGEPI_HATCHED
+	checkevent EVENT_DEMIVEEMON_HATCHED
 	iftruefwd .egghatched
 .next
-	checkevent EVENT_GOT_TOGEPI_EGG_FROM_ELMS_AIDE
+	checkevent EVENT_GOT_DEMIVEEMON_EGG_FROM_ELMS_AIDE
 	iftruefwd .eggunhatched
 	checkevent EVENT_ELMS_AIDE_IN_LAB
 	iftruefwd .assistant
@@ -43,7 +43,7 @@ ElmPhoneScript1:
 
 .egghatched
 	farwritetext ElmPhoneEggHatchedText
-	setevent EVENT_TOLD_ELM_ABOUT_TOGEPI_OVER_THE_PHONE
+	setevent EVENT_TOLD_ELM_ABOUT_DEMIVEEMON_OVER_THE_PHONE
 	sjumpfwd ElmEvolutionScript
 
 .discovery
@@ -104,6 +104,7 @@ ElmPhoneScript_EvolutionMethodsTable:
 	dw .EvolveUrsaring
 	dw .EvolveStantler
 	dw .EvolveDunsparce
+	dw .EvolveVeemon
 	assert_table_length NUM_EVOLVE_METHODS
 .EvolveNone:
 	farwritetext ElmPhoneEvoText_None
@@ -213,6 +214,9 @@ ElmPhoneScript_EvolutionMethodsTable:
 	loadmem wStringBuffer4, 32
 	farwritetext ElmPhoneEvoText_Level
 	farwritetext ElmPhoneEvoText_DunsparceSegments
+	end
+.EvolveVeemon:
+	farwritetext ElmPhoneEvoText_Veemon
 	end
 
 ElmPhone_GetFirstMonEvolutionData:

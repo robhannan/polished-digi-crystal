@@ -147,19 +147,19 @@ DragonsDenB1FRivalScript:
 	waitbutton
 	writetext .GiveEggText
 	promptbutton
-	checkevent EVENT_GOT_TOTODILE_FROM_ELM
-	iftruefwd .GiveChikoritaEgg
-	checkevent EVENT_GOT_CHIKORITA_FROM_ELM
-	iftruefwd .GiveCyndaquilEgg
-	giveegg TOTODILE
+	checkevent EVENT_GOT_BUKAMON_FROM_ELM
+	iftruefwd .GiveTanemonEgg
+	checkevent EVENT_GOT_TANEMON_FROM_ELM
+	iftruefwd .GiveKoromonEgg
+	giveegg BUKAMON
 	sjumpfwd .GotRivalsEgg
 
-.GiveChikoritaEgg:
-	giveegg CHIKORITA
+.GiveTanemonEgg:
+	giveegg TANEMON
 	sjumpfwd .GotRivalsEgg
 
-.GiveCyndaquilEgg:
-	giveegg CYNDAQUIL
+.GiveKoromonEgg:
+	giveegg KOROMON
 .GotRivalsEgg
 	iffalsefwd .PartyAndBoxFull
 	writetext .DescribeEggText

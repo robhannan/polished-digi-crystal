@@ -248,7 +248,7 @@ if !DEF(FAITHFUL)
 	learnset 75, IRON_HEAD ; TM move
 endc
 
-	evos_attacks Caterpie
+	evos_attacks Wormmon
 	evo_data EVOLVE_LEVEL, 7, METAPOD
 	learnset 1, TACKLE
 	learnset 1, STRING_SHOT
@@ -256,13 +256,13 @@ endc
 
 	evos_attacks Metapod
 	evo_data EVOLVE_LEVEL, 10, BUTTERFREE
-	learnset 1, TACKLE ; Caterpie move
-	learnset 1, STRING_SHOT ; Caterpie move
+	learnset 1, TACKLE ; Wormmon move
+	learnset 1, STRING_SHOT ; Wormmon move
 	learnset 1, DEFENSE_CURL ; Harden → similar move
 
 	evos_attacks Butterfree
-	learnset 1, TACKLE ; Caterpie move
-	learnset 1, STRING_SHOT ; Caterpie move
+	learnset 1, TACKLE ; Wormmon move
+	learnset 1, STRING_SHOT ; Wormmon move
 	learnset 1, GUST
 	learnset 11, CONFUSION
 	learnset 13, POISONPOWDER
@@ -358,8 +358,8 @@ endc
 	learnset 62, AIR_SLASH
 	learnset 68, HURRICANE
 
-	evos_attacks RattataPlain
-	evo_data EVOLVE_LEVEL, 20, RATICATE
+	evos_attacks PunimonPlain
+	evo_data EVOLVE_LEVEL, 20, TSUNOMON
 	learnset 1, TACKLE
 	learnset 1, LEER ; Tail Whip → similar move
 	learnset 4, QUICK_ATTACK
@@ -374,8 +374,8 @@ endc
 	learnset 31, DOUBLE_EDGE
 	learnset 34, COUNTER ; Endeavor → egg move
 
-	evos_attacks RattataAlolan
-	evo_data EVOLVE_LEVEL, 20, RATICATE, ALOLAN_FORM
+	evos_attacks PunimonAlolan
+	evo_data EVOLVE_LEVEL, 20, TSUNOMON, ALOLAN_FORM
 	learnset 1, TACKLE
 	learnset 1, LEER ; Tail Whip → similar move
 	learnset 4, QUICK_ATTACK
@@ -390,7 +390,7 @@ endc
 	learnset 31, DOUBLE_EDGE
 	learnset 34, COUNTER ; Endeavor → egg move
 
-	evos_attacks RaticatePlain
+	evos_attacks TsunomonPlain
 	learnset 1, SCARY_FACE ; evolution move
 	learnset 1, SWORDS_DANCE
 	learnset 1, TACKLE
@@ -2018,8 +2018,8 @@ endc
 	learnset 32, PIN_MISSILE ; Sw/Sh TM move
 	learnset 50, ICICLE_CRASH
 
-	evos_attacks Gastly
-	evo_data EVOLVE_LEVEL, 25, HAUNTER
+	evos_attacks Tsumemon
+	evo_data EVOLVE_LEVEL, 25, KERAMON
 	learnset 1, HYPNOSIS
 	learnset 1, LICK
 	learnset 5, DISABLE ; Spite → egg move
@@ -2036,8 +2036,8 @@ endc
 	learnset 43, HEX
 	learnset 47, PERISH_SONG ; Nightmare → new move
 
-	evos_attacks Haunter
-	evo_data EVOLVE_TRADE, LINKING_CORD, GENGAR
+	evos_attacks Keramon
+	evo_data EVOLVE_TRADE, LINKING_CORD, INFERMON
 	learnset 1, SHADOW_CLAW ; Shadow Punch → TM move ; evolution move
 	learnset 1, HYPNOSIS
 	learnset 1, LICK
@@ -2055,7 +2055,7 @@ endc
 	learnset 55, HEX
 	learnset 61, PERISH_SONG ; Nightmare → new move
 
-	evos_attacks Gengar
+	evos_attacks Infermon
 	learnset 1, SHADOW_CLAW ; Shadow Punch → TM move ; evolution move
 	learnset 1, HYPNOSIS
 	learnset 1, LICK
@@ -3296,8 +3296,8 @@ endc
 	learnset 90, NASTY_PLOT
 	learnset 100, AURA_SPHERE
 
-	evos_attacks Chikorita
-	evo_data EVOLVE_LEVEL, 16, BAYLEEF
+	evos_attacks Tanemon
+	evo_data EVOLVE_LEVEL, 16, PALMON
 	learnset 1, TACKLE
 	learnset 1, GROWL
 	learnset 6, RAZOR_LEAF
@@ -3317,8 +3317,8 @@ endc
 	learnset 51, OUTRAGE ; HGSS tutor move
 	learnset 56, MOONBLAST ; new move
 
-	evos_attacks Bayleef
-	evo_data EVOLVE_LEVEL, 32, MEGANIUM
+	evos_attacks Palmon
+	evo_data EVOLVE_LEVEL, 32, TOGEMON
 	learnset 1, TACKLE
 	learnset 1, GROWL
 	learnset 6, RAZOR_LEAF
@@ -3338,7 +3338,7 @@ endc
 	learnset 58, OUTRAGE ; HGSS tutor move
 	learnset 64, MOONBLAST ; new move
 
-	evos_attacks Meganium
+	evos_attacks Togemon
 	learnset 1, PETAL_DANCE ; evolution move
 	learnset 1, TACKLE
 	learnset 1, GROWL
@@ -3359,8 +3359,8 @@ endc
 	learnset 72, OUTRAGE ; HGSS tutor move
 	learnset 80, MOONBLAST ; new move
 
-	evos_attacks Cyndaquil
-	evo_data EVOLVE_LEVEL, 14, QUILAVA
+	evos_attacks Koromon
+	evo_data EVOLVE_LEVEL, 14, AGUMON
 	learnset 1, TACKLE
 	learnset 1, LEER
 	learnset 6, SMOKESCREEN
@@ -3378,7 +3378,7 @@ endc
 	learnset 58, EARTHQUAKE ; Burn Up → TM move
 	learnset 64, FLARE_BLITZ ; Eruption → egg move
 
-	evos_attacks Quilava
+	evos_attacks Agumon
 	evo_data EVOLVE_LEVEL, 36, TYPHLOSION
 	learnset 1, TACKLE
 	learnset 1, LEER
@@ -3436,8 +3436,8 @@ endc
 	learnset 74, DARK_PULSE ; Infernal Parade → new move
 	learnset 81, FLARE_BLITZ ; Eruption → egg move
 
-	evos_attacks Totodile
-	evo_data EVOLVE_LEVEL, 18, CROCONAW
+	evos_attacks Bukamon
+	evo_data EVOLVE_LEVEL, 18, GOMAMON
 	learnset 1, SCRATCH
 	learnset 1, LEER
 	learnset 6, WATER_GUN
@@ -3456,7 +3456,7 @@ endc
 	learnset 50, CLOSE_COMBAT ; Superpower → similar move
 	learnset 56, HYDRO_PUMP
 
-	evos_attacks Croconaw
+	evos_attacks Gomamon
 	evo_data EVOLVE_LEVEL, 30, FERALIGATR
 	learnset 1, SCRATCH
 	learnset 1, LEER
@@ -3531,7 +3531,7 @@ endc
 	learnset 50, SLASH ; Me First → egg move
 	learnset 56, HYPER_VOICE
 
-	evos_attacks Hoothoot
+	evos_attacks Poromon
 	evo_data EVOLVE_LEVEL, 20, NOCTOWL
 	learnset 1, TACKLE
 	learnset 1, GROWL
@@ -3739,8 +3739,8 @@ endc
 	learnset 16, DISABLE
 	learnset 20, CHARM
 
-	evos_attacks Togepi
-	evo_data EVOLVE_HAPPINESS, TR_ANYTIME, TOGETIC
+	evos_attacks Demiveemon
+	evo_data EVOLVE_LEVEL, 12, VEEMON
 	learnset 1, GROWL
 	learnset 1, CHARM
 	learnset 5, METRONOME
@@ -3757,7 +3757,11 @@ endc
 	learnset 49, EXTRASENSORY ; Last Resort → egg move
 	learnset 53, PLAY_ROUGH ; After You → Sw/Sh move
 
-	evos_attacks Togetic
+	evos_attacks Veemon
+	evo_data EVOLVE_STAT, 30, ATK_LT_DEF, VEEDRAMON
+	evo_data EVOLVE_STAT, 30, ATK_GT_DEF, EXVEEMON
+	evo_data EVOLVE_ITEM, FIRE_STONE, FLAMEDRMON
+	evo_data EVOLVE_ITEM, THUNDERSTONE, RAIDRAMON
 	evo_data EVOLVE_ITEM, SHINY_STONE, TOGEKISS
 	learnset 1, GROWL
 	learnset 1, CHARM
@@ -3776,8 +3780,7 @@ endc
 	learnset 49, EXTRASENSORY ; Last Resort → egg move
 	learnset 53, PLAY_ROUGH ; After You → Sw/Sh move
 
-	evos_attacks Natu
-	evo_data EVOLVE_LEVEL, 25, XATU
+	evos_attacks Veedramon
 	learnset 1, PECK
 	learnset 1, LEER
 	learnset 6, NIGHT_SHADE
@@ -3794,7 +3797,7 @@ endc
 	learnset 47, HEX ; Power Swap + Guard Swap → new move
 	learnset 50, SUCKER_PUNCH ; Me First → HGSS tutor move
 
-	evos_attacks Xatu
+	evos_attacks Exveemon
 	learnset 1, AIR_SLASH ; evolution move
 	learnset 1, PECK
 	learnset 1, LEER
@@ -3812,8 +3815,7 @@ endc
 	learnset 53, HEX ; Power Swap + Guard Swap → new move
 	learnset 57, SUCKER_PUNCH ; Me First → HGSS tutor move
 
-	evos_attacks Mareep
-	evo_data EVOLVE_LEVEL, 15, FLAAFFY
+	evos_attacks Flamedrmon
 	learnset 1, TACKLE
 	learnset 1, GROWL
 	learnset 4, THUNDER_WAVE
@@ -3830,12 +3832,7 @@ endc
 	learnset 43, LIGHT_SCREEN
 	learnset 46, THUNDER
 
-	evos_attacks Flaaffy
-if DEF(FAITHFUL)
-	evo_data EVOLVE_LEVEL, 30, AMPHAROS
-else
-	evo_data EVOLVE_LEVEL, 36, AMPHAROS
-endc
+	evos_attacks Raidramon
 	learnset 1, TACKLE
 	learnset 1, GROWL
 	learnset 4, THUNDER_WAVE

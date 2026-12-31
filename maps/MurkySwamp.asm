@@ -304,7 +304,7 @@ GenericTrainerPokemaniacEnzo:
 	generictrainer POKEMANIAC, ENZO, EVENT_BEAT_POKEMANIAC_ENZO, .SeenText, .BeatenText
 
 	text "I don't think"
-	line "Gastly can make"
+	line "Tsumemon can make"
 
 	para "a red light like"
 	line "what I saw."

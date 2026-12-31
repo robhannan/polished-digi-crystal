@@ -16,7 +16,7 @@ PokemonBodyData:
 	body_data   5,   90, BIPEDAL_TAIL, BLUE   ; SQUIRTLE
 	body_data  10,  225, BIPEDAL_TAIL, BLUE   ; WARTORTLE
 	body_data  16,  855, BIPEDAL_TAIL, BLUE   ; BLASTOISE
-	body_data   3,   29, INSECTOID,    GREEN  ; CATERPIE
+	body_data   3,   29, INSECTOID,    GREEN  ; WORMMON
 	body_data   7,   99, SERPENTINE,   GREEN  ; METAPOD
 	body_data  11,  320, MULTIWINGS,   WHITE  ; BUTTERFREE
 	body_data   3,   32, INSECTOID,    BROWN  ; WEEDLE
@@ -25,8 +25,8 @@ PokemonBodyData:
 	body_data   3,   18, WINGS,        BROWN  ; PIDGEY
 	body_data  11,  300, WINGS,        BROWN  ; PIDGEOTTO
 	body_data  15,  395, WINGS,        BROWN  ; PIDGEOT
-	body_data   3,   35, QUADRUPED,    PURPLE ; RATTATA
-	body_data   7,  185, QUADRUPED,    BROWN  ; RATICATE
+	body_data   3,   35, QUADRUPED,    PURPLE ; PUNIMON
+	body_data   7,  185, QUADRUPED,    BROWN  ; TSUNOMON
 	body_data   3,   20, WINGS,        BROWN  ; SPEAROW
 	body_data  12,  380, WINGS,        BROWN  ; FEAROW
 	body_data  20,   69, SERPENTINE,   PURPLE ; EKANS
@@ -98,9 +98,9 @@ PokemonBodyData:
 	body_data  12,  300, HEAD_ARMS,    PURPLE ; MUK
 	body_data   3,   40, HEAD,         PURPLE ; SHELLDER
 	body_data  15, 1325, HEAD,         PURPLE ; CLOYSTER
-	body_data  13,    1, HEAD,         PURPLE ; GASTLY
-	body_data  16,    1, HEAD_ARMS,    PURPLE ; HAUNTER
-	body_data  15,  405, BIPEDAL_TAIL, PURPLE ; GENGAR
+	body_data  13,    1, HEAD,         PURPLE ; TSUMEMON
+	body_data  16,    1, HEAD_ARMS,    PURPLE ; KERAMON
+	body_data  15,  405, BIPEDAL_TAIL, PURPLE ; INFERMON
 	body_data  88, 2100, SERPENTINE,   GRAY   ; ONIX
 	body_data  10,  324, BIPEDAL,      YELLOW ; DROWZEE
 	body_data  16,  756, BIPEDAL,      YELLOW ; HYPNO
@@ -158,18 +158,18 @@ PokemonBodyData:
 	body_data  22, 2100, BIPEDAL_TAIL, BROWN  ; DRAGONITE
 	body_data  20, 1220, BIPEDAL_TAIL, PURPLE ; MEWTWO
 	body_data   4,   40, BIPEDAL_TAIL, PINK   ; MEW
-	body_data   9,   64, QUADRUPED,    GREEN  ; CHIKORITA
-	body_data  12,  158, QUADRUPED,    GREEN  ; BAYLEEF
-	body_data  18, 1005, QUADRUPED,    GREEN  ; MEGANIUM
-	body_data   5,   79, BIPEDAL,      YELLOW ; CYNDAQUIL
-	body_data   9,  190, QUADRUPED,    YELLOW ; QUILAVA
+	body_data   9,   64, QUADRUPED,    GREEN  ; TANEMON
+	body_data  12,  158, QUADRUPED,    GREEN  ; PALMON
+	body_data  18, 1005, QUADRUPED,    GREEN  ; TOGEMON
+	body_data   5,   79, BIPEDAL,      YELLOW ; KOROMON
+	body_data   9,  190, QUADRUPED,    YELLOW ; AGUMON
 	body_data  17,  795, QUADRUPED,    YELLOW ; TYPHLOSION
-	body_data   6,   95, BIPEDAL_TAIL, BLUE   ; TOTODILE
-	body_data  11,  250, BIPEDAL_TAIL, BLUE   ; CROCONAW
+	body_data   6,   95, BIPEDAL_TAIL, BLUE   ; BUKAMON
+	body_data  11,  250, BIPEDAL_TAIL, BLUE   ; GOMAMON
 	body_data  23,  888, BIPEDAL_TAIL, BLUE   ; FERALIGATR
 	body_data   8,   60, QUADRUPED,    BROWN  ; SENTRET
 	body_data  18,  325, QUADRUPED,    BROWN  ; FURRET
-	body_data   7,  212, WINGS,        BROWN  ; HOOTHOOT
+	body_data   7,  212, WINGS,        BROWN  ; POROMON
 	body_data  16,  408, WINGS,        BROWN  ; NOCTOWL
 	body_data  10,  108, WINGS,        RED    ; LEDYBA
 	body_data  14,  356, WINGS,        RED    ; LEDIAN
@@ -181,12 +181,12 @@ PokemonBodyData:
 	body_data   3,   20, QUADRUPED,    YELLOW ; PICHU
 	body_data   3,   30, BIPEDAL_TAIL, PINK   ; CLEFFA
 	body_data   3,   10, BIPEDAL,      PINK   ; IGGLYBUFF
-	body_data   3,   15, BIPEDAL,      WHITE  ; TOGEPI
-	body_data   6,   32, BIPEDAL,      WHITE  ; TOGETIC
-	body_data   2,   20, WINGS,        GREEN  ; NATU
-	body_data  15,  150, WINGS,        GREEN  ; XATU
-	body_data   6,   78, QUADRUPED,    WHITE  ; MAREEP
-	body_data   8,  133, BIPEDAL_TAIL, PINK   ; FLAAFFY
+	body_data   3,   15, BIPEDAL,      WHITE  ; DEMIVEEMON
+	body_data   6,   32, BIPEDAL,      WHITE  ; VEEMON
+	body_data   2,   20, WINGS,        GREEN  ; VEEDRAMON
+	body_data  15,  150, WINGS,        GREEN  ; EXVEEMON
+	body_data   6,   78, QUADRUPED,    WHITE  ; FLAMEDRMON
+	body_data   8,  133, BIPEDAL_TAIL, PINK   ; RAIDRAMON
 	body_data  14,  615, BIPEDAL_TAIL, YELLOW ; AMPHAROS
 	body_data   4,   58, BIPEDAL,      GREEN  ; BELLOSSOM
 	body_data   4,   85, BIPEDAL_TAIL, BLUE   ; MARILL
@@ -306,8 +306,8 @@ PokemonBodyData:
 
 	body_data  45,  474, SERPENTINE,   YELLOW ; DUDUNSPARCE (DUDUNSPARCE_THREE_SEGMENT_FORM)
 
-	body_data   3,   38, QUADRUPED,    BLACK  ; RATTATA (ALOLAN_FORM)
-	body_data   7,  255, QUADRUPED,    BLACK  ; RATICATE (ALOLAN_FORM)
+	body_data   3,   38, QUADRUPED,    BLACK  ; PUNIMON (ALOLAN_FORM)
+	body_data   7,  255, QUADRUPED,    BLACK  ; TSUNOMON (ALOLAN_FORM)
 	body_data   7,  210, BIPEDAL_TAIL, BROWN  ; RAICHU (ALOLAN_FORM)
 	body_data   7,  400, BIPEDAL_TAIL, WHITE  ; SANDSHREW (ALOLAN_FORM)
 	body_data  12,  550, BIPEDAL_TAIL, BLUE   ; SANDSLASH (ALOLAN_FORM)

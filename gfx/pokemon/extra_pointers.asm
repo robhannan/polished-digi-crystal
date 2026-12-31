@@ -9,7 +9,7 @@ AnimationExtraPointers:
 	dw SquirtleAnimationExtra
 	dw WartortleAnimationExtra
 	dw BlastoiseAnimationExtra
-	dw CaterpieAnimationExtra
+	dw WormmonAnimationExtra
 	dw MetapodAnimationExtra
 	dw ButterfreeAnimationExtra
 	dw WeedleAnimationExtra
@@ -18,8 +18,8 @@ AnimationExtraPointers:
 	dw PidgeyAnimationExtra
 	dw PidgeottoAnimationExtra
 	dw PidgeotAnimationExtra
-	dw RattataPlainAnimationExtra
-	dw RaticatePlainAnimationExtra
+	dw PunimonPlainAnimationExtra
+	dw TsunomonPlainAnimationExtra
 	dw SpearowAnimationExtra
 	dw FearowAnimationExtra
 	dw EkansAnimationExtra
@@ -91,9 +91,9 @@ AnimationExtraPointers:
 	dw MukPlainAnimationExtra
 	dw ShellderAnimationExtra
 	dw CloysterAnimationExtra
-	dw GastlyAnimationExtra
-	dw HaunterAnimationExtra
-	dw GengarAnimationExtra
+	dw TsumemonAnimationExtra
+	dw KeramonAnimationExtra
+	dw InfermonAnimationExtra
 	dw OnixAnimationExtra
 	dw DrowzeeAnimationExtra
 	dw HypnoAnimationExtra
@@ -151,18 +151,18 @@ AnimationExtraPointers:
 	dw DragoniteAnimationExtra
 	dw MewtwoPlainAnimationExtra
 	dw MewAnimationExtra
-	dw ChikoritaAnimationExtra
-	dw BayleefAnimationExtra
-	dw MeganiumAnimationExtra
-	dw CyndaquilAnimationExtra
-	dw QuilavaAnimationExtra
+	dw TanemonAnimationExtra
+	dw PalmonAnimationExtra
+	dw TogemonAnimationExtra
+	dw KoromonAnimationExtra
+	dw AgumonAnimationExtra
 	dw TyphlosionPlainAnimationExtra
-	dw TotodileAnimationExtra
-	dw CroconawAnimationExtra
+	dw BukamonAnimationExtra
+	dw GomamonAnimationExtra
 	dw FeraligatrAnimationExtra
 	dw SentretAnimationExtra
 	dw FurretAnimationExtra
-	dw HoothootAnimationExtra
+	dw PoromonAnimationExtra
 	dw NoctowlAnimationExtra
 	dw LedybaAnimationExtra
 	dw LedianAnimationExtra
@@ -174,12 +174,12 @@ AnimationExtraPointers:
 	dw PichuPlainAnimationExtra
 	dw CleffaAnimationExtra
 	dw IgglybuffAnimationExtra
-	dw TogepiAnimationExtra
-	dw TogeticAnimationExtra
-	dw NatuAnimationExtra
-	dw XatuAnimationExtra
-	dw MareepAnimationExtra
-	dw FlaaffyAnimationExtra
+	dw DemiveemonAnimationExtra
+	dw VeemonAnimationExtra
+	dw VeedramonAnimationExtra
+	dw ExveemonAnimationExtra
+	dw FlamedrmonAnimationExtra
+	dw RaidramonAnimationExtra
 	dw AmpharosAnimationExtra
 	dw BellossomAnimationExtra
 	dw MarillAnimationExtra
@@ -363,8 +363,8 @@ AnimationExtraPointers:
 
 	dw DudunsparceThreeSegmentAnimationExtra
 
-	dw RattataAlolanAnimationExtra
-	dw RaticateAlolanAnimationExtra
+	dw PunimonAlolanAnimationExtra
+	dw TsunomonAlolanAnimationExtra
 	dw RaichuAlolanAnimationExtra
 	dw SandshrewAlolanAnimationExtra
 	dw SandslashAlolanAnimationExtra

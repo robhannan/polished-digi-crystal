@@ -433,7 +433,7 @@ BugCatchingContestant7BStillCompetingText:
 BugCatchingContestant8BStillCompetingText:
 	text "Josh: I heard that"
 	line "somebody won with"
-	cont "a Caterpie!"
+	cont "a Wormmon!"
 	done
 
 

@@ -22,7 +22,7 @@ Route30_MapScriptHeader:
 	def_object_events
 	object_event  7, 26, SPRITE_YOUNGSTER, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, 0, OBJECTTYPE_SCRIPT, 0, YoungsterJoey_ImportantBattleScript, EVENT_ROUTE_30_BATTLE
 	pokemon_event  7, 24, PIDGEY, SPRITEMOVEDATA_POKEMON, -1, PAL_MON_TAN_BROWN, ClearText, EVENT_ROUTE_30_BATTLE
-	object_event  7, 25, SPRITE_RATTATA_BACK, SPRITEMOVEDATA_RATTATA_BACK, 0, 0, -1, PAL_NPC_PURPLE, OBJECTTYPE_SCRIPT, 0, ObjectEvent, EVENT_ROUTE_30_BATTLE
+	object_event  7, 25, SPRITE_PUNIMON_BACK, SPRITEMOVEDATA_PUNIMON_BACK, 0, 0, -1, PAL_NPC_PURPLE, OBJECTTYPE_SCRIPT, 0, ObjectEvent, EVENT_ROUTE_30_BATTLE
 	object_event  4, 28, SPRITE_YOUNGSTER, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, 0, OBJECTTYPE_TRAINER, 3, TrainerYoungsterJoey, EVENT_ROUTE_30_YOUNGSTER_JOEY
 	object_event  7, 23, SPRITE_YOUNGSTER, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, 0, OBJECTTYPE_GENERICTRAINER, 1, GenericTrainerYoungsterMikey, -1
 	object_event  3,  7, SPRITE_BUG_CATCHER, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, 0, OBJECTTYPE_GENERICTRAINER, 3, GenericTrainerBug_catcherDon, -1
@@ -38,7 +38,7 @@ Route30_MapScriptHeader:
 	object_const_def
 	const ROUTE30_YOUNGSTER1
 	const ROUTE30_PIDGEY
-	const ROUTE30_RATTATA
+	const ROUTE30_PUNIMON
 
 Route30SetUpPaletteSwap:
 	usepaletteswap .PaletteSwap
@@ -57,7 +57,7 @@ YoungsterJoey_ImportantBattleScript:
 	pause 30
 	closetext
 	playsound SFX_TACKLE
-	applymovement ROUTE30_RATTATA, Route30_JoeysRattataAttacksMovement
+	applymovement ROUTE30_PUNIMON, Route30_JoeysPunimonAttacksMovement
 	opentext
 	faceplayer
 	writetext Text_ThisIsABigBattle
@@ -212,7 +212,7 @@ GenericTrainerBug_catcherDon:
 	line "some more…"
 	done
 
-Route30_JoeysRattataAttacksMovement:
+Route30_JoeysPunimonAttacksMovement:
 	run_step_up
 	run_step_down
 	step_end
@@ -223,7 +223,7 @@ Route30_MikeysPidgeyAttacksMovement:
 	step_end
 
 Text_UseTackle:
-	text "Go, Rattata!"
+	text "Go, Punimon!"
 
 	para "Tackle!"
 	done

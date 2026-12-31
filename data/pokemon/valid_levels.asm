@@ -10,7 +10,7 @@ ValidPokemonLevels: ; for Wonder Trade
 	db   1,  15 ; Squirtle
 	db  16,  35 ; Wartortle
 	db  36, 100 ; Blastoise
-	db   1,   6 ; Caterpie
+	db   1,   6 ; Wormmon
 	db   7,   9 ; Metapod
 	db  10, 100 ; Butterfree
 	db   1,   6 ; Weedle
@@ -19,8 +19,8 @@ ValidPokemonLevels: ; for Wonder Trade
 	db   1,  17 ; Pidgey
 	db  18,  35 ; Pidgeotto
 	db  36, 100 ; Pidgeot
-	db   1,  19 ; Rattata
-	db  20, 100 ; Raticate
+	db   1,  19 ; Punimon
+	db  20, 100 ; Tsunomon
 	db   1,  19 ; Spearow
 	db  20, 100 ; Fearow
 	db   1,  21 ; Ekans
@@ -92,9 +92,9 @@ ValidPokemonLevels: ; for Wonder Trade
 	db  38, 100 ; Muk
 	db   1,  33 ; Shellder
 	db  34, 100 ; Cloyster
-	db   1,  24 ; Gastly
-	db  25,  44 ; Haunter
-	db  45, 100 ; Gengar
+	db   1,  24 ; Tsumemon
+	db  25,  44 ; Keramon
+	db  45, 100 ; Infermon
 	db   1, 100 ; Onix
 	db   1,  25 ; Drowzee
 	db  26, 100 ; Hypno
@@ -152,18 +152,18 @@ ValidPokemonLevels: ; for Wonder Trade
 	db  55, 100 ; Dragonite
 	db 255, 255 ; Mewtwo
 	db 255, 255 ; Mew
-	db   1,  15 ; Chikorita
-	db  16,  31 ; Bayleef
-	db  32, 100 ; Meganium
-	db   1,  13 ; Cyndaquil
-	db  14,  35 ; Quilava
+	db   1,  15 ; Tanemon
+	db  16,  31 ; Palmon
+	db  32, 100 ; Togemon
+	db   1,  13 ; Koromon
+	db  14,  35 ; Agumon
 	db  36, 100 ; Typhlosion
-	db   1,  17 ; Totodile
-	db  18,  29 ; Croconaw
+	db   1,  17 ; Bukamon
+	db  18,  29 ; Gomamon
 	db  30, 100 ; Feraligatr
 	db   1,  14 ; Sentret
 	db  15, 100 ; Furret
-	db   1,  19 ; Hoothoot
+	db   1,  19 ; Poromon
 	db  20, 100 ; Noctowl
 	db   1,  17 ; Ledyba
 	db  18, 100 ; Ledian
@@ -175,12 +175,12 @@ ValidPokemonLevels: ; for Wonder Trade
 	db   1,  19 ; Pichu
 	db   1,  19 ; Cleffa
 	db   1,  19 ; Igglybuff
-	db   1,  19 ; Togepi
-	db  20,  39 ; Togetic
-	db   1,  24 ; Natu
-	db  25, 100 ; Xatu
-	db   1,  14 ; Mareep
-	db  15,  29 ; Flaaffy
+	db   1,  11 ; Demiveemon
+	db  12,  29 ; Veemon
+	db  30, 100 ; Veedramon
+	db  30, 100 ; Exveemon
+	db  20, 100 ; Flamedrmon
+	db  20, 100 ; Raidramon
 if DEF(FAITHFUL)
 	db  30, 100 ; Ampharos
 else

@@ -84,7 +84,7 @@ CeladonUniversityClassroom3LassText:
 CeladonUniversityClassroom3Super_nerdText:
 	text "Have you heard of"
 	line "the Electric-type"
-	cont "#mon Mareep?"
+	cont "Flamedrmon?"
 
 	para "Its name derives"
 	line "from the unit of"

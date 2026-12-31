@@ -107,10 +107,10 @@ BurnedTowerRivalBattleScript:
 	applyonemovement BURNEDTOWER1F_RIVAL, step_right
 	playmusic MUSIC_RIVAL_ENCOUNTER
 	showtext BurnedTowerRival_BeforeText
-	checkevent EVENT_GOT_TOTODILE_FROM_ELM
-	iftruefwd .totodile
-	checkevent EVENT_GOT_CHIKORITA_FROM_ELM
-	iftruefwd .chikorita
+	checkevent EVENT_GOT_BUKAMON_FROM_ELM
+	iftruefwd .bukamon
+	checkevent EVENT_GOT_TANEMON_FROM_ELM
+	iftruefwd .tanemon
 	winlosstext BurnedTowerRival_WinText, BurnedTowerRival_LossText
 	setlasttalked BURNEDTOWER1F_RIVAL
 	loadtrainer RIVAL1, RIVAL1_9
@@ -119,7 +119,7 @@ BurnedTowerRivalBattleScript:
 	reloadmapafterbattle
 	sjumpfwd .returnfrombattle
 
-.totodile
+.bukamon
 	winlosstext BurnedTowerRival_WinText, BurnedTowerRival_LossText
 	setlasttalked BURNEDTOWER1F_RIVAL
 	loadtrainer RIVAL1, RIVAL1_7
@@ -128,7 +128,7 @@ BurnedTowerRivalBattleScript:
 	reloadmapafterbattle
 	sjumpfwd .returnfrombattle
 
-.chikorita
+.tanemon
 	winlosstext BurnedTowerRival_WinText, BurnedTowerRival_LossText
 	setlasttalked BURNEDTOWER1F_RIVAL
 	loadtrainer RIVAL1, RIVAL1_8

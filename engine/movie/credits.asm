@@ -585,7 +585,7 @@ Credits_LoadBorderGFX:
 	db  0,  1,  2,  1,  0,  1,  2,  1 ; Pichu
 	db  3,  3,  4,  4,  5,  5,  6,  6 ; Sentret
 	db  7,  7,  8,  8,  7,  7,  9,  9 ; Munchlax
-	db 10, 10, 11, 11, 10, 10, 12, 12 ; Togepi
+	db 10, 10, 11, 11, 10, 10, 12, 12 ; Demiveemon
 	db  0,  1,  0,  2,  0,  1,  0,  2 ; Smoochum
 	db  3,  4,  5,  6,  3,  4,  5,  6 ; Ditto
 	db  7,  7,  8,  8,  7,  7,  9,  9 ; Elekid

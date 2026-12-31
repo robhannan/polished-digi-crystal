@@ -9,7 +9,7 @@ AsleepTreeMons:
 	assert_table_length NUM_DAYTIMES
 .Nite
 .Eve
-	dp CATERPIE
+	dp WORMMON
 	dp METAPOD
 	dp BUTTERFREE
 	dp WEEDLE
@@ -24,7 +24,7 @@ AsleepTreeMons:
 .Morn
 .Day
 	dp VENONAT
-	dp HOOTHOOT
+	dp POROMON
 	dp NOCTOWL
 	dp SPINARAK
 	dp HERACROSS

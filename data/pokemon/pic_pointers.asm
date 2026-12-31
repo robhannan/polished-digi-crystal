@@ -13,7 +13,7 @@ PokemonPicPointers::
 	pics Squirtle
 	pics Wartortle
 	pics Blastoise
-	pics Caterpie
+	pics Wormmon
 	pics Metapod
 	pics Butterfree
 	pics Weedle
@@ -22,8 +22,8 @@ PokemonPicPointers::
 	pics Pidgey
 	pics Pidgeotto
 	pics Pidgeot
-	pics RattataPlain
-	pics RaticatePlain
+	pics PunimonPlain
+	pics TsunomonPlain
 	pics Spearow
 	pics Fearow
 	pics Ekans
@@ -95,9 +95,9 @@ PokemonPicPointers::
 	pics MukPlain
 	pics Shellder
 	pics Cloyster
-	pics Gastly
-	pics Haunter
-	pics Gengar
+	pics Tsumemon
+	pics Keramon
+	pics Infermon
 	pics Onix
 	pics Drowzee
 	pics Hypno
@@ -155,18 +155,18 @@ PokemonPicPointers::
 	pics Dragonite
 	pics MewtwoPlain
 	pics Mew
-	pics Chikorita
-	pics Bayleef
-	pics Meganium
-	pics Cyndaquil
-	pics Quilava
+	pics Tanemon
+	pics Palmon
+	pics Togemon
+	pics Koromon
+	pics Agumon
 	pics TyphlosionPlain
-	pics Totodile
-	pics Croconaw
+	pics Bukamon
+	pics Gomamon
 	pics Feraligatr
 	pics Sentret
 	pics Furret
-	pics Hoothoot
+	pics Poromon
 	pics Noctowl
 	pics Ledyba
 	pics Ledian
@@ -178,12 +178,12 @@ PokemonPicPointers::
 	pics PichuPlain
 	pics Cleffa
 	pics Igglybuff
-	pics Togepi
-	pics Togetic
-	pics Natu
-	pics Xatu
-	pics Mareep
-	pics Flaaffy
+	pics Demiveemon
+	pics Veemon
+	pics Veedramon
+	pics Exveemon
+	pics Flamedrmon
+	pics Raidramon
 	pics Ampharos
 	pics Bellossom
 	pics Marill
@@ -367,8 +367,8 @@ PokemonPicPointers::
 
 	pics DudunsparceThreeSegment
 
-	pics RattataAlolan
-	pics RaticateAlolan
+	pics PunimonAlolan
+	pics TsunomonAlolan
 	pics RaichuAlolan
 	pics SandshrewAlolan
 	pics SandslashAlolan

@@ -175,7 +175,7 @@ EcruteakPokeCenter1FBillScript:
 	db   EON_MAIL
 	setcharmap no_ngrams
 	db   "Please keep this"
-	next "Pokémon safe!@@"
+	next "Digimon safe!@@"
 	setcharmap default
 
 .SetEeveeMailOT:

@@ -46,9 +46,9 @@ ElmsLab_MapScriptHeader:
 	def_object_events
 	object_event  5,  2, SPRITE_ELM, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, 0, OBJECTTYPE_SCRIPT, 0, ProfElmScript, -1
 	object_event  2,  9, SPRITE_SCIENTIST, SPRITEMOVEDATA_SPINRANDOM_SLOW, 0, 0, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, ElmsAideScript, EVENT_ELMS_AIDE_IN_LAB
-	object_event  6,  3, SPRITE_BALL_CUT_TREE, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, PAL_NPC_ENV_RED, OBJECTTYPE_SCRIPT, 0, CyndaquilPokeBallScript, EVENT_CYNDAQUIL_POKEBALL_IN_ELMS_LAB
-	object_event  7,  3, SPRITE_BALL_CUT_TREE, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, PAL_NPC_ENV_BLUE, OBJECTTYPE_SCRIPT, 0, TotodilePokeBallScript, EVENT_TOTODILE_POKEBALL_IN_ELMS_LAB
-	object_event  8,  3, SPRITE_BALL_CUT_TREE, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, PAL_NPC_ENV_GREEN, OBJECTTYPE_SCRIPT, 0, ChikoritaPokeBallScript, EVENT_CHIKORITA_POKEBALL_IN_ELMS_LAB
+	object_event  6,  3, SPRITE_BALL_CUT_TREE, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, PAL_NPC_ENV_RED, OBJECTTYPE_SCRIPT, 0, KoromonPokeBallScript, EVENT_KOROMON_POKEBALL_IN_ELMS_LAB
+	object_event  7,  3, SPRITE_BALL_CUT_TREE, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, PAL_NPC_ENV_BLUE, OBJECTTYPE_SCRIPT, 0, BukamonPokeBallScript, EVENT_BUKAMON_POKEBALL_IN_ELMS_LAB
+	object_event  8,  3, SPRITE_BALL_CUT_TREE, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, PAL_NPC_ENV_GREEN, OBJECTTYPE_SCRIPT, 0, TanemonPokeBallScript, EVENT_TANEMON_POKEBALL_IN_ELMS_LAB
 	object_event  5,  3, SPRITE_OFFICER, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, 0, OBJECTTYPE_SCRIPT, 0, CopScript, EVENT_COP_IN_ELMS_LAB
 	object_event  5, 11, SPRITE_LYRA, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, 0, OBJECTTYPE_SCRIPT, 0, ElmsLabLyraScript, EVENT_LYRA_IN_ELMS_LAB
 
@@ -141,25 +141,37 @@ ProfElmScript:
 .CheckOddSouvenir:
 	checkevent EVENT_GOT_ODD_SOUVENIR_FROM_ELM
 	iftrue ElmCheckBattleScript
-	checkevent EVENT_SHOWED_TOGEPI_TO_ELM
+	checkevent EVENT_SHOWED_DEMIVEEMON_TO_ELM
 	iftrue ElmGiveOddSouvenirScript
 	checkevent EVENT_ELM_WANTS_TO_BATTLE
 	iftrue ElmAskBattleScript
-	checkevent EVENT_TOLD_ELM_ABOUT_TOGEPI_OVER_THE_PHONE
-	iffalsefwd ElmCheckTogepiEgg
+	checkevent EVENT_TOLD_ELM_ABOUT_DEMIVEEMON_OVER_THE_PHONE
+	iffalsefwd ElmCheckDemiveemonEgg
 	; fallthrough
 
 ElmEggHatchedScript:
-	setmonval TOGEPI
+	setmonval DEMIVEEMON
 	special Special_FindThatSpeciesYourTrainerID
-	iftrue ShowElmTogepiScript
-	setmonval TOGETIC
+	iftrue ShowElmDemiveemonScript
+	setmonval VEEMON
 	special Special_FindThatSpeciesYourTrainerID
-	iftrue ShowElmTogepiScript
+	iftrue ShowElmDemiveemonScript
+	setmonval VEEDRAMON
+	special Special_FindThatSpeciesYourTrainerID
+	iftrue ShowElmDemiveemonScript
+	setmonval EXVEEMON
+	special Special_FindThatSpeciesYourTrainerID
+	iftrue ShowElmDemiveemonScript
+	setmonval FLAMEDRMON
+	special Special_FindThatSpeciesYourTrainerID
+	iftrue ShowElmDemiveemonScript
+	setmonval RAIDRAMON
+	special Special_FindThatSpeciesYourTrainerID
+	iftrue ShowElmDemiveemonScript
 	setmonval TOGEKISS
 	special Special_FindThatSpeciesYourTrainerID
-	iftrue ShowElmTogepiScript
-	checkevent EVENT_TOLD_ELM_ABOUT_TOGEPI_OVER_THE_PHONE
+	iftrue ShowElmDemiveemonScript
+	checkevent EVENT_TOLD_ELM_ABOUT_DEMIVEEMON_OVER_THE_PHONE
 	iffalsefwd ElmCheckGotEggAgain
 	jumpthisopenedtext
 
@@ -170,13 +182,13 @@ ElmEggHatchedScript:
 	line "#mon?"
 	done
 
-ElmCheckTogepiEgg:
-	checkevent EVENT_GOT_TOGEPI_EGG_FROM_ELMS_AIDE
+ElmCheckDemiveemonEgg:
+	checkevent EVENT_GOT_DEMIVEEMON_EGG_FROM_ELMS_AIDE
 	iffalsefwd ElmCheckGotEggAgain
-	checkevent EVENT_TOGEPI_HATCHED
+	checkevent EVENT_DEMIVEEMON_HATCHED
 	iftrue ElmEggHatchedScript
 ElmCheckGotEggAgain:
-	checkevent EVENT_GOT_TOGEPI_EGG_FROM_ELMS_AIDE ; why are we checking it again?
+	checkevent EVENT_GOT_DEMIVEEMON_EGG_FROM_ELMS_AIDE ; why are we checking it again?
 	iftrue_jumpopenedtext ElmWaitingEggHatchText
 	checkflag ENGINE_ZEPHYRBADGE
 	iftrue_jumpopenedtext ElmAideHasEggText
@@ -199,120 +211,120 @@ LabTryToLeaveScript:
 	applyonemovement PLAYER, step_up
 	end
 
-CyndaquilPokeBallScript:
+KoromonPokeBallScript:
 	checkevent EVENT_GOT_A_POKEMON_FROM_ELM
 	iftrue_jumptext ElmPokeBallText
 	turnobject ELMSLAB_ELM, DOWN
 	reanchormap
-	pokepic CYNDAQUIL
-	cry CYNDAQUIL
+	pokepic KOROMON
+	cry KOROMON
 	waitbutton
 	closepokepic
 	opentext
-	writetext TakeCyndaquilText
+	writetext TakeKoromonText
 	yesorno
 	iffalse_jumpopenedtext DidntChooseStarterText
 	disappear ELMSLAB_POKE_BALL1
-	setevent EVENT_GOT_CYNDAQUIL_FROM_ELM
+	setevent EVENT_GOT_KOROMON_FROM_ELM
 	writetext ChoseStarterText
 	promptbutton
 	waitsfx
-	givepoke CYNDAQUIL, PLAIN_FORM, 5, ORAN_BERRY
+	givepoke KOROMON, PLAIN_FORM, 5, ORAN_BERRY
 	writetext LyraChoosesStarterText
 	waitbutton
 	closetext
-	applymovement ELMSLAB_LYRA, LyraPicksChikoritaMovement
+	applymovement ELMSLAB_LYRA, LyraPicksTanemonMovement
 	pause 15
 	disappear ELMSLAB_POKE_BALL3
 	opentext
-	getmonname CHIKORITA, STRING_BUFFER_3
+	getmonname TANEMON, STRING_BUFFER_3
 	writetext LyraReceivedStarterText
 	playsound SFX_CAUGHT_MON
 	waitsfx
 	promptbutton
-	writetext LyraNicknamedChikoritaText
+	writetext LyraNicknamedTanemonText
 	waitbutton
 	closetext
-	applymovement ELMSLAB_LYRA, LyraAfterChikoritaMovement
+	applymovement ELMSLAB_LYRA, LyraAfterTanemonMovement
 	readvar VAR_FACING
 	ifequalfwd RIGHT, ElmDirectionsScript
-	applymovement PLAYER, AfterCyndaquilMovement
+	applymovement PLAYER, AfterKoromonMovement
 	sjumpfwd ElmDirectionsScript
 
-TotodilePokeBallScript:
+BukamonPokeBallScript:
 	checkevent EVENT_GOT_A_POKEMON_FROM_ELM
 	iftrue_jumptext ElmPokeBallText
 	turnobject ELMSLAB_ELM, DOWN
 	reanchormap
-	pokepic TOTODILE
-	cry TOTODILE
+	pokepic BUKAMON
+	cry BUKAMON
 	waitbutton
 	closepokepic
 	opentext
-	writetext TakeTotodileText
+	writetext TakeBukamonText
 	yesorno
 	iffalse_jumpopenedtext DidntChooseStarterText
 	disappear ELMSLAB_POKE_BALL2
-	setevent EVENT_GOT_TOTODILE_FROM_ELM
+	setevent EVENT_GOT_BUKAMON_FROM_ELM
 	writetext ChoseStarterText
 	promptbutton
 	waitsfx
-	givepoke TOTODILE, PLAIN_FORM, 5, ORAN_BERRY
+	givepoke BUKAMON, PLAIN_FORM, 5, ORAN_BERRY
 	writetext LyraChoosesStarterText
 	waitbutton
 	closetext
-	applymovement ELMSLAB_LYRA, LyraPicksCyndaquilMovement
+	applymovement ELMSLAB_LYRA, LyraPicksKoromonMovement
 	pause 15
 	disappear ELMSLAB_POKE_BALL1
 	opentext
-	getmonname CYNDAQUIL, STRING_BUFFER_3
+	getmonname KOROMON, STRING_BUFFER_3
 	writetext LyraReceivedStarterText
 	playsound SFX_CAUGHT_MON
 	waitsfx
 	promptbutton
-	writetext LyraNicknamedCyndaquilText
+	writetext LyraNicknamedKoromonText
 	waitbutton
 	closetext
-	applymovement ELMSLAB_LYRA, LyraAfterCyndaquilMovement
-	applymovement PLAYER, AfterTotodileMovement
+	applymovement ELMSLAB_LYRA, LyraAfterKoromonMovement
+	applymovement PLAYER, AfterBukamonMovement
 	sjumpfwd ElmDirectionsScript
 
-ChikoritaPokeBallScript:
+TanemonPokeBallScript:
 	checkevent EVENT_GOT_A_POKEMON_FROM_ELM
 	iftrue_jumptext ElmPokeBallText
 	turnobject ELMSLAB_ELM, DOWN
 	reanchormap
-	pokepic CHIKORITA
-	cry CHIKORITA
+	pokepic TANEMON
+	cry TANEMON
 	waitbutton
 	closepokepic
 	opentext
-	writetext TakeChikoritaText
+	writetext TakeTanemonText
 	yesorno
 	iffalse_jumpopenedtext DidntChooseStarterText
 	disappear ELMSLAB_POKE_BALL3
-	setevent EVENT_GOT_CHIKORITA_FROM_ELM
+	setevent EVENT_GOT_TANEMON_FROM_ELM
 	writetext ChoseStarterText
 	promptbutton
 	waitsfx
-	givepoke CHIKORITA, PLAIN_FORM, 5, ORAN_BERRY
+	givepoke TANEMON, PLAIN_FORM, 5, ORAN_BERRY
 	writetext LyraChoosesStarterText
 	waitbutton
 	closetext
-	applymovement ELMSLAB_LYRA, LyraPicksTotodileMovement
+	applymovement ELMSLAB_LYRA, LyraPicksBukamonMovement
 	pause 15
 	disappear ELMSLAB_POKE_BALL2
 	opentext
-	getmonname TOTODILE, STRING_BUFFER_3
+	getmonname BUKAMON, STRING_BUFFER_3
 	writetext LyraReceivedStarterText
 	playsound SFX_CAUGHT_MON
 	waitsfx
 	promptbutton
-	writetext LyraNicknamedTotodileText
+	writetext LyraNicknamedBukamonText
 	waitbutton
 	closetext
-	applymovement ELMSLAB_LYRA, LyraAfterTotodileMovement
-	applymovement PLAYER, AfterChikoritaMovement
+	applymovement ELMSLAB_LYRA, LyraAfterBukamonMovement
+	applymovement PLAYER, AfterTanemonMovement
 	; fallthrough
 
 ElmDirectionsScript:
@@ -394,16 +406,16 @@ ElmAfterTheftScript:
 	showtext ElmAfterTheftText7
 	end
 
-ShowElmTogepiScript:
-	writetext ShowElmTogepiText1
+ShowElmDemiveemonScript:
+	writetext ShowElmDemiveemonText1
 	waitbutton
 	closetext
 	showemote EMOTE_SHOCK, ELMSLAB_ELM, 15
-	setevent EVENT_SHOWED_TOGEPI_TO_ELM
+	setevent EVENT_SHOWED_DEMIVEEMON_TO_ELM
 	opentext
-	writetext ShowElmTogepiText2
+	writetext ShowElmDemiveemonText2
 	promptbutton
-	writetext ShowElmTogepiText3
+	writetext ShowElmDemiveemonText3
 	promptbutton
 ElmGiveOddSouvenirScript:
 	writetext ElmGiveOddSouvenirText1
@@ -591,10 +603,10 @@ LyraBattleScript:
 	turnobject PLAYER, RIGHT
 	winlosstext ElmsLabLyraWinText, ElmsLabLyraLossText
 	setlasttalked ELMSLAB_LYRA
-	checkevent EVENT_GOT_TOTODILE_FROM_ELM
-	iftruefwd .Totodile
-	checkevent EVENT_GOT_CHIKORITA_FROM_ELM
-	iftruefwd .Chikorita
+	checkevent EVENT_GOT_BUKAMON_FROM_ELM
+	iftruefwd .Bukamon
+	checkevent EVENT_GOT_TANEMON_FROM_ELM
+	iftruefwd .Tanemon
 	loadtrainer LYRA1, LYRA1_1
 	loadvar VAR_BATTLETYPE, BATTLETYPE_CANLOSE
 	startbattle
@@ -605,7 +617,7 @@ LyraBattleScript:
 	iftruefwd .AfterYourDefeat
 	sjumpfwd .AfterVictorious
 
-.Totodile:
+.Bukamon:
 	loadtrainer LYRA1, LYRA1_2
 	loadvar VAR_BATTLETYPE, BATTLETYPE_CANLOSE
 	startbattle
@@ -616,7 +628,7 @@ LyraBattleScript:
 	iftruefwd .AfterVictorious
 	sjumpfwd .AfterYourDefeat
 
-.Chikorita:
+.Tanemon:
 	loadtrainer LYRA1, LYRA1_3
 	loadvar VAR_BATTLETYPE, BATTLETYPE_CANLOSE
 	startbattle
@@ -676,7 +688,7 @@ AideScript_GivePotions:
 ElmsAideScript:
 	checkevent EVENT_GOT_RIVALS_EGG
 	iftrue_jumptextfaceplayer AideText_AlwaysBusy
-	checkevent EVENT_GOT_TOGEPI_EGG_FROM_ELMS_AIDE
+	checkevent EVENT_GOT_DEMIVEEMON_EGG_FROM_ELMS_AIDE
 	iftrue_jumptextfaceplayer AideText_AfterTheft
 	checkevent EVENT_GAVE_MYSTERY_EGG_TO_ELM
 	iftrue_jumptextfaceplayer AideText_AlwaysBusy
@@ -758,17 +770,17 @@ ElmsLab_WalkUpToElmMovement:
 	turn_head_left
 	step_end
 
-LyraPicksChikoritaMovement:
+LyraPicksTanemonMovement:
 	step_right
-LyraPicksTotodileMovement:
+LyraPicksBukamonMovement:
 	step_right
-LyraPicksCyndaquilMovement:
+LyraPicksKoromonMovement:
 	step_right
 	step_right
 	step_up
 	step_end
 
-LyraAfterChikoritaMovement:
+LyraAfterTanemonMovement:
 	step_down
 	step_left
 	step_left
@@ -776,14 +788,14 @@ LyraAfterChikoritaMovement:
 	turn_head_up
 	step_end
 
-LyraAfterTotodileMovement:
+LyraAfterBukamonMovement:
 	step_down
 	step_left
 	step_left
 	turn_head_up
 	step_end
 
-LyraAfterCyndaquilMovement:
+LyraAfterKoromonMovement:
 	step_down
 	step_left
 	turn_head_up
@@ -904,20 +916,20 @@ ElmsLab_ElmToDefaultPositionMovement:
 	turn_head_down
 	step_end
 
-AfterCyndaquilMovement:
+AfterKoromonMovement:
 	step_left
 	step_up
 	turn_head_up
 	step_end
 
-AfterTotodileMovement:
+AfterBukamonMovement:
 	step_left
 	step_left
 	step_up
 	turn_head_up
 	step_end
 
-AfterChikoritaMovement:
+AfterTanemonMovement:
 	step_left
 	step_left
 	step_left
@@ -1049,21 +1061,21 @@ LabWhereGoingText:
 	line "are you going?"
 	done
 
-TakeCyndaquilText:
+TakeKoromonText:
 	text "Elm: You'll take"
-	line "Cyndaquil, the"
+	line "Koromon, the"
 	cont "fire #mon?"
 	done
 
-TakeTotodileText:
+TakeBukamonText:
 	text "Elm: Do you want"
-	line "Totodile, the"
+	line "Bukamon, the"
 	cont "water #mon?"
 	done
 
-TakeChikoritaText:
+TakeTanemonText:
 	text "Elm: So, you like"
-	line "Chikorita, the"
+	line "Tanemon, the"
 	cont "grass #mon?"
 	done
 
@@ -1263,17 +1275,17 @@ ElmWaitingEggHatchText:
 	done
 
 
-ShowElmTogepiText1:
+ShowElmDemiveemonText1:
 	text "Elm: <PLAYER>, you"
 	line "look great!"
 	done
 
-ShowElmTogepiText2:
+ShowElmDemiveemonText2:
 	text "What?"
 	line "That #mon?!"
 	done
 
-ShowElmTogepiText3:
+ShowElmDemiveemonText3:
 	text "The Egg hatched!"
 	line "So, #mon are"
 	cont "born from Eggs…"
@@ -1641,19 +1653,19 @@ LyraReceivedStarterText:
 	text "!"
 	done
 
-LyraNicknamedChikoritaText:
+LyraNicknamedTanemonText:
 	text "Lyra: It's so"
 	line "cute! I'll nick-"
 	cont "name it Chicory!"
 	done
 
-LyraNicknamedCyndaquilText:
+LyraNicknamedKoromonText:
 	text "Lyra: It's so"
 	line "cute! I'll nick-"
 	cont "name it Cinder!"
 	done
 
-LyraNicknamedTotodileText:
+LyraNicknamedBukamonText:
 	text "Lyra: It's so"
 	line "cute! I'll nick-"
 	cont "name it Toto!"

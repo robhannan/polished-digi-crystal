@@ -418,7 +418,7 @@ SpriteMovementData::
 	db LOW_PRIORITY ; flags2
 	db BG_ALIGNED ; palette flags
 
-; SPRITEMOVEDATA_RATTATA_BACK
+; SPRITEMOVEDATA_PUNIMON_BACK
 	db SPRITEMOVEFN_BOUNCE ; movement function
 	db DOWN ; facing
 	db OBJECT_ACTION_BOUNCE ; action

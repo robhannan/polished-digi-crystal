@@ -32,7 +32,7 @@
 	const SQUIRTLE   ; 07
 	const WARTORTLE  ; 08
 	const BLASTOISE  ; 09
-	const CATERPIE   ; 0a
+	const WORMMON    ; 0a
 	const METAPOD    ; 0b
 	const BUTTERFREE ; 0c
 	const WEEDLE     ; 0d
@@ -41,8 +41,8 @@
 	const PIDGEY     ; 10
 	const PIDGEOTTO  ; 11
 	const PIDGEOT    ; 12
-	const RATTATA    ; 13
-	const RATICATE   ; 14
+	const PUNIMON    ; 13
+	const TSUNOMON   ; 14
 	const SPEAROW    ; 15
 	const FEAROW     ; 16
 	const EKANS      ; 17
@@ -114,9 +114,9 @@
 	const MUK        ; 59
 	const SHELLDER   ; 5a
 	const CLOYSTER   ; 5b
-	const GASTLY     ; 5c
-	const HAUNTER    ; 5d
-	const GENGAR     ; 5e
+	const TSUMEMON   ; 5c
+	const KERAMON    ; 5d
+	const INFERMON   ; 5e
 	const ONIX       ; 5f
 	const DROWZEE    ; 60
 	const HYPNO      ; 61
@@ -174,18 +174,18 @@
 	const DRAGONITE  ; 95
 	const MEWTWO     ; 96
 	const MEW        ; 97
-	const CHIKORITA  ; 98
-	const BAYLEEF    ; 99
-	const MEGANIUM   ; 9a
-	const CYNDAQUIL  ; 9b
-	const QUILAVA    ; 9c
+	const TANEMON    ; 98
+	const PALMON     ; 99
+	const TOGEMON    ; 9a
+	const KOROMON    ; 9b
+	const AGUMON     ; 9c
 	const TYPHLOSION ; 9d
-	const TOTODILE   ; 9e
-	const CROCONAW   ; 9f
+	const BUKAMON    ; 9e
+	const GOMAMON    ; 9f
 	const FERALIGATR ; a0
 	const SENTRET    ; a1
 	const FURRET     ; a2
-	const HOOTHOOT   ; a3
+	const POROMON    ; a3
 	const NOCTOWL    ; a4
 	const LEDYBA     ; a5
 	const LEDIAN     ; a6
@@ -197,12 +197,12 @@
 	const PICHU      ; ac
 	const CLEFFA     ; ad
 	const IGGLYBUFF  ; ae
-	const TOGEPI     ; af
-	const TOGETIC    ; b0
-	const NATU       ; b1
-	const XATU       ; b2
-	const MAREEP     ; b3
-	const FLAAFFY    ; b4
+	const DEMIVEEMON ; af
+	const VEEMON     ; b0
+	const VEEDRAMON  ; b1
+	const EXVEEMON   ; b2
+	const FLAMEDRMON ; b3
+	const RAIDRAMON  ; b4
 	const AMPHAROS   ; b5
 	const BELLOSSOM  ; b6
 	const MARILL     ; b7
@@ -441,8 +441,8 @@ DEF FIRST_VARIANT_FORM_MON EQU const_value ; 15d
 
 ; alolan forms
 DEF ALOLAN_FORM EQU 2
-	const_skip ; 160 rattata
-	const_skip ; 161 raticate
+	const_skip ; 160 punimon
+	const_skip ; 161 tsunomon
 	const_skip ; 162 raichu
 	const_skip ; 163 sandshrew
 	const_skip ; 164 sandslash

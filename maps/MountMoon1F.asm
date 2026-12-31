@@ -44,10 +44,10 @@ MountMoon1FRivalBattleScene:
 	turnobject PLAYER, LEFT
 	playmusic MUSIC_RIVAL_ENCOUNTER
 	showtext MountMoonRivalTextBefore
-	checkevent EVENT_GOT_TOTODILE_FROM_ELM
-	iftruefwd .Totodile
-	checkevent EVENT_GOT_CHIKORITA_FROM_ELM
-	iftruefwd .Chikorita
+	checkevent EVENT_GOT_BUKAMON_FROM_ELM
+	iftruefwd .Bukamon
+	checkevent EVENT_GOT_TANEMON_FROM_ELM
+	iftruefwd .Tanemon
 	winlosstext MountMoonRivalTextWin, MountMoonRivalTextLoss
 	setlasttalked MOUNTMOON1F_RIVAL
 	loadtrainer RIVAL2, 3
@@ -56,7 +56,7 @@ MountMoon1FRivalBattleScene:
 	reloadmapafterbattle
 	sjumpfwd .FinishBattle
 
-.Totodile:
+.Bukamon:
 	winlosstext MountMoonRivalTextWin, MountMoonRivalTextLoss
 	setlasttalked MOUNTMOON1F_RIVAL
 	loadtrainer RIVAL2, 1
@@ -65,7 +65,7 @@ MountMoon1FRivalBattleScene:
 	reloadmapafterbattle
 	sjumpfwd .FinishBattle
 
-.Chikorita:
+.Tanemon:
 	winlosstext MountMoonRivalTextWin, MountMoonRivalTextLoss
 	setlasttalked MOUNTMOON1F_RIVAL
 	loadtrainer RIVAL2, 2

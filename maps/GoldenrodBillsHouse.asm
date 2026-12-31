@@ -29,8 +29,8 @@ BillsGrandpa:
 	promptbutton
 	setevent EVENT_MET_BILLS_GRANDPA
 .MetGrandpa:
-	checkevent EVENT_SHOWED_TOGEPI_TO_BILLS_GRANDPA
-	iftrue .ShowedTogepi
+	checkevent EVENT_SHOWED_DEMIVEEMON_TO_BILLS_GRANDPA
+	iftrue .ShowedDemiveemon
 	checkevent EVENT_SHOWED_MURKROW_TO_BILLS_GRANDPA
 	iftrue .ShowedMurkrow
 	checkevent EVENT_SHOWED_ODDISH_TO_BILLS_GRANDPA
@@ -159,7 +159,7 @@ BillsGrandpa:
 	sjumpfwd .ShowedMurkrow
 
 .GotDuskStone:
-	writetext BillsGrandpaTogepiText
+	writetext BillsGrandpaDemiveemonText
 	promptbutton
 	writetext BillsGrandpaAskToSeeMonText
 	yesorno
@@ -167,10 +167,10 @@ BillsGrandpa:
 	scall .ExcitedToSee
 	special Special_BillsGrandfather
 	iffalse_jumpopenedtext BillsGrandpaYouDontHaveItTextText
-	ifnotequal TOGEPI, .WrongPokemon
+	ifnotequal DEMIVEEMON, .WrongPokemon
 	scall .CorrectPokemon
-	setevent EVENT_SHOWED_TOGEPI_TO_BILLS_GRANDPA
-	sjumpfwd .ShowedTogepi
+	setevent EVENT_SHOWED_DEMIVEEMON_TO_BILLS_GRANDPA
+	sjumpfwd .ShowedDemiveemon
 
 .ShowedSnubbull:
 	checkevent EVENT_GOT_EVERSTONE_FROM_BILLS_GRANDPA
@@ -244,7 +244,7 @@ BillsGrandpa:
 	setevent EVENT_TEMPORARY_UNTIL_MAP_RELOAD_1
 	endtext
 
-.ShowedTogepi:
+.ShowedDemiveemon:
 	scall .ReceiveItem
 	verbosegiveitem SHINY_STONE, iffalse_endtext
 	setevent EVENT_GOT_SHINY_STONE_FROM_BILLS_GRANDPA
@@ -408,7 +408,7 @@ BillsGrandpaSnubbullText:
 	cont "polka dots."
 	done
 
-BillsGrandpaTogepiText:
+BillsGrandpaDemiveemonText:
 	text "Do you know of a"
 	line "#mon that has a"
 

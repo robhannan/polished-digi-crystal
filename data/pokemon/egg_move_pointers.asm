@@ -9,17 +9,17 @@ EggSpeciesMovesPointers::
 	dw SquirtleEggSpeciesMoves          ; Squirtle
 	dw SquirtleEggSpeciesMoves          ; Wartortle
 	dw SquirtleEggSpeciesMoves          ; Blastoise
-	dw CaterpieEggSpeciesMoves          ; Caterpie
-	dw CaterpieEggSpeciesMoves          ; Metapod
-	dw CaterpieEggSpeciesMoves          ; Butterfree
+	dw WormmonEggSpeciesMoves           ; Wormmon
+	dw WormmonEggSpeciesMoves           ; Metapod
+	dw WormmonEggSpeciesMoves           ; Butterfree
 	dw WeedleEggSpeciesMoves            ; Weedle
 	dw WeedleEggSpeciesMoves            ; Kakuna
 	dw WeedleEggSpeciesMoves            ; Beedrill
 	dw PidgeyEggSpeciesMoves            ; Pidgey
 	dw PidgeyEggSpeciesMoves            ; Pidgeotto
 	dw PidgeyEggSpeciesMoves            ; Pidgeot
-	dw RattataPlainEggSpeciesMoves      ; Rattata
-	dw RattataPlainEggSpeciesMoves      ; Raticate
+	dw PunimonPlainEggSpeciesMoves      ; Punimon
+	dw PunimonPlainEggSpeciesMoves      ; Tsunomon
 	dw SpearowEggSpeciesMoves           ; Spearow
 	dw SpearowEggSpeciesMoves           ; Fearow
 	dw EkansEggSpeciesMoves             ; Ekans
@@ -91,9 +91,9 @@ EggSpeciesMovesPointers::
 	dw GrimerPlainEggSpeciesMoves       ; Muk
 	dw ShellderEggSpeciesMoves          ; Shellder
 	dw ShellderEggSpeciesMoves          ; Cloyster
-	dw GastlyEggSpeciesMoves            ; Gastly
-	dw GastlyEggSpeciesMoves            ; Haunter
-	dw GastlyEggSpeciesMoves            ; Gengar
+	dw TsumemonEggSpeciesMoves          ; Tsumemon
+	dw TsumemonEggSpeciesMoves          ; Keramon
+	dw TsumemonEggSpeciesMoves          ; Infermon
 	dw OnixEggSpeciesMoves              ; Onix
 	dw DrowzeeEggSpeciesMoves           ; Drowzee
 	dw DrowzeeEggSpeciesMoves           ; Hypno
@@ -151,19 +151,19 @@ EggSpeciesMovesPointers::
 	dw DratiniEggSpeciesMoves           ; Dragonite
 	dw NoEggSpeciesMoves                ; Mewtwo
 	dw NoEggSpeciesMoves                ; Mew
-	dw ChikoritaEggSpeciesMoves         ; Chikorita
-	dw ChikoritaEggSpeciesMoves         ; Bayleef
-	dw ChikoritaEggSpeciesMoves         ; Meganium
-	dw CyndaquilEggSpeciesMoves         ; Cyndaquil
-	dw CyndaquilEggSpeciesMoves         ; Quilava
-	dw CyndaquilEggSpeciesMoves         ; Typhlosion
-	dw TotodileEggSpeciesMoves          ; Totodile
-	dw TotodileEggSpeciesMoves          ; Croconaw
-	dw TotodileEggSpeciesMoves          ; Feraligatr
+	dw TanemonEggSpeciesMoves           ; Tanemon
+	dw TanemonEggSpeciesMoves           ; Palmon
+	dw TanemonEggSpeciesMoves           ; Togemon
+	dw KoromonEggSpeciesMoves           ; Koromon
+	dw KoromonEggSpeciesMoves           ; Agumon
+	dw KoromonEggSpeciesMoves           ; Typhlosion
+	dw BukamonEggSpeciesMoves           ; Bukamon
+	dw BukamonEggSpeciesMoves           ; Gomamon
+	dw BukamonEggSpeciesMoves           ; Feraligatr
 	dw SentretEggSpeciesMoves           ; Sentret
 	dw SentretEggSpeciesMoves           ; Furret
-	dw HoothootEggSpeciesMoves          ; Hoothoot
-	dw HoothootEggSpeciesMoves          ; Noctowl
+	dw PoromonEggSpeciesMoves           ; Poromon
+	dw PoromonEggSpeciesMoves           ; Noctowl
 	dw LedybaEggSpeciesMoves            ; Ledyba
 	dw LedybaEggSpeciesMoves            ; Ledian
 	dw SpinarakEggSpeciesMoves          ; Spinarak
@@ -174,13 +174,13 @@ EggSpeciesMovesPointers::
 	dw PichuEggSpeciesMoves             ; Pichu
 	dw CleffaEggSpeciesMoves            ; Cleffa
 	dw IgglybuffEggSpeciesMoves         ; Igglybuff
-	dw TogepiEggSpeciesMoves            ; Togepi
-	dw TogepiEggSpeciesMoves            ; Togetic
-	dw NatuEggSpeciesMoves              ; Natu
-	dw NatuEggSpeciesMoves              ; Xatu
-	dw MareepEggSpeciesMoves            ; Mareep
-	dw MareepEggSpeciesMoves            ; Flaaffy
-	dw MareepEggSpeciesMoves            ; Ampharos
+	dw DemiveemonEggSpeciesMoves        ; Demiveemon
+	dw DemiveemonEggSpeciesMoves        ; Veemon
+	dw DemiveemonEggSpeciesMoves        ; Veedramon
+	dw DemiveemonEggSpeciesMoves        ; Exveemon
+	dw DemiveemonEggSpeciesMoves        ; Flamedrmon
+	dw DemiveemonEggSpeciesMoves        ; Raidramon
+	dw AmpharosEggSpeciesMoves          ; Ampharos
 	dw OddishEggSpeciesMoves            ; Bellossom
 	dw AzurillEggSpeciesMoves           ; Marill
 	dw AzurillEggSpeciesMoves           ; Azumarill
@@ -270,7 +270,7 @@ EggSpeciesMovesPointers::
 	dw TangelaEggSpeciesMoves           ; Tangrowth
 	dw ElekidEggSpeciesMoves            ; Electivire
 	dw MagbyEggSpeciesMoves             ; Magmortar
-	dw TogepiEggSpeciesMoves            ; Togekiss
+	dw DemiveemonEggSpeciesMoves        ; Togekiss
 	dw YanmaEggSpeciesMoves             ; Yanmega
 	dw EeveeEggSpeciesMoves             ; Leafeon
 	dw EeveeEggSpeciesMoves             ; Glaceon
@@ -299,8 +299,8 @@ EggSpeciesMovesPointers::
 
 	dw DunsparceEggSpeciesMoves         ; Dundunsparse (Three Segment Form)
 
-	dw RattataAlolanEggSpeciesMoves     ; Rattata (Alolan Form)
-	dw RattataAlolanEggSpeciesMoves     ; Raticate (Alolan Form)
+	dw PunimonAlolanEggSpeciesMoves     ; Punimon (Alolan Form)
+	dw PunimonAlolanEggSpeciesMoves     ; Tsunomon (Alolan Form)
 	dw PichuEggSpeciesMoves             ; Raichu (Alolan Form)
 	dw SandshrewAlolanEggSpeciesMoves   ; Sandshrew (Alolan Form)
 	dw SandshrewAlolanEggSpeciesMoves   ; Sandslash (Alolan Form)
@@ -336,7 +336,7 @@ EggSpeciesMovesPointers::
 	dw GrowlitheHisuianEggSpeciesMoves  ; Arcanine (Hisuian Form)
 	dw VoltorbHisuianEggSpeciesMoves    ; Voltorb (Hisuian Form)
 	dw VoltorbHisuianEggSpeciesMoves    ; Electrode (Hisuian Form)
-	dw CyndaquilEggSpeciesMoves         ; Typhlosion (Hisuian Form)
+	dw KoromonEggSpeciesMoves           ; Typhlosion (Hisuian Form)
 	dw QwilfishHisuianEggSpeciesMoves   ; Qwilfish (Hisuian Form)
 	dw SneaselHisuianEggSpeciesMoves    ; Sneasel (Hisuian Form)
 

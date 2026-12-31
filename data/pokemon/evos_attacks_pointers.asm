@@ -13,7 +13,7 @@ EvosAttacksPointers::
 	dw SquirtleEvosAttacks
 	dw WartortleEvosAttacks
 	dw BlastoiseEvosAttacks
-	dw CaterpieEvosAttacks
+	dw WormmonEvosAttacks
 	dw MetapodEvosAttacks
 	dw ButterfreeEvosAttacks
 	dw WeedleEvosAttacks
@@ -22,8 +22,8 @@ EvosAttacksPointers::
 	dw PidgeyEvosAttacks
 	dw PidgeottoEvosAttacks
 	dw PidgeotEvosAttacks
-	dw RattataPlainEvosAttacks
-	dw RaticatePlainEvosAttacks
+	dw PunimonPlainEvosAttacks
+	dw TsunomonPlainEvosAttacks
 	dw SpearowEvosAttacks
 	dw FearowEvosAttacks
 	dw EkansEvosAttacks
@@ -95,9 +95,9 @@ EvosAttacksPointers::
 	dw MukPlainEvosAttacks
 	dw ShellderEvosAttacks
 	dw CloysterEvosAttacks
-	dw GastlyEvosAttacks
-	dw HaunterEvosAttacks
-	dw GengarEvosAttacks
+	dw TsumemonEvosAttacks
+	dw KeramonEvosAttacks
+	dw InfermonEvosAttacks
 	dw OnixEvosAttacks
 	dw DrowzeeEvosAttacks
 	dw HypnoEvosAttacks
@@ -155,18 +155,18 @@ EvosAttacksPointers::
 	dw DragoniteEvosAttacks
 	dw MewtwoEvosAttacks
 	dw MewEvosAttacks
-	dw ChikoritaEvosAttacks
-	dw BayleefEvosAttacks
-	dw MeganiumEvosAttacks
-	dw CyndaquilEvosAttacks
-	dw QuilavaEvosAttacks
+	dw TanemonEvosAttacks
+	dw PalmonEvosAttacks
+	dw TogemonEvosAttacks
+	dw KoromonEvosAttacks
+	dw AgumonEvosAttacks
 	dw TyphlosionPlainEvosAttacks
-	dw TotodileEvosAttacks
-	dw CroconawEvosAttacks
+	dw BukamonEvosAttacks
+	dw GomamonEvosAttacks
 	dw FeraligatrEvosAttacks
 	dw SentretEvosAttacks
 	dw FurretEvosAttacks
-	dw HoothootEvosAttacks
+	dw PoromonEvosAttacks
 	dw NoctowlEvosAttacks
 	dw LedybaEvosAttacks
 	dw LedianEvosAttacks
@@ -178,12 +178,12 @@ EvosAttacksPointers::
 	dw PichuEvosAttacks
 	dw CleffaEvosAttacks
 	dw IgglybuffEvosAttacks
-	dw TogepiEvosAttacks
-	dw TogeticEvosAttacks
-	dw NatuEvosAttacks
-	dw XatuEvosAttacks
-	dw MareepEvosAttacks
-	dw FlaaffyEvosAttacks
+	dw DemiveemonEvosAttacks
+	dw VeemonEvosAttacks
+	dw VeedramonEvosAttacks
+	dw ExveemonEvosAttacks
+	dw FlamedrmonEvosAttacks
+	dw RaidramonEvosAttacks
 	dw AmpharosEvosAttacks
 	dw BellossomEvosAttacks
 	dw MarillEvosAttacks
@@ -303,8 +303,8 @@ EvosAttacksPointers::
 
 	dw DudunsparceEvosAttacks
 
-	dw RattataAlolanEvosAttacks
-	dw RaticatePlainEvosAttacks ; RaticateAlolan
+	dw PunimonAlolanEvosAttacks
+	dw TsunomonPlainEvosAttacks ; TsunomonAlolan
 	dw RaichuAlolanEvosAttacks
 	dw SandshrewAlolanEvosAttacks
 	dw SandslashAlolanEvosAttacks

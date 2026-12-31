@@ -10,7 +10,7 @@ FootprintPointers::
 	fardw SquirtleFootprint
 	fardw WartortleFootprint
 	fardw BlastoiseFootprint
-	fardw CaterpieFootprint
+	fardw WormmonFootprint
 	fardw MetapodFootprint
 	fardw ButterfreeFootprint
 	fardw WeedleFootprint
@@ -19,8 +19,8 @@ FootprintPointers::
 	fardw PidgeyFootprint
 	fardw PidgeottoFootprint
 	fardw PidgeotFootprint
-	fardw RattataFootprint
-	fardw RaticateFootprint
+	fardw PunimonFootprint
+	fardw TsunomonFootprint
 	fardw SpearowFootprint
 	fardw FearowFootprint
 	fardw EkansFootprint
@@ -92,9 +92,9 @@ FootprintPointers::
 	fardw MukFootprint
 	fardw ShellderFootprint
 	fardw CloysterFootprint
-	fardw GastlyFootprint
-	fardw HaunterFootprint
-	fardw GengarFootprint
+	fardw TsumemonFootprint
+	fardw KeramonFootprint
+	fardw InfermonFootprint
 	fardw OnixFootprint
 	fardw DrowzeeFootprint
 	fardw HypnoFootprint
@@ -152,18 +152,18 @@ FootprintPointers::
 	fardw DragoniteFootprint
 	fardw MewtwoFootprint
 	fardw MewFootprint
-	fardw ChikoritaFootprint
-	fardw BayleefFootprint
-	fardw MeganiumFootprint
-	fardw CyndaquilFootprint
-	fardw QuilavaFootprint
+	fardw TanemonFootprint
+	fardw PalmonFootprint
+	fardw TogemonFootprint
+	fardw KoromonFootprint
+	fardw AgumonFootprint
 	fardw TyphlosionFootprint
-	fardw TotodileFootprint
-	fardw CroconawFootprint
+	fardw BukamonFootprint
+	fardw GomamonFootprint
 	fardw FeraligatrFootprint
 	fardw SentretFootprint
 	fardw FurretFootprint
-	fardw HoothootFootprint
+	fardw PoromonFootprint
 	fardw NoctowlFootprint
 	fardw LedybaFootprint
 	fardw LedianFootprint
@@ -175,12 +175,12 @@ FootprintPointers::
 	fardw PichuFootprint
 	fardw CleffaFootprint
 	fardw IgglybuffFootprint
-	fardw TogepiFootprint
-	fardw TogeticFootprint
-	fardw NatuFootprint
-	fardw XatuFootprint
-	fardw MareepFootprint
-	fardw FlaaffyFootprint
+	fardw DemiveemonFootprint
+	fardw VeemonFootprint
+	fardw VeedramonFootprint
+	fardw ExveemonFootprint
+	fardw FlamedrmonFootprint
+	fardw RaidramonFootprint
 	fardw AmpharosFootprint
 	fardw BellossomFootprint
 	fardw MarillFootprint
@@ -300,8 +300,8 @@ FootprintPointers::
 
 	fardw DudunsparceFootprint
 
-	fardw RattataFootprint
-	fardw RaticateFootprint
+	fardw PunimonFootprint
+	fardw TsunomonFootprint
 	fardw RaichuFootprint
 	fardw SandshrewFootprint
 	fardw SandslashFootprint

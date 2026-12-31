@@ -13,7 +13,7 @@ MiniIconPointers:
 	mini_icon Squirtle
 	mini_icon Wartortle
 	mini_icon Blastoise
-	mini_icon Caterpie
+	mini_icon Wormmon
 	mini_icon Metapod
 	mini_icon Butterfree
 	mini_icon Weedle
@@ -22,8 +22,8 @@ MiniIconPointers:
 	mini_icon Pidgey
 	mini_icon Pidgeotto
 	mini_icon Pidgeot
-	mini_icon Rattata
-	mini_icon Raticate
+	mini_icon Punimon
+	mini_icon Tsunomon
 	mini_icon Spearow
 	mini_icon Fearow
 	mini_icon Ekans
@@ -95,9 +95,9 @@ MiniIconPointers:
 	mini_icon Muk
 	mini_icon Shellder
 	mini_icon Cloyster
-	mini_icon Gastly
-	mini_icon Haunter
-	mini_icon Gengar
+	mini_icon Tsumemon
+	mini_icon Keramon
+	mini_icon Infermon
 	mini_icon Onix
 	mini_icon Drowzee
 	mini_icon Hypno
@@ -155,18 +155,18 @@ MiniIconPointers:
 	mini_icon Dragonite
 	mini_icon Mewtwo
 	mini_icon Mew
-	mini_icon Chikorita
-	mini_icon Bayleef
-	mini_icon Meganium
-	mini_icon Cyndaquil
-	mini_icon Quilava
+	mini_icon Tanemon
+	mini_icon Palmon
+	mini_icon Togemon
+	mini_icon Koromon
+	mini_icon Agumon
 	mini_icon Typhlosion
-	mini_icon Totodile
-	mini_icon Croconaw
+	mini_icon Bukamon
+	mini_icon Gomamon
 	mini_icon Feraligatr
 	mini_icon Sentret
 	mini_icon Furret
-	mini_icon Hoothoot
+	mini_icon Poromon
 	mini_icon Noctowl
 	mini_icon Ledyba
 	mini_icon Ledian
@@ -178,12 +178,12 @@ MiniIconPointers:
 	mini_icon Pichu
 	mini_icon Cleffa
 	mini_icon Igglybuff
-	mini_icon Togepi
-	mini_icon Togetic
-	mini_icon Natu
-	mini_icon Xatu
-	mini_icon Mareep
-	mini_icon Flaaffy
+	mini_icon Demiveemon
+	mini_icon Veemon
+	mini_icon Veedramon
+	mini_icon Exveemon
+	mini_icon Flamedrmon
+	mini_icon Raidramon
 	mini_icon Ampharos
 	mini_icon Bellossom
 	mini_icon Marill
@@ -351,8 +351,8 @@ endr
 
 	mini_icon DudunsparceThreeSegment
 
-	mini_icon RattataAlolan
-	mini_icon RaticateAlolan
+	mini_icon PunimonAlolan
+	mini_icon TsunomonAlolan
 	mini_icon RaichuAlolan
 	mini_icon SandshrewAlolan
 	mini_icon SandslashAlolan

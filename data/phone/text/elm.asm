@@ -502,6 +502,22 @@ ElmPhoneEvoText_Eevee:
 	cont "happy!"
 	prompt
 
+ElmPhoneEvoText_Veemon:
+	text_ram wStringBuffer3
+	line "evolves at level"
+
+	para "30, depending on"
+	line "whether Attack or"
+	cont "Defense is higher."
+
+	para "It also evolves"
+	line "when exposed to a"
+
+	para "Fire Stone,"
+	line "ThunderStone, or"
+	cont "Shiny Stone."
+	prompt
+
 ElmPhoneEvoText_MimeJr:
 	text_ram wStringBuffer3
 	line "evolves when it's"

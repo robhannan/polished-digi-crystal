@@ -135,7 +135,7 @@
 	wildmon 50, GRAVELER
 	wildmon 51, GRAVELER
 	wildmon 51, ONIX
-	wildmon 54, HAUNTER
+	wildmon 54, KERAMON
 	wildmon 51, GOLBAT
 	wildmon 51, GOLBAT
 	end_grass_wildmons
@@ -162,7 +162,7 @@
 	wildmon 50, MAROWAK
 	wildmon 51, GRAVELER
 	wildmon 52, ONIX
-	wildmon 52, HAUNTER
+	wildmon 52, KERAMON
 	wildmon 55, GOLBAT
 	wildmon 52, GRAVELER
 	wildmon 52, STEELIX
@@ -192,8 +192,8 @@
 	wildmon 52, GRAVELER
 	wildmon 54, MACHOKE
 	wildmon 55, GOLBAT
-	wildmon 55, HAUNTER
-	wildmon 56, HAUNTER
+	wildmon 55, KERAMON
+	wildmon 56, KERAMON
 	end_grass_wildmons
 
 	def_grass_wildmons VICTORY_ROAD_1F
@@ -219,7 +219,7 @@
 	wildmon 42, GRAVELER
 	wildmon 41, ONIX
 	wildmon 42, GRAVELER
-	wildmon 44, HAUNTER
+	wildmon 44, KERAMON
 	wildmon 46, STEELIX
 	wildmon 45, RHYDON
 	end_grass_wildmons
@@ -247,7 +247,7 @@
 	wildmon 45, GRAVELER
 	wildmon 44, ONIX
 	wildmon 45, GRAVELER
-	wildmon 47, HAUNTER
+	wildmon 47, KERAMON
 	wildmon 49, STEELIX
 	wildmon 48, RHYDON
 	end_grass_wildmons
@@ -275,7 +275,7 @@
 	wildmon 47, GRAVELER
 	wildmon 46, ONIX
 	wildmon 47, GRAVELER
-	wildmon 48, HAUNTER
+	wildmon 48, KERAMON
 	wildmon 51, STEELIX
 	wildmon 50, RHYDON
 	end_grass_wildmons
@@ -284,26 +284,26 @@
 	db 4 percent ; encounter rate
 	; morn
 	wildmon 22, ZUBAT
-	wildmon 22, RATICATE
+	wildmon 22, TSUNOMON
 	wildmon 24, GOLBAT
 	wildmon 21, SLOWPOKE
-	wildmon 20, RATTATA
+	wildmon 20, PUNIMON
 	wildmon 23, SLOWPOKE
 	wildmon 23, SLOWPOKE
 	; day
 	wildmon 22, ZUBAT
-	wildmon 22, RATICATE
+	wildmon 22, TSUNOMON
 	wildmon 24, GOLBAT
 	wildmon 21, SLOWPOKE
-	wildmon 20, RATTATA
+	wildmon 20, PUNIMON
 	wildmon 23, SLOWPOKE
 	wildmon 23, SLOWPOKE
 	; nite
 	wildmon 22, ZUBAT
-	wildmon 22, RATICATE
+	wildmon 22, TSUNOMON
 	wildmon 24, GOLBAT
 	wildmon 21, SLOWPOKE
-	wildmon 20, RATTATA
+	wildmon 20, PUNIMON
 	wildmon 23, SLOWPOKE
 	wildmon 23, SLOWPOKE
 	end_grass_wildmons
@@ -312,7 +312,7 @@
 	db 10 percent ; encounter rate
 	; morn
 	wildmon 56, PIDGEOTTO
-	wildmon 56, RATICATE
+	wildmon 56, TSUNOMON
 	wildmon 57, FURRET
 	wildmon 57, PIDGEOTTO
 	wildmon 59, FURRET
@@ -320,7 +320,7 @@
 	wildmon 60, PIDGEOT
 	; day
 	wildmon 56, PIDGEOTTO
-	wildmon 56, RATICATE
+	wildmon 56, TSUNOMON
 	wildmon 57, FURRET
 	wildmon 57, PIDGEOTTO
 	wildmon 59, FURRET
@@ -328,10 +328,10 @@
 	wildmon 60, PIDGEOT
 	; nite
 	wildmon 56, NOCTOWL
-	wildmon 56, RATICATE
-	wildmon 57, RATICATE
+	wildmon 56, TSUNOMON
+	wildmon 57, TSUNOMON
 	wildmon 57, NOCTOWL
-	wildmon 59, RATICATE
+	wildmon 59, TSUNOMON
 	wildmon 60, NOCTOWL
 	wildmon 60, NOCTOWL
 	end_grass_wildmons
@@ -424,7 +424,7 @@
 	db 10 percent ; encounter rate
 	; morn
 	wildmon 52, FEAROW
-	wildmon 52, RATICATE
+	wildmon 52, TSUNOMON
 	wildmon 54, ARBOK, ARBOK_KANTO_FORM
 	wildmon 55, SANDSLASH
 	wildmon 55, ARBOK, ARBOK_KANTO_FORM
@@ -432,18 +432,18 @@
 	wildmon 55, WIGGLYTUFF
 	; day
 	wildmon 52, FEAROW
-	wildmon 52, RATICATE
+	wildmon 52, TSUNOMON
 	wildmon 54, ARBOK, ARBOK_KANTO_FORM
 	wildmon 55, SANDSLASH
 	wildmon 55, ARBOK, ARBOK_KANTO_FORM
 	wildmon 57, JIGGLYPUFF
 	wildmon 55, WIGGLYTUFF
 	; nite
-	wildmon 52, RATICATE
-	wildmon 52, RATICATE
-	wildmon 54, RATICATE
+	wildmon 52, TSUNOMON
+	wildmon 52, TSUNOMON
+	wildmon 54, TSUNOMON
 	wildmon 55, GOLBAT
-	wildmon 55, RATICATE
+	wildmon 55, TSUNOMON
 	wildmon 57, CLEFAIRY
 	wildmon 55, CLEFABLE
 	end_grass_wildmons
@@ -452,7 +452,7 @@
 	db 10 percent ; encounter rate
 	; morn
 	wildmon 54, FEAROW
-	wildmon 54, RATICATE
+	wildmon 54, TSUNOMON
 	wildmon 56, ARBOK, ARBOK_KANTO_FORM
 	wildmon 57, SANDSLASH
 	wildmon 57, ARBOK, ARBOK_KANTO_FORM
@@ -460,18 +460,18 @@
 	wildmon 59, PRIMEAPE
 	; day
 	wildmon 54, FEAROW
-	wildmon 54, RATICATE
+	wildmon 54, TSUNOMON
 	wildmon 56, ARBOK, ARBOK_KANTO_FORM
 	wildmon 57, SANDSLASH
 	wildmon 57, ARBOK, ARBOK_KANTO_FORM
 	wildmon 58, PRIMEAPE
 	wildmon 59, PRIMEAPE
 	; nite
-	wildmon 54, RATICATE
-	wildmon 54, RATICATE
-	wildmon 56, RATICATE
+	wildmon 54, TSUNOMON
+	wildmon 54, TSUNOMON
+	wildmon 56, TSUNOMON
 	wildmon 57, GOLBAT
-	wildmon 57, RATICATE
+	wildmon 57, TSUNOMON
 	wildmon 58, CLEFAIRY
 	wildmon 59, CLEFABLE
 	end_grass_wildmons
@@ -507,7 +507,7 @@
 	def_grass_wildmons ROUTE_6
 	db 10 percent ; encounter rate
 	; morn
-	wildmon 45, RATICATE
+	wildmon 45, TSUNOMON
 	wildmon 45, GRANBULL
 	wildmon 46, MAGNETON
 	wildmon 47, PRIMEAPE
@@ -515,7 +515,7 @@
 	wildmon 47, GRANBULL
 	wildmon 47, WIGGLYTUFF
 	; day
-	wildmon 45, RATICATE
+	wildmon 45, TSUNOMON
 	wildmon 45, GRANBULL
 	wildmon 46, MAGNETON
 	wildmon 47, PRIMEAPE
@@ -528,27 +528,27 @@
 	wildmon 46, MAGNETON
 	wildmon 47, PSYDUCK
 	wildmon 50, JIGGLYPUFF
-	wildmon 47, RATICATE
+	wildmon 47, TSUNOMON
 	wildmon 47, WIGGLYTUFF
 	end_grass_wildmons
 
 	def_grass_wildmons ROUTE_7
 	db 10 percent ; encounter rate
 	; morn
-	wildmon 49, RATICATE
+	wildmon 49, TSUNOMON
 	wildmon 49, FEAROW
 	wildmon 51, GRANBULL
 	wildmon 54, VULPIX
 	wildmon 54, JIGGLYPUFF
-	wildmon 52, RATICATE
+	wildmon 52, TSUNOMON
 	wildmon 51, WIGGLYTUFF
 	; day
-	wildmon 49, RATICATE
+	wildmon 49, TSUNOMON
 	wildmon 49, FEAROW
 	wildmon 51, GRANBULL
 	wildmon 54, VULPIX
 	wildmon 54, JIGGLYPUFF
-	wildmon 52, RATICATE
+	wildmon 52, TSUNOMON
 	wildmon 51, WIGGLYTUFF
 	; nite
 	wildmon 49, PERSIAN
@@ -582,7 +582,7 @@
 	wildmon 48, PERSIAN
 	wildmon 51, NOCTOWL
 	wildmon 53, KADABRA
-	wildmon 53, HAUNTER
+	wildmon 53, KERAMON
 	wildmon 53, VULPIX
 	wildmon 50, KADABRA
 	wildmon 50, KADABRA
@@ -591,7 +591,7 @@
 	def_grass_wildmons ROUTE_9
 	db 10 percent ; encounter rate
 	; morn
-	wildmon 48, RATICATE
+	wildmon 48, TSUNOMON
 	wildmon 47, FEAROW
 	wildmon 49, PRIMEAPE
 	wildmon 50, NIDORINA
@@ -599,7 +599,7 @@
 	wildmon 52, MAROWAK
 	wildmon 52, PRIMEAPE
 	; day
-	wildmon 48, RATICATE
+	wildmon 48, TSUNOMON
 	wildmon 47, FEAROW
 	wildmon 49, PRIMEAPE
 	wildmon 50, NIDORINA
@@ -607,13 +607,13 @@
 	wildmon 52, MAROWAK
 	wildmon 52, PRIMEAPE
 	; nite
-	wildmon 48, RATICATE
+	wildmon 48, TSUNOMON
 	wildmon 47, VENOMOTH
-	wildmon 49, RATICATE
+	wildmon 49, TSUNOMON
 	wildmon 50, VENOMOTH
 	wildmon 50, GOLBAT
 	wildmon 52, MAROWAK
-	wildmon 52, RATICATE
+	wildmon 52, TSUNOMON
 	end_grass_wildmons
 
 	def_grass_wildmons ROUTE_10_NORTH
@@ -621,7 +621,7 @@
 	; morn
 	wildmon 47, FEAROW
 	wildmon 49, ELECTRODE
-	wildmon 47, RATICATE
+	wildmon 47, TSUNOMON
 	wildmon 48, MAGNETON
 	wildmon 49, MAROWAK
 	wildmon 50, ELECTABUZZ
@@ -629,7 +629,7 @@
 	; day
 	wildmon 47, FEAROW
 	wildmon 49, ELECTRODE
-	wildmon 47, RATICATE
+	wildmon 47, TSUNOMON
 	wildmon 48, MAGNETON
 	wildmon 49, MAROWAK
 	wildmon 50, ELECTABUZZ
@@ -637,7 +637,7 @@
 	; nite
 	wildmon 47, VENOMOTH
 	wildmon 49, ELECTRODE
-	wildmon 47, RATICATE
+	wildmon 47, TSUNOMON
 	wildmon 48, MAGNETON
 	wildmon 49, GOLBAT
 	wildmon 50, ELECTABUZZ
@@ -648,7 +648,7 @@
 	db 10 percent ; encounter rate
 	; morn
 	wildmon 53, SKIPLOOM
-	wildmon 48, RATICATE
+	wildmon 48, TSUNOMON
 	wildmon 50, MAGNETON
 	wildmon 51, PIDGEOTTO
 	wildmon 51, SANDSLASH
@@ -656,7 +656,7 @@
 	wildmon 53, SUNFLORA
 	; day
 	wildmon 53, SKIPLOOM
-	wildmon 48, RATICATE
+	wildmon 48, TSUNOMON
 	wildmon 50, MAGNETON
 	wildmon 51, PIDGEOTTO
 	wildmon 51, SANDSLASH
@@ -667,7 +667,7 @@
 	wildmon 48, MEOWTH
 	wildmon 50, MAGNEMITE
 	wildmon 51, NOCTOWL
-	wildmon 51, RATICATE
+	wildmon 51, TSUNOMON
 	wildmon 51, HYPNO
 	wildmon 51, HYPNO
 	end_grass_wildmons
@@ -759,23 +759,23 @@
 	def_grass_wildmons LUCKY_ISLAND
 	db 10 percent ; encounter rate
 	; morn
-	wildmon LEVEL_FROM_BADGES - 1, TOGETIC
+	wildmon LEVEL_FROM_BADGES - 1, VEEMON
 	wildmon LEVEL_FROM_BADGES - 2, CHANSEY
 	wildmon LEVEL_FROM_BADGES + 0, CHANSEY
 	wildmon LEVEL_FROM_BADGES - 3, HAPPINY
 	wildmon LEVEL_FROM_BADGES - 3, HAPPINY
-	wildmon LEVEL_FROM_BADGES - 3, TOGEPI
+	wildmon LEVEL_FROM_BADGES - 3, DEMIVEEMON
 	wildmon LEVEL_FROM_BADGES + 2, BLISSEY
 	; day
-	wildmon LEVEL_FROM_BADGES - 1, TOGETIC
+	wildmon LEVEL_FROM_BADGES - 1, VEEMON
 	wildmon LEVEL_FROM_BADGES - 2, CHANSEY
 	wildmon LEVEL_FROM_BADGES + 0, CHANSEY
 	wildmon LEVEL_FROM_BADGES - 3, HAPPINY
 	wildmon LEVEL_FROM_BADGES - 3, HAPPINY
-	wildmon LEVEL_FROM_BADGES - 3, TOGEPI
+	wildmon LEVEL_FROM_BADGES - 3, DEMIVEEMON
 	wildmon LEVEL_FROM_BADGES + 2, BLISSEY
 	; nite
-	wildmon LEVEL_FROM_BADGES - 1, TOGETIC
+	wildmon LEVEL_FROM_BADGES - 1, VEEMON
 	wildmon LEVEL_FROM_BADGES - 2, CHANSEY
 	wildmon LEVEL_FROM_BADGES + 0, CHANSEY
 	wildmon LEVEL_FROM_BADGES - 3, MEOWTH, ALOLAN_FORM
@@ -887,9 +887,9 @@
 	wildmon 55, MUK
 	wildmon 57, MUK
 	; nite
-	wildmon 52, RATICATE
+	wildmon 52, TSUNOMON
 	wildmon 56, NOCTOWL
-	wildmon 53, RATICATE
+	wildmon 53, TSUNOMON
 	wildmon 54, MURKROW
 	wildmon 54, MURKROW
 	wildmon 55, MUK
@@ -915,9 +915,9 @@
 	wildmon 55, MUK
 	wildmon 57, MUK
 	; nite
-	wildmon 52, RATICATE
+	wildmon 52, TSUNOMON
 	wildmon 56, NOCTOWL
-	wildmon 53, RATICATE
+	wildmon 53, TSUNOMON
 	wildmon 54, MURKROW
 	wildmon 54, MURKROW
 	wildmon 55, MUK
@@ -928,25 +928,25 @@
 	db 6 percent ; encounter rate
 	; morn
 	wildmon 57, TANGELA
-	wildmon 55, RATICATE
+	wildmon 55, TSUNOMON
 	wildmon 58, TANGELA
-	wildmon 56, RATICATE
+	wildmon 56, TSUNOMON
 	wildmon 58, MR__MIME
 	wildmon 59, MR__MIME
 	wildmon 60, MR__MIME
 	; day
 	wildmon 57, TANGELA
-	wildmon 55, RATICATE
+	wildmon 55, TSUNOMON
 	wildmon 58, TANGELA
-	wildmon 56, RATICATE
+	wildmon 56, TSUNOMON
 	wildmon 58, MR__MIME
 	wildmon 59, MR__MIME
 	wildmon 60, MR__MIME
 	; nite
 	wildmon 57, TANGELA
-	wildmon 55, RATICATE
+	wildmon 55, TSUNOMON
 	wildmon 58, TANGELA
-	wildmon 56, RATICATE
+	wildmon 56, TSUNOMON
 	wildmon 58, TANGELA
 	wildmon 59, TANGELA
 	wildmon 60, TANGELA
@@ -955,7 +955,7 @@
 	def_grass_wildmons ROUTE_22
 	db 10 percent ; encounter rate
 	; morn
-	wildmon 56, RATICATE
+	wildmon 56, TSUNOMON
 	wildmon 56, FEAROW
 	wildmon 58, NIDORINO
 	wildmon 58, NIDORINA
@@ -963,7 +963,7 @@
 	wildmon 59, PONYTA
 	wildmon 60, PONYTA
 	; day
-	wildmon 56, RATICATE
+	wildmon 56, TSUNOMON
 	wildmon 56, FEAROW
 	wildmon 58, NIDORINO
 	wildmon 58, NIDORINA
@@ -971,12 +971,12 @@
 	wildmon 59, PONYTA
 	wildmon 60, PONYTA
 	; nite
-	wildmon 56, RATICATE
+	wildmon 56, TSUNOMON
 	wildmon 56, POLIWHIRL
 	wildmon 58, NIDORINO
 	wildmon 58, NIDORINA
-	wildmon 59, RATICATE
-	wildmon 59, RATICATE
+	wildmon 59, TSUNOMON
+	wildmon 59, TSUNOMON
 	wildmon 60, POLIWHIRL
 	end_grass_wildmons
 
@@ -1000,8 +1000,8 @@
 	wildmon 42, DITTO
 	; nite
 	wildmon 37, NOCTOWL
-	wildmon 38, RATICATE
-	wildmon 38, RATICATE
+	wildmon 38, TSUNOMON
+	wildmon 38, TSUNOMON
 	wildmon 39, QUAGSIRE
 	wildmon 39, QUAGSIRE
 	wildmon 40, QUAGSIRE
@@ -1070,7 +1070,7 @@
 	wildmon 38, DODUO
 	wildmon 38, SANDSLASH
 	wildmon 41, PONYTA
-	wildmon 40, RATICATE
+	wildmon 40, TSUNOMON
 	wildmon 39, DODUO
 	wildmon 40, ARBOK, ARBOK_KANTO_FORM
 	wildmon 41, ARBOK, ARBOK_KANTO_FORM
@@ -1078,15 +1078,15 @@
 	wildmon 38, DODUO
 	wildmon 38, SANDSLASH
 	wildmon 41, PONYTA
-	wildmon 40, RATICATE
+	wildmon 40, TSUNOMON
 	wildmon 39, DODUO
 	wildmon 40, ARBOK, ARBOK_KANTO_FORM
 	wildmon 41, ARBOK, ARBOK_KANTO_FORM
 	; nite
 	wildmon 38, NOCTOWL
-	wildmon 38, RATICATE
+	wildmon 38, TSUNOMON
 	wildmon 41, NOCTOWL
-	wildmon 40, RATICATE
+	wildmon 40, TSUNOMON
 	wildmon 39, QUAGSIRE
 	wildmon 40, QUAGSIRE
 	wildmon 41, QUAGSIRE
@@ -1097,7 +1097,7 @@
 	; morn
 	wildmon 37, DODUO
 	wildmon 37, ARBOK, ARBOK_KANTO_FORM
-	wildmon 39, RATICATE
+	wildmon 39, TSUNOMON
 	wildmon 39, DODUO
 	wildmon 41, PONYTA
 	wildmon 39, DODRIO
@@ -1105,7 +1105,7 @@
 	; day
 	wildmon 37, DODUO
 	wildmon 37, ARBOK, ARBOK_KANTO_FORM
-	wildmon 39, RATICATE
+	wildmon 39, TSUNOMON
 	wildmon 39, DODUO
 	wildmon 41, PONYTA
 	wildmon 39, DODRIO
@@ -1113,7 +1113,7 @@
 	; nite
 	wildmon 37, QUAGSIRE
 	wildmon 37, NOCTOWL
-	wildmon 39, RATICATE
+	wildmon 39, TSUNOMON
 	wildmon 39, QUAGSIRE
 	wildmon 41, NOCTOWL
 	wildmon 39, NOCTOWL
@@ -1227,7 +1227,7 @@
 	wildmon 67, PARASECT
 	wildmon 68, MACHAMP
 	wildmon 69, MAGNEZONE
-	wildmon 70, GENGAR
+	wildmon 70, INFERMON
 	wildmon 69, ELECTRODE
 	wildmon 72, DITTO
 	end_grass_wildmons
@@ -1255,7 +1255,7 @@
 	wildmon 69, MAGNEZONE
 	wildmon 70, MACHAMP
 	wildmon 71, GOLEM
-	wildmon 72, GENGAR
+	wildmon 72, INFERMON
 	wildmon 71, RAICHU
 	wildmon 74, DITTO
 	end_grass_wildmons
@@ -1282,10 +1282,10 @@
 	wildmon 49, GOLBAT
 	wildmon 50, GRAVELER, ALOLAN_FORM
 	wildmon 50, MAGNETON
-	wildmon 51, HAUNTER
+	wildmon 51, KERAMON
 	wildmon 51, GOLBAT
 	wildmon 54, DUNSPARCE
-	wildmon 51, HAUNTER
+	wildmon 51, KERAMON
 	end_grass_wildmons
 
 	def_grass_wildmons DIM_CAVE_2F
@@ -1310,10 +1310,10 @@
 	wildmon 51, GOLBAT
 	wildmon 50, GRAVELER, ALOLAN_FORM
 	wildmon 52, GOLBAT
-	wildmon 52, HAUNTER
+	wildmon 52, KERAMON
 	wildmon 51, DUNSPARCE
 	wildmon 55, GOLBAT
-	wildmon 52, HAUNTER
+	wildmon 52, KERAMON
 	end_grass_wildmons
 
 	def_grass_wildmons DIM_CAVE_3F
@@ -1339,9 +1339,9 @@
 	wildmon 54, GRAVELER, ALOLAN_FORM
 	wildmon 52, GOLBAT
 	wildmon 54, DUNSPARCE
-	wildmon 55, HAUNTER
+	wildmon 55, KERAMON
 	wildmon 56, GOLBAT
-	wildmon 56, HAUNTER
+	wildmon 56, KERAMON
 	end_grass_wildmons
 
 	def_grass_wildmons DIM_CAVE_4F
@@ -1366,10 +1366,10 @@
 	wildmon 51, SNEASEL, HISUIAN_FORM
 	wildmon 50, GOLBAT
 	wildmon 52, GRAVELER, ALOLAN_FORM
-	wildmon 52, HAUNTER
+	wildmon 52, KERAMON
 	wildmon 51, DUNSPARCE
 	wildmon 55, GOLBAT
-	wildmon 52, HAUNTER
+	wildmon 52, KERAMON
 	end_grass_wildmons
 
 	def_grass_wildmons DIM_CAVE_5F
@@ -1394,35 +1394,35 @@
 	wildmon 49, GOLBAT
 	wildmon 50, SNEASEL, HISUIAN_FORM
 	wildmon 50, GRAVELER, ALOLAN_FORM
-	wildmon 51, HAUNTER
+	wildmon 51, KERAMON
 	wildmon 51, GOLBAT
-	wildmon 54, HAUNTER
+	wildmon 54, KERAMON
 	wildmon 51, DUNSPARCE
 	end_grass_wildmons
 
 	def_grass_wildmons SOUL_HOUSE_B1F
 	db 6 percent ; encounter rate
 	; morn
-	wildmon 47, GASTLY
-	wildmon 48, GASTLY
-	wildmon 48, HAUNTER
-	wildmon 49, HAUNTER
+	wildmon 47, TSUMEMON
+	wildmon 48, TSUMEMON
+	wildmon 48, KERAMON
+	wildmon 49, KERAMON
 	wildmon 49, MISDREAVUS
 	wildmon 49, MAROWAK
 	wildmon 50, MISMAGIUS
 	; day
-	wildmon 47, GASTLY
-	wildmon 48, GASTLY
-	wildmon 48, HAUNTER
-	wildmon 49, HAUNTER
+	wildmon 47, TSUMEMON
+	wildmon 48, TSUMEMON
+	wildmon 48, KERAMON
+	wildmon 49, KERAMON
 	wildmon 49, MISDREAVUS
 	wildmon 49, MAROWAK
 	wildmon 50, MISMAGIUS
 	; nite
-	wildmon 47, GASTLY
-	wildmon 48, GASTLY
-	wildmon 48, HAUNTER
-	wildmon 49, HAUNTER
+	wildmon 47, TSUMEMON
+	wildmon 48, TSUMEMON
+	wildmon 48, KERAMON
+	wildmon 49, KERAMON
 	wildmon 49, MISDREAVUS
 	wildmon 49, MAROWAK
 	wildmon 50, MISMAGIUS
@@ -1431,26 +1431,26 @@
 	def_grass_wildmons SOUL_HOUSE_B2F
 	db 6 percent ; encounter rate
 	; morn
-	wildmon 48, GASTLY
-	wildmon 49, GASTLY
-	wildmon 49, HAUNTER
-	wildmon 50, HAUNTER
+	wildmon 48, TSUMEMON
+	wildmon 49, TSUMEMON
+	wildmon 49, KERAMON
+	wildmon 50, KERAMON
 	wildmon 50, MISDREAVUS
 	wildmon 50, MAROWAK
 	wildmon 51, MISMAGIUS
 	; day
-	wildmon 48, GASTLY
-	wildmon 49, GASTLY
-	wildmon 49, HAUNTER
-	wildmon 50, HAUNTER
+	wildmon 48, TSUMEMON
+	wildmon 49, TSUMEMON
+	wildmon 49, KERAMON
+	wildmon 50, KERAMON
 	wildmon 50, MISDREAVUS
 	wildmon 50, MAROWAK
 	wildmon 51, MISMAGIUS
 	; nite
-	wildmon 48, GASTLY
-	wildmon 49, GASTLY
-	wildmon 49, HAUNTER
-	wildmon 50, HAUNTER
+	wildmon 48, TSUMEMON
+	wildmon 49, TSUMEMON
+	wildmon 49, KERAMON
+	wildmon 50, KERAMON
 	wildmon 50, MISDREAVUS
 	wildmon 50, MAROWAK
 	wildmon 51, MISMAGIUS
@@ -1459,24 +1459,24 @@
 	def_grass_wildmons SOUL_HOUSE_B3F
 	db 4 percent ; encounter rate
 	; morn
-	wildmon 49, GASTLY
-	wildmon 50, HAUNTER
+	wildmon 49, TSUMEMON
+	wildmon 50, KERAMON
 	wildmon 50, MISDREAVUS
 	wildmon 49, VULPIX
 	wildmon 51, MAROWAK
 	wildmon 52, NINETALES
 	wildmon 52, MISMAGIUS
 	; day
-	wildmon 49, GASTLY
-	wildmon 50, HAUNTER
+	wildmon 49, TSUMEMON
+	wildmon 50, KERAMON
 	wildmon 50, MISDREAVUS
 	wildmon 49, VULPIX
 	wildmon 51, MAROWAK
 	wildmon 52, NINETALES
 	wildmon 52, MISMAGIUS
 	; nite
-	wildmon 49, GASTLY
-	wildmon 50, HAUNTER
+	wildmon 49, TSUMEMON
+	wildmon 50, KERAMON
 	wildmon 50, MISDREAVUS
 	wildmon 49, VULPIX
 	wildmon 51, MAROWAK
@@ -1631,7 +1631,7 @@
 	wildmon 60, KINGLER
 	wildmon 58, CORSOLA, GALARIAN_FORM
 	wildmon 59, CORSOLA, GALARIAN_FORM
-	wildmon 59, HAUNTER
+	wildmon 59, KERAMON
 	wildmon 61, KINGLER
 	wildmon 62, KINGLER
 	; day
@@ -1639,7 +1639,7 @@
 	wildmon 60, KINGLER
 	wildmon 58, CORSOLA, GALARIAN_FORM
 	wildmon 59, CORSOLA, GALARIAN_FORM
-	wildmon 59, HAUNTER
+	wildmon 59, KERAMON
 	wildmon 61, KINGLER
 	wildmon 62, KINGLER
 	; nite
@@ -1647,7 +1647,7 @@
 	wildmon 60, KINGLER
 	wildmon 58, CORSOLA, GALARIAN_FORM
 	wildmon 59, CORSOLA, GALARIAN_FORM
-	wildmon 59, HAUNTER
+	wildmon 59, KERAMON
 	wildmon 61, KINGLER
 	wildmon 62, KINGLER
 	end_grass_wildmons
@@ -1657,7 +1657,7 @@
 	; morn
 	wildmon 57, MISDREAVUS
 	wildmon 60, CORSOLA, GALARIAN_FORM
-	wildmon 58, HAUNTER
+	wildmon 58, KERAMON
 	wildmon 59, GOLBAT
 	wildmon 61, GOLBAT
 	wildmon 62, CURSOLA
@@ -1665,7 +1665,7 @@
 	; day
 	wildmon 57, MISDREAVUS
 	wildmon 60, CORSOLA, GALARIAN_FORM
-	wildmon 58, HAUNTER
+	wildmon 58, KERAMON
 	wildmon 59, GOLBAT
 	wildmon 61, GOLBAT
 	wildmon 62, CURSOLA
@@ -1673,7 +1673,7 @@
 	; nite
 	wildmon 57, MISDREAVUS
 	wildmon 60, CORSOLA, GALARIAN_FORM
-	wildmon 58, HAUNTER
+	wildmon 58, KERAMON
 	wildmon 59, GOLBAT
 	wildmon 61, GOLBAT
 	wildmon 62, CURSOLA
@@ -1823,7 +1823,7 @@
 	def_grass_wildmons POKEMON_MANSION_1F
 	db 4 percent ; encounter rate
 	; morn
-	wildmon 58, RATICATE
+	wildmon 58, TSUNOMON
 	wildmon 56, WEEZING
 	wildmon 57, MUK
 	wildmon 59, ARCANINE
@@ -1831,7 +1831,7 @@
 	wildmon 60, RAPIDASH
 	wildmon 60, RAPIDASH
 	; day
-	wildmon 58, RATICATE
+	wildmon 58, TSUNOMON
 	wildmon 56, WEEZING
 	wildmon 57, MUK
 	wildmon 59, ARCANINE
@@ -1839,7 +1839,7 @@
 	wildmon 60, RAPIDASH
 	wildmon 60, RAPIDASH
 	; nite
-	wildmon 58, HAUNTER
+	wildmon 58, KERAMON
 	wildmon 56, WEEZING
 	wildmon 57, MUK
 	wildmon 59, HOUNDOOM
@@ -1851,7 +1851,7 @@
 	def_grass_wildmons POKEMON_MANSION_B1F
 	db 4 percent ; encounter rate
 	; morn
-	wildmon 58, RATICATE
+	wildmon 58, TSUNOMON
 	wildmon 56, WEEZING
 	wildmon 57, MUK
 	wildmon 59, ARCANINE
@@ -1859,7 +1859,7 @@
 	wildmon 60, DITTO
 	wildmon 60, DITTO
 	; day
-	wildmon 58, RATICATE
+	wildmon 58, TSUNOMON
 	wildmon 56, WEEZING
 	wildmon 57, MUK
 	wildmon 59, ARCANINE
@@ -1867,7 +1867,7 @@
 	wildmon 60, DITTO
 	wildmon 60, DITTO
 	; nite
-	wildmon 58, HAUNTER
+	wildmon 58, KERAMON
 	wildmon 56, WEEZING
 	wildmon 57, MUK
 	wildmon 59, MAGMAR
@@ -1896,7 +1896,7 @@
 	wildmon 62, MAGMAR
 	; nite
 	wildmon 56, KOFFING
-	wildmon 58, GASTLY
+	wildmon 58, TSUMEMON
 	wildmon 57, GRAVELER
 	wildmon 59, SLUGMA
 	wildmon 60, MAGCARGO
@@ -1923,7 +1923,7 @@
 	wildmon 63, STEELIX
 	wildmon 64, STEELIX
 	; nite
-	wildmon 58, HAUNTER
+	wildmon 58, KERAMON
 	wildmon 60, GRAVELER
 	wildmon 59, WEEZING
 	wildmon 61, MAGCARGO
@@ -1956,8 +1956,8 @@
 	wildmon 61, DUGTRIO, ALOLAN_FORM
 	wildmon 63, MAGMAR
 	wildmon 64, STEELIX
-	wildmon 65, GENGAR
-	wildmon 66, GENGAR
+	wildmon 65, INFERMON
+	wildmon 66, INFERMON
 	end_grass_wildmons
 
 	db -1 ; end

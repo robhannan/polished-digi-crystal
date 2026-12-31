@@ -148,10 +148,10 @@ UndergroundRivalBattleScript2:
 	playmusic MUSIC_RIVAL_ENCOUNTER
 	showtext UndergroundRivalBeforeText
 	setevent EVENT_RIVAL_GOLDENROD_UNDERGROUND
-	checkevent EVENT_GOT_TOTODILE_FROM_ELM
-	iftruefwd .Totodile
-	checkevent EVENT_GOT_CHIKORITA_FROM_ELM
-	iftruefwd .Chikorita
+	checkevent EVENT_GOT_BUKAMON_FROM_ELM
+	iftruefwd .Bukamon
+	checkevent EVENT_GOT_TANEMON_FROM_ELM
+	iftruefwd .Tanemon
 	winlosstext UndergroundRivalWinText, UndergroundRivalLossText
 	loadtrainer RIVAL1, RIVAL1_12
 	startbattle
@@ -159,7 +159,7 @@ UndergroundRivalBattleScript2:
 	reloadmapafterbattle
 	sjumpfwd .FinishRivalBattle
 
-.Totodile:
+.Bukamon:
 	winlosstext UndergroundRivalWinText, UndergroundRivalLossText
 	setlasttalked GOLDENRODUNDERGROUNDSWITCHROOM_RIVAL
 	loadtrainer RIVAL1, RIVAL1_10
@@ -168,7 +168,7 @@ UndergroundRivalBattleScript2:
 	reloadmapafterbattle
 	sjumpfwd .FinishRivalBattle
 
-.Chikorita:
+.Tanemon:
 	winlosstext UndergroundRivalWinText, UndergroundRivalLossText
 	setlasttalked GOLDENRODUNDERGROUNDSWITCHROOM_RIVAL
 	loadtrainer RIVAL1, RIVAL1_11

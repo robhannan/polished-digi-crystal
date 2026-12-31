@@ -2726,11 +2726,11 @@ BillsPC_CanReleaseMon:
 	ld a, RELEASE_EGG
 	ret z
 
-	; Releasing Eggs is allowed after Togepi hatches, with different flavor text.
-	eventflagcheck EVENT_TOGEPI_HATCHED
-	ld a, RELEASE_EGG_BEFORE_TOGEPI
+	; Releasing Eggs is allowed after Demiveemon hatches, with different flavor text.
+	eventflagcheck EVENT_DEMIVEEMON_HATCHED
+	ld a, RELEASE_EGG_BEFORE_DEMIVEEMON
 	ret z
-	assert RELEASE_EGG_BEFORE_TOGEPI - 1 == RELEASE_EGG
+	assert RELEASE_EGG_BEFORE_DEMIVEEMON - 1 == RELEASE_EGG
 	dec a
 	ret
 
@@ -2873,7 +2873,7 @@ BillsPC_ReleaseAll:
 	prompt
 
 ; The only possible reason a Pokémon cannot be released is if it is an Egg *and*
-; you have not hatched the Mystery Egg (Togepi) yet. As such, if the .NothingReleased
+; you have not hatched the Mystery Egg (Demiveemon) yet. As such, if the .NothingReleased
 ; or .TheRestWasnt messages are printed, it's because Eggs can't be released *yet*,
 ; so they're accurate.
 
@@ -2900,7 +2900,7 @@ BillsPC_Release:
 	ld hl, BillsPC_LastPartyMon
 	jmp z, BillsPC_PrintText
 
-	cp RELEASE_EGG_BEFORE_TOGEPI
+	cp RELEASE_EGG_BEFORE_DEMIVEEMON
 	ld hl, BillsPC_MysteriousEgg
 	jmp z, BillsPC_PrintText
 

@@ -143,19 +143,19 @@ DayCareLadyScript:
 	iftruefwd .NoLyrasEgg
 	writetext DayCareLadyText_GiveLyrasEgg
 	promptbutton
-	checkevent EVENT_GOT_TOTODILE_FROM_ELM
-	iftruefwd .GiveCyndaquilEgg
-	checkevent EVENT_GOT_CHIKORITA_FROM_ELM
-	iftruefwd .GiveTotodileEgg
-	giveegg CHIKORITA
+	checkevent EVENT_GOT_BUKAMON_FROM_ELM
+	iftruefwd .GiveKoromonEgg
+	checkevent EVENT_GOT_TANEMON_FROM_ELM
+	iftruefwd .GiveBukamonEgg
+	giveegg TANEMON
 	sjumpfwd .GotLyrasEgg
 
-.GiveCyndaquilEgg:
-	giveegg CYNDAQUIL
+.GiveKoromonEgg:
+	giveegg KOROMON
 	sjumpfwd .GotLyrasEgg
 
-.GiveTotodileEgg:
-	giveegg TOTODILE
+.GiveBukamonEgg:
+	giveegg BUKAMON
 .GotLyrasEgg
 	iffalse_jumpopenedtext DayCareText_PartyAndBoxFull
 	writetext DayCareLadyText_DescribeLyrasEgg

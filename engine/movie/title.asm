@@ -51,15 +51,25 @@ _TitleScreen:
 
 ; Apply logo gradient:
 
-; lines 3-6
+; lines 3-5
 	hlbgcoord 0, 3
-	ld bc, 4 * TILEMAP_WIDTH
+	ld bc, 3 * TILEMAP_WIDTH
 	ld a, 2
 	rst ByteFill
-; line 7-9
-	hlbgcoord 0, 7
-	ld bc, 3 * TILEMAP_WIDTH
+; line 6
+	hlbgcoord 0, 6
+	ld bc, TILEMAP_WIDTH
 	ld a, 3
+	rst ByteFill
+; line 7
+	hlbgcoord 0, 7
+	ld bc, TILEMAP_WIDTH
+	ld a, 5
+	rst ByteFill
+; lines 8-9
+	hlbgcoord 0, 8
+	ld bc, 2 * TILEMAP_WIDTH
+	ld a, 6
 	rst ByteFill
 
 ; 'POLISHED CRYSTAL'
@@ -105,7 +115,7 @@ _TitleScreen:
 	ld a, ' '
 	rst ByteFill
 
-; Draw Pokemon logo
+; Draw Digimon logo
 	hlcoord 1, 3
 	lb bc, 7, 18
 	lb de, $80, 18
@@ -300,29 +310,6 @@ InitializeCrystalSprites:
 	ld d, a
 	dec c
 	jr nz, .loop
-
-	; set palettes for crystal sprites besides #0
-	ld a, 0 | OAM_PRIO
-	ld [wShadowOAMSprite00Attributes], a
-	ld [wShadowOAMSprite01Attributes], a
-	ld [wShadowOAMSprite02Attributes], a
-	ld [wShadowOAMSprite06Attributes], a
-	ld [wShadowOAMSprite21Attributes], a
-	ld [wShadowOAMSprite24Attributes], a
-	ld [wShadowOAMSprite25Attributes], a
-	ld [wShadowOAMSprite26Attributes], a
-	ld a, 2 | OAM_PRIO
-	ld [wShadowOAMSprite07Attributes], a
-	ld [wShadowOAMSprite19Attributes], a
-	ld [wShadowOAMSprite20Attributes], a
-	inc a ; 3 | OAM_PRIO
-	ld [wShadowOAMSprite08Attributes], a
-
-	; create overlapping sprites
-	ld hl, .OverlappingSprites
-	ld de, wShadowOAMSprite30
-	ld bc, 6 * OBJ_SIZE
-	rst CopyBytes
 	ret
 
 .InitRow:
@@ -338,19 +325,11 @@ InitializeCrystalSprites:
 	ld [hli], a ; tile ID
 	inc e ; increment tile ID
 	inc e
-	ld a, 1 | OAM_PRIO
+	ld a, 0 | OAM_PRIO
 	ld [hli], a ; attribute
 	dec c
 	jr nz, .loop2
 	ret
-
-.OverlappingSprites:
-	db -$12, $40, $3c, 1 | OAM_PRIO
-	db -$12, $48, $3e, 4 | OAM_PRIO
-	db  $1e, $40, $40, 1 | OAM_PRIO
-	db  $1d, $48, $42, 1 | OAM_PRIO
-	db  $1e, $50, $44, 1 | OAM_PRIO
-	db  $0e, $60, $46, 0 | OAM_PRIO
 
 AnimateTitleCrystal:
 ; Move the title screen crystal downward until it's fully visible
@@ -362,8 +341,8 @@ AnimateTitleCrystal:
 	cp 6 + $10
 	ret z
 
-; Move all 36 parts of the crystal down by 2
-	ld c, 36
+; Move all 30 parts of the crystal down by 2
+	ld c, 30
 .loop
 	ld a, [hl]
 	add 2

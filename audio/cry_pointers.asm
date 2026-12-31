@@ -23,7 +23,7 @@ Cries:
 	dba Cry_Blastoise
 	dba Cry_Pidgeotto
 	dba Cry_Weedle
-	dba Cry_Caterpie
+	dba Cry_Wormmon
 	dba Cry_Ekans
 	dba Cry_Shellder
 	dba Cry_Clefairy
@@ -35,23 +35,23 @@ Cries:
 	dba Cry_Growlithe
 	dba Cry_Krabby
 	dba Cry_Psyduck
-	dba Cry_Rattata
+	dba Cry_Punimon
 	dba Cry_Vileplume
 	dba Cry_Vulpix
 	dba Cry_Weepinbell
 	dba Cry_Marill
 	dba Cry_Spinarak
-	dba Cry_Togepi
+	dba Cry_Demiveemon
 	dba Cry_Girafarig
 	dba Cry_Raikou
-	dba Cry_Mareep
-	dba Cry_Togetic
-	dba Cry_Hoothoot
+	dba Cry_Flamedrmon
+	dba Cry_Veemon
+	dba Cry_Poromon
 	dba Cry_Sentret
 	dba Cry_Slowking
-	dba Cry_Cyndaquil
-	dba Cry_Chikorita
-	dba Cry_Totodile
+	dba Cry_Koromon
+	dba Cry_Tanemon
+	dba Cry_Bukamon
 	dba Cry_Gligar
 	dba Cry_Bellossom
 	dba Cry_Slugma
@@ -60,7 +60,7 @@ Cries:
 	dba Cry_Wooper
 	dba Cry_Mantine
 	dba Cry_Typhlosion
-	dba Cry_Natu
+	dba Cry_Veedramon
 	dba Cry_Teddiursa
 	dba Cry_Remoraid
 	dba Cry_Ampharos

@@ -125,18 +125,18 @@ NewBarkTown_LyraFinalTrigger:
 	setevent EVENT_LYRA_NEW_BARK_TOWN
 	winlosstext Text_LyraGoodbyeWin, Text_LyraGoodbyeLoss
 	setlasttalked NEWBARKTOWN_LYRA
-	checkevent EVENT_GOT_TOTODILE_FROM_ELM
-	iftruefwd .Totodile
-	checkevent EVENT_GOT_CHIKORITA_FROM_ELM
-	iftruefwd .Chikorita
+	checkevent EVENT_GOT_BUKAMON_FROM_ELM
+	iftruefwd .Bukamon
+	checkevent EVENT_GOT_TANEMON_FROM_ELM
+	iftruefwd .Tanemon
 	loadtrainer LYRA1, LYRA1_10
 	sjumpfwd .AfterBattle
 
-.Totodile:
+.Bukamon:
 	loadtrainer LYRA1, LYRA1_11
 	sjumpfwd .AfterBattle
 
-.Chikorita:
+.Tanemon:
 	loadtrainer LYRA1, LYRA1_12
 .AfterBattle
 	startbattle

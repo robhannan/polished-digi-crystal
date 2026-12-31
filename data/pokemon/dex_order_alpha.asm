@@ -4,6 +4,7 @@ AlphabeticalPokedexOrder:
 	table_width 2
 	dp ABRA
 	dp AERODACTYL
+	dp AGUMON
 	dp AIPOM
 	dp ALAKAZAM
 	dp AMBIPOM
@@ -15,22 +16,20 @@ AlphabeticalPokedexOrder:
 	dp ARTICUNO
 	dp AZUMARILL
 	dp AZURILL
-	dp BAYLEEF
 	dp BEEDRILL
 	dp BELLOSSOM
 	dp BELLSPROUT
 	dp BLASTOISE
 	dp BLISSEY
 	dp BONSLY
+	dp BUKAMON
 	dp BULBASAUR
 	dp BUTTERFREE
-	dp CATERPIE
 	dp CELEBI
 	dp CHANSEY
 	dp CHARIZARD
 	dp CHARMANDER
 	dp CHARMELEON
-	dp CHIKORITA
 	dp CHINCHOU
 	dp CLEFABLE
 	dp CLEFAIRY
@@ -39,11 +38,10 @@ AlphabeticalPokedexOrder:
 	dp CLOYSTER
 	dp CORSOLA
 	dp CROBAT
-	dp CROCONAW
 	dp CUBONE
 	dp CURSOLA
-	dp CYNDAQUIL
 	dp DELIBIRD
+	dp DEMIVEEMON
 	dp DEWGONG
 	dp DIGLETT
 	dp DITTO
@@ -67,16 +65,15 @@ AlphabeticalPokedexOrder:
 	dp ESPEON
 	dp EXEGGCUTE
 	dp EXEGGUTOR
+	dp EXVEEMON
 	dp FARIGIRAF
 	dp FARFETCH_D
 	dp FEAROW
 	dp FERALIGATR
-	dp FLAAFFY
+	dp FLAMEDRMON
 	dp FLAREON
 	dp FORRETRESS
 	dp FURRET
-	dp GASTLY
-	dp GENGAR
 	dp GEODUDE
 	dp GIRAFARIG
 	dp GLACEON
@@ -87,26 +84,26 @@ AlphabeticalPokedexOrder:
 	dp GOLDEEN
 	dp GOLDUCK
 	dp GOLEM
+	dp GOMAMON
 	dp GRANBULL
 	dp GRAVELER
 	dp GRIMER
 	dp GROWLITHE
 	dp GYARADOS
 	dp HAPPINY
-	dp HAUNTER
 	dp HERACROSS
 	dp HITMONCHAN
 	dp HITMONLEE
 	dp HITMONTOP
 	dp HO_OH
 	dp HONCHKROW
-	dp HOOTHOOT
 	dp HOPPIP
 	dp HORSEA
 	dp HOUNDOOM
 	dp HOUNDOUR
 	dp HYPNO
 	dp IGGLYBUFF
+	dp INFERMON
 	dp IVYSAUR
 	dp JIGGLYPUFF
 	dp JOLTEON
@@ -117,10 +114,12 @@ AlphabeticalPokedexOrder:
 	dp KADABRA
 	dp KAKUNA
 	dp KANGASKHAN
+	dp KERAMON
 	dp KINGDRA
 	dp KINGLER
 	dp KLEAVOR
 	dp KOFFING
+	dp KOROMON
 	dp KRABBY
 	dp LANTURN
 	dp LAPRAS
@@ -146,10 +145,8 @@ AlphabeticalPokedexOrder:
 	dp MANKEY
 	dp MANTINE
 	dp MANTYKE
-	dp MAREEP
 	dp MARILL
 	dp MAROWAK
-	dp MEGANIUM
 	dp MEOWTH
 	dp METAPOD
 	dp MEW
@@ -164,7 +161,6 @@ AlphabeticalPokedexOrder:
 	dp MUK
 	dp MUNCHLAX
 	dp MURKROW
-	dp NATU
 	dp NIDOKING
 	dp NIDOQUEEN
 	dp NIDORAN_F
@@ -179,6 +175,7 @@ AlphabeticalPokedexOrder:
 	dp OMASTAR
 	dp ONIX
 	dp OVERQWIL
+	dp PALMON
 	dp PARAS
 	dp PARASECT
 	dp PERRSERKER
@@ -197,20 +194,20 @@ AlphabeticalPokedexOrder:
 	dp POLIWHIRL
 	dp POLIWRATH
 	dp PONYTA
+	dp POROMON
 	dp PORYGON
 	dp PORYGON_Z
 	dp PORYGON2
 	dp PRIMEAPE
 	dp PSYDUCK
+	dp PUNIMON
 	dp PUPITAR
 	dp QUAGSIRE
-	dp QUILAVA
 	dp QWILFISH
 	dp RAICHU
+	dp RAIDRAMON
 	dp RAIKOU
 	dp RAPIDASH
-	dp RATICATE
-	dp RATTATA
 	dp REMORAID
 	dp RHYDON
 	dp RHYHORN
@@ -251,6 +248,7 @@ AlphabeticalPokedexOrder:
 	dp SUNKERN
 	dp SWINUB
 	dp SYLVEON
+	dp TANEMON
 	dp TANGELA
 	dp TANGROWTH
 	dp TAUROS
@@ -258,9 +256,9 @@ AlphabeticalPokedexOrder:
 	dp TENTACOOL
 	dp TENTACRUEL
 	dp TOGEKISS
-	dp TOGEPI
-	dp TOGETIC
-	dp TOTODILE
+	dp TOGEMON
+	dp TSUMEMON
+	dp TSUNOMON
 	dp TYPHLOSION
 	dp TYRANITAR
 	dp TYROGUE
@@ -269,6 +267,8 @@ AlphabeticalPokedexOrder:
 	dp URSALUNA
 	dp URSARING
 	dp VAPOREON
+	dp VEEDRAMON
+	dp VEEMON
 	dp VENOMOTH
 	dp VENONAT
 	dp VENUSAUR
@@ -284,9 +284,9 @@ AlphabeticalPokedexOrder:
 	dp WIGGLYTUFF
 	dp WOBBUFFET
 	dp WOOPER
+	dp WORMMON
 	dp WYNAUT
 	dp WYRDEER
-	dp XATU
 	dp YANMA
 	dp YANMEGA
 	dp ZAPDOS
