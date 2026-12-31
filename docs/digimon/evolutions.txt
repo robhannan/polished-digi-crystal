@@ -1,0 +1,187 @@
+# Draft evolution list, for review. Nothing here is in the game yet.
+# Checked against the evolutions listed on Wikimon, December 2026.
+#
+# Digimon: method > result; method > result
+#
+# The order matters: the first method that applies wins, so the plain level
+# comes last. B cancels an evolution, which keeps the other routes open.
+#
+#   L28            reach level 28
+#   L28 day/night  reach level 28, and it is that time of day
+#   L28 atk/def    reach level 28 with Attack above Defense / Defense at least Attack
+#   L28 friend     reach level 28 with high friendship
+#   L28 neglect    reach level 28 with low friendship
+#   L28 wins20     reach level 28 having taken part in 20 won battles
+#   egg Courage    use the Digi-Egg of Courage
+#   dna Stingmon 40  fuse with Stingmon, both level 40 or higher; the first Digimon leads
+#   L60 faint      still fainted at the end of a battle you win, level 60 or higher
+
+## Fresh
+Botamon: L7 friend day > Gummymon; L7 friend night > Kokomon; L7 wins10 > DemiVeemon; L7 night > Tokomon; L7 > Koromon
+Punimon: L7 neglect > Pagumon; L7 friend > Motimon; L7 wins10 > Nyaromon; L7 night > Bukamon; L7 > Tsunomon
+Nyokomon: L7 neglect > Minomon; L7 friend > Poromon; L7 night > Tanemon; L7 > Yokomon
+Kuramon: L7 neglect > Pagumon; L7 > Tsumemon
+
+## In-Training
+Koromon: L14 neglect > Chuumon; L14 friend > Guilmon; L14 wins20 > Betamon; L14 night > Candlemon; L14 > Agumon
+Tanemon: L16 neglect > Mushroommon; L16 friend > Lalamon; L16 night > Floramon; L16 > Palmon
+Bukamon: L18 neglect > Gizamon; L18 friend > Betamon; L18 wins20 > Crabmon; L18 night > Otamamon; L18 > Gomamon
+Tokomon: L14 neglect > Kunemon; L14 friend > Armadillomon; L14 night > Tapirmon; L14 > Patamon
+Tsunomon: L14 neglect > Goblimon; L14 friend > Elecmon; L14 > Gabumon
+Motimon: L14 friend > Fanbeemon; L14 wins20 > Gotsumon; L14 night > Hagurumon; L14 > Tentomon
+Nyaromon: L14 friend > Kudamon; L14 night > Renamon; L14 > Salamon
+Yokomon: L14 neglect > Mushroommon; L14 night > Floramon; L14 > Biyomon
+Poromon: L14 friend > Biyomon; L14 > Hawkmon
+Minomon: L14 friend > Tentomon; L14 night > Kunemon; L14 > Wormmon
+Pagumon: L14 neglect > Goblimon; L14 friend > Impmon; L14 wins20 > Gizamon; L14 night > Demidevimon; L14 > Gazimon
+Tsumemon: L14 night > Demidevimon; L14 > Keramon
+DemiVeemon: L12 friend > Armadillomon; L12 wins20 > Guilmon; L12 > Veemon
+Gummymon: L16 night > Renamon; L16 > Terriermon
+Kokomon: L16 neglect > Demidevimon; L16 > Lopmon
+
+## Rookie
+Agumon: L28 neglect > Numemon; L28 friend > Meramon; L28 wins40 > Tyrannomon; L28 > Greymon
+Palmon: L32 neglect > Sukemon; L32 friend > Kiwimon; L32 night > Woodmon; L32 > Togemon
+Gomamon: L30 neglect > Numemon; L30 friend > Coelamon; L30 > Ikkakumon
+Veemon: egg Courage > Flamedramon; egg Friendship > Raidramon; L30 atk > ExVeemon; L30 def > Veedramon
+Hawkmon: egg Love > Halsemon; egg Sincerity > Shurimon; L26 > Aquilamon
+Armadillomon: egg Knowledge > Digmon; egg Reliability > Submarimon; L26 > Ankylomon
+Patamon: egg Hope > Pegasusmon; L28 neglect > Devimon; L28 > Angemon
+Salamon: egg Light > Nefertimon; L26 friend > Angemon; L26 > Gatomon
+Wormmon: egg Courage > Shadramon; L26 night > Kuwagamon; L26 > Stingmon
+Guilmon: L28 neglect > Tyrannomon; L28 wins40 > Strikedramon; L28 > Growlmon
+Gabumon: L28 neglect > Numemon; L28 friend > Frigimon; L28 > Garurumon
+Tentomon: L26 friend > Waspmon; L26 night > Kuwagamon; L26 > Kabuterimon
+Biyomon: L26 friend > Aquilamon; L26 night > Kiwimon; L26 > Birdramon
+Terriermon: L28 friend > Endigomon; L28 > Gargomon
+Lopmon: L28 friend > Gargomon; L28 night > Wizardmon; L28 > Endigomon
+Renamon: L28 night > Garurumon; L28 > Kyubimon
+Kudamon: egg Hope > Pegasusmon; L28 friend > Angemon; L28 > Kyubimon
+Impmon: L26 wins40 > Meramon; L26 night > Devimon; L26 > Wizardmon
+Demidevimon: L26 neglect > Raremon; L26 friend > Wizardmon; L26 > Devimon
+Gazimon: L26 neglect > Raremon; L26 friend > Leomon; L26 night > Devimon; L26 > Tyrannomon
+Elecmon: L26 neglect > Sukemon; L26 friend > Angemon; L26 > Leomon
+Candlemon: L26 night > Wizardmon; L26 > Meramon
+Keramon: L30 neglect > Numemon; L30 friend > Wizardmon; L30 > Chrysalimon
+Hagurumon: L26 friend > Porymon; L26 > Guardromon
+Goblimon: L26 friend > Growlmon; L26 > Ogremon
+Mushroommon: L26 neglect > Sukemon; L26 > Woodmon
+Kunemon: L26 neglect > Sukemon; L26 friend > Kabuterimon; L26 > Kuwagamon
+Fanbeemon: L26 friend > Honeybeemon; L26 wins40 > Stingmon; L26 > Waspmon
+Floramon: L26 neglect > Raremon; L26 night > Woodmon; L26 > Kiwimon
+Lalamon: L26 night > Woodmon; L26 > Togemon
+Tapirmon: L26 friend > Wizardmon; L26 night > Monochromon; L26 > Boarmon
+Chuumon: L24 neglect > Numemon; L24 friend > Gatomon; L24 > Sukemon
+Gotsumon: L26 night > Golemon; L26 > Monochromon
+Betamon: L28 friend > Coelamon; L28 night > Gekomon; L28 > Seadramon
+Otamamon: L26 neglect > Raremon; L26 friend > Seadramon; L26 > Gekomon
+Crabmon: L26 friend > Shellmon; L26 night > Gesomon; L26 > Coelamon
+Gizamon: L26 neglect > Raremon; L26 wins40 > Seadramon; L26 > Gesomon
+Swimmon: egg Reliability > Submarimon; L28 > Coelamon
+Coralmon: L26 night > Seadramon; L26 > Shellmon
+
+## Champion
+Greymon: dna Devimon 40 > Kimeramon; L40 neglect > Skullgreymon; L40 wins60 > Megadramon; L40 > Metalgreymon
+Togemon: L40 night > Cherrymon; L40 > Lilymon
+Ikkakumon: L40 friend > Whamon; L40 > Zudomon
+ExVeemon: dna Stingmon 40 > Paildramon; L40 friend > MagnaAngemon; L40 > Aeroveedramon
+Stingmon: dna ExVeemon 40 > Dinobeemon; L40 friend > Megakabuterimon; L40 > Okuwamon
+Veedramon: L40 wins60 > Cyberdramon; L40 > Aeroveedramon
+Flamedramon: egg Miracles > Magnamon; L40 > Aeroveedramon
+Raidramon: egg Miracles > Magnamon; L40 > Cyberdramon
+Aquilamon: dna Gatomon 40 > Silphymon; L40 friend > Aeroveedramon; L40 > Garudamon
+Halsemon: L40 night > Parrotmon; L40 > Garudamon
+Shurimon: L40 night > Taomon; L40 > Lilymon
+Ankylomon: dna Angemon 40 > Shakkoumon; L40 neglect > Skullgreymon; L40 friend > MagnaAngemon; L40 > Triceramon
+Digmon: L40 friend > Megakabuterimon; L40 > Triceramon
+Submarimon: L40 wins60 > Megaseadramon; L40 > Whamon
+Angemon: dna Ankylomon 40 > Shakkoumon; dna Devimon 40 > Kimeramon; L42 neglect > Myotismon; L42 friend > Angewomon; L42 > MagnaAngemon
+Pegasusmon: L40 friend > Garudamon; L40 > MagnaAngemon
+Gatomon: dna Aquilamon 40 > Silphymon; L40 night > LadyDevimon; L40 > Angewomon
+Nefertimon: L40 friend > Taomon; L40 > Angewomon
+Shadramon: L40 night > Okuwamon; L40 > Garudamon
+Tyrannomon: L40 neglect > Skullgreymon; L40 wins60 > Megadramon; L40 > Metaltyranomon
+Growlmon: L40 neglect > Skullgreymon; L40 wins60 > Megadramon; L40 > Wargrowlmon
+Strikedramon: L40 friend > Weregarurumon; L40 > Cyberdramon
+Garurumon: dna Devimon 40 > Kimeramon; L40 friend > Mammothmon; L40 > Weregarurumon
+Frigimon: L40 friend > Monzaemon; L40 > Mammothmon
+Kabuterimon: dna Devimon 40 > Kimeramon; L40 neglect > Skullgreymon; L40 night > Cherrymon; L40 > Megakabuterimon
+Kuwagamon: dna Devimon 40 > Kimeramon; L40 friend > Megakabuterimon; L40 night > Cherrymon; L40 > Okuwamon
+Waspmon: L40 night > Okuwamon; L40 > Megakabuterimon
+Honeybeemon: L40 friend > Lilymon; L40 > Okuwamon
+Birdramon: L40 friend > Parrotmon; L40 wins60 > Aeroveedramon; L40 > Garudamon
+Kiwimon: L40 friend > Lilymon; L40 > Garudamon
+Gargomon: L40 friend > Antylamon; L40 > Rapidmon
+Endigomon: L40 friend > Rapidmon; L40 > Antylamon
+Kyubimon: L40 friend > Monzaemon; L40 night > LadyDevimon; L40 > Taomon
+Wizardmon: L40 friend > Weregarurumon; L40 night > Phantomon; L40 > Myotismon
+Devimon: dna Kabuterimon/Greymon/Garurumon/Angemon/Kuwagamon/Monochromon 40 > Kimeramon; L42 neglect > Phantomon; L42 friend > LadyDevimon; L42 > Myotismon
+Leomon: L40 wins60 > Metalgreymon; L40 night > Weregarurumon; L40 > Saberleomon
+Ogremon: L40 friend > Andromon; L40 > Etemon
+Meramon: L40 friend > Weregarurumon; L40 night > Phantomon; L40 > Andromon
+Chrysalimon: L42 friend > Taomon; L42 wins60 > Cyberdramon; L42 > Infermon
+Guardromon: L40 friend > Datamon; L40 wins60 > Megadramon; L40 > Andromon
+Porymon: L40 wins60 > Datamon; L40 > WarPorymon
+Woodmon: L40 friend > Taomon; L40 > Cherrymon
+Boarmon: L40 wins60 > Triceramon; L40 > Mammothmon
+Monochromon: dna Devimon 40 > Kimeramon; L40 wins60 > Megadramon; L40 atk > Mammothmon; L40 def > Triceramon
+Golemon: L40 friend > Mammothmon; L40 > Triceramon
+Numemon: L38 friend > Monzaemon; L38 > Etemon
+Sukemon: L38 friend > Monzaemon; L38 > Etemon
+Raremon: L40 night > Phantomon; L40 > Datamon
+Shellmon: L40 wins60 > Zudomon; L40 > Whamon
+Gekomon: L40 neglect > Etemon; L40 friend > Megaseadramon; L40 > ShogunGekomon
+Coelamon: L40 friend > Whamon; L40 > Megaseadramon
+Seadramon: L40 friend > Whamon; L40 night > Marinekimeramon; L40 > Megaseadramon
+Gesomon: L40 wins60 > Megaseadramon; L40 > Marinekimeramon
+
+## Ultimate
+Metalgreymon: L54 neglect > Machinedramon; L54 > Wargreymon
+Weregarurumon: L54 friend > Seraphimon; L54 > Metalgarurumon
+Skullgreymon: L54 neglect > Megidramon; L54 friend > Wargreymon; L54 > Machinedramon
+Kimeramon: dna Machinedramon 55 > Millenniummon; L54 > Machinedramon
+Paildramon: L52 friend > Ulforceveedramon; L52 > Imperialdramon DM
+Dinobeemon: L52 friend > Imperialdramon DM; L52 > Grankuwagamon
+Shakkoumon: L54 friend > Seraphimon; L54 night > Cherubimon; L54 > Vikemon
+Silphymon: L54 friend > Holydramon; L54 > Valkyriemon
+Aeroveedramon: L54 friend > Phoenixmon; L54 > Ulforceveedramon
+Cyberdramon: L54 friend > Wargreymon; L54 > Machinedramon
+Megadramon: L54 neglect > Megidramon; L54 > Machinedramon
+Wargrowlmon: L54 neglect > Megidramon; L54 > Gallantmon
+Metaltyranomon: L54 neglect > Megidramon; L54 friend > Wargreymon; L54 > Machinedramon
+Angewomon: L54 friend > Holydramon; L54 > Ophanimon
+LadyDevimon: L54 neglect > Apocalymon; L54 friend > Ophanimon; L54 > Rosemon
+MagnaAngemon: L54 friend > Holydramon; L54 > Seraphimon
+Myotismon: L54 night > Diaboromon; L54 > Apocalymon
+Phantomon: L54 night > Apocalymon; L54 > Diaboromon
+Garudamon: L54 friend > Valkyriemon; L54 > Phoenixmon
+Parrotmon: L54 friend > Seraphimon; L54 > Phoenixmon
+Megakabuterimon: L54 night > Grankuwagamon; L54 > HerculesKabuterimon
+Okuwamon: L54 friend > HerculesKabuterimon; L54 > Grankuwagamon
+Lilymon: L54 friend > Sakuyamon; L54 > Rosemon
+Cherrymon: L54 night > Grankuwagamon; L54 > Rosemon
+Taomon: L54 friend > Phoenixmon; L54 > Sakuyamon
+Antylamon: L54 friend > Ophanimon; L54 night > Diaboromon; L54 > Cherubimon
+Rapidmon: L54 friend > Cherubimon; L54 > Megagargomon
+Andromon: L54 friend > Metalgarurumon; L54 > Machinedramon
+Datamon: L54 night > Algomon; L54 > Machinedramon
+WarPorymon: L54 wins100 > Machinedramon; L54 > Algomon
+Infermon: L54 night > Algomon; L54 > Diaboromon
+Etemon: L52 friend > Megagargomon; L52 > Metaletemon
+Monzaemon: L54 friend > Cherubimon; L54 > Metaletemon
+Saberleomon: L54 friend > Vikemon; L54 > Metalgarurumon
+Triceramon: L54 wins100 > Wargreymon; L54 > Vikemon
+Mammothmon: L54 night > Metalgarurumon; L54 > Vikemon
+Zudomon: L54 friend > Plesiomon; L54 > Vikemon
+Megaseadramon: L54 friend > Plesiomon; L54 > MetalSeadramon
+Whamon: L54 atk > MetalSeadramon; L54 def > Plesiomon
+Marinekimeramon: L54 friend > Plesiomon; L54 wins100 > Machinedramon; L54 > MetalSeadramon
+ShogunGekomon: L54 night > Metaletemon; L54 > Plesiomon
+
+## Mega
+Wargreymon: dna Metalgarurumon 55 > Omnimon
+Metalgarurumon: dna Wargreymon 55 > Omnimon
+Machinedramon: dna Kimeramon 55 > Millenniummon
+Imperialdramon DM: L60 > Imperialdramon FM
+Millenniummon: L60 faint > Moon=Millenniummon
+Moon=Millenniummon: L65 > ZeedMilleniummon

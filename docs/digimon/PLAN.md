@@ -30,9 +30,14 @@ Source: `Digidex.xlsx`. Every row is captured in [`roster.csv`](roster.csv), whi
 
 ## Still open
 
-The evolution tree is waiting on your review and blocks wave 3. The others have defaults.
+The evolution list is waiting on your review and blocks wave 3. The others have defaults.
 
-1. **Evolution tree (on hold).** Slots do not follow Digimon lines, so inherited Pokémon evolutions would be nonsense. `roster.csv` has a 155-link draft, each rated for confidence. Nothing is built from it until you have reviewed it.
+1. **Evolution list (in review).** The new draft is `evolutions.txt`; check it with `tools/digimon/evolutions.py`. Nothing is built from it until you have approved it. Decided so far:
+   - Most Digimon get at least two evolutions.
+   - **DNA Digivolution** is a party menu option that shows when both partners are in the party and at the level. It asks first and uses up the partner. The result keeps the leader's nature, nickname, shininess, moves and item, the higher level and the better of each IV. The partner's item goes to the bag. Fusion is the only way to get its results. Splitting waits until de-digivolution comes up.
+   - Other methods: level, Digi-Eggs, friendship, neglect, time of day, Attack against Defense, and battles won (only battles the Digimon took part in).
+   - Moon=Millenniummon comes from a Millenniummon that is still fainted when you win. It evolves into ZeedMilleniummon by level.
+   - **Aquilamon** joins as number 189 in Kangaskhan's slot (Flying/Fighting, Champion, from Hawkmon by level). It needs a front sprite.
 2. **Stage as a power level.** Slots carry unsuitable stats: Mega slots range from 250 to 680 BST. *Default: new stats per stage* (Fresh 200, In-Training 260, Rookie 330, Champion 430, Ultimate 510, Mega 590, Ultra 670; roughly ±20).
 3. **Unassigned Pokémon.** *Default: leave them in place and decide later.*
 4. **Regional forms.** At least 35 target slots also have an alternate form (Alolan, Galarian, cosmetic Magikarp and so on). *Default: stop them appearing and give them the Digimon's data and art, so no old Pokémon shows up under a Digimon name.*
