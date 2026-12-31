@@ -6,7 +6,7 @@
 	wildmon 3, MOTIMON
 	wildmon 4, MOTIMON
 	wildmon 5, MOTIMON
-	wildmon 3, LALAMON
+	wildmon 3, NYOKOMON
 	wildmon 6, MOTIMON
 	wildmon 5, LALAMON
 	wildmon 6, LALAMON
@@ -14,7 +14,7 @@
 	wildmon 3, MOTIMON
 	wildmon 4, MOTIMON
 	wildmon 5, MOTIMON
-	wildmon 3, LALAMON
+	wildmon 3, NYOKOMON
 	wildmon 6, MOTIMON
 	wildmon 5, LALAMON
 	wildmon 6, LALAMON
@@ -22,7 +22,7 @@
 	wildmon 3, MOTIMON
 	wildmon 4, MOTIMON
 	wildmon 5, TSUMEMON
-	wildmon 3, LALAMON
+	wildmon 3, NYOKOMON
 	wildmon 6, TSUMEMON
 	wildmon 5, LALAMON
 	wildmon 6, LALAMON
@@ -34,7 +34,7 @@
 	wildmon 4, MOTIMON
 	wildmon 5, MOTIMON
 	wildmon 6, MOTIMON
-	wildmon 4, LALAMON
+	wildmon 4, NYOKOMON
 	wildmon 7, MOTIMON
 	wildmon 6, LALAMON
 	wildmon 7, LALAMON
@@ -42,7 +42,7 @@
 	wildmon 4, MOTIMON
 	wildmon 5, MOTIMON
 	wildmon 6, MOTIMON
-	wildmon 4, LALAMON
+	wildmon 4, NYOKOMON
 	wildmon 7, MOTIMON
 	wildmon 6, LALAMON
 	wildmon 7, LALAMON
@@ -50,7 +50,7 @@
 	wildmon 4, MOTIMON
 	wildmon 5, MOTIMON
 	wildmon 6, TSUMEMON
-	wildmon 4, LALAMON
+	wildmon 4, NYOKOMON
 	wildmon 7, TSUMEMON
 	wildmon 6, LALAMON
 	wildmon 7, LALAMON
@@ -60,24 +60,24 @@
 	db 2 percent ; encounter rate
 	; morn
 	wildmon 20, MOTIMON
-	wildmon 21, MOTIMON
-	wildmon 22, MOTIMON
+	wildmon 21, FANBEEMON
+	wildmon 22, FANBEEMON
 	wildmon 22, GABUMON
 	wildmon 23, GABUMON
 	wildmon 24, GABUMON
 	wildmon 24, GABUMON
 	; day
 	wildmon 20, MOTIMON
-	wildmon 21, MOTIMON
-	wildmon 22, MOTIMON
+	wildmon 21, FANBEEMON
+	wildmon 22, FANBEEMON
 	wildmon 22, GABUMON
 	wildmon 23, GABUMON
 	wildmon 24, GABUMON
 	wildmon 24, GABUMON
 	; nite
 	wildmon 20, TSUMEMON
-	wildmon 21, TSUMEMON
-	wildmon 22, TSUMEMON
+	wildmon 21, KERAMON
+	wildmon 22, KERAMON
 	wildmon 22, GABUMON
 	wildmon 23, GABUMON
 	wildmon 24, GABUMON
@@ -88,24 +88,24 @@
 	db 2 percent ; encounter rate
 	; morn
 	wildmon 20, MOTIMON
-	wildmon 21, MOTIMON
-	wildmon 22, MOTIMON
+	wildmon 21, GOTSUMON
+	wildmon 22, GOTSUMON
 	wildmon 22, GABUMON
 	wildmon 23, GABUMON
 	wildmon 24, GABUMON
 	wildmon 24, GABUMON
 	; day
 	wildmon 20, MOTIMON
-	wildmon 21, MOTIMON
-	wildmon 22, MOTIMON
+	wildmon 21, GOTSUMON
+	wildmon 22, GOTSUMON
 	wildmon 22, GABUMON
 	wildmon 23, GABUMON
 	wildmon 24, GABUMON
 	wildmon 24, GABUMON
 	; nite
 	wildmon 20, TSUMEMON
-	wildmon 21, TSUMEMON
-	wildmon 22, TSUMEMON
+	wildmon 21, KERAMON
+	wildmon 22, KERAMON
 	wildmon 22, GABUMON
 	wildmon 23, GABUMON
 	wildmon 24, GABUMON
@@ -116,24 +116,24 @@
 	db 2 percent ; encounter rate
 	; morn
 	wildmon 20, MOTIMON
-	wildmon 21, MOTIMON
-	wildmon 22, MOTIMON
+	wildmon 21, HAGURUMON
+	wildmon 22, HAGURUMON
 	wildmon 22, GABUMON
 	wildmon 23, GABUMON
 	wildmon 24, GABUMON
 	wildmon 24, GABUMON
 	; day
 	wildmon 20, MOTIMON
-	wildmon 21, MOTIMON
-	wildmon 22, MOTIMON
+	wildmon 21, HAGURUMON
+	wildmon 22, HAGURUMON
 	wildmon 22, GABUMON
 	wildmon 23, GABUMON
 	wildmon 24, GABUMON
 	wildmon 24, GABUMON
 	; nite
 	wildmon 20, TSUMEMON
-	wildmon 21, TSUMEMON
-	wildmon 22, TSUMEMON
+	wildmon 21, KERAMON
+	wildmon 22, KERAMON
 	wildmon 22, GABUMON
 	wildmon 23, GABUMON
 	wildmon 24, GABUMON
@@ -144,24 +144,24 @@
 	db 2 percent ; encounter rate
 	; morn
 	wildmon 20, MOTIMON
-	wildmon 21, MOTIMON
-	wildmon 22, MOTIMON
+	wildmon 21, TENTOMON
+	wildmon 22, TENTOMON
 	wildmon 22, GABUMON
 	wildmon 23, GABUMON
 	wildmon 24, GABUMON
 	wildmon 24, GABUMON
 	; day
 	wildmon 20, MOTIMON
-	wildmon 21, MOTIMON
-	wildmon 22, MOTIMON
+	wildmon 21, TENTOMON
+	wildmon 22, TENTOMON
 	wildmon 22, GABUMON
 	wildmon 23, GABUMON
 	wildmon 24, GABUMON
 	wildmon 24, GABUMON
 	; nite
 	wildmon 20, TSUMEMON
-	wildmon 21, TSUMEMON
-	wildmon 22, TSUMEMON
+	wildmon 21, KERAMON
+	wildmon 22, KERAMON
 	wildmon 22, GABUMON
 	wildmon 23, GABUMON
 	wildmon 24, GABUMON
@@ -172,24 +172,24 @@
 	db 2 percent ; encounter rate
 	; morn
 	wildmon 20, MOTIMON
-	wildmon 21, MOTIMON
-	wildmon 22, MOTIMON
+	wildmon 21, FANBEEMON
+	wildmon 22, FANBEEMON
 	wildmon 22, GABUMON
 	wildmon 23, GABUMON
 	wildmon 24, GABUMON
 	wildmon 24, GABUMON
 	; day
 	wildmon 20, MOTIMON
-	wildmon 21, MOTIMON
-	wildmon 22, MOTIMON
+	wildmon 21, FANBEEMON
+	wildmon 22, FANBEEMON
 	wildmon 22, GABUMON
 	wildmon 23, GABUMON
 	wildmon 24, GABUMON
 	wildmon 24, GABUMON
 	; nite
 	wildmon 20, TSUMEMON
-	wildmon 21, TSUMEMON
-	wildmon 22, TSUMEMON
+	wildmon 21, KERAMON
+	wildmon 22, KERAMON
 	wildmon 22, GABUMON
 	wildmon 23, GABUMON
 	wildmon 24, GABUMON
@@ -200,7 +200,7 @@
 	db 2 percent ; encounter rate
 	; morn
 	wildmon 20, MOTIMON
-	wildmon 21, MOTIMON
+	wildmon 21, GOTSUMON
 	wildmon 22, GABUMON
 	wildmon 22, GABUMON
 	wildmon 23, MURKROW
@@ -208,7 +208,7 @@
 	wildmon 24, MURKROW
 	; day
 	wildmon 20, MOTIMON
-	wildmon 21, MOTIMON
+	wildmon 21, GOTSUMON
 	wildmon 22, GABUMON
 	wildmon 22, GABUMON
 	wildmon 23, MURKROW
@@ -216,7 +216,7 @@
 	wildmon 24, MURKROW
 	; nite
 	wildmon 20, TSUMEMON
-	wildmon 21, TSUMEMON
+	wildmon 21, KERAMON
 	wildmon 22, GABUMON
 	wildmon 22, GABUMON
 	wildmon 23, MURKROW
@@ -228,7 +228,7 @@
 	db 2 percent ; encounter rate
 	; morn
 	wildmon 20, MOTIMON
-	wildmon 21, MOTIMON
+	wildmon 21, HAGURUMON
 	wildmon 22, GABUMON
 	wildmon 22, GABUMON
 	wildmon 23, MURKROW
@@ -236,7 +236,7 @@
 	wildmon 24, MURKROW
 	; day
 	wildmon 20, MOTIMON
-	wildmon 21, MOTIMON
+	wildmon 21, HAGURUMON
 	wildmon 22, GABUMON
 	wildmon 22, GABUMON
 	wildmon 23, MURKROW
@@ -244,7 +244,7 @@
 	wildmon 24, MURKROW
 	; nite
 	wildmon 20, TSUMEMON
-	wildmon 21, TSUMEMON
+	wildmon 21, DMIDEVIMON
 	wildmon 22, GABUMON
 	wildmon 22, GABUMON
 	wildmon 23, MURKROW
@@ -256,7 +256,7 @@
 	db 2 percent ; encounter rate
 	; morn
 	wildmon 20, MOTIMON
-	wildmon 21, MOTIMON
+	wildmon 21, TENTOMON
 	wildmon 22, GABUMON
 	wildmon 22, GABUMON
 	wildmon 23, MURKROW
@@ -264,7 +264,7 @@
 	wildmon 24, MURKROW
 	; day
 	wildmon 20, MOTIMON
-	wildmon 21, MOTIMON
+	wildmon 21, TENTOMON
 	wildmon 22, GABUMON
 	wildmon 22, GABUMON
 	wildmon 23, MURKROW
@@ -272,7 +272,7 @@
 	wildmon 24, MURKROW
 	; nite
 	wildmon 20, TSUMEMON
-	wildmon 21, TSUMEMON
+	wildmon 21, KERAMON
 	wildmon 22, GABUMON
 	wildmon 22, GABUMON
 	wildmon 23, MURKROW
@@ -284,7 +284,7 @@
 	db 2 percent ; encounter rate
 	; morn
 	wildmon 20, MOTIMON
-	wildmon 21, MOTIMON
+	wildmon 21, FANBEEMON
 	wildmon 22, GABUMON
 	wildmon 22, GABUMON
 	wildmon 23, MURKROW
@@ -292,7 +292,7 @@
 	wildmon 24, MURKROW
 	; day
 	wildmon 20, MOTIMON
-	wildmon 21, MOTIMON
+	wildmon 21, FANBEEMON
 	wildmon 22, GABUMON
 	wildmon 22, GABUMON
 	wildmon 23, MURKROW
@@ -300,7 +300,7 @@
 	wildmon 24, MURKROW
 	; nite
 	wildmon 20, TSUMEMON
-	wildmon 21, TSUMEMON
+	wildmon 21, DMIDEVIMON
 	wildmon 22, GABUMON
 	wildmon 22, GABUMON
 	wildmon 23, MURKROW
@@ -397,7 +397,7 @@
 	; morn
 	wildmon 20, VEEDRAMON
 	wildmon 22, VEEDRAMON
-	wildmon 18, VEEDRAMON
+	wildmon 18, VEEMON
 	wildmon 24, VEEDRAMON
 	wildmon 20, SMEARGLE
 	wildmon 22, SMEARGLE
@@ -405,7 +405,7 @@
 	; day
 	wildmon 20, VEEDRAMON
 	wildmon 22, VEEDRAMON
-	wildmon 18, VEEDRAMON
+	wildmon 18, VEEMON
 	wildmon 24, VEEDRAMON
 	wildmon 20, SMEARGLE
 	wildmon 22, SMEARGLE
@@ -480,7 +480,7 @@
 	db 4 percent ; encounter rate
 	; morn
 	wildmon 8, GOTSUMON
-	wildmon 8, NEFERTIMON
+	wildmon 8, SALAMON
 	wildmon 7, PAGUMON
 	wildmon 6, MOTIMON
 	wildmon 9, PAGUMON
@@ -488,7 +488,7 @@
 	wildmon 8, ARMDILOMON
 	; day
 	wildmon 8, GOTSUMON
-	wildmon 8, NEFERTIMON
+	wildmon 8, SALAMON
 	wildmon 7, PAGUMON
 	wildmon 6, MOTIMON
 	wildmon 9, PAGUMON
@@ -535,23 +535,23 @@
 	def_grass_wildmons UNION_CAVE_B1F_SOUTH
 	db 4 percent ; encounter rate
 	; morn
-	wildmon 21, PAGUMON
+	wildmon 21, GOBLIMON
 	wildmon 21, DMIDEVIMON
-	wildmon 21, PAGUMON
+	wildmon 21, GOBLIMON
 	wildmon 20, GABUMON
 	wildmon 19, GOTSUMON
 	wildmon 22, ARMDILOMON
 	wildmon 22, ARMDILOMON
 	; day
-	wildmon 21, PAGUMON
+	wildmon 21, GOBLIMON
 	wildmon 21, DMIDEVIMON
-	wildmon 21, PAGUMON
+	wildmon 21, GOBLIMON
 	wildmon 20, GABUMON
 	wildmon 19, GOTSUMON
 	wildmon 22, ARMDILOMON
 	wildmon 22, ARMDILOMON
 	; nite
-	wildmon 21, PAGUMON
+	wildmon 21, GOBLIMON
 	wildmon 21, DMIDEVIMON
 	wildmon 21, QUAGSIRE
 	wildmon 20, GABUMON
@@ -563,23 +563,23 @@
 	def_grass_wildmons UNION_CAVE_B2F
 	db 4 percent ; encounter rate
 	; morn
-	wildmon 22, PAGUMON
+	wildmon 22, IMPMON
 	wildmon 22, DMIDEVIMON
-	wildmon 22, PAGUMON
+	wildmon 22, IMPMON
 	wildmon 21, GABUMON
 	wildmon 20, GOTSUMON
 	wildmon 23, ARMDILOMON
 	wildmon 23, ARMDILOMON
 	; day
-	wildmon 22, PAGUMON
+	wildmon 22, IMPMON
 	wildmon 22, DMIDEVIMON
-	wildmon 22, PAGUMON
+	wildmon 22, IMPMON
 	wildmon 21, GABUMON
 	wildmon 20, GOTSUMON
 	wildmon 23, ARMDILOMON
 	wildmon 23, ARMDILOMON
 	; nite
-	wildmon 22, PAGUMON
+	wildmon 22, IMPMON
 	wildmon 22, DMIDEVIMON
 	wildmon 22, QUAGSIRE
 	wildmon 21, GABUMON
@@ -647,24 +647,24 @@
 	def_grass_wildmons SLOWPOKE_WELL_B2F
 	db 2 percent ; encounter rate
 	; morn
-	wildmon 21, PAGUMON
-	wildmon 23, PAGUMON
+	wildmon 21, GOBLIMON
+	wildmon 23, GOBLIMON
 	wildmon 19, PAGUMON
 	wildmon 21, OTAMAMON
 	wildmon 23, DMIDEVIMON
 	wildmon 23, OTAMAMON
 	wildmon 23, OTAMAMON
 	; day
-	wildmon 21, PAGUMON
-	wildmon 23, PAGUMON
+	wildmon 21, GOBLIMON
+	wildmon 23, GOBLIMON
 	wildmon 19, PAGUMON
 	wildmon 21, OTAMAMON
 	wildmon 23, DMIDEVIMON
 	wildmon 23, OTAMAMON
 	wildmon 23, OTAMAMON
 	; nite
-	wildmon 21, PAGUMON
-	wildmon 23, PAGUMON
+	wildmon 21, GOBLIMON
+	wildmon 23, GOBLIMON
 	wildmon 19, PAGUMON
 	wildmon 21, OTAMAMON
 	wildmon 23, DMIDEVIMON
@@ -703,29 +703,29 @@
 	def_grass_wildmons MOUNT_MORTAR_1F_OUTSIDE
 	db 4 percent ; encounter rate
 	; morn
-	wildmon 21, PAGUMON
+	wildmon 21, GAZIMON
 	wildmon 22, IMPMON
 	wildmon 21, DMIDEVIMON
 	wildmon 22, GOTSUMON
 	wildmon 20, HAWKMON
 	wildmon 25, GABUMON
-	wildmon 24, MOTIMON
+	wildmon 24, HAGURUMON
 	; day
-	wildmon 21, PAGUMON
+	wildmon 21, GAZIMON
 	wildmon 22, IMPMON
 	wildmon 21, DMIDEVIMON
 	wildmon 22, GOTSUMON
 	wildmon 22, HAWKMON
 	wildmon 25, GABUMON
-	wildmon 24, MOTIMON
+	wildmon 24, HAGURUMON
 	; nite
-	wildmon 21, PAGUMON
+	wildmon 21, GAZIMON
 	wildmon 22, VEEMON
 	wildmon 21, DMIDEVIMON
 	wildmon 22, GOTSUMON
 	wildmon 20, HAWKMON
 	wildmon 25, GABUMON
-	wildmon 24, MOTIMON
+	wildmon 24, HAGURUMON
 	end_grass_wildmons
 
 	def_grass_wildmons MOUNT_MORTAR_1F_INSIDE
@@ -733,7 +733,7 @@
 	; morn
 	wildmon 21, GOTSUMON
 	wildmon 23, IMPMON
-	wildmon 23, PAGUMON
+	wildmon 23, GOBLIMON
 	wildmon 22, GABUMON
 	wildmon 20, HAWKMON
 	wildmon 25, DMIDEVIMON
@@ -741,7 +741,7 @@
 	; day
 	wildmon 21, GOTSUMON
 	wildmon 23, IMPMON
-	wildmon 23, PAGUMON
+	wildmon 23, GOBLIMON
 	wildmon 22, GABUMON
 	wildmon 20, HAWKMON
 	wildmon 25, DMIDEVIMON
@@ -749,7 +749,7 @@
 	; nite
 	wildmon 21, GOTSUMON
 	wildmon 23, VEEMON
-	wildmon 22, PAGUMON
+	wildmon 22, GOBLIMON
 	wildmon 23, GABUMON
 	wildmon 20, HAWKMON
 	wildmon 25, DMIDEVIMON
@@ -816,7 +816,7 @@
 	db 2 percent ; encounter rate
 	; morn
 	wildmon 30, FRIGIMON
-	wildmon 32, PAGUMON
+	wildmon 32, DEVIMON
 	wildmon 32, FANBEEMON, PLAIN_FORM
 	wildmon 32, FRIGIMON
 	wildmon 34, DMIDEVIMON
@@ -824,7 +824,7 @@
 	wildmon 34, FANBEEMON, PLAIN_FORM
 	; day
 	wildmon 30, FRIGIMON
-	wildmon 32, PAGUMON
+	wildmon 32, DEVIMON
 	wildmon 32, FANBEEMON, PLAIN_FORM
 	wildmon 32, FRIGIMON
 	wildmon 34, DMIDEVIMON
@@ -832,7 +832,7 @@
 	wildmon 34, FANBEEMON, PLAIN_FORM
 	; nite
 	wildmon 30, DELIBIRD
-	wildmon 31, PAGUMON
+	wildmon 31, DEVIMON
 	wildmon 32, DMIDEVIMON
 	wildmon 33, DELIBIRD
 	wildmon 34, DMIDEVIMON
@@ -844,7 +844,7 @@
 	db 2 percent ; encounter rate
 	; morn
 	wildmon 32, FRIGIMON
-	wildmon 33, PAGUMON
+	wildmon 33, DEVIMON
 	wildmon 33, FANBEEMON, PLAIN_FORM
 	wildmon 34, FRIGIMON
 	wildmon 35, DMIDEVIMON
@@ -852,7 +852,7 @@
 	wildmon 32, JYNX
 	; day
 	wildmon 32, FRIGIMON
-	wildmon 33, PAGUMON
+	wildmon 33, DEVIMON
 	wildmon 33, FANBEEMON, PLAIN_FORM
 	wildmon 34, FRIGIMON
 	wildmon 35, DMIDEVIMON
@@ -860,7 +860,7 @@
 	wildmon 32, JYNX
 	; nite
 	wildmon 32, DELIBIRD
-	wildmon 33, PAGUMON
+	wildmon 33, DEVIMON
 	wildmon 33, DMIDEVIMON
 	wildmon 34, DELIBIRD
 	wildmon 35, DMIDEVIMON
@@ -872,7 +872,7 @@
 	db 2 percent ; encounter rate
 	; morn
 	wildmon 33, FRIGIMON
-	wildmon 34, PAGUMON
+	wildmon 34, OGREMON
 	wildmon 34, FANBEEMON, PLAIN_FORM
 	wildmon 35, FRIGIMON
 	wildmon 35, FANBEEMON, PLAIN_FORM
@@ -880,7 +880,7 @@
 	wildmon 34, JYNX
 	; day
 	wildmon 33, FRIGIMON
-	wildmon 34, PAGUMON
+	wildmon 34, OGREMON
 	wildmon 34, FANBEEMON, PLAIN_FORM
 	wildmon 35, FRIGIMON
 	wildmon 35, FANBEEMON, PLAIN_FORM
@@ -888,7 +888,7 @@
 	wildmon 34, JYNX
 	; nite
 	wildmon 33, DELIBIRD
-	wildmon 34, PAGUMON
+	wildmon 34, OGREMON
 	wildmon 34, DMIDEVIMON
 	wildmon 35, DELIBIRD
 	wildmon 35, DMIDEVIMON
@@ -900,7 +900,7 @@
 	db 2 percent ; encounter rate
 	; morn
 	wildmon 33, FRIGIMON
-	wildmon 34, PAGUMON
+	wildmon 34, DEVIMON
 	wildmon 34, FANBEEMON, PLAIN_FORM
 	wildmon 35, FRIGIMON
 	wildmon 35, FANBEEMON, PLAIN_FORM
@@ -908,7 +908,7 @@
 	wildmon 34, JYNX
 	; day
 	wildmon 33, FRIGIMON
-	wildmon 34, PAGUMON
+	wildmon 34, DEVIMON
 	wildmon 34, FANBEEMON, PLAIN_FORM
 	wildmon 35, FRIGIMON
 	wildmon 35, FANBEEMON, PLAIN_FORM
@@ -916,7 +916,7 @@
 	wildmon 34, JYNX
 	; nite
 	wildmon 33, DELIBIRD
-	wildmon 34, PAGUMON
+	wildmon 34, DEVIMON
 	wildmon 34, DMIDEVIMON
 	wildmon 35, DELIBIRD
 	wildmon 35, DMIDEVIMON
@@ -928,7 +928,7 @@
 	db 2 percent ; encounter rate
 	; morn
 	wildmon 34, FRIGIMON
-	wildmon 35, PAGUMON
+	wildmon 35, DEVIMON
 	wildmon 35, FANBEEMON, PLAIN_FORM
 	wildmon 35, FRIGIMON
 	wildmon 32, JYNX
@@ -936,7 +936,7 @@
 	wildmon 36, JYNX
 	; day
 	wildmon 34, FRIGIMON
-	wildmon 35, PAGUMON
+	wildmon 35, DEVIMON
 	wildmon 35, FANBEEMON, PLAIN_FORM
 	wildmon 35, FRIGIMON
 	wildmon 32, JYNX
@@ -944,7 +944,7 @@
 	wildmon 36, JYNX
 	; nite
 	wildmon 34, DELIBIRD
-	wildmon 35, PAGUMON
+	wildmon 35, DEVIMON
 	wildmon 35, DMIDEVIMON
 	wildmon 35, DMIDEVIMON
 	wildmon 32, ANGEMON
@@ -956,7 +956,7 @@
 	db 4 percent ; encounter rate
 	; morn
 	wildmon 32, CRABMON
-	wildmon 33, PAGUMON
+	wildmon 33, OGREMON
 	wildmon 32, GOBLIMON
 	wildmon 34, CRABMON
 	wildmon 35, DMIDEVIMON
@@ -964,7 +964,7 @@
 	wildmon 34, HAGURUMON
 	; day
 	wildmon 32, CRABMON
-	wildmon 33, PAGUMON
+	wildmon 33, OGREMON
 	wildmon 32, GOBLIMON
 	wildmon 34, CRABMON
 	wildmon 35, DMIDEVIMON
@@ -972,7 +972,7 @@
 	wildmon 34, HAGURUMON
 	; nite
 	wildmon 32, CRABMON
-	wildmon 33, PAGUMON
+	wildmon 33, OGREMON
 	wildmon 32, CRABMON
 	wildmon 34, CRABMON
 	wildmon 35, DMIDEVIMON
@@ -984,7 +984,7 @@
 	db 4 percent ; encounter rate
 	; morn
 	wildmon 32, CRABMON
-	wildmon 33, PAGUMON
+	wildmon 33, DEVIMON
 	wildmon 32, GOBLIMON
 	wildmon 34, CRABMON
 	wildmon 35, DMIDEVIMON
@@ -992,7 +992,7 @@
 	wildmon 34, HAGURUMON
 	; day
 	wildmon 32, CRABMON
-	wildmon 33, PAGUMON
+	wildmon 33, DEVIMON
 	wildmon 32, GOBLIMON
 	wildmon 34, CRABMON
 	wildmon 35, DMIDEVIMON
@@ -1000,7 +1000,7 @@
 	wildmon 34, HAGURUMON
 	; nite
 	wildmon 32, CRABMON
-	wildmon 33, PAGUMON
+	wildmon 33, DEVIMON
 	wildmon 32, CRABMON
 	wildmon 34, CRABMON
 	wildmon 35, DMIDEVIMON
@@ -1012,7 +1012,7 @@
 	db 4 percent ; encounter rate
 	; morn
 	wildmon 32, CRABMON
-	wildmon 33, PAGUMON
+	wildmon 33, RAREMON
 	wildmon 32, GOBLIMON
 	wildmon 34, CRABMON
 	wildmon 35, DMIDEVIMON
@@ -1020,7 +1020,7 @@
 	wildmon 34, HAGURUMON
 	; day
 	wildmon 32, CRABMON
-	wildmon 33, PAGUMON
+	wildmon 33, RAREMON
 	wildmon 32, GOBLIMON
 	wildmon 34, CRABMON
 	wildmon 35, DMIDEVIMON
@@ -1028,7 +1028,7 @@
 	wildmon 34, HAGURUMON
 	; nite
 	wildmon 32, CRABMON
-	wildmon 33, PAGUMON
+	wildmon 33, RAREMON
 	wildmon 32, CRABMON
 	wildmon 34, CRABMON
 	wildmon 35, DMIDEVIMON
@@ -1040,7 +1040,7 @@
 	db 4 percent ; encounter rate
 	; morn
 	wildmon 32, CRABMON
-	wildmon 33, PAGUMON
+	wildmon 33, OGREMON
 	wildmon 32, GOBLIMON
 	wildmon 34, CRABMON
 	wildmon 35, DMIDEVIMON
@@ -1048,7 +1048,7 @@
 	wildmon 34, HAGURUMON
 	; day
 	wildmon 32, CRABMON
-	wildmon 33, PAGUMON
+	wildmon 33, OGREMON
 	wildmon 32, GOBLIMON
 	wildmon 34, CRABMON
 	wildmon 35, DMIDEVIMON
@@ -1056,7 +1056,7 @@
 	wildmon 34, HAGURUMON
 	; nite
 	wildmon 32, CRABMON
-	wildmon 33, PAGUMON
+	wildmon 33, OGREMON
 	wildmon 32, CRABMON
 	wildmon 34, CRABMON
 	wildmon 35, DMIDEVIMON
@@ -1068,7 +1068,7 @@
 	db 4 percent ; encounter rate
 	; morn
 	wildmon 32, CRABMON
-	wildmon 33, PAGUMON
+	wildmon 33, DEVIMON
 	wildmon 32, GOBLIMON
 	wildmon 34, CRABMON
 	wildmon 35, DMIDEVIMON
@@ -1076,7 +1076,7 @@
 	wildmon 34, HAGURUMON
 	; day
 	wildmon 32, CRABMON
-	wildmon 33, PAGUMON
+	wildmon 33, DEVIMON
 	wildmon 32, GOBLIMON
 	wildmon 34, CRABMON
 	wildmon 35, DMIDEVIMON
@@ -1084,7 +1084,7 @@
 	wildmon 34, HAGURUMON
 	; nite
 	wildmon 32, CRABMON
-	wildmon 33, PAGUMON
+	wildmon 33, DEVIMON
 	wildmon 32, CRABMON
 	wildmon 34, CRABMON
 	wildmon 35, DMIDEVIMON
@@ -1096,7 +1096,7 @@
 	db 4 percent ; encounter rate
 	; morn
 	wildmon 33, CRABMON
-	wildmon 34, PAGUMON
+	wildmon 34, RAREMON
 	wildmon 33, GOBLIMON
 	wildmon 35, CRABMON
 	wildmon 36, DMIDEVIMON
@@ -1104,7 +1104,7 @@
 	wildmon 35, HAGURUMON
 	; day
 	wildmon 33, CRABMON
-	wildmon 34, PAGUMON
+	wildmon 34, RAREMON
 	wildmon 33, GOBLIMON
 	wildmon 35, CRABMON
 	wildmon 36, DMIDEVIMON
@@ -1112,7 +1112,7 @@
 	wildmon 35, HAGURUMON
 	; nite
 	wildmon 33, CRABMON
-	wildmon 34, PAGUMON
+	wildmon 34, RAREMON
 	wildmon 33, CRABMON
 	wildmon 35, CRABMON
 	wildmon 36, DMIDEVIMON
@@ -1124,7 +1124,7 @@
 	db 4 percent ; encounter rate
 	; morn
 	wildmon 34, CRABMON
-	wildmon 35, PAGUMON
+	wildmon 35, OGREMON
 	wildmon 34, GOBLIMON
 	wildmon 36, CRABMON
 	wildmon 37, DMIDEVIMON
@@ -1132,7 +1132,7 @@
 	wildmon 36, HAGURUMON
 	; day
 	wildmon 34, CRABMON
-	wildmon 35, PAGUMON
+	wildmon 35, OGREMON
 	wildmon 34, GOBLIMON
 	wildmon 36, CRABMON
 	wildmon 37, DMIDEVIMON
@@ -1140,7 +1140,7 @@
 	wildmon 36, HAGURUMON
 	; nite
 	wildmon 34, CRABMON
-	wildmon 35, PAGUMON
+	wildmon 35, OGREMON
 	wildmon 34, CRABMON
 	wildmon 36, CRABMON
 	wildmon 37, DMIDEVIMON
@@ -1152,7 +1152,7 @@
 	db 4 percent ; encounter rate
 	; morn
 	wildmon 35, CRABMON
-	wildmon 36, PAGUMON
+	wildmon 36, DEVIMON
 	wildmon 35, GOBLIMON
 	wildmon 37, CRABMON
 	wildmon 38, DMIDEVIMON
@@ -1160,7 +1160,7 @@
 	wildmon 37, HAGURUMON
 	; day
 	wildmon 35, CRABMON
-	wildmon 36, PAGUMON
+	wildmon 36, DEVIMON
 	wildmon 35, GOBLIMON
 	wildmon 37, CRABMON
 	wildmon 38, DMIDEVIMON
@@ -1168,7 +1168,7 @@
 	wildmon 37, HAGURUMON
 	; nite
 	wildmon 35, CRABMON
-	wildmon 36, PAGUMON
+	wildmon 36, DEVIMON
 	wildmon 35, CRABMON
 	wildmon 37, CRABMON
 	wildmon 38, DMIDEVIMON
@@ -1179,52 +1179,52 @@
 	def_grass_wildmons SILVER_CAVE_ROOM_1
 	db 6 percent ; encounter rate
 	; morn
-	wildmon 70, DMIDEVIMON
-	wildmon 72, MONOCROMON
-	wildmon 72, ARMDILOMON
+	wildmon 70, LADYDVIMON
+	wildmon 72, MAMMOTHMON
+	wildmon 72, TRICERAMON
 	wildmon 74, MONZAEMON
 	wildmon 74, DONPHAN
 	wildmon 75, MAGMAR
 	wildmon 70, LARVITAR
 	; day
-	wildmon 70, DMIDEVIMON
-	wildmon 72, MONOCROMON
-	wildmon 72, ARMDILOMON
+	wildmon 70, LADYDVIMON
+	wildmon 72, MAMMOTHMON
+	wildmon 72, TRICERAMON
 	wildmon 74, DONPHAN
 	wildmon 74, MONZAEMON
 	wildmon 75, MAGMAR
 	wildmon 70, LARVITAR
 	; nite
-	wildmon 70, DMIDEVIMON
-	wildmon 72, MONOCROMON
-	wildmon 72, ARMDILOMON
+	wildmon 70, LADYDVIMON
+	wildmon 72, MAMMOTHMON
+	wildmon 72, TRICERAMON
 	wildmon 75, HOLYDRAMON
-	wildmon 74, DMIDEVIMON
-	wildmon 74, DMIDEVIMON
+	wildmon 74, ALGOMON
+	wildmon 74, ALGOMON
 	wildmon 70, LARVITAR
 	end_grass_wildmons
 
 	def_grass_wildmons SILVER_CAVE_ROOM_2
 	db 6 percent ; encounter rate
 	; morn
-	wildmon 72, DMIDEVIMON
-	wildmon 74, BIRDRAMON
+	wildmon 72, MYOTISMON
+	wildmon 74, AEROVDRMON
 	wildmon 74, QUAGSIRE
 	wildmon 76, MONZAEMON
 	wildmon 76, DONPHAN
-	wildmon 77, STRKDRAMON
+	wildmon 77, MCHNDRAMON
 	wildmon 77, PUPITAR
 	; day
-	wildmon 72, DMIDEVIMON
-	wildmon 74, BIRDRAMON
+	wildmon 72, MYOTISMON
+	wildmon 74, AEROVDRMON
 	wildmon 74, QUAGSIRE
 	wildmon 76, DONPHAN
 	wildmon 76, MONZAEMON
-	wildmon 77, STRKDRAMON
+	wildmon 77, MCHNDRAMON
 	wildmon 77, PUPITAR
 	; nite
-	wildmon 72, DMIDEVIMON
-	wildmon 74, BIRDRAMON
+	wildmon 72, MYOTISMON
+	wildmon 74, AEROVDRMON
 	wildmon 74, QUAGSIRE
 	wildmon 76, MISDREAVUS
 	wildmon 76, MISDREAVUS
@@ -1235,52 +1235,52 @@
 	def_grass_wildmons SILVER_CAVE_ROOM_3
 	db 3 percent ; encounter rate
 	; morn
-	wildmon 74, DEVIMON
-	wildmon 76, GOLEMON
-	wildmon 76, ANKYLOMON
-	wildmon 79, ANGEMON
+	wildmon 74, LADYDVIMON
+	wildmon 76, MAMMOTHMON
+	wildmon 76, TRICERAMON
+	wildmon 79, OPHANIMON
 	wildmon 78, MONZAEMON
 	wildmon 78, DONPHAN
 	wildmon 80, EBONWUMON
 	; day
-	wildmon 74, DEVIMON
-	wildmon 76, GOLEMON
-	wildmon 76, ANKYLOMON
-	wildmon 79, ANGEMON
+	wildmon 74, LADYDVIMON
+	wildmon 76, MAMMOTHMON
+	wildmon 76, TRICERAMON
+	wildmon 79, OPHANIMON
 	wildmon 78, DONPHAN
 	wildmon 78, MONZAEMON
 	wildmon 80, EBONWUMON
 	; nite
-	wildmon 74, DEVIMON
-	wildmon 76, GOLEMON
-	wildmon 76, ANKYLOMON
+	wildmon 74, LADYDVIMON
+	wildmon 76, MAMMOTHMON
+	wildmon 76, TRICERAMON
 	wildmon 79, HOLYDRAMON
-	wildmon 78, ANGEMON
-	wildmon 78, ANGEMON
+	wildmon 78, OPHANIMON
+	wildmon 78, OPHANIMON
 	wildmon 80, EBONWUMON
 	end_grass_wildmons
 
 	def_grass_wildmons SILVER_CAVE_ITEM_ROOMS
 	db 6 percent ; encounter rate
 	; morn
-	wildmon 72, DMIDEVIMON
-	wildmon 74, BIRDRAMON
+	wildmon 72, WRGARURMON
+	wildmon 74, GARUDAMON
 	wildmon 74, QUAGSIRE
 	wildmon 76, MONZAEMON
 	wildmon 76, DONPHAN
-	wildmon 77, ANKYLOMON
+	wildmon 77, CHERUBIMON
 	wildmon 77, PUPITAR
 	; day
-	wildmon 72, DMIDEVIMON
-	wildmon 74, BIRDRAMON
+	wildmon 72, WRGARURMON
+	wildmon 74, GARUDAMON
 	wildmon 74, QUAGSIRE
 	wildmon 76, DONPHAN
 	wildmon 76, MONZAEMON
-	wildmon 77, ANKYLOMON
+	wildmon 77, CHERUBIMON
 	wildmon 77, PUPITAR
 	; nite
-	wildmon 72, DMIDEVIMON
-	wildmon 74, BIRDRAMON
+	wildmon 72, WRGARURMON
+	wildmon 74, GARUDAMON
 	wildmon 74, QUAGSIRE
 	wildmon 76, MISDREAVUS
 	wildmon 76, MISDREAVUS
@@ -1291,52 +1291,52 @@
 	def_grass_wildmons DARK_CAVE_VIOLET_ENTRANCE
 	db 4 percent ; encounter rate
 	; morn
-	wildmon 3, GOTSUMON
+	wildmon 3, TSUNOMON
 	wildmon 2, PAGUMON
-	wildmon 2, GOTSUMON
-	wildmon 4, GOTSUMON
-	wildmon 2, IMPMON
+	wildmon 2, TSUNOMON
+	wildmon 4, PUNIMON
+	wildmon 2, KURAMON
 	wildmon 4, PAGUMON
-	wildmon 4, KUDAMON
+	wildmon 4, NYAROMON
 	; day
-	wildmon 3, GOTSUMON
+	wildmon 3, TSUNOMON
 	wildmon 2, PAGUMON
-	wildmon 2, GOTSUMON
-	wildmon 4, GOTSUMON
+	wildmon 2, TSUNOMON
+	wildmon 4, PUNIMON
 	wildmon 2, PAGUMON
 	wildmon 4, PAGUMON
-	wildmon 4, KUDAMON
+	wildmon 4, NYAROMON
 	; nite
-	wildmon 3, GOTSUMON
+	wildmon 3, TSUNOMON
 	wildmon 2, PAGUMON
-	wildmon 2, GOTSUMON
-	wildmon 4, GOTSUMON
+	wildmon 2, TSUNOMON
+	wildmon 4, PUNIMON
 	wildmon 2, PAGUMON
 	wildmon 4, PAGUMON
-	wildmon 4, KUDAMON
+	wildmon 4, NYAROMON
 	end_grass_wildmons
 
 	def_grass_wildmons DARK_CAVE_BLACKTHORN_ENTRANCE
 	db 4 percent ; encounter rate
 	; morn
 	wildmon 23, GOTSUMON
-	wildmon 23, PAGUMON
+	wildmon 23, GAZIMON
 	wildmon 25, MONOCROMON
-	wildmon 25, MONZAEMON
+	wildmon 25, CHUUMON
 	wildmon 20, IMPMON
 	wildmon 23, DMIDEVIMON
 	wildmon 23, KUDAMON
 	; day
 	wildmon 23, GOTSUMON
-	wildmon 23, PAGUMON
+	wildmon 23, GAZIMON
 	wildmon 25, MONOCROMON
-	wildmon 25, MONZAEMON
+	wildmon 25, CHUUMON
 	wildmon 25, DMIDEVIMON
 	wildmon 23, DMIDEVIMON
 	wildmon 23, KUDAMON
 	; nite
 	wildmon 23, GOTSUMON
-	wildmon 23, PAGUMON
+	wildmon 23, GAZIMON
 	wildmon 25, MONOCROMON
 	wildmon 20, WOBBUFFET
 	wildmon 25, WOBBUFFET
@@ -1347,17 +1347,17 @@
 	def_grass_wildmons ROUTE_29
 	db 10 percent ; encounter rate
 	; morn
-	wildmon 2, WORMMON
+	wildmon 2, MINOMON
 	wildmon 2, TSUNOMON
-	wildmon 3, WORMMON
+	wildmon 3, MINOMON
 	wildmon 3, TSUNOMON
 	wildmon 2, MOTIMON
 	wildmon 3, YOKOMON
 	wildmon 3, YOKOMON
 	; day
-	wildmon 2, WORMMON
+	wildmon 2, MINOMON
 	wildmon 2, TSUNOMON
-	wildmon 3, WORMMON
+	wildmon 3, MINOMON
 	wildmon 3, TSUNOMON
 	wildmon 2, MOTIMON
 	wildmon 3, YOKOMON
@@ -1378,22 +1378,22 @@
 	wildmon 3, GUMMYMON
 	wildmon 3, MINOMON
 	wildmon 4, MINOMON
-	wildmon 4, WORMMON
+	wildmon 4, NYOKOMON
 	wildmon 3, NYAROMON
 	wildmon 4, YOKOMON
 	wildmon 4, YOKOMON
 	; day
-	wildmon 3, WORMMON
+	wildmon 3, TANEMON
 	wildmon 3, MINOMON
 	wildmon 4, MINOMON
-	wildmon 4, WORMMON
+	wildmon 4, NYOKOMON
 	wildmon 3, NYAROMON
 	wildmon 4, YOKOMON
 	wildmon 4, YOKOMON
 	; nite
 	wildmon 3, KOKOMON
 	wildmon 3, POROMON
-	wildmon 4, BETAMON
+	wildmon 4, BUKAMON
 	wildmon 4, POROMON
 	wildmon 3, PAGUMON
 	wildmon 4, POROMON
@@ -1411,7 +1411,7 @@
 	wildmon 5, YOKOMON
 	wildmon 5, YOKOMON
 	; day
-	wildmon 4, WORMMON
+	wildmon 4, TANEMON
 	wildmon 4, MINOMON
 	wildmon 5, LALAMON
 	wildmon 5, WORMMON
@@ -1420,7 +1420,7 @@
 	wildmon 5, YOKOMON
 	; nite
 	wildmon 4, KOKOMON
-	wildmon 4, BETAMON
+	wildmon 4, BUKAMON
 	wildmon 5, LALAMON
 	wildmon 5, POROMON
 	wildmon 4, PAGUMON
@@ -1434,16 +1434,16 @@
 	wildmon 5, GAZIMON, ARBOK_JOHTO_FORM
 	wildmon 6, MOTIMON
 	wildmon 8, LALAMON
-	wildmon 7, FLAMEDRMON
-	wildmon 8, FLAMEDRMON
+	wildmon 7, VEEMON
+	wildmon 8, VEEMON
 	wildmon 7, YOKOMON
 	wildmon 8, YOKOMON
 	; day
 	wildmon 5, GAZIMON, ARBOK_JOHTO_FORM
 	wildmon 6, MOTIMON
 	wildmon 8, LALAMON
-	wildmon 7, FLAMEDRMON
-	wildmon 8, FLAMEDRMON
+	wildmon 7, VEEMON
+	wildmon 8, VEEMON
 	wildmon 7, YOKOMON
 	wildmon 8, YOKOMON
 	; nite
@@ -1451,7 +1451,7 @@
 	wildmon 6, MOTIMON
 	wildmon 8, LALAMON
 	wildmon 8, POROMON
-	wildmon 7, FLAMEDRMON
+	wildmon 7, VEEMON
 	wildmon 7, TSUMEMON
 	wildmon 7, TSUMEMON
 	end_grass_wildmons
@@ -1488,25 +1488,25 @@
 	db 10 percent ; encounter rate
 	; morn
 	wildmon 12, ELECMON
-	wildmon 12, MOTIMON, ALOLAN_FORM
+	wildmon 12, MOTIMON
 	wildmon 13, WORMMON
-	wildmon 10, WIZARDMON
+	wildmon 10, LOPMON
 	wildmon 13, CANDLEMON
 	wildmon 10, DITTO
 	wildmon 10, DITTO
 	; day
 	wildmon 12, ELECMON
-	wildmon 12, MOTIMON, ALOLAN_FORM
+	wildmon 12, MOTIMON
 	wildmon 13, WORMMON
-	wildmon 10, WIZARDMON
+	wildmon 10, LOPMON
 	wildmon 13, CANDLEMON
 	wildmon 10, DITTO
 	wildmon 10, DITTO
 	; nite
 	wildmon 12, TAPIRMON
-	wildmon 12, MOTIMON, ALOLAN_FORM
+	wildmon 12, MOTIMON
 	wildmon 13, POROMON
-	wildmon 10, WIZARDMON
+	wildmon 10, LOPMON
 	wildmon 13, CANDLEMON
 	wildmon 10, DITTO
 	wildmon 10, DITTO
@@ -1573,19 +1573,19 @@
 	; morn
 	wildmon 13, GUMMYMON
 	wildmon 14, WORMMON
-	wildmon 15, ANGEMON
+	wildmon 15, KUDAMON
 	wildmon 16, RENAMON
 	wildmon 14, SMEARGLE
 	wildmon 15, TERRIERMON
-	wildmon 16, ANGEMON
+	wildmon 16, PATAMON
 	; day
 	wildmon 14, WORMMON
 	wildmon 14, RENAMON
-	wildmon 15, ANGEMON
+	wildmon 15, KUDAMON
 	wildmon 16, RENAMON
 	wildmon 14, SMEARGLE
 	wildmon 15, WORMMON
-	wildmon 16, ANGEMON
+	wildmon 16, PATAMON
 	; nite
 	wildmon 13, KOKOMON
 	wildmon 15, STANTLER
@@ -1602,7 +1602,7 @@
 	wildmon 16, MOTIMON
 	wildmon 16, GABUMON
 	wildmon 16, HAGURUMON
-	wildmon 16, ANGEMON
+	wildmon 16, KUDAMON
 	wildmon 13, TAUROS
 	wildmon 13, MILTANK
 	wildmon 13, MILTANK
@@ -1610,7 +1610,7 @@
 	wildmon 16, MOTIMON
 	wildmon 16, GABUMON
 	wildmon 16, HAGURUMON
-	wildmon 16, ANGEMON
+	wildmon 16, KUDAMON
 	wildmon 13, TAUROS
 	wildmon 13, MILTANK
 	wildmon 13, MILTANK
@@ -1630,7 +1630,7 @@
 	wildmon 16, MOTIMON
 	wildmon 16, GABUMON
 	wildmon 16, HAGURUMON
-	wildmon 16, ANGEMON
+	wildmon 16, PATAMON
 	wildmon 15, MILTANK
 	wildmon 15, TAUROS
 	wildmon 15, TAUROS
@@ -1638,7 +1638,7 @@
 	wildmon 16, MOTIMON
 	wildmon 16, GABUMON
 	wildmon 16, HAGURUMON
-	wildmon 16, ANGEMON
+	wildmon 16, PATAMON
 	wildmon 15, MILTANK
 	wildmon 15, TAUROS
 	wildmon 15, TAUROS
@@ -1657,22 +1657,22 @@
 	; morn
 	wildmon 20, GAZIMON, ARBOK_JOHTO_FORM
 	wildmon 22, TAPIRMON
-	wildmon 22, MOTIMON
+	wildmon 22, TENTOMON
 	wildmon 23, GABUMON
-	wildmon 21, TOKOMON
+	wildmon 21, PATAMON
 	wildmon 24, DEVIMON, PLAIN_FORM
-	wildmon 24, GALLANTMON
+	wildmon 24, GUILMON
 	; day
 	wildmon 20, GAZIMON, ARBOK_JOHTO_FORM
 	wildmon 22, TAPIRMON
-	wildmon 22, MOTIMON
+	wildmon 22, TENTOMON
 	wildmon 23, GABUMON
-	wildmon 21, TOKOMON
+	wildmon 21, PATAMON
 	wildmon 24, DEVIMON, PLAIN_FORM
-	wildmon 24, GALLANTMON
+	wildmon 24, GUILMON
 	; nite
 	wildmon 20, MOTIMON
-	wildmon 22, PAGUMON
+	wildmon 22, IMPMON
 	wildmon 22, GABUMON
 	wildmon 23, DMIDEVIMON
 	wildmon 21, VEEMON
@@ -1703,7 +1703,7 @@
 	wildmon 23, GIRAFARIG
 	wildmon 23, RAIDRAMON
 	wildmon 24, HAWKMON
-	wildmon 23, VIKEMON
+	wildmon 23, ELECMON
 	wildmon 23, FLAMEDRMON
 	wildmon 23, FLAMEDRMON
 	end_grass_wildmons
@@ -1742,16 +1742,16 @@
 	wildmon 33, GOTSUMON
 	wildmon 35, MONOCROMON
 	wildmon 34, DONPHAN
-	wildmon 34, MONZAEMON
+	wildmon 34, SUKEMON
 	wildmon 34, DONPHAN
 	wildmon 36, HALSEMON
 	wildmon 37, HALSEMON
 	; day
 	wildmon 33, GOTSUMON
 	wildmon 35, MONOCROMON
-	wildmon 34, MONZAEMON
+	wildmon 34, NUMEMON
 	wildmon 34, DONPHAN
-	wildmon 34, MONZAEMON
+	wildmon 34, SUKEMON
 	wildmon 36, HALSEMON
 	wildmon 37, HALSEMON
 	; nite
@@ -1767,25 +1767,25 @@
 	def_grass_wildmons ROUTE_46
 	db 10 percent ; encounter rate
 	; morn
-	wildmon 2, GOTSUMON
+	wildmon 2, TSUNOMON
 	wildmon 2, TOKOMON
-	wildmon 3, GOTSUMON
+	wildmon 3, TSUNOMON
 	wildmon 2, PHANPY
 	wildmon 2, MOTIMON
 	wildmon 3, MOTIMON
 	wildmon 3, MOTIMON
 	; day
-	wildmon 2, GOTSUMON
+	wildmon 2, TSUNOMON
 	wildmon 2, TOKOMON
-	wildmon 3, GOTSUMON
-	wildmon 2, CANDLEMON
+	wildmon 3, TSUNOMON
+	wildmon 2, BOTAMON
 	wildmon 2, MOTIMON
 	wildmon 3, MOTIMON
 	wildmon 3, MOTIMON
 	; nite
-	wildmon 2, GOTSUMON
+	wildmon 2, TSUNOMON
 	wildmon 2, MOTIMON
-	wildmon 3, GOTSUMON
+	wildmon 3, TSUNOMON
 	wildmon 2, MOTIMON
 	wildmon 2, MOTIMON
 	wildmon 3, MOTIMON
@@ -1867,7 +1867,7 @@
 	wildmon LEVEL_FROM_BADGES - 4, ARMDILOMON
 	wildmon LEVEL_FROM_BADGES - 1, ANKYLOMON
 	; nite
-	wildmon LEVEL_FROM_BADGES - 6, PAGUMON
+	wildmon LEVEL_FROM_BADGES - 6, GAZIMON
 	wildmon LEVEL_FROM_BADGES - 2, DMIDEVIMON
 	wildmon LEVEL_FROM_BADGES - 2, COELAMON
 	wildmon LEVEL_FROM_BADGES - 2, STRKDRAMON
@@ -1879,29 +1879,29 @@
 	def_grass_wildmons SILVER_CAVE_OUTSIDE
 	db 10 percent ; encounter rate
 	; morn
-	wildmon 69, SHURIMON
-	wildmon 70, BOARMON
-	wildmon 71, DEVIMON ; randomly Kanto or Johto form
+	wildmon 69, LILYMON
+	wildmon 70, TRICERAMON
+	wildmon 71, MYOTISMON ; randomly Kanto or Johto form
 	wildmon 74, SKLGREYMON
 	wildmon 73, CHERUBIMON
-	wildmon 75, HALSEMON
+	wildmon 75, PARROTMON
 	wildmon 75, MONZAEMON
 	; day
-	wildmon 69, SHURIMON
-	wildmon 70, BOARMON
-	wildmon 71, DEVIMON ; randomly Kanto or Johto form
+	wildmon 69, LILYMON
+	wildmon 70, TRICERAMON
+	wildmon 71, MYOTISMON ; randomly Kanto or Johto form
 	wildmon 74, SKLGREYMON
 	wildmon 73, CHERUBIMON
-	wildmon 75, HALSEMON
+	wildmon 75, PARROTMON
 	wildmon 75, MONZAEMON
 	; nite
-	wildmon 69, SHURIMON
-	wildmon 70, KYUBIMON
-	wildmon 71, DMIDEVIMON
-	wildmon 74, KYUBIMON
+	wildmon 69, LILYMON
+	wildmon 70, TAOMON
+	wildmon 71, WRGARURMON
+	wildmon 74, LADYDVIMON
 	wildmon 73, HOUNDOOM
-	wildmon 75, ANGEMON
-	wildmon 75, ANGEMON
+	wildmon 75, ANGEWOMON
+	wildmon 75, ANGEWOMON
 	end_grass_wildmons
 
 	def_grass_wildmons VIOLET_OUTSKIRTS
@@ -1911,7 +1911,7 @@
 	wildmon LEVEL_FROM_BADGES - 2, WORMMON
 	wildmon LEVEL_FROM_BADGES - 0, LALAMON
 	wildmon LEVEL_FROM_BADGES - 3, RENAMON
-	wildmon LEVEL_FROM_BADGES - 1, ANGEMON
+	wildmon LEVEL_FROM_BADGES - 1, KUDAMON
 	wildmon LEVEL_FROM_BADGES - 3, GABUMON
 	wildmon LEVEL_FROM_BADGES - 1, GABUMON
 	; day
@@ -1919,7 +1919,7 @@
 	wildmon LEVEL_FROM_BADGES - 2, WORMMON
 	wildmon LEVEL_FROM_BADGES - 0, LALAMON
 	wildmon LEVEL_FROM_BADGES - 3, RENAMON
-	wildmon LEVEL_FROM_BADGES - 1, ANGEMON
+	wildmon LEVEL_FROM_BADGES - 1, KUDAMON
 	wildmon LEVEL_FROM_BADGES - 3, GABUMON
 	wildmon LEVEL_FROM_BADGES - 1, GABUMON
 	; nite
@@ -1936,7 +1936,7 @@
 	db 10 percent ; encounter rate
 	; morn
 	wildmon LEVEL_FROM_BADGES - 2, GAZIMON, ARBOK_JOHTO_FORM
-	wildmon LEVEL_FROM_BADGES - 1, TSUNOMON
+	wildmon LEVEL_FROM_BADGES - 1, ELECMON
 	wildmon LEVEL_FROM_BADGES + 1, WORMMON
 	wildmon LEVEL_FROM_BADGES + 0, FLAMEDRMON
 	wildmon LEVEL_FROM_BADGES + 1, FLAMEDRMON
@@ -1944,7 +1944,7 @@
 	wildmon LEVEL_FROM_BADGES + 1, SUNKERN
 	; day
 	wildmon LEVEL_FROM_BADGES - 2, GAZIMON, ARBOK_JOHTO_FORM
-	wildmon LEVEL_FROM_BADGES - 1, TSUNOMON
+	wildmon LEVEL_FROM_BADGES - 1, ELECMON
 	wildmon LEVEL_FROM_BADGES + 1, WORMMON
 	wildmon LEVEL_FROM_BADGES + 0, FLAMEDRMON
 	wildmon LEVEL_FROM_BADGES + 1, FLAMEDRMON
@@ -1952,12 +1952,12 @@
 	wildmon LEVEL_FROM_BADGES + 1, SUNKERN
 	; nite
 	wildmon LEVEL_FROM_BADGES - 2, WOOPER
-	wildmon LEVEL_FROM_BADGES - 1, MOTIMON
-	wildmon LEVEL_FROM_BADGES + 1, POROMON
+	wildmon LEVEL_FROM_BADGES - 1, TENTOMON
+	wildmon LEVEL_FROM_BADGES + 1, BIYOMON
 	wildmon LEVEL_FROM_BADGES + 0, FLAMEDRMON
 	wildmon LEVEL_FROM_BADGES + 1, FLAMEDRMON
-	wildmon LEVEL_FROM_BADGES + 0, TSUMEMON
-	wildmon LEVEL_FROM_BADGES + 1, TSUMEMON
+	wildmon LEVEL_FROM_BADGES + 0, KERAMON
+	wildmon LEVEL_FROM_BADGES + 1, KERAMON
 	end_grass_wildmons
 
 	def_grass_wildmons ROUTE_32_COAST
@@ -1982,8 +1982,8 @@
 	wildmon LEVEL_FROM_BADGES + 1, WOOPER
 	wildmon LEVEL_FROM_BADGES - 4, GABUMON
 	wildmon LEVEL_FROM_BADGES + 1, LALAMON
-	wildmon LEVEL_FROM_BADGES - 2, POROMON
-	wildmon LEVEL_FROM_BADGES + 1, TSUMEMON
+	wildmon LEVEL_FROM_BADGES - 2, HAWKMON
+	wildmon LEVEL_FROM_BADGES + 1, KRYSALIMON
 	wildmon LEVEL_FROM_BADGES + 1, KERAMON
 	wildmon LEVEL_FROM_BADGES + 5, KERAMON
 	end_grass_wildmons
@@ -1991,15 +1991,15 @@
 	def_grass_wildmons YELLOW_FOREST
 	db 10 percent ; encounter rate
 	; morn
-	wildmon LEVEL_FROM_BADGES - 2, TSUNOMON
+	wildmon LEVEL_FROM_BADGES - 2, SALAMON
 	wildmon LEVEL_FROM_BADGES + 0, ELECMON
 	wildmon LEVEL_FROM_BADGES - 4, GATOMON
-	wildmon LEVEL_FROM_BADGES - 2, GUMMYMON
+	wildmon LEVEL_FROM_BADGES - 2, TERRIERMON
 	wildmon LEVEL_FROM_BADGES - 4, VEEMON
 	wildmon LEVEL_FROM_BADGES - 3, VEEMON
 	wildmon LEVEL_FROM_BADGES - 14, KOROMON
 	; day
-	wildmon LEVEL_FROM_BADGES - 2, TSUNOMON
+	wildmon LEVEL_FROM_BADGES - 2, SALAMON
 	wildmon LEVEL_FROM_BADGES + 0, ELECMON
 	wildmon LEVEL_FROM_BADGES - 4, GATOMON
 	wildmon LEVEL_FROM_BADGES - 2, MUSHROOMON
@@ -2007,10 +2007,10 @@
 	wildmon LEVEL_FROM_BADGES - 3, VEEMON
 	wildmon LEVEL_FROM_BADGES - 14, KOROMON
 	; nite
-	wildmon LEVEL_FROM_BADGES - 1, POROMON
+	wildmon LEVEL_FROM_BADGES - 1, BIYOMON
 	wildmon LEVEL_FROM_BADGES - 4, GABUMON
 	wildmon LEVEL_FROM_BADGES - 2, MUSHROOMON
-	wildmon LEVEL_FROM_BADGES - 1, KOKOMON
+	wildmon LEVEL_FROM_BADGES - 1, LOPMON
 	wildmon LEVEL_FROM_BADGES + 0, PATAMON
 	wildmon LEVEL_FROM_BADGES + 1, HAWKMON
 	wildmon LEVEL_FROM_BADGES + 1, HAWKMON
@@ -2020,7 +2020,7 @@
 	db 4 percent ; encounter rate
 	; morn
 	wildmon LEVEL_FROM_BADGES - 3, HAWKMON
-	wildmon LEVEL_FROM_BADGES - 2, PAGUMON
+	wildmon LEVEL_FROM_BADGES - 2, GAZIMON
 	wildmon LEVEL_FROM_BADGES - 2, IMPMON
 	wildmon LEVEL_FROM_BADGES - 1, MUNCHLAX
 	wildmon LEVEL_FROM_BADGES + 0, DMIDEVIMON
@@ -2028,7 +2028,7 @@
 	wildmon LEVEL_FROM_BADGES - 2, DMIDEVIMON
 	; day
 	wildmon LEVEL_FROM_BADGES - 3, HAWKMON
-	wildmon LEVEL_FROM_BADGES - 2, PAGUMON
+	wildmon LEVEL_FROM_BADGES - 2, GAZIMON
 	wildmon LEVEL_FROM_BADGES - 2, IMPMON
 	wildmon LEVEL_FROM_BADGES - 1, MUNCHLAX
 	wildmon LEVEL_FROM_BADGES + 0, DMIDEVIMON
@@ -2036,9 +2036,9 @@
 	wildmon LEVEL_FROM_BADGES - 2, DMIDEVIMON
 	; nite
 	wildmon LEVEL_FROM_BADGES - 3, HAWKMON
-	wildmon LEVEL_FROM_BADGES - 2, PAGUMON
-	wildmon LEVEL_FROM_BADGES - 2, TSUMEMON
-	wildmon LEVEL_FROM_BADGES - 1, PAGUMON
+	wildmon LEVEL_FROM_BADGES - 2, GAZIMON
+	wildmon LEVEL_FROM_BADGES - 2, KERAMON
+	wildmon LEVEL_FROM_BADGES - 1, GOBLIMON
 	wildmon LEVEL_FROM_BADGES + 0, DMIDEVIMON
 	wildmon LEVEL_FROM_BADGES - 2, VEEDRAMON
 	wildmon LEVEL_FROM_BADGES - 2, DMIDEVIMON
@@ -2048,7 +2048,7 @@
 	db 4 percent ; encounter rate
 	; morn
 	wildmon LEVEL_FROM_BADGES - 2, HAWKMON
-	wildmon LEVEL_FROM_BADGES - 1, PAGUMON
+	wildmon LEVEL_FROM_BADGES - 1, GAZIMON
 	wildmon LEVEL_FROM_BADGES - 1, DMIDEVIMON
 	wildmon LEVEL_FROM_BADGES - 1, MUNCHLAX
 	wildmon LEVEL_FROM_BADGES + 0, IMPMON
@@ -2056,7 +2056,7 @@
 	wildmon LEVEL_FROM_BADGES - 2, DMIDEVIMON
 	; day
 	wildmon LEVEL_FROM_BADGES - 2, HAWKMON
-	wildmon LEVEL_FROM_BADGES - 1, PAGUMON
+	wildmon LEVEL_FROM_BADGES - 1, GAZIMON
 	wildmon LEVEL_FROM_BADGES - 1, DMIDEVIMON
 	wildmon LEVEL_FROM_BADGES - 1, MUNCHLAX
 	wildmon LEVEL_FROM_BADGES + 0, IMPMON
@@ -2064,8 +2064,8 @@
 	wildmon LEVEL_FROM_BADGES - 2, DMIDEVIMON
 	; nite
 	wildmon LEVEL_FROM_BADGES - 2, HAWKMON
-	wildmon LEVEL_FROM_BADGES - 1, PAGUMON
-	wildmon LEVEL_FROM_BADGES - 1, TSUMEMON
+	wildmon LEVEL_FROM_BADGES - 1, GAZIMON
+	wildmon LEVEL_FROM_BADGES - 1, GOBLIMON
 	wildmon LEVEL_FROM_BADGES - 1, DMIDEVIMON
 	wildmon LEVEL_FROM_BADGES + 0, KERAMON
 	wildmon LEVEL_FROM_BADGES + 1, COELAMON
@@ -2076,7 +2076,7 @@
 	db 4 percent ; encounter rate
 	; morn
 	wildmon LEVEL_FROM_BADGES - 1, HAWKMON
-	wildmon LEVEL_FROM_BADGES + 0, PAGUMON
+	wildmon LEVEL_FROM_BADGES + 0, MERAMON
 	wildmon LEVEL_FROM_BADGES + 0, DMIDEVIMON
 	wildmon LEVEL_FROM_BADGES + 1, COELAMON
 	wildmon LEVEL_FROM_BADGES + 2, ARMDILOMON
@@ -2084,7 +2084,7 @@
 	wildmon LEVEL_FROM_BADGES - 15, LARVITAR
 	; day
 	wildmon LEVEL_FROM_BADGES - 1, HAWKMON
-	wildmon LEVEL_FROM_BADGES + 0, PAGUMON
+	wildmon LEVEL_FROM_BADGES + 0, MERAMON
 	wildmon LEVEL_FROM_BADGES + 0, DMIDEVIMON
 	wildmon LEVEL_FROM_BADGES + 1, COELAMON
 	wildmon LEVEL_FROM_BADGES + 2, ARMDILOMON
@@ -2092,9 +2092,9 @@
 	wildmon LEVEL_FROM_BADGES - 15, LARVITAR
 	; nite
 	wildmon LEVEL_FROM_BADGES - 1, HAWKMON
-	wildmon LEVEL_FROM_BADGES + 0, PAGUMON
+	wildmon LEVEL_FROM_BADGES + 0, MERAMON
 	wildmon LEVEL_FROM_BADGES + 0, DMIDEVIMON
-	wildmon LEVEL_FROM_BADGES - 1, TSUMEMON
+	wildmon LEVEL_FROM_BADGES - 1, RAREMON
 	wildmon LEVEL_FROM_BADGES + 0, KERAMON
 	wildmon LEVEL_FROM_BADGES + 1, COELAMON
 	wildmon LEVEL_FROM_BADGES + 2, ARMDILOMON
@@ -2104,7 +2104,7 @@
 	db 4 percent ; encounter rate
 	; morn
 	wildmon LEVEL_FROM_BADGES + 0, HAWKMON
-	wildmon LEVEL_FROM_BADGES + 1, PAGUMON
+	wildmon LEVEL_FROM_BADGES + 1, MERAMON
 	wildmon LEVEL_FROM_BADGES + 1, DMIDEVIMON
 	wildmon LEVEL_FROM_BADGES + 2, COELAMON
 	wildmon LEVEL_FROM_BADGES + 3, ANKYLOMON
@@ -2112,7 +2112,7 @@
 	wildmon LEVEL_FROM_BADGES - 15, LARVITAR
 	; day
 	wildmon LEVEL_FROM_BADGES + 0, HAWKMON
-	wildmon LEVEL_FROM_BADGES + 1, PAGUMON
+	wildmon LEVEL_FROM_BADGES + 1, MERAMON
 	wildmon LEVEL_FROM_BADGES + 1, DMIDEVIMON
 	wildmon LEVEL_FROM_BADGES + 2, COELAMON
 	wildmon LEVEL_FROM_BADGES + 3, ANKYLOMON
@@ -2120,9 +2120,9 @@
 	wildmon LEVEL_FROM_BADGES - 15, LARVITAR
 	; nite
 	wildmon LEVEL_FROM_BADGES + 0, HAWKMON
-	wildmon LEVEL_FROM_BADGES + 1, PAGUMON
+	wildmon LEVEL_FROM_BADGES + 1, MERAMON
 	wildmon LEVEL_FROM_BADGES + 1, DMIDEVIMON
-	wildmon LEVEL_FROM_BADGES + 0, TSUMEMON
+	wildmon LEVEL_FROM_BADGES + 0, KRYSALIMON
 	wildmon LEVEL_FROM_BADGES + 1, KERAMON
 	wildmon LEVEL_FROM_BADGES + 2, COELAMON
 	wildmon LEVEL_FROM_BADGES + 3, ANKYLOMON
@@ -2136,7 +2136,7 @@
 	wildmon LEVEL_FROM_BADGES + 0, OGREMON
 	wildmon LEVEL_FROM_BADGES + 1, GABUMON
 	wildmon LEVEL_FROM_BADGES + 1, QUAGSIRE
-	wildmon LEVEL_FROM_BADGES - 1, NUMEMON, ALOLAN_FORM
+	wildmon LEVEL_FROM_BADGES - 1, NUMEMON
 	wildmon LEVEL_FROM_BADGES + 3, YANMA
 	; day
 	wildmon LEVEL_FROM_BADGES - 1, WOOPER
@@ -2144,14 +2144,14 @@
 	wildmon LEVEL_FROM_BADGES + 0, OGREMON
 	wildmon LEVEL_FROM_BADGES + 1, GABUMON
 	wildmon LEVEL_FROM_BADGES + 1, QUAGSIRE
-	wildmon LEVEL_FROM_BADGES - 1, NUMEMON, ALOLAN_FORM
+	wildmon LEVEL_FROM_BADGES - 1, NUMEMON
 	wildmon LEVEL_FROM_BADGES + 3, YANMA
 	; nite
 	wildmon LEVEL_FROM_BADGES - 1, WOOPER
-	wildmon LEVEL_FROM_BADGES - 2, POROMON
+	wildmon LEVEL_FROM_BADGES - 2, BIYOMON
 	wildmon LEVEL_FROM_BADGES + 0, OGREMON
 	wildmon LEVEL_FROM_BADGES - 4, GABUMON
-	wildmon LEVEL_FROM_BADGES + 1, TSUMEMON
+	wildmon LEVEL_FROM_BADGES + 1, RAREMON
 	wildmon LEVEL_FROM_BADGES + 1, KERAMON
 	wildmon LEVEL_FROM_BADGES + 5, KERAMON
 	end_grass_wildmons
@@ -2162,49 +2162,49 @@
 	wildmon LEVEL_FROM_BADGES - 2, WOOPER, PALDEAN_FORM
 	wildmon LEVEL_FROM_BADGES + 1, CLODSIRE
 	wildmon LEVEL_FROM_BADGES - 1, YANMA
-	wildmon LEVEL_FROM_BADGES - 1, NUMEMON, ALOLAN_FORM
-	wildmon LEVEL_FROM_BADGES + 0, NUMEMON, ALOLAN_FORM
-	wildmon LEVEL_FROM_BADGES + 1, RAREMON, ALOLAN_FORM
+	wildmon LEVEL_FROM_BADGES - 1, NUMEMON
+	wildmon LEVEL_FROM_BADGES + 0, NUMEMON
+	wildmon LEVEL_FROM_BADGES + 1, RAREMON
 	wildmon LEVEL_FROM_BADGES + 3, YANMEGA
 	; day
 	wildmon LEVEL_FROM_BADGES - 2, WOOPER, PALDEAN_FORM
 	wildmon LEVEL_FROM_BADGES + 1, CLODSIRE
 	wildmon LEVEL_FROM_BADGES - 1, YANMA
-	wildmon LEVEL_FROM_BADGES - 1, NUMEMON, ALOLAN_FORM
-	wildmon LEVEL_FROM_BADGES + 0, NUMEMON, ALOLAN_FORM
-	wildmon LEVEL_FROM_BADGES + 1, RAREMON, ALOLAN_FORM
+	wildmon LEVEL_FROM_BADGES - 1, NUMEMON
+	wildmon LEVEL_FROM_BADGES + 0, NUMEMON
+	wildmon LEVEL_FROM_BADGES + 1, RAREMON
 	wildmon LEVEL_FROM_BADGES + 3, YANMEGA
 	; nite
 	wildmon LEVEL_FROM_BADGES + 1, CLODSIRE
-	wildmon LEVEL_FROM_BADGES - 4, PAGUMON
+	wildmon LEVEL_FROM_BADGES - 4, IMPMON
 	wildmon LEVEL_FROM_BADGES + 1, KUNEMON
-	wildmon LEVEL_FROM_BADGES - 2, TSUMEMON
+	wildmon LEVEL_FROM_BADGES - 2, KRYSALIMON
 	wildmon LEVEL_FROM_BADGES + 1, KERAMON
 	wildmon LEVEL_FROM_BADGES + 1, MISDREAVUS
-	wildmon LEVEL_FROM_BADGES + 5, VIKEMON
+	wildmon LEVEL_FROM_BADGES + 5, GARURUMON
 	end_grass_wildmons
 
 	def_grass_wildmons MAGNET_TUNNEL_INSIDE
 	db 4 percent ; encounter rate
 	; morn
 	wildmon LEVEL_FROM_BADGES - 2, KERAMON
-	wildmon LEVEL_FROM_BADGES - 2, GOTSUMON, ALOLAN_FORM
-	wildmon LEVEL_FROM_BADGES - 0, PAGUMON
+	wildmon LEVEL_FROM_BADGES - 2, GOTSUMON
+	wildmon LEVEL_FROM_BADGES - 0, IMPMON
 	wildmon LEVEL_FROM_BADGES - 3, HAGURUMON
 	wildmon LEVEL_FROM_BADGES - 1, HAGURUMON
 	wildmon LEVEL_FROM_BADGES - 3, HAGURUMON
 	wildmon LEVEL_FROM_BADGES - 1, KIWIMON
 	; day
 	wildmon LEVEL_FROM_BADGES - 2, KERAMON
-	wildmon LEVEL_FROM_BADGES - 2, GOTSUMON, ALOLAN_FORM
-	wildmon LEVEL_FROM_BADGES - 0, PAGUMON
+	wildmon LEVEL_FROM_BADGES - 2, GOTSUMON
+	wildmon LEVEL_FROM_BADGES - 0, IMPMON
 	wildmon LEVEL_FROM_BADGES - 3, HAGURUMON
 	wildmon LEVEL_FROM_BADGES - 1, HAGURUMON
 	wildmon LEVEL_FROM_BADGES - 3, HAGURUMON
 	wildmon LEVEL_FROM_BADGES - 1, KIWIMON
 	; nite
-	wildmon LEVEL_FROM_BADGES - 0, PAGUMON
-	wildmon LEVEL_FROM_BADGES - 2, GOTSUMON, ALOLAN_FORM
+	wildmon LEVEL_FROM_BADGES - 0, IMPMON
+	wildmon LEVEL_FROM_BADGES - 2, GOTSUMON
 	wildmon LEVEL_FROM_BADGES - 2, KERAMON
 	wildmon LEVEL_FROM_BADGES - 3, HAGURUMON
 	wildmon LEVEL_FROM_BADGES - 1, HAGURUMON
@@ -2216,20 +2216,20 @@
 	db 10 percent ; encounter rate
 	; morn
 	wildmon LEVEL_FROM_BADGES - 2, GOTSUMON
-	wildmon LEVEL_FROM_BADGES - 2, RENAMON, HISUIAN_FORM
+	wildmon LEVEL_FROM_BADGES - 2, RENAMON
 	wildmon LEVEL_FROM_BADGES - 1, MONOCROMON
 	wildmon LEVEL_FROM_BADGES - 1, HALSEMON
 	wildmon LEVEL_FROM_BADGES + 0, HALSEMON
-	wildmon LEVEL_FROM_BADGES + 1, RENAMON, HISUIAN_FORM
-	wildmon LEVEL_FROM_BADGES - 1, RENAMON, HISUIAN_FORM
+	wildmon LEVEL_FROM_BADGES + 1, RENAMON
+	wildmon LEVEL_FROM_BADGES - 1, RENAMON
 	; day
 	wildmon LEVEL_FROM_BADGES - 2, GOTSUMON
-	wildmon LEVEL_FROM_BADGES - 2, RENAMON, HISUIAN_FORM
+	wildmon LEVEL_FROM_BADGES - 2, RENAMON
 	wildmon LEVEL_FROM_BADGES - 1, MONOCROMON
 	wildmon LEVEL_FROM_BADGES - 1, HALSEMON
 	wildmon LEVEL_FROM_BADGES + 0, HALSEMON
-	wildmon LEVEL_FROM_BADGES + 1, RENAMON, HISUIAN_FORM
-	wildmon LEVEL_FROM_BADGES - 1, RENAMON, HISUIAN_FORM
+	wildmon LEVEL_FROM_BADGES + 1, RENAMON
+	wildmon LEVEL_FROM_BADGES - 1, RENAMON
 	; nite
 	wildmon LEVEL_FROM_BADGES - 2, GOTSUMON
 	wildmon LEVEL_FROM_BADGES - 2, MONOCROMON
