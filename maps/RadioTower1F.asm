@@ -355,7 +355,7 @@ RadioTower1FRadioCardWomanOfferQuizText:
 	cont "win a Radio Card."
 
 	para "Slide it into your"
-	line "#gear to play"
+	line "D-Terminal to play"
 
 	para "the radio anytime,"
 	line "anywhere."
@@ -421,9 +421,9 @@ RadioTower1FRadioCardWomanYouWinText:
 	done
 
 RadioTower1FPokegearIsARadioText:
-	text "<PLAYER>'s #gear"
-	line "can now double as"
-	cont "a radio!"
+	text "<PLAYER>'s"
+	line "D-Terminal can now"
+	cont "double as a radio!"
 	done
 
 RadioTower1FRadioCardWomanTuneInText:

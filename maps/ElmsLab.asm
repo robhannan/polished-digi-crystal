@@ -1188,7 +1188,7 @@ ElmAfterTheftText5:
 
 if !DEF(DEBUG)
 	para "Prof.Oak gave you"
-	line "a #dex?"
+	line "a Digivice?"
 
 	para "<PLAYER>, is that"
 	line "true? Th-that's"

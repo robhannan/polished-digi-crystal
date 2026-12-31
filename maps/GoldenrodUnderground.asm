@@ -163,8 +163,8 @@ GenericTrainerPokemaniacIssac:
 GenericTrainerPokemaniacDonald:
 	generictrainer POKEMANIAC, DONALD, EVENT_BEAT_POKEMANIAC_DONALD, PokemaniacDonaldSeenText, PokemaniacDonaldBeatenText
 
-	text "Are you making a"
-	line "#dex? Here's a"
+	text "Are you filling a"
+	line "Digivice? Here's a"
 	cont "hot tip."
 
 	para "The Hiker on Route"

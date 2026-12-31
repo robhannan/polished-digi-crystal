@@ -214,8 +214,8 @@ endr
 	step_end
 
 RuinsOfAlphOutsideScientistText:
-	text "Hm? That's a #-"
-	line "dex, isn't it?"
+	text "Hm? That's a"
+	line "Digivice, isn't it?"
 	cont "May I see it?"
 
 	para "There are so many"
@@ -237,9 +237,11 @@ RuinsOfAlphOutsideScientistText:
 	cont "mon, there should"
 	cont "be many more."
 
-	para "I know! Let me up-"
-	line "grade your #-"
-	cont "dex. Follow me."
+	para "I know! Let me"
+	line "upgrade your"
+	cont "Digivice."
+
+	para "Follow me."
 	done
 
 SuperNerdStanSeenText:
@@ -293,7 +295,7 @@ RuinsOfAlphResearchCenterSignText:
 RuinsOfAlphAdvancedTipsSignText:
 	text "Advanced Tips!"
 
-	para "The #dex is a"
+	para "The Digivice is a"
 	line "powerful tool!"
 
 	para "Its Area map shows"

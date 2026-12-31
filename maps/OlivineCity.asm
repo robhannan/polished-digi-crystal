@@ -154,9 +154,9 @@ OlivineCityYoungster1Script:
 	jumpthistextfaceplayer
 
 	text "That thing you"
-	line "have--it's a #-"
-	cont "gear, right? Wow,"
-	cont "that's cool."
+	line "have--it's a"
+	cont "D-Terminal, right?"
+	cont "Wow, that's cool."
 	done
 
 OlivineCityPokefanMScript:
@@ -299,7 +299,7 @@ OlivineCitySailboatScript:
 
 OlivineCityStandingYoungsterPokedexText:
 	text "Wow, you have a"
-	line "#dex!"
+	line "Digivice!"
 
 	para "That is just so"
 	line "awesome."

@@ -384,13 +384,10 @@ NationalParkPersianText:
 
 NationalParkGameboyKidText:
 	text "I'm studying my"
-	line "#dex."
+	line "Digivice."
 
-	para "I want to collect"
-	line "a living #-"
-
-	para "dex with one of"
-	line "each #mon."
+	para "I want to have one"
+	line "of each #mon."
 	done
 
 SchoolboyJack1SeenText:

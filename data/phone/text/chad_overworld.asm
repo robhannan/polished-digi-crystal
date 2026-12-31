@@ -1,6 +1,6 @@
 ChadAskNumber1Text:
 	text "Huh? Is that thing"
-	line "a #dex? Have"
+	line "a Digivice? Have"
 	cont "you met Prof.Oak?"
 
 	para "Huh? You have?"

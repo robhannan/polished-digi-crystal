@@ -123,7 +123,7 @@ CeladonUniversityClassroom3Bookshelf1Text:
 	line "devices."
 
 	para "Hey! An early"
-	line "#gear diagram"
+	line "D-Terminal diagram"
 	cont "is in here!"
 	done
 

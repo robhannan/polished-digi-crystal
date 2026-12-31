@@ -246,8 +246,9 @@ Movement_LyraSaysGoodbye3_NBT:
 	step_end
 
 Text_GearIsImpressive:
-	text "Wow, your #gear"
-	line "is impressive!"
+	text "Wow, your"
+	line "D-Terminal is"
+	cont "impressive!"
 
 	para "Did your mom get"
 	line "it for you?"
@@ -292,7 +293,7 @@ Text_TellMomIfLeaving:
 
 Text_CallMomOnGear:
 	text "Call your mom on"
-	line "your #gear to"
+	line "your D-Terminal to"
 
 	para "let her know how"
 	line "you're doing."

@@ -98,7 +98,7 @@ OptionsDescriptions:
 	prompt
 
 .PokedexUnits:
-	text "#dex height"
+	text "Digivice height"
 	line "and weight units:"
 
 	para "Imperial: feet,"

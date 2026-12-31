@@ -282,7 +282,7 @@ GoldenrodCityPokefanMText:
 	line "creaky one."
 
 	para "Now it transmits"
-	line "every #gear"
+	line "every D-Terminal"
 
 	para "broadcast in"
 	line "Johto."
@@ -315,7 +315,7 @@ GoldenrodCityCooltrainerF2Text:
 	cont "paign right now."
 
 	para "They'll modify"
-	line "your #gear,"
+	line "your D-Terminal,"
 
 	para "so it can also"
 	line "serve as a radio."

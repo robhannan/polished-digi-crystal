@@ -39,7 +39,7 @@ PlaceDiplomaPage1OnScreen:
 	text "This certifies"
 	next "that you have"
 	next "completed the"
-	next "National #dex."
+	next "Digivice."
 	next "Congratulations!"
 	done
 

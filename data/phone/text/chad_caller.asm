@@ -111,7 +111,7 @@ ChadProfOaksDreamGossipText:
 	line "is to compile a"
 
 	para "comprehensive"
-	line "#dex."
+	line "Digivice."
 
 	para "I envy you for"
 	line "taking part in"

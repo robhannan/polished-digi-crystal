@@ -290,7 +290,7 @@ FuchsiaAquarium2FLassScript:
 
 .Text2:
 	text "I memorized lots"
-	line "of #dex facts"
+	line "of Digivice facts"
 
 	para "to interest my"
 	line "date!"

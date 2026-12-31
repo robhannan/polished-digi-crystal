@@ -442,8 +442,8 @@ Route27FisherText:
 	line "first step into"
 	cont "Kanto."
 
-	para "Check your #-"
-	line "gear Map and see."
+	para "Check the Map on"
+	line "your D-Terminal."
 	done
 
 CooltrainermBlakeSeenText:

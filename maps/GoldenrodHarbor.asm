@@ -87,8 +87,8 @@ GoldenrodHarborTutorHyperVoiceScript:
 GenericTrainerFisherPaton:
 	generictrainer FISHER, PATON, EVENT_BEAT_FISHER_PATON, FisherPatonSeenText, FisherPatonBeatenText
 
-	text "You're working"
-	line "on a #dex?"
+	text "You're filling"
+	line "a Digivice?"
 	cont "That's neat!"
 	done
 

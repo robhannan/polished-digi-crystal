@@ -70,7 +70,7 @@ Route7Snorlax:
 	end
 
 .AwakeText:
-	text "The #gear was"
+	text "The D-Terminal was"
 	line "placed near the"
 	cont "sleeping Snorlax…"
 

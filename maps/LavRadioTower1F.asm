@@ -100,8 +100,9 @@ LavRadioTower1FSuperNerd2Script:
 	para "I am the super"
 	line "Music Director!"
 
-	para "Huh? Your #gear"
-	line "can't tune into my"
+	para "Huh? Your"
+	line "D-Terminal can't"
+	cont "tune into my"
 
 	para "music programs."
 	line "How unfortunate!"

@@ -346,12 +346,13 @@ GuideGentGiftText:
 	done
 
 GotMapCardText:
-	text "<PLAYER>'s #gear"
-	line "now has a Map!"
+	text "<PLAYER>'s"
+	line "D-Terminal now has"
+	cont "a Map!"
 	done
 
 GuideGentPokegearText:
-	text "#gear becomes"
+	text "A D-Terminal gets"
 	line "more useful as you"
 	cont "add Cards."
 

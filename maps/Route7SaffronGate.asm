@@ -36,7 +36,7 @@ Route7SaffronGuardSeriousText:
 	line "job seriously."
 
 	para "Hey! You have a"
-	line "#dex."
+	line "Digivice."
 
 	para "OK. You can go"
 	line "through."

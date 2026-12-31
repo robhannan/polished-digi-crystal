@@ -285,8 +285,8 @@ GenericTrainerHikerBenjamin:
 GenericTrainerPokemaniacShane:
 	generictrainer POKEMANIAC, SHANE, EVENT_BEAT_POKEMANIAC_SHANE, PokemaniacShaneSeenText, PokemaniacShaneBeatenText
 
-	text "You're working on"
-	line "a #dex?"
+	text "You're filling a"
+	line "Digivice?"
 
 	para "Wow, you must know"
 	line "some pretty rare"

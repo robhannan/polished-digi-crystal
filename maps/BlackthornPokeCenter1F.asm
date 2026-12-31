@@ -76,8 +76,8 @@ ProfOaksAide4Script:
 	para "gain more exper-"
 	line "ience than usual."
 
-	para "Use it to com-"
-	line "plete the #dex!"
+	para "Use it to complete"
+	line "the Digivice!"
 	done
 
 .HiText:

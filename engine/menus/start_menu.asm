@@ -171,14 +171,14 @@ StartMenu::
 	dw StartMenu_Pokegear, .PokegearString
 	dw StartMenu_Quit,     .QuitString
 
-.PokedexString:  db "#dex@"
+.PokedexString:  db "D-Vice@" ; "Digivice" is a tile too long
 .PartyString:    db "#mon@"
 .PackString:     db "Bag@"
 .StatusString:   db "<PLAYER>@"
 .SaveString:     db "Save@"
 .OptionString:   db "Options@"
 .ExitString:     db "Exit@"
-.PokegearString: db "<PO><KE>gear@"
+.PokegearString: db "D-Term@" ; short for "D-Terminal"
 .QuitString:     db "Quit@"
 
 .OpenMenu:

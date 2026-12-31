@@ -176,7 +176,7 @@ ShamoutiPokeCenter1FIvyScript:
 	cont "a #mon, and"
 
 	para "Prof.Oak gave you"
-	line "a #dex, so I"
+	line "a Digivice, so I"
 
 	para "know you'll take"
 	line "good care of that"

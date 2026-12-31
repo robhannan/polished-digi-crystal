@@ -75,7 +75,7 @@ endr
 FuchsiaPokeCenter1FCooltrainerMText:
 	text "Hey! You have a"
 	line "brand new kind of"
-	cont "#dex."
+	cont "Digivice."
 
 	para "Did Prof.Oak give"
 	line "that to you?"

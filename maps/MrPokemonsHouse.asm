@@ -324,7 +324,7 @@ if !DEF(DEBUG)
 
 	para "See? This is the"
 	line "latest version of"
-	cont "#dex."
+	cont "the Digivice."
 
 	para "It automatically"
 	line "records data on"
@@ -342,7 +342,7 @@ MrPokemonsHouse_OakText2:
 	line "of #mon and"
 
 	para "complete that"
-	line "#dex!"
+	line "Digivice!"
 
 if !DEF(DEBUG)
 	para "But I've stayed"

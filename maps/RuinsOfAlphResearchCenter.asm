@@ -395,10 +395,10 @@ RuinsOfAlphResearchCenterModifiedDexText:
 	text "Done!"
 
 	para "I modified your"
-	line "#dex."
+	line "Digivice."
 
 	para "I added an"
-	line "optional #dex"
+	line "optional mode"
 
 	para "to store Unown"
 	line "data."
@@ -409,7 +409,7 @@ RuinsOfAlphResearchCenterModifiedDexText:
 	done
 
 RuinsOfAlphResearchCenterDexUpgradedText:
-	text "<PLAYER>'s #dex"
+	text "<PLAYER>'s Digivice"
 	line "was upgraded."
 	done
 

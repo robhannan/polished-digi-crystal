@@ -47,7 +47,7 @@ RalphPhoneFullText:
 
 	para "It seems that"
 	line "young people all"
-	cont "have #gear."
+	cont "have D-Terminals."
 	done
 
 RalphRematchText:

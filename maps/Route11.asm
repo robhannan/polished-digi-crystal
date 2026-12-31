@@ -130,8 +130,9 @@ GenericTrainerPsychicUri:
 	generictrainer PSYCHIC_T, URI, EVENT_BEAT_PSYCHIC_URI, .SeenText, .BeatenText
 
 	text "Prof.Oak won't"
-	line "give me a #dex."
-	cont "I wonder why?"
+	line "give me a"
+	cont "Digivice. I wonder"
+	cont "why?"
 	done
 
 .SeenText:

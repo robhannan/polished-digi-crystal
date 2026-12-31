@@ -70,7 +70,7 @@ CeladonUniversityLibrary1FGameboyKidScript:
 	end
 
 .Text:
-	text "My #dex has a"
+	text "My Digivice has a"
 	line "game upgrade."
 
 	para "I'm playing Tetris!"
