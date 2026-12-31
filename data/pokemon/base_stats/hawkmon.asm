@@ -1,14 +1,9 @@
 	bst 330,  45,  70,  45,  55,  45,  70
 	;   bst   hp  atk  def  sat  sdf  spe
 
-if DEF(FAITHFUL)
 	db FIGHTING, FLYING ; type
-	db 90 ; catch rate
-else
-	db FIGHTING, FLYING ; type
-	db 80 ; catch rate
-endc
-	db 162 ; base exp
+	db 120 ; catch rate
+	db 99 ; base exp
 	db NO_ITEM, NO_ITEM ; held items
 	dn GENDER_F50, HATCH_FAST ; gender ratio, step cycles to hatch
 
@@ -16,7 +11,7 @@ endc
 	db GROWTH_MEDIUM_FAST ; growth rate
 	dn EGG_FLYING, EGG_FLYING ; egg groups
 
-	ev_yield 2 HP
+	ev_yield 1 Atk
 
 	; tm/hm learnset
 	tmhm CURSE, CALM_MIND, TOXIC, HIDDEN_POWER, SUNNY_DAY, HYPER_BEAM, PROTECT, RAIN_DANCE, RETURN, PSYCHIC, SHADOW_BALL, DOUBLE_TEAM, REFLECT, SWIFT, AERIAL_ACE, SUBSTITUTE, FACADE, REST, ATTRACT, THIEF, STEEL_WING, ROOST, GIGA_IMPACT, FLASH, FLY, AGILITY, DOUBLE_EDGE, DREAM_EATER, ENDURE, HYPER_VOICE, SLEEP_TALK, SWAGGER, ZEN_HEADBUTT

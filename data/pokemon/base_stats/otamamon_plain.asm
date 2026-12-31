@@ -2,7 +2,7 @@
 	;   bst   hp  atk  def  sat  sdf  spe
 
 	db WATER, WATER ; type
-	db 190 ; catch rate
+	db 120 ; catch rate
 	db 99 ; base exp
 	db NO_ITEM, KINGS_ROCK ; held items
 	dn GENDER_F50, HATCH_MEDIUM_FAST ; gender ratio, step cycles to hatch

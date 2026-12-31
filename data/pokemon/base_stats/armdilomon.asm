@@ -2,12 +2,8 @@
 	;   bst   hp  atk  def  sat  sdf  spe
 
 	db GROUND, GROUND ; type
-	db 45 ; catch rate
-if DEF(FAITHFUL)
-	db 108 ; base exp
-else
-	db 128 ; base exp
-endc
+	db 120 ; catch rate
+	db 99 ; base exp
 	db LAGGING_TAIL, HARD_STONE ; held items
 	dn GENDER_F50, HATCH_MEDIUM_SLOW ; gender ratio, step cycles to hatch
 

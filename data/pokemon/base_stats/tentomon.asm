@@ -3,7 +3,7 @@
 
 	db BUG, BUG ; type
 	db 120 ; catch rate
-	db 71 ; base exp
+	db 99 ; base exp
 	db NO_ITEM, NO_ITEM ; held items
 	dn GENDER_F50, HATCH_FAST ; gender ratio, step cycles to hatch
 
@@ -11,7 +11,7 @@
 	db GROWTH_MEDIUM_FAST ; growth rate
 	dn EGG_BUG, EGG_BUG ; egg groups
 
-	ev_yield 2 Def
+	ev_yield 1 Def
 
 	; tm/hm learnset
 	tmhm

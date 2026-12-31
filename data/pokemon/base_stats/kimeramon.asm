@@ -3,7 +3,7 @@
 
 	db UNKNOWN_T, UNKNOWN_T ; type
 	db 45 ; catch rate
-	db 218 ; base exp
+	db 212 ; base exp
 	db NO_ITEM, DRAGON_SCALE ; held items
 	dn GENDER_F50, HATCH_SLOWEST ; gender ratio, step cycles to hatch
 

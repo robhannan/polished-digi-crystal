@@ -3,7 +3,7 @@
 
 	db DRAGON, STEEL ; type
 	db 45 ; catch rate
-	db 193 ; base exp
+	db 204 ; base exp
 	db NO_ITEM, FOCUS_BAND ; held items
 	dn GENDER_F25, HATCH_MEDIUM_FAST ; gender ratio, step cycles to hatch
 
