@@ -7,196 +7,196 @@ ENDM
 PokemonBodyData:
 ; entries correspond to constants/pokemon_constants.asm
 	table_width BODY_DATA_SIZE
-	body_data   7,   69, QUADRUPED,    GREEN  ; NYOKOMON
-	body_data  10,  130, QUADRUPED,    GREEN  ; PUNIMON
-	body_data  20, 1000, QUADRUPED,    GREEN  ; BOTAMON
-	body_data   6,   85, BIPEDAL_TAIL, RED    ; GUILMON
-	body_data  11,  190, BIPEDAL_TAIL, RED    ; GROWLMON
-	body_data  17,  905, BIPEDAL_TAIL, RED    ; TYRANNOMON
-	body_data   5,   90, BIPEDAL_TAIL, BLUE   ; GARURUMON
-	body_data  10,  225, BIPEDAL_TAIL, BLUE   ; WRGARURMON
-	body_data  16,  855, BIPEDAL_TAIL, BLUE   ; SHELLMON
-	body_data   3,   29, INSECTOID,    GREEN  ; MINOMON
-	body_data   7,   99, SERPENTINE,   GREEN  ; WORMMON
-	body_data  11,  320, MULTIWINGS,   WHITE  ; STINGMON
-	body_data   3,   32, INSECTOID,    BROWN  ; NYAROMON
-	body_data   6,  100, SERPENTINE,   YELLOW ; TENTOMON
-	body_data  10,  295, MULTIWINGS,   YELLOW ; KABUTRIMON
-	body_data   3,   18, WINGS,        BROWN  ; MKABUTRMON
-	body_data  11,  300, WINGS,        BROWN  ; ANGEMON
-	body_data  15,  395, WINGS,        BROWN  ; PEGASUSMON
-	body_data   3,   35, QUADRUPED,    PURPLE ; MOTIMON
-	body_data   7,  185, QUADRUPED,    BROWN  ; GABUMON
-	body_data   3,   20, WINGS,        BROWN  ; TOKOMON
-	body_data  12,  380, WINGS,        BROWN  ; PATAMON
-	body_data  20,   69, SERPENTINE,   PURPLE ; GAZIMON
-	body_data  35,  650, SERPENTINE,   PURPLE ; ETEMON
-	body_data   4,   60, QUADRUPED,    YELLOW ; GATOMON
-	body_data   8,  300, BIPEDAL_TAIL, YELLOW ; ANGEWOMON
-	body_data   6,  120, BIPEDAL_TAIL, YELLOW ; NEFERTIMON
-	body_data  10,  295, BIPEDAL_TAIL, YELLOW ; MAMMOTHMON
-	body_data   4,   70, QUADRUPED,    BLUE   ; MEGADRAMON
-	body_data   8,  200, QUADRUPED,    BLUE   ; RAPIDMON
-	body_data  13,  600, BIPEDAL_TAIL, BLUE   ; ANTYLAMON
-	body_data   5,   90, QUADRUPED,    PURPLE ; MGNANGEMON
-	body_data   9,  195, QUADRUPED,    PURPLE ; OKUWAMON
-	body_data  14,  620, BIPEDAL_TAIL, PURPLE ; WRGROWLMON
-	body_data   6,   75, BIPEDAL_TAIL, PINK   ; MCHNDRAMON
-	body_data  13,  400, BIPEDAL_TAIL, PINK   ; MTLTYRNMON
-	body_data   6,   99, QUADRUPED,    BROWN  ; GKUWAGAMON
-	body_data  11,  199, QUADRUPED,    YELLOW ; VALKYRIMON
-	body_data   5,   55, BIPEDAL,      PINK   ; CANDLEMON
-	body_data  10,  120, BIPEDAL,      PINK   ; MERAMON
-	body_data   8,   75, WINGS,        PURPLE ; PAGUMON
-	body_data  16,  550, WINGS,        PURPLE ; DMIDEVIMON
-	body_data   5,   54, HEAD_LEGS,    BLUE   ; GOBLIMON
-	body_data   8,   86, BIPEDAL,      BLUE   ; OGREMON
-	body_data  12,  186, BIPEDAL,      RED    ; HKABUTRMON
-	body_data   3,   54, INSECTOID,    RED    ; MUSHROOMON
-	body_data  10,  295, INSECTOID,    RED    ; PHOENIXMON
-	body_data  10,  300, BIPEDAL,      PURPLE ; KUNEMON
-	body_data  15,  125, MULTIWINGS,   PURPLE ; VIKEMON
-	body_data   2,    8, HEAD_BASE,    BROWN  ; ROSEMON
-	body_data   7,  333, MULTIBODY,    BROWN  ; WARGREYMON
-	body_data   4,   42, QUADRUPED,    YELLOW ; MTLGARURMN
-	body_data  10,  320, QUADRUPED,    YELLOW ; OMNIMON
-	body_data   8,  196, BIPEDAL_TAIL, YELLOW ; SERAPHIMON
-	body_data  17,  766, BIPEDAL_TAIL, BLUE   ; HOLYDRAMON
-	body_data   5,  280, BIPEDAL_TAIL, BROWN  ; OPHANIMON
-	body_data  10,  320, BIPEDAL_TAIL, BROWN  ; GALLANTMON
-	body_data   7,  190, QUADRUPED,    BROWN  ; RENAMON
-	body_data  19, 1550, QUADRUPED,    BROWN  ; KYUBIMON
-	body_data   6,  124, HEAD_LEGS,    BLUE   ; BETAMON
-	body_data  10,  200, BIPEDAL,      BLUE   ; TAOMON
-	body_data  13,  540, BIPEDAL,      BLUE   ; SAKUYAMON
-	body_data   9,  195, BIPEDAL_TAIL, BROWN  ; WIZARDMON
-	body_data  13,  565, BIPEDAL_TAIL, BROWN  ; PHANTOMON
-	body_data  15,  480, BIPEDAL,      BROWN  ; MGARGOMON
-	body_data   8,  195, BIPEDAL_TAIL, GRAY   ; MEGIDRAMON
-	body_data  15,  705, BIPEDAL,      GRAY   ; STRKDRAMON
-	body_data  16, 1300, BIPEDAL,      GRAY   ; CYBRDRAMON
-	body_data   7,   40, BIPEDAL,      GREEN  ; LALAMON
-	body_data  10,   64, HEAD_BASE,    GREEN  ; WOODMON
-	body_data  17,  155, HEAD_BASE,    GREEN  ; CHERRYMON
-	body_data   9,  455, TENTACLES,    BLUE   ; UVEEDRAMON
-	body_data  16,  550, TENTACLES,    BLUE   ; PLESIOMON
-	body_data   4,  200, HEAD_ARMS,    BROWN  ; GOTSUMON
-	body_data  10, 1050, BIPEDAL,      BROWN  ; MONOCROMON
-	body_data  14, 3000, BIPEDAL,      BROWN  ; GOLEMON
-	body_data  10,  300, QUADRUPED,    YELLOW ; TRICERAMON
-	body_data  17,  950, QUADRUPED,    YELLOW ; SKLGREYMON
-	body_data  12,  360, QUADRUPED,    PINK   ; OTAMAMON
-	body_data  16,  785, BIPEDAL_TAIL, PINK   ; GEKOMON
-	body_data   3,   60, HEAD_ARMS,    GRAY   ; HAGURUMON
-	body_data  10,  600, MULTIBODY,    GRAY   ; GUARDROMON
-	body_data   8,  150, WINGS,        BROWN  ; ANDROMON
-	body_data  14,  392, HEAD_LEGS,    BROWN  ; SHGNGKOMON
-	body_data  18,  852, HEAD_LEGS,    BROWN  ; CHERUBIMON
-	body_data  11,  900, FINS,         WHITE  ; ALGOMON
-	body_data  17, 1200, FINS,         WHITE  ; WHAMON
-	body_data   9,  300, HEAD_ARMS,    PURPLE ; NUMEMON
-	body_data  12,  300, HEAD_ARMS,    PURPLE ; RAREMON
-	body_data   3,   40, HEAD,         PURPLE ; DATAMON
-	body_data  15, 1325, HEAD,         PURPLE ; MTLETEMON
-	body_data  13,    1, HEAD,         PURPLE ; TSUMEMON
-	body_data  16,    1, HEAD_ARMS,    PURPLE ; KERAMON
-	body_data  15,  405, BIPEDAL_TAIL, PURPLE ; KRYSALIMON
-	body_data  88, 2100, SERPENTINE,   GRAY   ; ARMDILOMON
-	body_data  10,  324, BIPEDAL,      YELLOW ; TAPIRMON
-	body_data  16,  756, BIPEDAL,      YELLOW ; BOARMON
-	body_data   4,   65, INSECTOID,    RED    ; CRABMON
-	body_data  13,  600, INSECTOID,    RED    ; COELAMON
-	body_data   5,  104, HEAD,         RED    ; INFERMON
-	body_data  12,  666, HEAD,         RED    ; DIABOROMON
-	body_data   4,   25, MULTIBODY,    PINK   ; CHUUMON
-	body_data  20, 1200, HEAD_LEGS,    YELLOW ; DIGMON
-	body_data   4,   65, BIPEDAL_TAIL, BROWN  ; SABRLEOMON
-	body_data  10,  450, BIPEDAL_TAIL, BROWN  ; MTLSEADRMN
-	body_data  15,  498, BIPEDAL,      BROWN  ; SUKEMON
-	body_data  14,  502, BIPEDAL,      BROWN  ; CORALMON
-	body_data  12,  655, BIPEDAL_TAIL, PINK   ; GESOMON
-	body_data   6,   10, HEAD,         PURPLE ; LADYDVIMON
-	body_data  12,   95, MULTIBODY,    PURPLE ; MYOTISMON
-	body_data  10, 1150, QUADRUPED,    GRAY   ; MRNKIMERAM
-	body_data  19, 1200, BIPEDAL_TAIL, GRAY   ; APOCALYMON
-	body_data  11,  346, BIPEDAL_TAIL, PINK   ; EATER
-	body_data  10,  350, HEAD_LEGS,    BLUE   ; SHURIMON
+	body_data   3,   20, HEAD_LEGS,    GREEN  ; NYOKOMON
+	body_data   2,   15, HEAD_BASE,    RED    ; PUNIMON
+	body_data   2,   15, HEAD,         BLACK  ; BOTAMON
+	body_data  14,  600, BIPEDAL_TAIL, RED    ; GUILMON
+	body_data  28, 2400, BIPEDAL_TAIL, RED    ; GROWLMON
+	body_data  30, 3000, BIPEDAL_TAIL, RED    ; TYRANNOMON
+	body_data  20, 1100, QUADRUPED,    BLUE   ; GARURUMON
+	body_data  24, 1500, BIPEDAL,      BLUE   ; WRGARURMON
+	body_data  26, 2800, HEAD_ARMS,    PINK   ; SHELLMON
+	body_data   4,   30, HEAD_BASE,    GREEN  ; MINOMON
+	body_data   8,  100, INSECTOID,    GREEN  ; WORMMON
+	body_data  19,  800, INSECTOID,    GREEN  ; STINGMON
+	body_data   3,   30, HEAD_BASE,    YELLOW ; NYAROMON
+	body_data   8,  150, INSECTOID,    RED    ; TENTOMON
+	body_data  25, 1500, INSECTOID,    BLUE   ; KABUTRIMON
+	body_data  40, 4500, INSECTOID,    RED    ; MKABUTRMON
+	body_data  22,  750, MULTIWINGS,   WHITE  ; ANGEMON
+	body_data  20, 1100, QUADRUPED,    YELLOW ; PEGASUSMON
+	body_data   4,   45, HEAD_ARMS,    PINK   ; MOTIMON
+	body_data   9,  200, BIPEDAL_TAIL, YELLOW ; GABUMON
+	body_data   3,   30, QUADRUPED,    WHITE  ; TOKOMON
+	body_data   6,   60, QUADRUPED,    YELLOW ; PATAMON
+	body_data   9,  160, BIPEDAL,      GRAY   ; GAZIMON
+	body_data  17,  850, BIPEDAL,      YELLOW ; ETEMON
+	body_data   8,   90, BIPEDAL,      WHITE  ; GATOMON
+	body_data  19,  500, MULTIWINGS,   WHITE  ; ANGEWOMON
+	body_data  17,  800, QUADRUPED,    WHITE  ; NEFERTIMON
+	body_data  42, 6500, QUADRUPED,    BROWN  ; MAMMOTHMON
+	body_data  45, 4000, SERPENTINE,   BROWN  ; MEGADRAMON
+	body_data  18, 1200, BIPEDAL,      GREEN  ; RAPIDMON
+	body_data  28, 1300, BIPEDAL,      BROWN  ; ANTYLAMON
+	body_data  24,  800, MULTIWINGS,   WHITE  ; MGNANGEMON
+	body_data  35, 3000, INSECTOID,    BLACK  ; OKUWAMON
+	body_data  36, 4200, BIPEDAL_TAIL, RED    ; WRGROWLMON
+	body_data  45, 8500, BIPEDAL_TAIL, GRAY   ; MCHNDRAMON
+	body_data  38, 4800, BIPEDAL_TAIL, GRAY   ; MTLTYRNMON
+	body_data  38, 3400, INSECTOID,    BLACK  ; GKUWAGAMON
+	body_data  21,  650, WINGS,        WHITE  ; VALKYRIMON
+	body_data   6,   40, HEAD_ARMS,    WHITE  ; CANDLEMON
+	body_data  19,  600, BIPEDAL,      YELLOW ; MERAMON
+	body_data   4,   35, HEAD,         GRAY   ; PAGUMON
+	body_data   6,   50, WINGS,        BLUE   ; DMIDEVIMON
+	body_data  10,  250, BIPEDAL,      GREEN  ; GOBLIMON
+	body_data  23, 1500, BIPEDAL,      GREEN  ; OGREMON
+	body_data  42, 5000, INSECTOID,    YELLOW ; HKABUTRMON
+	body_data   7,  120, BIPEDAL,      PURPLE ; MUSHROOMON
+	body_data  35, 2000, WINGS,        RED    ; PHOENIXMON
+	body_data   8,  110, INSECTOID,    YELLOW ; KUNEMON
+	body_data  32, 4600, BIPEDAL,      WHITE  ; VIKEMON
+	body_data  20,  550, BIPEDAL,      RED    ; ROSEMON
+	body_data  26, 2600, BIPEDAL_TAIL, YELLOW ; WARGREYMON
+	body_data  25, 2800, QUADRUPED,    BLUE   ; MTLGARURMN
+	body_data  30, 3200, BIPEDAL,      WHITE  ; OMNIMON
+	body_data  25, 1200, MULTIWINGS,   BLUE   ; SERAPHIMON
+	body_data  50, 3800, SERPENTINE,   PINK   ; HOLYDRAMON
+	body_data  23,  900, MULTIWINGS,   GREEN  ; OPHANIMON
+	body_data  26, 2200, BIPEDAL,      RED    ; GALLANTMON
+	body_data  15,  350, BIPEDAL,      YELLOW ; RENAMON
+	body_data  18,  700, QUADRUPED,    YELLOW ; KYUBIMON
+	body_data   7,  120, QUADRUPED,    GREEN  ; BETAMON
+	body_data  21,  650, BIPEDAL,      YELLOW ; TAOMON
+	body_data  20,  500, BIPEDAL,      YELLOW ; SAKUYAMON
+	body_data  16,  450, BIPEDAL,      BLUE   ; WIZARDMON
+	body_data  20,   10, HEAD_ARMS,    RED    ; PHANTOMON
+	body_data  48, 9000, BIPEDAL,      GREEN  ; MGARGOMON
+	body_data  50, 5800, SERPENTINE,   RED    ; MEGIDRAMON
+	body_data  20, 1200, BIPEDAL_TAIL, RED    ; STRKDRAMON
+	body_data  25, 2000, BIPEDAL_TAIL, BLACK  ; CYBRDRAMON
+	body_data   5,   40, HEAD_BASE,    GREEN  ; LALAMON
+	body_data  20, 2000, HEAD_ARMS,    BROWN  ; WOODMON
+	body_data  45, 6000, HEAD_ARMS,    BROWN  ; CHERRYMON
+	body_data  27, 1600, WINGS,        BLUE   ; UVEEDRAMON
+	body_data  90, 5500, FINS,         BLUE   ; PLESIOMON
+	body_data   8,  400, BIPEDAL,      GRAY   ; GOTSUMON
+	body_data  24, 3500, QUADRUPED,    BLACK  ; MONOCROMON
+	body_data  25, 4000, BIPEDAL,      BROWN  ; GOLEMON
+	body_data  38, 5500, QUADRUPED,    BLACK  ; TRICERAMON
+	body_data  36, 2000, BIPEDAL_TAIL, WHITE  ; SKLGREYMON
+	body_data   6,  100, HEAD_LEGS,    PURPLE ; OTAMAMON
+	body_data  15,  500, BIPEDAL,      GREEN  ; GEKOMON
+	body_data   7,  180, HEAD,         GRAY   ; HAGURUMON
+	body_data  18, 2200, BIPEDAL,      BROWN  ; GUARDROMON
+	body_data  20, 2500, BIPEDAL,      GRAY   ; ANDROMON
+	body_data  32, 3800, HEAD_ARMS,    RED    ; SHGNGKOMON
+	body_data  36, 3000, BIPEDAL,      PURPLE ; CHERUBIMON
+	body_data  40, 3000, TENTACLES,    GREEN  ; ALGOMON
+	body_data 140, 9800, FINS,         BLUE   ; WHAMON
+	body_data  10,  350, HEAD_ARMS,    GREEN  ; NUMEMON
+	body_data  17, 1400, HEAD_ARMS,    BLUE   ; RAREMON
+	body_data   9,  350, BIPEDAL,      GRAY   ; DATAMON
+	body_data  18, 1900, BIPEDAL,      GRAY   ; MTLETEMON
+	body_data   4,   30, TENTACLES,    BLUE   ; TSUMEMON
+	body_data  14,   80, HEAD_ARMS,    BLUE   ; KERAMON
+	body_data  16,  500, TENTACLES,    PURPLE ; KRYSALIMON
+	body_data   7,  250, QUADRUPED,    YELLOW ; ARMDILOMON
+	body_data   9,  180, QUADRUPED,    PURPLE ; TAPIRMON
+	body_data  18, 1600, QUADRUPED,    BROWN  ; BOARMON
+	body_data   7,  180, INSECTOID,    GRAY   ; CRABMON
+	body_data  24, 1900, FINS,         GRAY   ; COELAMON
+	body_data  30,  900, INSECTOID,    RED    ; INFERMON
+	body_data  33, 1500, HEAD_ARMS,    PURPLE ; DIABOROMON
+	body_data   3,   15, BIPEDAL,      PINK   ; CHUUMON
+	body_data  15, 1200, INSECTOID,    YELLOW ; DIGMON
+	body_data  32, 2700, QUADRUPED,    YELLOW ; SABRLEOMON
+	body_data 110, 7800, SERPENTINE,   YELLOW ; MTLSEADRMN
+	body_data  10,  400, HEAD_ARMS,    YELLOW ; SUKEMON
+	body_data   6,  250, HEAD_BASE,    PINK   ; CORALMON
+	body_data  30, 2100, TENTACLES,    WHITE  ; GESOMON
+	body_data  19,  550, WINGS,        BLACK  ; LADYDVIMON
+	body_data  22,  850, BIPEDAL,      RED    ; MYOTISMON
+	body_data  37, 3500, MULTIWINGS,   BLUE   ; MRNKIMERAM
+	body_data  70, 6600, MULTIBODY,    BLACK  ; APOCALYMON
+	body_data  50,   10, TENTACLES,    WHITE  ; EATER
+	body_data  18,  500, BIPEDAL,      GREEN  ; SHURIMON
 	body_data  22,  800, BIPEDAL_TAIL, BROWN  ; KANGASKHAN
 	body_data   4,   80, HEAD_BASE,    BLUE   ; HORSEA
 	body_data  12,  250, HEAD_BASE,    BLUE   ; SEADRA
-	body_data   6,  150, FINS,         RED    ; GIZAMON
+	body_data   7,  130, QUADRUPED,    GREEN  ; GIZAMON
 	body_data  13,  390, FINS,         RED    ; SEAKING
 	body_data   8,  345, HEAD_BASE,    BROWN  ; STARYU
 	body_data  11,  800, HEAD_BASE,    PURPLE ; STARMIE
 	body_data  13,  545, BIPEDAL,      PINK   ; MR__MIME
-	body_data  15,  560, MULTIWINGS,   GREEN  ; KUWAGAMON
+	body_data  24, 1400, INSECTOID,    RED    ; KUWAGAMON
 	body_data  14,  406, BIPEDAL,      RED    ; JYNX
 	body_data  11,  300, BIPEDAL_TAIL, YELLOW ; ELECTABUZZ
 	body_data  13,  445, BIPEDAL_TAIL, RED    ; MAGMAR
 	body_data  15,  550, BIPEDAL,      BROWN  ; PINSIR
 	body_data  14,  884, QUADRUPED,    BROWN  ; TAUROS
-	body_data   9,  100, FINS,         RED    ; SWIMMON
+	body_data   3,   10, FINS,         GREEN  ; SWIMMON
 	body_data  65, 2350, SERPENTINE,   BLUE   ; GYARADOS
-	body_data  25, 2200, FINS,         BLUE   ; SEADRAMON
+	body_data  80, 2500, SERPENTINE,   BLUE   ; SEADRAMON
 	body_data   3,   40, HEAD,         PURPLE ; DITTO
 	body_data   3,   65, QUADRUPED,    BROWN  ; EEVEE
 	body_data  10,  290, QUADRUPED,    BLUE   ; VAPOREON
 	body_data   8,  245, QUADRUPED,    YELLOW ; JOLTEON
 	body_data   9,  250, QUADRUPED,    RED    ; FLAREON
-	body_data   8,  365, HEAD_LEGS,    PINK   ; PORYMON
+	body_data  11,  300, WINGS,        BLUE   ; PORYMON
 	body_data   4,   75, TENTACLES,    BLUE   ; OMANYTE
 	body_data  10,  350, TENTACLES,    BLUE   ; OMASTAR
 	body_data   5,  115, INSECTOID,    BROWN  ; KABUTO
 	body_data  13,  405, BIPEDAL_TAIL, BROWN  ; KABUTOPS
 	body_data  18,  590, WINGS,        PURPLE ; AERODACTYL
 	body_data  21, 4600, BIPEDAL,      BLACK  ; SNORLAX
-	body_data  17,  554, WINGS,        BLUE   ; MILENIUMON
-	body_data  16,  526, WINGS,        YELLOW ; MMILENIUMN
-	body_data  20,  600, WINGS,        YELLOW ; ZMILENIUMN
+	body_data  60, 7500, MULTIBODY,    BLACK  ; MILENIUMON
+	body_data  45, 3000, MULTIBODY,    PURPLE ; MMILENIUMN
+	body_data  70, 8000, MULTIBODY,    BROWN  ; ZMILENIUMN
 	body_data  18,   33, SERPENTINE,   BLUE   ; DRATINI
 	body_data  40,  165, SERPENTINE,   BLUE   ; DRAGONAIR
-	body_data  22, 2100, BIPEDAL_TAIL, BROWN  ; KIMERAMON
+	body_data  38, 3600, MULTIWINGS,   BROWN  ; KIMERAMON
 	body_data  20, 1220, BIPEDAL_TAIL, PURPLE ; MEWTWO
 	body_data   4,   40, BIPEDAL_TAIL, PINK   ; MEW
-	body_data   9,   64, QUADRUPED,    GREEN  ; TANEMON
-	body_data  12,  158, QUADRUPED,    GREEN  ; PALMON
-	body_data  18, 1005, QUADRUPED,    GREEN  ; TOGEMON
-	body_data   5,   79, BIPEDAL,      YELLOW ; KOROMON
-	body_data   9,  190, QUADRUPED,    YELLOW ; AGUMON
-	body_data  17,  795, QUADRUPED,    YELLOW ; GREYMON
-	body_data   6,   95, BIPEDAL_TAIL, BLUE   ; BUKAMON
-	body_data  11,  250, BIPEDAL_TAIL, BLUE   ; GOMAMON
-	body_data  23,  888, BIPEDAL_TAIL, BLUE   ; IKKAKUMON
-	body_data   8,   60, QUADRUPED,    BROWN  ; TSUNOMON
-	body_data  18,  325, QUADRUPED,    BROWN  ; SALAMON
-	body_data   7,  212, WINGS,        BROWN  ; POROMON
-	body_data  16,  408, WINGS,        BROWN  ; HAWKMON
-	body_data  10,  108, WINGS,        RED    ; GUMMYMON
-	body_data  14,  356, WINGS,        RED    ; TERRIERMON
-	body_data   5,   85, INSECTOID,    GREEN  ; KOKOMON
-	body_data  11,  335, INSECTOID,    RED    ; LOPMON
-	body_data  18,  750, MULTIWINGS,   PURPLE ; DEVIMON
-	body_data   5,  120, FINS,         BLUE   ; ENDIGOMON
-	body_data  12,  225, FINS,         BLUE   ; ZUDOMON
-	body_data   3,   20, QUADRUPED,    YELLOW ; MTLGREYMON
-	body_data   3,   30, BIPEDAL_TAIL, PINK   ; GARGOMON
-	body_data   3,   10, BIPEDAL,      PINK   ; LILYMON
-	body_data   3,   15, BIPEDAL,      WHITE  ; DEMIVEEMON
-	body_data   6,   32, BIPEDAL,      WHITE  ; VEEMON
-	body_data   2,   20, WINGS,        GREEN  ; VEEDRAMON
-	body_data  15,  150, WINGS,        GREEN  ; EXVEEMON
-	body_data   6,   78, QUADRUPED,    WHITE  ; FLAMEDRMON
-	body_data   8,  133, BIPEDAL_TAIL, PINK   ; RAIDRAMON
-	body_data  14,  615, BIPEDAL_TAIL, YELLOW ; PAILDRAMON
-	body_data   4,   58, BIPEDAL,      GREEN  ; DINOBEEMON
-	body_data   4,   85, BIPEDAL_TAIL, BLUE   ; IMPDRMONDM
-	body_data   8,  285, BIPEDAL_TAIL, BLUE   ; IMPDRMONFM
-	body_data  12,  380, BIPEDAL,      BROWN  ; MAGNAMON
-	body_data  11,  339, BIPEDAL,      GREEN  ; AEROVDRMON
-	body_data   4,    5, BIPEDAL_TAIL, PINK   ; YOKOMON
-	body_data   6,   10, BIPEDAL_TAIL, GREEN  ; BIYOMON
-	body_data   8,   30, BIPEDAL_TAIL, BLUE   ; BIRDRAMON
-	body_data   8,  115, BIPEDAL_TAIL, PURPLE ; GARUDAMON
+	body_data   3,   30, QUADRUPED,    GREEN  ; TANEMON
+	body_data   9,  150, BIPEDAL,      GREEN  ; PALMON
+	body_data  24, 1400, BIPEDAL,      GREEN  ; TOGEMON
+	body_data   3,   40, HEAD,         PINK   ; KOROMON
+	body_data   9,  200, BIPEDAL_TAIL, YELLOW ; AGUMON
+	body_data  28, 2500, BIPEDAL_TAIL, YELLOW ; GREYMON
+	body_data   3,   35, FINS,         BROWN  ; BUKAMON
+	body_data   7,  140, QUADRUPED,    WHITE  ; GOMAMON
+	body_data  25, 2600, QUADRUPED,    WHITE  ; IKKAKUMON
+	body_data   3,   40, HEAD,         BROWN  ; TSUNOMON
+	body_data   5,   60, QUADRUPED,    WHITE  ; SALAMON
+	body_data   3,   25, WINGS,        PINK   ; POROMON
+	body_data   8,  120, WINGS,        RED    ; HAWKMON
+	body_data   3,   35, HEAD_BASE,    GREEN  ; GUMMYMON
+	body_data   7,   90, BIPEDAL,      WHITE  ; TERRIERMON
+	body_data   3,   35, HEAD_BASE,    BROWN  ; KOKOMON
+	body_data   7,   90, BIPEDAL,      BROWN  ; LOPMON
+	body_data  25,  900, BIPEDAL,      BLACK  ; DEVIMON
+	body_data  23, 1600, BIPEDAL,      BROWN  ; ENDIGOMON
+	body_data  35, 5200, BIPEDAL_TAIL, BROWN  ; ZUDOMON
+	body_data  40, 4500, BIPEDAL_TAIL, YELLOW ; MTLGREYMON
+	body_data  15,  600, BIPEDAL,      GREEN  ; GARGOMON
+	body_data  14,  250, BIPEDAL,      GREEN  ; LILYMON
+	body_data   4,   50, BIPEDAL,      BLUE   ; DEMIVEEMON
+	body_data   9,  200, BIPEDAL,      BLUE   ; VEEMON
+	body_data  30, 2200, BIPEDAL_TAIL, BLUE   ; VEEDRAMON
+	body_data  26, 1800, BIPEDAL_TAIL, BLUE   ; EXVEEMON
+	body_data  19,  900, BIPEDAL_TAIL, BLUE   ; FLAMEDRMON
+	body_data  15, 1000, QUADRUPED,    BLACK  ; RAIDRAMON
+	body_data  29, 2100, BIPEDAL_TAIL, BLUE   ; PAILDRAMON
+	body_data  28, 1700, INSECTOID,    GREEN  ; DINOBEEMON
+	body_data  60, 7000, QUADRUPED,    BLACK  ; IMPDRMONDM
+	body_data  40, 4000, BIPEDAL,      BLUE   ; IMPDRMONFM
+	body_data  22, 1800, BIPEDAL_TAIL, YELLOW ; MAGNAMON
+	body_data  33, 2400, WINGS,        BLUE   ; AEROVDRMON
+	body_data   3,   30, TENTACLES,    PINK   ; YOKOMON
+	body_data   8,  110, WINGS,        PINK   ; BIYOMON
+	body_data  22,  700, WINGS,        YELLOW ; BIRDRAMON
+	body_data  33, 2300, WINGS,        RED    ; GARUDAMON
 	body_data   3,   18, HEAD,         YELLOW ; SUNKERN
 	body_data   8,   85, BIPEDAL,      YELLOW ; SUNFLORA
 	body_data  12,  380, MULTIWINGS,   RED    ; YANMA
@@ -210,54 +210,54 @@ PokemonBodyData:
 	body_data   5,   50, HEAD,         BLACK  ; UNOWN
 	body_data  13,  285, HEAD_BASE,    BLUE   ; WOBBUFFET
 	body_data  15,  415, QUADRUPED,    YELLOW ; GIRAFARIG
-	body_data   6,   72, HEAD,         GRAY   ; FANBEEMON
-	body_data  12, 1258, HEAD,         PURPLE ; WASPMON
-	body_data  15,  140, SERPENTINE,   YELLOW ; KUDAMON
+	body_data   5,   60, INSECTOID,    YELLOW ; FANBEEMON
+	body_data  16,  700, INSECTOID,    YELLOW ; WASPMON
+	body_data   5,   40, SERPENTINE,   WHITE  ; KUDAMON
 	body_data  11,  648, WINGS,        PURPLE ; GLIGAR
-	body_data  92, 4000, SERPENTINE,   GRAY   ; ANKYLOMON
-	body_data   6,   78, BIPEDAL,      PINK   ; ELECMON
-	body_data  14,  487, BIPEDAL_TAIL, PURPLE ; LEOMON
-	body_data   5,   39, FINS,         GRAY   ; SUBMARIMON
-	body_data  18, 1180, MULTIWINGS,   RED    ; HUNYBEEMON
-	body_data   6,  205, INSECTOID,    YELLOW ; SHAKKOUMON
-	body_data  15,  540, BIPEDAL,      BLUE   ; SHADRAMON
-	body_data   9,  280, BIPEDAL_TAIL, BLACK  ; SILPHYMON
-	body_data   6,   88, BIPEDAL_TAIL, BROWN  ; IMPMON
-	body_data  18, 1258, BIPEDAL_TAIL, BROWN  ; MONZAEMON
-	body_data   7,  350, SERPENTINE,   RED    ; MSEADRAMON
+	body_data  22, 3200, QUADRUPED,    YELLOW ; ANKYLOMON
+	body_data   7,  140, QUADRUPED,    RED    ; ELECMON
+	body_data  22, 1300, BIPEDAL,      YELLOW ; LEOMON
+	body_data  21, 1500, FINS,         BLUE   ; SUBMARIMON
+	body_data  14,  400, INSECTOID,    YELLOW ; HUNYBEEMON
+	body_data  35, 5000, BIPEDAL,      WHITE  ; SHAKKOUMON
+	body_data  18,  600, INSECTOID,    RED    ; SHADRAMON
+	body_data  20,  700, WINGS,        WHITE  ; SILPHYMON
+	body_data   7,   90, BIPEDAL,      PURPLE ; IMPMON
+	body_data  25,  700, BIPEDAL,      YELLOW ; MONZAEMON
+	body_data 100, 4000, SERPENTINE,   RED    ; MSEADRAMON
 	body_data   8,  550, SERPENTINE,   RED    ; MAGCARGO
-	body_data   4,   65, QUADRUPED,    BROWN  ; FRIGIMON
+	body_data  20, 1800, BIPEDAL,      WHITE  ; FRIGIMON
 	body_data  11,  558, QUADRUPED,    BROWN  ; PILOSWINE
 	body_data   6,   50, INSECTOID,    PINK   ; CORSOLA
 	body_data   6,  120, FINS,         GRAY   ; REMORAID
 	body_data   9,  285, TENTACLES,    RED    ; OCTILLERY
 	body_data   9,  160, WINGS,        RED    ; DELIBIRD
 	body_data  21, 2200, WINGS,        PURPLE ; MANTINE
-	body_data  17,  505, WINGS,        GRAY   ; HALSEMON
+	body_data  17,  900, WINGS,        RED    ; HALSEMON
 	body_data   6,  108, QUADRUPED,    BLACK  ; HOUNDOUR
 	body_data  14,  350, QUADRUPED,    BLACK  ; HOUNDOOM
 	body_data  18, 1520, HEAD_BASE,    BLUE   ; KINGDRA
 	body_data   5,  335, QUADRUPED,    BLUE   ; PHANPY
 	body_data  11, 1200, QUADRUPED,    GRAY   ; DONPHAN
-	body_data   6,  325, HEAD_LEGS,    RED    ; WARPORYMON
+	body_data  19,  900, WINGS,        PINK   ; WARPORYMON
 	body_data  14,  712, QUADRUPED,    BROWN  ; STANTLER
 	body_data  12,  580, BIPEDAL_TAIL, WHITE  ; SMEARGLE
-	body_data   7,  210, BIPEDAL,      PURPLE ; KURAMON
+	body_data   2,   10, HEAD_BASE,    BLUE   ; KURAMON
 	body_data  14,  480, BIPEDAL_TAIL, BROWN  ; HITMONTOP
-	body_data   4,   60, BIPEDAL,      PINK   ; FLORAMON
-	body_data   6,  235, BIPEDAL,      YELLOW ; KIWIMON
-	body_data   7,  214, BIPEDAL_TAIL, RED    ; PARROTMON
+	body_data   9,  130, BIPEDAL,      GREEN  ; FLORAMON
+	body_data  14,  450, HEAD_LEGS,    BROWN  ; KIWIMON
+	body_data  34, 2600, WINGS,        GREEN  ; PARROTMON
 	body_data  12,  755, BIPEDAL_TAIL, PINK   ; MILTANK
 	body_data  15,  468, BIPEDAL,      PINK   ; BLISSEY
 	body_data  19, 1780, QUADRUPED,    YELLOW ; RAIKOU
 	body_data  21, 1980, QUADRUPED,    BROWN  ; ENTEI
-	body_data  20, 1870, QUADRUPED,    BLUE   ; BAIHUMON
+	body_data  40, 4800, QUADRUPED,    WHITE  ; BAIHUMON
 	body_data   6,  720, BIPEDAL_TAIL, GREEN  ; LARVITAR
 	body_data  12, 1520, SERPENTINE,   GRAY   ; PUPITAR
-	body_data  20, 2020, BIPEDAL_TAIL, GREEN  ; EBONWUMON
-	body_data  52, 2160, WINGS,        WHITE  ; AZULONGMON
-	body_data  38, 1990, WINGS,        RED    ; ZHUQIAOMON
-	body_data   6,   50, BIPEDAL,      GREEN  ; HANGLNGMON
+	body_data  80, 9500, QUADRUPED,    GREEN  ; EBONWUMON
+	body_data 150, 8000, SERPENTINE,   BLUE   ; AZULONGMON
+	body_data  60, 5000, MULTIWINGS,   RED    ; ZHUQIAOMON
+	body_data 120, 9000, QUADRUPED,    YELLOW ; HANGLNGMON
 	body_data   2,   20, HEAD_LEGS,    BLUE   ; AZURILL
 	body_data   6,  140, BIPEDAL_TAIL, BLUE   ; WYNAUT
 	body_data  12,  203, BIPEDAL_TAIL, PURPLE ; AMBIPOM
@@ -306,46 +306,46 @@ PokemonBodyData:
 
 	body_data  45,  474, SERPENTINE,   YELLOW ; DUDUNSPARCE (DUDUNSPARCE_THREE_SEGMENT_FORM)
 
-	body_data   3,   35, QUADRUPED,    PURPLE ; MOTIMON (ALOLAN_FORM)
-	body_data   7,  185, QUADRUPED,    BROWN  ; GABUMON (ALOLAN_FORM)
-	body_data   8,  300, BIPEDAL_TAIL, YELLOW ; ANGEWOMON (ALOLAN_FORM)
-	body_data   6,  120, BIPEDAL_TAIL, YELLOW ; NEFERTIMON (ALOLAN_FORM)
-	body_data  10,  295, BIPEDAL_TAIL, YELLOW ; MAMMOTHMON (ALOLAN_FORM)
-	body_data   6,   99, QUADRUPED,    BROWN  ; GKUWAGAMON (ALOLAN_FORM)
-	body_data  11,  199, QUADRUPED,    YELLOW ; VALKYRIMON (ALOLAN_FORM)
-	body_data   2,    8, HEAD_BASE,    BROWN  ; ROSEMON (ALOLAN_FORM)
-	body_data   7,  333, MULTIBODY,    BROWN  ; WARGREYMON (ALOLAN_FORM)
-	body_data   4,   42, QUADRUPED,    YELLOW ; MTLGARURMN (ALOLAN_FORM)
-	body_data  10,  320, QUADRUPED,    YELLOW ; OMNIMON (ALOLAN_FORM)
-	body_data   4,  200, HEAD_ARMS,    BROWN  ; GOTSUMON (ALOLAN_FORM)
-	body_data  10, 1050, BIPEDAL,      BROWN  ; MONOCROMON (ALOLAN_FORM)
-	body_data  14, 3000, BIPEDAL,      BROWN  ; GOLEMON (ALOLAN_FORM)
-	body_data   9,  300, HEAD_ARMS,    PURPLE ; NUMEMON (ALOLAN_FORM)
-	body_data  12,  300, HEAD_ARMS,    PURPLE ; RAREMON (ALOLAN_FORM)
-	body_data  20, 1200, HEAD_LEGS,    YELLOW ; DIGMON (ALOLAN_FORM)
-	body_data  10,  450, BIPEDAL_TAIL, BROWN  ; MTLSEADRMN (ALOLAN_FORM)
+	body_data   4,   45, HEAD_ARMS,    PINK   ; MOTIMON (ALOLAN_FORM)
+	body_data   9,  200, BIPEDAL_TAIL, YELLOW ; GABUMON (ALOLAN_FORM)
+	body_data  19,  500, MULTIWINGS,   WHITE  ; ANGEWOMON (ALOLAN_FORM)
+	body_data  17,  800, QUADRUPED,    WHITE  ; NEFERTIMON (ALOLAN_FORM)
+	body_data  42, 6500, QUADRUPED,    BROWN  ; MAMMOTHMON (ALOLAN_FORM)
+	body_data  38, 3400, INSECTOID,    BLACK  ; GKUWAGAMON (ALOLAN_FORM)
+	body_data  21,  650, WINGS,        WHITE  ; VALKYRIMON (ALOLAN_FORM)
+	body_data  20,  550, BIPEDAL,      RED    ; ROSEMON (ALOLAN_FORM)
+	body_data  26, 2600, BIPEDAL_TAIL, YELLOW ; WARGREYMON (ALOLAN_FORM)
+	body_data  25, 2800, QUADRUPED,    BLUE   ; MTLGARURMN (ALOLAN_FORM)
+	body_data  30, 3200, BIPEDAL,      WHITE  ; OMNIMON (ALOLAN_FORM)
+	body_data   8,  400, BIPEDAL,      GRAY   ; GOTSUMON (ALOLAN_FORM)
+	body_data  24, 3500, QUADRUPED,    BLACK  ; MONOCROMON (ALOLAN_FORM)
+	body_data  25, 4000, BIPEDAL,      BROWN  ; GOLEMON (ALOLAN_FORM)
+	body_data  10,  350, HEAD_ARMS,    GREEN  ; NUMEMON (ALOLAN_FORM)
+	body_data  17, 1400, HEAD_ARMS,    BLUE   ; RAREMON (ALOLAN_FORM)
+	body_data  15, 1200, INSECTOID,    YELLOW ; DIGMON (ALOLAN_FORM)
+	body_data 110, 7800, SERPENTINE,   YELLOW ; MTLSEADRMN (ALOLAN_FORM)
 
-	body_data   4,   42, QUADRUPED,    YELLOW ; MTLGARURMN (GALARIAN_FORM)
-	body_data  10,  300, QUADRUPED,    YELLOW ; TRICERAMON (GALARIAN_FORM)
-	body_data  17,  950, QUADRUPED,    YELLOW ; SKLGREYMON (GALARIAN_FORM)
-	body_data  12,  360, QUADRUPED,    PINK   ; OTAMAMON (GALARIAN_FORM)
-	body_data  16,  785, BIPEDAL_TAIL, PINK   ; GEKOMON (GALARIAN_FORM)
-	body_data   8,  150, WINGS,        BROWN  ; ANDROMON (GALARIAN_FORM)
-	body_data  12,   95, MULTIBODY,    PURPLE ; MYOTISMON (GALARIAN_FORM)
+	body_data  25, 2800, QUADRUPED,    BLUE   ; MTLGARURMN (GALARIAN_FORM)
+	body_data  38, 5500, QUADRUPED,    BLACK  ; TRICERAMON (GALARIAN_FORM)
+	body_data  36, 2000, BIPEDAL_TAIL, WHITE  ; SKLGREYMON (GALARIAN_FORM)
+	body_data   6,  100, HEAD_LEGS,    PURPLE ; OTAMAMON (GALARIAN_FORM)
+	body_data  15,  500, BIPEDAL,      GREEN  ; GEKOMON (GALARIAN_FORM)
+	body_data  20, 2500, BIPEDAL,      GRAY   ; ANDROMON (GALARIAN_FORM)
+	body_data  22,  850, BIPEDAL,      RED    ; MYOTISMON (GALARIAN_FORM)
 	body_data  14,  568, BIPEDAL,      WHITE  ; MR__MIME (GALARIAN_FORM)
-	body_data  17,  554, WINGS,        BLUE   ; MILENIUMON (GALARIAN_FORM)
-	body_data  16,  526, WINGS,        YELLOW ; MMILENIUMN (GALARIAN_FORM)
-	body_data  20,  600, WINGS,        YELLOW ; ZMILENIUMN (GALARIAN_FORM)
+	body_data  60, 7500, MULTIBODY,    BLACK  ; MILENIUMON (GALARIAN_FORM)
+	body_data  45, 3000, MULTIBODY,    PURPLE ; MMILENIUMN (GALARIAN_FORM)
+	body_data  70, 8000, MULTIBODY,    BROWN  ; ZMILENIUMN (GALARIAN_FORM)
 	body_data  18,  795, BIPEDAL_TAIL, PINK   ; SLOWKING (GALARIAN_FORM)
 	body_data   6,    5, INSECTOID,    WHITE  ; CORSOLA (GALARIAN_FORM)
 
-	body_data   7,  190, QUADRUPED,    BROWN  ; RENAMON (HISUIAN_FORM)
-	body_data  19, 1550, QUADRUPED,    BROWN  ; KYUBIMON (HISUIAN_FORM)
-	body_data   5,  104, HEAD,         RED    ; INFERMON (HISUIAN_FORM)
-	body_data  12,  666, HEAD,         RED    ; DIABOROMON (HISUIAN_FORM)
-	body_data  17,  795, QUADRUPED,    YELLOW ; GREYMON (HISUIAN_FORM)
-	body_data   5,   39, FINS,         GRAY   ; SUBMARIMON (HISUIAN_FORM)
-	body_data   9,  280, BIPEDAL_TAIL, BLACK  ; SILPHYMON (HISUIAN_FORM)
+	body_data  15,  350, BIPEDAL,      YELLOW ; RENAMON (HISUIAN_FORM)
+	body_data  18,  700, QUADRUPED,    YELLOW ; KYUBIMON (HISUIAN_FORM)
+	body_data  30,  900, INSECTOID,    RED    ; INFERMON (HISUIAN_FORM)
+	body_data  33, 1500, HEAD_ARMS,    PURPLE ; DIABOROMON (HISUIAN_FORM)
+	body_data  28, 2500, BIPEDAL_TAIL, YELLOW ; GREYMON (HISUIAN_FORM)
+	body_data  21, 1500, FINS,         BLUE   ; SUBMARIMON (HISUIAN_FORM)
+	body_data  20,  700, WINGS,        WHITE  ; SILPHYMON (HISUIAN_FORM)
 
 	body_data   4,  110, HEAD_LEGS,    BROWN  ; WOOPER (PALDEAN_FORM)
 	body_data  14, 1150, QUADRUPED,    BLACK  ; TAUROS (PALDEAN_FORM)
