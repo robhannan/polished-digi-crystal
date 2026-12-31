@@ -7431,6 +7431,8 @@ _GetNewBaseExp:
 	jr z, .inc_3
 	cp EVOLVE_STAT
 	jr z, .inc_3
+	cp EVOLVE_LEVEL_IF
+	jr z, .inc_3
 	cp EVOLVE_HOLDING
 	jr nz, .inc_2
 .inc_3

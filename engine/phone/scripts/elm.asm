@@ -88,7 +88,9 @@ ElmPhoneScript_EvolutionMethodsTable:
 	dw .EvolveMove
 	dw .EvolveCrit
 	dw .EvolveParty
+	dw .EvolveSeveral ; EVOLVE_LEVEL_IF
 	dw .EvolveEgg
+	dw .EvolveSeveral
 	dw .EvolvePikachu
 	dw .EvolveGloom
 	dw .EvolvePoliwhirl
@@ -104,7 +106,6 @@ ElmPhoneScript_EvolutionMethodsTable:
 	dw .EvolveUrsaring
 	dw .EvolveStantler
 	dw .EvolveDunsparce
-	dw .EvolveVeemon
 	assert_table_length NUM_EVOLVE_METHODS
 .EvolveNone:
 	farwritetext ElmPhoneEvoText_None
@@ -162,6 +163,9 @@ ElmPhoneScript_EvolutionMethodsTable:
 .EvolveParty:
 	farwritetext ElmPhoneEvoText_Party
 	end
+.EvolveSeveral:
+	farwritetext ElmPhoneEvoText_Several
+	end
 .EvolveEgg:
 	farwritetext ElmPhoneEvoText_Egg
 	end
@@ -214,9 +218,6 @@ ElmPhoneScript_EvolutionMethodsTable:
 	loadmem wStringBuffer4, 32
 	farwritetext ElmPhoneEvoText_Level
 	farwritetext ElmPhoneEvoText_DunsparceSegments
-	end
-.EvolveVeemon:
-	farwritetext ElmPhoneEvoText_Veemon
 	end
 
 ElmPhone_GetFirstMonEvolutionData:

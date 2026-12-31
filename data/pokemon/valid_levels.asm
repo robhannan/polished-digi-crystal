@@ -1,200 +1,200 @@
 ValidPokemonLevels: ; for Wonder Trade
 	table_width 2
 	;  min, max
-	db   1,  15 ; Nyokomon
-	db   1,  19 ; Punimon
-	db  32, 100 ; Botamon
-	db   1,  15 ; Guilmon
-	db  16,  35 ; Growlmon
-	db  36, 100 ; Tyrannomon
-	db   1,  15 ; Garurumon
-	db  16,  35 ; Wrgarurmon
-	db  36, 100 ; Shellmon
-	db   1,   6 ; Minomon
-	db   7,   9 ; Wormmon
-	db  10, 100 ; Stingmon
-	db   1,   6 ; Nyaromon
-	db   7,   9 ; Tentomon
-	db  10, 100 ; Kabutrimon
-	db   1,  17 ; Mkabutrmon
-	db  18,  35 ; Angemon
-	db  36, 100 ; Pegasusmon
-	db   1,  19 ; Motimon
-	db  20, 100 ; Gabumon
-	db   1,  19 ; Tokomon
-	db  20, 100 ; Patamon
-	db   1,  21 ; Gazimon
-	db  22, 100 ; Etemon
-	db   1,  19 ; Gatomon
-	db  20, 100 ; Angewomon
-	db   1,  21 ; Nefertimon
-	db  22, 100 ; Mammothmon
-	db   1,  15 ; Megadramon
-	db  16,  35 ; Rapidmon
-	db  36, 100 ; Antylamon
-	db   1,  15 ; Mgnangemon
-	db  16,  35 ; Okuwamon
-	db  36, 100 ; Wrgrowlmon
-	db   5,  19 ; Mchndramon
-	db  20, 100 ; Mtltyrnmon
-	db   1,  19 ; Gkuwagamon
-	db  20, 100 ; Valkyrimon
-	db   5,  19 ; Candlemon
-	db  20, 100 ; Meramon
-	db   1,  21 ; Pagumon
-	db  22, 100 ; Dmidevimon
-	db   1,  20 ; Goblimon
-	db  21,  31 ; Ogremon
-	db  32, 100 ; Hkabutrmon
-	db   1,  23 ; Mushroomon
-	db  24, 100 ; Phoenixmon
-	db   1,  30 ; Kunemon
-	db  31, 100 ; Vikemon
-	db   1,  25 ; Rosemon
-	db  26, 100 ; Wargreymon
-	db   1,  27 ; Mtlgarurmn
-	db  28, 100 ; Omnimon
-	db   1,  32 ; Seraphimon
-	db  33, 100 ; Holydramon
-	db   1,  27 ; Ophanimon
-	db  28,  55 ; Gallantmon
-	db   1,  19 ; Renamon
-	db  20, 100 ; Kyubimon
-	db   1,  24 ; Betamon
-	db  25,  35 ; Taomon
-	db  36, 100 ; Sakuyamon
-	db   1,  15 ; Wizardmon
-	db  16,  35 ; Phantomon
-	db  36, 100 ; Mgargomon
-	db   1,  27 ; Megidramon
-	db  28,  45 ; Strkdramon
-	db  46, 100 ; Cybrdramon
-	db   1,  20 ; Lalamon
-	db  21,  31 ; Woodmon
-	db  32, 100 ; Cherrymon
-	db   1,  29 ; Uveedramon
-	db  30, 100 ; Plesiomon
-	db   1,  24 ; Gotsumon
-	db  25,  44 ; Monocromon
-	db  45, 100 ; Golemon
-	db   1,  39 ; Triceramon
-	db  40, 100 ; Sklgreymon
-	db   1,  36 ; Otamamon
-	db  37, 100 ; Gekomon
-	db   1,  29 ; Hagurumon
-	db  30,  49 ; Guardromon
-	db   1,  20 ; Andromon
-	db   1,  30 ; Shgngkomon
-	db  31, 100 ; Cherubimon
-	db   1,  33 ; Algomon
-	db  34, 100 ; Whamon
-	db   1,  37 ; Numemon
-	db  38, 100 ; Raremon
-	db   1,  33 ; Datamon
-	db  34, 100 ; Mtletemon
-	db   1,  24 ; Tsumemon
-	db  25,  44 ; Keramon
-	db  45, 100 ; Krysalimon
-	db   1, 100 ; Armdilomon
-	db   1,  25 ; Tapirmon
-	db  26, 100 ; Boarmon
-	db   1,  27 ; Crabmon
-	db  28, 100 ; Coelamon
-	db   1,  29 ; Infermon
-	db  30, 100 ; Diaboromon
-	db   1,  29 ; Chuumon
-	db  30, 100 ; Digmon
-	db   1,  27 ; Sabrleomon
-	db  28, 100 ; Mtlseadrmn
-	db  20, 100 ; Sukemon
-	db  20, 100 ; Coralmon
-	db  10, 100 ; Gesomon
-	db   1,  34 ; Ladydvimon
-	db  35, 100 ; Myotismon
-	db   1,  41 ; Mrnkimeram
-	db  42,  54 ; Apocalymon
-	db  20, 100 ; Eater
-	db   1,  38 ; Shurimon
-	db  20, 100 ; Aquilamon
+	db   1,  16 ; Nyokomon
+	db   1,  16 ; Punimon
+	db   1,  16 ; Botamon
+	db  12,  37 ; Guilmon
+	db  26,  49 ; Growlmon
+	db  26,  49 ; Tyrannomon
+	db  28,  49 ; Garurumon
+	db  40,  63 ; Wrgarurmon
+	db  26,  49 ; Shellmon
+	db   7,  23 ; Minomon
+	db  14,  35 ; Wormmon
+	db  26,  49 ; Stingmon
+	db   7,  23 ; Nyaromon
+	db  14,  35 ; Tentomon
+	db  26,  49 ; Kabutrimon
+	db  40,  63 ; Mkabutrmon
+	db  26,  51 ; Angemon
+	db  20,  49 ; Pegasusmon
+	db   7,  23 ; Motimon
+	db  14,  37 ; Gabumon
+	db   7,  23 ; Tokomon
+	db  14,  37 ; Patamon
+	db  14,  35 ; Gazimon
+	db  38,  61 ; Etemon
+	db  24,  49 ; Gatomon
+	db  40,  63 ; Angewomon
+	db  20,  49 ; Nefertimon
+	db  40,  63 ; Mammothmon
+	db  40,  63 ; Megadramon
+	db  40,  63 ; Rapidmon
+	db  40,  63 ; Antylamon
+	db  40,  63 ; Mgnangemon
+	db  40,  63 ; Okuwamon
+	db  40,  63 ; Wrgrowlmon
+	db  54, 100 ; Mchndramon
+	db  40,  63 ; Mtltyrnmon
+	db  52, 100 ; Gkuwagamon
+	db  54, 100 ; Valkyrimon
+	db  14,  35 ; Candlemon
+	db  26,  49 ; Meramon
+	db   7,  23 ; Pagumon
+	db  14,  35 ; Dmidevimon
+	db  14,  35 ; Goblimon
+	db  26,  49 ; Ogremon
+	db  54, 100 ; Hkabutrmon
+	db  14,  35 ; Mushroomon
+	db  54, 100 ; Phoenixmon
+	db  14,  35 ; Kunemon
+	db  54, 100 ; Vikemon
+	db  54, 100 ; Rosemon
+	db  54, 100 ; Wargreymon
+	db  54, 100 ; Mtlgarurmn
+	db  55, 100 ; Omnimon
+	db  54, 100 ; Seraphimon
+	db  54, 100 ; Holydramon
+	db  54, 100 ; Ophanimon
+	db  54, 100 ; Gallantmon
+	db  14,  37 ; Renamon
+	db  28,  49 ; Kyubimon
+	db  14,  37 ; Betamon
+	db  40,  63 ; Taomon
+	db  54, 100 ; Sakuyamon
+	db  26,  49 ; Wizardmon
+	db  40,  63 ; Phantomon
+	db  52, 100 ; Mgargomon
+	db  54, 100 ; Megidramon
+	db  28,  49 ; Strkdramon
+	db  40,  63 ; Cybrdramon
+	db  16,  35 ; Lalamon
+	db  26,  49 ; Woodmon
+	db  40,  63 ; Cherrymon
+	db  52, 100 ; Uveedramon
+	db  54, 100 ; Plesiomon
+	db  14,  35 ; Gotsumon
+	db  26,  49 ; Monocromon
+	db  26,  49 ; Golemon
+	db  40,  63 ; Triceramon
+	db  40,  63 ; Sklgreymon
+	db  18,  35 ; Otamamon
+	db  26,  49 ; Gekomon
+	db  14,  35 ; Hagurumon
+	db  26,  49 ; Guardromon
+	db  40,  63 ; Andromon
+	db  40,  63 ; Shgngkomon
+	db  54, 100 ; Cherubimon
+	db  54, 100 ; Algomon
+	db  40,  63 ; Whamon
+	db  24,  47 ; Numemon
+	db  26,  49 ; Raremon
+	db  40,  63 ; Datamon
+	db  52, 100 ; Mtletemon
+	db   7,  23 ; Tsumemon
+	db  14,  39 ; Keramon
+	db  30,  51 ; Krysalimon
+	db  12,  35 ; Armdilomon
+	db  14,  35 ; Tapirmon
+	db  26,  49 ; Boarmon
+	db  18,  35 ; Crabmon
+	db  26,  49 ; Coelamon
+	db  42,  63 ; Infermon
+	db  54, 100 ; Diaboromon
+	db  14,  33 ; Chuumon
+	db  20,  49 ; Digmon
+	db  40,  63 ; Sabrleomon
+	db  54, 100 ; Mtlseadrmn
+	db  24,  47 ; Sukemon
+	db  12,  35 ; Coralmon
+	db  26,  49 ; Gesomon
+	db  40,  63 ; Ladydvimon
+	db  40,  63 ; Myotismon
+	db  40,  63 ; Mrnkimeram
+	db  54, 100 ; Apocalymon
+	db  65, 100 ; Eater
+	db  20,  49 ; Shurimon
+	db  26,  49 ; Aquilamon
 	db   1,  31 ; Horsea
 	db  32,  54 ; Seadra
-	db   1,  32 ; Gizamon
+	db  14,  35 ; Gizamon
 	db  33, 100 ; Seaking
 	db   1,  32 ; Staryu
 	db  33, 100 ; Starmie
 	db  20, 100 ; Mr. Mime
-	db  10, 100 ; Kuwagamon
+	db  26,  49 ; Kuwagamon
 	db  20, 100 ; Jynx
 	db  20,  46 ; Electabuzz
 	db  20,  46 ; Magmar
 	db  10, 100 ; Pinsir
 	db  20, 100 ; Tauros
-	db   1,  19 ; Swimmon
+	db  12,  37 ; Swimmon
 	db  20, 100 ; Gyarados
-	db  20, 100 ; Seadramon
+	db  26,  49 ; Seadramon
 	db   1, 100 ; Ditto
 	db   1,  19 ; Eevee
 	db  20, 100 ; Vaporeon
 	db  20, 100 ; Jolteon
 	db  20, 100 ; Flareon
-	db   1,  20 ; Porymon
+	db  26,  49 ; Porymon
 	db  15,  39 ; Omanyte
 	db  40, 100 ; Omastar
 	db  15,  39 ; Kabuto
 	db  40, 100 ; Kabutops
 	db  15, 100 ; Aerodactyl
 	db  20, 100 ; Snorlax
-	db 255, 255 ; Mileniumon
-	db 255, 255 ; Mmileniumn
-	db 255, 255 ; Zmileniumn
+	db  55, 100 ; Mileniumon
+	db  60,  74 ; Mmileniumn
+	db  65, 100 ; Zmileniumn
 	db  20,  29 ; Dratini
 	db  30,  54 ; Dragonair
-	db  55, 100 ; Kimeramon
+	db  40,  63 ; Kimeramon
 	db 255, 255 ; Mewtwo
 	db 255, 255 ; Mew
-	db   1,  15 ; Tanemon
-	db  16,  31 ; Palmon
-	db  32, 100 ; Togemon
-	db   1,  13 ; Koromon
-	db  14,  35 ; Agumon
-	db  36, 100 ; Greymon
-	db   1,  17 ; Bukamon
-	db  18,  29 ; Gomamon
-	db  30, 100 ; Ikkakumon
-	db  20, 100 ; Tsunomon
-	db  15, 100 ; Salamon
-	db   1,  19 ; Poromon
-	db  20, 100 ; Hawkmon
-	db   1,  17 ; Gummymon
-	db  18, 100 ; Terriermon
-	db   1,  21 ; Kokomon
-	db  22, 100 ; Lopmon
-	db  32, 100 ; Devimon
-	db   1,  26 ; Endigomon
-	db  27, 100 ; Zudomon
-	db   1,  19 ; Mtlgreymon
-	db   1,  19 ; Gargomon
-	db   1,  19 ; Lilymon
-	db   1,  11 ; Demiveemon
-	db  12,  29 ; Veemon
-	db  30, 100 ; Veedramon
-	db  30, 100 ; Exveemon
-	db  20, 100 ; Flamedrmon
-	db  20, 100 ; Raidramon
+	db   7,  25 ; Tanemon
+	db  16,  41 ; Palmon
+	db  26,  49 ; Togemon
+	db   7,  23 ; Koromon
+	db  14,  37 ; Agumon
+	db  28,  49 ; Greymon
+	db   7,  27 ; Bukamon
+	db  18,  39 ; Gomamon
+	db  30,  49 ; Ikkakumon
+	db   7,  23 ; Tsunomon
+	db  14,  35 ; Salamon
+	db   7,  23 ; Poromon
+	db  14,  35 ; Hawkmon
+	db   7,  25 ; Gummymon
+	db  16,  37 ; Terriermon
+	db   7,  25 ; Kokomon
+	db  16,  37 ; Lopmon
+	db  26,  51 ; Devimon
+	db  28,  49 ; Endigomon
+	db  40,  63 ; Zudomon
+	db  40,  63 ; Mtlgreymon
+	db  28,  49 ; Gargomon
+	db  40,  63 ; Lilymon
+	db   7,  21 ; Demiveemon
+	db  12,  39 ; Veemon
+	db  30,  49 ; Veedramon
+	db  30,  49 ; Exveemon
+	db  20,  49 ; Flamedrmon
+	db  20,  49 ; Raidramon
 if DEF(FAITHFUL)
-	db  30, 100 ; Paildramon
+	db  40,  61 ; Paildramon
 else
-	db  36, 100 ; Paildramon
+	db  40,  61 ; Paildramon
 endc
-	db  32, 100 ; Dinobeemon
-	db   1,  17 ; Impdrmondm
-	db  18, 100 ; Impdrmonfm
-	db  10, 100 ; Magnamon
-	db  36, 100 ; Aerovdrmon
-	db   1,  17 ; Yokomon
-	db  18,  26 ; Biyomon
-	db  27, 100 ; Birdramon
-	db   1, 100 ; Garudamon
+	db  40,  61 ; Dinobeemon
+	db  52,  69 ; Impdrmondm
+	db  60, 100 ; Impdrmonfm
+	db  50, 100 ; Magnamon
+	db  40,  63 ; Aerovdrmon
+	db   7,  23 ; Yokomon
+	db  14,  35 ; Biyomon
+	db  26,  49 ; Birdramon
+	db  40,  63 ; Garudamon
 	db   1,  31 ; Sunkern
 	db  32, 100 ; Sunflora
 	db   1,  39 ; Yanma
@@ -208,54 +208,54 @@ endc
 	db 255, 255 ; Unown
 	db   1, 100 ; Wobbuffet
 	db   1,  31 ; Girafarig
-	db   1,  30 ; Fanbeemon
-	db  31, 100 ; Waspmon
-	db   1,  31 ; Kudamon
+	db  14,  35 ; Fanbeemon
+	db  26,  49 ; Waspmon
+	db  14,  37 ; Kudamon
 	db   1,  19 ; Gligar
-	db  20, 100 ; Ankylomon
-	db   1,  22 ; Elecmon
-	db  23, 100 ; Leomon
-	db   1,  32 ; Submarimon
-	db  20, 100 ; Hunybeemon
-	db   1, 100 ; Shakkoumon
-	db  10, 100 ; Shadramon
-	db   1,  39 ; Silphymon
-	db   1,  29 ; Impmon
-	db  30,  49 ; Monzaemon
-	db   1,  37 ; Mseadramon
+	db  26,  49 ; Ankylomon
+	db  14,  35 ; Elecmon
+	db  26,  49 ; Leomon
+	db  20,  49 ; Submarimon
+	db  26,  49 ; Hunybeemon
+	db  40,  63 ; Shakkoumon
+	db  20,  49 ; Shadramon
+	db  40,  63 ; Silphymon
+	db  14,  35 ; Impmon
+	db  38,  63 ; Monzaemon
+	db  40,  63 ; Mseadramon
 	db  38, 100 ; Magcargo
-	db   1,  32 ; Frigimon
+	db  28,  49 ; Frigimon
 	db  33,  44 ; Piloswine
 	db   1, 100 ; Corsola
 	db   1,  24 ; Remoraid
 	db  25, 100 ; Octillery
 	db   1, 100 ; Delibird
 	db   1, 100 ; Mantine
-	db  10, 100 ; Halsemon
+	db  20,  49 ; Halsemon
 	db   1,  23 ; Houndour
 	db  24, 100 ; Houndoom
 	db  55, 100 ; Kingdra
 	db   1,  24 ; Phanpy
 	db  25, 100 ; Donphan
-	db  20,  39 ; Warporymon
+	db  40,  63 ; Warporymon
 	db   1,  29 ; Stantler
 	db   1, 100 ; Smeargle
-	db   1,  19 ; Kuramon
+	db   1,  16 ; Kuramon
 	db  20, 100 ; Hitmontop
-	db   1,  19 ; Floramon
-	db   1,  19 ; Kiwimon
-	db   1,  19 ; Parrotmon
+	db  14,  35 ; Floramon
+	db  26,  49 ; Kiwimon
+	db  40,  63 ; Parrotmon
 	db  20, 100 ; Miltank
 	db  20, 100 ; Blissey
 	db 255, 255 ; Raikou
 	db 255, 255 ; Entei
-	db 255, 255 ; Baihumon
+	db  50, 100 ; Baihumon
 	db   1,  29 ; Larvitar
 	db  30,  54 ; Pupitar
-	db  55, 100 ; Ebonwumon
-	db 255, 255 ; Azulongmon
-	db 255, 255 ; Zhuqiaomon
-	db 255, 255 ; Hanglngmon
+	db  50, 100 ; Ebonwumon
+	db  50, 100 ; Azulongmon
+	db  50, 100 ; Zhuqiaomon
+	db  50, 100 ; Hanglngmon
 	db   1,  19 ; Azurill
 	db   1,  19 ; Wynaut
 	db  35, 100 ; Ambipom

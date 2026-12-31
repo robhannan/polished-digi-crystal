@@ -10,7 +10,7 @@
 
 	abilities_for EATER, UNAWARE, REGENERATOR, SHADOW_TAG
 	db GROWTH_FAST ; growth rate
-	dn EGG_FAIRY, EGG_FAIRY ; egg groups
+	dn EGG_NONE, EGG_NONE ; egg groups
 
 	ev_yield 2 HP, 1 SAt
 

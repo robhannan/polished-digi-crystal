@@ -335,6 +335,8 @@ MoonBallMultiplier:
 	jr z, .inc_hl_next
 	cp EVOLVE_STAT + 1
 	jr z, .inc_hl_next
+	cp EVOLVE_LEVEL_IF + 1
+	jr z, .inc_hl_next
 	cp EVOLVE_ITEM + 1
 	jr nz, .next
 
@@ -349,7 +351,7 @@ MoonBallMultiplier:
 	jmp MultiplyAndDivide
 
 .inc_hl_next
-	inc hl ; EVOLVE_HOLDING, EVOLVE_PARTY and EVOLVE_STAT has an extra param.
+	inc hl ; these methods have an extra param
 .next
 	inc hl
 	inc hl

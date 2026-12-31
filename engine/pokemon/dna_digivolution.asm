@@ -293,20 +293,6 @@ PrepareDNAFusion:
 	ld [wEvolutionNewForm], a
 	ld [hl], a
 
-	; The result can grow at a different rate, so its experience may need to
-	; change to keep the level.
-	farcall CalcLevel
-	ld a, [wCurPartyLevel]
-	cp d
-	jr z, .exp_ok
-	ld d, a
-	farcall CalcExpAtLevel
-	ld hl, hProduct + 1
-	ld de, wTempMonExp
-	ld bc, 3
-	rst CopyBytes
-.exp_ok
-
 	; Back to the leader for the animation.
 	ld hl, wEvolutionOldSpecies
 	ld a, [hli]

@@ -92,6 +92,8 @@ GetNextEvolution:
 	jr z, .extra_param
 	cp EVOLVE_STAT
 	jr z, .extra_param
+	cp EVOLVE_LEVEL_IF
+	jr z, .extra_param
 	cp EVOLVE_HOLDING
 	jr nz, .no_extra_param
 .extra_param
@@ -122,6 +124,27 @@ CompareEvolutionTime:
 	cp NITE
 	ret
 
+CheckEvolutionCondition:
+; Returns carry if wTempMon meets all the EVO_* conditions in d.
+	bit EVO_FRIENDLY_F, d
+	jr z, .friendly_ok
+	ld a, [wTempMonHappiness]
+	cp HAPPINESS_TO_EVOLVE
+	ccf
+	ret nc
+.friendly_ok
+	bit EVO_NEGLECTED_F, d
+	jr z, .neglected_ok
+	ld a, [wTempMonHappiness]
+	cp BASE_HAPPINESS
+	ret nc
+.neglected_ok
+	ld a, d
+	and EVO_DAY | EVO_NIGHT
+	assert EVO_DAY + 1 == TR_MORNDAY && EVO_NIGHT + 1 == TR_EVENITE
+	inc a
+	jr CompareEvolutionTime
+
 CheckHowToEvolve:
 	xor a
 	ld [wMonType], a
@@ -143,7 +166,7 @@ CheckHowToEvolve:
 
 	; Trade evolution works even during link, for obvious reasons.
 	cp EVOLVE_TRADE
-	jr z, .trade
+	jmp z, .trade
 
 	ld a, [wLinkMode]
 	and a
@@ -172,10 +195,12 @@ CheckHowToEvolve:
 	jmp z, .move
 	cp EVOLVE_LEVEL
 	jmp z, .level
+	cp EVOLVE_LEVEL_IF
+	jmp z, .level_if
 	cp EVOLVE_PARTY
 	jmp z, .party
 	cp EVOLVE_HAPPINESS
-	jr z, .happiness
+	jmp z, .happiness
 
 ; EVOLVE_STAT
 	call IsMonHoldingEverstone
@@ -349,6 +374,10 @@ endr
 	jr c, .next
 	jr .proceed
 
+.level_if
+	call CheckEvolutionCondition
+	jr nc, .next
+	; fallthrough
 .level
 	ld a, [wTempMonLevel]
 	cp e
@@ -450,6 +479,7 @@ TryToEvolve:
 	call ApplyAttrAndTilemapInVBlank
 	call UpdateSpeciesNameIfNotNicknamed
 	call GetBaseData
+	farcall KeepTempMonLevel
 
 	ld hl, wTempMonEVs - 1
 	ld de, wTempMonMaxHP
@@ -868,6 +898,16 @@ GetEvolutionData:
 	ld a, [hl]
 	ret
 .not_multiple
+	push bc
+	call GetEvolution
+	jr z, .not_several
+	call GetNextEvolution
+	jr z, .not_several
+	pop bc
+	ld a, EVOLVE_SEVERAL
+	ret
+.not_several
+	pop bc
 	call GetEvosAttacksPointer
 	ld a, [hli]
 	inc a ; no evolutions?

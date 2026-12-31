@@ -1,4 +1,6 @@
-# Draft evolution list, for review. Nothing here is in the game yet.
+# How Digimon evolve. After changing this, run tools/digimon/evolutions.py apply.
+# The wins and faint routes are not in the game yet, and dna routes live in
+# data/pokemon/dna_fusions.asm.
 # Checked against the evolutions listed on Wikimon, December 2026.
 #
 # Digimon: method > result; method > result

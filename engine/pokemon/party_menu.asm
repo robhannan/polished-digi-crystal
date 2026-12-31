@@ -948,6 +948,8 @@ PlacePartyMonEvoStoneCompatibility:
 	cp EVOLVE_PARTY + 1
 	jr z, .extra_param
 	cp EVOLVE_STAT + 1
+	jr z, .extra_param
+	cp EVOLVE_LEVEL_IF + 1
 	jr nz, .no_extra_param
 .extra_param
 	inc hl
