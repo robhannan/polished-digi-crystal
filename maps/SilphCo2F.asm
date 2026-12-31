@@ -30,7 +30,7 @@ SilphCo2FEmployee1Script:
 	iftruefwd .GaveUpgrade
 	writetext .Text1
 	promptbutton
-	verbosegiveitem UPGRADE, iffalsefwd .NoRoomForUpgrade
+	verbosegiveitem METAL_COAT, iffalsefwd .NoRoomForUpgrade
 	setevent EVENT_GOT_UPGRADE
 .GaveUpgrade:
 	writetext .Text2

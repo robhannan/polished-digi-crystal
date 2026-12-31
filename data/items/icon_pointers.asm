@@ -215,13 +215,13 @@ ItemIconPointers:
 	dba PowerBandIcon
 	dba PowerAnkletIcon
 	dba DragonScaleIcon
-	dba UpgradeIcon
-	dba DubiousDiscIcon
-	dba ProtectorIcon
+	dba DigicoreIcon
+	dba DigicoreIcon
+	dba DigicoreIcon
 	dba ElectirizerIcon
 	dba MagmarizerIcon
 	dba RazorFangIcon
-	dba RazorClawIcon
+	dba DigicoreIcon
 	dba FateDigimentalIcon
 	dba OddSouvenirIcon
 	dba LinkingCordIcon

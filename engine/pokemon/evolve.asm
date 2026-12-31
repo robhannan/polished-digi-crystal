@@ -108,7 +108,8 @@ GetNextEvolution:
 	ret
 
 CountBattleWon:
-; Counts a won battle for each party Digimon that took part in it.
+; Counts a won battle for each party Digimon that took part in it, then checks
+; for evolutions that need the Digimon to have fainted.
 	ld a, [wInBattleTowerBattle]
 	and a
 	ret nz
@@ -143,6 +144,49 @@ CountBattleWon:
 	add hl, de
 	dec b
 	jr nz, .count_loop
+	; fallthrough
+MarkFaintedEvolutions:
+; Lets each fainted party Digimon with an EVOLVE_FAINTED evolution try it.
+	ld a, [wPartyCount]
+	ld c, a
+.party_loop
+	dec c
+	push bc
+	ld a, c
+	ld hl, wPartyMon1Species
+	call GetPartyLocation
+	ld d, h
+	ld e, l
+	ld hl, MON_HP
+	add hl, de
+	ld a, [hli]
+	or [hl]
+	jr nz, .next
+
+	ld hl, MON_FORM
+	add hl, de
+	ld b, [hl]
+	ld a, [de]
+	ld c, a
+	call GetEvolution
+.evolution_loop
+	jr z, .next
+	cp EVOLVE_FAINTED
+	jr z, .mark
+	call GetNextEvolution
+	jr .evolution_loop
+
+.mark
+	pop bc
+	push bc
+	ld b, SET_FLAG
+	ld hl, wEvolvableFlags
+	call EvoFlagAction
+.next
+	pop bc
+	ld a, c
+	and a
+	jr nz, .party_loop
 	ret
 
 CompareEvolutionTime:
@@ -254,6 +298,10 @@ CheckHowToEvolve:
 	jmp z, .level
 	cp EVOLVE_LEVEL_IF
 	jmp z, .level_if
+	cp EVOLVE_FAINTED
+	jmp z, .fainted
+	cp EVOLVE_PARTY
+	jmp z, .fainted
 	cp EVOLVE_PARTY
 	jmp z, .party
 	cp EVOLVE_HAPPINESS
@@ -374,7 +422,7 @@ CheckHowToEvolve:
 	ld a, [hl]
 	and SPECIESFORM_MASK
 	cp d
-	jr z, .proceed
+	jmp z, .proceed
 .party_next
 	push bc
 	ld bc, PARTYMON_STRUCT_LENGTH - MON_FORM
@@ -393,9 +441,12 @@ CheckHowToEvolve:
 	ld a, [wTempMonItem]
 	cp e
 	jmp nz, .next
+	; Digicores are kept, so they can be passed on to another Digimon.
+	cp RAZOR_FANG
+	jmp nz, .proceed
 	xor a
 	ld [wTempMonItem], a
-	jr .proceed
+	jmp .proceed
 
 .location
 	ld a, [wMapGroup]
@@ -404,8 +455,8 @@ CheckHowToEvolve:
 	ld c, a
 	call GetWorldMapLocation
 	cp e
-	jr nz, .next
-	jr .proceed
+	jmp nz, .next
+	jmp .proceed
 
 .move
 	ld hl, wTempMonMoves
@@ -418,7 +469,7 @@ endr
 	cp e
 .move_proceed
 	jr nz, .next
-	jr .proceed
+	jmp .proceed
 
 .crit
 	ld hl, wCriticalCount
@@ -429,6 +480,28 @@ endr
 	ld a, [hl]
 	cp e
 	jr c, .next
+	jmp .proceed
+
+.fainted
+	ld a, [wBattleMode]
+	and a
+	jmp z, .next
+	ld hl, wTempMonHP
+	ld a, [hli]
+	or [hl]
+	jmp nz, .next
+	ld a, [wTempMonLevel]
+	cp e
+	jmp c, .next
+
+	; It wakes up with full HP. This only takes effect if it does evolve.
+	ld hl, wTempMonMaxHP
+	ld a, [hli]
+	ld [wTempMonHP], a
+	ld a, [hl]
+	ld [wTempMonHP + 1], a
+	xor a
+	ld [wTempMonStatus], a
 	jr .proceed
 
 .level_if

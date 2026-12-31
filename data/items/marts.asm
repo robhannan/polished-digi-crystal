@@ -431,12 +431,10 @@ SaffronMart:
 	db -1
 
 SilphCoMart:
-	db 5 ; # items
+	db 3 ; # items
 	db MAX_POTION
 	db MAX_REPEL
 	db DREAM_BALL
-	db UPGRADE
-	db DUBIOUS_DISC
 	db -1
 
 FuchsiaMart:

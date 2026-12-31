@@ -1323,7 +1323,7 @@ BattleCommand_critical:
 	push bc
 	call GetUserItem
 	ld a, b
-	cp HELD_CRITICAL_UP ; Increased critical chance (Scope Lens and Razor Claw)
+	cp HELD_CRITICAL_UP ; Increased critical chance (Scope Lens)
 	pop bc
 	jr nz, .Ability
 
@@ -1479,6 +1479,7 @@ UserCanLoseItem:
 ; Returns z if the item is considered "essential". This applies if:
 ; - user doesn't have a held item
 ; - user is holding Mail
+; - user is holding a Digicore, which has to be earned by catching its owner
 ; - form-changing items and EITHER user or target is the species
 ; Performs no other item loss-related checks, this function exists
 ; to ban certain items from being lost/gained.
@@ -1495,6 +1496,14 @@ UserCanLoseItem:
 	jr z, .match
 	ld d, a
 	call ItemIsMail
+	jr c, .match
+	; a == d
+	cp EBONWU_CORE
+	jr z, .match
+	assert AZULONG_CORE == ZHUQIAO_CORE + 1
+	assert BAIHU_CORE == ZHUQIAO_CORE + 2
+	sub ZHUQIAO_CORE
+	cp BAIHU_CORE - ZHUQIAO_CORE + 1
 	jr c, .match
 	ld hl, .EssentialItemTable - 1
 .loop

@@ -276,13 +276,13 @@ DEF NUM_STONES EQU const_value - FIRST_STONE
 	const POWER_ANKLET ; d5
 
 	const DRAGON_SCALE ; d6
-	const UPGRADE      ; d7
-	const DUBIOUS_DISC ; d8
-	const PROTECTOR    ; d9
+	const ZHUQIAO_CORE ; d7
+	const AZULONG_CORE ; d8
+	const BAIHU_CORE ; d9
 	const ELECTIRIZER  ; da
 	const MAGMARIZER   ; db
 	const RAZOR_FANG   ; dc
-	const RAZOR_CLAW   ; dd
+	const EBONWU_CORE ; dd
 	const DIGIMENTAL_FATE ; de
 	const ODD_SOUVENIR ; df
 	const LINKING_CORD ; e0
@@ -341,6 +341,8 @@ DEF ALWAYS_ITEM_2  EQU $ff
 	const NAM_ASPEAR_BERRY
 	const NAM_ASSAULT_VEST
 	const NAM_AWAKENING
+	const NAM_AZULONG_CORE
+	const NAM_BAIHU_CORE
 	const NAM_BALMMUSHROOM
 	const NAM_BERRY_JUICE
 	const NAM_BERSERK_GENE
@@ -383,8 +385,8 @@ endc
 	const NAM_DRAGON_FANG
 	const NAM_DRAGON_SCALE
 	const NAM_DREAM_BALL
-	const NAM_DUBIOUS_DISC
 	const NAM_DUSK_BALL
+	const NAM_EBONWU_CORE
 	const NAM_EJECT_BUTTON
 	const NAM_EJECT_PACK
 	const NAM_ELECTIRIZER
@@ -521,7 +523,6 @@ endc
 	const NAM_PP_UP
 	const NAM_PREMIER_BALL
 	const NAM_PROTECT_PADS
-	const NAM_PROTECTOR
 	const NAM_PROTEIN
 	const NAM_PUNCHINGLOVE
 	const NAM_QUALOT_BERRY
@@ -534,7 +535,6 @@ endc
 	const NAM_RARE_BONE
 	const NAM_RARE_CANDY
 	const NAM_RAWST_BERRY
-	const NAM_RAZOR_CLAW
 	const NAM_RAZOR_FANG
 	const NAM_RED_CARD
 	const NAM_DIGIMENTAL_RELIABILITY
@@ -582,7 +582,6 @@ endc
 	const NAM_TOXIC_ORB
 	const NAM_TWISTEDSPOON
 	const NAM_ULTRA_BALL
-	const NAM_UPGRADE
 	const NAM_WEAK_POLICY
 	const NAM_WHITE_HERB
 	const NAM_WIDE_LENS
@@ -593,6 +592,7 @@ endc
 	const NAM_X_SP_ATK
 	const NAM_X_SP_DEF
 	const NAM_X_SPEED
+	const NAM_ZHUQIAO_CORE
 	const NAM_ZINC
 	const NAM_ZOOM_LENS
 	assert const_value - 1 == NUM_ITEMS

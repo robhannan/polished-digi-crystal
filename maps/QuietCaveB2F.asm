@@ -18,5 +18,5 @@ QuietCaveB2F_MapScriptHeader:
 
 	def_object_events
 	itemball_event 10,  3, DUSK_BALL, 1, EVENT_QUIET_CAVE_B2F_DUSK_BALL
-	itemball_event  9, 23, RAZOR_CLAW, 1, EVENT_QUIET_CAVE_B2F_RAZOR_CLAW
+	itemball_event  9, 23, SCOPE_LENS, 1, EVENT_QUIET_CAVE_B2F_RAZOR_CLAW
 	itemball_event 19, 11, SAFE_GOGGLES, 1, EVENT_QUIET_CAVE_B2F_SAFE_GOGGLES

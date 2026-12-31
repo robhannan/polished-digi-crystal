@@ -4,7 +4,7 @@
 	db GROUND, GRASS ; type
 	db 3 ; catch rate
 	db 252 ; base exp
-	db NO_ITEM, NO_ITEM ; held items
+	db ALWAYS_ITEM_2, EBONWU_CORE ; held items
 	dn GENDER_F50, HATCH_SLOWEST ; gender ratio, step cycles to hatch
 
 	abilities_for EBONWUMON, SHELL_ARMOR, OVERCOAT, HARVEST

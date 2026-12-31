@@ -371,6 +371,21 @@ ElmPhoneEvoText_Party:
 	cont "your party too."
 	prompt
 
+ElmPhoneEvoText_Fainted:
+	text_ram wStringBuffer3
+	line "is a mystery."
+
+	para "It's said that if"
+	line "it faints at level"
+	cont ""
+	text_decimal wStringBuffer4, 1, 3
+	text " or higher, but"
+
+	para "the battle is won,"
+	line "it may not stay"
+	cont "down for long…"
+	prompt
+
 ElmPhoneEvoText_Several:
 	text_ram wStringBuffer3
 	line "can evolve in more"

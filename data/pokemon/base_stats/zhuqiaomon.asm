@@ -4,7 +4,7 @@
 	db FIRE, FLYING ; type
 	db 3 ; catch rate
 	db 252 ; base exp
-	db ALWAYS_ITEM_2, SACRED_ASH ; held items
+	db ALWAYS_ITEM_2, ZHUQIAO_CORE ; held items
 	dn GENDER_UNKNOWN, HATCH_UNKNOWN ; gender ratio, step cycles to hatch
 
 	abilities_for ZHUQIAOMON, PRESSURE, FLASH_FIRE, DROUGHT
