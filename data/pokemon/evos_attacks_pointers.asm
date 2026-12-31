@@ -118,7 +118,7 @@ EvosAttacksPointers::
 	dw ApocalymonEvosAttacks
 	dw EaterEvosAttacks
 	dw ShurimonEvosAttacks
-	dw KangaskhanEvosAttacks
+	dw AquilamonEvosAttacks
 	dw HorseaEvosAttacks
 	dw SeadraEvosAttacks
 	dw GizamonEvosAttacks

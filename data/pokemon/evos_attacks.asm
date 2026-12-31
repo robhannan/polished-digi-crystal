@@ -2114,22 +2114,19 @@ endc
 	learnset 50, SWORDS_DANCE
 	learnset 57, IRON_HEAD
 
-	evos_attacks Kangaskhan
-	learnset 1, DIZZY_PUNCH ; Comet Punch → Dizzy Punch
-	learnset 1, LEER
-	learnset 7, LOW_KICK ; Fake Out → HGSS tutor move
-	learnset 10, BITE ; Tail Whip → Bite
-	learnset 13, HEADBUTT ; Bite → tutor move
-	learnset 19, DOUBLE_KICK ; Double Hit → new move
-	learnset 22, RAGE
-	learnset 25, TAKE_DOWN ; Mega Punch → RBY TM move
-	learnset 31, STOMP ; Chip Away → egg move
-	learnset 34, MACH_PUNCH ; Dizzy Punch → new move
-	learnset 37, CRUNCH
-	learnset 43, ENDURE
-	learnset 46, OUTRAGE
-	learnset 49, SUCKER_PUNCH
-	learnset 50, REVERSAL
+	evos_attacks Aquilamon
+	learnset 1, PECK
+	learnset 1, FOCUS_ENERGY
+	learnset 6, KARATE_CHOP
+	learnset 11, GUST
+	learnset 16, AERIAL_ACE
+	learnset 21, HORN_ATTACK
+	learnset 26, WING_ATTACK
+	learnset 32, ROCK_SMASH
+	learnset 38, AIR_SLASH
+	learnset 44, CLOSE_COMBAT
+	learnset 50, BRAVE_BIRD
+	learnset 57, MEGAHORN
 
 	evos_attacks Horsea
 	evo_data EVOLVE_LEVEL, 32, SEADRA

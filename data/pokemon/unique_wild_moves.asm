@@ -60,7 +60,7 @@ UniqueWildMoves:
 	unique_moves SAFARI_ZONE,      SHURIMON,   LEECH_SEED   ; Dream World move (hub)
 	unique_moves SAFARI_ZONE,      TAUROS,     STOMP        ; RBY move (east)
 	unique_moves SAFARI_ZONE,      PINSIR,     SLASH        ; RBY move (north)
-	unique_moves SAFARI_ZONE,      KANGASKHAN, 0            ; (west)
+	unique_moves SAFARI_ZONE,      AQUILAMON,  0            ; (west)
 	unique_moves URAGA_CHANNEL,    PLESIOMON,  RECOVER      ; TCG move
 	unique_moves SCARY_CAVE,       DMIDEVIMON, HYPNOSIS     ; Dream World move
 	unique_moves SCARY_CAVE,       ZUDOMON,    SUCKER_PUNCH ; HGSS tutor move

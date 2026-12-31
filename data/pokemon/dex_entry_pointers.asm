@@ -115,7 +115,7 @@ PokedexDataPointerTable:
 	dba ApocalymonPokedexEntry
 	dba EaterPokedexEntry
 	dba ShurimonPokedexEntry
-	dba KangaskhanPokedexEntry
+	dba AquilamonPokedexEntry
 	dba HorseaPokedexEntry
 	dba SeadraPokedexEntry
 	dba GizamonPokedexEntry

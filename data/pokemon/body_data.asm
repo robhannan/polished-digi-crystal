@@ -121,7 +121,7 @@ PokemonBodyData:
 	body_data  70, 6600, MULTIBODY,    BLACK  ; APOCALYMON
 	body_data  50,   10, TENTACLES,    WHITE  ; EATER
 	body_data  18,  500, BIPEDAL,      GREEN  ; SHURIMON
-	body_data  22,  800, BIPEDAL_TAIL, BROWN  ; KANGASKHAN
+	body_data  20,  900, WINGS,        RED    ; AQUILAMON
 	body_data   4,   80, HEAD_BASE,    BLUE   ; HORSEA
 	body_data  12,  250, HEAD_BASE,    BLUE   ; SEADRA
 	body_data   7,  130, QUADRUPED,    GREEN  ; GIZAMON

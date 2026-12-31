@@ -114,7 +114,7 @@ AnimationPointers:
 	dw ApocalymonAnimation
 	dw EaterAnimation
 	dw ShurimonAnimation
-	dw KangaskhanAnimation
+	dw AquilamonAnimation
 	dw HorseaAnimation
 	dw SeadraAnimation
 	dw GizamonAnimation

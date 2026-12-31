@@ -114,7 +114,7 @@ BitmasksPointers:
 	dw ApocalymonBitmasks
 	dw EaterBitmasks
 	dw ShurimonBitmasks
-	dw KangaskhanBitmasks
+	dw AquilamonBitmasks
 	dw HorseaBitmasks
 	dw SeadraBitmasks
 	dw GizamonBitmasks

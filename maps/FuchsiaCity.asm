@@ -33,7 +33,7 @@ FuchsiaCity_MapScriptHeader:
 	bg_event 17,  5, BGEVENT_JUMPTEXT, SafariZoneClosedSignText
 	bg_event 13, 19, BGEVENT_JUMPTEXT, NoLitteringSignText
 	bg_event  7,  7, BGEVENT_READ, FuchsiaCityZooDratiniSign
-	bg_event 13,  7, BGEVENT_READ, FuchsiaCityZooKangaskhanSign
+	bg_event 13,  7, BGEVENT_READ, FuchsiaCityZooAquilamonSign
 	bg_event 27,  7, BGEVENT_READ, FuchsiaCityZooTaurosSign
 	bg_event 33,  7, BGEVENT_READ, FuchsiaCityZooChanseySign
 	bg_event 31, 13, BGEVENT_READ, FuchsiaCityZooSlowpokeSign
@@ -50,7 +50,7 @@ FuchsiaCity_MapScriptHeader:
 	cuttree_event 16, 19, EVENT_FUCHSIA_CITY_CUT_TREE
 	fruittree_event 14, 17, FRUITTREE_FUCHSIA_CITY, LIECHI_BERRY, PAL_NPC_RED
 	pokemon_event  6,  5, DRATINI, SPRITEMOVEDATA_POKEMON, -1, PAL_MON_WHITE_AZURE, EmptyString, -1
-	pokemon_event 12,  6, KANGASKHAN, SPRITEMOVEDATA_POKEMON, -1, PAL_MON_WHITE_BROWN, EmptyString, -1
+	pokemon_event 12,  6, AQUILAMON, SPRITEMOVEDATA_POKEMON, -1, PAL_MON_WHITE_BROWN, EmptyString, -1
 	pokemon_event 26,  6, TAUROS, TAUROS_PALDEAN_FIRE_FORM, SPRITEMOVEDATA_POKEMON, 1 << MORN, PAL_MON_RED_BLACK, EmptyString, -1
 	pokemon_event 25,  6, TAUROS, NO_FORM, SPRITEMOVEDATA_POKEMON, 1 << DAY, PAL_MON_TAN_BROWN, EmptyString, -1
 	pokemon_event 25,  5, TAUROS, PALDEAN_FORM, SPRITEMOVEDATA_POKEMON, 1 << EVE, PAL_MON_WHITE_BLACK, EmptyString, -1
@@ -192,25 +192,25 @@ FuchsiaCityZooDratiniSign:
 	cont "energy builds up."
 	done
 
-FuchsiaCityZooKangaskhanSign:
-	showtext .KangaskhanText
+FuchsiaCityZooAquilamonSign:
+	showtext .AquilamonText
 	reanchormap
-	pokepic KANGASKHAN
-	cry KANGASKHAN
+	pokepic AQUILAMON
+	cry AQUILAMON
 	waitbutton
 	closepokepic
-	setmonval KANGASKHAN
+	setmonval AQUILAMON
 	special SpecialSeenMon
 	end
 
-.KangaskhanText:
-	text "Name: Kangaskhan"
+.AquilamonText:
+	text "Name: Aquilamon"
 
-	para "The child in its"
-	line "pouch leaves home"
+	para "It dives at its"
+	line "prey with both of"
 
-	para "after roughly"
-	line "three years."
+	para "its huge horns"
+	line "pointed forward."
 	done
 
 FuchsiaCityZooTaurosSign:

@@ -118,7 +118,7 @@ MiniIconPointers:
 	mini_icon Apocalymon
 	mini_icon Eater
 	mini_icon Shurimon
-	mini_icon Kangaskhan
+	mini_icon Aquilamon
 	mini_icon Horsea
 	mini_icon Seadra
 	mini_icon Gizamon

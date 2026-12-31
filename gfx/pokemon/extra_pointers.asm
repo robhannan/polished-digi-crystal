@@ -114,7 +114,7 @@ AnimationExtraPointers:
 	dw ApocalymonAnimationExtra
 	dw EaterAnimationExtra
 	dw ShurimonAnimationExtra
-	dw KangaskhanAnimationExtra
+	dw AquilamonAnimationExtra
 	dw HorseaAnimationExtra
 	dw SeadraAnimationExtra
 	dw GizamonAnimationExtra

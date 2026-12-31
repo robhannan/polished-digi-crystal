@@ -118,7 +118,7 @@ PokemonPicPointers::
 	pics Apocalymon
 	pics Eater
 	pics Shurimon
-	pics Kangaskhan
+	pics Aquilamon
 	pics Horsea
 	pics Seadra
 	pics Gizamon

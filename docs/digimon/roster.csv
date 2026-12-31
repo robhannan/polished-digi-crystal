@@ -187,3 +187,4 @@ dex,id,slot,digimon,constant,ingame_name,type1,type2,stage,hp,atk,def,sat,sdf,sp
 186,6f,RHYHORN,Marinekimeramon,MRNKIMERAM,MrnKimeram,Water,Normal,4 Ultimate,90,105,90,80,80,65,45,204,3 Atk,SWIFT_SWIM,INTIMIDATE,ADAPTABILITY,todo,slot-only,Lopmon,sheet,,,
 187,70,RHYDON,Apocalymon,APOCALYMON,Apocalymon,Dark,Ghost,5 Mega,120,85,120,120,115,40,3,252,2 HP 1 Def,PRESSURE,CURSED_BODY,PERISH_BODY,todo,direct,,sheet,,,
 188,71,CHANSEY,Eater,EATER,Eater,UNKNOWN,,6 Ultra,140,120,85,140,85,100,3,255,2 HP 1 SAt,UNAWARE,REGENERATOR,SHADOW_TAG,todo,direct,,sheet,,,
+189,73,KANGASKHAN,Aquilamon,AQUILAMON,Aquilamon,Fighting,Flying,3 Champion,75,95,65,60,65,90,75,155,2 Atk,KEEN_EYE,GUTS,DEFIANT,todo,direct,,MISSING,,,
