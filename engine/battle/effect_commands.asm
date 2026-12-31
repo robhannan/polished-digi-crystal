@@ -1287,8 +1287,11 @@ BattleCommand_critical:
 	call GetUserItemAfterUnnerve
 	ld c, 0
 	ld a, [hl]
+	cp LUCKY_PUNCH
+	jr z, .crit_item
 	cp LEEK
 	jr nz, .FocusEnergy
+.crit_item
 	call UserValidBattleItem
 	jr nz, .FocusEnergy
 	ld c, 2
@@ -1464,6 +1467,7 @@ ENDM
 	species_battle_item LIGHT_BALL, GATOMON
 	species_battle_item LEEK, ANDROMON
 	species_battle_item LEEK, SIRFETCH_D
+	species_battle_item LUCKY_PUNCH, EATER
 	species_battle_item QUICK_POWDER, DITTO
 	species_battle_item THICK_CLUB, SABRLEOMON
 	species_battle_item THICK_CLUB, MTLSEADRMN
@@ -1494,8 +1498,6 @@ UserCanLoseItem:
 	call ItemIsMail
 	jr c, .match
 	; a == d
-	cp HUANG_CORE
-	jr z, .match
 	cp EBONWU_CORE
 	jr z, .match
 	assert AZULONG_CORE == ZHUQIAO_CORE + 1

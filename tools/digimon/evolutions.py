@@ -22,7 +22,7 @@ LEVEL = re.compile(r'L(\d+)((?: (?:day|night|atk|def|friend|neglect|faint|wins\d
 CONDITIONS = {'day': 'EVO_DAY', 'night': 'EVO_NIGHT', 'friend': 'EVO_FRIENDLY', 'neglect': 'EVO_NEGLECTED'}
 # Holy beast -> the item that only wild ones carry.
 CORES = {'Zhuqiaomon': 'ZHUQIAO_CORE', 'Azulongmon': 'AZULONG_CORE', 'Baihumon': 'BAIHU_CORE',
-	'Ebonwumon': 'EBONWU_CORE', 'Huanglongmon': 'HUANG_CORE'}
+	'Ebonwumon': 'EBONWU_CORE'}
 STATS = {'atk': ['ATK_GT_DEF'], 'def': ['ATK_LT_DEF', 'ATK_EQ_DEF']}
 
 EVOS = 'data/pokemon/evos_attacks.asm'

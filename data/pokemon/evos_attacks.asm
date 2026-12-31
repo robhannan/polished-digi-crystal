@@ -4744,7 +4744,6 @@ endc
 	learnset 99, HIDDEN_POWER ; TM move
 
 	evos_attacks Baihumon
-	evo_data EVOLVE_HOLDING, HUANG_CORE, TR_ANYTIME, HANGLNGMON
 	learnset 1, SCRATCH
 	learnset 1, LEER
 	learnset 6, ICE_SHARD
@@ -4799,7 +4798,6 @@ endc
 	learnset 84, CLOSE_COMBAT ; new move
 
 	evos_attacks Ebonwumon
-	evo_data EVOLVE_HOLDING, HUANG_CORE, TR_ANYTIME, HANGLNGMON
 	learnset 1, ABSORB
 	learnset 1, DEFENSE_CURL
 	learnset 6, MUD_SLAP
@@ -4814,7 +4812,6 @@ endc
 	learnset 57, SOLAR_BEAM
 
 	evos_attacks Azulongmon
-	evo_data EVOLVE_HOLDING, HUANG_CORE, TR_ANYTIME, HANGLNGMON
 	learnset 1, THUNDERSHOCK
 	learnset 1, LEER
 	learnset 6, GUST
@@ -4829,7 +4826,6 @@ endc
 	learnset 57, THUNDER
 
 	evos_attacks Zhuqiaomon
-	evo_data EVOLVE_HOLDING, HUANG_CORE, TR_ANYTIME, HANGLNGMON
 	learnset 1, EMBER
 	learnset 1, LEER
 	learnset 6, GUST

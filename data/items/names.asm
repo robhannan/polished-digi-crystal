@@ -244,7 +244,7 @@ endc
 	li "Light Ball"
 	li "Leek"
 	li "Thick Club"
-	li "Huang Core"
+	li "Lucky Punch"
 	li "Metal Powder"
 	li "Quick Powder"
 	li "Armor Suit"

@@ -187,7 +187,7 @@ ItemIconPointers:
 	dba LightBallIcon
 	dba LeekIcon
 	dba ThickClubIcon
-	dba DigicoreIcon
+	dba LuckyPunchIcon
 	dba MetalPowderIcon
 	dba QuickPowderIcon
 	dba ArmorSuitIcon

@@ -186,7 +186,7 @@ ItemDescriptions:
 	dw LightBallDesc
 	dw LeekDesc
 	dw ThickClubDesc
-	dw DigicoreDesc
+	dw LuckyPunchDesc
 	dw MetalPowderDesc
 	dw QuickPowderDesc
 	dw ArmorSuitDesc
@@ -1018,6 +1018,11 @@ LeekDesc:
 ThickClubDesc:
 	text "Boost Hawkmon's and"
 	next "Coelamon's Attack."
+	done
+
+LuckyPunchDesc:
+	text "Ups critical hit"
+	next "ratio of Eater."
 	done
 
 MetalPowderDesc:

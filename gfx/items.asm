@@ -405,6 +405,9 @@ SECTION "BoneIcon", ROMX
 ThickClubIcon::
 RareBoneIcon:: INCBIN "gfx/items/bone.2bpp.lzp"
 
+SECTION "LuckyPunchIcon", ROMX
+LuckyPunchIcon:: INCBIN "gfx/items/lucky_punch.2bpp.lzp"
+
 SECTION "ArmorSuitIcon", ROMX
 ArmorSuitIcon:: INCBIN "gfx/items/armor_suit.2bpp.lzp"
 

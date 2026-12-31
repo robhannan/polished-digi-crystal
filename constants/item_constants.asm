@@ -241,7 +241,7 @@ DEF NUM_STONES EQU const_value - FIRST_STONE
 	const LIGHT_BALL   ; b8
 	const LEEK         ; b9
 	const THICK_CLUB   ; ba
-	const HUANG_CORE ; bb
+	const LUCKY_PUNCH  ; bb
 	const METAL_POWDER ; bc
 	const QUICK_POWDER ; bd
 	const ARMOR_SUIT   ; be
@@ -433,7 +433,6 @@ if DEF(FAITHFUL)
 endc
 	const NAM_DIGIMENTAL_HOPE
 	const NAM_HP_UP
-	const NAM_HUANG_CORE
 	const NAM_HYPER_POTION
 	const NAM_ICE_HEAL
 	const NAM_ICY_ROCK
@@ -463,6 +462,7 @@ endc
 	const NAM_LOVE_BALL
 	const NAM_LOVELY_MAIL
 	const NAM_LUCKY_EGG
+	const NAM_LUCKY_PUNCH
 	const NAM_LUM_BERRY
 	const NAM_LURE_BALL
 	const NAM_LUXURY_BALL

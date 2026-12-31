@@ -189,7 +189,3 @@ Imperialdramon DM: L60 > Imperialdramon FM
 Millenniummon: L60 faint > Moon=Millenniummon
 Moon=Millenniummon: L65 > ZeedMilleniummon
 Phoenixmon: hold core > Zhuqiaomon
-Zhuqiaomon: hold core > Huanglongmon
-Azulongmon: hold core > Huanglongmon
-Baihumon: hold core > Huanglongmon
-Ebonwumon: hold core > Huanglongmon
