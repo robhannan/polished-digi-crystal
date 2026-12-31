@@ -26,6 +26,7 @@ Source: `Digidex.xlsx`. Every row is captured in [`roster.csv`](roster.csv), whi
 - **Nyaromon takes Weedle.**
 - **Gargomon is a Champion**, between Terriermon and Rapidmon.
 - **`???` is a real type** for Kimeramon, the three Millenniummon and Eater: neutral both ways, with no resistances, weaknesses or immunities. Use the existing `UNKNOWN_T`, which already has a name, icon and colours. It has no entries in either type chart, and missing entries count as neutral.
+- **No new moves for now.** Existing moves are likely to be rebranded later, so learnsets use the current moves as they are, and `???` Digimon go without a same-type attack until then.
 
 ## Still open
 
@@ -71,7 +72,7 @@ Split by line, so each evolution family has one owner. Each worker edits only `b
 
 - Growth rates, egg parents and egg moves depend on the tree, so they are set in wave 3.
 - `???`: set it on the five species and make it selectable in the Pokédex type search, which currently leaves it out.
-- **Gate:** types match the sheet and stats fit the stage band. In the emulator, every type hits a `???` Digimon for neutral damage, and a `???` move hits every type for neutral damage.
+- **Gate:** types match the sheet and stats fit the stage band. In the emulator, every type hits a `???` Digimon for neutral damage. Check the reverse with a temporary test move that is not committed.
 
 ### Wave 3: evolutions (orchestrator, sequential, blocked on the tree review)
 - Replace `evos_attacks` links, growth rates, egg parents, egg moves, evolution moves, Wonder Trade levels, Elm's advice and Pokédex family order.
