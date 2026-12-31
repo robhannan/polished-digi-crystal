@@ -1,7 +1,7 @@
 	bst 320,  50,  50,  95,  40,  50,  35
 	;   bst   hp  atk  def  sat  sdf  spe
 
-	db GROUND, GROUND ; type
+	db FIGHTING, FIGHTING ; type
 	db 190 ; catch rate
 	db 87 ; base exp
 	db NO_ITEM, THICK_CLUB ; held items

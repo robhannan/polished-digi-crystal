@@ -1,7 +1,7 @@
 	bst 425,  35, 100,  50,  50,  70, 120
 	;   bst   hp  atk  def  sat  sdf  spe
 
-	db GROUND, GROUND ; type
+	db FIRE, STEEL ; type
 	db 50 ; catch rate
 	db 153 ; base exp
 	db NO_ITEM, SOFT_SAND ; held items

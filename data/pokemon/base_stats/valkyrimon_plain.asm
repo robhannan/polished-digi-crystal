@@ -6,11 +6,7 @@ else
 	;   bst   hp  atk  def  sat  sdf  spe
 endc
 
-if DEF(FAITHFUL)
-	db FIRE, FIRE ; type
-else
-	db FIRE, GHOST ; type
-endc
+	db PSYCHIC, FLYING ; type
 	db 75 ; catch rate
 	db 178 ; base exp
 	db ALWAYS_ITEM_2, ASPEAR_BERRY ; held items

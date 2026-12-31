@@ -1,7 +1,7 @@
 	bst 377,  52,  90,  55,  58,  62,  60
 	;   bst   hp  atk  def  sat  sdf  spe
 
-	db NORMAL, FLYING ; type
+	db STEEL, ELECTRIC ; type
 	db 45 ; catch rate
 	db 94 ; base exp
 	db NO_ITEM, LEEK ; held items

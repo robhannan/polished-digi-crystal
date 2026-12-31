@@ -6,7 +6,7 @@ else
 	;   bst   hp  atk  def  sat  sdf  spe
 endc
 
-	db GRASS, FLYING ; type
+	db FIRE, FLYING ; type
 	db 45 ; catch rate
 	db 176 ; base exp
 	db NO_ITEM, NO_ITEM ; held items

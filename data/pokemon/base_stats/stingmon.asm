@@ -6,11 +6,7 @@ else
 	;   bst   hp  atk  def  sat  sdf  spe
 endc
 
-if DEF(FAITHFUL)
-	db BUG, FLYING ; type
-else
-	db BUG, PSYCHIC ; type
-endc
+	db BUG, STEEL ; type
 	db 45 ; catch rate
 if DEF(FAITHFUL)
 	db 160 ; base exp

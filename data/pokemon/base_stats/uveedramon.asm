@@ -1,7 +1,7 @@
 	bst 335,  40,  40,  35,  50, 100,  70
 	;   bst   hp  atk  def  sat  sdf  spe
 
-	db WATER, POISON ; type
+	db DRAGON, FLYING ; type
 	db 190 ; catch rate
 	db 105 ; base exp
 	db NO_ITEM, POISON_BARB ; held items

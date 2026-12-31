@@ -6,7 +6,7 @@ else
 	;   bst   hp  atk  def  sat  sdf  spe
 endc
 
-	db NORMAL, NORMAL ; type
+	db ICE, STEEL ; type
 	db 255 ; catch rate
 	db 69 ; base exp
 	db NO_ITEM, AMULET_COIN ; held items

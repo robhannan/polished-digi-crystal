@@ -6,7 +6,7 @@ else
 	;   bst   hp  atk  def  sat  sdf  spe
 endc
 
-	db BUG, POISON ; type
+	db ICE, STEEL ; type
 	db 75 ; catch rate
 	db 138 ; base exp
 	db SHED_SHELL, SILVERPOWDER ; held items

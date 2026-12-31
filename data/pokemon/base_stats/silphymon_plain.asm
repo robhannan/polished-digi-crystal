@@ -1,7 +1,7 @@
 	bst 430,  55,  95,  55,  35,  75, 115
 	;   bst   hp  atk  def  sat  sdf  spe
 
-	db DARK, ICE ; type
+	db PSYCHIC, FLYING ; type
 	db 60 ; catch rate
 	db 132 ; base exp
 	db GRIP_CLAW, RAZOR_CLAW ; held items

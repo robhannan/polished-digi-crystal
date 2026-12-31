@@ -1,7 +1,7 @@
 	bst 320,  40,  50,  45,  70,  45,  70
 	;   bst   hp  atk  def  sat  sdf  spe
 
-	db PSYCHIC, FLYING ; type
+	db DRAGON, DRAGON ; type
 	db 190 ; catch rate
 	db 73 ; base exp
 	db NO_ITEM, NO_ITEM ; held items

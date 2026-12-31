@@ -11,7 +11,7 @@ import subprocess
 from collections import Counter
 
 from roster import LINE_WIDTH, label, load_roster, read, species_by_id, width
-from species import stats_file
+from species import stats_file, types
 
 problems = []
 
@@ -83,11 +83,10 @@ def check_families(species):
 	return links
 
 
-def check_unknown_type(roster):
-	"""??? is only for the Digimon the roster gives it to."""
+def check_types(roster):
 	for row in roster:
-		found = 'UNKNOWN_T' in read(stats_file(row))
-		check(found == (row['type1'] == 'UNKNOWN'), f"types: {row['digimon']} should{'' if not found else ' not'} be ???")
+		found = set(re.findall(r'\tdb (\w+), (\w+) ; type', read(stats_file(row))))
+		check(found == {tuple(types(row))}, f"types: {row['digimon']} is {found}, not {types(row)}")
 
 
 def check_art():
@@ -109,7 +108,7 @@ if __name__ == '__main__':
 	done = check_names(roster, species)
 	check_text()
 	links = check_families(species)
-	check_unknown_type(roster)
+	check_types(roster)
 	check_art()
 	for problem in problems:
 		print(problem)

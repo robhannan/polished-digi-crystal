@@ -1,7 +1,7 @@
 	bst 305,  40,  80,  35,  35,  45,  70
 	;   bst   hp  atk  def  sat  sdf  spe
 
-	db FIGHTING, FIGHTING ; type
+	db PSYCHIC, FLYING ; type
 	db 190 ; catch rate
 	db 74 ; base exp
 	db NO_ITEM, KEE_BERRY ; held items

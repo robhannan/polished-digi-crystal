@@ -1,7 +1,7 @@
 	bst 400,  40,  35,  30, 120,  70, 105
 	;   bst   hp  atk  def  sat  sdf  spe
 
-	db PSYCHIC, PSYCHIC ; type
+	db GHOST, PSYCHIC ; type
 	db 100 ; catch rate
 	db 145 ; base exp
 	db NO_ITEM, TWISTEDSPOON ; held items

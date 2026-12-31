@@ -1,7 +1,7 @@
 	bst 265,  10,  55,  25,  35,  45,  95
 	;   bst   hp  atk  def  sat  sdf  spe
 
-	db GROUND, GROUND ; type
+	db GRASS, POISON ; type
 	db 255 ; catch rate
 	db 81 ; base exp
 	db NO_ITEM, SOFT_SAND ; held items

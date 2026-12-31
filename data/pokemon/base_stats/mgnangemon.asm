@@ -1,7 +1,7 @@
 	bst 273,  46,  57,  40,  40,  40,  50
 	;   bst   hp  atk  def  sat  sdf  spe
 
-	db POISON, POISON ; type
+	db PSYCHIC, FLYING ; type
 	db 235 ; catch rate
 	db 60 ; base exp
 	db NO_ITEM, NO_ITEM ; held items

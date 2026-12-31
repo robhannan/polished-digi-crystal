@@ -6,7 +6,7 @@ else
 	;   bst   hp  atk  def  sat  sdf  spe
 endc
 
-	db NORMAL, NORMAL ; type
+	db FIRE, ICE ; type
 	db 90 ; catch rate
 	db 148 ; base exp
 	db NO_ITEM, QUICK_CLAW ; held items

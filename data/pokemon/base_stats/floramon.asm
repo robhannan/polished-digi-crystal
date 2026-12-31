@@ -6,7 +6,7 @@ else
 	;   bst   hp  atk  def  sat  sdf  spe
 endc
 
-	db ICE, PSYCHIC ; type
+	db GRASS, POISON ; type
 	db 45 ; catch rate
 	db 87 ; base exp
 	db ALWAYS_ITEM_2, ASPEAR_BERRY ; held items

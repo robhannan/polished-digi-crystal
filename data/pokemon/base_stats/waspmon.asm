@@ -1,7 +1,7 @@
 	bst 465,  75,  90, 140,  60,  60,  40
 	;   bst   hp  atk  def  sat  sdf  spe
 
-	db BUG, STEEL ; type
+	db BUG, ELECTRIC ; type
 	db 75 ; catch rate
 	db 118 ; base exp
 	db NO_ITEM, NO_ITEM ; held items

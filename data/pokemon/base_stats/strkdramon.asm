@@ -1,7 +1,7 @@
 	bst 405,  80, 100,  70,  50,  60,  45
 	;   bst   hp  atk  def  sat  sdf  spe
 
-	db FIGHTING, FIGHTING ; type
+	db DRAGON, FIGHTING ; type
 	db 90 ; catch rate
 	db 146 ; base exp
 	db NO_ITEM, FOCUS_BAND ; held items

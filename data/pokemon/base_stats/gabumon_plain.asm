@@ -6,7 +6,7 @@ else
 	;   bst   hp  atk  def  sat  sdf  spe
 endc
 
-	db NORMAL, NORMAL ; type
+	db NORMAL, ICE ; type
 	db 90 ; catch rate
 	db 116 ; base exp
 	db NO_ITEM, LANSAT_BERRY ; held items

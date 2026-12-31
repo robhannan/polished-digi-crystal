@@ -6,7 +6,7 @@ else
 	;   bst   hp  atk  def  sat  sdf  spe
 endc
 
-	db WATER, FAIRY ; type
+	db DRAGON, STEEL ; type
 	db 190 ; catch rate
 	db 58 ; base exp
 	db NO_ITEM, NO_ITEM ; held items

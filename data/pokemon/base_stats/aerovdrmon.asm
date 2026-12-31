@@ -6,11 +6,7 @@ else
 	;   bst   hp  atk  def  sat  sdf  spe
 endc
 
-if DEF(FAITHFUL)
-	db WATER, WATER ; type
-else
-	db WATER, GRASS ; type
-endc
+	db DRAGON, FLYING ; type
 	db 45 ; catch rate
 	db 185 ; base exp
 	db NO_ITEM, KINGS_ROCK ; held items

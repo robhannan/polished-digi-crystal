@@ -1,7 +1,7 @@
 	bst 515,  80,  70,  65,  80, 120, 100
 	;   bst   hp  atk  def  sat  sdf  spe
 
-	db WATER, POISON ; type
+	db WATER, WATER ; type
 	db 60 ; catch rate
 	db 205 ; base exp
 	db NO_ITEM, POISON_BARB ; held items

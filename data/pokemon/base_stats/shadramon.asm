@@ -1,7 +1,7 @@
 	bst 500,  80, 125,  75,  40,  95,  85
 	;   bst   hp  atk  def  sat  sdf  spe
 
-	db BUG, FIGHTING ; type
+	db FIRE, BUG ; type
 	db 45 ; catch rate
 	db 200 ; base exp
 	db NO_ITEM, NO_ITEM ; held items

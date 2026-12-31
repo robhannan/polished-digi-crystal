@@ -1,7 +1,7 @@
 	bst 490,  65,  90, 120,  85,  70,  60
 	;   bst   hp  atk  def  sat  sdf  spe
 
-	db POISON, POISON ; type
+	db POISON, DARK ; type
 	db 60 ; catch rate
 	db 173 ; base exp
 	db NO_ITEM, SMOKE_BALL ; held items

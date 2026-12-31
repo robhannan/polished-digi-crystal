@@ -6,7 +6,7 @@ else
 	;   bst   hp  atk  def  sat  sdf  spe
 endc
 
-	db NORMAL, FAIRY ; type
+	db FIRE, DARK ; type
 	db 50 ; catch rate
 if DEF(FAITHFUL)
 	db 109 ; base exp

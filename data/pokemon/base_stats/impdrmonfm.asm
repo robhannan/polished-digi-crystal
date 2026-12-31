@@ -6,7 +6,7 @@ else
 	;   bst   hp  atk  def  sat  sdf  spe
 endc
 
-	db WATER, FAIRY ; type
+	db DRAGON, FIGHTING ; type
 	db 75 ; catch rate
 if DEF(FAITHFUL)
 	db 153 ; base exp

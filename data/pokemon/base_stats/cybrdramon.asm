@@ -6,7 +6,7 @@ else
 	;   bst   hp  atk  def  sat  sdf  spe
 endc
 
-	db FIGHTING, FIGHTING ; type
+	db DRAGON, STEEL ; type
 	db 45 ; catch rate
 	db 193 ; base exp
 	db NO_ITEM, FOCUS_BAND ; held items

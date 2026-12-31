@@ -1,7 +1,7 @@
 	bst 535, 130,  85,  80,  85,  95,  60
 	;   bst   hp  atk  def  sat  sdf  spe
 
-	db WATER, ICE ; type
+	db WATER, DRAGON ; type
 	db 45 ; catch rate
 	db 219 ; base exp
 	db ALWAYS_ITEM_2, MYSTIC_WATER ; held items

@@ -1,7 +1,7 @@
 	bst 275,  55,  47,  52,  40,  40,  41
 	;   bst   hp  atk  def  sat  sdf  spe
 
-	db POISON, POISON ; type
+	db DRAGON, DRAGON ; type
 	db 235 ; catch rate
 	db 59 ; base exp
 	db NO_ITEM, NO_ITEM ; held items

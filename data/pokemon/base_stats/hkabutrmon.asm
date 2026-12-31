@@ -6,7 +6,7 @@ else
 	;   bst   hp  atk  def  sat  sdf  spe
 endc
 
-	db GRASS, POISON ; type
+	db BUG, FIGHTING ; type
 	db 45 ; catch rate
 if DEF(FAITHFUL)
 	db 184 ; base exp

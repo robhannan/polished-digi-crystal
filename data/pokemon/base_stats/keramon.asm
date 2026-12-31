@@ -1,7 +1,7 @@
 	bst 405,  45,  50,  45, 115,  55,  95
 	;   bst   hp  atk  def  sat  sdf  spe
 
-	db GHOST, POISON ; type
+	db GHOST, DARK ; type
 	db 90 ; catch rate
 	db 126 ; base exp
 	db NO_ITEM, SPELL_TAG ; held items

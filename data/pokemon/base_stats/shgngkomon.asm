@@ -1,7 +1,7 @@
 	bst 310,  35,  85,  45,  35,  35,  75
 	;   bst   hp  atk  def  sat  sdf  spe
 
-	db NORMAL, FLYING ; type
+	db WATER, GRASS ; type
 	db 190 ; catch rate
 	db 96 ; base exp
 	db NO_ITEM, SHARP_BEAK ; held items
