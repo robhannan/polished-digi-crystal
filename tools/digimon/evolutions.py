@@ -60,8 +60,11 @@ def find_problems(links, stages):
 			problems.append(f'{name} skips a stage to {result}')
 		if method.startswith('dna '):
 			partner, level = method[4:].rsplit(' ', 1)
-			if not any(a == partner and m == f'dna {name} {level}' for a, m, _ in links):
-				problems.append(f'{partner} is missing its side of the fusion with {name}')
+			group = {name, *partner.split('+')}
+			for other in group - {name}:
+				if not any(a == other and m.startswith('dna ') and m.endswith(f' {level}')
+						and {a, *m[4:].rsplit(' ', 1)[0].split('+')} == group for a, m, _ in links):
+					problems.append(f'{other} is missing its side of the fusion with {name}')
 		elif method.startswith('digimental '):
 			if method[11:] not in DIGIMENTALS:
 				problems.append(f'{name}: unknown Digimental {method}')

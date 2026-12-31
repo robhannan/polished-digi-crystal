@@ -16,6 +16,7 @@
 #                  since hatching or last evolving; in tens, up to 150
 #   digimental Courage  use the Digimental of Courage
 #   dna Stingmon 40  fuse with Stingmon, both level 40 or higher; the first Digimon leads
+#   dna A+B+C 55     fuse with all three of them at once
 #   hold core      gain a level holding the core of the result, which only wild ones carry
 #   L60 faint      still fainted at the end of a battle you win, level 60 or higher
 
@@ -189,3 +190,7 @@ Imperialdramon DM: L60 > Imperialdramon FM
 Millenniummon: L60 faint > Moon=Millenniummon
 Moon=Millenniummon: L65 > ZeedMilleniummon
 Phoenixmon: hold core > Zhuqiaomon
+Zhuqiaomon: dna Azulongmon+Baihumon+Ebonwumon 55 > Huanglongmon
+Azulongmon: dna Zhuqiaomon+Baihumon+Ebonwumon 55 > Huanglongmon
+Baihumon: dna Zhuqiaomon+Azulongmon+Ebonwumon 55 > Huanglongmon
+Ebonwumon: dna Zhuqiaomon+Azulongmon+Baihumon 55 > Huanglongmon

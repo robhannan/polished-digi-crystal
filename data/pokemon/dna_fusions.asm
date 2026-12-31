@@ -33,3 +33,18 @@ DNAFusions:
 	dna_fusion MTLGARURMN, WARGREYMON, 55, OMNIMON
 	dna_fusion MCHNDRAMON, KIMERAMON,  55, MILENIUMON
 	db 0 ; end
+
+MACRO dna_group
+; level, result, members...
+	db \1
+	db _NARG - 2
+	for i, 3, _NARG + 1
+		dp \<i>
+	endr
+	dp \2
+ENDM
+
+DNAGroupFusions:
+; All of these fuse at once, and any of them can lead.
+	dna_group 55, HANGLNGMON, ZHUQIAOMON, AZULONGMON, BAIHUMON, EBONWUMON
+	db 0 ; end

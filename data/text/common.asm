@@ -4473,6 +4473,18 @@ _DNADigivolveText::
 	text "?"
 	done
 
+SECTION "_DNADigivolveSeveralText", ROMX
+_DNADigivolveSeveralText::
+	text "The other three"
+	line "will be used up"
+	cont "for good."
+
+	para "DNA Digivolve into"
+	line ""
+	text_ram wStringBuffer1
+	text "?"
+	done
+
 SECTION "_DNARemoveMailText", ROMX
 _DNARemoveMailText::
 	text "Take the Mail from"
