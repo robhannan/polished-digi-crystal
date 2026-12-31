@@ -1,4 +1,4 @@
-	bst 330,  75,  38,  38,  56,  56,  67
+	bst 430,  90, 105,  65,  60,  60,  50
 	;   bst   hp  atk  def  sat  sdf  spe
 
 	db DARK, DARK ; type

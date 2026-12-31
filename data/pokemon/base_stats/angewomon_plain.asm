@@ -1,10 +1,5 @@
-if DEF(FAITHFUL)
-	bst 485,  60,  90,  55,  90,  80, 110
+	bst 510,  80,  50,  80, 105, 105,  90
 	;   bst   hp  atk  def  sat  sdf  spe
-else
-	bst 515,  60, 100,  55, 100,  80, 120
-	;   bst   hp  atk  def  sat  sdf  spe
-endc
 
 	db PSYCHIC, FLYING ; type
 	db 75 ; catch rate

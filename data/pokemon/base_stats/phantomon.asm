@@ -1,4 +1,4 @@
-	bst 400,  40,  35,  30, 120,  70, 105
+	bst 510,  55,  95,  70,  95,  85, 110
 	;   bst   hp  atk  def  sat  sdf  spe
 
 	db GHOST, PSYCHIC ; type

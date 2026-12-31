@@ -1,10 +1,5 @@
-if DEF(FAITHFUL)
-	bst 525,  80,  82, 100,  83, 100,  80
+	bst 430, 100,  85,  75,  75,  75,  20
 	;   bst   hp  atk  def  sat  sdf  spe
-else
-	bst 535,  80,  82, 100,  93, 100,  80
-	;   bst   hp  atk  def  sat  sdf  spe
-endc
 
 	db GRASS, FIGHTING ; type
 	db 45 ; catch rate

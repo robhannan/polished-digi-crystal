@@ -1,4 +1,4 @@
-	bst 410,  50,  85,  55,  65,  65,  90
+	bst 510, 115, 115, 115,  55,  70,  40
 	;   bst   hp  atk  def  sat  sdf  spe
 
 	db GROUND, GROUND ; type

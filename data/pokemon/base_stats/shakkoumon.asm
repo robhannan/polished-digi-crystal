@@ -1,4 +1,4 @@
-	bst 505,  20,  10, 230,  10, 230,  05
+	bst 510, 115,  55, 115,  85, 115,  25
 	;   bst   hp  atk  def  sat  sdf  spe
 
 	db PSYCHIC, GROUND ; type

@@ -1,4 +1,4 @@
-	bst 500,  80, 125,  75,  40,  95,  85
+	bst 430,  50,  90,  50,  90,  50, 100
 	;   bst   hp  atk  def  sat  sdf  spe
 
 	db FIRE, BUG ; type

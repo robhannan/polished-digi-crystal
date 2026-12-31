@@ -1,4 +1,4 @@
-	bst 483,  95,  70,  73,  95,  90,  60
+	bst 510,  95, 110, 110,  85,  70,  40
 	;   bst   hp  atk  def  sat  sdf  spe
 
 	db STEEL, DRAGON ; type

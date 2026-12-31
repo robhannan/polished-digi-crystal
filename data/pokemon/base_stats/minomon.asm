@@ -1,4 +1,4 @@
-	bst 195,  45,  30,  35,  20,  20,  45
+	bst 250,  45,  25,  75,  20,  65,  20
 	;   bst   hp  atk  def  sat  sdf  spe
 
 	db BUG, BUG ; type

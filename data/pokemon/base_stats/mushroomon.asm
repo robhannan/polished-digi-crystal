@@ -1,4 +1,4 @@
-	bst 285,  35,  70,  55,  45,  55,  25
+	bst 330,  60,  50,  60,  75,  60,  25
 	;   bst   hp  atk  def  sat  sdf  spe
 
 	db BUG, GRASS ; type

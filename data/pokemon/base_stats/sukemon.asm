@@ -1,4 +1,4 @@
-	bst 455,  50, 120,  53,  35, 110,  87
+	bst 410,  90,  80,  80,  50,  75,  35
 	;   bst   hp  atk  def  sat  sdf  spe
 
 	db POISON, POISON ; type

@@ -1,4 +1,4 @@
-	bst 355,  55,  70,  55,  40,  55,  80
+	bst 510,  95, 105,  65,  90,  65,  90
 	;   bst   hp  atk  def  sat  sdf  spe
 
 	db FIGHTING, FLYING ; type

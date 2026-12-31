@@ -1,4 +1,4 @@
-	bst 465,  75,  90, 140,  60,  60,  40
+	bst 430,  50,  80,  65,  80,  50, 105
 	;   bst   hp  atk  def  sat  sdf  spe
 
 	db BUG, ELECTRIC ; type

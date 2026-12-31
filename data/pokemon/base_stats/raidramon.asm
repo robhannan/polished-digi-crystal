@@ -1,10 +1,5 @@
-if DEF(FAITHFUL)
-	bst 365,  70,  55,  55,  80,  60,  45
+	bst 430,  55,  85,  70,  85,  55,  80
 	;   bst   hp  atk  def  sat  sdf  spe
-else
-	bst 390,  75,  55,  60,  85,  65,  50
-	;   bst   hp  atk  def  sat  sdf  spe
-endc
 
 	db DRAGON, ELECTRIC ; type
 if DEF(FAITHFUL)

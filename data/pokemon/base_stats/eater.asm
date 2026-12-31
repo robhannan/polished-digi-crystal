@@ -1,5 +1,5 @@
 	; If you change the BST, update data/pokemon/base_exp_exceptions.asm
-	bst 450, 250,  05,  05,  35, 105,  50
+	bst 670, 140, 120,  85, 140,  85, 100
 	;   bst   hp  atk  def  sat  sdf  spe
 
 	db UNKNOWN_T, UNKNOWN_T ; type

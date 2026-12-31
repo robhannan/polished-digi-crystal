@@ -1,4 +1,4 @@
-	bst 430,  55,  95,  55,  35,  75, 115
+	bst 510,  80,  90,  80,  80,  75, 105
 	;   bst   hp  atk  def  sat  sdf  spe
 
 	db PSYCHIC, FLYING ; type

@@ -1,10 +1,5 @@
-if DEF(FAITHFUL)
-	bst 425,  60,  80, 110,  50,  80,  45
+	bst 590, 100, 115, 115, 100,  80,  80
 	;   bst   hp  atk  def  sat  sdf  spe
-else
-	bst 450,  60,  80, 110,  50,  80,  70
-	;   bst   hp  atk  def  sat  sdf  spe
-endc
 
 	db WATER, STEEL ; type
 	db 75 ; catch rate

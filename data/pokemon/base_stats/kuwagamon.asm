@@ -1,4 +1,4 @@
-	bst 500,  70, 110,  80,  55,  80, 105
+	bst 430,  65, 110,  80,  25,  55,  95
 	;   bst   hp  atk  def  sat  sdf  spe
 
 	db BUG, FLYING ; type

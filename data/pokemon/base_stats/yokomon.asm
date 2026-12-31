@@ -1,10 +1,5 @@
-if DEF(FAITHFUL)
-	bst 250,  35,  35,  40,  35,  55,  50
+	bst 260,  45,  30,  40,  55,  55,  35
 	;   bst   hp  atk  def  sat  sdf  spe
-else
-	bst 280,  35,  35,  40,  45,  55,  70
-	;   bst   hp  atk  def  sat  sdf  spe
-endc
 
 	db GRASS, GRASS ; type
 	db 255 ; catch rate

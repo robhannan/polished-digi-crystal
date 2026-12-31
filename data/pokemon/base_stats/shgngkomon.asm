@@ -1,4 +1,4 @@
-	bst 310,  35,  85,  45,  35,  35,  75
+	bst 510, 115,  70,  85, 100, 115,  25
 	;   bst   hp  atk  def  sat  sdf  spe
 
 	db WATER, GRASS ; type

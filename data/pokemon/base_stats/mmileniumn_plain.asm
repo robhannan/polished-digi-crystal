@@ -1,4 +1,4 @@
-	bst 580,  90,  90,  85, 125,  90, 100
+	bst 590,  90,  55, 120, 120, 120,  85
 	;   bst   hp  atk  def  sat  sdf  spe
 
 	db UNKNOWN_T, UNKNOWN_T ; type

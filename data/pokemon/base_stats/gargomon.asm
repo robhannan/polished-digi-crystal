@@ -1,4 +1,4 @@
-	bst 218,  50,  25,  28,  45,  55,  15
+	bst 430,  70,  95,  55,  85,  55,  70
 	;   bst   hp  atk  def  sat  sdf  spe
 
 	db NORMAL, NORMAL ; type

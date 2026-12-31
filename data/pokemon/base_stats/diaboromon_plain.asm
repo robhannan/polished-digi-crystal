@@ -1,4 +1,4 @@
-	bst 490,  60,  50,  70,  80,  80, 150
+	bst 600,  80, 110,  75, 130,  75, 130
 	;   bst   hp  atk  def  sat  sdf  spe
 
 	db GHOST, DARK ; type

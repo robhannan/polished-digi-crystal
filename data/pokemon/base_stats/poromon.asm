@@ -1,4 +1,4 @@
-	bst 262,  60,  30,  30,  36,  56,  50
+	bst 260,  40,  40,  30,  45,  40,  65
 	;   bst   hp  atk  def  sat  sdf  spe
 
 	db FLYING, FLYING ; type

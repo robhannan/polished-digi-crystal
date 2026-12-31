@@ -1,4 +1,4 @@
-	bst 405,  65,  80,  80,  59,  63,  58
+	bst 330,  55,  55,  55,  65,  50,  50
 	;   bst   hp  atk  def  sat  sdf  spe
 
 	db WATER, WATER ; type

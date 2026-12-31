@@ -1,4 +1,4 @@
-	bst 309,  39,  52,  43,  60,  50,  65
+	bst 260,  45,  55,  35,  45,  35,  45
 	;   bst   hp  atk  def  sat  sdf  spe
 
 	db FIRE, FIRE ; type

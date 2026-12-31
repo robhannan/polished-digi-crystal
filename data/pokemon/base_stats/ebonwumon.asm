@@ -1,4 +1,4 @@
-	bst 600, 100, 134, 110,  95, 100,  61
+	bst 600, 125,  95, 125,  90, 125,  40
 	;   bst   hp  atk  def  sat  sdf  spe
 
 	db GROUND, GRASS ; type

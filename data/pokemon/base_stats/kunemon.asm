@@ -1,10 +1,5 @@
-if DEF(FAITHFUL)
-	bst 305,  60,  55,  50,  40,  55,  45
+	bst 320,  50,  50,  45,  70,  45,  60
 	;   bst   hp  atk  def  sat  sdf  spe
-else
-	bst 330,  65,  55,  55,  50,  60,  45
-	;   bst   hp  atk  def  sat  sdf  spe
-endc
 
 	db BUG, ELECTRIC ; type
 	db 190 ; catch rate

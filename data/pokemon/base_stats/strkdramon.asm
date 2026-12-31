@@ -1,4 +1,4 @@
-	bst 405,  80, 100,  70,  50,  60,  45
+	bst 430,  60, 105,  60,  50,  50, 105
 	;   bst   hp  atk  def  sat  sdf  spe
 
 	db DRAGON, FIGHTING ; type

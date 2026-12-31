@@ -1,4 +1,4 @@
-	bst 300,  50,  75,  35,  70,  30,  40
+	bst 330,  55,  35,  55,  70,  80,  35
 	;   bst   hp  atk  def  sat  sdf  spe
 
 	db GRASS, FLYING ; type

@@ -1,4 +1,4 @@
-	bst 405,  59,  63,  80,  65,  80,  58
+	bst 510,  80, 110,  80,  65,  65, 110
 	;   bst   hp  atk  def  sat  sdf  spe
 
 	db ICE, DARK ; type

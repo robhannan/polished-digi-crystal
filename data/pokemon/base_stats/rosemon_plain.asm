@@ -1,4 +1,4 @@
-	bst 265,  10,  55,  25,  35,  45,  95
+	bst 590,  85,  85,  85, 120, 100, 115
 	;   bst   hp  atk  def  sat  sdf  spe
 
 	db GRASS, POISON ; type
