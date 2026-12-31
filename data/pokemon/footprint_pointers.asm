@@ -115,7 +115,7 @@ FootprintPointers::
 	fardw ApocalymonFootprint
 	fardw EaterFootprint
 	fardw ShurimonFootprint
-	fardw KangaskhanFootprint
+	fardw AquilamonFootprint
 	fardw HorseaFootprint
 	fardw SeadraFootprint
 	fardw GizamonFootprint

@@ -121,7 +121,7 @@ PokemonCries::
 	mon_cry CRY_RHYDON,      $000,  $100 ; Apocalymon
 	mon_cry CRY_PIDGEOTTO,   $00a,  $140 ; Eater
 	mon_cry CRY_GOLEM,       $000,  $100 ; Shurimon
-	mon_cry CRY_KANGASKHAN,  $000,  $100 ; Kangaskhan
+	mon_cry CRY_KANGASKHAN,  $000,  $100 ; Aquilamon
 	mon_cry CRY_CLEFAIRY,    $099,  $090 ; Horsea
 	mon_cry CRY_CLEFAIRY,    $03c,  $081 ; Seadra
 	mon_cry CRY_WORMMON,     $080,  $0c0 ; Gizamon

@@ -577,10 +577,10 @@ ShurimonMini::     INCBIN "gfx/minis/shurimon.2bpp.lzp"
 ShurimonMiniMask:: INCBIN "gfx/minis/shurimon_mask.1bpp.lzp"
 ShurimonIcon::     INCBIN "gfx/icons/shurimon.2bpp.lzp"
 
-SECTION "Kangaskhan Mini Icon", ROMX
-KangaskhanMini::     INCBIN "gfx/minis/kangaskhan.2bpp.lzp"
-KangaskhanMiniMask:: INCBIN "gfx/minis/kangaskhan_mask.1bpp.lzp"
-KangaskhanIcon::     INCBIN "gfx/icons/kangaskhan.2bpp.lzp"
+SECTION "Aquilamon Mini Icon", ROMX
+AquilamonMini::     INCBIN "gfx/minis/aquilamon.2bpp.lzp"
+AquilamonMiniMask:: INCBIN "gfx/minis/aquilamon_mask.1bpp.lzp"
+AquilamonIcon::     INCBIN "gfx/icons/aquilamon.2bpp.lzp"
 
 SECTION "Horsea Mini Icon", ROMX
 HorseaMini::     INCBIN "gfx/minis/horsea.2bpp.lzp"

@@ -14,6 +14,7 @@ AlphabeticalPokedexOrder:
 	dp ANNIHILAPE
 	dp ANTYLAMON
 	dp APOCALYMON
+	dp AQUILAMON
 	dp ARMDILOMON
 	dp AZULONGMON
 	dp AZURILL
@@ -115,7 +116,6 @@ AlphabeticalPokedexOrder:
 	dp KABUTO
 	dp KABUTOPS
 	dp KABUTRIMON
-	dp KANGASKHAN
 	dp KERAMON
 	dp KIMERAMON
 	dp KINGDRA

@@ -1474,11 +1474,11 @@ else
 endc
 		tr_evs 252 SAt, 4 Def, 252 Spe
 		tr_moves SHADOW_BALL, SLUDGE_BOMB, THUNDERBOLT, WILL_O_WISP
-	tr_mon 97, KANGASKHAN @ ASSAULT_VEST, FEMALE
+	tr_mon 97, AQUILAMON @ ASSAULT_VEST, FEMALE
 if DEF(FAITHFUL)
-		tr_extra SCRAPPY, ATK_UP_SATK_DOWN
+		tr_extra GUTS, ATK_UP_SATK_DOWN
 else
-		tr_extra PARENTAL_BOND, ATK_UP_SATK_DOWN
+		tr_extra DEFIANT, ATK_UP_SATK_DOWN
 endc
 		tr_evs 252 Atk, 4 Def, 252 Spe
 		tr_moves BODY_SLAM, CRUNCH, EARTHQUAKE, ICE_PUNCH
@@ -3882,7 +3882,7 @@ PokemaniacGroup:
 	end_trainer
 
 	def_trainer BRENT2, "Brent"
-	tr_mon 37, KANGASKHAN
+	tr_mon 37, AQUILAMON
 	end_trainer
 
 	def_trainer BRENT3, "Brent"
@@ -3905,7 +3905,7 @@ PokemaniacGroup:
 	end_trainer
 
 	def_trainer CALVIN, "Calvin"
-	tr_mon 26, KANGASKHAN
+	tr_mon 26, AQUILAMON
 	end_trainer
 
 	def_trainer SHANE, "Shane"
@@ -6536,14 +6536,14 @@ TamerGroup:
 	end_trainer
 
 	def_trainer VINCE, "Vince"
-	tr_mon 54, KANGASKHAN
+	tr_mon 54, AQUILAMON
 	tr_mon 56, DONPHAN
 	end_trainer
 
 	def_trainer OSWALD, "Oswald"
 	tr_mon 60, DONPHAN
 	tr_mon 62, MONZAEMON
-	tr_mon 61, KANGASKHAN
+	tr_mon 61, AQUILAMON
 	end_trainer
 
 	def_trainer JORDAN, "Jordan"
@@ -7067,7 +7067,7 @@ endc
 
 	def_trainer SALMA, "Salma"
 	tr_mon 62, SLOWKING
-	tr_mon 65, KANGASKHAN
+	tr_mon 65, AQUILAMON
 	end_trainer
 
 	def_trainer BONITA, "Bonita"
@@ -7522,13 +7522,13 @@ GiovanniGroup:
 		tr_evs 252 Atk, 164 Spe
 		tr_moves SUCKER_PUNCH, DRILL_PECK, ROOST, THUNDER_WAVE
 if !DEF(FAITHFUL)
-	tr_mon 60, KANGASKHAN @ LUM_BERRY, FEMALE
-		tr_extra PARENTAL_BOND, SPE_UP_SATK_DOWN
+	tr_mon 60, AQUILAMON @ LUM_BERRY, FEMALE
+		tr_extra DEFIANT, SPE_UP_SATK_DOWN
 		tr_evs 252 Spe, 164 Atk
 		tr_moves BODY_SLAM, SEISMIC_TOSS, ICE_PUNCH, CRUNCH
 else
-	tr_mon 60, KANGASKHAN @ LEFTOVERS, FEMALE
-		tr_extra EARLY_BIRD, ATK_UP_SATK_DOWN
+	tr_mon 60, AQUILAMON @ LEFTOVERS, FEMALE
+		tr_extra KEEN_EYE, ATK_UP_SATK_DOWN
 		tr_evs 252 Atk, 164 Spe
 		tr_moves DOUBLE_EDGE, EARTHQUAKE, CRUNCH, REST
 endc

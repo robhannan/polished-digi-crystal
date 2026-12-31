@@ -137,7 +137,7 @@
 	const APOCALYMON ; 70
 	const EATER      ; 71
 	const SHURIMON   ; 72
-	const KANGASKHAN ; 73
+	const AQUILAMON  ; 73
 	const HORSEA     ; 74
 	const SEADRA     ; 75
 	const GIZAMON    ; 76

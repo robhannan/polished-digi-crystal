@@ -571,15 +571,6 @@ ShurimonEggSpeciesMoves:
 	db LEECH_SEED
 	db $ff
 
-KangaskhanEggSpeciesMoves:
-	dp KANGASKHAN, PLAIN_FORM
-	db DISABLE
-	db FOCUS_ENERGY
-	db FORESIGHT
-	db STOMP
-	db SAFEGUARD
-	db $ff
-
 HorseaEggSpeciesMoves:
 	dp HORSEA, PLAIN_FORM
 	db AURORA_BEAM

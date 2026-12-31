@@ -115,7 +115,7 @@ PokemonNames::
 	rawchar "Apocalymon"
 	rawchar "Eater@@@@@"
 	rawchar "Shurimon@@"
-	rawchar "Kangaskhan"
+	rawchar "Aquilamon@"
 	rawchar "Horsea@@@@"
 	rawchar "Seadra@@@@"
 	rawchar "Gizamon@@@"

@@ -1105,15 +1105,15 @@ ShurimonPokedexEntry::
 	next "strikes from every"
 	next "side.@"
 
-SECTION "KangaskhanPokedexEntry", ROMX
-KangaskhanPokedexEntry::
-	db "Parent@"
-	text "To avoid"
-	next "crushing the"
-	next "baby it carries in"
-	page "its pouch, it"
-	next "always sleeps"
-	next "standing up.@"
+SECTION "AquilamonPokedexEntry", ROMX
+AquilamonPokedexEntry::
+	db "Giant Bird@"
+	text "It dives at speeds"
+	next "near Mach 1, with"
+	next "its two huge horns"
+	page "pointed straight"
+	next "at its foe. It is"
+	next "loyal for life.@"
 
 SECTION "HorseaPokedexEntry", ROMX
 HorseaPokedexEntry::

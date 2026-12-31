@@ -114,7 +114,7 @@ EggSpeciesMovesPointers::
 	dw MrnkimeramEggSpeciesMoves        ; Apocalymon
 	dw HappinyEggSpeciesMoves           ; Eater
 	dw ShurimonEggSpeciesMoves          ; Shurimon
-	dw KangaskhanEggSpeciesMoves        ; Kangaskhan
+	dw PoromonEggSpeciesMoves           ; Aquilamon
 	dw HorseaEggSpeciesMoves            ; Horsea
 	dw HorseaEggSpeciesMoves            ; Seadra
 	dw GizamonEggSpeciesMoves           ; Gizamon

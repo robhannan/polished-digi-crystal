@@ -428,10 +428,10 @@ ShurimonFrontpic: INCBIN "gfx/pokemon/shurimon/front.animated.2bpp.lzp"
 ShurimonBackpic:  INCBIN "gfx/pokemon/shurimon/back.2bpp.lzp"
 ShurimonFrames:   INCLUDE "gfx/pokemon/shurimon/frames.asm"
 
-SECTION "Kangaskhan Pics", ROMX
-KangaskhanFrontpic: INCBIN "gfx/pokemon/kangaskhan/front.animated.2bpp.lzp"
-KangaskhanBackpic:  INCBIN "gfx/pokemon/kangaskhan/back.2bpp.lzp"
-KangaskhanFrames:   INCLUDE "gfx/pokemon/kangaskhan/frames.asm"
+SECTION "Aquilamon Pics", ROMX
+AquilamonFrontpic: INCBIN "gfx/pokemon/aquilamon/front.animated.2bpp.lzp"
+AquilamonBackpic:  INCBIN "gfx/pokemon/aquilamon/back.2bpp.lzp"
+AquilamonFrames:   INCLUDE "gfx/pokemon/aquilamon/frames.asm"
 
 SECTION "Horsea Pics", ROMX
 HorseaFrontpic: INCBIN "gfx/pokemon/horsea/front.animated.2bpp.lzp"

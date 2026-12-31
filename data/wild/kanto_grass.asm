@@ -176,16 +176,16 @@
 	wildmon 52, DMIDEVIMON
 	wildmon 54, STRKDRAMON
 	wildmon 55, MONOCROMON
-	wildmon 55, KANGASKHAN
-	wildmon 56, KANGASKHAN
+	wildmon 55, AQUILAMON
+	wildmon 56, AQUILAMON
 	; day
 	wildmon 52, COELAMON
 	wildmon 54, MONOCROMON
 	wildmon 52, DMIDEVIMON
 	wildmon 54, STRKDRAMON
 	wildmon 55, MONOCROMON
-	wildmon 55, KANGASKHAN
-	wildmon 56, KANGASKHAN
+	wildmon 55, AQUILAMON
+	wildmon 56, AQUILAMON
 	; nite
 	wildmon 52, DMIDEVIMON
 	wildmon 54, MONOCROMON
@@ -1565,7 +1565,7 @@
 	wildmon 59, TAUROS, TAUROS_PALDEAN_FIRE_FORM
 	wildmon 59, PINSIR
 	wildmon 60, APOCALYMON
-	wildmon 60, KANGASKHAN
+	wildmon 60, AQUILAMON
 	end_grass_wildmons
 
 	def_grass_wildmons SAFARI_ZONE_WEST
@@ -1576,7 +1576,7 @@
 	wildmon 58, TENTOMON
 	wildmon 59, TAUROS, TAUROS_PALDEAN_WATER_FORM
 	wildmon 59, VIKEMON
-	wildmon 60, KANGASKHAN
+	wildmon 60, AQUILAMON
 	wildmon 60, COELAMON
 	; day
 	wildmon 55, KUNEMON
@@ -1584,7 +1584,7 @@
 	wildmon 58, TENTOMON
 	wildmon 59, TAUROS, TAUROS_PALDEAN_WATER_FORM
 	wildmon 59, VIKEMON
-	wildmon 60, KANGASKHAN
+	wildmon 60, AQUILAMON
 	wildmon 60, COELAMON
 	; nite
 	wildmon 55, KUNEMON
@@ -1592,7 +1592,7 @@
 	wildmon 58, TERRIERMON
 	wildmon 59, TAUROS, TAUROS_PALDEAN_WATER_FORM
 	wildmon 59, VIKEMON
-	wildmon 60, KANGASKHAN
+	wildmon 60, AQUILAMON
 	wildmon 60, COELAMON
 	end_grass_wildmons
 

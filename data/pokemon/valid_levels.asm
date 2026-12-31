@@ -115,7 +115,7 @@ ValidPokemonLevels: ; for Wonder Trade
 	db  42,  54 ; Apocalymon
 	db  20, 100 ; Eater
 	db   1,  38 ; Shurimon
-	db  20, 100 ; Kangaskhan
+	db  20, 100 ; Aquilamon
 	db   1,  31 ; Horsea
 	db  32,  54 ; Seadra
 	db   1,  32 ; Gizamon
