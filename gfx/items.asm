@@ -405,9 +405,6 @@ SECTION "BoneIcon", ROMX
 ThickClubIcon::
 RareBoneIcon:: INCBIN "gfx/items/bone.2bpp.lzp"
 
-SECTION "LuckyPunchIcon", ROMX
-LuckyPunchIcon:: INCBIN "gfx/items/lucky_punch.2bpp.lzp"
-
 SECTION "ArmorSuitIcon", ROMX
 ArmorSuitIcon:: INCBIN "gfx/items/armor_suit.2bpp.lzp"
 
@@ -576,14 +573,8 @@ PowerAnkletIcon:: INCBIN "gfx/items/power_anklet.2bpp.lzp"
 SECTION "DragonScaleIcon", ROMX
 DragonScaleIcon:: INCBIN "gfx/items/dragon_scale.2bpp.lzp"
 
-SECTION "UpgradeIcon", ROMX
-UpgradeIcon:: INCBIN "gfx/items/upgrade.2bpp.lzp"
-
-SECTION "DubiousDiscIcon", ROMX
-DubiousDiscIcon:: INCBIN "gfx/items/dubious_disc.2bpp.lzp"
-
-SECTION "ProtectorIcon", ROMX
-ProtectorIcon:: INCBIN "gfx/items/protector.2bpp.lzp"
+SECTION "DigicoreIcon", ROMX
+DigicoreIcon:: INCBIN "gfx/items/digicore.2bpp.lzp"
 
 SECTION "ElectirizerIcon", ROMX
 ElectirizerIcon:: INCBIN "gfx/items/electirizer.2bpp.lzp"
@@ -593,9 +584,6 @@ MagmarizerIcon:: INCBIN "gfx/items/magmarizer.2bpp.lzp"
 
 SECTION "RazorFangIcon", ROMX
 RazorFangIcon:: INCBIN "gfx/items/razor_fang.2bpp.lzp"
-
-SECTION "RazorClawIcon", ROMX
-RazorClawIcon:: INCBIN "gfx/items/razor_claw.2bpp.lzp"
 
 SECTION "OddSouvenirIcon", ROMX
 OddSouvenirIcon:: INCBIN "gfx/items/odd_souvenir.2bpp.lzp"

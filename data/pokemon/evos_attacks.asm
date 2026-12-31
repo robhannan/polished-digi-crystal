@@ -610,6 +610,7 @@ EvosAttacks::
 	learnset 57, EXTREMESPEED
 
 	evos_attacks Antylamon
+	evo_data EVOLVE_HOLDING, AZULONG_CORE, TR_ANYTIME, AZULONGMON
 	evo_data EVOLVE_LEVEL_IF, 54, EVO_FRIENDLY, OPHANIMON
 	evo_data EVOLVE_LEVEL_IF, 54, EVO_NIGHT, DIABOROMON
 	evo_data EVOLVE_LEVEL, 54, CHERUBIMON
@@ -890,6 +891,7 @@ EvosAttacks::
 	learnset 37, EXPLOSION
 
 	evos_attacks Phoenixmon
+	evo_data EVOLVE_HOLDING, ZHUQIAO_CORE, TR_ANYTIME, ZHUQIAOMON
 	learnset 1, EMBER
 	learnset 1, GROWL
 	learnset 6, GUST
@@ -1373,6 +1375,7 @@ EvosAttacks::
 	learnset 57, SOLAR_BEAM
 
 	evos_attacks Cherrymon
+	evo_data EVOLVE_HOLDING, EBONWU_CORE, TR_ANYTIME, EBONWUMON
 	evo_data EVOLVE_LEVEL_IF, 54, EVO_NIGHT, GKUWAGAMON
 	evo_data EVOLVE_LEVEL, 54, ROSEMON
 	learnset 1, ABSORB
@@ -1522,6 +1525,8 @@ EvosAttacks::
 	learnset 60, GYRO_BALL ; Heavy Slam → similar move
 
 	evos_attacks TriceramonPlain
+	evo_data EVOLVE_HOLDING, AZULONG_CORE, TR_ANYTIME, AZULONGMON
+	evo_data EVOLVE_HOLDING, EBONWU_CORE, TR_ANYTIME, EBONWUMON
 	evo_data EVOLVE_LEVEL_IF, 54, EVO_TEN_WINS * 10, WARGREYMON
 	evo_data EVOLVE_LEVEL, 54, VIKEMON
 	learnset 1, TACKLE
@@ -2127,6 +2132,7 @@ endc
 	learnset 47, OUTRAGE ; Leaf Storm → S/M TM move
 
 	evos_attacks Sabrleomon
+	evo_data EVOLVE_HOLDING, BAIHU_CORE, TR_ANYTIME, BAIHUMON
 	evo_data EVOLVE_LEVEL_IF, 54, EVO_FRIENDLY, VIKEMON
 	evo_data EVOLVE_LEVEL, 54, MTLGARURMN
 	learnset 1, SCRATCH
@@ -4738,6 +4744,7 @@ endc
 	learnset 99, HIDDEN_POWER ; TM move
 
 	evos_attacks Baihumon
+	evo_data EVOLVE_HOLDING, HUANG_CORE, TR_ANYTIME, HANGLNGMON
 	learnset 1, SCRATCH
 	learnset 1, LEER
 	learnset 6, ICE_SHARD
@@ -4792,6 +4799,7 @@ endc
 	learnset 84, CLOSE_COMBAT ; new move
 
 	evos_attacks Ebonwumon
+	evo_data EVOLVE_HOLDING, HUANG_CORE, TR_ANYTIME, HANGLNGMON
 	learnset 1, ABSORB
 	learnset 1, DEFENSE_CURL
 	learnset 6, MUD_SLAP
@@ -4806,6 +4814,7 @@ endc
 	learnset 57, SOLAR_BEAM
 
 	evos_attacks Azulongmon
+	evo_data EVOLVE_HOLDING, HUANG_CORE, TR_ANYTIME, HANGLNGMON
 	learnset 1, THUNDERSHOCK
 	learnset 1, LEER
 	learnset 6, GUST
@@ -4820,6 +4829,7 @@ endc
 	learnset 57, THUNDER
 
 	evos_attacks Zhuqiaomon
+	evo_data EVOLVE_HOLDING, HUANG_CORE, TR_ANYTIME, HANGLNGMON
 	learnset 1, EMBER
 	learnset 1, LEER
 	learnset 6, GUST

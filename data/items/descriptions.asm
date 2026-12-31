@@ -186,7 +186,7 @@ ItemDescriptions:
 	dw LightBallDesc
 	dw LeekDesc
 	dw ThickClubDesc
-	dw LuckyPunchDesc
+	dw DigicoreDesc
 	dw MetalPowderDesc
 	dw QuickPowderDesc
 	dw ArmorSuitDesc
@@ -214,13 +214,13 @@ ItemDescriptions:
 	dw PowerBandDesc
 	dw PowerAnkletDesc
 	dw DragonScaleDesc
-	dw UpgradeDesc
-	dw DubiousDiscDesc
-	dw ProtectorDesc
+	dw DigicoreDesc
+	dw DigicoreDesc
+	dw DigicoreDesc
 	dw ElectirizerDesc
 	dw MagmarizerDesc
 	dw RazorFangDesc
-	dw RazorClawDesc
+	dw DigicoreDesc
 	dw FateDigimentalDesc
 	dw OddSouvenirDesc
 	dw LinkingCordDesc
@@ -959,11 +959,6 @@ BrightPowderDesc:
 	done
 
 ScopeLensDesc:
-RazorClawDesc:
-	text "Raises critical"
-	next "hit ratio. (Hold)"
-	done
-
 QuickClawDesc:
 	text "Boosts chances of"
 	next "moving 1st. (Hold)"
@@ -1023,11 +1018,6 @@ LeekDesc:
 ThickClubDesc:
 	text "Boost Hawkmon's and"
 	next "Coelamon's Attack."
-	done
-
-LuckyPunchDesc:
-	text "Ups critical hit"
-	next "ratio of Eater."
 	done
 
 MetalPowderDesc:
@@ -1270,24 +1260,14 @@ WiseGlassesDesc:
 	next "moves. (Hold)"
 	done
 
+DigicoreDesc:
+	text "The Digicore of a"
+	next "wild holy beast."
+	done
+
 DragonScaleDesc:
 	text "A rare Dragon-type"
 	next "item."
-	done
-
-UpgradeDesc:
-	text "A mysterious box"
-	next "made by Silph Co."
-	done
-
-DubiousDiscDesc:
-	text "A transparent disc"
-	next "of unknown origin."
-	done
-
-ProtectorDesc:
-	text "A protective item."
-	next "Stiff and heavy."
 	done
 
 ElectirizerDesc:

@@ -30,7 +30,7 @@ RocketHideoutB4F_MapScriptHeader:
 	keyitemball_event 2,  2, LIFT_KEY, EVENT_ROCKET_HIDEOUT_B4F_LIFT_KEY
 	itemball_event 1,  4, X_SP_ATK,    1, EVENT_ROCKET_HIDEOUT_B4F_X_SP_ATK
 	itemball_event 2, 12, PP_UP,        1, EVENT_ROCKET_HIDEOUT_B4F_PP_UP
-	itemball_event 4, 20, DUBIOUS_DISC, 1, EVENT_ROCKET_HIDEOUT_B4F_DUBIOUS_DISC
+	itemball_event 4, 20, BLACKGLASSES, 1, EVENT_ROCKET_HIDEOUT_B4F_DUBIOUS_DISC
 
 	object_const_def
 	const ROCKETHIDEOUTB4F_CANDELA

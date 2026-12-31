@@ -4,7 +4,7 @@
 	db ICE, ICE ; type
 	db 3 ; catch rate
 	db 252 ; base exp
-	db ALWAYS_ITEM_2, MYSTIC_WATER ; held items
+	db ALWAYS_ITEM_2, BAIHU_CORE ; held items
 	dn GENDER_UNKNOWN, HATCH_UNKNOWN ; gender ratio, step cycles to hatch
 
 	abilities_for BAIHUMON, PRESSURE, INTIMIDATE, SNOW_WARNING

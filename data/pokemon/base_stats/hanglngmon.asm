@@ -4,7 +4,7 @@
 	db DRAGON, PSYCHIC ; type
 	db 3 ; catch rate
 	db 255 ; base exp
-	db ALWAYS_ITEM_2, LUM_BERRY ; held items
+	db ALWAYS_ITEM_2, HUANG_CORE ; held items
 	dn GENDER_UNKNOWN, HATCH_UNKNOWN ; gender ratio, step cycles to hatch
 
 	abilities_for HANGLNGMON, PRESSURE, SAND_STREAM, MULTISCALE

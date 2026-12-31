@@ -16,6 +16,7 @@
 #                  since hatching or last evolving; in tens, up to 150
 #   digimental Courage  use the Digimental of Courage
 #   dna Stingmon 40  fuse with Stingmon, both level 40 or higher; the first Digimon leads
+#   hold core      gain a level holding the core of the result, which only wild ones carry
 #   L60 faint      still fainted at the end of a battle you win, level 60 or higher
 
 ## Fresh
@@ -161,9 +162,9 @@ Parrotmon: L54 friend > Seraphimon; L54 > Phoenixmon
 Megakabuterimon: L54 night > Grankuwagamon; L54 > HerculesKabuterimon
 Okuwamon: L54 friend > HerculesKabuterimon; L54 > Grankuwagamon
 Lilymon: L54 friend > Sakuyamon; L54 > Rosemon
-Cherrymon: L54 night > Grankuwagamon; L54 > Rosemon
+Cherrymon: hold core > Ebonwumon; L54 night > Grankuwagamon; L54 > Rosemon
 Taomon: L54 friend > Phoenixmon; L54 > Sakuyamon
-Antylamon: L54 friend > Ophanimon; L54 night > Diaboromon; L54 > Cherubimon
+Antylamon: hold core > Azulongmon; L54 friend > Ophanimon; L54 night > Diaboromon; L54 > Cherubimon
 Rapidmon: L54 friend > Cherubimon; L54 > Megagargomon
 Andromon: L54 friend > Metalgarurumon; L54 > Machinedramon
 Datamon: L54 night > Algomon; L54 > Machinedramon
@@ -171,8 +172,8 @@ WarPorymon: L54 wins100 > Machinedramon; L54 > Algomon
 Infermon: L54 night > Algomon; L54 > Diaboromon
 Etemon: L52 friend > Megagargomon; L52 > Metaletemon
 Monzaemon: L54 friend > Cherubimon; L54 > Metaletemon
-Saberleomon: L54 friend > Vikemon; L54 > Metalgarurumon
-Triceramon: L54 wins100 > Wargreymon; L54 > Vikemon
+Saberleomon: hold core > Baihumon; L54 friend > Vikemon; L54 > Metalgarurumon
+Triceramon: hold core > Azulongmon; hold core > Ebonwumon; L54 wins100 > Wargreymon; L54 > Vikemon
 Mammothmon: L54 night > Metalgarurumon; L54 > Vikemon
 Zudomon: L54 friend > Plesiomon; L54 > Vikemon
 Megaseadramon: L54 friend > Plesiomon; L54 > MetalSeadramon
@@ -187,3 +188,8 @@ Machinedramon: dna Kimeramon 55 > Millenniummon
 Imperialdramon DM: L60 > Imperialdramon FM
 Millenniummon: L60 faint > Moon=Millenniummon
 Moon=Millenniummon: L65 > ZeedMilleniummon
+Phoenixmon: hold core > Zhuqiaomon
+Zhuqiaomon: hold core > Huanglongmon
+Azulongmon: hold core > Huanglongmon
+Baihumon: hold core > Huanglongmon
+Ebonwumon: hold core > Huanglongmon

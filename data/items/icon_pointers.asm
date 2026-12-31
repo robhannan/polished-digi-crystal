@@ -187,7 +187,7 @@ ItemIconPointers:
 	dba LightBallIcon
 	dba LeekIcon
 	dba ThickClubIcon
-	dba LuckyPunchIcon
+	dba DigicoreIcon
 	dba MetalPowderIcon
 	dba QuickPowderIcon
 	dba ArmorSuitIcon
@@ -215,13 +215,13 @@ ItemIconPointers:
 	dba PowerBandIcon
 	dba PowerAnkletIcon
 	dba DragonScaleIcon
-	dba UpgradeIcon
-	dba DubiousDiscIcon
-	dba ProtectorIcon
+	dba DigicoreIcon
+	dba DigicoreIcon
+	dba DigicoreIcon
 	dba ElectirizerIcon
 	dba MagmarizerIcon
 	dba RazorFangIcon
-	dba RazorClawIcon
+	dba DigicoreIcon
 	dba FateDigimentalIcon
 	dba OddSouvenirIcon
 	dba LinkingCordIcon
