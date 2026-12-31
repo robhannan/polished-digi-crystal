@@ -189,5 +189,6 @@ PsychicInversHouseHexManiacText:
 
 	para "Super effective"
 	line "and not very eff-"
-	cont "moves get swapped!"
+	cont "ective moves get"
+	cont "swapped!"
 	done

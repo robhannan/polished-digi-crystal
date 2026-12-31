@@ -17,6 +17,7 @@ import os
 import re
 import subprocess
 
+import text_width
 from roster import (LINE_WIDTH, CONSTANTS, label, load_roster, read, species_by_id, width, write)
 
 WORLD = ('maps/', 'data/wild/', 'data/trainers/', 'data/battle_tower/', 'data/events/',
@@ -294,6 +295,15 @@ def columns(lines):
 	return {m.end() for line in lines for m in re.finditer(r'\S {2,}', line)}
 
 
+def fits(text, dex, font=text_width.Font()):
+	"""Pokédex entries use the regular font, and messages the narrow one."""
+	if dex:
+		return width(text) <= LINE_WIDTH
+	if not font.inserts:
+		text_width.set_inserts(font)
+	return font.width(text) <= text_width.MAX_WIDTH
+
+
 def rewrap(lines, changed):
 	"""Reflow paragraphs where a changed line no longer fits the text box."""
 	out, i = [], 0
@@ -310,27 +320,27 @@ def rewrap(lines, changed):
 		while end < len(lines) and (n := TEXT.match(lines[end])) and n[2] in more:
 			end += 1
 		block = [TEXT.match(line) for line in lines[i:end]]
-		too_wide = any(width(b[3]) > LINE_WIDTH and '{' not in b[3] and i + k in changed
+		too_wide = any('{' not in b[3] and i + k in changed and not fits(b[3], dex)
 			for k, b in enumerate(block))
 		if not too_wide:
 			out += lines[i:end]
 		else:
-			out += reflow(block)
+			out += reflow(block, dex)
 		i = end
 	return out
 
 
-def fill(words):
+def fill(words, dex):
 	rows = [words[0]]
 	for word in words[1:]:
-		if width(rows[-1] + ' ' + word) <= LINE_WIDTH:
+		if fits(rows[-1] + ' ' + word, dex):
 			rows[-1] += ' ' + word
 		else:
 			rows.append(word)
 	return rows
 
 
-def reflow(block):
+def reflow(block, dex):
 	words = []
 	for b in block:
 		parts = b[3].split(' ')
@@ -339,13 +349,13 @@ def reflow(block):
 		elif words and words[-1].endswith('mon-') and parts[0].startswith('Tail'):
 			words[-1] = words[-1][:-1] + parts.pop(0)
 		words += parts
-	rows = fill(words)
-	if any(b[2] == 'next' for b in block):
+	rows = fill(words, dex)
+	if dex:
 		if len(rows) > 6:
 			text = ' '.join(words)
 			for long, short in TRIM.items():
 				text = text.replace(long, short)
-			rows = fill(text.split(' '))
+			rows = fill(text.split(' '), dex)
 		if len(rows) > 6:
 			raise ValueError(f'Pokédex entry is too long: {rows}')
 		commands = [block[0][2], 'next', 'next', 'page', 'next', 'next']

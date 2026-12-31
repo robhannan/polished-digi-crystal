@@ -258,7 +258,7 @@ FuchsiaAquarium1FCuteGirlText:
 	line "an Octillery here,"
 
 	para "but it kept get-"
-	line "thing out of its"
+	line "ting out of its"
 
 	para "tank to tour the"
 	line "aquarium itself."

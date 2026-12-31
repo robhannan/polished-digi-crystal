@@ -284,8 +284,11 @@ class Smoke(Game):
 		self.boy.hook_register(*self.sym['Crash'], self.crashed.append, 1)
 		frames = []
 		self.boy.hook_register(*self.sym['HandleMap'], frames.append, None)
+		shown = 0  # presses since the first message box, which leads to the options
 		for i in range(2500):
-			self.boy.button('start' if i % 5 == 4 else 'a', 4)
+			shown += bool(shown or self.box)
+			# Start leaves the options, so let A go through the first description before that.
+			self.boy.button('start' if i % 5 == 4 and not 0 < shown < 24 else 'a', 4)
 			self.tick(12)
 			if len(frames) > 3:
 				break
