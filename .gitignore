@@ -68,3 +68,6 @@ bank_ends.txt
 # local tools
 rgbds/
 deploy.sh
+
+# python bytecode
+__pycache__/
