@@ -9305,10 +9305,10 @@ endc
 		tr_extra SUPER_LUCK
 		tr_evs 252 Sat, 4 Atk, 252 Spe
 		tr_moves NASTY_PLOT, DARK_PULSE, PSYCHIC_M, BRAVE_BIRD
-	tr_mon 70, MMILENIUMN @ SHARP_BEAK, MALE
-		tr_extra PRESSURE
-		tr_evs 252 SAt, 4 Atk, 252 Spe
-		tr_moves DRILL_PECK, THUNDER, ANCIENTPOWER, LIGHT_SCREEN
+	tr_mon 70, VALKYRIMON @ SHARP_BEAK, MALE
+		tr_extra SHARPNESS
+		tr_evs 252 Atk, 4 Def, 252 Spe
+		tr_moves DRILL_PECK, CLOSE_COMBAT, ANCIENTPOWER, LIGHT_SCREEN
 	end_trainer
 
 	def_trainer 2, "Lawrence"
@@ -9338,10 +9338,10 @@ endc
 		tr_extra ADAPTABILITY, SATK_UP_ATK_DOWN
 		tr_evs 252 SAt, 4 SDf, 252 Spe
 		tr_moves THUNDERBOLT, DARK_PULSE, TRI_ATTACK, AGILITY
-	tr_mon 75, MMILENIUMN @ CHOICE_SPECS, MALE
-		tr_extra MAGIC_GUARD, SPE_UP_ATK_DOWN
-		tr_evs 252 SAt, 4 Def, 252 Spe
-		tr_moves VOLT_SWITCH, THUNDERBOLT, HURRICANE, EXTRASENSORY
+	tr_mon 75, VALKYRIMON @ CHOICE_BAND, MALE
+		tr_extra JUSTIFIED, SPE_UP_SATK_DOWN
+		tr_evs 252 Atk, 4 Def, 252 Spe
+		tr_moves U_TURN, CLOSE_COMBAT, BRAVE_BIRD, ZEN_HEADBUTT
 	end_trainer
 
 

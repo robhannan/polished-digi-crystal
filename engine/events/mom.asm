@@ -293,44 +293,39 @@ DSTChecks:
 	; fallthrough
 
 .LostBooklet:
-	call .ClearBox
 	ld hl, .Text_AdjustClock
-	call PlaceWholeStringInBoxAtOnce
+	call PrintTextNoBox
 	call YesNoBox
 	ret c
-	call .ClearBox
 	ld hl, .Text_LostInstructionBooklet
-	jmp PlaceWholeStringInBoxAtOnce
+	jmp PrintTextNoBox
 
 .loop
-	call .ClearBox
 	ld a, [wDST]
 	bit 7, a
 	jr z, .SetDST
 	ld hl, .Text_IsDSTOver
-	call PlaceWholeStringInBoxAtOnce
+	call PrintTextNoBox
 	call YesNoBox
 	ret c
 	ld a, [wDST]
 	res 7, a
 	ld [wDST], a
 	call .SetClockBack
-	call .ClearBox
 	ld hl, .Text_SetClockBack
-	jmp PlaceWholeStringInBoxAtOnce
+	jmp PrintTextNoBox
 
 .SetDST:
 	ld hl, .Text_SwitchToDST
-	call PlaceWholeStringInBoxAtOnce
+	call PrintTextNoBox
 	call YesNoBox
 	ret c
 	ld a, [wDST]
 	set 7, a
 	ld [wDST], a
 	call .SetClockForward
-	call .ClearBox
 	ld hl, .Text_SetClockForward
-	jmp PlaceWholeStringInBoxAtOnce
+	jmp PrintTextNoBox
 
 .SetClockForward:
 	ld a, [wStartHour]
@@ -359,11 +354,6 @@ DSTChecks:
 	add 7
 .DontLoopDayBack:
 	ld [wStartDay], a
-	ret
-
-.ClearBox:
-	call ClearSpeechBox
-	bccoord 1, 14
 	ret
 
 .Text_AdjustClock:

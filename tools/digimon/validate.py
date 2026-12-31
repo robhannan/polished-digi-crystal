@@ -10,6 +10,7 @@ import struct
 import subprocess
 from collections import Counter
 
+import encounters
 import evolutions
 from roster import LINE_WIDTH, label, load_roster, read, species_by_id, width
 from species import FIELDS, stats, stats_file
@@ -70,6 +71,10 @@ def check_evolutions(roster):
 	constants = {row['digimon']: row['constant'] for row in roster}
 	for path, text in evolutions.generate(links, stages, constants).items():
 		check(read(path) == text, f'{path}: does not match the list; run evolutions.py apply')
+	# Millenniummon is met once; its later forms are only for players who evolve it
+	for path in tracked('maps'):
+		for name in re.findall(r'^\t(?:loadwildmon|givepoke|giveegg) (MMILENIUMN|ZMILENIUMN)\b', read(path), re.M):
+			check(False, f'{path}: {name} should only come from evolving')
 	pointers = read(evolutions.EGG_POINTERS)
 	for row in roster:
 		no_eggs = 'EGG_NONE, EGG_NONE' in read(stats_file(row))
@@ -107,6 +112,8 @@ if __name__ == '__main__':
 	done = check_names(roster, species)
 	check_text()
 	links = check_evolutions(roster)
+	for problem in encounters.find_problems(roster, evolutions.load_evolutions()):
+		check(False, problem)
 	check_species_data(roster)
 	check_art()
 	for problem in problems:

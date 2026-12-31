@@ -19,7 +19,17 @@ PokemonCenterPC:
 	ld a, [wMenuSelection]
 	ld hl, .JumpTable
 	call MenuJumptable
-	jr nc, .loop
+	jr c, .shutdown
+	; The menu's text has been replaced by other messages.
+	ld hl, wOptions1
+	ld a, [hl]
+	push af
+	set NO_TEXT_SCROLL, [hl]
+	ld hl, PokeCenterPCText_AccessWhosePC
+	call PrintTextNoBox
+	pop af
+	ld [wOptions1], a
+	jr .loop
 
 .shutdown
 	call PC_PlayShutdownSound

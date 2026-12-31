@@ -75,8 +75,8 @@ ShamoutiShrineRuinsLawrenceScript:
 
 	para "regions to catch"
 	line "Mileniumon,"
-	cont "MMileniumn, and"
-	cont "ZMileniumn."
+	cont "Valkyrimon, and"
+	cont "Phoenixmon."
 
 	para "Without the"
 	line "complete set, I"

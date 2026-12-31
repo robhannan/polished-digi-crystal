@@ -247,18 +247,19 @@ Text_WhoaHoursMins:
 	; Whoa!@ @
 	text_far _OakTimeWhoaText
 	text_asm
-	decoord 1, 16
-	call PrintHourColonMinute
+	call GetInitTimeString
+	bccoord 1, 16
 	ld hl, .QuestionMark
 	ret
 
 .QuestionMark:
+	text_ram wStringBuffer3
 	; ?
 	text_farend _OakTimeQuestionMarkText
 OakText_ResponseToSetTime:
 	text_asm
-	decoord 1, 14
-	call PrintHourColonMinute
+	call GetInitTimeString
+	bccoord 1, 14
 	ld a, [wInitHourBuffer]
 	cp MORN_HOUR
 	jr c, .nite
@@ -282,14 +283,18 @@ OakText_ResponseToSetTime:
 	ret
 
 .overslept
+	text_ram wStringBuffer3
 	; ! I overslept!
 	text_farend _OakTimeOversleptText
 .yikes
+	text_ram wStringBuffer3
 	; ! Yikes! I over- slept!
 	text_farend _OakTimeYikesText
 .napped
+	text_ram wStringBuffer3
 	text_farend ProfElmNappedText
 .sodark
+	text_ram wStringBuffer3
 	; ! No wonder it's so dark!
 	text_farend _OakTimeSoDarkText
 Special_SetDayOfWeek:
@@ -429,60 +434,106 @@ Special_SetDayOfWeek:
 	text_farend _OakTimeWhatDayIsItText
 .ConfirmWeekdayText:
 	text_asm
-	hlcoord 1, 14
+	ld a, [wTextboxFlags]
+	push af
+	xor a ; no delay
+	ld [wTextboxFlags], a
+	ld hl, wStringBuffer3
 	call .PlaceWeekdayString
+	ld a, '@'
+	ld [bc], a
+	pop af
+	ld [wTextboxFlags], a
+	bccoord 1, 14
 	ld hl, .IsIt
 	ret
 
 .IsIt:
+	text_ram wStringBuffer3
 	; , is it?
 	text_farend _OakTimeIsItText
 Special_InitialSetDSTFlag:
 	ld a, [wDST]
 	set 7, a
 	ld [wDST], a
-	call ClearSpeechBox
 	ld hl, .Text
-	jmp PlaceWholeStringInBoxAtOnce
+	jmp PrintTextNoBox
 
 .Text:
 	text_asm
-	call UpdateTime
-	ldh a, [hHours]
-	ld b, a
-	ldh a, [hMinutes]
-	ld c, a
-	decoord 1, 14
-	call PrintHoursMins
+	call GetCurrentTimeString
 	ld hl, .DSTIsThatOK
 	ret
 
 .DSTIsThatOK:
+	text_ram wStringBuffer3
 	; DST, is that OK?
 	text_farend Text_DSTIsThatOK
 Special_InitialClearDSTFlag:
 	ld a, [wDST]
 	res 7, a
 	ld [wDST], a
-	call ClearSpeechBox
 	ld hl, .Text
-	jmp PlaceWholeStringInBoxAtOnce
+	jmp PrintTextNoBox
 
 .Text:
 	text_asm
+	call GetCurrentTimeString
+	ld hl, .IsThatOK
+	ret
+
+.IsThatOK:
+	text_ram wStringBuffer3
+	; , is that OK?
+	text_farend _TimeAskOkayText
+
+GetInitTimeString:
+; Put the time in wInitHourBuffer and wInitMinuteBuffer in wStringBuffer3.
+	ld hl, PrintHourColonMinute
+	call GetTimeString
+	ld a, '@'
+	ld [bc], a
+	ret
+
+GetCurrentTimeString:
+; Put the current time in wStringBuffer3. Return the start of the text box in bc.
 	call UpdateTime
 	ldh a, [hHours]
 	ld b, a
 	ldh a, [hMinutes]
 	ld c, a
-	decoord 1, 14
-	call PrintHoursMins
-	ld hl, .IsThatOK
+	ld hl, PrintHoursMins
+	call GetTimeString
+	ld a, [wOptions2]
+	bit CLOCK_FORMAT, a
+	ld hl, wStringBuffer3 + STRLEN("00:00")
+	jr nz, .got_length
+	ld hl, wStringBuffer3 + STRLEN("00:00 AM")
+.got_length
+	ld [hl], '@'
+	bccoord 1, 14
 	ret
 
-.IsThatOK:
-	; , is that OK?
-	text_farend _TimeAskOkayText
+GetTimeString:
+; Have hl write to wStringBuffer3 instead of the screen, without a text delay.
+	ld a, [wTextboxFlags]
+	push af
+	xor a
+	ld [wTextboxFlags], a
+	push hl
+	push bc
+	ld hl, wStringBuffer3
+	ld bc, STRING_BUFFER_LENGTH
+	ld a, ' '
+	rst ByteFill
+	pop bc
+	pop hl
+	ld de, wStringBuffer3
+	call _hl_
+	pop af
+	ld [wTextboxFlags], a
+	ret
+
 PrintHour:
 	ld l, e
 	ld h, d

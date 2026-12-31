@@ -1,0 +1,1137 @@
+#!/usr/bin/env python3
+"""Play through the game's message boxes in an emulator and check every frame.
+
+Usage: python3 tools/digimon/text_smoke.py ROM.gbc OUTDIR [--part N/M] [--only wild,bag]
+
+Starts a new game, then runs scenarios: scripts on the map, shops, menus and
+battles. It reads the text back from the pixels, in the regular or the narrow
+font, and fails if a line is not made of whole letters, old text flashes up,
+the screen does not catch up with wTilemap and wAttrmap, letters share tiles
+with the map or sprites, expected text is missing, the map looks different
+afterwards, or the game hangs or crashes. It works on ROMs with either font.
+
+For each scenario OUTDIR gets a contact sheet, with bad frames labelled in red,
+and the text that was read, so two ROMs can be compared with diff. --part 1/2
+runs half of the scenarios, so parts can run side by side.
+
+Needs Pillow and PyBoy, and the .sym file next to the ROM.
+"""
+
+import argparse
+import functools
+import io
+import os
+import re
+
+import numpy
+from PIL import Image, ImageDraw
+
+from smoke import Game, HEIGHT, WIDTH
+
+ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..')
+PER_ROW = 8
+SCREEN_COLS, BOX_TOP, LINES = 20, 12, (14, 16)
+SPACE = 0x7f
+SETTLE = 12  # frames the visible map may lag behind wTilemap
+PAGE = 10  # frames a box must stay the same to be put on the contact sheet
+SHOWN = 12  # errors printed for each scenario
+FLASH = 4  # text that jumps into view for this long or less is a glitch
+UNKNOWN, GARBLED = '\u25a1', '\u2588'
+
+
+def read_charmap():
+	chars = {}
+	with open(os.path.join(ROOT, 'constants', 'charmap.asm'), encoding='utf-8') as f:
+		for char, value in re.findall(r'^\s*charmap "(.+?)",\s*\$(\w\w)', f.read(), re.M):
+			chars.setdefault(int(value, 16), char)
+	return chars
+
+
+def read_constants(name):
+	"""Values of the const lists in a constants file."""
+	values, value, step, group = {}, 0, 1, 0
+	with open(os.path.join(ROOT, name), encoding='utf-8') as f:
+		for line in f:
+			words = line.split(';')[0].replace(',', ' ').split()
+			number = [int(word.replace('$', '0x'), 0) for word in words[1:] if re.fullmatch(r'-?(\d+|\$[0-9a-f]+)', word)]
+			if not words:
+				continue
+			if words[0] == 'const_def':
+				value, step = (number + [0])[0], (number + [0, 1])[1] if len(number) > 1 else 1
+			elif words[0] in ('const', 'shift_const'):
+				values[words[1]] = value
+				value += step
+			elif words[0] == 'newgroup':
+				group, value = group + 1, 1
+			elif words[0] == 'trainerclass':
+				values[words[1]] = group
+				group, value = group + 1, 1
+			elif words[0] == 'map_const':
+				values[words[1]] = group, value
+				value += 1
+			elif words[0] == 'const_skip':
+				value += step * (number + [1])[0]
+			elif words[0] == 'const_next' and number:
+				value = number[0]
+	return values
+
+
+CHARS = read_charmap()
+CODES = {char: code for code, char in reversed(CHARS.items())}
+COMMANDS = {name[:-len('_command')]: value for name, value in read_constants('macros/scripts/events.asm').items()}
+TEXT = {'text': '<START>', 'line': '<LINE>', 'cont': '<CONT>', 'para': '<PARA>', 'next': '<NEXT>'}
+
+
+def encode(string):
+	"""Turn 'Rare <PK>' into the game's bytes."""
+	codes = []
+	for char in re.findall(r"<\w+>|'[dlmrstv]|.", string):
+		codes.append(CODES[char])
+	return codes
+
+
+class Fonts:
+	"""Reads text back from pixels, in either font, using the ROM's glyphs."""
+
+	def __init__(self, game):
+		read = lambda name, size, skip=0: bytes(game.boy.memory[game.sym[name][0],
+			game.sym[name][1] + skip:game.sym[name][1] + skip + size])
+		count = 0x100 - SPACE
+		tiles = read('FontTiles', 114 * 8) + read('FontCommon', 6 * 8) + read('Frames', 8 * 8)
+		self.fixed = {self.columns(tiles[i * 8:i * 8 + 8]): 0x80 + i for i in reversed(range(128))}
+		self.fixed[bytes(8)] = SPACE
+		widths, glyphs = read('VWFWidths', count), read('VWFCharacterGFX', count * 8)
+		self.narrow = {}
+		for i in reversed(range(count)):
+			self.narrow[self.columns(glyphs[i * 8:i * 8 + 8])[:widths[i]]] = SPACE + i
+		self.widths = sorted(set(widths), reverse=True)
+
+	@staticmethod
+	def columns(rows):
+		return bytes(sum((rows[y] >> 7 - x & 1) << y for y in range(8)) for x in range(8))
+
+	def read_fixed(self, line):
+		return [self.fixed.get(line[x:x + 8]) for x in range(0, len(line), 8)]
+
+	def read_narrow(self, line):
+		"""Split a line into glyphs, letting whole blank columns pass."""
+		end = len(line.rstrip(b'\0'))
+		line += bytes(8)
+		best = {x: (0, None, None) for x in range(end, end + 9)}
+		for x in reversed(range(end)):
+			found = [(best[x + 1][0] + 1, x + 1, None)] if not line[x] and best[x + 1] else []
+			for width in self.widths:
+				code = self.narrow.get(line[x:x + width])
+				if code is not None and best[x + width]:
+					found.append((best[x + width][0], x + width, code))
+			best[x] = min(found, key=lambda way: way[0]) if found else None
+		if not best[0]:
+			return None
+		return self.follow(best, end)
+
+	def read_partial(self, line):
+		"""Read a line whose last letter has only been drawn in part."""
+		end = len(line.rstrip(b'\0'))
+		for x in range(end - 1, max(end - 9, 0), -1):
+			codes = self.read_narrow(line[:x])
+			if codes is not None:
+				return codes
+		return None
+
+	@staticmethod
+	def follow(best, end):
+		codes, x, gap = [], 0, 0
+		while x < end:
+			_, after, code = best[x]
+			gap = gap + 1 if code is None else 0
+			if gap == 3:
+				codes.append(SPACE)
+			if code is not None:
+				codes.append(code)
+			x = after
+		return codes
+
+	@functools.lru_cache(200000)
+	def read(self, line, banks):
+		"""Return the text of a line of pixel columns and the font it is in.
+
+		banks says which cells use bank 1 tiles, for lines in both fonts.
+		"""
+		if not any(line):
+			return '', ''
+		fixed = self.read_fixed(line)
+		if None not in fixed:
+			return self.string(fixed), 'fixed'
+		narrow = self.read_narrow(line)
+		if narrow is not None:
+			return self.string(narrow), 'narrow'
+		if all(banks):
+			partial = self.read_partial(line)
+			if partial is not None:
+				return self.string(partial), 'partial'
+		text, start, font = '', 0, 'fixed'
+		for x in range(1, len(banks) + 1):
+			if x == len(banks) or banks[x] != banks[start]:
+				if banks[start]:
+					cells = line[start * 8:x * 8]
+					part = self.read_narrow(cells)
+					font = 'mixed' if part is not None and font != 'partial' else 'partial'
+					if part is None:
+						part = self.read_partial(cells)
+					text += GARBLED if part is None else self.string(part, False)
+				else:
+					text += self.string(fixed[start:x], False)
+				start = x
+		return text.rstrip(), 'garbled' if GARBLED in text else font
+
+	@staticmethod
+	def string(codes, strip=True):
+		text = ''.join(UNKNOWN if code is None else CHARS[code] for code in codes)
+		return text.rstrip() if strip else text
+
+
+def leaks(text):
+	"""Whether text is tiles in order or one tile repeated, so not words at all."""
+	codes = [CODES.get(char, 0) for char in re.findall(r"<\w+>|'[dlmrstv]|.", text)]
+	for i, code in enumerate(codes):
+		if CODES['A'] <= code < CODES['0'] and codes[i:i + 5] == list(range(code, code + 5)):
+			return True
+		if CODES['A'] <= code <= CODES['9'] and codes[i:i + 6] == [code] * 6:
+			return True
+	return False
+
+
+class Failure(Exception):
+	pass
+
+
+class Record:
+	"""What was seen during one scenario."""
+
+	def __init__(self):
+		self.shots, self.errors = [], []
+		self.lines, self.moving = [], []
+		self.fonts, self.counts, self.half = {}, {}, {}
+		self.frames = self.shaken = 0
+		self.last, self.runs = {}, {}
+		self.timing, self.covered, self.pressed = {}, set(), -99
+		self.lag = numpy.zeros((SCREEN_COLS * 6), int)
+		self.now = {row: ['', 0, False] for row in LINES}
+		self.box, self.still, self.paged = None, 0, None  # the box's pixels, for telling when it stops changing
+
+	def shoot(self, image, label, bad=False):
+		self.shots.append((image.convert('RGB').copy(), label, bad))
+
+	def count(self, kind):
+		self.counts[kind] = self.counts.get(kind, 0) + 1
+
+	def error(self, kind, text, image=None):
+		"""Count every case, but report a run of bad frames once, with a picture."""
+		self.count(kind)
+		again = self.frames - self.last.get(kind, -99) <= 1
+		self.last[kind] = self.frames
+		if again and kind != 'missing text':
+			self.runs[kind][1] += 1
+			return
+		run = self.runs[kind] = [f'frame {self.frames}: {kind}: {text}', 1]
+		self.errors.append(run)
+		if image and sum(kind in label for _, label, _ in self.shots) < 12:
+			self.shoot(image, f'{self.frames} {kind}', True)
+
+	def text(self):
+		return ' '.join(self.lines + [now[0] for now in self.now.values() if now[0]])
+
+	def follow(self, row, text, image):
+		"""Track a line as it is typed, and keep it once it is replaced."""
+		old, frames, jumped = self.now[row]
+		if text == old:
+			self.now[row][1] += 1
+			return
+		if old and not text.startswith(old):
+			if jumped and frames <= FLASH and self.frames - self.pressed > 12 and not old.startswith(text or ' '):
+				self.error('flash', f'line {row} showed {old!r} for {frames} frames', image)
+			# Half a letter can look like another one, such as c for o.
+			if frames > 2 or not text.startswith(old[:-2] or ' '):
+				self.moving.append([row, old, self.frames + SETTLE])
+		self.now[row] = [text, 1, len(text) > len(old) + 3]
+
+	def settle_lines(self, rows):
+		"""A line that scrolls up is still the same line, so only log it once."""
+		for item in self.moving[:]:
+			row, text, until = item
+			if row == LINES[1] and any(rows.get(other) == text for other in (13, 14, 15)):
+				self.moving.remove(item)
+			elif row == LINES[0] or self.frames > until:
+				# Anything replaced before this was read before it too.
+				for older in [other for other in self.moving if other[2] < until] + [item]:
+					self.moving.remove(older)
+					self.lines.append(older[1])
+				return self.settle_lines(rows)
+
+	def finish(self):
+		self.lines += [text for _, text, _ in self.moving] + [now[0] for now in self.now.values() if now[0]]
+
+
+class Smoke(Game):
+	"""A game that looks at the message box after every frame."""
+
+	def start_new_game(self):
+		self.fonts, self.record = Fonts(self), Record()
+		self.crashed, self.marks = [], []
+		self.tiles, self.attrs, self.box = [[]] * 18, [[]] * 18, False
+		self.boy.hook_register(*self.sym['Crash'], self.crashed.append, 1)
+		frames = []
+		self.boy.hook_register(*self.sym['HandleMap'], frames.append, None)
+		for i in range(2500):
+			self.boy.button('start' if i % 5 == 4 else 'a', 4)
+			self.tick(12)
+			if len(frames) > 3:
+				break
+		else:
+			raise RuntimeError('never reached the overworld')
+		self.boy.hook_deregister(*self.sym['HandleMap'])
+		self.tick(200)
+		self.intro = self.record
+		self.state = io.BytesIO()
+		self.boy.save_state(self.state)
+		self.write_mark()
+
+	def load(self, state=None):
+		state = state or self.state
+		state.seek(0)
+		self.boy.load_state(state)
+
+	def tick(self, frames=1):
+		for _ in range(frames):
+			self.boy.tick(1, True)
+			self.look()
+
+	def visible(self, row):
+		"""Tile ids and attributes of a screen row, as the LCD fetches them."""
+		memory = self.boy.memory
+		lcdc, y = memory[0xff40], row * 8
+		if lcdc & 0x20 and memory[0xff4a] <= y and memory[0xff4b] <= 7:
+			start, x = 0x9c00 if lcdc & 0x40 else 0x9800, 0
+			start += (y - memory[0xff4a]) // 8 * 32
+		else:
+			start = 0x9c00 if lcdc & 8 else 0x9800
+			start += (y + memory[0xff42] & 0xff) // 8 * 32
+			x = memory[0xff43] // 8
+		both = []
+		for bank in 0, 1:
+			cells = memory[bank, start:start + 32]
+			both.append((cells + cells)[x:x + SCREEN_COLS])
+		return both
+
+	def look(self):
+		record, memory, screen = self.record, self.boy.memory, self.boy.screen
+		record.frames += 1
+		if self.crashed:
+			raise Failure('the game crashed')
+		rows = {}
+		before = self.attrs
+		self.tiles, self.attrs = [None] * 18, [None] * 18
+		for row in range(BOX_TOP, 18):
+			self.tiles[row], self.attrs[row] = self.visible(row)
+		tiles = self.tiles
+		self.box = (tiles[16][0], tiles[17][0], tiles[17][19]) == tuple(map(CODES.get, '│└┘'))
+		pixels = screen.ndarray[BOX_TOP * 8:, :, 1]
+		content = pixels.copy()
+		content[40:, 144:152] = 0  # the blinking arrow
+		content = content.tobytes()
+		record.still = record.still + 1 if content == record.box else 0
+		record.box = content
+		paper = pixels[32:40, 8:152].max()
+		# While the screen shakes the lines cannot be read, so wait for it to stop.
+		edge = numpy.packbits(pixels[40:48, :8] < 80, axis=0, bitorder='little').tobytes()
+		shaken = self.box and paper > 200 and self.fonts.fixed.get(edge) != CODES['└']
+		record.shaken = record.shaken + 1 if shaken else 0
+		if shaken:
+			record.count('frames with the box moved')
+			if record.shaken == 60:
+				record.error('border', 'the corner was wrong for 60 frames', screen.image)
+			return
+		if self.box and paper > 200 and pixels.min() < 80:
+			covered = self.covered_rows()
+			for row in range(16, 12, -1):
+				if tiles[row][0] != CODES['│']:
+					break
+				if row in covered | record.covered:
+					record.count('lines hidden by a sprite')
+					rows[row] = record.now[row][0] if row in LINES else ''
+					continue
+				line = pixels[(row - BOX_TOP) * 8:(row - BOX_TOP) * 8 + 8, 8:152]
+				ink = numpy.packbits(line != paper, axis=0, bitorder='little')
+				banks = tuple(attr >> 3 & 1 for attr in self.attrs[row][1:19])
+				text, font = self.fonts.read(ink.tobytes(), banks)
+				if font == 'garbled' and before[row]:
+					# The map may have changed since these pixels were drawn.
+					text, font = self.fonts.read(ink.tobytes(), tuple(attr >> 3 & 1 for attr in before[row][1:19]))
+				if font:
+					record.fonts[font] = record.fonts.get(font, 0) + 1
+				if font == 'partial':
+					record.half[row] = record.half.get(row, 0) + 1
+					record.count('half a letter shown')
+				else:
+					record.half[row] = 0
+				if font in ('fixed', 'narrow') and UNKNOWN not in text and line[line != paper].max() > 80:
+					record.error('text colour', f'row {row} reads {text!r}', screen.image)
+				if font == 'garbled' or leaks(text) or record.half[row] > 3:
+					record.error('garbled', f'row {row} reads {text!r}', screen.image)
+				# A menu drawn over the box starts at its left border.
+				rows[row] = text.split('│')[0].split('─')[0].rstrip()
+			record.covered = covered
+			self.compare_maps(record, screen)
+			self.compare_tiles(record, screen)
+			self.check_mirrored(record, screen)
+			if record.still == PAGE and content != record.paged:
+				record.paged = content
+				record.shoot(screen.image, f'{record.frames}')
+		else:
+			record.lag[:] = 0
+		for row in LINES:
+			record.follow(row, rows.get(row, ''), screen.image)
+		record.settle_lines(rows)
+
+	def covered_rows(self):
+		"""Text rows with a sprite in front, which would spoil the reading."""
+		memory, rows = self.boy.memory, set()
+		size = 16 if memory[0xff40] & 4 else 8
+		oam = memory[0xfe00:0xfea0]
+		for y, x in zip(oam[::4], oam[1::4]):
+			if 0 < x < 168:
+				rows |= {row for row in range(13, 17) if row * 8 < y - 16 + size and y - 16 < row * 8 + 8}
+		return rows
+
+	def compare_maps(self, record, screen):
+		"""The box on screen should catch up with wTilemap and wAttrmap."""
+		wanted = []
+		for name in 'wTilemap', 'wAttrmap':
+			where = self.address(name)
+			bank, where = where if isinstance(where, tuple) else (0, where)
+			where += BOX_TOP * SCREEN_COLS
+			wanted.append(numpy.array(self.boy.memory[bank, where:where + SCREEN_COLS * 6]))
+		shown = [numpy.array(sum(rows[BOX_TOP:], [])) for rows in (self.tiles, self.attrs)]
+		wrong_tile, wrong_bank = wanted[0] != shown[0], (wanted[1] ^ shown[1]) & 8 != 0
+		torn = (wrong_bank & ~wrong_tile)[SCREEN_COLS:-SCREEN_COLS]
+		if torn.any():
+			record.count('bank bit out of step')
+		record.lag = numpy.where(wrong_tile | wrong_bank, record.lag + 1, 0)
+		late = numpy.flatnonzero(record.lag == SETTLE)
+		if len(late):
+			row, col = divmod(int(late[0]), SCREEN_COLS)
+			record.error('stale map', f'{len(late)} cells, first at row {row + BOX_TOP} column {col}, differ from wTilemap '
+				f'or wAttrmap after {SETTLE} frames', screen.image)
+
+	def check_mirrored(self, record, screen):
+		"""Attributes left over from another screen show as flipped letters."""
+		cells = [(row, tile) for row in range(BOX_TOP) for tile, attr in zip(*self.visible(row))
+			if attr & 0x68 in (0x20, 0x40, 0x60) and CODES['A'] <= tile <= CODES['9']]
+		if cells:
+			record.error('mirrored letters', f'{len(cells)} cells, first on row {cells[0][0]}', screen.image)
+
+	def compare_tiles(self, record, screen):
+		"""Nothing else on screen may use the tiles that letters are drawn into."""
+		letters = {tile for row in range(13, 17) for tile, attr in zip(self.tiles[row][1:19], self.attrs[row][1:19])
+			if attr & 8 and tile >= 0x80}
+		if not letters:
+			return
+		others = set()
+		for row in range(BOX_TOP):
+			others |= {tile for tile, attr in zip(*self.visible(row)) if attr & 8}
+		memory = self.boy.memory
+		tall = memory[0xff40] & 4
+		sprites = set()
+		oam = memory[0xfe00:0xfea0]
+		for y, x, tile, attr in zip(oam[::4], oam[1::4], oam[2::4], oam[3::4]):
+			if 0 < y < 160 and 0 < x < 168 and attr & 8:
+				sprites |= {tile & 0xfe, tile | 1} if tall else {tile}
+		for kind, used in ('map', others), ('sprite', sprites):
+			if used & letters:
+				record.error(f'{kind} shares text tiles', ' '.join(f'{tile:02x}' for tile in sorted(used & letters)), screen.image)
+
+	def screen_text(self):
+		"""The whole screen as 18 strings, for finding a menu cursor."""
+		pixels, text = self.boy.screen.ndarray[:, :, 1], []
+		for row in range(18):
+			line = numpy.packbits(pixels[row * 8:row * 8 + 8] < 100, axis=0, bitorder='little')
+			text.append(self.fonts.read(line.tobytes(), tuple(attr >> 3 & 1 for attr in self.visible(row)[1]))[0])
+		return text
+
+	# Driving the game
+
+	def snap(self, label):
+		self.record.shoot(self.boy.screen.image, label)
+
+	def wait(self, done, limit=600, what='it'):
+		"""done is a condition, or text that should turn up."""
+		check = done if callable(done) else lambda: done in self.record.text()
+		for _ in range(limit):
+			if check():
+				return
+			self.tick()
+		raise Failure(f'still waiting for {what if callable(done) else repr(done)} after {limit} frames')
+
+	def hit(self, button, frames=3):
+		self.record.pressed = self.record.frames
+		self.boy.button(button, frames)
+
+	def press(self, *buttons, after=20):
+		for button in buttons:
+			self.hit(button)
+			self.tick(after)
+
+	def mash(self, done, limit=3000, what='it', button='a'):
+		"""Go through text like a player, pressing once each box is finished."""
+		check = done if callable(done) else lambda: done in self.record.text()
+		quiet = 0
+		for _ in range(limit):
+			if check():
+				return
+			prompt = self.box and self.tiles[17][18] == CODES['▼']
+			quiet += 1
+			if self.record.still >= (12 if prompt else 45) and quiet > 12:
+				self.hit(button)
+				quiet = 0
+			self.tick()
+		raise Failure(f'still waiting for {what if callable(done) else repr(done)} after {limit} frames')
+
+	# Scripts of our own, put in a ROM bank the game leaves empty
+
+	def write_mark(self):
+		used = {bank for bank, _ in self.sym.values()}
+		self.bank = max(set(range(self.boy.memory[0x148] and 2 << self.boy.memory[0x148])) - used)
+		self.free = 0x4000
+		self.mark = self.write([0xc9])
+		self.boy.hook_register(self.bank, self.mark, self.marks.append, 1)
+
+	def write(self, data):
+		start = self.free
+		self.boy.memory[self.bank, start:start + len(data)] = data
+		self.free += len(data)
+		return start
+
+	def text(self, *lines):
+		"""Write text given as ('text', 'Hello'), ('line', 'there'), 'done'."""
+		data = []
+		for line in lines:
+			data += encode('<' + line.upper() + '>') if isinstance(line, str) else encode(TEXT[line[0]]) + encode(line[1])
+		return self.write(data)
+
+	def script(self, *commands):
+		"""Run commands like ('writetext', address) on the map, then mark the end."""
+		data = []
+		for command in commands + (('callasm', (self.bank, self.mark)), 'end'):
+			name, *values = (command,) if isinstance(command, str) else command
+			data.append(COMMANDS[name])
+			for value in values:
+				if isinstance(value, tuple):
+					data += value[0], value[1] & 0xff, value[1] >> 8
+				else:
+					data += [value] if value < 0x100 else [value & 0xff, value >> 8]
+		self.marks.clear()
+		self.sym['TextSmokeScript'] = self.bank, self.write(data)
+		self.run_script('TextSmokeScript')
+
+	def special(self, name):
+		return 'special', (self.sym[name + 'Special'][1] - self.sym['SpecialsPointers'][1]) // 3
+
+	def ended(self):
+		return bool(self.marks)
+
+	def cursor_at(self, item):
+		# A party icon may sit between the cursor and the name.
+		return any(re.search('▶' + UNKNOWN + '?[ ' + UNKNOWN + ']{0,3}' + re.escape(item), row) for row in self.screen_text())
+
+	def on_map(self):
+		return not self.box and self.record.still > 60 and not self.cursor_at('')
+
+	def choose(self, item, button='down', tries=12):
+		"""Move a menu cursor to an item, however the menu is ordered."""
+		for _ in range(tries):
+			if self.cursor_at(item):
+				self.tick(12)
+				return self.press('a')
+			self.press(button, after=10)
+		self.snap(f'no {item}')
+		raise Failure(f'no {item!r} in the menu')
+
+	def still_map(self):
+		"""The screen without sprites, taken on the side so the game never notices."""
+		state = io.BytesIO()
+		self.boy.save_state(state)
+		self.boy.memory[0xff40] &= ~2
+		self.boy.tick(1, True)
+		pixels = self.boy.screen.ndarray[:, :, :3].copy()
+		self.load(state)
+		return pixels
+
+	def map_looks(self):
+		"""Every look of each map tile over a while, since some are animated."""
+		looks = [set() for _ in range(18 * SCREEN_COLS)]
+		for _ in range(24):
+			pixels = self.still_map()
+			for i, look in enumerate(looks):
+				y, x = i // SCREEN_COLS * 8, i % SCREEN_COLS * 8
+				look.add(pixels[y:y + 8, x:x + 8].tobytes())
+			self.tick(8)
+		return looks
+
+	def same_map(self, before, what):
+		changed = [i for i, (old, new) in enumerate(zip(before, self.map_looks())) if not new <= old]
+		if changed:
+			row, col = divmod(changed[0], SCREEN_COLS)
+			self.record.error('map changed', f'{len(changed)} tiles after {what}, first at row {row} column {col}',
+				self.boy.screen.image)
+
+	def walk_looks(self):
+		"""The player's walking pictures, taken from a copy of the game."""
+		state, looks = io.BytesIO(), set()
+		self.boy.save_state(state)
+		for button in 'left', 'right', 'up', 'down':
+			self.boy.button(button, 4)
+			for _ in range(24):
+				self.boy.tick(1, True)
+				looks.add(self.boy.screen.ndarray[60:80, 64:80, :3].tobytes())
+		self.load(state)
+		return looks
+
+	# Setting up
+
+	def poke(self, name, *values):
+		where = self.address(name)
+		for i, value in enumerate(values):
+			if isinstance(where, tuple):
+				self.boy.memory[where[0], where[1] + i] = value
+			else:
+				self.boy.memory[where + i] = value
+
+	def add(self, species, level=40, moves=(), **fields):
+		"""Add a Digimon to the party. Fields are names from party_struct."""
+		species = MONS[species]
+		slot = self.get('wPartyCount') + 1
+		self.script(*(('loadmem', self.sym[name][1], value) for name, value in (('wMonType', 0),
+			('wCurPartySpecies', species & 0xff), ('wCurPartyLevel', level), ('wCurForm', species >> 8 << 5 | 1))),
+			('callasm', self.sym['TryAddMonToParty']))
+		self.wait(self.ended)
+		self.tick(30)
+		if self.get('wPartyCount') != slot:
+			raise Failure('the party did not grow')
+		if moves:
+			self.poke(f'wPartyMon{slot}Moves', *([MOVES[move] for move in moves] + [0] * 4)[:4])
+			self.poke(f'wPartyMon{slot}PP', *([20] * len(moves) + [0] * 4)[:4])
+		for name, value in fields.items():
+			self.poke(f'wPartyMon{slot}{name}', *(value if isinstance(value, tuple) else (value,)))
+
+	def fill(self, pocket, *items):
+		"""Put (item, quantity) pairs in a pocket of the bag."""
+		self.poke(f'wNum{pocket}', len(items), *sum(((ITEMS[item], count) for item, count in items), ()), 0xff)
+
+	def fight(self, species, level, moves):
+		"""Start a wild battle against a Digimon with the given moves."""
+		species = MONS[species]
+		for name, value in (('wOtherTrainerClass', 0), ('wTempWildMonSpecies', species & 0xff),
+				('wWildMonForm', species >> 8 << 5 | 1), ('wCurPartyLevel', level), ('wBattleType', 0)):
+			self.set(name, value)
+		self.script('randomwildmon', 'startbattle', 'reloadmapafterbattle')
+		self.wait(lambda: self.get('wEnemyMonLevel') == level, 900, 'the battle')
+		self.poke('wEnemyMonMoves', *([MOVES[move] for move in moves] + [0] * 4)[:4])
+
+
+	def go(self, place, x, y):
+		self.script(('warp', *MAPS[place], x, y))
+		self.wait(self.ended, 900, 'the warp')
+		self.tick(30)
+		self.wait(lambda: self.boy.memory[0xff4a] >= HEIGHT, 900, 'the name of the place to go away')
+		self.tick(30)
+
+	def battle_menu(self, item):
+		self.mash(lambda: self.cursor_at('Fight') or self.cursor_at('Bag') or self.cursor_at('Run')
+			or self.cursor_at('<PK>'), what='the battle menu')
+		self.press('up', 'left', *{'Fight': (), 'PkMn': ('right',), 'Bag': ('down',), 'Run': ('down', 'right')}[item], after=6)
+		self.press('a')
+
+	def attack(self, move):
+		self.battle_menu('Fight')
+		self.tick(20)
+		icon = self.boy.screen.ndarray[72:80, 8:56, :3].astype(int)
+		if (icon.max(axis=2) - icon.min(axis=2)).max() < 40:
+			self.record.error('no colour', 'the move type icon is black and white', self.boy.screen.image)
+		self.choose(move)
+
+	def use(self, item, target=None):
+		"""Use something from the bag pocket that is open."""
+		self.choose(item)
+		self.choose('Use')
+		if target:
+			self.tick(60)
+			self.choose(target)
+
+	def forget(self, move):
+		"""Say yes to forgetting a move, then pick it."""
+		self.mash(lambda: self.cursor_at('Yes'), what='the question')
+		self.press('a')
+		self.mash(lambda: self.cursor_at('') and not self.cursor_at('Yes'), what='the move list')
+		self.tick(30)
+		self.snap('move list')
+		self.choose(move)
+
+	def back(self, item):
+		self.mash(lambda: self.cursor_at(item), what=f'the menu with {item}', button='b')
+
+	def leave(self):
+		"""Back out of every menu to the map."""
+		for _ in range(8):
+			if self.on_map():
+				return
+			self.press('b', after=80)
+		raise Failure('the menus did not close')
+
+
+MAPS = read_constants('constants/map_constants.asm')
+MONS = read_constants('constants/pokemon_constants.asm')
+MOVES = read_constants('constants/move_constants.asm')
+ITEMS = read_constants('constants/item_constants.asm')
+TRAINERS = read_constants('constants/trainer_constants.asm')
+MARTS = read_constants('constants/mart_constants.asm')
+PHONE = read_constants('constants/phone_constants.asm')
+FLAGS = read_constants('constants/ram_constants.asm')
+
+
+# Scenarios. Each starts in the player's room, ends back on the map, and
+# returns text that must have been shown.
+
+SPEED_TEXT = 'Growlmon fired off', 'a great big ember.'
+
+
+def paragraphs(game):
+	"""Scrolling, a new paragraph, numbers and symbols, all in one message."""
+	text = game.text(('text', 'The first line and'), ('line', 'the second line,'), ('cont', 'then a third one.'),
+		('cont', 'A fourth scrolls.'), ('para', 'New paragraph!'), ('line', '×99 is 1234567890.'),
+		('para', "It's Prof.Gennai's"), ('line', "and we'll say 50%…"), 'done')
+	game.script('opentext', ('writetext', text), 'waitbutton', 'closetext')
+	game.mash(game.ended)
+	return ('The first line and the second line, then a third one. A fourth scrolls. New paragraph! '
+		"×99 is 1234567890. It's Prof.Gennai's and we'll say 50%…"),
+
+
+def sign(game):
+	"""A real sign and a person outside, with moving people and water near."""
+	game.go('NEW_BARK_TOWN', 8, 9)
+	game.press('up', after=30)
+	before = game.map_looks()
+	game.press('a')
+	game.mash(lambda: not game.box, what='the sign to close')
+	game.tick(30)
+	game.same_map(before, 'the sign')
+	game.press('left', after=10)
+	game.press('left', after=30)
+	game.press('left', after=30)
+	game.press('up', after=30)
+	game.snap('by the teacher')
+	before = game.map_looks()
+	game.press('a')
+	game.mash(lambda: not game.box, what='the talk to end')
+	game.tick(30)
+	game.same_map(before, 'talking')
+	game.go('PLAYERS_HOUSE_2F', *game.home)
+	return 'New Bark Town',
+
+
+def yes_no(game):
+	ask = game.text(('text', 'Do you want to'), ('line', 'answer this?'), 'done')
+	yes = game.text(('text', 'You said yes.'), 'done')
+	no = game.text(('text', 'You said no.'), 'done')
+	game.script('opentext', ('writetext', ask), 'yesorno', ('writetext', yes), 'waitbutton',
+		('writetext', ask), 'yesorno', ('writetext', no), 'waitbutton', 'closetext')
+	for answer in 'a', 'b':
+		game.mash(lambda: game.cursor_at('Yes'), what='the menu')
+		game.tick(20)
+		game.snap('menu')
+		game.press(answer)
+		game.mash('You said yes.' if answer == 'a' else 'You said no.')
+	game.mash(game.ended)
+	return 'Do you want to answer this? You said yes. Do you want to answer this? You said no.',
+
+
+def mart(game):
+	game.poke('wMoney', 0x05, 0, 0)
+	game.script('opentext', ('pokemart', 0, MARTS['MART_CHERRYGROVE_DEX']), 'closetext')
+	game.wait('help you?')
+	game.tick(60)
+	game.choose('Buy')
+	game.tick(90)
+	game.snap('list')
+	game.press('a', after=60)
+	game.snap('quantity')
+	game.press('up', after=20)
+	game.press('up', after=20)
+	game.press('a', after=30)
+	game.wait('will be ¥')
+	game.tick(60)
+	game.press('a')
+	game.mash('Thank you!')
+	game.tick(90)
+	game.snap('after buying')
+	for _ in range(6):
+		game.press('b', after=60)
+		if game.cursor_at('Buy'):
+			break
+	game.mash(game.on_map, what='the shop to close', button='b')
+	return 'How many?', '3 Digi Balls will be ¥600.', 'Here you are. Thank you!', 'Please come again!'
+
+
+def items(game):
+	game.script('opentext', ('verbosegiveitem', ITEMS['RARE_CANDY'], 5), ('verbosegiveitem', ITEMS['POKE_BALL'], 12),
+		('verbosegiveitem', ITEMS['POTION'], 1), 'closetext')
+	game.mash(game.ended)
+	return 'gained 5 Rare Candies.', 'gained 12 Digi Balls.', 'gained Potion.', 'put the Potion in the Med.Pocket.'
+
+
+def phone(game):
+	game.set('wSpecialPhoneCallID', PHONE['SPECIALCALL_WORRIED'])
+	game.hit('left', 20)
+	game.wait(lambda: game.box, 900, 'the call')
+	game.mash(lambda: game.cursor_at('Yes'), what='the question')
+	game.snap('question')
+	game.press('a')
+	game.mash(game.on_map, what='the call to end')
+	game.hit('right', 20)
+	game.tick(60)
+	return 'Hello?', 'Should I save it?'
+
+
+def pc(game):
+	game.script('opentext', game.special('Special_PlayersHousePC'), 'closetext')
+	game.mash(lambda: game.cursor_at(''), what='the PC menu')
+	game.tick(30)
+	game.snap('menu')
+	game.press('a', after=90)
+	game.snap('first item')
+	game.press('b', after=60)
+	for _ in range(8):
+		if game.ended():
+			break
+		game.press('b', after=60)
+	game.wait(game.ended)
+	return 'turned on the PC.', 'What do you want to do?'
+
+
+def save(game):
+	game.press('start', after=60)
+	game.choose('Save')
+	game.wait('save the game?')
+	game.tick(40)
+	game.snap('question')
+	game.press('a')
+	game.mash('the game.', what='saving')
+	game.tick(30)
+	game.mash(lambda: not game.box, what='the box to close')
+	return 'Would you like to save the game?', 'saved the game.'
+
+
+def egg(game):
+	game.add('NYOKOMON', 1, Happiness=0)
+	game.poke('wPartyMon1IsEgg', game.get('wPartyMon1IsEgg') | 0x40)
+	game.script(('callasm', game.sym['OverworldHatchEgg']))
+	game.mash('nickname')
+	game.tick(60)
+	game.snap('nickname')
+	game.press('b')
+	game.wait(game.ended, 900, 'the map')
+	return 'Huh?', 'Nyokomon came out of its Egg!'
+
+
+def bag(game):
+	"""Healing, a level, a new move and an evolution, all from the bag."""
+	game.add('KIMERAMON', 43, ['SCRATCH', 'LEER', 'BITE', 'GUST'], HP=(0, 9))
+	game.add('NYOKOMON', 6, ['ABSORB', 'GROWL'])
+	game.fill('Items', ('REPEL', 2))
+	game.fill('Medicine', ('POTION', 3), ('RARE_CANDY', 5))
+	game.press('start', after=60)
+	game.choose('Bag')
+	game.tick(90)
+	game.choose('Repel')
+	game.choose('Use')
+	game.mash('used the', what='the Repel')
+	game.back('Repel')
+	game.press('right', after=60)
+	game.use('Potion', 'Kimeramon')
+	game.mash('recovered')
+	game.back('Potion')
+	game.use('Rare Candy', 'Kimeramon')
+	game.mash('Should it forget')
+	game.forget('Leer')
+	game.back('Rare Candy')
+	game.use('Rare Candy', 'Nyokomon')
+	game.mash('is evolving!')
+	game.mash('evolved into')
+	game.back('Rare Candy')
+	game.leave()
+	return ('Repels weak Digi- mon for 100 steps.', 'Kimeramon recovered', 'Kimeramon grew to level 44!',
+		'Kimeramon wants to learn Crunch!', 'forgot Leer.', 'Kimeramon learned Crunch!', 'What? Nyokomon is evolving!')
+
+
+def party(game):
+	"""Giving and taking an item, and swapping one for another."""
+	game.add('KIMERAMON')
+	game.add('NYOKOMON', 6)
+	game.fill('Items', ('NUGGET', 5), ('LEFTOVERS', 5))
+	game.press('start', after=60)
+	game.choose('Digimon')
+	game.tick(90)
+	for item in 'Nugget', 'Leftovers':
+		game.choose('Kimeramon')
+		game.choose('Item')
+		game.choose('Give')
+		game.tick(60)
+		game.choose(item)
+		game.mash(lambda: game.cursor_at('Kimeramon') or game.cursor_at('Yes'), what='the party')
+		if game.cursor_at('Yes'):
+			game.press('a')
+			game.mash(lambda: game.cursor_at('Kimeramon'), what='the party')
+	game.choose('Kimeramon')
+	game.choose('Item')
+	game.choose('Take')
+	game.mash(lambda: game.cursor_at('Kimeramon'), what='the party')
+	game.leave()
+	return 'Made Kimeramon hold Nugget.', 'Took'
+
+
+def wild(game):
+	"""Ability pop-ups, stat changes, switching and a catch."""
+	game.add('KIMERAMON', 43, ['GROWL', 'TACKLE', 'BITE', 'GUST'], Ability=0x20)
+	game.add('NYOKOMON', 20, ['ABSORB', 'GROWL'])
+	game.fill('Balls', ('MASTER_BALL', 5))
+	game.fight('KIMERAMON', 30, ['LEER', 'GROWL'])
+	game.attack('Growl')
+	game.battle_menu('PkMn')
+	game.tick(60)
+	game.choose('Nyokomon')
+	game.choose('Switch')
+	game.battle_menu('Bag')
+	game.tick(60)
+	game.snap('bag')
+	for _ in range(4):
+		if game.cursor_at('Master Ball'):
+			break
+		game.press('right', after=40)
+	game.use('Master Ball')
+	game.mash('caught!')
+	game.mash(lambda: game.cursor_at('Yes'), what='the nickname')
+	game.press('b')
+	game.wait(game.ended, 900, 'the map')
+	return ('A wild Kimeramon appeared!', 'Go! Kimeramon!', 'Kimeramon used Growl!', "Attack fell!", 'Go! Nyokomon!',
+		'was caught!')
+
+
+def win(game):
+	"""Knocking out a wild Digimon, experience, a level and a new move."""
+	game.add('KIMERAMON', 43, ['GROWL', 'TACKLE', 'BITE', 'GUST'], Exp=tuple((5 * 44 ** 3 // 4 - 1).to_bytes(3, 'big')))
+	game.fight('NYOKOMON', 20, ['GROWL'])
+	game.attack('Bite')
+	game.mash('Should it forget')
+	game.forget('Growl')
+	game.mash(game.ended)
+	return ('Kimeramon used Bite!', 'The foe Nyokomon fainted!', 'Kimeramon gained', 'Kimeramon grew to level 44!',
+		'Kimeramon learned Crunch!')
+
+
+def faint(game):
+	"""Losing a Digimon, sending out the next and running away."""
+	game.add('NYOKOMON', 5, ['GROWL'], HP=(0, 1))
+	game.add('KIMERAMON', 60, ['GROWL', 'TACKLE'])
+	game.fight('KIMERAMON', 30, ['TACKLE'])
+	game.attack('Growl')
+	game.mash(lambda: game.cursor_at('Yes'), what='the question')
+	game.press('a', after=60)
+	game.choose('Kimeramon')
+	game.press('a')
+	game.battle_menu('Run')
+	game.mash(game.ended)
+	return 'Nyokomon fainted!', 'Go! Kimeramon!', 'Got away safely!'
+
+
+def trainer(game):
+	# The speech has to be in the bank of the map's scripts.
+	speech = game.sym['InitialRadioText1'][1]
+	game.add('KIMERAMON', 90, ['BITE', 'TACKLE'])
+	game.script(('loadtrainer', TRAINERS['YOUNGSTER'], TRAINERS['JOEY2']), ('winlosstext', speech, speech),
+		'startbattle', 'reloadmapafterbattle')
+	for _ in range(6):
+		game.mash(lambda: game.ended() or game.cursor_at('Fight') or game.cursor_at('Yes'), what='the next turn')
+		if game.ended():
+			break
+		if game.cursor_at('Yes'):
+			game.press('b')
+		else:
+			game.attack('Bite')
+	game.wait(game.ended)
+	return 'wants to battle!', "Prof.Oak's Digimon Talk! Please tune in next time!", 'for winning!'
+
+
+def intro(game):
+	"""The options, the clock and the welcome, seen while starting the game."""
+	return ('Natures raise one stat but lower another by 10%.', 'What time is it? How many minutes? Whoa!',
+		'Hello! Sorry to keep you waiting! Welcome to the world of Digimon!', 'many mysteries to solve.',
+		'A world of dreams and adventures with Digimon awaits! Let\'s go! I\'ll be seeing you later!')
+
+
+def speeds(game):
+	"""How long two full lines take at each text speed, with no button held."""
+	text = game.text(('text', SPEED_TEXT[0]), ('line', SPEED_TEXT[1]), 'done')
+	state = io.BytesIO()
+	game.boy.save_state(state)
+	for speed in 'SLOW_TEXT', 'MED_TEXT', 'FAST_TEXT', 'INST_TEXT', 'held':
+		game.load(state)
+		game.tick()
+		options = game.get('wOptions1') & ~(FLAGS['INST_TEXT'] | 1 << FLAGS['NO_TEXT_SCROLL'])
+		game.set('wOptions1', options | FLAGS.get(speed, FLAGS['SLOW_TEXT']))
+		game.script('opentext', ('writetext', text), 'waitbutton', 'closetext')
+		game.wait(lambda: game.box, what='the box')
+		opened = game.record.frames
+		if speed == 'held':
+			game.hit('a', 300)
+		game.wait(lambda: game.record.now[14][0], what='the first letter')
+		first = game.record.frames
+		game.wait(lambda: game.record.now[16][0] == SPEED_TEXT[1], what='the last letter')
+		game.record.timing[speed] = first - opened, game.record.frames - first
+		game.tick(20)
+		game.snap(speed)
+		game.boy.button_release('a')
+		game.tick(5)
+		game.mash(game.ended)
+		game.tick(30)
+	return ' '.join(SPEED_TEXT),
+
+
+def picture(game):
+	"""A Digimon's picture on the map, over text that asks a question."""
+	ask = game.text(('text', 'Will you take the'), ('line', 'Digimon Kimeramon?'), 'done')
+	after = game.text(('text', 'It looks pleased!'), 'done')
+	game.script('reanchormap', ('pokepic', MONS['KIMERAMON'], 1), ('cry', MONS['KIMERAMON'], 1), 'waitbutton',
+		'closepokepic', 'opentext', ('writetext', ask), 'yesorno', ('writetext', after), 'waitbutton', 'closetext')
+	game.tick(40)
+	game.snap('picture')
+	game.mash(lambda: game.cursor_at('Yes'), what='the menu')
+	game.press('a')
+	game.mash(game.ended)
+	return 'Will you take the Digimon Kimeramon? It looks pleased!',
+
+
+def center(game):
+	"""Healing at the counter, among people and the healing machine."""
+	game.add('KIMERAMON', HP=(0, 9))
+	game.go('CHERRYGROVE_POKECENTER_1F', 5, 3)
+	game.press('up', after=30)
+	before = game.map_looks()
+	game.press('a')
+	game.mash(game.on_map, 5000, what='the nurse to finish')
+	game.same_map(before, 'healing')
+	game.go('PLAYERS_HOUSE_2F', *game.home)
+	return ()
+
+
+def screens(game):
+	"""Full screens opened from the menu, then text on the map again."""
+	game.add('KIMERAMON')
+	game.press('start', after=60)
+	game.choose('Digimon')
+	game.tick(60)
+	game.choose('Kimeramon')
+	game.choose('Summary')
+	game.tick(120)
+	for page in range(4):
+		game.snap(f'summary {page}')
+		game.press('right', after=60)
+	game.back('Kimeramon')
+	game.back('Digimon')
+	game.choose('Options')
+	game.tick(90)
+	game.snap('options')
+	game.back('Options')
+	game.leave()
+	text = game.text(('text', 'Back on the map,'), ('line', 'safe and sound.'), 'done')
+	game.script('opentext', ('writetext', text), 'waitbutton', 'closetext')
+	game.mash(game.ended)
+	return 'Choose a Digimon.', 'Back on the map, safe and sound.',
+
+
+SCENARIOS = [intro, speeds, paragraphs, sign, yes_no, mart, items, phone, pc, save, egg, bag, party, wild, win, faint, trainer, picture, center,
+	screens]
+
+
+def run(game, scenario, delay=0):
+	"""Play one scenario and check that the map is as it was."""
+	record = game.record = Record()
+	if scenario is intro:
+		record = game.record = game.intro
+	game.load()
+	game.tick(delay)
+	game.crashed.clear()
+	game.free = game.mark + 1
+	game.snap('start')
+	before, walk = game.map_looks(), game.walk_looks()
+	expected = ()
+	try:
+		expected = scenario(game)
+		game.tick(60)
+		game.same_map(before, f'{scenario.__name__}')
+		if not game.walk_looks() <= walk:
+			record.error('sprite', 'the player looks different when walking')
+	except Failure as failure:
+		record.error('stopped', str(failure), game.boy.screen.image)
+	record.finish()
+	seen = ' '.join(record.text().replace(UNKNOWN, '').split())
+	for text in expected:
+		if text not in seen:
+			record.error('missing text', repr(text))
+	return record
+
+
+def save_sheet(record, path):
+	shots = record.shots
+	sheet = Image.new('RGB', (WIDTH * PER_ROW, (HEIGHT + 12) * max(1, -(-len(shots) // PER_ROW))))
+	draw = ImageDraw.Draw(sheet)
+	for i, (image, label, bad) in enumerate(shots):
+		x, y = i % PER_ROW * WIDTH, i // PER_ROW * (HEIGHT + 12)
+		sheet.paste(image, (x, y))
+		draw.text((x + 2, y + HEIGHT), label, fill='red' if bad else 'white')
+	sheet.save(path)
+
+
+def main():
+	parser = argparse.ArgumentParser()
+	parser.add_argument('rom')
+	parser.add_argument('outdir')
+	parser.add_argument('--part', default='1/1')
+	parser.add_argument('--only', help='comma-separated scenarios to run')
+	parser.add_argument('--delay', type=int, default=0, help='frames to wait first, for other random numbers')
+	parser.add_argument('--quiet', action='store_true', help='leave out the text that was read')
+	args = parser.parse_args()
+	part, parts = map(int, args.part.split('/'))
+	names = args.only.split(',') if args.only else [scenario.__name__ for scenario in SCENARIOS][part - 1::parts]
+	os.makedirs(args.outdir, exist_ok=True)
+	game = Smoke(args.rom)
+	game.home = game.get('wXCoord'), game.get('wYCoord')
+	bad = 0
+	for name in names:
+		record = run(game, globals()[name], args.delay)
+		save_sheet(record, os.path.join(args.outdir, f'{name}.png'))
+		with open(os.path.join(args.outdir, f'{name}.txt'), 'w', encoding='utf-8') as f:
+			f.write('\n'.join(record.lines) + '\n')
+		bad += bool(record.errors)
+		print(f'{"FAIL" if record.errors else "ok  "} {name}: {record.frames} frames, lines {record.fonts}, {record.counts}')
+		if record.timing:
+			print('     frames from the box to the first letter, and to the last:', record.timing)
+		for error, frames in record.errors[:SHOWN]:
+			print(f'     {error}' + f' ({frames} times in a row)' * (frames > 1))
+		if len(record.errors) > SHOWN:
+			print(f'     and {len(record.errors) - SHOWN} more')
+		if not args.quiet:
+			print('    ', ' / '.join(record.lines))
+	raise SystemExit(bool(bad))
+
+
+if __name__ == '__main__':
+	main()

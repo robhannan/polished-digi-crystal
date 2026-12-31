@@ -718,6 +718,7 @@ INCLUDE "engine/items/type_chart.asm"
 SECTION "VWF", ROMX
 
 INCLUDE "engine/gfx/vwf.asm"
+INCLUDE "engine/gfx/narrow_text.asm"
 
 
 SECTION "Dynamic Pals System", ROMX

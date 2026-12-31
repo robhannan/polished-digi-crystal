@@ -488,8 +488,8 @@ Bird_keeperVance1BeatenText:
 
 BirdKeeperVanceLegendaryBirdsText:
 	text "Mileniumon,"
-	line "MMileniumn and"
-	cont "ZMileniumn are"
+	line "Valkyrimon and"
+	cont "Phoenixmon are"
 
 	para "the three legend-"
 	line "ary bird #mon."

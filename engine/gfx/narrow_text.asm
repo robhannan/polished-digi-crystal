@@ -1,0 +1,824 @@
+; Message box text in the variable-width font.
+;
+; The two text lines of a message box (rows 14 and 16) hold a fixed grid of
+; bank 1 tiles, one set of 18 tiles per line. Letters are drawn into those
+; tiles, so the tilemap does not change while a line is being printed.
+
+DEF NARROW_TILEMAP_TO_ATTRMAP EQUS "(wAttrmap - wTilemap)"
+
+GetNarrowTileBase:
+; Return the first of the two sets of line tiles in a and b.
+; Battles keep Pokémon animation frames where the overworld's set would go, and
+; Bill's PC has its icons there.
+	ld a, [wNarrowTextInPC]
+	and a
+	ld b, NARROW_PC_TEXT_TILE
+	ld a, b
+	ret nz
+	ldh a, [rWBK]
+	push af
+	ld a, BANK(wBattleMode)
+	ldh [rWBK], a
+	ld a, [wBattleMode]
+	and a
+	ld b, NARROW_TEXT_TILE
+	jr z, .got_base
+	ld b, NARROW_BATTLE_TEXT_TILE
+.got_base
+	pop af
+	ldh [rWBK], a
+	ld a, b
+	ret
+
+_StartNarrowText::
+; Prepare both lines of the message box for narrow text. If they already are,
+; then this is a continuation, and what they show is kept.
+	push hl
+	push de
+	push bc
+	call GetNarrowTileBase
+	xor a
+	ld [wNarrowTextPos], a
+	ld [wNarrowTextPos + 1], a
+	ld a, [wNarrowTextCells]
+	and a
+	jr z, .start
+	hlcoord TEXTBOX_INNERX, TEXTBOX_INNERY, wAttrmap
+	bit B_BG_BANK1, [hl]
+	jr z, .start
+	lda_coord TEXTBOX_INNERX, TEXTBOX_INNERY
+	sub b
+	jr z, .done
+	cp TEXTBOX_INNERW
+	jr z, .done
+.start
+	ldh a, [hBGMapMode]
+	push af
+	xor a
+	assert NO_BG_MAP_TRANSFER == 0
+	ldh [hBGMapMode], a
+	; Take any old line tiles off the screen, if they are about to be hidden.
+	call IsTextInstant
+	jr nz, .cleared
+	ld a, [wNarrowTextCells]
+	and a
+	jr z, .cleared
+	push bc
+	farcall CopyTextboxRowsAtOnce
+	pop bc
+.cleared
+	ld a, b
+	push af
+	ld c, TEXTBOX_INNERW * 2
+	call BlankNarrowTiles
+	pop af
+	hlcoord TEXTBOX_INNERX, TEXTBOX_INNERY
+	call PlaceNarrowTileRow
+	hlcoord TEXTBOX_INNERX, TEXTBOX_INNERY + 2
+	call PlaceNarrowTileRow
+	pop af
+	call ShowNarrowTextLines
+.done
+	jmp PopBCDEHL
+
+_NextNarrowTextLine::
+; After scrolling, give the bottom line the set of tiles the top one isn't using.
+	ld a, [wNarrowTextCells]
+	and a
+	ret z
+	push hl
+	push de
+	push bc
+	ldh a, [hBGMapMode]
+	push af
+	xor a
+	assert NO_BG_MAP_TRANSFER == 0
+	ldh [hBGMapMode], a
+	call GetNarrowTileBase
+	lda_coord TEXTBOX_INNERX, TEXTBOX_INNERY
+	cp b
+	ld a, b
+	jr nz, .got_tile
+	add TEXTBOX_INNERW
+.got_tile
+	push af
+	ld c, TEXTBOX_INNERW
+	call BlankNarrowTiles
+	pop af
+	hlcoord TEXTBOX_INNERX, TEXTBOX_INNERY + 2
+	call PlaceNarrowTileRow
+	pop af
+	call ShowNarrowTextLines
+	jmp PopBCDEHL
+
+PlaceNarrowTileRow:
+; Place a row of line tiles from a onwards at hl. Advances a.
+	ld c, TEXTBOX_INNERW
+.loop
+	ld [hl], a
+	push hl
+	ld de, NARROW_TILEMAP_TO_ATTRMAP
+	add hl, de
+	set B_BG_BANK1, [hl]
+	pop hl
+	inc hl
+	inc a
+	dec c
+	jr nz, .loop
+	ld hl, wNarrowTextSerial
+	inc [hl]
+	ret
+
+IsTextInstant:
+; Return z if PrintLetterDelay will not wait.
+	ld a, [wTextboxFlags]
+	cpl
+	bit FAST_TEXT_DELAY_F, a
+	ret nz
+	ld a, [wOptions1]
+	cpl
+	bit NO_TEXT_SCROLL, a
+	ret z
+	and TEXT_DELAY_MASK
+	assert INST_TEXT == TEXT_DELAY_MASK
+	ret
+
+ShowNarrowTextLines:
+; Show empty lines, and go back to a for [hBGMapMode]. Instant text takes more
+; than a frame to draw, so its lines stay hidden until ShowInstantText.
+	push af
+	call IsTextInstant
+	jr z, .hide
+	call ShowNarrowTextRows
+	pop af
+	ldh [hBGMapMode], a
+	ret
+
+.hide
+	pop af
+	ld [wNarrowTextMapMode], a
+	ld a, TRUE
+	ld [wNarrowTextHidden], a
+	ld [wNarrowTextCells], a
+	xor a
+	ld [wNarrowTextPos], a
+	ld [wNarrowTextPos + 1], a
+	ret
+
+_ShowInstantText::
+	push hl
+	push de
+	push bc
+	xor a
+	ld [wNarrowTextHidden], a
+	assert NO_BG_MAP_TRANSFER == 0
+	ldh [hBGMapMode], a
+	call UpdateNarrowTextCells
+	farcall CopyTextboxRowsAtOnce
+	ld a, [wNarrowTextMapMode]
+	ldh [hBGMapMode], a
+	jmp PopBCDEHL
+
+ShowNarrowTextRows:
+	xor a
+	ld [wNarrowTextPos], a
+	ld [wNarrowTextPos + 1], a
+	call UpdateNarrowTextCells
+	farjp CopyTextboxRowsAtOnce
+
+BlankNarrowTiles:
+; Blank c line tiles from a onwards.
+	ld de, NarrowTextBlankTiles
+	; fallthrough
+UploadNarrowTiles:
+; Copy c 1bpp tiles at de (in WRAM0 or this bank) to the line tiles from a onwards.
+	ld l, a
+	ld h, 0
+	add hl, hl
+	add hl, hl
+	add hl, hl
+	add hl, hl
+	set 7, h ; $8000 + a tiles
+	bit 3, h
+	jr nz, .got_address
+	set 4, h ; tiles below $80 are at $9000
+.got_address
+	ldh a, [hBGMapMode]
+	push af
+	xor a
+	assert NO_BG_MAP_TRANSFER == 0
+	ldh [hBGMapMode], a
+	ldh a, [rVBK]
+	push af
+	ld a, 1
+	ldh [rVBK], a
+	ld b, BANK(@)
+	call Get1bpp
+	pop af
+	ldh [rVBK], a
+	pop af
+	ldh [hBGMapMode], a
+	ret
+
+NarrowTextBlankTiles:
+	ds TEXTBOX_INNERW * 2 * TILE_1BPP_SIZE, 0
+
+_PlaceNarrowChar::
+; Draw character a at hl, which advances whenever a tile is filled.
+; Outside of the line tiles, this places an ordinary letter.
+	push bc
+	push de
+	ld e, a
+
+	; Is this where the last letter left off?
+	ld a, [wNarrowTextPos]
+	cp l
+	jr nz, .new_position
+	ld a, [wNarrowTextPos + 1]
+	cp h
+	jr z, .got_position
+
+.new_position
+	push hl
+	ld bc, NARROW_TILEMAP_TO_ATTRMAP
+	add hl, bc
+	bit B_BG_BANK1, [hl]
+	pop hl
+	jr nz, .is_line_tile
+	xor a
+	ld [wNarrowTextPos], a
+	ld [wNarrowTextPos + 1], a
+	ld a, e
+	ld [hli], a
+	pop de
+	pop bc
+	ret
+
+.is_line_tile
+	; get the column within the text box
+	push hl
+	ld bc, $10000 - (wTilemap + TEXTBOX_INNERY * SCREEN_WIDTH + TEXTBOX_INNERX)
+	add hl, bc
+	ld a, l
+	sub SCREEN_WIDTH * 2
+	jr nc, .got_column
+	ld a, l
+.got_column
+	pop hl
+	add a
+	add a
+	add a
+	ld [wNarrowTextStartX], a
+	ld [wNarrowTextX], a
+	ld a, l
+	ld [wNarrowTextStart], a
+	ld a, h
+	ld [wNarrowTextStart + 1], a
+	call ResetNarrowLine
+
+.got_position
+	push hl
+	ld a, e
+	sub FIRST_VWF_CHAR
+	jr nc, .valid
+	ld a, FAILSAFE_VWF_CHAR - FIRST_VWF_CHAR
+.valid
+	ld c, a
+	ld b, 0
+	ld hl, VWFWidths
+	add hl, bc
+	ld b, [hl]
+
+	; Drop anything that doesn't fit, including any narrower letters after it.
+	ld a, [wNarrowTextX]
+	add b
+	cp TEXTBOX_INNERW * TILE_WIDTH + 1
+	jr c, .fits
+	ld a, TEXTBOX_INNERW * TILE_WIDTH + 1
+	ld [wNarrowTextX], a
+	pop hl
+	jmp .save_position
+
+.fits
+	; Record the character, for text commands that edit the line.
+	push bc
+	ld hl, wNarrowTextLength
+	ld a, [hl]
+	cp NARROW_LINE_LENGTH
+	jr nc, .recorded
+	inc [hl]
+	add LOW(wNarrowTextLine + 1)
+	ld l, a
+	adc HIGH(wNarrowTextLine + 1)
+	sub l
+	ld h, a
+	ld [hl], e
+.recorded
+	pop bc
+
+	; de = letter graphics
+	ld l, c
+	ld h, 0
+	add hl, hl
+	add hl, hl
+	add hl, hl
+	ld de, VWFCharacterGFX
+	add hl, de
+	ld d, h
+	ld e, l
+
+	ld a, [wNarrowTextX]
+	and TILE_WIDTH - 1
+	ld c, a
+	push bc
+	ld hl, wNarrowTextTiles
+	ld b, TILE_1BPP_SIZE
+.row
+	ld a, [de]
+	inc de
+	push de
+	ld d, a
+	ld e, 0
+	ld a, c
+	and a
+	jr z, .shifted
+.shift
+	srl d
+	rr e
+	dec a
+	jr nz, .shift
+.shifted
+	ld a, [hl]
+	or d
+	ld [hl], a
+	push hl
+	ld a, l
+	add TILE_1BPP_SIZE
+	ld l, a
+	adc h
+	sub l
+	ld h, a
+	ld a, [hl]
+	or e
+	ld [hl], a
+	pop hl
+	inc hl
+	pop de
+	dec b
+	jr nz, .row
+	pop bc
+	pop hl
+
+	; b = width, c = offset within the tile
+	ld a, [wNarrowTextX]
+	add b
+	ld [wNarrowTextX], a
+	ld a, b
+	add c
+	ld b, a ; pixels used in the two tiles
+	cp TILE_WIDTH + 1
+	ld c, 1
+	jr c, .got_tile_count
+	inc c
+.got_tile_count
+	push bc
+	push hl
+	ld a, [hl]
+	ld de, wNarrowTextTiles
+	call UploadNarrowTiles
+	pop hl
+	pop bc
+	ld a, b
+	cp TILE_WIDTH
+	jr c, .save_position
+
+	; Move on to the next tile
+	inc hl
+	push hl
+	ld de, wNarrowTextTiles
+	ld hl, wNarrowTextTiles + TILE_1BPP_SIZE
+	ld b, TILE_1BPP_SIZE
+.move
+	ld a, [hl]
+	ld [de], a
+	xor a
+	ld [hli], a
+	inc de
+	dec b
+	jr nz, .move
+	pop hl
+
+.save_position
+	ld a, l
+	ld [wNarrowTextPos], a
+	ld a, h
+	ld [wNarrowTextPos + 1], a
+	pop de
+	pop bc
+	ret
+
+ResetNarrowLine:
+	push hl
+	push bc
+	xor a
+	ld [wNarrowTextLength], a
+	ld hl, wNarrowTextTiles
+	ld bc, TILE_1BPP_SIZE * 2
+	rst ByteFill
+	ld a, '@'
+	ld [wNarrowTextLine], a
+	pop bc
+	pop hl
+	ret
+
+_RewindNarrowText::
+; Remove the characters from hl onwards in wNarrowTextLine from the current line.
+; Return the coordinates to continue from in hl.
+	push bc
+	push de
+	ld bc, $10000 - (wNarrowTextLine + 1)
+	add hl, bc
+	ld c, l ; characters to keep
+	ld a, [wNarrowTextX]
+	ld b, a
+	push bc
+
+	ld a, [wNarrowTextStartX]
+	ld [wNarrowTextX], a
+	ld hl, wNarrowTextStart
+	ld a, [hli]
+	ld h, [hl]
+	ld l, a
+	ld [wNarrowTextPos], a
+	ld a, h
+	ld [wNarrowTextPos + 1], a
+	call ResetNarrowLine
+	ld de, wNarrowTextLine + 1
+	ld a, c
+	and a
+	jr z, .redrawn
+.redraw
+	ld a, [de]
+	inc de
+	call _PlaceNarrowChar
+	dec c
+	jr nz, .redraw
+.redrawn
+	pop bc
+
+	; Blank what remains of the removed characters.
+	push hl
+	ld a, [wNarrowTextX]
+	cp TEXTBOX_INNERW * TILE_WIDTH
+	jr nc, .done
+	call .GetColumn
+	ld c, a
+	ld a, b
+	call .GetColumn
+	sub c
+	ld b, a ; how many more tiles to blank
+	inc b
+	ld de, wNarrowTextTiles
+.blank
+	push bc
+	push hl
+	ld a, [hl]
+	ld c, 1
+	call UploadNarrowTiles
+	pop hl
+	inc hl
+	pop bc
+	ld de, NarrowTextBlankTiles
+	dec b
+	jr nz, .blank
+.done
+	pop hl
+	pop de
+	pop bc
+	ret
+
+.GetColumn:
+	rrca
+	rrca
+	rrca
+	and %11111
+	cp TEXTBOX_INNERW
+	ret c
+	ld a, TEXTBOX_INNERW - 1
+	ret
+
+_TextScroll::
+; Move the message box text up by a row.
+	ldh a, [hBGMapMode]
+	push af
+	ld a, [wNarrowTextCells]
+	and a
+	jr z, .move_tiles
+	xor a
+	assert NO_BG_MAP_TRANSFER == 0
+	ldh [hBGMapMode], a
+	hlcoord TEXTBOX_INNERX, TEXTBOX_INNERY, wAttrmap
+	decoord TEXTBOX_INNERX, TEXTBOX_INNERY - 1, wAttrmap
+	call .MoveRows
+	hlcoord TEXTBOX_INNERX, TEXTBOX_INNERY + 2, wAttrmap
+	ld c, TEXTBOX_INNERW
+.reset_bank
+	res B_BG_BANK1, [hl]
+	inc hl
+	dec c
+	jr nz, .reset_bank
+.move_tiles
+	hlcoord TEXTBOX_INNERX, TEXTBOX_INNERY
+	decoord TEXTBOX_INNERX, TEXTBOX_INNERY - 1
+	call .MoveRows
+	hlcoord TEXTBOX_INNERX, TEXTBOX_INNERY + 2
+	ld a, ' '
+	ld bc, TEXTBOX_INNERW
+	rst ByteFill
+	ld a, [wNarrowTextCells]
+	and a
+	call nz, ShowNarrowTextRows
+	pop af
+	ldh [hBGMapMode], a
+	ld c, 5
+	jmp DelayFrames
+
+.MoveRows:
+	ld a, TEXTBOX_INNERH - 1
+.row
+	push af
+	ld bc, TEXTBOX_INNERW
+	rst CopyBytes
+	inc de
+	inc de
+	inc hl
+	inc hl
+	pop af
+	dec a
+	jr nz, .row
+	ret
+
+ScrollRadioText::
+; Move the bottom line to the top, and leave the bottom line empty.
+	ldh a, [hBGMapMode]
+	push af
+	ld a, [wNarrowTextCells]
+	and a
+	jr z, .move
+	xor a
+	assert NO_BG_MAP_TRANSFER == 0
+	ldh [hBGMapMode], a
+	hlcoord 0, TEXTBOX_INNERY + 1, wAttrmap
+	decoord 0, TEXTBOX_INNERY - 1, wAttrmap
+	ld bc, SCREEN_WIDTH * 2
+	rst CopyBytes
+.move
+	hlcoord 0, TEXTBOX_INNERY + 1
+	decoord 0, TEXTBOX_INNERY - 1
+	ld bc, SCREEN_WIDTH * 2
+	rst CopyBytes
+	call ClearBottomRadioLine
+	pop af
+	ldh [hBGMapMode], a
+	ret
+
+ClearBottomRadioLine::
+	hlcoord TEXTBOX_INNERX, TEXTBOX_INNERY + 1
+	lb bc, 2, TEXTBOX_INNERW
+	call ClearBox
+	jmp _NextNarrowTextLine
+
+CheckNarrowTextCells::
+; Set wNarrowTextCells to whether there are any line tiles on screen.
+	xor a
+	ld [wNarrowTextCells], a
+UpdateNarrowTextCells::
+; Find which cells of the text lines have line tiles. Anything else that has been
+; placed over them is meant for bank 0.
+	xor a
+	jr _UpdateNarrowTextCells
+
+KeepNarrowTextCells::
+; A new color layout resets the attributes of the whole screen. If the message
+; box is still there, then its line tiles need to remain in bank 1.
+	ld a, [wNarrowTextCells]
+	and a
+	ret z
+	ld a, TRUE
+	call _UpdateNarrowTextCells
+	; If the box has changed instead, then its tiles have to change at once too.
+	farjp CopyTextboxRowsWithoutTransfer
+
+_UpdateNarrowTextCells:
+	push hl
+	push de
+	push bc
+	ld b, a ; whether to keep line tiles in bank 1
+	ld a, [wNarrowTextCells]
+	and a
+	jr nz, .got_map
+	; Don't trust the map if something else has filled the screen since.
+	ld hl, wNarrowTextCellMap
+	ld c, TEXTBOX_INNERW * 2
+.clear_map
+	ld [hli], a
+	dec c
+	jr nz, .clear_map
+.got_map
+	ld de, wNarrowTextCellMap
+	hlcoord TEXTBOX_INNERX, TEXTBOX_INNERY
+	call .Row
+	hlcoord TEXTBOX_INNERX, TEXTBOX_INNERY + 2
+	call .Row
+	jmp PopBCDEHL
+
+.Row:
+	ld c, 0
+.loop
+	push hl
+	ld a, [hl]
+	sub c
+	cp NARROW_TEXT_TILE
+	jr z, .line_tile
+	cp NARROW_TEXT_TILE + TEXTBOX_INNERW
+	jr z, .line_tile
+	cp NARROW_BATTLE_TEXT_TILE
+	jr z, .line_tile
+	cp NARROW_BATTLE_TEXT_TILE + TEXTBOX_INNERW
+	jr z, .line_tile
+	cp NARROW_PC_TEXT_TILE
+	jr z, .maybe_pc_tile
+	cp NARROW_PC_TEXT_TILE + TEXTBOX_INNERW
+	jr nz, .not_line_tile
+.maybe_pc_tile
+	ld a, [wNarrowTextInPC]
+	and a
+	jr nz, .line_tile
+.not_line_tile
+	ld a, [de]
+	and a
+	jr z, .next
+	xor a
+	ld [de], a
+	or b
+	jr nz, .next ; it has just been given its attributes
+	call .GetAttributes
+	res B_BG_BANK1, [hl]
+	jr .next
+
+.line_tile
+	call .GetAttributes
+	bit B_BG_BANK1, [hl]
+	jr nz, .is_in_bank
+	ld a, [de]
+	and b
+	ld [de], a
+	jr z, .next
+	set B_BG_BANK1, [hl]
+.is_in_bank
+	ld a, TRUE
+	ld [de], a
+	ld [wNarrowTextCells], a
+.next
+	pop hl
+	inc hl
+	inc de
+	inc c
+	ld a, c
+	cp TEXTBOX_INNERW
+	jr nz, .loop
+	ret
+
+.GetAttributes:
+	push de
+	ld de, NARROW_TILEMAP_TO_ATTRMAP
+	add hl, de
+	pop de
+	ret
+
+IsNarrowTextCell:
+; Return carry if the tile at hl with the attributes at bc is a line tile.
+	ld a, [bc]
+	bit B_BG_BANK1, a
+	ret z
+	ld a, [hl]
+	sub NARROW_BATTLE_TEXT_TILE
+	cp NARROW_TEXT_TILE + TEXTBOX_INNERW * 2 - NARROW_BATTLE_TEXT_TILE
+	ret
+
+SaveNarrowTextCells::
+; Remember which cells have line tiles in wTempTileMap, which has no attributes.
+	ld a, [wNarrowTextCells]
+	ld [wNarrowTextSaved], a
+	and a
+	ret z
+	ld a, [wNarrowTextSerial]
+	ld [wNarrowTextSavedSerial], a
+	hlcoord TEXTBOX_INNERX, TEXTBOX_INNERY, wAttrmap
+	ld de, wNarrowTextSavedCells
+	ld bc, TEXTBOX_INNERW
+	rst CopyBytes
+	hlcoord TEXTBOX_INNERX, TEXTBOX_INNERY + 2, wAttrmap
+	ld bc, TEXTBOX_INNERW
+	rst CopyBytes
+	ret
+
+LoadNarrowTextCells::
+; Apply the above after loading wTempTileMap. Lines that have since been
+; replaced by other text become blank.
+	ld hl, wNarrowTextCells
+	ld a, [wNarrowTextSaved]
+	or [hl]
+	ret z
+	hlcoord TEXTBOX_INNERX, TEXTBOX_INNERY
+	ld de, wNarrowTextSavedCells
+	call .Row
+	hlcoord TEXTBOX_INNERX, TEXTBOX_INNERY + 2
+	call .Row
+	jmp UpdateNarrowTextCells
+
+.Row:
+	ld c, TEXTBOX_INNERW
+.loop
+	push hl
+	ld a, [wNarrowTextSaved]
+	and a
+	jr z, .ordinary
+	ld a, [de]
+	bit B_BG_BANK1, a
+	jr z, .ordinary
+	push hl
+	ld hl, wNarrowTextSavedSerial
+	ld a, [wNarrowTextSerial]
+	cp [hl]
+	pop hl
+	jr nz, .replaced
+	push de
+	ld de, NARROW_TILEMAP_TO_ATTRMAP
+	add hl, de
+	pop de
+	set B_BG_BANK1, [hl]
+	jr .next
+
+.replaced
+	ld [hl], ' '
+.ordinary
+	push de
+	ld de, NARROW_TILEMAP_TO_ATTRMAP
+	add hl, de
+	pop de
+	res B_BG_BANK1, [hl]
+.next
+	pop hl
+	inc hl
+	inc de
+	dec c
+	jr nz, .loop
+	ret
+
+SetBattleTextboxAttributes::
+; Give the battle text box its palette, but leave any line tiles as such.
+	hlcoord TEXTBOX_X, TEXTBOX_Y
+	ld de, (TEXTBOX_INNERH + 2) * SCREEN_WIDTH
+.loop
+	push hl
+	ld bc, NARROW_TILEMAP_TO_ATTRMAP
+	add hl, bc
+	ld b, h
+	ld c, l
+	pop hl
+	call IsNarrowTextCell
+	ld a, PAL_BATTLE_BG_TEXT
+	jr nc, .got_attribute
+	ld a, PAL_BATTLE_BG_TEXT | BG_BANK1
+.got_attribute
+	ld [bc], a
+	inc hl
+	dec de
+	ld a, d
+	or e
+	jr nz, .loop
+	ret
+
+GetNarrowTextWidth::
+; Add the width in pixels of the string at hl to b, up to 255.
+	ld a, [hli]
+	cp '@'
+	ret z
+	push hl
+	sub FIRST_VWF_CHAR
+	jr nc, .valid
+	ld a, FAILSAFE_VWF_CHAR - FIRST_VWF_CHAR
+.valid
+	add LOW(VWFWidths)
+	ld l, a
+	adc HIGH(VWFWidths)
+	sub l
+	ld h, a
+	ld a, [hl]
+	pop hl
+	add b
+	ld b, a
+	jr nc, GetNarrowTextWidth
+	ld b, $ff
+	ret

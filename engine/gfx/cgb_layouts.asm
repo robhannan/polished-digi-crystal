@@ -250,7 +250,7 @@ _CGB_FinishBattleScreenLayout:
 .overlay_done
 	push bc
 	hlcoord 0, 0, wAttrmap
-	ld bc, SCREEN_AREA
+	ld bc, TEXTBOX_Y * SCREEN_WIDTH
 	ld a, PAL_BATTLE_BG_ENEMY_HP
 	rst ByteFill
 
@@ -300,10 +300,7 @@ _CGB_FinishBattleScreenLayout:
 	ld a, PAL_BATTLE_BG_TYPE_CAT
 	call FillBoxWithByte
 
-	hlcoord 0, 12, wAttrmap
-	ld bc, 6 * SCREEN_WIDTH
-	ld a, PAL_BATTLE_BG_TEXT
-	rst ByteFill
+	farcall SetBattleTextboxAttributes
 
 	ld hl, BattleObjectPals
 	ld de, wOBPals1 palette PAL_BATTLE_OB_GRAY

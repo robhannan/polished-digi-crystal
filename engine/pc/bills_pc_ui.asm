@@ -46,6 +46,8 @@ _BillsPC:
 	ldh [rLYC], a
 	call LoadStandardMenuHeader
 	call UseBillsPC
+	xor a
+	ld [wNarrowTextInPC], a
 
 	; Disable hblank before restoring blockdata, since blockdata and hblank pals
 	; overlap.
@@ -77,6 +79,7 @@ _BillsPC:
 	text_farend _PCGottaHavePokemonText
 BillsPC_LoadUI:
 	ld a, 1
+	ld [wNarrowTextInPC], a
 	ldh [rVBK], a
 
 	; Reserve 4 blank tiles for empty slots
@@ -2153,6 +2156,8 @@ BillsPC_PrepareTransistion:
 ; Prepares for a screen transistion.
 	; Save the content of the current screen.
 	call LoadStandardMenuHeader
+	xor a
+	ld [wNarrowTextInPC], a
 
 	; After clearing palettes, we need to busyloop. We can't just DelayFrame,
 	; because in case vblank occurs after the ClearPalettes but before

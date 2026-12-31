@@ -74,8 +74,7 @@ BattleTowerText::
 	ld a, [hl]
 	ld l, c
 	ld h, a
-	bccoord 1, 14
-	jmp PlaceWholeStringInBoxAtOnce
+	jmp PrintTextNoBox
 
 INCLUDE "data/trainers/genders.asm"
 

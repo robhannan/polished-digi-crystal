@@ -156,7 +156,7 @@ DEF FIRST_REGULAR_TEXT_CHAR EQU $7f
 	charmap "'v",       $c7
 
 	charmap "é",        $c8
-	charmap "É",        $c9
+	charmap "=",        $c9
 	charmap "á",        $ca
 	charmap "<BOLDH>",  $cb
 	charmap "í",        $cc
