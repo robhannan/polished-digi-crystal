@@ -20,6 +20,9 @@ DIGIMENTALS = {'Courage', 'Friendship', 'Love', 'Sincerity', 'Knowledge', 'Relia
 GOLDEN = {'digimental Miracles', 'digimental Fate'}
 LEVEL = re.compile(r'L(\d+)((?: (?:day|night|atk|def|friend|neglect|faint|wins\d+))*)')
 CONDITIONS = {'day': 'EVO_DAY', 'night': 'EVO_NIGHT', 'friend': 'EVO_FRIENDLY', 'neglect': 'EVO_NEGLECTED'}
+# Holy beast -> the item that only wild ones carry.
+CORES = {'Zhuqiaomon': 'ZHUQIAO_CORE', 'Azulongmon': 'AZULONG_CORE', 'Baihumon': 'BAIHU_CORE',
+	'Ebonwumon': 'EBONWU_CORE'}
 STATS = {'atk': ['ATK_GT_DEF'], 'def': ['ATK_LT_DEF', 'ATK_EQ_DEF']}
 
 EVOS = 'data/pokemon/evos_attacks.asm'
@@ -62,6 +65,9 @@ def find_problems(links, stages):
 		elif method.startswith('digimental '):
 			if method[11:] not in DIGIMENTALS:
 				problems.append(f'{name}: unknown Digimental {method}')
+		elif method == 'hold core':
+			if result not in CORES:
+				problems.append(f'{name}: {result} has no core')
 		elif not LEVEL.fullmatch(method):
 			problems.append(f'{name}: unknown method {method}')
 		elif (wins := re.search(r'wins(\d+)', method)) and int(wins[1]) not in range(10, 151, 10):
@@ -81,12 +87,14 @@ def evo_lines(links, constants):
 	"""Digimon -> its evo_data lines."""
 	lines = collections.defaultdict(list)
 	for name, method, result in links:
-		result = constants[result]
+		beast, result = result, constants[result]
 		kind, *rest = method.split(' ')
 		if kind == 'dna':
 			continue
 		if kind == 'digimental':
 			lines[name].append(f'EVOLVE_ITEM, DIGIMENTAL_{rest[0].upper()}, {result}')
+		elif kind == 'hold':
+			lines[name].append(f'EVOLVE_HOLDING, {CORES[beast]}, TR_ANYTIME, {result}')
 		elif not rest:
 			lines[name].append(f'EVOLVE_LEVEL, {kind[1:]}, {result}')
 		elif rest == ['faint']:

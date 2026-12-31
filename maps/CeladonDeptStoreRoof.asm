@@ -27,7 +27,7 @@ CeladonDeptStoreRoofGameboyKid1Script:
 	line "#mon while"
 
 	para "it was holding"
-	line "an Upgrade."
+	line "a Metal Coat."
 	done
 
 CeladonDeptStoreRoofGameboyKid2Script:
@@ -45,9 +45,9 @@ CeladonDeptStoreRoofGameboyKid2Script:
 	para "never get enough"
 	line "coins…"
 
-	para "I'll raise it with"
-	line "an Upgrade to make"
-	cont "it evolve!"
+	para "I'll raise it well"
+	line "and see what it"
+	cont "evolves into!"
 	done
 
 CeladonDeptStoreRoofSuperNerdText:

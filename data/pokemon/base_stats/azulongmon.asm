@@ -4,7 +4,7 @@
 	db ELECTRIC, FLYING ; type
 	db 3 ; catch rate
 	db 252 ; base exp
-	db ALWAYS_ITEM_2, LUM_BERRY ; held items
+	db ALWAYS_ITEM_2, AZULONG_CORE ; held items
 	dn GENDER_UNKNOWN, HATCH_UNKNOWN ; gender ratio, step cycles to hatch
 
 	abilities_for AZULONGMON, PRESSURE, VOLT_ABSORB, DRIZZLE

@@ -4,7 +4,7 @@
 	db PSYCHIC, FLYING ; type
 	db 45 ; catch rate
 	db 204 ; base exp
-	db GRIP_CLAW, RAZOR_CLAW ; held items
+	db GRIP_CLAW, SCOPE_LENS ; held items
 	dn GENDER_F50, HATCH_MEDIUM_FAST ; gender ratio, step cycles to hatch
 
 	abilities_for SILPHYMON, KEEN_EYE, SNIPER, ADAPTABILITY
