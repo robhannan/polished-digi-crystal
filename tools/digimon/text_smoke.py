@@ -262,8 +262,11 @@ class Record:
 			if row == LINES[1] and any(rows.get(other) == text for other in (13, 14, 15)):
 				self.moving.remove(item)
 			elif row == LINES[0] or self.frames > until:
-				self.moving.remove(item)
-				self.lines.append(text)
+				# Anything replaced before this was read before it too.
+				for older in [other for other in self.moving if other[2] < until] + [item]:
+					self.moving.remove(older)
+					self.lines.append(older[1])
+				return self.settle_lines(rows)
 
 	def finish(self):
 		self.lines += [text for _, text, _ in self.moving] + [now[0] for now in self.now.values() if now[0]]
