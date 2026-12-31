@@ -114,16 +114,18 @@ def palette(colors):
 
 
 def art_paths():
-	"""Species index -> the front, back and palette files that species uses."""
+	"""Species index -> the front, back and palette folders and animation files it uses."""
 	pics = re.findall(r'^\tpics (\w+)', read('data/pokemon/pic_pointers.asm'), re.M)
 	graphics = read('gfx/pokemon.asm')
 	folders = re.findall(r'^INCLUDE "(.+)/normal\.pal"', read('data/pokemon/palettes.asm'), re.M)
+	scripts = [read(f'gfx/pokemon/{name}.asm') for name in ('anims', 'extras')]
 	paths = {}
 	for i, (name, palette_folder) in enumerate(zip(pics, folders), 1):
 		front = re.search(rf'^{name}Frontpic:\s+INCBIN "(.+)/front\.', graphics, re.M)
 		back = re.search(rf'^{name}Backpic:(?:\n\w+Backpic:)*\s+INCBIN "(.+)/back\.', graphics, re.M)
-		if front and back:
-			paths[i] = front[1], back[1], palette_folder
+		anims = [re.search(rf'^{name}Animation(?:Extra)?:+(?:\s*\n\w+:+)*\s+INCLUDE "(.+)"', text, re.M) for text in scripts]
+		if front and back and all(anims):
+			paths[i] = front[1], back[1], palette_folder, [anim[1] for anim in anims]
 	return paths
 
 
@@ -135,7 +137,7 @@ def main():
 	for row in load_roster():
 		if args[1:] and row['digimon'] not in args[1:]:
 			continue
-		front_dir, back_dir, palette_dir = paths[int(row['id'], 16)]
+		front_dir, back_dir, palette_dir, anims = paths[int(row['id'], 16)]
 		number = int(row['dex'])
 		art = images.get((number, 'front')) or question_mark()
 		front, colors = to_grays(art)
@@ -145,8 +147,8 @@ def main():
 		else:
 			front.save(f'{front_dir}/front.png')
 			write(f'{palette_dir}/normal.pal', palette(colors))
-			write(f'{front_dir}/anim.asm', STILL)
-			write(f'{front_dir}/anim_idle.asm', STILL)
+			for path in anims:
+				write(path, STILL)
 
 
 if __name__ == '__main__':
