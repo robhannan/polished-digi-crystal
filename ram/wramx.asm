@@ -1440,7 +1440,7 @@ wBlueCardBalance:: db
 
 wBugContestOfficerPrize:: db
 
-wInPokegear:: db
+	ds 1 ; unused
 wWalkingOnBridge:: db
 
 wDailyRematchFlags:: ds 4
