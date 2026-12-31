@@ -25,6 +25,7 @@ Source: `Digidex.xlsx`. Every row is captured in [`roster.csv`](roster.csv), whi
 - **Encounters wait until every Digimon is in.** Until then, references to a `slot-only` Pokémon use the roster's `stand_in`: an In-Training, Rookie or Champion chosen by type and strength. These are temporary.
 - **Nyaromon takes Weedle.**
 - **Gargomon is a Champion**, between Terriermon and Rapidmon.
+- **`???` is a real type** for Kimeramon, the three Millenniummon and Eater: neutral both ways, with no resistances, weaknesses or immunities. Use the existing `UNKNOWN_T`, which already has a name, icon and colours. It has no entries in either type chart, and missing entries count as neutral.
 
 ## Still open
 
@@ -32,10 +33,9 @@ The evolution tree is waiting on your review and blocks wave 3. The others have 
 
 1. **Evolution tree (on hold).** Slots do not follow Digimon lines, so inherited Pokémon evolutions would be nonsense. `roster.csv` has a 155-link draft, each rated for confidence. Nothing is built from it until you have reviewed it.
 2. **Stage as a power level.** Slots carry unsuitable stats: Mega slots range from 250 to 680 BST. *Default: new stats per stage* (Fresh 200, In-Training 260, Rookie 330, Champion 430, Ultimate 510, Mega 590, Ultra 670; roughly ±20).
-3. **`???` type** (Kimeramon, the three Millenniummon, Eater). Polished has an unknown type, but it is not a playable battle type. *Default: Dark/Dragon, with Dark for Eater.*
-4. **Unassigned Pokémon.** *Default: leave them in place and decide later.*
-5. **Regional forms.** At least 35 target slots also have an alternate form (Alolan, Galarian, cosmetic Magikarp and so on). *Default: stop them appearing and give them the Digimon's data and art, so no old Pokémon shows up under a Digimon name.*
-6. **Shipped types.** The sheet makes Demiveemon and Veemon pure Dragon; the game has Normal/Dragon and Fairy/Flying. *Default: apply the sheet to all shipped Digimon.*
+3. **Unassigned Pokémon.** *Default: leave them in place and decide later.*
+4. **Regional forms.** At least 35 target slots also have an alternate form (Alolan, Galarian, cosmetic Magikarp and so on). *Default: stop them appearing and give them the Digimon's data and art, so no old Pokémon shows up under a Digimon name.*
+5. **Shipped types.** The sheet makes Demiveemon and Veemon pure Dragon; the game has Normal/Dragon and Fairy/Flying. *Default: apply the sheet to all shipped Digimon.*
 
 ## Waves
 
@@ -70,7 +70,8 @@ Split by line, so each evolution family has one owner. Each worker edits only `b
 | D | Terriermon, Lopmon, Keramon, Impmon, Demidevimon, Hagurumon, Chuumon, remaining singles, legendaries |
 
 - Growth rates, egg parents and egg moves depend on the tree, so they are set in wave 3.
-- **Gate:** types match the sheet and stats fit the stage band.
+- `???`: set it on the five species and make it selectable in the Pokédex type search, which currently leaves it out.
+- **Gate:** types match the sheet and stats fit the stage band. In the emulator, every type hits a `???` Digimon for neutral damage, and a `???` move hits every type for neutral damage.
 
 ### Wave 3: evolutions (orchestrator, sequential, blocked on the tree review)
 - Replace `evos_attacks` links, growth rates, egg parents, egg moves, evolution moves, Wonder Trade levels, Elm's advice and Pokédex family order.
