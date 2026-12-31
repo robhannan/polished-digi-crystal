@@ -331,8 +331,8 @@ MiniIconPointers:
 	mini_icon Etemon ; Agatha
 	mini_icon Etemon ; Ariana
 
-	mini_icon GatomonFly ; Fly
-	mini_icon GatomonSurf ; Surf
+	mini_icon Gatomon    ; Fly
+	mini_icon Gatomon     ; Surf
 	mini_icon Gatomon ; Pika
 	mini_icon Gatomon ; Chuchu
 	mini_icon Gatomon ; Spark
@@ -351,46 +351,46 @@ endr
 
 	mini_icon DudunsparceThreeSegment
 
-	mini_icon MotimonAlolan
-	mini_icon GabumonAlolan
-	mini_icon AngewomonAlolan
-	mini_icon NefertimonAlolan
-	mini_icon MammothmonAlolan
-	mini_icon GkuwagamonAlolan
-	mini_icon ValkyrimonAlolan
-	mini_icon RosemonAlolan
-	mini_icon WargreymonAlolan
-	mini_icon MtlgarurmnAlolan
-	mini_icon OmnimonAlolan
-	mini_icon GotsumonAlolan
-	mini_icon MonocromonAlolan
-	mini_icon GolemonAlolan
-	mini_icon NumemonAlolan
-	mini_icon RaremonAlolan
-	mini_icon DigmonAlolan
-	mini_icon MtlseadrmnAlolan
+	mini_icon Motimon
+	mini_icon Gabumon
+	mini_icon Angewomon
+	mini_icon Nefertimon
+	mini_icon Mammothmon
+	mini_icon Gkuwagamon
+	mini_icon Valkyrimon
+	mini_icon Rosemon
+	mini_icon Wargreymon
+	mini_icon Mtlgarurmn
+	mini_icon Omnimon
+	mini_icon Gotsumon
+	mini_icon Monocromon
+	mini_icon Golemon
+	mini_icon Numemon
+	mini_icon Raremon
+	mini_icon Digmon
+	mini_icon Mtlseadrmn
 
-	mini_icon MtlgarurmnGalarian
-	mini_icon TriceramonGalarian
-	mini_icon SklgreymonGalarian
-	mini_icon OtamamonGalarian
-	mini_icon GekomonGalarian
-	mini_icon AndromonGalarian
-	mini_icon MyotismonGalarian
+	mini_icon Mtlgarurmn
+	mini_icon Triceramon
+	mini_icon Sklgreymon
+	mini_icon Otamamon
+	mini_icon Gekomon
+	mini_icon Andromon
+	mini_icon Myotismon
 	mini_icon MrMimeGalarian
-	mini_icon MileniumonGalarian
-	mini_icon MmileniumnGalarian
-	mini_icon ZmileniumnGalarian
+	mini_icon Mileniumon
+	mini_icon Mmileniumn
+	mini_icon Zmileniumn
 	mini_icon SlowkingGalarian
 	mini_icon CorsolaGalarian
 
-	mini_icon RenamonHisuian
-	mini_icon KyubimonHisuian
-	mini_icon InfermonHisuian
-	mini_icon DiaboromonHisuian
-	mini_icon GreymonHisuian
-	mini_icon SubmarimonHisuian
-	mini_icon SilphymonHisuian
+	mini_icon Renamon
+	mini_icon Kyubimon
+	mini_icon Infermon
+	mini_icon Diaboromon
+	mini_icon Greymon
+	mini_icon Submarimon
+	mini_icon Silphymon
 
 	mini_icon WooperPaldean
 	mini_icon TaurosPaldean

@@ -321,39 +321,39 @@ BitmasksPointers:
 	dw UnownExclamationBitmasks
 	dw UnownQuestionBitmasks
 
-	dw EtemonKantoBitmasks
-	dw EtemonOrangeBitmasks
-	dw EtemonKogaBitmasks
-	dw EtemonAgathaBitmasks
-	dw EtemonArianaBitmasks
+	dw EtemonJohtoBitmasks
+	dw EtemonJohtoBitmasks
+	dw EtemonJohtoBitmasks
+	dw EtemonJohtoBitmasks
+	dw EtemonJohtoBitmasks
 
-	dw GatomonFlyBitmasks
-	dw GatomonSurfBitmasks
-	dw GatomonPikaBitmasks
-	dw GatomonChuchuBitmasks
-	dw GatomonSparkBitmasks
+	dw GatomonPlainBitmasks
+	dw GatomonPlainBitmasks
+	dw GatomonPlainBitmasks
+	dw GatomonPlainBitmasks
+	dw GatomonPlainBitmasks
 
-	dw MtlgreymonSpikyBitmasks
+	dw MtlgreymonPlainBitmasks
 
-	dw SwimmonSkellyBitmasks
-	dw SwimmonCalico1Bitmasks
-	dw SwimmonCalico2Bitmasks
-	dw SwimmonCalico3Bitmasks
-	dw SwimmonTwoToneBitmasks
-	dw SwimmonOrcaBitmasks
-	dw SwimmonDapplesBitmasks
-	dw SwimmonTigerBitmasks
-	dw MagikarpZebraBitmasks
-	dw SwimmonStripeBitmasks
-	dw SwimmonBubblesBitmasks
-	dw SwimmonDiamondsBitmasks
-	dw SwimmonPatchesBitmasks
-	dw SwimmonForehead1Bitmasks
-	dw SwimmonMask1Bitmasks
-	dw SwimmonForehead2Bitmasks
-	dw SwimmonMask2Bitmasks
-	dw SwimmonSaucyBitmasks
-	dw SwimmonRaindropBitmasks
+	dw SwimmonPlainBitmasks
+	dw SwimmonPlainBitmasks
+	dw SwimmonPlainBitmasks
+	dw SwimmonPlainBitmasks
+	dw SwimmonPlainBitmasks
+	dw SwimmonPlainBitmasks
+	dw SwimmonPlainBitmasks
+	dw SwimmonPlainBitmasks
+	dw SwimmonPlainBitmasks
+	dw SwimmonPlainBitmasks
+	dw SwimmonPlainBitmasks
+	dw SwimmonPlainBitmasks
+	dw SwimmonPlainBitmasks
+	dw SwimmonPlainBitmasks
+	dw SwimmonPlainBitmasks
+	dw SwimmonPlainBitmasks
+	dw SwimmonPlainBitmasks
+	dw SwimmonPlainBitmasks
+	dw SwimmonPlainBitmasks
 
 	assert_table_length NUM_SPECIES + NUM_COSMETIC_FORMS
 
@@ -363,46 +363,46 @@ BitmasksPointers:
 
 	dw DudunsparceThreeSegmentBitmasks
 
-	dw MotimonAlolanBitmasks
-	dw GabumonAlolanBitmasks
-	dw AngewomonAlolanBitmasks
-	dw NefertimonAlolanBitmasks
-	dw MammothmonAlolanBitmasks
-	dw GkuwagamonAlolanBitmasks
-	dw ValkyrimonAlolanBitmasks
-	dw RosemonAlolanBitmasks
-	dw WargreymonAlolanBitmasks
-	dw MtlgarurmnAlolanBitmasks
-	dw OmnimonAlolanBitmasks
-	dw GotsumonAlolanBitmasks
-	dw MonocromonAlolanBitmasks
-	dw GolemonAlolanBitmasks
-	dw NumemonAlolanBitmasks
-	dw RaremonAlolanBitmasks
-	dw DigmonAlolanBitmasks
-	dw MtlseadrmnAlolanBitmasks
+	dw MotimonPlainBitmasks
+	dw GabumonPlainBitmasks
+	dw AngewomonPlainBitmasks
+	dw NefertimonPlainBitmasks
+	dw MammothmonPlainBitmasks
+	dw GkuwagamonPlainBitmasks
+	dw ValkyrimonPlainBitmasks
+	dw RosemonPlainBitmasks
+	dw WargreymonPlainBitmasks
+	dw MtlgarurmnPlainBitmasks
+	dw OmnimonPlainBitmasks
+	dw GotsumonPlainBitmasks
+	dw MonocromonPlainBitmasks
+	dw GolemonPlainBitmasks
+	dw NumemonPlainBitmasks
+	dw RaremonPlainBitmasks
+	dw DigmonPlainBitmasks
+	dw MtlseadrmnPlainBitmasks
 
-	dw MtlgarurmnGalarianBitmasks
-	dw TriceramonGalarianBitmasks
-	dw SklgreymonGalarianBitmasks
-	dw OtamamonGalarianBitmasks
-	dw GekomonGalarianBitmasks
-	dw AndromonGalarianBitmasks
-	dw MyotismonGalarianBitmasks
+	dw MtlgarurmnPlainBitmasks
+	dw TriceramonPlainBitmasks
+	dw SklgreymonPlainBitmasks
+	dw OtamamonPlainBitmasks
+	dw GekomonPlainBitmasks
+	dw AndromonPlainBitmasks
+	dw MyotismonPlainBitmasks
 	dw MrMimeGalarianBitmasks
-	dw MileniumonGalarianBitmasks
-	dw MmileniumnGalarianBitmasks
-	dw ZmileniumnGalarianBitmasks
+	dw MileniumonPlainBitmasks
+	dw MmileniumnPlainBitmasks
+	dw ZmileniumnPlainBitmasks
 	dw SlowkingGalarianBitmasks
 	dw CorsolaGalarianBitmasks
 
-	dw RenamonHisuianBitmasks
-	dw KyubimonHisuianBitmasks
-	dw InfermonHisuianBitmasks
-	dw DiaboromonHisuianBitmasks
-	dw GreymonHisuianBitmasks
-	dw SubmarimonHisuianBitmasks
-	dw SilphymonHisuianBitmasks
+	dw RenamonPlainBitmasks
+	dw KyubimonPlainBitmasks
+	dw InfermonPlainBitmasks
+	dw DiaboromonPlainBitmasks
+	dw GreymonPlainBitmasks
+	dw SubmarimonPlainBitmasks
+	dw SilphymonPlainBitmasks
 
 	dw WooperPaldeanBitmasks
 	dw TaurosPaldeanBitmasks

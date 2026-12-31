@@ -325,39 +325,39 @@ PokemonPicPointers::
 	pics UnownExclamation
 	pics UnownQuestion
 
-	pics EtemonKanto
-	pics EtemonOrange
-	pics EtemonKoga
-	pics EtemonAgatha
-	pics EtemonAriana
+	pics EtemonJohto
+	pics EtemonJohto
+	pics EtemonJohto
+	pics EtemonJohto
+	pics EtemonJohto
 
-	pics GatomonFly
-	pics GatomonSurf
-	pics GatomonPika
-	pics GatomonChuchu
-	pics GatomonSpark
+	pics GatomonPlain
+	pics GatomonPlain
+	pics GatomonPlain
+	pics GatomonPlain
+	pics GatomonPlain
 
-	pics MtlgreymonSpiky
+	pics MtlgreymonPlain
 
-	pics SwimmonSkelly
-	pics SwimmonCalico1
-	pics SwimmonCalico2
-	pics SwimmonCalico3
-	pics SwimmonTwoTone
-	pics SwimmonOrca
-	pics SwimmonDapples
-	pics SwimmonTiger
-	pics MagikarpZebra
-	pics SwimmonStripe
-	pics SwimmonBubbles
-	pics SwimmonDiamonds
-	pics SwimmonPatches
-	pics SwimmonForehead1
-	pics SwimmonMask1
-	pics SwimmonForehead2
-	pics SwimmonMask2
-	pics SwimmonSaucy
-	pics SwimmonRaindrop
+	pics SwimmonPlain
+	pics SwimmonPlain
+	pics SwimmonPlain
+	pics SwimmonPlain
+	pics SwimmonPlain
+	pics SwimmonPlain
+	pics SwimmonPlain
+	pics SwimmonPlain
+	pics SwimmonPlain
+	pics SwimmonPlain
+	pics SwimmonPlain
+	pics SwimmonPlain
+	pics SwimmonPlain
+	pics SwimmonPlain
+	pics SwimmonPlain
+	pics SwimmonPlain
+	pics SwimmonPlain
+	pics SwimmonPlain
+	pics SwimmonPlain
 
 	assert_table_length NUM_SPECIES + NUM_COSMETIC_FORMS
 
@@ -367,46 +367,46 @@ PokemonPicPointers::
 
 	pics DudunsparceThreeSegment
 
-	pics MotimonAlolan
-	pics GabumonAlolan
-	pics AngewomonAlolan
-	pics NefertimonAlolan
-	pics MammothmonAlolan
-	pics GkuwagamonAlolan
-	pics ValkyrimonAlolan
-	pics RosemonAlolan
-	pics WargreymonAlolan
-	pics MtlgarurmnAlolan
-	pics OmnimonAlolan
-	pics GotsumonAlolan
-	pics MonocromonAlolan
-	pics GolemonAlolan
-	pics NumemonAlolan
-	pics RaremonAlolan
-	pics DigmonAlolan
-	pics MtlseadrmnAlolan
+	pics MotimonPlain
+	pics GabumonPlain
+	pics AngewomonPlain
+	pics NefertimonPlain
+	pics MammothmonPlain
+	pics GkuwagamonPlain
+	pics ValkyrimonPlain
+	pics RosemonPlain
+	pics WargreymonPlain
+	pics MtlgarurmnPlain
+	pics OmnimonPlain
+	pics GotsumonPlain
+	pics MonocromonPlain
+	pics GolemonPlain
+	pics NumemonPlain
+	pics RaremonPlain
+	pics DigmonPlain
+	pics MtlseadrmnPlain
 
-	pics MtlgarurmnGalarian
-	pics TriceramonGalarian
-	pics SklgreymonGalarian
-	pics OtamamonGalarian
-	pics GekomonGalarian
-	pics AndromonGalarian
-	pics MyotismonGalarian
+	pics MtlgarurmnPlain
+	pics TriceramonPlain
+	pics SklgreymonPlain
+	pics OtamamonPlain
+	pics GekomonPlain
+	pics AndromonPlain
+	pics MyotismonPlain
 	pics MrMimeGalarian
-	pics MileniumonGalarian
-	pics MmileniumnGalarian
-	pics ZmileniumnGalarian
+	pics MileniumonPlain
+	pics MmileniumnPlain
+	pics ZmileniumnPlain
 	pics SlowkingGalarian
 	pics CorsolaGalarian
 
-	pics RenamonHisuian
-	pics KyubimonHisuian
-	pics InfermonHisuian
-	pics DiaboromonHisuian
-	pics GreymonHisuian
-	pics SubmarimonHisuian
-	pics SilphymonHisuian
+	pics RenamonPlain
+	pics KyubimonPlain
+	pics InfermonPlain
+	pics DiaboromonPlain
+	pics GreymonPlain
+	pics SubmarimonPlain
+	pics SilphymonPlain
 
 	pics WooperPaldean
 	pics TaurosPaldean

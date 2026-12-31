@@ -321,39 +321,39 @@ AnimationExtraPointers:
 	dw UnownExclamationAnimationExtra
 	dw UnownQuestionAnimationExtra
 
-	dw EtemonKantoAnimationExtra
-	dw EtemonOrangeAnimationExtra
-	dw EtemonKogaAnimationExtra
-	dw EtemonAgathaAnimationExtra
-	dw EtemonArianaAnimationExtra
+	dw EtemonJohtoAnimationExtra
+	dw EtemonJohtoAnimationExtra
+	dw EtemonJohtoAnimationExtra
+	dw EtemonJohtoAnimationExtra
+	dw EtemonJohtoAnimationExtra
 
-	dw GatomonFlyAnimationExtra
-	dw GatomonSurfAnimationExtra
-	dw GatomonPikaAnimationExtra
-	dw GatomonChuchuAnimationExtra
-	dw GatomonSparkAnimationExtra
+	dw GatomonPlainAnimationExtra
+	dw GatomonPlainAnimationExtra
+	dw GatomonPlainAnimationExtra
+	dw GatomonPlainAnimationExtra
+	dw GatomonPlainAnimationExtra
 
-	dw MtlgreymonSpikyAnimationExtra
+	dw MtlgreymonPlainAnimationExtra
 
-	dw SwimmonSkellyAnimationExtra
-	dw SwimmonCalico1AnimationExtra
-	dw SwimmonCalico2AnimationExtra
-	dw SwimmonCalico3AnimationExtra
-	dw SwimmonTwoToneAnimationExtra
-	dw SwimmonOrcaAnimationExtra
-	dw SwimmonDapplesAnimationExtra
-	dw SwimmonTigerAnimationExtra
-	dw MagikarpZebraAnimationExtra
-	dw SwimmonStripeAnimationExtra
-	dw SwimmonBubblesAnimationExtra
-	dw SwimmonDiamondsAnimationExtra
-	dw SwimmonPatchesAnimationExtra
-	dw SwimmonForehead1AnimationExtra
-	dw SwimmonMask1AnimationExtra
-	dw SwimmonForehead2AnimationExtra
-	dw SwimmonMask2AnimationExtra
-	dw SwimmonSaucyAnimationExtra
-	dw SwimmonRaindropAnimationExtra
+	dw SwimmonPlainAnimationExtra
+	dw SwimmonPlainAnimationExtra
+	dw SwimmonPlainAnimationExtra
+	dw SwimmonPlainAnimationExtra
+	dw SwimmonPlainAnimationExtra
+	dw SwimmonPlainAnimationExtra
+	dw SwimmonPlainAnimationExtra
+	dw SwimmonPlainAnimationExtra
+	dw SwimmonPlainAnimationExtra
+	dw SwimmonPlainAnimationExtra
+	dw SwimmonPlainAnimationExtra
+	dw SwimmonPlainAnimationExtra
+	dw SwimmonPlainAnimationExtra
+	dw SwimmonPlainAnimationExtra
+	dw SwimmonPlainAnimationExtra
+	dw SwimmonPlainAnimationExtra
+	dw SwimmonPlainAnimationExtra
+	dw SwimmonPlainAnimationExtra
+	dw SwimmonPlainAnimationExtra
 
 	assert_table_length NUM_SPECIES + NUM_COSMETIC_FORMS
 
@@ -363,46 +363,46 @@ AnimationExtraPointers:
 
 	dw DudunsparceThreeSegmentAnimationExtra
 
-	dw MotimonAlolanAnimationExtra
-	dw GabumonAlolanAnimationExtra
-	dw AngewomonAlolanAnimationExtra
-	dw NefertimonAlolanAnimationExtra
-	dw MammothmonAlolanAnimationExtra
-	dw GkuwagamonAlolanAnimationExtra
-	dw ValkyrimonAlolanAnimationExtra
-	dw RosemonAlolanAnimationExtra
-	dw WargreymonAlolanAnimationExtra
-	dw MtlgarurmnAlolanAnimationExtra
-	dw OmnimonAlolanAnimationExtra
-	dw GotsumonAlolanAnimationExtra
-	dw MonocromonAlolanAnimationExtra
-	dw GolemonAlolanAnimationExtra
-	dw NumemonAlolanAnimationExtra
-	dw RaremonAlolanAnimationExtra
-	dw DigmonAlolanAnimationExtra
-	dw MtlseadrmnAlolanAnimationExtra
+	dw MotimonPlainAnimationExtra
+	dw GabumonPlainAnimationExtra
+	dw AngewomonPlainAnimationExtra
+	dw NefertimonPlainAnimationExtra
+	dw MammothmonPlainAnimationExtra
+	dw GkuwagamonPlainAnimationExtra
+	dw ValkyrimonPlainAnimationExtra
+	dw RosemonPlainAnimationExtra
+	dw WargreymonPlainAnimationExtra
+	dw MtlgarurmnPlainAnimationExtra
+	dw OmnimonPlainAnimationExtra
+	dw GotsumonPlainAnimationExtra
+	dw MonocromonPlainAnimationExtra
+	dw GolemonPlainAnimationExtra
+	dw NumemonPlainAnimationExtra
+	dw RaremonPlainAnimationExtra
+	dw DigmonPlainAnimationExtra
+	dw MtlseadrmnPlainAnimationExtra
 
-	dw MtlgarurmnGalarianAnimationExtra
-	dw TriceramonGalarianAnimationExtra
-	dw SklgreymonGalarianAnimationExtra
-	dw OtamamonGalarianAnimationExtra
-	dw GekomonGalarianAnimationExtra
-	dw AndromonGalarianAnimationExtra
-	dw MyotismonGalarianAnimationExtra
+	dw MtlgarurmnPlainAnimationExtra
+	dw TriceramonPlainAnimationExtra
+	dw SklgreymonPlainAnimationExtra
+	dw OtamamonPlainAnimationExtra
+	dw GekomonPlainAnimationExtra
+	dw AndromonPlainAnimationExtra
+	dw MyotismonPlainAnimationExtra
 	dw MrMimeGalarianAnimationExtra
-	dw MileniumonGalarianAnimationExtra
-	dw MmileniumnGalarianAnimationExtra
-	dw ZmileniumnGalarianAnimationExtra
+	dw MileniumonPlainAnimationExtra
+	dw MmileniumnPlainAnimationExtra
+	dw ZmileniumnPlainAnimationExtra
 	dw SlowkingGalarianAnimationExtra
 	dw CorsolaGalarianAnimationExtra
 
-	dw RenamonHisuianAnimationExtra
-	dw KyubimonHisuianAnimationExtra
-	dw InfermonHisuianAnimationExtra
-	dw DiaboromonHisuianAnimationExtra
-	dw GreymonHisuianAnimationExtra
-	dw SubmarimonHisuianAnimationExtra
-	dw SilphymonHisuianAnimationExtra
+	dw RenamonPlainAnimationExtra
+	dw KyubimonPlainAnimationExtra
+	dw InfermonPlainAnimationExtra
+	dw DiaboromonPlainAnimationExtra
+	dw GreymonPlainAnimationExtra
+	dw SubmarimonPlainAnimationExtra
+	dw SilphymonPlainAnimationExtra
 
 	dw WooperPaldeanAnimationExtra
 	dw TaurosPaldeanAnimationExtra
