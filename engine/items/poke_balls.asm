@@ -342,7 +342,7 @@ MoonBallMultiplier:
 	push bc
 	ld a, BANK(EvosAttacks)
 	call GetFarByte
-	cp MOON_STONE
+	cp DIGIMENTAL_LOVE
 	pop bc
 	jr nz, .next
 	ln a, 4, 1 ; x4

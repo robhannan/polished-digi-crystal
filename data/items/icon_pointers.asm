@@ -110,15 +110,15 @@ ItemIconPointers:
 	dba GuardSpecIcon
 	dba AbilityCapIcon
 	dba AbilityPatchIcon
-	dba LeafStoneIcon
-	dba FireStoneIcon
-	dba WaterStoneIcon
-	dba ThunderStoneIcon
-	dba IceStoneIcon
-	dba MoonStoneIcon
-	dba SunStoneIcon
-	dba DuskStoneIcon
-	dba ShinyStoneIcon
+	dba SincerityDigimentalIcon
+	dba CourageDigimentalIcon
+	dba ReliabilityDigimentalIcon
+	dba FriendshipDigimentalIcon
+	dba MiraclesDigimentalIcon
+	dba LoveDigimentalIcon
+	dba HopeDigimentalIcon
+	dba KnowledgeDigimentalIcon
+	dba LightDigimentalIcon
 	dba EverstoneIcon
 	dba ExpShareIcon
 	dba SilkScarfIcon

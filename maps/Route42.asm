@@ -237,7 +237,7 @@ FisherTully1Script:
 
 .HasWaterStone:
 	scall .Gift
-	verbosegiveitem WATER_STONE, iffalsefwd .NoRoom
+	verbosegiveitem DIGIMENTAL_RELIABILITY, iffalsefwd .NoRoom
 	clearflag ENGINE_TULLY_HAS_WATER_STONE
 	setevent EVENT_TULLY_GAVE_WATER_STONE
 	sjumpfwd .NumberAccepted
@@ -438,7 +438,7 @@ PokemaniacShaneSeenText:
 
 PokemaniacShaneBeatenText:
 	text "I should have used"
-	line "my Moon Stone…"
+	line "my Digimental…"
 	done
 
 Route42OfficerText:

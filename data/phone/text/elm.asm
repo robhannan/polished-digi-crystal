@@ -381,8 +381,9 @@ ElmPhoneEvoText_Pikachu:
 	line "evolves when it's"
 
 	para "exposed to a"
-	line "ThunderStone or"
-	cont "an Odd Souvenir."
+	line "Digimental of"
+	cont "Friendship or an"
+	cont "Odd Souvenir."
 	prompt
 
 ElmPhoneEvoText_Gloom:
@@ -390,8 +391,8 @@ ElmPhoneEvoText_Gloom:
 	line "evolves when it's"
 
 	para "exposed to a"
-	line "Leaf Stone or"
-	cont "a Sun Stone."
+	line "Digimental of"
+	cont "Sincerity or Hope."
 	prompt
 
 ElmPhoneEvoText_Poliwhirl:
@@ -399,7 +400,8 @@ ElmPhoneEvoText_Poliwhirl:
 	line "evolves when it's"
 
 	para "exposed to a"
-	line "Water Stone, or"
+	line "Digimental of"
+	cont "Reliability, or"
 
 	para "when holding a"
 	line "King's Rock, if"
@@ -424,7 +426,8 @@ ElmPhoneEvoText_Magneton:
 	line "evolves when it's"
 
 	para "exposed to a"
-	line "ThunderStone, or"
+	line "Digimental of"
+	cont "Friendship, or"
 
 	para "when it gains a"
 	line "level in a mag-"
@@ -440,8 +443,9 @@ ElmPhoneEvoText_Exeggcute:
 	line "evolves when it's"
 
 	para "exposed to a"
-	line "Leaf Stone or"
-	cont "an Odd Souvenir."
+	line "Digimental of"
+	cont "Sincerity or an"
+	cont "Odd Souvenir."
 	prompt
 
 ElmPhoneEvoText_Koffing:
@@ -484,7 +488,7 @@ ElmPhoneEvoText_Eevee:
 
 	para "It can be exposed"
 	line "to any of eight"
-	cont "different Stones,"
+	cont "Digimentals,"
 
 	para "or gain a level"
 	line "near a Moss Rock"
@@ -513,9 +517,9 @@ ElmPhoneEvoText_Veemon:
 	para "It also evolves"
 	line "when exposed to a"
 
-	para "Fire Stone,"
-	line "ThunderStone, or"
-	cont "Shiny Stone."
+	para "Digimental of"
+	line "Courage or"
+	cont "Friendship."
 	prompt
 
 ElmPhoneEvoText_MimeJr:
@@ -523,7 +527,8 @@ ElmPhoneEvoText_MimeJr:
 	line "evolves when it's"
 
 	para "exposed to an"
-	line "Ice Stone, or"
+	line "Digimental of"
+	cont "Miracles, or"
 
 	para "when it gains a"
 	line "level near an"

@@ -943,6 +943,15 @@ PlacePartyMonEvoStoneCompatibility:
 	ld a, [hli]
 	inc a
 	jr z, .done
+	cp EVOLVE_HOLDING + 1
+	jr z, .extra_param
+	cp EVOLVE_PARTY + 1
+	jr z, .extra_param
+	cp EVOLVE_STAT + 1
+	jr nz, .no_extra_param
+.extra_param
+	inc hl
+.no_extra_param
 	cp c
 	ld a, [hli]
 	inc hl

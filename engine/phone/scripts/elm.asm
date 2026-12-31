@@ -202,7 +202,7 @@ ElmPhoneScript_EvolutionMethodsTable:
 	farwritetext ElmPhoneEvoText_MimeJr
 	end
 .EvolveUrsaring:
-	getitemname MOON_STONE, STRING_BUFFER_4
+	getitemname DIGIMENTAL_LOVE, STRING_BUFFER_4
 	farwritetext ElmPhoneEvoText_Item
 	farwritetext ElmPhoneEvoText_AncientSinnoh
 	end

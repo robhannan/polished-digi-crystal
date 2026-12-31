@@ -109,15 +109,15 @@ ItemDescriptions:
 	dw GuardSpecDesc
 	dw AbilityCapDesc
 	dw AbilityPatchDesc
-	dw LeafStoneDesc
-	dw FireStoneDesc
-	dw WaterStoneDesc
-	dw ThunderStoneDesc
-	dw IceStoneDesc
-	dw MoonStoneDesc
-	dw SunStoneDesc
-	dw DuskStoneDesc
-	dw ShinyStoneDesc
+	dw SincerityDigimentalDesc
+	dw CourageDigimentalDesc
+	dw ReliabilityDigimentalDesc
+	dw FriendshipDigimentalDesc
+	dw MiraclesDigimentalDesc
+	dw LoveDigimentalDesc
+	dw HopeDigimentalDesc
+	dw KnowledgeDigimentalDesc
+	dw LightDigimentalDesc
 	dw EverstoneDesc
 	dw ExpShareDesc
 	dw SilkScarfDesc
@@ -679,15 +679,19 @@ AbilityCapDesc:
 	next "mon's ability."
 	done
 
-LeafStoneDesc:
-FireStoneDesc:
-WaterStoneDesc:
-ThunderStoneDesc:
-MoonStoneDesc:
-SunStoneDesc:
-DuskStoneDesc:
-ShinyStoneDesc:
-IceStoneDesc:
+SincerityDigimentalDesc:
+CourageDigimentalDesc:
+ReliabilityDigimentalDesc:
+FriendshipDigimentalDesc:
+LoveDigimentalDesc:
+HopeDigimentalDesc:
+KnowledgeDigimentalDesc:
+LightDigimentalDesc:
+MiraclesDigimentalDesc:
+	text "A Digimental that"
+	next "evolves #mon."
+	done
+
 LinkingCordDesc:
 	text "Evolves certain"
 	next "kinds of #mon."

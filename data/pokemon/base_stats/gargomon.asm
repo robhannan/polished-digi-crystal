@@ -4,7 +4,7 @@
 	db NORMAL, NORMAL ; type
 	db 75 ; catch rate
 	db 155 ; base exp
-	db NO_ITEM, MOON_STONE ; held items
+	db NO_ITEM, DIGIMENTAL_LOVE ; held items
 	dn GENDER_F75, HATCH_FASTER ; gender ratio, step cycles to hatch
 
 	abilities_for GARGOMON, SCRAPPY, SNIPER, SKILL_LINK
