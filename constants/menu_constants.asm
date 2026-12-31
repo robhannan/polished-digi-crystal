@@ -60,7 +60,8 @@
 	const MONMENUITEM_ITEM       ; 15
 	const MONMENUITEM_CANCEL     ; 16
 	const MONMENUITEM_MAIL       ; 17
-	const MONMENUITEM_ERROR      ; 18
+	const MONMENUITEM_DNA        ; 18
+	const MONMENUITEM_ERROR      ; 19
 DEF NUM_MONMENUITEMS EQU const_value - 1
 
 ; MonMenuOptions categories

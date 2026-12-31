@@ -115,6 +115,10 @@ PokemonActionSubmenu:
 	dbw MONMENUITEM_ITEM,       GiveTakePartyMonItem
 	dbw MONMENUITEM_CANCEL,     CancelPokemonAction
 	dbw MONMENUITEM_MAIL,       MonMailAction
+	dbw MONMENUITEM_DNA,        MonMenu_DNA
+
+MonMenu_DNA:
+	farjp DNADigivolve
 
 SwitchPartyMons:
 

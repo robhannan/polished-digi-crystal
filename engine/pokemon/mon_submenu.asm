@@ -160,6 +160,13 @@ GetMonSubmenuItems:
 	add MONMENUITEM_ITEM
 	call AddMonMenuItem
 
+	push hl
+	ld e, 0
+	farcall GetDNAFusion
+	pop hl
+	ld a, MONMENUITEM_DNA
+	call c, AddMonMenuItem
+
 .skip2
 	ld a, [wMonSubmenuCount]
 	cp NUM_MONMENU_ITEMS
