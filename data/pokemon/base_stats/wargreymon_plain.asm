@@ -7,7 +7,7 @@
 	db NO_ITEM, SOFT_SAND ; held items
 	dn GENDER_F50, HATCH_MEDIUM_FAST ; gender ratio, step cycles to hatch
 
-	abilities_for WARGREYMON, SAND_VEIL, ARENA_TRAP, SAND_FORCE
+	abilities_for WARGREYMON, BATTLE_ARMOR, TOUGH_CLAWS, MOLD_BREAKER
 	db GROWTH_MEDIUM_FAST ; growth rate
 	dn EGG_GROUND, EGG_GROUND ; egg groups
 

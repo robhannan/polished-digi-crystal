@@ -7,7 +7,7 @@
 	db PERSIM_BERRY, ELECTIRIZER ; held items
 	dn GENDER_F25, HATCH_MEDIUM_SLOW ; gender ratio, step cycles to hatch
 
-	abilities_for KIWIMON, STATIC, STATIC, VITAL_SPIRIT
+	abilities_for KIWIMON, RUN_AWAY, EARLY_BIRD, QUICK_FEET
 	db GROWTH_MEDIUM_FAST ; growth rate
 	dn EGG_NONE, EGG_NONE ; egg groups
 

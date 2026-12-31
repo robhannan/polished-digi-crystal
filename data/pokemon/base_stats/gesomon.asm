@@ -7,7 +7,7 @@
 	db NO_ITEM, LAGGING_TAIL ; held items
 	dn GENDER_F50, HATCH_MEDIUM_FAST ; gender ratio, step cycles to hatch
 
-	abilities_for GESOMON, OWN_TEMPO, OBLIVIOUS, CLOUD_NINE
+	abilities_for GESOMON, SUCTION_CUPS, SWIFT_SWIM, INFILTRATOR
 	db GROWTH_MEDIUM_FAST ; growth rate
 	dn EGG_MONSTER, EGG_MONSTER ; egg groups
 

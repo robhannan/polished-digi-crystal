@@ -7,7 +7,7 @@
 	db NO_ITEM, KINGS_ROCK ; held items
 	dn GENDER_F50, HATCH_MEDIUM_FAST ; gender ratio, step cycles to hatch
 
-	abilities_for AEROVDRMON, WATER_ABSORB, DAMP, DRIZZLE
+	abilities_for AEROVDRMON, INTIMIDATE, GUTS, WIND_RIDER
 	db GROWTH_MEDIUM_SLOW ; growth rate
 	dn EGG_WATER_1, EGG_WATER_1 ; egg groups
 

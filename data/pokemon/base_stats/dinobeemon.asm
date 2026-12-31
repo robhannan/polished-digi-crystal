@@ -7,11 +7,7 @@
 	db NO_ITEM, MIRACLE_SEED ; held items
 	dn GENDER_F50, HATCH_MEDIUM_FAST ; gender ratio, step cycles to hatch
 
-if DEF(FAITHFUL)
-	abilities_for DINOBEEMON, CHLOROPHYLL, CHLOROPHYLL, CHLOROPHYLL
-else
-	abilities_for DINOBEEMON, CHLOROPHYLL, CHLOROPHYLL, OWN_TEMPO
-endc
+	abilities_for DINOBEEMON, SWARM, SHARPNESS, INTIMIDATE
 	db GROWTH_MEDIUM_SLOW ; growth rate
 	dn EGG_PLANT, EGG_PLANT ; egg groups
 

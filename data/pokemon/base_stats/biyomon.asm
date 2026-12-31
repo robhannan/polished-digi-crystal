@@ -7,11 +7,7 @@
 	db NO_ITEM, NO_ITEM ; held items
 	dn GENDER_F50, HATCH_MEDIUM_FAST ; gender ratio, step cycles to hatch
 
-if DEF(FAITHFUL)
-	abilities_for BIYOMON, CHLOROPHYLL, LEAF_GUARD, INFILTRATOR
-else
-	abilities_for BIYOMON, CHLOROPHYLL, WIND_RIDER, INFILTRATOR
-endc
+	abilities_for BIYOMON, KEEN_EYE, CUTE_CHARM, FLASH_FIRE
 	db GROWTH_MEDIUM_SLOW ; growth rate
 	dn EGG_FAIRY, EGG_PLANT ; egg groups
 

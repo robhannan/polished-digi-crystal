@@ -7,7 +7,7 @@
 	db NO_ITEM, NO_ITEM ; held items
 	dn GENDER_F12_5, HATCH_FASTER ; gender ratio, step cycles to hatch
 
-	abilities_for DEMIVEEMON, HUSTLE, SERENE_GRACE, SUPER_LUCK
+	abilities_for DEMIVEEMON, CUTE_CHARM, HUSTLE, GUTS
 	db GROWTH_FAST ; growth rate
 	dn EGG_NONE, EGG_NONE ; egg groups
 

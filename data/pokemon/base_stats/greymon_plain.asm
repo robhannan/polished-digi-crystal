@@ -7,11 +7,7 @@
 	db NO_ITEM, NO_ITEM ; held items
 	dn GENDER_F12_5, HATCH_MEDIUM_FAST ; gender ratio, step cycles to hatch
 
-if DEF(FAITHFUL)
-	abilities_for GREYMON, BLAZE, BLAZE, FLASH_FIRE
-else
-	abilities_for GREYMON, BLAZE, FLAME_BODY, FLASH_FIRE
-endc
+	abilities_for GREYMON, BLAZE, INTIMIDATE, SHEER_FORCE
 	db GROWTH_MEDIUM_SLOW ; growth rate
 	dn EGG_GROUND, EGG_GROUND ; egg groups
 

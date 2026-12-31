@@ -7,11 +7,7 @@
 	db NO_ITEM, NO_ITEM ; held items
 	dn GENDER_F50, HATCH_MEDIUM_FAST ; gender ratio, step cycles to hatch
 
-if DEF(FAITHFUL)
-	abilities_for RAIDRAMON, STATIC, STATIC, STATIC
-else
-	abilities_for RAIDRAMON, STATIC, FLUFFY, MOTOR_DRIVE
-endc
+	abilities_for RAIDRAMON, VOLT_ABSORB, QUICK_FEET, SHARPNESS
 	db GROWTH_FAST ; growth rate
 	dn EGG_MONSTER, EGG_GROUND ; egg groups
 

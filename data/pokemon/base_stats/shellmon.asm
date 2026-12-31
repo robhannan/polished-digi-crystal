@@ -7,7 +7,7 @@
 	db NO_ITEM, NO_ITEM ; held items
 	dn GENDER_F12_5, HATCH_MEDIUM_FAST ; gender ratio, step cycles to hatch
 
-	abilities_for SHELLMON, TORRENT, RAIN_DISH, MEGA_LAUNCHER
+	abilities_for SHELLMON, SHELL_ARMOR, RAIN_DISH, WEAK_ARMOR
 	db GROWTH_MEDIUM_SLOW ; growth rate
 	dn EGG_MONSTER, EGG_WATER_1 ; egg groups
 

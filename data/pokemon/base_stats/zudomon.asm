@@ -7,7 +7,7 @@
 	db NO_ITEM, BRIGHTPOWDER ; held items
 	dn GENDER_F50, HATCH_MEDIUM_FAST ; gender ratio, step cycles to hatch
 
-	abilities_for ZUDOMON, VOLT_ABSORB, ILLUMINATE, WATER_ABSORB
+	abilities_for ZUDOMON, SHELL_ARMOR, THICK_FAT, SHEER_FORCE
 	db GROWTH_SLOW ; growth rate
 	dn EGG_WATER_2, EGG_WATER_2 ; egg groups
 

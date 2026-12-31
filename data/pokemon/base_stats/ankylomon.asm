@@ -7,7 +7,7 @@
 	db NO_ITEM, METAL_COAT ; held items
 	dn GENDER_F50, HATCH_MEDIUM_SLOW ; gender ratio, step cycles to hatch
 
-	abilities_for ANKYLOMON, SHEER_FORCE, STURDY, SAND_FORCE
+	abilities_for ANKYLOMON, SHELL_ARMOR, STURDY, THICK_FAT
 	db GROWTH_MEDIUM_FAST ; growth rate
 	dn EGG_MINERAL, EGG_MINERAL ; egg groups
 

@@ -7,7 +7,7 @@
 	db LAGGING_TAIL, HARD_STONE ; held items
 	dn GENDER_F50, HATCH_MEDIUM_SLOW ; gender ratio, step cycles to hatch
 
-	abilities_for ARMDILOMON, ROCK_HEAD, STURDY, WEAK_ARMOR
+	abilities_for ARMDILOMON, SHELL_ARMOR, STURDY, SAND_RUSH
 	db GROWTH_MEDIUM_FAST ; growth rate
 	dn EGG_MINERAL, EGG_MINERAL ; egg groups
 

@@ -7,7 +7,7 @@
 	db NO_ITEM, LANSAT_BERRY ; held items
 	dn GENDER_F50, HATCH_FAST ; gender ratio, step cycles to hatch
 
-	abilities_for GABUMON, RUN_AWAY, GUTS, HUSTLE
+	abilities_for GABUMON, FUR_COAT, THICK_FAT, GUTS
 	db GROWTH_MEDIUM_FAST ; growth rate
 	dn EGG_GROUND, EGG_GROUND ; egg groups
 

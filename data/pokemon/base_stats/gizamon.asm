@@ -7,7 +7,7 @@
 	db NO_ITEM, NO_ITEM ; held items
 	dn GENDER_F50, HATCH_MEDIUM_FAST ; gender ratio
 
-	abilities_for GIZAMON, SWIFT_SWIM, WATER_VEIL, LIGHTNING_ROD
+	abilities_for GIZAMON, SWIFT_SWIM, LIMBER, SHARPNESS
 	db GROWTH_MEDIUM_FAST ; growth rate
 	dn EGG_WATER_2, EGG_WATER_2 ; egg groups
 

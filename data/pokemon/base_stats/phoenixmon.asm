@@ -7,7 +7,7 @@
 	db TINYMUSHROOM, BIG_MUSHROOM ; held items
 	dn GENDER_F50, HATCH_MEDIUM_FAST ; gender ratio, step cycles to hatch
 
-	abilities_for PHOENIXMON, EFFECT_SPORE, DRY_SKIN, DAMP
+	abilities_for PHOENIXMON, FLAME_BODY, SERENE_GRACE, REGENERATOR
 	db GROWTH_MEDIUM_FAST ; growth rate
 	dn EGG_BUG, EGG_PLANT ; egg groups
 

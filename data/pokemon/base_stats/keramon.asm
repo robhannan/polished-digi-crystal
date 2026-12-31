@@ -7,7 +7,7 @@
 	db NO_ITEM, SPELL_TAG ; held items
 	dn GENDER_F50, HATCH_MEDIUM_FAST ; gender ratio, step cycles to hatch
 
-	abilities_for KERAMON, LEVITATE, LEVITATE, LEVITATE
+	abilities_for KERAMON, LEVITATE, DOWNLOAD, ADAPTABILITY
 	db GROWTH_MEDIUM_SLOW ; growth rate
 	dn EGG_INDETERMINATE, EGG_INDETERMINATE ; egg groups
 

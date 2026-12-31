@@ -7,7 +7,7 @@
 	db SHED_SHELL, SILVERPOWDER ; held items
 	dn GENDER_F50, HATCH_MEDIUM_FAST ; gender ratio, step cycles to hatch
 
-	abilities_for VIKEMON, SHIELD_DUST, TINTED_LENS, WONDER_SKIN
+	abilities_for VIKEMON, THICK_FAT, ICE_BODY, FUR_COAT
 	db GROWTH_MEDIUM_FAST ; growth rate
 	dn EGG_BUG, EGG_BUG ; egg groups
 

@@ -7,7 +7,7 @@
 	db NO_ITEM, NO_ITEM ; held items
 	dn GENDER_F50, HATCH_FAST ; gender ratio, step cycles to hatch
 
-	abilities_for KOKOMON, SWARM, INSOMNIA, SNIPER
+	abilities_for KOKOMON, RUN_AWAY, FLUFFY, UNNERVE
 	db GROWTH_FAST ; growth rate
 	dn EGG_BUG, EGG_BUG ; egg groups
 

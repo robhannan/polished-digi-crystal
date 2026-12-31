@@ -7,11 +7,7 @@
 	db NO_ITEM, NO_ITEM ; held items
 	dn GENDER_F50, HATCH_SLOWEST ; gender ratio, step cycles to hatch
 
-if DEF(FAITHFUL)
-	abilities_for EBONWUMON, SAND_STREAM, SAND_STREAM, UNNERVE
-else
-	abilities_for EBONWUMON, SAND_STREAM, BATTLE_ARMOR, UNNERVE
-endc
+	abilities_for EBONWUMON, SHELL_ARMOR, OVERCOAT, HARVEST
 	db GROWTH_SLOW ; growth rate
 	dn EGG_MONSTER, EGG_MONSTER ; egg groups
 

@@ -7,7 +7,7 @@
 	db NO_ITEM, NO_ITEM ; held items
 	dn GENDER_F0, HATCH_MEDIUM_FAST ; gender ratio, step cycles to hatch
 
-	abilities_for OKUWAMON, POISON_POINT, RIVALRY, HUSTLE
+	abilities_for OKUWAMON, HYPER_CUTTER, INTIMIDATE, MOLD_BREAKER
 	db GROWTH_MEDIUM_SLOW ; growth rate
 	dn EGG_MONSTER, EGG_GROUND ; egg groups
 

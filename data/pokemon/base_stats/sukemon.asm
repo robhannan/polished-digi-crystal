@@ -7,7 +7,7 @@
 	db NO_ITEM, NO_ITEM ; held items
 	dn GENDER_F0, HATCH_MEDIUM_SLOW ; gender ratio, step cycles to hatch
 
-	abilities_for SUKEMON, LIMBER, RECKLESS, UNBURDEN
+	abilities_for SUKEMON, STENCH, GLUTTONY, UNAWARE
 	db GROWTH_MEDIUM_FAST ; growth rate
 	dn EGG_HUMANSHAPE, EGG_HUMANSHAPE ; egg groups
 

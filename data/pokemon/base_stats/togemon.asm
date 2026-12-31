@@ -7,11 +7,7 @@
 	db NO_ITEM, NO_ITEM ; held items
 	dn GENDER_F12_5, HATCH_MEDIUM_FAST ; gender ratio, step cycles to hatch
 
-if DEF(FAITHFUL)
-	abilities_for TOGEMON, OVERGROW, LEAF_GUARD, MEGA_SOL
-else
-	abilities_for TOGEMON, OVERGROW, NATURAL_CURE, MEGA_SOL
-endc
+	abilities_for TOGEMON, IRON_FIST, WATER_ABSORB, IRON_BARBS
 	db GROWTH_MEDIUM_SLOW ; growth rate
 	dn EGG_MONSTER, EGG_PLANT ; egg groups
 

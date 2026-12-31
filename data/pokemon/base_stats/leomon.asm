@@ -7,7 +7,7 @@
 	db NO_ITEM, NO_ITEM ; held items
 	dn GENDER_F75, HATCH_MEDIUM_FAST ; gender ratio, step cycles to hatch
 
-	abilities_for LEOMON, INTIMIDATE, QUICK_FEET, RATTLED
+	abilities_for LEOMON, INNER_FOCUS, JUSTIFIED, DEFIANT
 	db GROWTH_FAST ; growth rate
 	dn EGG_GROUND, EGG_FAIRY ; egg groups
 

@@ -7,7 +7,7 @@
 	db NO_ITEM, NO_ITEM ; held items
 	dn GENDER_F50, HATCH_FAST ; gender ratio, step cycles to hatch
 
-	abilities_for POROMON, INSOMNIA, KEEN_EYE, TINTED_LENS
+	abilities_for POROMON, KEEN_EYE, RUN_AWAY, EARLY_BIRD
 	db GROWTH_MEDIUM_FAST ; growth rate
 	dn EGG_FLYING, EGG_FLYING ; egg groups
 

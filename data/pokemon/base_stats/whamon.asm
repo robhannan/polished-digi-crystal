@@ -7,7 +7,7 @@
 	db RAWST_BERRY, NEVERMELTICE ; held items
 	dn GENDER_F50, HATCH_MEDIUM_FAST ; gender ratio, step cycles to hatch
 
-	abilities_for WHAMON, THICK_FAT, HYDRATION, ICE_BODY
+	abilities_for WHAMON, THICK_FAT, PRESSURE, WATER_VEIL
 	db GROWTH_MEDIUM_FAST ; growth rate
 	dn EGG_WATER_1, EGG_GROUND ; egg groups
 

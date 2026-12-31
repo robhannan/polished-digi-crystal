@@ -7,7 +7,7 @@
 	db NO_ITEM, NO_ITEM ; held items
 	dn GENDER_F50, HATCH_MEDIUM_FAST ; gender ratio, step cycles to hatch
 
-	abilities_for MAGNAMON, STURDY, ROCK_HEAD, RATTLED
+	abilities_for MAGNAMON, BATTLE_ARMOR, CLEAR_BODY, FILTER
 	db GROWTH_MEDIUM_FAST ; growth rate
 	dn EGG_MINERAL, EGG_MINERAL ; egg groups
 

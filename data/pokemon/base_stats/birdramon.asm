@@ -6,11 +6,7 @@
 	db 155 ; base exp
 	db NO_ITEM, NO_ITEM ; held items
 	dn GENDER_F50, HATCH_MEDIUM_FAST ; gender ratio, step cycles to hatch
-if DEF(FAITHFUL)
-	abilities_for BIRDRAMON, CHLOROPHYLL, LEAF_GUARD, INFILTRATOR
-else
-	abilities_for BIRDRAMON, CHLOROPHYLL, WIND_RIDER, INFILTRATOR
-endc
+	abilities_for BIRDRAMON, FLAME_BODY, KEEN_EYE, FLASH_FIRE
 	db GROWTH_MEDIUM_SLOW ; growth rate
 	dn EGG_FAIRY, EGG_PLANT ; egg groups
 

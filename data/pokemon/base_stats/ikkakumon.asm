@@ -7,11 +7,7 @@
 	db NO_ITEM, NO_ITEM ; held items
 	dn GENDER_F12_5, HATCH_MEDIUM_FAST ; gender ratio, step cycles to hatch
 
-if DEF(FAITHFUL)
-	abilities_for IKKAKUMON, TORRENT, TORRENT, SHEER_FORCE
-else
-	abilities_for IKKAKUMON, TORRENT, INTIMIDATE, SHEER_FORCE
-endc
+	abilities_for IKKAKUMON, THICK_FAT, ICE_BODY, SHEER_FORCE
 	db GROWTH_MEDIUM_SLOW ; growth rate
 	dn EGG_MONSTER, EGG_WATER_1 ; egg groups
 

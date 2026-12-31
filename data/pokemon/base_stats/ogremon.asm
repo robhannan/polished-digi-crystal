@@ -7,7 +7,7 @@
 	db SILVER_LEAF, NO_ITEM ; held items
 	dn GENDER_F50, HATCH_MEDIUM_FAST ; gender ratio, step cycles to hatch
 
-	abilities_for OGREMON, CHLOROPHYLL, CHLOROPHYLL, STENCH
+	abilities_for OGREMON, GUTS, RECKLESS, RIVALRY
 	db GROWTH_MEDIUM_SLOW ; growth rate
 	dn EGG_PLANT, EGG_PLANT ; egg groups
 

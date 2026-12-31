@@ -7,11 +7,7 @@
 	db ALWAYS_ITEM_2, LUM_BERRY ; held items
 	dn GENDER_UNKNOWN, HATCH_UNKNOWN ; gender ratio, step cycles to hatch
 
-if DEF(FAITHFUL)
-	abilities_for HANGLNGMON, NATURAL_CURE, NATURAL_CURE, NATURAL_CURE
-else
-	abilities_for HANGLNGMON, NATURAL_CURE, NATURAL_CURE, MAGIC_GUARD
-endc
+	abilities_for HANGLNGMON, PRESSURE, SAND_STREAM, MULTISCALE
 	db GROWTH_MEDIUM_SLOW ; growth rate
 	dn EGG_NONE, EGG_NONE ; egg groups
 

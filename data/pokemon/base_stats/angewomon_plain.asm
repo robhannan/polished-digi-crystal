@@ -7,7 +7,7 @@
 	db ORAN_BERRY, LIGHT_BALL ; held items
 	dn GENDER_F50, HATCH_FASTER ; gender ratio, step cycles to hatch
 
-	abilities_for ANGEWOMON, STATIC, LIGHTNING_ROD, NO_GUARD
+	abilities_for ANGEWOMON, SERENE_GRACE, SNIPER, JUSTIFIED
 	db GROWTH_MEDIUM_FAST ; growth rate
 	dn EGG_GROUND, EGG_FAIRY ; egg groups
 

@@ -7,7 +7,7 @@
 	db NO_ITEM, NO_ITEM ; held items
 	dn GENDER_F50, HATCH_FAST ; gender ratio, step cycles to hatch
 
-	abilities_for MKABUTRMON, KEEN_EYE, TANGLED_FEET, BIG_PECKS
+	abilities_for MKABUTRMON, SHELL_ARMOR, STATIC, SHEER_FORCE
 	db GROWTH_MEDIUM_SLOW ; growth rate
 	dn EGG_FLYING, EGG_FLYING ; egg groups
 

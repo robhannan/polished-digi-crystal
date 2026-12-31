@@ -7,7 +7,7 @@
 	db ALWAYS_ITEM_2, MYSTIC_WATER ; held items
 	dn GENDER_F50, HATCH_SLOWEST ; gender ratio, step cycles to hatch
 
-	abilities_for SEADRAMON, WATER_ABSORB, SHELL_ARMOR, HYDRATION
+	abilities_for SEADRAMON, SWIFT_SWIM, SHED_SKIN, INTIMIDATE
 	db GROWTH_SLOW ; growth rate
 	dn EGG_MONSTER, EGG_WATER_1 ; egg groups
 

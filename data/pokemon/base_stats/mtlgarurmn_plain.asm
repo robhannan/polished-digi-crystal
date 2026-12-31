@@ -7,7 +7,7 @@
 	db NO_ITEM, AMULET_COIN ; held items
 	dn GENDER_F50, HATCH_MEDIUM_FAST ; gender ratio, step cycles to hatch
 
-	abilities_for MTLGARURMN, PICKUP, TECHNICIAN, UNNERVE
+	abilities_for MTLGARURMN, BATTLE_ARMOR, SLUSH_RUSH, MEGA_LAUNCHER
 	db GROWTH_MEDIUM_FAST ; growth rate
 	dn EGG_GROUND, EGG_GROUND ; egg groups
 

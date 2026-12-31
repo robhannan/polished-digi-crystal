@@ -7,11 +7,7 @@
 	db ALWAYS_ITEM_2, ASPEAR_BERRY ; held items
 	dn GENDER_F75, HATCH_MEDIUM_FAST ; gender ratio, step cycles to hatch
 
-if DEF(FAITHFUL)
-	abilities_for VALKYRIMON, FLASH_FIRE, FLASH_FIRE, DROUGHT
-else
-	abilities_for VALKYRIMON, FLASH_FIRE, FOREWARN, DROUGHT
-endc
+	abilities_for VALKYRIMON, WIND_RIDER, SHARPNESS, JUSTIFIED
 	db GROWTH_MEDIUM_FAST ; growth rate
 	dn EGG_GROUND, EGG_GROUND ; egg groups
 

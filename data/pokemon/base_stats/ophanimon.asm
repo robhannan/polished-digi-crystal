@@ -7,7 +7,7 @@
 	db NO_ITEM, KEE_BERRY ; held items
 	dn GENDER_F50, HATCH_MEDIUM_FAST ; gender ratio, step cycles to hatch
 
-	abilities_for OPHANIMON, VITAL_SPIRIT, ANGER_POINT, DEFIANT
+	abilities_for OPHANIMON, SERENE_GRACE, MAGIC_BOUNCE, SHARPNESS
 	db GROWTH_MEDIUM_FAST ; growth rate
 	dn EGG_GROUND, EGG_GROUND ; egg groups
 

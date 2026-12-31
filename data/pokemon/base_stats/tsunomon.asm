@@ -7,7 +7,7 @@
 	db NO_ITEM, ORAN_BERRY ; held items
 	dn GENDER_F50, HATCH_FAST ; gender ratio, step cycles to hatch
 
-	abilities_for TSUNOMON, RUN_AWAY, KEEN_EYE, FRISK
+	abilities_for TSUNOMON, GUTS, RATTLED, THICK_FAT
 	db GROWTH_MEDIUM_FAST ; growth rate
 	dn EGG_GROUND, EGG_GROUND ; egg groups
 

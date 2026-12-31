@@ -7,11 +7,7 @@
 	db NO_ITEM, NO_ITEM ; held items
 	dn GENDER_F12_5, HATCH_MEDIUM_FAST ; gender ratio, step cycles to hatch
 
-if DEF(FAITHFUL)
-	abilities_for KOROMON, BLAZE, BLAZE, FLASH_FIRE
-else
-	abilities_for KOROMON, BLAZE, FLAME_BODY, FLASH_FIRE
-endc
+	abilities_for KOROMON, BLAZE, VITAL_SPIRIT, GUTS
 	db GROWTH_MEDIUM_SLOW ; growth rate
 	dn EGG_GROUND, EGG_GROUND ; egg groups
 

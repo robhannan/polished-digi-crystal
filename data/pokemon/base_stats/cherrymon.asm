@@ -7,7 +7,7 @@
 	db ALWAYS_ITEM_2, BIG_ROOT ; held items
 	dn GENDER_F50, HATCH_MEDIUM_FAST ; gender ratio, step cycles to hatch
 
-	abilities_for CHERRYMON, CHLOROPHYLL, GLUTTONY, INNARDS_OUT
+	abilities_for CHERRYMON, HARVEST, SAP_SIPPER, REGENERATOR
 	db GROWTH_MEDIUM_SLOW ; growth rate
 	dn EGG_PLANT, EGG_PLANT ; egg groups
 

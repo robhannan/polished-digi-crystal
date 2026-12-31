@@ -7,7 +7,7 @@
 	db NO_ITEM, ASPEAR_BERRY ; held items
 	dn GENDER_F25, HATCH_MEDIUM_FAST ; gender ratio, step cycles to hatch
 
-	abilities_for KYUBIMON, INTIMIDATE, FLASH_FIRE, JUSTIFIED
+	abilities_for KYUBIMON, FLASH_FIRE, SYNCHRONIZE, FOREWARN
 	db GROWTH_SLOW ; growth rate
 	dn EGG_GROUND, EGG_GROUND ; egg groups
 

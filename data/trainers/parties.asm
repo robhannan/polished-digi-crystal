@@ -104,22 +104,22 @@ FalknerGroup:
 	def_trainer_class FALKNER
 	def_trainer 1, "Falkner"
 	tr_mon 10, VEEDRAMON, MALE
-		tr_extra SYNCHRONIZE
+		tr_extra INTIMIDATE
 		tr_evs 32 HP
 		tr_moves PECK, LEER, NIGHT_SHADE, MUD_SLAP
 	tr_mon 11, POROMON, MALE
-		tr_extra INSOMNIA
+		tr_extra KEEN_EYE
 		tr_evs 32 HP
 		tr_moves TACKLE, HYPNOSIS, PECK, CONFUSION
 	tr_mon 13, ANGEMON @ PECHA_BERRY, MALE
-		tr_extra KEEN_EYE
+		tr_extra SERENE_GRACE
 		tr_evs 32 HP
 		tr_moves GUST, MUD_SLAP, QUICK_ATTACK, ROOST
 	end_trainer
 
 	def_trainer 2, "Falkner"
 	tr_mon 73, HAWKMON @ WIDE_LENS, MALE
-		tr_extra TINTED_LENS, SATK_UP_ATK_DOWN
+		tr_extra JUSTIFIED, SATK_UP_ATK_DOWN
 		tr_evs 252 HP, 4 Def, 252 SAt
 if DEF(FAITHFUL)
 		tr_moves AIR_SLASH, HYPER_VOICE, HYPNOSIS, DREAM_EATER
@@ -131,7 +131,7 @@ endc
 		tr_evs 252 HP, 252 Def, 4 SDf
 		tr_moves KNOCK_OFF, EARTHQUAKE, TOXIC, U_TURN
 	tr_mon 72, CHERUBIMON @ CHOICE_BAND, MALE
-		tr_extra TANGLED_FEET, ATK_UP_SATK_DOWN
+		tr_extra VOLT_ABSORB, ATK_UP_SATK_DOWN
 		tr_evs 4 HP, 252 Atk, 252 Spe
 		tr_moves THRASH, HI_JUMP_KICK, PURSUIT, BRAVE_BIRD
 	tr_mon 70, TOGEKISS @ LEFTOVERS, MALE
@@ -143,7 +143,7 @@ endc
 		tr_evs 4 HP, 252 Atk, 252 Spe
 		tr_moves BRAVE_BIRD, NIGHT_SLASH, SUCKER_PUNCH, ROOST
 	tr_mon 75, PEGASUSMON @ FOCUS_SASH, MALE
-		tr_extra NO_GUARD, SPE_UP_ATK_DOWN
+		tr_extra JUSTIFIED, SPE_UP_ATK_DOWN
 		tr_evs 4 HP, 252 SAt, 252 Spe
 		tr_moves HURRICANE, HYPER_BEAM, FOCUS_BLAST, ROOST
 	end_trainer
@@ -162,7 +162,7 @@ BugsyGroup:
 		tr_evs 32 SAt, 32 Spe
 		tr_moves TACKLE, POISONPOWDER, SLEEP_POWDER, CONFUSION
 	tr_mon 14, KABUTRIMON, MALE
-		tr_extra SNIPER
+		tr_extra STATIC
 		tr_evs 32 Atk, 32 Spe
 		tr_moves POISON_STING, STRING_SHOT, DEFENSE_CURL, FURY_STRIKES
 	tr_mon 14, YANMA, FEMALE
@@ -173,11 +173,11 @@ BugsyGroup:
 
 	def_trainer 2, "Bugsy"
 	tr_mon 71, TERRIERMON @ LIGHT_CLAY, FEMALE
-		tr_extra IRON_FIST, DEF_UP_SATK_DOWN
+		tr_extra WIND_RIDER, DEF_UP_SATK_DOWN
 		tr_evs 252 HP, 252 Def, 4 SDf
 		tr_moves REFLECT, LIGHT_SCREEN, U_TURN, DRAIN_PUNCH
 	tr_mon 73, SHADRAMON @ CHOICE_SCARF, MALE
-		tr_extra SKILL_LINK, ATK_UP_SATK_DOWN
+		tr_extra TINTED_LENS, ATK_UP_SATK_DOWN
 		tr_evs 4 HP, 252 Atk, 252 Spe
 		tr_moves PIN_MISSILE, CLOSE_COMBAT, EARTHQUAKE, ROCK_BLAST
 	tr_mon 70, YANMEGA @ LIFE_ORB, FEMALE
@@ -189,7 +189,7 @@ else
 		tr_moves BUG_BUZZ, DRAGON_PULSE, PROTECT, GIGA_DRAIN
 endc
 	tr_mon 72, BIRDRAMON @ FOCUS_SASH, MALE
-		tr_extra CHLOROPHYLL, SDEF_UP_SPE_DOWN
+		tr_extra FLAME_BODY, SDEF_UP_SPE_DOWN
 		tr_evs 252 HP, 4 Def, 252 SDf
 		tr_moves SPORE, HEALINGLIGHT, LEECH_SEED, LEECH_LIFE
 	tr_mon 75, PINSIR @ LEFTOVERS, MALE
@@ -197,7 +197,7 @@ endc
 		tr_evs 4 HP, 252 Atk, 252 Spe
 		tr_moves MEGAHORN, SWORDS_DANCE, CLOSE_COMBAT, EARTHQUAKE
 	tr_mon 75, KUWAGAMON @ EVIOLITE, FEMALE
-		tr_extra TECHNICIAN, SPE_UP_SATK_DOWN
+		tr_extra SWARM, SPE_UP_SATK_DOWN
 		tr_evs 4 HP, 252 Atk, 252 Spe
 		tr_moves SWORDS_DANCE, CUT, BUG_BITE, AERIAL_ACE
 	end_trainer
@@ -213,7 +213,7 @@ WhitneyGroup:
 		tr_evs 96 HP
 		tr_moves METRONOME, DISARM_VOICE, DOUBLE_SLAP, ATTRACT
 	tr_mon 20, IMPMON, FEMALE
-		tr_extra PICKUP
+		tr_extra PRANKSTER
 		tr_evs 32 HP, 32 Atk, 32 Spe
 		tr_moves SCRATCH, ATTRACT, LICK, FEINT_ATTACK
 	tr_mon 19, MUNCHLAX, FEMALE
@@ -232,19 +232,19 @@ WhitneyGroup:
 		tr_evs 252 HP, 252 Def, 4 SDf
 		tr_moves KNOCK_OFF, ATTRACT, BODY_SLAM, SWORDS_DANCE
 	tr_mon 72, LEOMON @ ASSAULT_VEST, FEMALE
-		tr_extra INTIMIDATE, ATK_UP_SATK_DOWN
+		tr_extra INNER_FOCUS, ATK_UP_SATK_DOWN
 		tr_evs 132 HP, 252 Atk, 124 SDf
 		tr_moves PLAY_ROUGH, EARTHQUAKE, STONE_EDGE, BODY_SLAM
 	tr_mon 74, MTLTYRNMON @ LIFE_ORB, FEMALE
-		tr_extra MAGIC_GUARD, DEF_UP_ATK_DOWN
+		tr_extra BATTLE_ARMOR, DEF_UP_ATK_DOWN
 		tr_evs 252 HP, 252 Def, 4 SDf
 		tr_moves CALM_MIND, MOONBLAST, FRESH_SNACK, THUNDER_WAVE
 	tr_mon 70, EATER @ EVIOLITE, FEMALE
-		tr_extra NATURAL_CURE, DEF_UP_ATK_DOWN
+		tr_extra UNAWARE, DEF_UP_ATK_DOWN
 		tr_evs 252 HP, 252 Def, 4 SDf
 		tr_moves TOXIC, SEISMIC_TOSS, FRESH_SNACK, PROTECT
 	tr_mon 72, MERAMON @ THROAT_SPRAY, FEMALE
-		tr_extra COMPETITIVE, SATK_UP_ATK_DOWN
+		tr_extra FLASH_FIRE, SATK_UP_ATK_DOWN
 		tr_evs 252 HP, 4 Def, 252 SAt
 		tr_moves NASTY_PLOT, HYPER_VOICE, MOONBLAST, FIRE_BLAST
 	tr_mon 75, MILTANK @ METRONOME_I, FEMALE
@@ -270,7 +270,7 @@ if DEF(FAITHFUL)
 		tr_moves HYPNOSIS, CONFUSE_RAY, DISABLE, SHADOW_BALL
 else
 	tr_mon 24, HAWKMON, MALE
-		tr_extra INSOMNIA
+		tr_extra KEEN_EYE
 		tr_evs 64 HP, 64 Spe
 		tr_moves HYPNOSIS, FORESIGHT, CONFUSION, HEX
 endc
@@ -280,7 +280,7 @@ endc
 		tr_moves DISARM_VOICE, DARK_PULSE, NASTY_PLOT, SHADOW_BALL
 	tr_mon 26, KRYSALIMON @ WIDE_LENS, MALE
 if DEF(FAITHFUL)
-		tr_extra CURSED_BODY
+		tr_extra SHED_SKIN
 else
 		tr_extra LEVITATE
 endc
@@ -294,11 +294,11 @@ endc
 		tr_evs 252 HP, 252 Def, 4 SDf
 		tr_moves SCALD, SHADOW_BALL, POWER_GEM, PERISH_SONG
 	tr_mon 72, VALKYRIMON @ LEFTOVERS, MALE
-		tr_extra FLASH_FIRE, SPE_UP_ATK_DOWN
+		tr_extra WIND_RIDER, SPE_UP_ATK_DOWN
 		tr_evs 252 HP, 4 Def, 252 Spe
 		tr_moves CONFUSE_RAY, WILL_O_WISP, HEX, FLAMETHROWER
 	tr_mon 71, COELAMON @ THICK_CLUB, MALE | PLAIN_FORM
-		tr_extra SHEER_FORCE, ATK_UP_SATK_DOWN
+		tr_extra SOLID_ROCK, ATK_UP_SATK_DOWN
 		tr_evs 252 HP, 252 Atk, 4 SDf
 		tr_moves BONEMERANG, FLARE_BLITZ, ICE_PUNCH, SHADOW_CLAW
 	tr_mon 73, MISMAGIUS @ LIFE_ORB, MALE
@@ -312,12 +312,12 @@ if DEF(FAITHFUL)
 		tr_moves DISABLE, SHADOW_BALL, DESTINY_BOND, PAIN_SPLIT
 else
 	tr_mon 74, HAWKMON @ CHOICE_SPECS, MALE
-		tr_extra TINTED_LENS, SATK_UP_ATK_DOWN
+		tr_extra JUSTIFIED, SATK_UP_ATK_DOWN
 		tr_evs 252 HP, 4 Def, 252 SAt
 		tr_moves MOONBLAST, AIR_SLASH, SHADOW_BALL, HURRICANE
 endc
 	tr_mon 75, KRYSALIMON @ SPELL_TAG, MALE
-		tr_extra SHADOW_TAG, SPE_UP_ATK_DOWN
+		tr_extra LEVITATE, SPE_UP_ATK_DOWN
 		tr_evs 252 SAt, 4 Def, 252 Spe
 		tr_moves DISABLE, SHADOW_BALL, SLUDGE_BOMB, DESTINY_BOND
 	end_trainer
@@ -329,7 +329,7 @@ ChuckGroup:
 	def_trainer_class CHUCK
 	def_trainer 1, "Chuck"
 	tr_mon 30, GALLANTMON, MALE
-		tr_extra DEFIANT
+		tr_extra FILTER
 		tr_evs 160 Atk
 		tr_moves KARATE_CHOP, SEISMIC_TOSS, FEINT_ATTACK, DYNAMICPUNCH
 	tr_mon 29, HAGURUMON, MALE | PLAIN_FORM
@@ -345,7 +345,7 @@ endc
 		tr_evs 160 Atk
 		tr_moves BULK_UP, SUCKER_PUNCH, DOUBLE_KICK, RAPID_SPIN
 	tr_mon 31, SAKUYAMON @ ZOOM_LENS, MALE
-		tr_extra WATER_ABSORB
+		tr_extra SYNCHRONIZE
 		tr_evs 160 Atk
 		tr_moves ICE_PUNCH, HYPNOSIS, WATERFALL, DYNAMICPUNCH
 	end_trainer
@@ -364,11 +364,11 @@ endc
 		tr_evs 252 HP, 252 Atk, 4 SDf
 		tr_moves CLOSE_COMBAT, BRAVE_BIRD, NIGHT_SLASH, POISON_JAB
 	tr_mon 72, CORALMON @ PUNCHINGLOVE, MALE
-		tr_extra IRON_FIST, ATK_UP_SATK_DOWN
+		tr_extra NATURAL_CURE, ATK_UP_SATK_DOWN
 		tr_evs 252 HP, 252 Atk, 4 Def
 		tr_moves THUNDERPUNCH, ICE_PUNCH, FIRE_PUNCH, MACH_PUNCH
 	tr_mon 72, SUKEMON @ MIRROR_HERB, MALE
-		tr_extra UNBURDEN, ATK_UP_SATK_DOWN
+		tr_extra UNAWARE, ATK_UP_SATK_DOWN
 		tr_evs 252 HP, 4 Def, 252 Spe
 		tr_moves SWAGGER, EARTHQUAKE, KNOCK_OFF, HI_JUMP_KICK
 	tr_mon 72, HITMONTOP @ FOCUS_SASH, MALE
@@ -376,7 +376,7 @@ endc
 		tr_evs 4 HP, 252 Atk, 252 Spe
 		tr_moves RAPID_SPIN, STONE_EDGE, CLOSE_COMBAT, SUCKER_PUNCH
 	tr_mon 75, SAKUYAMON @ LEFTOVERS, MALE
-		tr_extra WATER_ABSORB, SDEF_UP_SATK_DOWN
+		tr_extra SYNCHRONIZE, SDEF_UP_SATK_DOWN
 		tr_evs 252 HP, 4 Def, 252 SDf
 		tr_moves WATERFALL, BULK_UP, BULLDOZE, DRAIN_PUNCH
 	end_trainer
@@ -388,7 +388,7 @@ JasmineGroup:
 	def_trainer_class JASMINE
 	def_trainer 1, "Jasmine"
 	tr_mon 34, HALSEMON, FEMALE
-		tr_extra STURDY
+		tr_extra WIND_RIDER
 		tr_evs 192 HP
 		tr_moves MUD_SLAP, DRILL_PECK, SPIKES, STEEL_WING
 	tr_mon 33, GUARDROMON
@@ -396,7 +396,7 @@ JasmineGroup:
 		tr_evs 192 HP
 		tr_moves SUPERSONIC, THUNDER_WAVE, THUNDERBOLT, TRI_ATTACK
 	tr_mon 34, WASPMON, FEMALE
-		tr_extra STURDY
+		tr_extra SNIPER
 		tr_evs 192 HP
 		tr_moves SPIKES, GYRO_BALL, DEFENSE_CURL, ROLLOUT
 	tr_mon 33, HUNYBEEMON, FEMALE
@@ -411,11 +411,11 @@ JasmineGroup:
 
 	def_trainer 2, "Jasmine"
 	tr_mon 73, WASPMON @ LIGHT_CLAY, FEMALE
-		tr_extra STURDY, DEF_UP_SATK_DOWN
+		tr_extra SNIPER, DEF_UP_SATK_DOWN
 		tr_evs 252 HP, 4 Def, 252 SDf
 		tr_moves TOXIC_SPIKES, LIGHT_SCREEN, EXPLOSION, REFLECT
 	tr_mon 74, HALSEMON @ LEFTOVERS, FEMALE
-		tr_extra STURDY, DEF_UP_SATK_DOWN
+		tr_extra WIND_RIDER, DEF_UP_SATK_DOWN
 		tr_evs 252 HP, 4 Def, 252 SDf
 		tr_moves SPIKES, ROAR, ROOST, BRAVE_BIRD
 	tr_mon 74, MAGNEZONE @ ASSAULT_VEST
@@ -438,7 +438,7 @@ else
 		tr_moves EARTHQUAKE, STONE_EDGE, MEGAHORN, IRON_HEAD
 endc
 	tr_mon 75, ANKYLOMON @ LIFE_ORB, FEMALE
-		tr_extra SHEER_FORCE, ATK_UP_SATK_DOWN
+		tr_extra SHELL_ARMOR, ATK_UP_SATK_DOWN
 		tr_evs 252 HP, 4 SDf, 252 Atk
 		tr_moves EARTHQUAKE, ROCK_SLIDE, CRUNCH, IRON_HEAD
 	end_trainer
@@ -450,19 +450,19 @@ PryceGroup:
 	def_trainer_class PRYCE
 	def_trainer 1, "Pryce"
 	tr_mon 39, WHAMON @ CHESTO_BERRY, MALE
-		tr_extra HYDRATION
+		tr_extra PRESSURE
 		tr_evs 224 HP
 		tr_moves WATERFALL, REST, RAIN_DANCE, AURORA_BEAM
 	tr_mon 38, ANGEMON, MALE
-		tr_extra KEEN_EYE
+		tr_extra SERENE_GRACE
 		tr_evs 224 Atk
 		tr_moves SWORDS_DANCE, ICICLE_CRASH, SCREECH, SLASH
 	tr_mon 38, MTLETEMON, MALE
-		tr_extra SHELL_ARMOR
+		tr_extra BATTLE_ARMOR
 		tr_evs 224 HP
 		tr_moves DEFENSE_CURL, SUPERSONIC, WATER_PULSE, ICE_SHARD
 	tr_mon 40, SEADRAMON, MALE
-		tr_extra WATER_ABSORB
+		tr_extra SWIFT_SWIM
 		tr_evs 224 HP
 		tr_moves SING, CONFUSE_RAY, ANCIENTPOWER, ICE_BEAM
 	tr_mon 42, MAMOSWINE @ SITRUS_BERRY, MALE
@@ -473,11 +473,11 @@ PryceGroup:
 
 	def_trainer 2, "Pryce"
 	tr_mon 73, VALKYRIMON @ ICY_ROCK, MALE | PLAIN_FORM
-		tr_extra DROUGHT, SPE_UP_ATK_DOWN
+		tr_extra JUSTIFIED, SPE_UP_ATK_DOWN
 		tr_evs 252 SAt, 4 Def, 252 Spe
 		tr_moves BLIZZARD, MOONBLAST, DARK_PULSE, NASTY_PLOT
 	tr_mon 73, MTLETEMON @ WHITE_HERB, MALE
-		tr_extra SKILL_LINK, SPE_UP_SDEF_DOWN
+		tr_extra RECKLESS, SPE_UP_SDEF_DOWN
 		tr_evs 252 Atk, 4 SAt, 252 Spe
 		tr_moves SHELL_SMASH, ICICLE_SPEAR, ROCK_BLAST, SURF
 	tr_mon 72, WEAVILE @ LIFE_ORB, MALE
@@ -499,7 +499,7 @@ endc
 		tr_evs 252 HP, 4 SDf, 252 SAt
 		tr_moves BLIZZARD, EARTH_POWER, SHADOW_BALL, MIRROR_COAT
 	tr_mon 73, SEADRAMON @ LEFTOVERS, MALE
-		tr_extra WATER_ABSORB, SATK_UP_ATK_DOWN
+		tr_extra SWIFT_SWIM, SATK_UP_ATK_DOWN
 		tr_evs 252 HP, 4 Def, 252 SAt
 		tr_moves SING, SURF, ICE_BEAM, DREAM_EATER
 	tr_mon 75, MAMOSWINE @ FOCUS_SASH, MALE
@@ -531,7 +531,7 @@ endc
 		tr_evs 128 HP, 128 Spe
 		tr_moves THUNDER_WAVE, AQUA_TAIL, FLAMETHROWER, DRAGON_PULSE
 	tr_mon 44, PAILDRAMON, FEMALE
-		tr_extra STATIC
+		tr_extra SNIPER
 		tr_evs 128 HP, 128 SAt
 		tr_moves THUNDER_WAVE, POWER_GEM, THUNDERBOLT, DRAGON_PULSE
 	tr_mon 44, DRAGONAIR, FEMALE
@@ -550,11 +550,11 @@ endc
 		tr_evs 252 Atk, 4 Def, 252 Spe
 		tr_moves DRAGON_DANCE, WATERFALL, FLY, EARTHQUAKE
 	tr_mon 74, DIGMON @ LUM_BERRY, FEMALE | PLAIN_FORM
-		tr_extra HARVEST, SATK_UP_ATK_DOWN
+		tr_extra HYPER_CUTTER, SATK_UP_ATK_DOWN
 		tr_evs 252 HP, 4 Def, 252 SAt
 		tr_moves REST, SLEEP_POWDER, GIGA_DRAIN, DRAGON_PULSE
 	tr_mon 73, KIMERAMON @ CHOICE_BAND, FEMALE
-		tr_extra MULTISCALE, ATK_UP_SATK_DOWN
+		tr_extra TOUGH_CLAWS, ATK_UP_SATK_DOWN
 		tr_evs 252 HP, 4 Def, 252 SAt
 		tr_moves OUTRAGE, EXTREMESPEED, FIRE_PUNCH, IRON_HEAD
 if DEF(FAITHFUL)
@@ -593,11 +593,11 @@ WillGroup:
 		tr_evs 144 SAt, 144 Spe
 		tr_moves NASTY_PLOT, DRAINING_KISS, ICE_BEAM, PSYCHIC_M
 	tr_mon 50, DIGMON @ MIRACLE_SEED, MALE
-		tr_extra CHLOROPHYLL
+		tr_extra MOLD_BREAKER
 		tr_evs 144 HP, 144 SAt
 		tr_moves REFLECT, LEECH_SEED, SEED_BOMB, PSYCHIC_M
 	tr_mon 50, MGARGOMON @ LUM_BERRY, MALE
-		tr_extra SYNCHRONIZE
+		tr_extra BATTLE_ARMOR
 		tr_evs 144 HP, 144 SAt
 		tr_moves CALM_MIND, RECOVER, SHADOW_BALL, PSYCHIC_M
 	tr_mon 49, GEKOMON @ SITRUS_BERRY, MALE
@@ -605,7 +605,7 @@ WillGroup:
 		tr_evs 144 HP, 144 SDf
 		tr_moves SURF, CALM_MIND, FLAMETHROWER, PSYCHIC_M
 	tr_mon 51, EXVEEMON @ LEFTOVERS, MALE
-		tr_extra SYNCHRONIZE
+		tr_extra GUTS
 		tr_evs 4 HP, 252 SAt
 		tr_moves AIR_SLASH, CONFUSE_RAY, GIGA_DRAIN, FUTURE_SIGHT
 	end_trainer
@@ -620,7 +620,7 @@ WillGroup:
 		tr_evs 252 SAt, 4 Def, 252 Spe
 		tr_moves NASTY_PLOT, DRAINING_KISS, ICE_BEAM, PSYCHIC_M
 	tr_mon 68, DIGMON @ ROOM_SERVICE, MALE
-		tr_extra HARVEST, SATK_UP_SPE_DOWN
+		tr_extra HYPER_CUTTER, SATK_UP_SPE_DOWN
 		tr_evs 252 HP, 4 Def, 252 SAt
 		tr_moves TRICK_ROOM, GIGA_DRAIN, SLEEP_POWDER, PSYCHIC_M
 	tr_mon 69, MGARGOMON @ LIFE_ORB, MALE
@@ -644,7 +644,7 @@ KogaGroup:
 	def_trainer_class KOGA
 	def_trainer 1, "Koga"
 	tr_mon 50, VIKEMON @ SILVERPOWDER, MALE
-		tr_extra TINTED_LENS
+		tr_extra ICE_BODY
 		tr_evs 252 SAt, 68 Spe
 		tr_moves SUPERSONIC, BUG_BUZZ, PSYCHIC_M, TOXIC
 	tr_mon 50, CLODSIRE @ SITRUS_BERRY, MALE
@@ -652,7 +652,7 @@ KogaGroup:
 		tr_evs 160 Def, 160 SDf
 		tr_moves POISON_JAB, TOXIC_SPIKES, EARTHQUAKE, MEGAHORN
 	tr_mon 52, WASPMON @ SILK_SCARF, MALE
-		tr_extra STURDY
+		tr_extra SNIPER
 		tr_evs 252 HP, 68 SDf
 		tr_moves PROTECT, EXPLOSION, SPIKES, IRON_HEAD
 	tr_mon 51, RAREMON @ BRIGHTPOWDER, MALE
@@ -660,26 +660,26 @@ KogaGroup:
 		tr_evs 252 Atk, 68 Spe
 		tr_moves MINIMIZE, FIRE_PUNCH, GUNK_SHOT, TOXIC
 	tr_mon 51, MYOTISMON @ POISON_BARB, MALE
-		tr_extra LEVITATE
+		tr_extra INTIMIDATE
 		tr_evs 252 HP, 68 Spe
 		tr_moves FLAMETHROWER, TOXIC, SLUDGE_BOMB, EXPLOSION
 	tr_mon 53, DEVIMON @ LEFTOVERS, MALE
-		tr_extra INNER_FOCUS
+		tr_extra UNNERVE
 		tr_evs 252 HP, 68 Atk
 		tr_moves DOUBLE_TEAM, POISON_JAB, SUPER_FANG, TOXIC
 	end_trainer
 
 	def_trainer 2, "Koga"
 	tr_mon 69, PLESIOMON @ BLACK_SLUDGE, MALE
-		tr_extra LIQUID_OOZE, SPE_UP_SATK_DOWN
+		tr_extra MARVEL_SCALE, SPE_UP_SATK_DOWN
 		tr_evs 252 Atk, 4 Def, 252 Spe
 		tr_moves POWER_WHIP, SWORDS_DANCE, WATERFALL, POISON_JAB
 	tr_mon 71, WASPMON @ ROCKY_HELMET, MALE
-		tr_extra STURDY, ATK_UP_SATK_DOWN
+		tr_extra SNIPER, ATK_UP_SATK_DOWN
 		tr_evs 252 HP, 4 Def, 252 Def
 		tr_moves PROTECT, TOXIC, EXPLOSION, SPIKES
 	tr_mon 69, DEVIMON @ FOCUS_SASH, MALE | PLAIN_FORM
-		tr_extra INNER_FOCUS, ATK_UP_SATK_DOWN
+		tr_extra UNNERVE, ATK_UP_SATK_DOWN
 		tr_evs 252 Atk, 4 Def, 252 Spe
 		tr_moves GUNK_SHOT, GLARE, EARTHQUAKE, IRON_TAIL
 	tr_mon 70, RAREMON @ BRIGHTPOWDER, MALE
@@ -687,7 +687,7 @@ KogaGroup:
 		tr_evs 252 HP, 4 SDf, 252 Atk
 		tr_moves MINIMIZE, FIRE_PUNCH, GUNK_SHOT, TOXIC
 	tr_mon 71, MYOTISMON @ ASSAULT_VEST, MALE | PLAIN_FORM
-		tr_extra LEVITATE, SATK_UP_ATK_DOWN
+		tr_extra INTIMIDATE, SATK_UP_ATK_DOWN
 		tr_evs 252 HP, 4 SDf, 252 SAt
 		tr_moves FIRE_BLAST, THUNDER, SLUDGE_BOMB, MOONBLAST
 	tr_mon 72, DEVIMON @ LEFTOVERS, MALE
@@ -711,11 +711,11 @@ BrunoGroup:
 		tr_evs 176 Atk, 176 Spe
 		tr_moves SWORDS_DANCE, X_SCISSOR, CLOSE_COMBAT, GUNK_SHOT
 	tr_mon 51, SUKEMON @ FOCUS_BAND, MALE
-		tr_extra RECKLESS
+		tr_extra GLUTTONY
 		tr_evs 176 Atk, 176 Spe
 		tr_moves SUCKER_PUNCH, STONE_EDGE, HI_JUMP_KICK, FOCUS_ENERGY
 	tr_mon 51, CORALMON @ NEVERMELTICE, MALE
-		tr_extra IRON_FIST
+		tr_extra NATURAL_CURE
 		tr_evs 176 Atk, 176 Spe
 		tr_moves THUNDERPUNCH, ICE_PUNCH, POISON_JAB, MACH_PUNCH
 	tr_mon 53, ARMDILOMON @ HARD_STONE, MALE
@@ -723,7 +723,7 @@ BrunoGroup:
 		tr_evs 100 HP, 252 Atk
 		tr_moves BODY_SLAM, EARTHQUAKE, CRUNCH, ROCK_SLIDE
 	tr_mon 55, CYBRDRAMON @ LEFTOVERS, MALE
-		tr_extra NO_GUARD
+		tr_extra ANGER_POINT
 		tr_evs 100 HP, 252 Atk
 		tr_moves ROCK_SLIDE, FORESIGHT, CROSS_CHOP, BULK_UP
 	end_trainer
@@ -738,18 +738,18 @@ BrunoGroup:
 		tr_evs 252 Atk, 4 Def, 252 Spe
 		tr_moves SWORDS_DANCE, KNOCK_OFF, CLOSE_COMBAT, GUNK_SHOT
 	tr_mon 70, SUKEMON @ LIECHI_BERRY, MALE
-		tr_extra UNBURDEN, ATK_UP_SATK_DOWN
+		tr_extra UNAWARE, ATK_UP_SATK_DOWN
 		tr_evs 252 Atk, 4 Def, 252 Spe
 		tr_moves ENDURE, REVERSAL, STONE_EDGE, SUCKER_PUNCH
 	tr_mon 70, CORALMON @ ASSAULT_VEST, MALE
-		tr_extra IRON_FIST, ATK_UP_SATK_DOWN
+		tr_extra NATURAL_CURE, ATK_UP_SATK_DOWN
 		tr_moves DRAIN_PUNCH, ICE_PUNCH, FIRE_PUNCH, MACH_PUNCH
 	tr_mon 72, ANKYLOMON @ LIFE_ORB, MALE
-		tr_extra SHEER_FORCE, ATK_UP_SATK_DOWN
+		tr_extra SHELL_ARMOR, ATK_UP_SATK_DOWN
 		tr_evs 252 HP, 4 SDf, 252 Atk
 		tr_moves CRUNCH, BULLDOZE, ROCK_SLIDE, IRON_HEAD
 	tr_mon 74, CYBRDRAMON @ LEFTOVERS, MALE
-		tr_extra NO_GUARD, ATK_UP_SATK_DOWN
+		tr_extra ANGER_POINT, ATK_UP_SATK_DOWN
 		tr_evs 252 HP, 4 SDf, 252 Atk
 		tr_moves BULK_UP, STONE_EDGE, KNOCK_OFF, DYNAMICPUNCH
 	end_trainer
@@ -765,7 +765,7 @@ KarenGroup:
 		tr_evs 252 HP, 132 Def
 		tr_moves MUD_SLAP, CONFUSE_RAY, FEINT_ATTACK, MEAN_LOOK
 	tr_mon 53, FLAMEDRMON @ FAIRYFEATHER, FEMALE | PLAIN_FORM
-		tr_extra STATIC
+		tr_extra FLASH_FIRE
 		tr_evs 252 HP, 132 Atk
 		tr_moves NIGHT_SLASH, FEINT_ATTACK, SCREECH, PLAY_ROUGH
 	tr_mon 54, WEAVILE @ KINGS_ROCK, FEMALE
@@ -773,7 +773,7 @@ KarenGroup:
 		tr_evs 252 Atk, 132 Spe
 		tr_moves SWORDS_DANCE, SCREECH, NIGHT_SLASH, ICE_PUNCH
 	tr_mon 55, KRYSALIMON @ SPELL_TAG, FEMALE
-		tr_extra CURSED_BODY
+		tr_extra SHED_SKIN
 		tr_evs 252 SAt, 132 Spe
 		tr_moves SHADOW_BALL, WILL_O_WISP, CURSE, DESTINY_BOND
 	tr_mon 55, HONCHKROW @ BLACKGLASSES, FEMALE
@@ -805,7 +805,7 @@ endc
 		tr_moves SWORDS_DANCE, ICE_SHARD, BITE, ICICLE_CRASH
 	tr_mon 74, KRYSALIMON @ BLACK_SLUDGE, FEMALE
 if DEF(FAITHFUL)
-		tr_extra CURSED_BODY, SPE_UP_ATK_DOWN
+		tr_extra SHED_SKIN, SPE_UP_ATK_DOWN
 else
 		tr_extra LEVITATE, SPE_UP_ATK_DOWN
 endc
@@ -817,9 +817,9 @@ endc
 		tr_moves PURSUIT, SUCKER_PUNCH, NIGHT_SLASH, BRAVE_BIRD
 	tr_mon 74, EBONWUMON @ ASSAULT_VEST, FEMALE
 if DEF(FAITHFUL)
-		tr_extra UNNERVE, ATK_UP_SATK_DOWN
+		tr_extra HARVEST, ATK_UP_SATK_DOWN
 else
-		tr_extra BATTLE_ARMOR, ATK_UP_SATK_DOWN
+		tr_extra OVERCOAT, ATK_UP_SATK_DOWN
 endc
 		tr_evs 252 HP, 4 SDf, 252 Atk
 		tr_moves STONE_EDGE, CRUNCH, EARTHQUAKE, PURSUIT
@@ -852,7 +852,7 @@ ChampionGroup:
 		tr_evs 164 Atk, 252 Spe
 		tr_moves AERIAL_ACE, ANCIENTPOWER, ROCK_SLIDE, GIGA_IMPACT
 	tr_mon 57, TYRANNOMON @ WISE_GLASSES, MALE
-		tr_extra SOLAR_POWER, SATK_UP_ATK_DOWN
+		tr_extra INTIMIDATE, SATK_UP_ATK_DOWN
 		tr_evs 164 SAt, 252 Spe
 if DEF(FAITHFUL)
 		tr_moves FLAMETHROWER, AIR_SLASH, FOCUS_BLAST, HYPER_BEAM
@@ -860,7 +860,7 @@ else
 		tr_moves FLAMETHROWER, DRAGON_PULSE, FOCUS_BLAST, HYPER_BEAM
 endc
 	tr_mon 60, KIMERAMON @ LEFTOVERS, MALE
-		tr_extra MULTISCALE, ATK_UP_SATK_DOWN, SHINY
+		tr_extra TOUGH_CLAWS, ATK_UP_SATK_DOWN, SHINY
 		tr_evs 252 HP, 164 Atk
 		tr_moves SUBSTITUTE, DRAGON_DANCE, FLY, EXTREMESPEED
 	end_trainer
@@ -871,7 +871,7 @@ endc
 		tr_evs 252 Atk, 4 Def, 252 Spe
 		tr_moves DRAGON_DANCE, FLY, WATERFALL, EARTHQUAKE
 	tr_mon 77, DIGMON @ LUM_BERRY, MALE | PLAIN_FORM
-		tr_extra HARVEST, SATK_UP_ATK_DOWN
+		tr_extra HYPER_CUTTER, SATK_UP_ATK_DOWN
 		tr_evs 252 HP, 4 SDf, 252 SAt
 		tr_moves GIGA_DRAIN, DRAGON_PULSE, FLAMETHROWER, SLUDGE_BOMB
 	tr_mon 77, KINGDRA @ CHOICE_SPECS, MALE
@@ -884,7 +884,7 @@ endc
 		tr_moves STONE_EDGE, BRAVE_BIRD, CRUNCH, EARTHQUAKE
 if DEF(FAITHFUL)
 	tr_mon 75, TYRANNOMON @ LEFTOVERS, MALE
-		tr_extra DROUGHT, SPE_UP_ATK_DOWN
+		tr_extra SHEER_FORCE, SPE_UP_ATK_DOWN
 		tr_evs 252 SAt, 4 Def, 252 Spe
 		tr_moves FIRE_BLAST, SOLAR_BEAM, FOCUS_BLAST, AIR_SLASH
 else
@@ -894,7 +894,7 @@ else
 		tr_moves DRAGON_DANCE, OUTRAGE, FLARE_BLITZ, ROOST
 endc
 	tr_mon 80, KIMERAMON @ WEAK_POLICY, MALE
-		tr_extra MULTISCALE, ATK_UP_SATK_DOWN, SHINY
+		tr_extra TOUGH_CLAWS, ATK_UP_SATK_DOWN, SHINY
 		tr_evs 252 Atk, 4 Def, 252 Spe
 		tr_moves DRAGON_DANCE, EXTREMESPEED, OUTRAGE, IRON_HEAD
 	end_trainer
@@ -911,9 +911,9 @@ BrockGroup:
 		tr_moves EXPLOSION, FIRE_PUNCH, ROCK_SLIDE, EARTHQUAKE
 	tr_mon 63, APOCALYMON @ EVIOLITE, MALE
 if DEF(FAITHFUL)
-		tr_extra LIGHTNING_ROD
+		tr_extra PRESSURE
 else
-		tr_extra SOLID_ROCK
+		tr_extra CURSED_BODY
 endc
 		tr_evs 252 HP, 196 SDf
 		tr_moves AVALANCHE, ROCK_SLIDE, EARTHQUAKE, OUTRAGE
@@ -969,7 +969,7 @@ MistyGroup:
 	def_trainer_class MISTY
 	def_trainer 1, "Misty"
 	tr_mon 61, HOLYDRAMON, FEMALE
-		tr_extra CLOUD_NINE
+		tr_extra LEVITATE
 		tr_evs 100 HP, 252 SAt
 		tr_moves WATER_PULSE, ICE_BEAM, CALM_MIND, PSYCHIC_M
 	tr_mon 60, QUAGSIRE, FEMALE
@@ -977,15 +977,15 @@ MistyGroup:
 		tr_evs 100 HP, 252 Atk
 		tr_moves WATERFALL, EARTHQUAKE, CURSE, RAIN_DANCE
 	tr_mon 62, SEADRAMON, FEMALE
-		tr_extra WATER_ABSORB
+		tr_extra SWIFT_SWIM
 		tr_evs 252 Def, 100 SDf
 		tr_moves SURF, FUTURE_SIGHT, ICE_BEAM, RAIN_DANCE
 	tr_mon 60, COELAMON, FEMALE
-		tr_extra HYPER_CUTTER
+		tr_extra SHELL_ARMOR
 		tr_evs 252 Atk, 100 Spe
 		tr_moves DEFENSE_CURL, STOMP, PROTECT, CRABHAMMER
 	tr_mon 62, ZUDOMON, FEMALE
-		tr_extra VOLT_ABSORB
+		tr_extra SHELL_ARMOR
 		tr_evs 100 SAt, 252 HP
 		tr_moves WATER_PULSE, THUNDERBOLT, ICE_BEAM, RECOVER
 	tr_mon 64, STARMIE @ SITRUS_BERRY
@@ -996,7 +996,7 @@ MistyGroup:
 
 	def_trainer 2, "Misty"
 	tr_mon 73, HOLYDRAMON @ DAMP_ROCK, FEMALE
-		tr_extra SWIFT_SWIM, SPE_UP_ATK_DOWN
+		tr_extra MAGIC_BOUNCE, SPE_UP_ATK_DOWN
 		tr_evs 252 SAt, 4 Def, 252 Spe
 		tr_moves PSYCHIC_M, SCALD, ICE_BEAM, RAIN_DANCE
 	tr_mon 72, QUAGSIRE @ LEFTOVERS, FEMALE
@@ -1004,11 +1004,11 @@ MistyGroup:
 		tr_evs 252 HP, 4 SAt, 252 Def
 		tr_moves EARTHQUAKE, SCALD, RECOVER, ICE_BEAM
 	tr_mon 72, COELAMON @ LIFE_ORB, FEMALE
-		tr_extra SHEER_FORCE, SPE_UP_SATK_DOWN
+		tr_extra SOLID_ROCK, SPE_UP_SATK_DOWN
 		tr_evs 252 Atk, 4 SDf, 252 Spe
 		tr_moves AGILITY, CRABHAMMER, X_SCISSOR, ROCK_SLIDE
 	tr_mon 73, ZUDOMON @ ASSAULT_VEST, FEMALE
-		tr_extra VOLT_ABSORB, SATK_UP_ATK_DOWN
+		tr_extra SHELL_ARMOR, SATK_UP_ATK_DOWN
 		tr_evs 252 HP, 4 SDf, 252 SAt
 		tr_moves SURF, THUNDERBOLT, ICE_BEAM, VOLT_SWITCH
 	tr_mon 74, OCTILLERY @ CHOICE_SPECS, FEMALE
@@ -1028,11 +1028,11 @@ LtSurgeGroup:
 	def_trainer_class LT_SURGE
 	def_trainer 1, "Lt.Surge"
 	tr_mon 58, ANGEWOMON, MALE
-		tr_extra STATIC
+		tr_extra SERENE_GRACE
 		tr_evs 36 Spe, 252 Atk
 		tr_moves IRON_TAIL, DOUBLE_EDGE, WILD_CHARGE, DOUBLE_TEAM
 	tr_mon 56, DIABOROMON
-		tr_extra STATIC
+		tr_extra UNNERVE
 		tr_evs 36 HP, 252 SAt
 		tr_moves EXPLOSION, DOUBLE_TEAM, THUNDERBOLT, THUNDER_WAVE
 	tr_mon 57, MAGNEZONE, MALE
@@ -1044,7 +1044,7 @@ endc
 		tr_evs 36 HP, 252 SAt
 		tr_moves DOUBLE_TEAM, FLASH_CANNON, WILD_CHARGE, ZAP_CANNON
 	tr_mon 56, DIABOROMON, MALE
-		tr_extra STATIC
+		tr_extra UNNERVE
 		tr_evs 36 HP, 252 Atk
 		tr_moves SCREECH, DOUBLE_TEAM, WILD_CHARGE, EXPLOSION
 	tr_mon 58, JOLTEON, MALE
@@ -1063,7 +1063,7 @@ endc
 		tr_evs 252 Atk, 4 Def, 252 Spe
 		tr_moves CLOSE_COMBAT, ICE_PUNCH, FIRE_PUNCH, WILD_CHARGE
 	tr_mon 72, DIABOROMON @ LIGHT_CLAY
-		tr_extra AFTERMATH, ATK_UP_SATK_DOWN
+		tr_extra ADAPTABILITY, ATK_UP_SATK_DOWN
 		tr_evs 252 Atk, 4 Def, 252 Spe
 		tr_moves REFLECT, LIGHT_SCREEN, WILD_CHARGE, EXPLOSION
 	tr_mon 73, JOLTEON @ FLAME_ORB, MALE
@@ -1079,11 +1079,11 @@ endc
 		tr_evs 252 HP, 4 Def, 252 SAt
 		tr_moves THUNDERBOLT, FLASH_CANNON, HP_FIRE, VOLT_SWITCH
 	tr_mon 73, ZUDOMON @ ASSAULT_VEST, MALE
-		tr_extra WATER_ABSORB, SATK_UP_ATK_DOWN
+		tr_extra SHEER_FORCE, SATK_UP_ATK_DOWN
 		tr_evs 252 HP, 4 Def, 252 SAt
 		tr_moves SCALD, ICE_BEAM, HP_GRASS, VOLT_SWITCH
 	tr_mon 75, ANGEWOMON @ FOCUS_SASH, MALE
-		tr_extra LIGHTNING_ROD, SPE_UP_ATK_DOWN
+		tr_extra SNIPER, SPE_UP_ATK_DOWN
 		tr_evs 252 SAt, 4 Def, 252 Spe
 		tr_moves HP_ICE, NASTY_PLOT, THUNDERBOLT, FOCUS_BLAST
 	end_trainer
@@ -1103,26 +1103,26 @@ else
 		tr_moves SUNNY_DAY, HEALINGLIGHT, GIGA_DRAIN, FLAMETHROWER
 endc
 	tr_mon 62, SHURIMON @ EVIOLITE, FEMALE
-		tr_extra CHLOROPHYLL
+		tr_extra SHARPNESS
 		tr_evs 132 HP, 252 SDf
 		tr_moves ANCIENTPOWER, HEALINGLIGHT, GIGA_DRAIN, SLEEP_POWDER
 if DEF(FAITHFUL)
 	tr_mon 61, BIRDRAMON, FEMALE
-		tr_extra CHLOROPHYLL
+		tr_extra FLAME_BODY
 		tr_evs 252 HP, 132 SDf
 		tr_moves SPORE, X_SCISSOR, GROWTH, GIGA_DRAIN
 else
 	tr_mon 61, AEROVDRMON, FEMALE
-		tr_extra WATER_ABSORB
+		tr_extra INTIMIDATE
 		tr_evs 252 SAt, 132 HP
 		tr_moves GIGA_DRAIN, SCALD, ICE_BEAM, FOCUS_BLAST
 endc
 	tr_mon 65, HKABUTRMON, FEMALE
-		tr_extra CHLOROPHYLL
+		tr_extra GUTS
 		tr_evs 252 SAt, 132 Spe
 		tr_moves SUNNY_DAY, HEALINGLIGHT, SLUDGE_BOMB, SOLAR_BEAM
 	tr_mon 65, DINOBEEMON @ SITRUS_BERRY, FEMALE
-		tr_extra CHLOROPHYLL
+		tr_extra SWARM
 		tr_evs 132 SAt, 252 Spe
 		tr_moves SUNNY_DAY, HEALINGLIGHT, MOONBLAST, SOLAR_BEAM
 	end_trainer
@@ -1141,7 +1141,7 @@ endc
 		tr_evs 252 Atk, 4 Def, 252 Spe
 		tr_moves EARTHQUAKE, SWORDS_DANCE, POWER_WHIP, ROCK_SLIDE
 	tr_mon 73, CHERRYMON @ LIFE_ORB, FEMALE
-		tr_extra CHLOROPHYLL, SPE_UP_SATK_DOWN
+		tr_extra HARVEST, SPE_UP_SATK_DOWN
 		tr_evs 252 Atk, 4 Def, 252 Spe
 		tr_moves SWORDS_DANCE, SUCKER_PUNCH, POISON_JAB, POWER_WHIP
 	tr_mon 74, LEAFEON @ CHOICE_BAND, FEMALE
@@ -1149,17 +1149,17 @@ endc
 		tr_evs 252 Atk, 4 Def, 252 Spe
 		tr_moves IRON_TAIL, SEED_BOMB, DOUBLE_EDGE, KNOCK_OFF
 	tr_mon 74, HKABUTRMON @ ASSAULT_VEST, FEMALE
-		tr_extra CHLOROPHYLL, SATK_UP_ATK_DOWN
+		tr_extra GUTS, SATK_UP_ATK_DOWN
 		tr_evs 252 HP, 4 Def, 252 SAt
 		tr_moves GIGA_DRAIN, EARTH_POWER, SLUDGE_BOMB, HP_FIRE
 if DEF(FAITHFUL)
 	tr_mon 75, DINOBEEMON @ MIRACLE_SEED, FEMALE
-		tr_extra CHLOROPHYLL, SATK_UP_ATK_DOWN
+		tr_extra SWARM, SATK_UP_ATK_DOWN
 		tr_evs 252 HP, 4 Def, 252 SAt
 		tr_moves GIGA_DRAIN, HP_FIRE, MOONBLAST, SLEEP_POWDER
 else
 	tr_mon 75, DINOBEEMON @ FAIRYFEATHER, FEMALE
-		tr_extra OWN_TEMPO, SATK_UP_ATK_DOWN
+		tr_extra INTIMIDATE, SATK_UP_ATK_DOWN
 		tr_evs 252 HP, 4 Def, 252 SAt
 		tr_moves PETAL_DANCE, HP_FIRE, MOONBLAST, SLEEP_POWDER
 endc
@@ -1172,54 +1172,54 @@ JanineGroup:
 	def_trainer_class JANINE
 	def_trainer 1, "Janine"
 	tr_mon 64, DEVIMON, FEMALE
-		tr_extra INNER_FOCUS
+		tr_extra UNNERVE
 		tr_evs 252 Atk, 164 Spe
 		tr_moves SCREECH, TOXIC, CONFUSE_RAY, AERIAL_ACE
 	tr_mon 61, LOPMON, FEMALE
-		tr_extra SWARM
+		tr_extra SNOW_CLOAK
 		tr_evs 252 Atk, 164 SAt
 		tr_moves AGILITY, POISON_JAB, SUCKER_PUNCH, LEECH_LIFE
 	tr_mon 62, SUBMARIMON, FEMALE
-		tr_extra POISON_POINT
+		tr_extra SWIFT_SWIM
 		tr_evs 252 HP, 164 Atk
 		tr_moves AQUA_TAIL, POISON_JAB, SPIKES, MINIMIZE
 	tr_mon 64, ANTYLAMON, FEMALE
-		tr_extra POISON_POINT
+		tr_extra LIMBER
 		tr_evs 208 SAt, 208 Spe
 		tr_moves EARTH_POWER, HEALINGLIGHT, SLUDGE_BOMB, ICE_BEAM
 	tr_mon 63, MYOTISMON, FEMALE
-		tr_extra LEVITATE
+		tr_extra INTIMIDATE
 		tr_evs 252 SAt, 164 HP
 		tr_moves SLUDGE_BOMB, THUNDER, FIRE_BLAST, EXPLOSION
 	tr_mon 66, VIKEMON @ SITRUS_BERRY, FEMALE
-		tr_extra TINTED_LENS
+		tr_extra ICE_BODY
 		tr_evs 208 SAt, 208 Spe
 		tr_moves SLUDGE_BOMB, DOUBLE_TEAM, BUG_BUZZ, PSYCHIC_M
 	end_trainer
 
 	def_trainer 2, "Janine"
 	tr_mon 73, DEVIMON @ CHOICE_BAND, FEMALE
-		tr_extra INNER_FOCUS, SPE_UP_SATK_DOWN
+		tr_extra UNNERVE, SPE_UP_SATK_DOWN
 		tr_evs 252 Atk, 4 Def, 252 Spe
 		tr_moves U_TURN, POISON_JAB, BRAVE_BIRD, CRUNCH
 	tr_mon 72, LOPMON @ FOCUS_SASH, FEMALE
-		tr_extra SWARM, ATK_UP_SATK_DOWN
+		tr_extra SNOW_CLOAK, ATK_UP_SATK_DOWN
 		tr_evs 252 Atk, 4 Def, 252 Spe
 		tr_moves TOXIC_SPIKES, POISON_JAB, SUCKER_PUNCH, LEECH_LIFE
 	tr_mon 72, SUBMARIMON @ LEFTOVERS, FEMALE
-		tr_extra INTIMIDATE, SPE_UP_SATK_DOWN
+		tr_extra WATER_ABSORB, SPE_UP_SATK_DOWN
 		tr_evs 252 HP, 4 Def, 252 Spe
 		tr_moves AQUA_TAIL, POISON_JAB, SPIKES, EXPLOSION
 	tr_mon 74, ANTYLAMON @ LIFE_ORB, FEMALE
-		tr_extra SHEER_FORCE, SATK_UP_ATK_DOWN
+		tr_extra JUSTIFIED, SATK_UP_ATK_DOWN
 		tr_evs 252 HP, 4 Def, 252 SAt
 		tr_moves EARTH_POWER, HEALINGLIGHT, SLUDGE_BOMB, ICE_BEAM
 	tr_mon 73, MYOTISMON @ ASSAULT_VEST, FEMALE
-		tr_extra LEVITATE
+		tr_extra INTIMIDATE
 		tr_evs 252 HP, 4 Def, 252 SAt
 		tr_moves SLUDGE_BOMB, FIRE_BLAST, THUNDERBOLT, EXPLOSION
 	tr_mon 75, VIKEMON @ BRIGHTPOWDER, FEMALE
-		tr_extra TINTED_LENS, SPE_UP_ATK_DOWN
+		tr_extra ICE_BODY, SPE_UP_ATK_DOWN
 		tr_evs 252 SAt, 4 Def, 252 Spe
 		tr_moves SLUDGE_BOMB, DOUBLE_TEAM, SLEEP_POWDER, BUG_BUZZ
 	end_trainer
@@ -1243,7 +1243,7 @@ SabrinaGroup:
 		tr_evs 252 HP, 68 Spe
 		tr_moves BARRIER, REFLECT, BATON_PASS, PSYCHIC_M
 	tr_mon 59, BOARMON, FEMALE
-		tr_extra INSOMNIA
+		tr_extra FLASH_FIRE
 		tr_evs 252 HP, 68 SAt
 		tr_moves HYPNOSIS, FOCUS_BLAST, NASTY_PLOT, PSYCHIC_M
 	tr_mon 58, WOBBUFFET, FEMALE
@@ -1251,7 +1251,7 @@ SabrinaGroup:
 		tr_evs 252 HP, 68 Spe
 		tr_moves COUNTER, MIRROR_COAT, SAFEGUARD, DESTINY_BOND
 	tr_mon 62, MGARGOMON @ SITRUS_BERRY, FEMALE
-		tr_extra MAGIC_GUARD
+		tr_extra STURDY
 		tr_evs 252 SAt, 68 Spe
 		tr_moves RECOVER, FUTURE_SIGHT, PSYCHIC_M, REFLECT
 	end_trainer
@@ -1270,7 +1270,7 @@ SabrinaGroup:
 		tr_evs 252 HP, 4 Def, 252 SAt
 		tr_moves DAZZLINGLEAM, DARK_PULSE, HYPER_VOICE, PSYCHIC_M
 	tr_mon 72, BOARMON @ LEFTOVERS, FEMALE
-		tr_extra INSOMNIA, SATK_UP_ATK_DOWN
+		tr_extra FLASH_FIRE, SATK_UP_ATK_DOWN
 		tr_evs 252 HP, 4 Def, 252 SAt
 		tr_moves NASTY_PLOT, PSYCHIC_M, HYPNOSIS, FOCUS_BLAST
 	tr_mon 74, SLOWKING @ CHOICE_SPECS, FEMALE
@@ -1278,7 +1278,7 @@ SabrinaGroup:
 		tr_evs 252 HP, 4 Def, 252 SAt
 		tr_moves FIRE_BLAST, ICE_BEAM, HYDRO_PUMP, PSYCHIC_M
 	tr_mon 75, MGARGOMON @ LIFE_ORB, FEMALE
-		tr_extra MAGIC_GUARD, SPE_UP_ATK_DOWN
+		tr_extra STURDY, SPE_UP_ATK_DOWN
 		tr_evs 252 SAt, 4 Def, 252 Spe
 		tr_moves RECOVER, SHADOW_BALL, PSYCHIC_M, FOCUS_BLAST
 	end_trainer
@@ -1290,7 +1290,7 @@ BlaineGroup:
 	def_trainer_class BLAINE
 	def_trainer 1, "Blaine"
 	tr_mon 65, VALKYRIMON @ HEAT_ROCK, MALE
-		tr_extra DROUGHT
+		tr_extra JUSTIFIED
 		tr_evs 252 Spe, 228 SAt
 		tr_moves FIRE_BLAST, WILL_O_WISP, SOLAR_BEAM, HEX
 	tr_mon 66, MAGCARGO, MALE
@@ -1301,7 +1301,7 @@ BlaineGroup:
 		tr_evs 252 Spe, 228 SAt
 		tr_moves SUNNY_DAY, PSYCHIC_M, FLAMETHROWER, FOCUS_BLAST
 	tr_mon 66, KYUBIMON, MALE
-		tr_extra INTIMIDATE
+		tr_extra FLASH_FIRE
 		tr_evs 252 Atk, 228 Spe
 		tr_moves CRUNCH, FLAME_CHARGE, FLARE_BLITZ, TAKE_DOWN
 	tr_mon 65, FLAREON, MALE
@@ -1327,12 +1327,12 @@ endc
 		tr_evs 252 SAt, 4 Def, 252 Spe
 		tr_moves PSYCHIC_M, FOCUS_BLAST, FIRE_BLAST, THUNDERBOLT
 	tr_mon 73, KYUBIMON @ EXPERT_BELT, MALE
-		tr_extra INTIMIDATE, ATK_UP_SATK_DOWN
+		tr_extra FLASH_FIRE, ATK_UP_SATK_DOWN
 		tr_evs 252 Atk, 4 Def, 252 Spe
 		tr_moves FLARE_BLITZ, WILD_CHARGE, CLOSE_COMBAT, EXTREMESPEED
 if DEF(FAITHFUL)
 	tr_mon 74, VALKYRIMON @ HEAT_ROCK, MALE
-		tr_extra DROUGHT, SPE_UP_ATK_DOWN
+		tr_extra JUSTIFIED, SPE_UP_ATK_DOWN
 		tr_evs 252 SAt, 4 SDf, 252 Spe
 		tr_moves FIRE_BLAST, HEX, SOLAR_BEAM, WILL_O_WISP
 else
@@ -1342,7 +1342,7 @@ else
 		tr_moves SOLAR_BEAM, FLARE_BLITZ, DOUBLE_EDGE, ZAP_CANNON
 endc
 	tr_mon 72, GREYMON @ CHOICE_SPECS, MALE
-		tr_extra FLASH_FIRE, SPE_UP_ATK_DOWN
+		tr_extra SHEER_FORCE, SPE_UP_ATK_DOWN
 		tr_evs 252 SAt, 4 Def, 252 Spe
 		tr_moves FIRE_BLAST, EARTH_POWER, FOCUS_BLAST, HP_ICE
 	tr_mon 75, SKLGREYMON @ LIFE_ORB, MALE
@@ -1358,7 +1358,7 @@ BlueGroup:
 	def_trainer_class BLUE
 	def_trainer 1, "Blue"
 	tr_mon 67, PEGASUSMON @ FOCUS_SASH, MALE
-		tr_extra NO_GUARD, SPE_UP_ATK_DOWN
+		tr_extra JUSTIFIED, SPE_UP_ATK_DOWN
 		tr_evs 4 HP, 252 SAt, 252 Spe
 		tr_moves HURRICANE, FOCUS_BLAST, U_TURN, ROOST
 	tr_mon 69, UMBREON, MALE
@@ -1370,7 +1370,7 @@ endc
 		tr_evs 252 HP, 4 SDf, 252 Def
 		tr_moves HEALINGLIGHT, TOXIC, FEINT_ATTACK, PROTECT
 	tr_mon 66, DIGMON @ ROOM_SERVICE, MALE
-		tr_extra HARVEST
+		tr_extra HYPER_CUTTER
 		tr_evs 252 HP, 4 Def, 252 SAt
 		tr_moves PSYCHIC_M, SLUDGE_BOMB, TRICK_ROOM, GIGA_DRAIN
 	tr_mon 68, RHYPERIOR @ ASSAULT_VEST, MALE
@@ -1378,11 +1378,11 @@ endc
 		tr_evs 252 HP, 4 SDf, 252 Atk
 		tr_moves STONE_EDGE, EARTHQUAKE, MEGAHORN, AVALANCHE
 	tr_mon 68, KYUBIMON @ CHARCOAL, MALE
-		tr_extra INTIMIDATE
+		tr_extra FLASH_FIRE
 		tr_evs 252 Atk, 4 SAt, 252 Spe
 		tr_moves FLAMETHROWER, WILD_CHARGE, EXTREMESPEED, FLAME_CHARGE
 	tr_mon 70, SHELLMON @ MYSTIC_WATER, MALE
-		tr_extra TORRENT
+		tr_extra SHELL_ARMOR
 		tr_evs 252 HP, 4 Atk, 252 SAt
 if DEF(FAITHFUL)
 		tr_moves SURF, ICE_BEAM, BODY_SLAM, EARTHQUAKE
@@ -1393,7 +1393,7 @@ endc
 
 	def_trainer 2, "Blue"
 	tr_mon 73, PEGASUSMON @ FOCUS_SASH, MALE
-		tr_extra NO_GUARD, SPE_UP_ATK_DOWN
+		tr_extra JUSTIFIED, SPE_UP_ATK_DOWN
 		tr_evs 4 HP, 252 SAt, 252 Spe
 		tr_moves HURRICANE, FOCUS_BLAST, U_TURN, ROOST
 	tr_mon 74, UMBREON @ LEFTOVERS, MALE
@@ -1405,19 +1405,19 @@ endc
 		tr_evs 252 HP, 4 SDf, 252 Def
 		tr_moves DARK_PULSE, TOXIC, HEALINGLIGHT, PROTECT
 	tr_mon 74, DIGMON @ CUSTAP_BERRY, MALE
-		tr_extra HARVEST, SATK_UP_SPE_DOWN
+		tr_extra HYPER_CUTTER, SATK_UP_SPE_DOWN
 		tr_evs 252 HP, 4 Atk, 252 SAt
 		tr_moves PSYCHIC_M, LOW_KICK, ENERGY_BALL, ENDURE
 	tr_mon 74, EBONWUMON @ ASSAULT_VEST, MALE
-		tr_extra SAND_STREAM, ATK_UP_SATK_DOWN
+		tr_extra SHELL_ARMOR, ATK_UP_SATK_DOWN
 		tr_evs 252 HP, 4 SDf, 252 Atk
 		tr_moves STONE_EDGE, CRUNCH, EARTHQUAKE, AVALANCHE
 	tr_mon 74, KYUBIMON @ CHOICE_BAND, MALE
-		tr_extra INTIMIDATE, ATK_UP_SATK_DOWN
+		tr_extra FLASH_FIRE, ATK_UP_SATK_DOWN
 		tr_evs 252 Atk, 4 Def, 252 Spe
 		tr_moves CLOSE_COMBAT, OUTRAGE, FLARE_BLITZ, EXTREMESPEED
 	tr_mon 75, SHELLMON @ WHITE_HERB, MALE
-		tr_extra MEGA_LAUNCHER, SPE_UP_ATK_DOWN
+		tr_extra WEAK_ARMOR, SPE_UP_ATK_DOWN
 		tr_evs 252 SAt, 4 SDf, 252 Spe
 		tr_moves WATER_PULSE, DRAGON_PULSE, FLASH_CANNON, SHELL_SMASH
 	end_trainer
@@ -1429,11 +1429,11 @@ RedGroup:
 	def_trainer_class RED
 	def_trainer 1, "Red"
 	tr_mon 86, SEADRAMON @ WHITE_HERB, MALE
-		tr_extra WATER_ABSORB, SPE_UP_ATK_DOWN
+		tr_extra SWIFT_SWIM, SPE_UP_ATK_DOWN
 		tr_evs 252 SAt, 4 Def, 252 Spe
 		tr_moves ICE_BEAM, THUNDERBOLT, SURF, SHELL_SMASH
 	tr_mon 90, GATOMON @ LIGHT_BALL, MALE | PIKACHU_RED_FORM
-		tr_extra LIGHTNING_ROD, SPE_UP_SDEF_DOWN
+		tr_extra JUSTIFIED, SPE_UP_SDEF_DOWN
 		tr_evs 252 SAt, 4 Atk, 252 Spe
 		tr_moves THUNDERBOLT, SURF, IRON_TAIL, EXTREMESPEED
 	tr_mon 84, ESPEON @ LIFE_ORB, MALE
@@ -1441,7 +1441,7 @@ RedGroup:
 		tr_evs 252 SAt, 4 SDf, 252 Spe
 		tr_moves PSYCHIC_M, HEALINGLIGHT, DAZZLINGLEAM, SHADOW_BALL
 	tr_mon 85, CYBRDRAMON @ ASSAULT_VEST, MALE
-		tr_extra NO_GUARD, ATK_UP_SATK_DOWN
+		tr_extra ANGER_POINT, ATK_UP_SATK_DOWN
 		tr_evs 252 HP, 4 SDf, 252 Atk
 		tr_moves DYNAMICPUNCH, EARTHQUAKE, STONE_EDGE, POISON_JAB
 	tr_mon 87, SNORLAX @ LEFTOVERS, MALE
@@ -1450,7 +1450,7 @@ RedGroup:
 		tr_moves BODY_SLAM, CRUNCH, CURSE, REST
 	tr_mon 88, TYRANNOMON @ SAFE_GOGGLES, MALE
 if DEF(FAITHFUL)
-		tr_extra BLAZE, SPE_UP_SATK_DOWN
+		tr_extra TOUGH_CLAWS, SPE_UP_SATK_DOWN
 		tr_evs 252 Atk, 4 Def, 252 Spe
 		tr_moves FLARE_BLITZ, SWORDS_DANCE, EARTHQUAKE, AERIAL_ACE
 else
@@ -1468,7 +1468,7 @@ LeafGroup:
 	def_trainer 1, "Green"
 	tr_mon 96, KRYSALIMON @ BLACK_SLUDGE, FEMALE
 if DEF(FAITHFUL)
-		tr_extra CURSED_BODY, SPE_UP_ATK_DOWN
+		tr_extra SHED_SKIN, SPE_UP_ATK_DOWN
 else
 		tr_extra LEVITATE, SPE_UP_ATK_DOWN
 endc
@@ -1484,22 +1484,22 @@ endc
 		tr_moves BODY_SLAM, CRUNCH, EARTHQUAKE, ICE_PUNCH
 if DEF(FAITHFUL)
 	tr_mon 98, ZMILENIUMN @ LIFE_ORB
-		tr_extra FLAME_BODY, SPE_UP_ATK_DOWN
+		tr_extra MOLD_BREAKER, SPE_UP_ATK_DOWN
 		tr_evs 252 SAt, 4 Def, 252 Spe
 		tr_moves FIRE_BLAST, AIR_SLASH, HP_ICE, ROOST
 else
 	tr_mon 98, ZMILENIUMN @ HEAT_ROCK
-		tr_extra DROUGHT, SPE_UP_ATK_DOWN
+		tr_extra UNNERVE, SPE_UP_ATK_DOWN
 		tr_evs 252 SAt, 4 Def, 252 Spe
 		tr_moves FIRE_BLAST, AIR_SLASH, SOLAR_BEAM, SUNNY_DAY
 endc
 	tr_mon 100, BOTAMON @ MIRACLE_SEED, FEMALE
 if DEF(FAITHFUL)
-		tr_extra THICK_FAT, SPE_UP_ATK_DOWN
+		tr_extra OWN_TEMPO, SPE_UP_ATK_DOWN
 		tr_evs 252 HP, 4 Def, 252 SAt
 		tr_moves GIGA_DRAIN, SLUDGE_BOMB, GROWTH, SLEEP_POWDER
 else
-		tr_extra CHLOROPHYLL, SPE_UP_ATK_DOWN
+		tr_extra OBLIVIOUS, SPE_UP_ATK_DOWN
 		tr_evs 252 HP, 4 Def, 252 SAt
 		tr_moves GIGA_DRAIN, SLUDGE_BOMB, GROWTH, HP_FIRE
 endc
@@ -1545,7 +1545,7 @@ Rival1Group:
 		tr_evs 72 Spe
 		tr_moves LICK, DISABLE, MEAN_LOOK, CURSE
 	tr_mon 16, PAGUMON, MALE
-		tr_extra INNER_FOCUS
+		tr_extra PICKUP
 		tr_evs 72 Spe
 		tr_moves GUST, BITE, ASTONISH, SUPERSONIC
 	tr_mon 15, GOTSUMON, MALE
@@ -1564,7 +1564,7 @@ Rival1Group:
 		tr_evs 72 Spe
 		tr_moves LICK, DISABLE, MEAN_LOOK, CURSE
 	tr_mon 16, PAGUMON, MALE
-		tr_extra INNER_FOCUS
+		tr_extra PICKUP
 		tr_evs 72 Spe
 		tr_moves GUST, BITE, ASTONISH, SUPERSONIC
 	tr_mon 15, GOTSUMON, MALE
@@ -1583,7 +1583,7 @@ Rival1Group:
 		tr_evs 72 Spe
 		tr_moves LICK, DISABLE, MEAN_LOOK, CURSE
 	tr_mon 16, PAGUMON, MALE
-		tr_extra INNER_FOCUS
+		tr_extra PICKUP
 		tr_evs 72 Spe
 		tr_moves GUST, BITE, ASTONISH, SUPERSONIC
 	tr_mon 15, GOTSUMON, MALE
@@ -1610,7 +1610,7 @@ Rival1Group:
 		tr_evs 104 Spe
 		tr_moves HYPNOSIS, CONFUSION, HEADBUTT, LOW_KICK
 	tr_mon 20, PAGUMON, MALE
-		tr_extra INNER_FOCUS
+		tr_extra PICKUP
 		tr_evs 104 Spe
 		tr_moves ABSORB, SUPERSONIC, BITE, CONFUSE_RAY
 	tr_mon 22, PALMON @ ORAN_BERRY, MALE
@@ -1633,7 +1633,7 @@ Rival1Group:
 		tr_evs 104 Spe
 		tr_moves HYPNOSIS, CONFUSION, HEADBUTT, LOW_KICK
 	tr_mon 20, PAGUMON, MALE
-		tr_extra INNER_FOCUS
+		tr_extra PICKUP
 		tr_evs 104 Spe
 		tr_moves ABSORB, SUPERSONIC, BITE, CONFUSE_RAY
 	tr_mon 22, AGUMON @ ORAN_BERRY, MALE
@@ -1656,7 +1656,7 @@ Rival1Group:
 		tr_evs 104 Spe
 		tr_moves HYPNOSIS, CONFUSION, HEADBUTT, LOW_KICK
 	tr_mon 20, PAGUMON, MALE
-		tr_extra INNER_FOCUS
+		tr_extra PICKUP
 		tr_evs 104 Spe
 		tr_moves ABSORB, SUPERSONIC, BITE, CONFUSE_RAY
 	tr_mon 22, GOMAMON @ ORAN_BERRY, MALE
@@ -1667,7 +1667,7 @@ Rival1Group:
 
 	def_trainer RIVAL1_10, "<RIVAL>"
 	tr_mon 40, DMIDEVIMON, MALE
-		tr_extra INNER_FOCUS
+		tr_extra INFILTRATOR
 		tr_evs 116 Atk, 116 Spe
 		tr_moves LEECH_LIFE, BITE, CONFUSE_RAY, WING_ATTACK
 	tr_mon 39, GUARDROMON
@@ -1679,18 +1679,18 @@ Rival1Group:
 		tr_evs 232 Spe
 		tr_moves PAIN_SPLIT, MEAN_LOOK, CONFUSE_RAY, SHADOW_BALL
 	tr_mon 41, ANGEMON, MALE
-		tr_extra KEEN_EYE
+		tr_extra SERENE_GRACE
 		tr_evs 232 Atk
 		tr_moves SLASH, ICE_PUNCH, HONE_CLAWS, FEINT_ATTACK
 	tr_mon 43, TOGEMON @ SITRUS_BERRY, MALE
-		tr_extra OVERGROW
+		tr_extra IRON_FIST
 		tr_evs 72 Atk, 160 SAt ; Still has some Atk EVs for continuity
 		tr_moves REFLECT, LIGHT_SCREEN, PETAL_DANCE, ANCIENTPOWER
 	end_trainer
 
 	def_trainer RIVAL1_11, "<RIVAL>"
 	tr_mon 40, DMIDEVIMON, MALE
-		tr_extra INNER_FOCUS
+		tr_extra INFILTRATOR
 		tr_evs 116 Atk, 116 Spe
 		tr_moves LEECH_LIFE, BITE, CONFUSE_RAY, WING_ATTACK
 	tr_mon 39, GUARDROMON
@@ -1702,7 +1702,7 @@ Rival1Group:
 		tr_evs 232 Spe
 		tr_moves PAIN_SPLIT, MEAN_LOOK, CONFUSE_RAY, SHADOW_BALL
 	tr_mon 41, ANGEMON, MALE
-		tr_extra KEEN_EYE
+		tr_extra SERENE_GRACE
 		tr_evs 232 Atk
 		tr_moves SLASH, ICE_PUNCH, HONE_CLAWS, FEINT_ATTACK
 	tr_mon 43, GREYMON @ SITRUS_BERRY, MALE
@@ -1713,7 +1713,7 @@ Rival1Group:
 
 	def_trainer RIVAL1_12, "<RIVAL>"
 	tr_mon 40, DMIDEVIMON, MALE
-		tr_extra INNER_FOCUS
+		tr_extra INFILTRATOR
 		tr_evs 116 Atk, 116 Spe
 		tr_moves LEECH_LIFE, BITE, CONFUSE_RAY, WING_ATTACK
 	tr_mon 39, GUARDROMON
@@ -1725,11 +1725,11 @@ Rival1Group:
 		tr_evs 232 Spe
 		tr_moves PAIN_SPLIT, MEAN_LOOK, CONFUSE_RAY, SHADOW_BALL
 	tr_mon 41, ANGEMON, MALE
-		tr_extra KEEN_EYE
+		tr_extra SERENE_GRACE
 		tr_evs 232 Atk
 		tr_moves SLASH, ICE_PUNCH, HONE_CLAWS, FEINT_ATTACK
 	tr_mon 43, IKKAKUMON @ SITRUS_BERRY, MALE
-		tr_extra TORRENT
+		tr_extra THICK_FAT
 		tr_evs 160 Atk, 72 Spe
 		tr_moves SLASH, SURF, CRUNCH, NIGHT_SLASH
 	end_trainer
@@ -1740,7 +1740,7 @@ Rival1Group:
 		tr_evs 144 Atk, 144 Spe
 		tr_moves SWORDS_DANCE, ICE_PUNCH, NIGHT_SLASH, SCREECH
 	tr_mon 47, DMIDEVIMON @ EVIOLITE, MALE
-		tr_extra INNER_FOCUS
+		tr_extra INFILTRATOR
 		tr_evs 144 HP, 144 Spe
 		tr_moves POISON_JAB, SUPER_FANG, CONFUSE_RAY, WING_ATTACK
 	tr_mon 46, GUARDROMON @ MAGNET
@@ -1748,15 +1748,15 @@ Rival1Group:
 		tr_evs 144 HP, 144 SAt
 		tr_moves THUNDERBOLT, TRI_ATTACK, THUNDER_WAVE, FLASH_CANNON
 	tr_mon 46, KRYSALIMON @ SPELL_TAG, MALE
-		tr_extra CURSED_BODY
+		tr_extra SHED_SKIN
 		tr_evs 144 SAt, 144 Spe
 		tr_moves MEAN_LOOK, DARK_PULSE, SHADOW_BALL, CONFUSE_RAY
 	tr_mon 46, MGARGOMON @ TWISTEDSPOON, MALE
-		tr_extra SYNCHRONIZE
+		tr_extra BATTLE_ARMOR
 		tr_evs 144 SAt, 144 Spe
 		tr_moves DISABLE, PSYCHIC_M, RECOVER, SHADOW_BALL
 	tr_mon 49, TOGEMON @ SITRUS_BERRY, MALE
-		tr_extra OVERGROW
+		tr_extra IRON_FIST
 		tr_evs 144 HP, 144 SAt
 		tr_moves REFLECT, LIGHT_SCREEN, ENERGY_BALL, ANCIENTPOWER
 	end_trainer
@@ -1767,7 +1767,7 @@ def_trainer RIVAL1_14, "<RIVAL>"
 		tr_evs 144 Atk, 144 Spe
 		tr_moves SWORDS_DANCE, ICE_PUNCH, NIGHT_SLASH, SCREECH
 	tr_mon 47, DMIDEVIMON @ EVIOLITE, MALE
-		tr_extra INNER_FOCUS
+		tr_extra INFILTRATOR
 		tr_evs 144 HP, 144 Spe
 		tr_moves POISON_JAB, SUPER_FANG, CONFUSE_RAY, WING_ATTACK
 	tr_mon 46, GUARDROMON @ MAGNET
@@ -1775,11 +1775,11 @@ def_trainer RIVAL1_14, "<RIVAL>"
 		tr_evs 144 HP, 144 SAt
 		tr_moves THUNDERBOLT, TRI_ATTACK, THUNDER_WAVE, FLASH_CANNON
 	tr_mon 46, KRYSALIMON @ SPELL_TAG, MALE
-		tr_extra CURSED_BODY
+		tr_extra SHED_SKIN
 		tr_evs 144 SAt, 144 Spe
 		tr_moves MEAN_LOOK, DARK_PULSE, SHADOW_BALL, CONFUSE_RAY
 	tr_mon 46, MGARGOMON @ TWISTEDSPOON, MALE
-		tr_extra SYNCHRONIZE
+		tr_extra BATTLE_ARMOR
 		tr_evs 144 SAt, 144 Spe
 		tr_moves DISABLE, PSYCHIC_M, RECOVER, SHADOW_BALL
 	tr_mon 49, GREYMON @ SITRUS_BERRY, MALE
@@ -1794,7 +1794,7 @@ def_trainer RIVAL1_15, "<RIVAL>"
 		tr_evs 144 Atk, 144 Spe
 		tr_moves SWORDS_DANCE, ICE_PUNCH, NIGHT_SLASH, SCREECH
 	tr_mon 47, DMIDEVIMON @ EVIOLITE, MALE
-		tr_extra INNER_FOCUS
+		tr_extra INFILTRATOR
 		tr_evs 144 HP, 144 Spe
 		tr_moves POISON_JAB, SUPER_FANG, CONFUSE_RAY, WING_ATTACK
 	tr_mon 46, GUARDROMON @ MAGNET
@@ -1802,15 +1802,15 @@ def_trainer RIVAL1_15, "<RIVAL>"
 		tr_evs 144 HP, 144 SAt
 		tr_moves THUNDERBOLT, TRI_ATTACK, THUNDER_WAVE, FLASH_CANNON
 	tr_mon 46, KRYSALIMON @ SPELL_TAG, MALE
-		tr_extra CURSED_BODY
+		tr_extra SHED_SKIN
 		tr_evs 144 SAt, 144 Spe
 		tr_moves MEAN_LOOK, DARK_PULSE, SHADOW_BALL, CONFUSE_RAY
 	tr_mon 46, MGARGOMON @ TWISTEDSPOON, MALE
-		tr_extra SYNCHRONIZE
+		tr_extra BATTLE_ARMOR
 		tr_evs 144 SAt, 144 Spe
 		tr_moves DISABLE, PSYCHIC_M, RECOVER, SHADOW_BALL
 	tr_mon 49, IKKAKUMON @ SITRUS_BERRY, MALE
-		tr_extra TORRENT
+		tr_extra THICK_FAT
 		tr_evs 144 Atk, 144 Spe
 		tr_moves CRUNCH, SURF, SLASH, REVERSAL
 	end_trainer
@@ -1826,7 +1826,7 @@ Rival2Group:
 		tr_evs 252 Atk, 204 Spe
 		tr_moves SWORDS_DANCE, ICE_PUNCH, SLASH, CRUNCH
 	tr_mon 62, DMIDEVIMON @ EVIOLITE, MALE
-		tr_extra INNER_FOCUS, SPE_UP_SATK_DOWN
+		tr_extra INFILTRATOR, SPE_UP_SATK_DOWN
 		tr_evs 252 HP, 204 Atk
 		tr_moves POISON_JAB, SUPER_FANG, CONFUSE_RAY, AERIAL_ACE
 	tr_mon 61, MAGNEZONE @ MAGNET
@@ -1838,7 +1838,7 @@ endc
 		tr_evs 252 SAt, 204 HP
 		tr_moves TRI_ATTACK, THUNDERBOLT, THUNDER_WAVE, FLASH_CANNON
 	tr_mon 63, KRYSALIMON @ SPELL_TAG, MALE
-		tr_extra CURSED_BODY, SPE_UP_ATK_DOWN
+		tr_extra SHED_SKIN, SPE_UP_ATK_DOWN
 		tr_evs 252 SAt, 204 Spe
 		tr_moves MEAN_LOOK, CURSE, SHADOW_BALL, SLUDGE_BOMB
 	tr_mon 63, MGARGOMON @ TWISTEDSPOON, MALE
@@ -1857,7 +1857,7 @@ endc
 		tr_evs 252 Atk, 204 Spe
 		tr_moves SWORDS_DANCE, ICE_PUNCH, SLASH, CRUNCH
 	tr_mon 62, DMIDEVIMON @ EVIOLITE, MALE
-		tr_extra INNER_FOCUS, SPE_UP_SATK_DOWN
+		tr_extra INFILTRATOR, SPE_UP_SATK_DOWN
 		tr_evs 252 HP, 204 Atk
 		tr_moves POISON_JAB, SUPER_FANG, CONFUSE_RAY, AERIAL_ACE
 	tr_mon 61, MAGNEZONE @ MAGNET
@@ -1869,7 +1869,7 @@ endc
 		tr_evs 252 SAt, 204 HP
 		tr_moves TRI_ATTACK, THUNDERBOLT, THUNDER_WAVE, FLASH_CANNON
 	tr_mon 63, KRYSALIMON @ SPELL_TAG, MALE
-		tr_extra CURSED_BODY, SPE_UP_ATK_DOWN
+		tr_extra SHED_SKIN, SPE_UP_ATK_DOWN
 		tr_evs 252 SAt, 204 Spe
 		tr_moves MEAN_LOOK, CURSE, SHADOW_BALL, SLUDGE_BOMB
 	tr_mon 63, MGARGOMON @ TWISTEDSPOON, MALE
@@ -1888,7 +1888,7 @@ endc
 		tr_evs 252 Atk, 204 Spe
 		tr_moves SWORDS_DANCE, ICE_PUNCH, SLASH, CRUNCH
 	tr_mon 62, DMIDEVIMON @ EVIOLITE, MALE
-		tr_extra INNER_FOCUS, SPE_UP_SATK_DOWN
+		tr_extra INFILTRATOR, SPE_UP_SATK_DOWN
 		tr_evs 252 HP, 204 Atk
 		tr_moves POISON_JAB, SUPER_FANG, CONFUSE_RAY, AERIAL_ACE
 	tr_mon 61, MAGNEZONE @ MAGNET
@@ -1900,7 +1900,7 @@ endc
 		tr_evs 252 SAt, 204 HP
 		tr_moves TRI_ATTACK, THUNDERBOLT, THUNDER_WAVE, FLASH_CANNON
 	tr_mon 63, KRYSALIMON @ SPELL_TAG, MALE
-		tr_extra CURSED_BODY, SPE_UP_ATK_DOWN
+		tr_extra SHED_SKIN, SPE_UP_ATK_DOWN
 		tr_evs 252 SAt, 204 Spe
 		tr_moves MEAN_LOOK, CURSE, SHADOW_BALL, SLUDGE_BOMB
 	tr_mon 63, MGARGOMON @ TWISTEDSPOON, MALE
@@ -1932,21 +1932,21 @@ endc
 		tr_moves VOLT_SWITCH, THUNDERBOLT, FLASH_CANNON, TRI_ATTACK
 	tr_mon 70, KRYSALIMON @ EXPERT_BELT, MALE
 if DEF(FAITHFUL)
-		tr_extra CURSED_BODY, SPE_UP_ATK_DOWN
+		tr_extra SHED_SKIN, SPE_UP_ATK_DOWN
 else
 		tr_extra LEVITATE, SPE_UP_ATK_DOWN
 endc
 		tr_evs 252 SAt, 4 Def, 252 Spe
 		tr_moves SHADOW_BALL, SLUDGE_BOMB, THUNDERBOLT, FOCUS_BLAST
 	tr_mon 70, MGARGOMON @ LIFE_ORB, MALE
-		tr_extra MAGIC_GUARD, SPE_UP_ATK_DOWN
+		tr_extra STURDY, SPE_UP_ATK_DOWN
 		tr_evs 252 SAt, 4 Def, 252 Spe
 		tr_moves PSYCHIC_M, TRI_ATTACK, FOCUS_BLAST, RECOVER
 	tr_mon 72, TOGEMON @ LEFTOVERS, MALE, MALE
 if DEF(FAITHFUL)
-		tr_extra LEAF_GUARD, ATK_UP_SATK_DOWN
+		tr_extra WATER_ABSORB, ATK_UP_SATK_DOWN
 else
-		tr_extra NATURAL_CURE, ATK_UP_SATK_DOWN
+		tr_extra WATER_ABSORB, ATK_UP_SATK_DOWN
 endc
 		tr_evs 252 HP, 4 SDf, 252 Spe
 		tr_moves SEED_BOMB, PLAY_ROUGH, EARTHQUAKE, SWORDS_DANCE
@@ -1971,18 +1971,18 @@ endc
 		tr_moves VOLT_SWITCH, THUNDERBOLT, FLASH_CANNON, TRI_ATTACK
 	tr_mon 70, KRYSALIMON @ EXPERT_BELT, MALE
 if DEF(FAITHFUL)
-		tr_extra CURSED_BODY, SPE_UP_ATK_DOWN
+		tr_extra SHED_SKIN, SPE_UP_ATK_DOWN
 else
 		tr_extra LEVITATE, SPE_UP_ATK_DOWN
 endc
 		tr_evs 252 SAt, 4 Def, 252 Spe
 		tr_moves SHADOW_BALL, SLUDGE_BOMB, THUNDERBOLT, FOCUS_BLAST
 	tr_mon 70, MGARGOMON @ LIFE_ORB, MALE
-		tr_extra MAGIC_GUARD, SPE_UP_ATK_DOWN
+		tr_extra STURDY, SPE_UP_ATK_DOWN
 		tr_evs 252 SAt, 4 Def, 252 Spe
 		tr_moves PSYCHIC_M, TRI_ATTACK, FOCUS_BLAST, RECOVER
 	tr_mon 72, GREYMON @ LEFTOVERS
-		tr_extra FLASH_FIRE, SPE_UP_ATK_DOWN
+		tr_extra SHEER_FORCE, SPE_UP_ATK_DOWN
 		tr_evs 252 SAt, 4 SDf, 252 Spe
 		tr_moves FIRE_BLAST, SOLAR_BEAM, EARTH_POWER, SUNNY_DAY
 	end_trainer
@@ -2006,14 +2006,14 @@ endc
 		tr_moves VOLT_SWITCH, THUNDERBOLT, FLASH_CANNON, TRI_ATTACK
 	tr_mon 70, KRYSALIMON @ EXPERT_BELT, MALE
 if DEF(FAITHFUL)
-		tr_extra CURSED_BODY, SPE_UP_ATK_DOWN
+		tr_extra SHED_SKIN, SPE_UP_ATK_DOWN
 else
 		tr_extra LEVITATE, SPE_UP_ATK_DOWN
 endc
 		tr_evs 252 SAt, 4 Def, 252 Spe
 		tr_moves SHADOW_BALL, SLUDGE_BOMB, THUNDERBOLT, FOCUS_BLAST
 	tr_mon 70, MGARGOMON @ LIFE_ORB, MALE
-		tr_extra MAGIC_GUARD, SPE_UP_ATK_DOWN
+		tr_extra STURDY, SPE_UP_ATK_DOWN
 		tr_evs 252 SAt, 4 Def, 252 Spe
 		tr_moves PSYCHIC_M, TRI_ATTACK, FOCUS_BLAST, RECOVER
 	tr_mon 72, IKKAKUMON @ LEFTOVERS, MALE
@@ -2167,15 +2167,15 @@ Lyra2Group:
 	def_trainer_class LYRA2
 	def_trainer 1, "Lyra"
 	tr_mon 69, PEGASUSMON @ SHARP_BEAK, FEMALE
-		tr_extra NO_GUARD, SPE_UP_ATK_DOWN
+		tr_extra JUSTIFIED, SPE_UP_ATK_DOWN
 		tr_evs 252 SAt, 4 Def, 252 Spe
 		tr_moves HURRICANE, FOCUS_BLAST, U_TURN, ROOST
 	tr_mon 70, KYUBIMON @ EXPERT_BELT, FEMALE
-		tr_extra INTIMIDATE, ATK_UP_SATK_DOWN
+		tr_extra FLASH_FIRE, ATK_UP_SATK_DOWN
 		tr_evs 252 Atk, 4 Def, 252 Spe
 		tr_moves FLARE_BLITZ, EXTREMESPEED, CRUNCH, WILD_CHARGE
 	tr_mon 70, STRKDRAMON @ WHITE_HERB, FEMALE
-		tr_extra NO_GUARD, ATK_UP_SATK_DOWN
+		tr_extra TOUGH_CLAWS, ATK_UP_SATK_DOWN
 		tr_evs 252 HP, 4 SDf, 252 Atk
 		tr_moves AQUA_TAIL, AQUA_JET, PLAY_ROUGH, CLOSE_COMBAT
 	tr_mon 71, PAILDRAMON @ ASSAULT_VEST, FEMALE
@@ -2188,9 +2188,9 @@ Lyra2Group:
 		tr_moves PSYCHIC_M, DARK_PULSE, THUNDER_WAVE, SUBSTITUTE
 	tr_mon 72, "Chicory", TOGEMON @ LEFTOVERS, FEMALE
 if DEF(FAITHFUL)
-		tr_extra LEAF_GUARD, SATK_UP_ATK_DOWN
+		tr_extra WATER_ABSORB, SATK_UP_ATK_DOWN
 else
-		tr_extra NATURAL_CURE, SATK_UP_ATK_DOWN
+		tr_extra WATER_ABSORB, SATK_UP_ATK_DOWN
 endc
 		tr_evs 252 HP, 4 Def, 252 SAt
 		tr_moves GIGA_DRAIN, MOONBLAST, EARTH_POWER, HEALINGLIGHT
@@ -2198,7 +2198,7 @@ endc
 
 	def_trainer 2, "Lyra"
 	tr_mon 69, PEGASUSMON @ SHARP_BEAK, FEMALE
-		tr_extra NO_GUARD, SPE_UP_ATK_DOWN
+		tr_extra JUSTIFIED, SPE_UP_ATK_DOWN
 		tr_evs 252 SAt, 4 Def, 252 Spe
 		tr_moves HURRICANE, FOCUS_BLAST, U_TURN, ROOST
 	tr_mon 70, SUNFLORA @ LEFTOVERS, FEMALE
@@ -2206,7 +2206,7 @@ endc
 		tr_evs 252 HP, 4 Def, 252 SAt
 		tr_moves GIGA_DRAIN, EARTH_POWER, LEECH_SEED, REST
 	tr_mon 70, STRKDRAMON @ WHITE_HERB, FEMALE
-		tr_extra NO_GUARD, ATK_UP_SATK_DOWN
+		tr_extra TOUGH_CLAWS, ATK_UP_SATK_DOWN
 		tr_evs 252 HP, 4 SDf, 252 Atk
 		tr_moves AQUA_TAIL, AQUA_JET, PLAY_ROUGH, CLOSE_COMBAT
 	tr_mon 71, PAILDRAMON @ ASSAULT_VEST, FEMALE
@@ -2218,14 +2218,14 @@ endc
 		tr_evs 252 HP, 4 Def, 252 SAt
 		tr_moves PSYCHIC_M, DARK_PULSE, THUNDER_WAVE, SUBSTITUTE
 	tr_mon 72, "Cinder", GREYMON @ HEAT_ROCK, FEMALE
-		tr_extra FLASH_FIRE, SPE_UP_ATK_DOWN
+		tr_extra SHEER_FORCE, SPE_UP_ATK_DOWN
 		tr_evs 252 SAt, 4 SDf, 252 SAt
 		tr_moves FLAMETHROWER, SOLAR_BEAM, EARTH_POWER, SUNNY_DAY
 	end_trainer
 
 	def_trainer 3, "Lyra"
 	tr_mon 69, PEGASUSMON @ SHARP_BEAK, FEMALE
-		tr_extra NO_GUARD, SPE_UP_ATK_DOWN
+		tr_extra JUSTIFIED, SPE_UP_ATK_DOWN
 		tr_evs 252 SAt, 4 Def, 252 Spe
 		tr_moves HURRICANE, FOCUS_BLAST, U_TURN, ROOST
 	tr_mon 70, SUNFLORA @ LEFTOVERS, FEMALE
@@ -2233,7 +2233,7 @@ endc
 		tr_evs 252 HP, 4 Def, 252 SAt
 		tr_moves GIGA_DRAIN, EARTH_POWER, LEECH_SEED, REST
 	tr_mon 70, KYUBIMON @ EXPERT_BELT, FEMALE
-		tr_extra INTIMIDATE, ATK_UP_SATK_DOWN
+		tr_extra FLASH_FIRE, ATK_UP_SATK_DOWN
 		tr_evs 252 Atk, 4 Def, 252 Spe
 		tr_moves FLARE_BLITZ, EXTREMESPEED, CRUNCH, WILD_CHARGE
 	tr_mon 71, PAILDRAMON @ ASSAULT_VEST, FEMALE
@@ -2257,13 +2257,13 @@ YoungsterGroup:
 	def_trainer_class YOUNGSTER
 	def_trainer JOEY1, "Joey"
 	tr_mon 5, MOTIMON, MALE
-		tr_extra GUTS, ATK_UP_SATK_DOWN
+		tr_extra CUTE_CHARM, ATK_UP_SATK_DOWN
 		tr_dvs 15 All
 	end_trainer
 
 	def_trainer JOEY2, "Joey"
 	tr_mon 15, MOTIMON @ ORAN_BERRY, MALE
-		tr_extra GUTS, ATK_UP_SATK_DOWN
+		tr_extra CUTE_CHARM, ATK_UP_SATK_DOWN
 		tr_dvs 15 All
 		tr_evs 48 Atk, 48 Spe
 	end_trainer
@@ -3499,7 +3499,7 @@ GruntMGroup:
 
 	def_trainer 3, "Grunt"
 	tr_mon 33, GABUMON, MALE | PLAIN_FORM
-		tr_extra RUN_AWAY
+		tr_extra FUR_COAT
 	tr_mon 33, ANGEMON, MALE
 	end_trainer
 
@@ -4331,11 +4331,11 @@ BeautyGroup:
 
 	def_trainer BEAUTY_NICOLE, "Nicole"
 	tr_mon 60, VEEMON @ EVIOLITE, FEMALE
-		tr_extra SERENE_GRACE
+		tr_extra GUTS
 	tr_mon 63, STRKDRAMON @ LEFTOVERS, FEMALE
-		tr_extra NO_GUARD
+		tr_extra TOUGH_CLAWS
 	tr_mon 60, VEEMON @ BLACK_BELT, FEMALE
-		tr_extra SERENE_GRACE
+		tr_extra GUTS
 	end_trainer
 
 	def_trainer RACHAEL, "Rachael"
@@ -5250,11 +5250,11 @@ RichBoyGroup:
 
 	def_trainer IRVING, "Irving"
 	tr_mon LEVEL_FROM_BADGES + 4, VEEMON @ KINGS_ROCK , MALE
-		tr_extra SERENE_GRACE
+		tr_extra GUTS
 		tr_dvs 14 All
 		tr_moves HEADBUTT, METRONOME, SWEET_KISS, DISARM_VOICE
 	tr_mon LEVEL_FROM_BADGES + 4, EATER @ KINGS_ROCK, FEMALE
-		tr_extra SERENE_GRACE
+		tr_extra REGENERATOR
 		tr_dvs 14 All
 		tr_moves HEADBUTT, FRESH_SNACK, SWEET_KISS, ZEN_HEADBUTT
 	tr_mon LEVEL_FROM_BADGES + 5, SYLVEON @ KINGS_ROCK, FEMALE
@@ -5604,7 +5604,7 @@ SwimmerMGroup:
 
 	def_trainer ROMEO, "Romeo"
 	tr_mon 57, STRKDRAMON, MALE
-		tr_extra NO_GUARD, ATK_UP_SATK_DOWN
+		tr_extra TOUGH_CLAWS, ATK_UP_SATK_DOWN
 		tr_moves AQUA_TAIL, PLAY_ROUGH, ROLLOUT, CLOSE_COMBAT
 	end_trainer
 
@@ -6159,7 +6159,7 @@ BattleGirlGroup:
 
 	def_trainer EMY, "Emy"
 	tr_mon LEVEL_FROM_BADGES + 8, GALLANTMON @ PROTECT_PADS, FEMALE
-		tr_extra DEFIANT, ATK_UP_SATK_DOWN
+		tr_extra FILTER, ATK_UP_SATK_DOWN
 		tr_dvs 15 All
 		tr_moves CROSS_CHOP, GUNK_SHOT, BULK_UP, NIGHT_SLASH
 	tr_mon LEVEL_FROM_BADGES + 10, MONZAEMON @ PROTECT_PADS, MALE
@@ -6230,7 +6230,7 @@ endc
 	def_trainer AEGON, "Aegon"
 
 	tr_mon LEVEL_FROM_BADGES + 8, KIMERAMON @ FOCUS_SASH, MALE
-		tr_extra MULTISCALE, ATK_UP_SATK_DOWN
+		tr_extra TOUGH_CLAWS, ATK_UP_SATK_DOWN
 		tr_evs 252 Atk, 12 Spe
 		tr_moves FOCUS_ENERGY, DRAGON_CLAW, EARTHQUAKE, ICE_PUNCH
 	tr_mon LEVEL_FROM_BADGES + 8, KINGDRA @ FOCUS_SASH, MALE
@@ -6238,7 +6238,7 @@ endc
 		tr_evs 252 SAt, 12 Spe
 		tr_moves DOUBLE_TEAM, DRAGON_PULSE, SURF, ICE_BEAM
 	tr_mon LEVEL_FROM_BADGES + 8, TYRANNOMON @ FOCUS_SASH, MALE
-		tr_extra BLAZE, ATK_UP_SATK_DOWN
+		tr_extra TOUGH_CLAWS, ATK_UP_SATK_DOWN
 		tr_evs 132 Atk, 132 Spe
 		tr_moves DRAGON_DANCE, DRAGON_CLAW, EARTHQUAKE, FLARE_BLITZ
 	end_trainer
@@ -6286,7 +6286,7 @@ EngineerGroup:
 		tr_extra SAND_VEIL
 		tr_moves EXPLOSION
 	tr_mon LEVEL_FROM_BADGES + 3, KIWIMON, MALE
-		tr_extra STATIC
+		tr_extra RUN_AWAY
 		tr_moves THUNDERPUNCH, ROCK_SMASH, BODY_SLAM, BULK_UP
 	end_trainer
 
@@ -6299,7 +6299,7 @@ EngineerGroup:
 if DEF(FAITHFUL)
 		tr_extra STURDY
 else
-		tr_extra LEVITATE
+		tr_extra CLEAR_BODY
 endc
 	end_trainer
 
@@ -6312,7 +6312,7 @@ endc
 if DEF(FAITHFUL)
 		tr_extra STURDY
 else
-		tr_extra LEVITATE
+		tr_extra CLEAR_BODY
 endc
 	end_trainer
 
@@ -6685,11 +6685,11 @@ SightseerFGroup:
 
 	def_trainer LENIE, "Lenie"
 	tr_mon LEVEL_FROM_BADGES + 6, MGARGOMON @ FLAME_ORB, FEMALE
-		tr_extra SYNCHRONIZE, SATK_UP_ATK_DOWN
+		tr_extra BATTLE_ARMOR, SATK_UP_ATK_DOWN
 		tr_evs 168 SAt
 		tr_moves LIGHT_SCREEN, REFLECT, PSYCHIC_M, SHADOW_BALL
 	tr_mon LEVEL_FROM_BADGES + 6, CYBRDRAMON @ FLAME_ORB, FEMALE
-		tr_extra GUTS, ATK_UP_SATK_DOWN
+		tr_extra BATTLE_ARMOR, ATK_UP_SATK_DOWN
 		tr_evs 168 Atk
 		tr_moves FACADE, MACH_PUNCH, BULLET_PUNCH, ICE_PUNCH
 	tr_mon LEVEL_FROM_BADGES + 6, JOLTEON @ FLAME_ORB, FEMALE
@@ -6851,7 +6851,7 @@ CooltrainerMGroup:
 		tr_evs 12 HP
 		tr_moves TACKLE, DEFENSE_CURL, MUD_SLAP, ROLLOUT
 	tr_mon LEVEL_FROM_BADGES + 5, FLAMEDRMON @ AIR_BALLOON, MALE
-		tr_extra STATIC, SATK_UP_SDEF_DOWN
+		tr_extra FLASH_FIRE, SATK_UP_SDEF_DOWN
 		tr_dvs 13 All
 		tr_evs 12 HP
 		tr_moves TACKLE, THUNDER_WAVE, THUNDERSHOCK, MUD_SLAP
@@ -6859,12 +6859,12 @@ CooltrainerMGroup:
 
 	def_trainer PETRIE, "Petrie"
 	tr_mon LEVEL_FROM_BADGES + 3, LALAMON @ MIRACLE_SEED, MALE
-		tr_extra CHLOROPHYLL, ATK_UP_SATK_DOWN
+		tr_extra NATURAL_CURE, ATK_UP_SATK_DOWN
 		tr_dvs 14 All
 		tr_evs 20 Atk
 		tr_moves VINE_WHIP, GROWTH, WRAP, SLEEP_POWDER
 	tr_mon LEVEL_FROM_BADGES + 3, PAGUMON @ MIRACLE_SEED, MALE
-		tr_extra INNER_FOCUS, SATK_UP_SDEF_DOWN
+		tr_extra PICKUP, SATK_UP_SDEF_DOWN
 		tr_dvs 14 All
 		tr_evs 20 HP
 		tr_moves GUST, ABSORB, ASTONISH, BITE
@@ -7098,15 +7098,15 @@ endc
 
 	def_trainer CHIARA, "Chiara"
 	tr_mon LEVEL_FROM_BADGES + 4, WOODMON @ BINDING_BAND, FEMALE
-		tr_extra CHLOROPHYLL, SPE_UP_DEF_DOWN
+		tr_extra HARVEST, SPE_UP_DEF_DOWN
 		tr_evs 104 HP
 		tr_moves WRAP, SLEEP_POWDER, POISONPOWDER, STUN_SPORE
 	tr_mon LEVEL_FROM_BADGES + 4, STRKDRAMON @ BINDING_BAND, FEMALE
-		tr_extra STEADFAST, SPE_UP_DEF_DOWN
+		tr_extra FLAME_BODY, SPE_UP_DEF_DOWN
 		tr_evs 104 HP
 		tr_moves WHIRLPOOL, PERISH_SONG, AQUA_TAIL, PROTECT
 	tr_mon LEVEL_FROM_BADGES + 5, GROWLMON @ BINDING_BAND, FEMALE
-		tr_extra SOLAR_POWER, SPE_UP_DEF_DOWN
+		tr_extra INTIMIDATE, SPE_UP_DEF_DOWN
 		tr_evs 104 HP
 		tr_moves FIRE_SPIN, DRAGON_RAGE, SMOKESCREEN, PROTECT
 	end_trainer
@@ -7234,11 +7234,11 @@ endc
 		tr_evs 232 HP
 		tr_moves SANDSTORM, ROCK_SLIDE, PURSUIT, OUTRAGE
 	tr_mon LEVEL_FROM_BADGES + 6, WASPMON @ ROCKY_HELMET, MALE
-		tr_extra STURDY, ATK_UP_SATK_DOWN
+		tr_extra SNIPER, ATK_UP_SATK_DOWN
 		tr_evs 232 HP
 		tr_moves SPIKES, EXPLOSION, SANDSTORM, DIG
 	tr_mon LEVEL_FROM_BADGES + 6, HALSEMON @ ROCKY_HELMET, MALE
-		tr_extra STURDY
+		tr_extra WIND_RIDER
 		tr_evs 232 HP
 		tr_moves SPIKES, ROAR, TOXIC, PROTECT
 	tr_mon LEVEL_FROM_BADGES + 7, UMBREON @ ROCKY_HELMET, MALE
@@ -7300,7 +7300,7 @@ VeteranFGroup:
 	def_trainer LITVYAK, "Litvyak"
 
 	tr_mon LEVEL_FROM_BADGES + 11, MGARGOMON @ CHOICE_SPECS, FEMALE
-		tr_extra TRACE, SATK_UP_ATK_DOWN
+		tr_extra MEGA_LAUNCHER, SATK_UP_ATK_DOWN
 		tr_evs 252 SAt, 44 Spe
 		tr_moves PSYCHIC_M, SHADOW_BALL, FOCUS_BLAST, HP_FIRE
 	tr_mon LEVEL_FROM_BADGES + 11, PORYGON_Z @ CHOICE_SPECS, FEMALE
@@ -7309,7 +7309,7 @@ VeteranFGroup:
 		tr_moves TRI_ATTACK, DARK_PULSE, ICE_BEAM, HP_GROUND
 	tr_mon LEVEL_FROM_BADGES + 11, KRYSALIMON @ CHOICE_SPECS, FEMALE
 if DEF(FAITHFUL)
-		tr_extra CURSED_BODY, SATK_UP_ATK_DOWN
+		tr_extra SHED_SKIN, SATK_UP_ATK_DOWN
 else
 		tr_extra LEVITATE, SATK_UP_ATK_DOWN
 endc
@@ -7339,11 +7339,11 @@ ProtonGroup:
 	def_trainer_class PROTON
 	def_trainer PROTON1, "Proton"
 	tr_mon 39, DMIDEVIMON @ KINGS_ROCK, MALE
-		tr_extra INNER_FOCUS
+		tr_extra INFILTRATOR
 		tr_evs 252 Spe
 		tr_moves AERIAL_ACE, CONFUSE_RAY, SUPER_FANG, POISON_JAB
 	tr_mon 40, SUBMARIMON @ BRIGHTPOWDER, MALE
-		tr_extra POISON_POINT
+		tr_extra SWIFT_SWIM
 		tr_evs 252 Spe
 		tr_moves MINIMIZE, BUBBLE_BEAM, PAIN_SPLIT, ROLLOUT
 	tr_mon 40, OCTILLERY @ LUM_BERRY, MALE
@@ -7351,20 +7351,20 @@ ProtonGroup:
 		tr_evs 252 SAt
 		tr_moves OCTAZOOKA, POWER_WHIP, FLAMETHROWER, ICE_BEAM
 	tr_mon 41, MYOTISMON @ CHARCOAL, MALE
-		tr_extra LEVITATE
+		tr_extra INTIMIDATE
 		tr_evs 252 SAt
 		tr_moves FIRE_BLAST, EXPLOSION, SLUDGE_BOMB, SMOKESCREEN
 	end_trainer
 
 def_trainer PROTON2, "Proton"
 	tr_mon 11, PAGUMON, MALE
-		tr_extra INNER_FOCUS
+		tr_extra PICKUP
 		tr_evs 32 Spe
 	tr_mon 12, SUBMARIMON, MALE
-		tr_extra POISON_POINT
+		tr_extra SWIFT_SWIM
 		tr_evs 32 Spe
 	tr_mon 14, GAZIMON, MALE
-		tr_extra INTIMIDATE
+		tr_extra RUN_AWAY
 		tr_evs 32 Spe
 	end_trainer
 
@@ -7379,7 +7379,7 @@ PetrelGroup:
 		tr_evs 252 HP
 		tr_moves TRANSFORM
 	tr_mon 39, DMIDEVIMON @ EVIOLITE, MALE
-		tr_extra INNER_FOCUS
+		tr_extra INFILTRATOR
 		tr_evs 252 Spe
 		tr_moves LEECH_LIFE, AERIAL_ACE, CONFUSE_RAY, SUPER_FANG
 	tr_mon 40, RAREMON @ HARD_STONE, MALE | PLAIN_FORM
@@ -7387,7 +7387,7 @@ PetrelGroup:
 		tr_evs 252 Atk
 		tr_moves FIRE_PUNCH, KNOCK_OFF, POISON_JAB, ROCK_SLIDE
 	tr_mon 41, MYOTISMON @ SILK_SCARF, MALE
-		tr_extra LEVITATE
+		tr_extra INTIMIDATE
 		tr_evs 252 HP
 		tr_moves TACKLE, EXPLOSION, VENOSHOCK, SMOKESCREEN
 	tr_mon 39, GABUMON @ BLACKGLASSES, MALE | PLAIN_FORM
@@ -7398,7 +7398,7 @@ PetrelGroup:
 
 	def_trainer PETREL2, "Petrel"
 	tr_mon 34, DMIDEVIMON @ EVIOLITE, MALE
-		tr_extra INNER_FOCUS
+		tr_extra INFILTRATOR
 		tr_evs 216 Atk
 		tr_moves BITE, AERIAL_ACE, CONFUSE_RAY, SUPER_FANG
 	tr_mon 35, RAREMON @ BLACKGLASSES, MALE | PLAIN_FORM
@@ -7410,7 +7410,7 @@ PetrelGroup:
 		tr_evs 108 Atk, 108 Spe
 		tr_moves SWORDS_DANCE, CRUNCH, SUPER_FANG, HYPER_FANG
 	tr_mon 36, MYOTISMON @ POISON_BARB, MALE
-		tr_extra LEVITATE
+		tr_extra INTIMIDATE
 		tr_evs 108 Atk, 108 SAt
 		tr_moves ENDURE, WILL_O_WISP, SLUDGE_BOMB, EXPLOSION
 	end_trainer
@@ -7430,11 +7430,11 @@ ArcherGroup:
 		tr_evs 124 Atk, 124 Spe
 		tr_moves CRUNCH, SUPER_FANG, HYPER_FANG, DOUBLE_EDGE
 	tr_mon 41, KRYSALIMON @ SPELL_TAG, MALE
-		tr_extra CURSED_BODY
+		tr_extra SHED_SKIN
 		tr_evs 124 SAt, 124 Spe
 		tr_moves HYPNOSIS, CONFUSE_RAY, PAIN_SPLIT, SHADOW_BALL
 	tr_mon 42, MYOTISMON @ BLACK_SLUDGE, MALE
-		tr_extra LEVITATE
+		tr_extra INTIMIDATE
 		tr_evs 252 HP
 		tr_moves SMOKESCREEN, WILL_O_WISP, PAIN_SPLIT, SLUDGE_BOMB
 	tr_mon 44, HOUNDOOM @ KINGS_ROCK, MALE
@@ -7453,7 +7453,7 @@ ArcherGroup:
 		tr_evs 88 Atk, 88 Spe
 		tr_moves PURSUIT, HYPER_FANG, SCARY_FACE, CRUNCH
 	tr_mon 28, MYOTISMON @ SILK_SCARF, MALE
-		tr_extra LEVITATE
+		tr_extra INTIMIDATE
 		tr_evs 88 Atk, 88 Spe
 		tr_moves WILL_O_WISP, EXPLOSION, VENOSHOCK, SMOKESCREEN
 	tr_mon 32, HOUNDOOM @ KINGS_ROCK, MALE
@@ -7469,11 +7469,11 @@ ArianaGroup:
 	def_trainer_class ARIANA
 	def_trainer ARIANA1, "Ariana"
 	tr_mon 40, DEVIMON @ POISON_BARB, FEMALE | PLAIN_FORM
-		tr_extra INNER_FOCUS
+		tr_extra UNNERVE
 		tr_evs 252 Atk
 		tr_moves GLARE, SCREECH, ACID, CRUNCH
 	tr_mon 41, HKABUTRMON @ MIRACLE_SEED, FEMALE
-		tr_extra CHLOROPHYLL
+		tr_extra GUTS
 		tr_evs 252 HP
 		tr_moves LEECH_SEED, ACID, SLEEP_POWDER, GIGA_DRAIN
 	tr_mon 42, HONCHKROW @ BLACKGLASSES, FEMALE
@@ -7484,11 +7484,11 @@ ArianaGroup:
 
 	def_trainer ARIANA2, "Ariana"
 	tr_mon 35, DEVIMON @ BLACKGLASSES, FEMALE | PLAIN_FORM
-		tr_extra INNER_FOCUS
+		tr_extra UNNERVE
 		tr_evs 216 Atk
 		tr_moves WRAP, ACID, CRUNCH, GLARE
 	tr_mon 36, OGREMON @ MIRACLE_SEED, FEMALE
-		tr_extra CHLOROPHYLL
+		tr_extra GUTS
 		tr_evs 216 HP
 		tr_moves MEGA_DRAIN, GROWTH, SLEEP_POWDER, ACID
 	tr_mon 37, MURKROW @ KINGS_ROCK, FEMALE
@@ -7510,7 +7510,7 @@ GiovanniGroup:
 
 	def_trainer GIOVANNI2, "Giovanni"
 	tr_mon 64, WRGROWLMON @ LIFE_ORB, MALE
-		tr_extra SHEER_FORCE, SPE_UP_ATK_DOWN
+		tr_extra MEGA_LAUNCHER, SPE_UP_ATK_DOWN
 		tr_evs 252 Spe, 164 SAt
 		tr_moves SLUDGE_BOMB, EARTH_POWER, ICE_BEAM, FLAMETHROWER
 	tr_mon 62, HUNYBEEMON @ CHOICE_BAND, MALE
@@ -7534,13 +7534,13 @@ else
 endc
 	tr_mon 62, APOCALYMON @ EVIOLITE, MALE
 if !DEF(FAITHFUL)
-		tr_extra SOLID_ROCK, ATK_UP_SATK_DOWN
+		tr_extra CURSED_BODY, ATK_UP_SATK_DOWN
 else
-		tr_extra LIGHTNING_ROD, ATK_UP_SATK_DOWN
+		tr_extra PRESSURE, ATK_UP_SATK_DOWN
 endc
 		tr_moves ROCK_SLIDE, EARTHQUAKE, AVALANCHE, MEGAHORN
 	tr_mon 64, ANTYLAMON @ LIFE_ORB, FEMALE
-		tr_extra SHEER_FORCE, SPE_UP_ATK_DOWN
+		tr_extra JUSTIFIED, SPE_UP_ATK_DOWN
 		tr_evs 252 Spe, 164 SAt
 		tr_moves SLUDGE_BOMB, EARTH_POWER, ICE_BEAM, FOCUS_BLAST
 	end_trainer
@@ -7556,7 +7556,7 @@ ProfOakGroup:
 		tr_evs 252 Atk, 4 Def, 252 Spe
 		tr_moves DOUBLE_EDGE, EARTHQUAKE, ZEN_HEADBUTT, STONE_EDGE
 	tr_mon 76, CHERUBIMON @ BERSERK_GENE, FEMALE
-		tr_extra TANGLED_FEET, SPE_UP_SATK_DOWN
+		tr_extra VOLT_ABSORB, SPE_UP_SATK_DOWN
 		tr_evs 252 Atk, 4 Def, 252 Spe
 		tr_moves BRAVE_BIRD, HI_JUMP_KICK, KNOCK_OFF, BODY_SLAM
 	tr_mon 80, BOTAMON @ BIG_ROOT, FEMALE
@@ -7567,7 +7567,7 @@ ProfOakGroup:
 if !DEF(FAITHFUL)
 		tr_extra TOUGH_CLAWS, SPE_UP_SATK_DOWN
 else
-		tr_extra DROUGHT, SPE_UP_SATK_DOWN
+		tr_extra SHEER_FORCE, SPE_UP_SATK_DOWN
 endc
 		tr_evs 252 Atk, 4 Def, 252 Spe
 		tr_moves FLARE_BLITZ, DRAGON_CLAW, CRUNCH, DRAGON_DANCE
@@ -7626,15 +7626,15 @@ ProfIvyGroup:
 	def_trainer_class PROF_IVY
 	def_trainer 1, "Ivy"
 	tr_mon 65, STINGMON @ FOCUS_SASH, FEMALE
-		tr_extra COMPOUND_EYES, SPE_UP_ATK_DOWN
+		tr_extra SNIPER, SPE_UP_ATK_DOWN
 		tr_evs 252 Spe, 164 SAt
 		tr_moves SLEEP_POWDER, BUG_BUZZ, AIR_SLASH, PSYCHIC_M
 	tr_mon 64, AEROVDRMON @ DAMP_ROCK, FEMALE
-		tr_extra DRIZZLE, SATK_UP_ATK_DOWN
+		tr_extra WIND_RIDER, SATK_UP_ATK_DOWN
 		tr_evs 252 SAt, 164 HP
 		tr_moves SCALD, GIGA_DRAIN, ICE_BEAM, FOCUS_BLAST
 	tr_mon 64, CHERRYMON @ SITRUS_BERRY, FEMALE
-		tr_extra GLUTTONY, SPE_UP_ATK_DOWN
+		tr_extra SAP_SIPPER, SPE_UP_ATK_DOWN
 		tr_evs 252 Spe, 164 HP
 		tr_moves SUBSTITUTE, SLEEP_POWDER, GIGA_DRAIN, SLUDGE_BOMB
 	tr_mon 63, RHYPERIOR @ CUSTAP_BERRY, FEMALE
@@ -7642,7 +7642,7 @@ ProfIvyGroup:
 		tr_evs 252 Atk, 164 HP
 		tr_moves STONE_EDGE, EARTHQUAKE, IRON_HEAD, ENDURE
 	tr_mon 63, ANTYLAMON @ LIFE_ORB, FEMALE
-		tr_extra SHEER_FORCE, SPE_UP_ATK_DOWN
+		tr_extra JUSTIFIED, SPE_UP_ATK_DOWN
 		tr_evs 252 Spe, 164 SAt
 		tr_moves SLUDGE_BOMB, EARTH_POWER, ICE_BEAM, THUNDER
 	tr_mon 66, GYARADOS @ LEFTOVERS, FEMALE
@@ -7666,11 +7666,11 @@ MysticalmanGroup:
 		tr_evs 80 SAt, 80 Spe
 		tr_moves SHADOW_BALL, HYPNOSIS, CONFUSE_RAY, CURSE
 	tr_mon 28, DIABOROMON @ MAGNET, MALE
-		tr_extra AFTERMATH, SHINY
+		tr_extra ADAPTABILITY, SHINY
 		tr_evs 160 SAt
 		tr_moves THUNDER, SCREECH, SONIC_BOOM, ROLLOUT
 	tr_mon 29, MGARGOMON @ TWISTEDSPOON, MALE
-		tr_extra SYNCHRONIZE
+		tr_extra BATTLE_ARMOR
 		tr_evs 160 SAt
 		tr_moves REFLECT, LIGHT_SCREEN, HP_FIGHTING, PSYBEAM
 	end_trainer
@@ -7708,11 +7708,11 @@ TowerTycoonGroup:
 		tr_evs 252 HP, 4 SDf, 252 Atk
 		tr_moves EARTHQUAKE, STONE_EDGE, ENDURE, ICE_PUNCH
 	tr_mon 75, KIMERAMON @ DAMP_ROCK, MALE
-		tr_extra MULTISCALE, SPE_UP_ATK_DOWN
+		tr_extra TOUGH_CLAWS, SPE_UP_ATK_DOWN
 		tr_evs 252 SAt, 4 Def, 252 Spe
 		tr_moves HURRICANE, DRAGON_PULSE, RAIN_DANCE, SURF
 	tr_mon 73, MGARGOMON @ FOCUS_SASH, MALE
-		tr_extra MAGIC_GUARD, SPE_UP_ATK_DOWN
+		tr_extra STURDY, SPE_UP_ATK_DOWN
 		tr_evs 252 SAt, 4 Def, 252 Spe
 		tr_moves PSYCHIC_M, SHADOW_BALL, FOCUS_BLAST, COUNTER
 	tr_mon 73, SNORLAX @ FIGY_BERRY, MALE
@@ -7720,7 +7720,7 @@ TowerTycoonGroup:
 		tr_evs 252 HP, 4 Def, 252 Atk
 		tr_moves BELLY_DRUM, BODY_SLAM, EARTHQUAKE, CRUNCH
 	tr_mon 72, SHADRAMON @ SALAC_BERRY, MALE
-		tr_extra MOXIE, SPE_UP_SATK_DOWN
+		tr_extra FLAME_BODY, SPE_UP_SATK_DOWN
 		tr_evs 252 Atk, 4 Def, 252 Spe
 		tr_moves MEGAHORN, CLOSE_COMBAT, EARTHQUAKE, ENDURE
 	end_trainer
@@ -7743,15 +7743,15 @@ JessieJamesGroup:
 	def_trainer_class JESSIE_JAMES
 	def_trainer 1, "& James"
 	tr_mon 26, MYOTISMON, MALE
-		tr_extra LEVITATE
+		tr_extra INTIMIDATE
 		tr_evs 176 HP
 		tr_moves WILL_O_WISP, VENOSHOCK, RAGE, HAZE
 	tr_mon 26, DEVIMON, FEMALE | PLAIN_FORM
-		tr_extra INNER_FOCUS
+		tr_extra UNNERVE
 		tr_evs 88 Atk, 88 SAt
 		tr_moves CRUNCH, GLARE, ACID, SCREECH
 	tr_mon 24, CHERRYMON @ SITRUS_BERRY, FEMALE
-		tr_extra GLUTTONY
+		tr_extra SAP_SIPPER
 		tr_evs 88 SAt, 88 Atk
 		tr_moves ACID, RAZOR_LEAF, STUN_SPORE, HEALINGLIGHT
 	tr_mon 24, WOBBUFFET, MALE
@@ -7779,7 +7779,7 @@ LoreleiGroup:
 		tr_evs 240 HP
 		tr_moves WATERFALL, AURORA_BEAM, SLEEP_TALK, REST
 	tr_mon 40, MTLETEMON, FEMALE
-		tr_extra SHELL_ARMOR
+		tr_extra BATTLE_ARMOR
 		tr_evs 240 Atk
 		tr_moves DEFENSE_CURL, ROLLOUT, AURORA_BEAM, EXPLOSION
 	tr_mon 41, GEKOMON, FEMALE
@@ -7791,7 +7791,7 @@ LoreleiGroup:
 		tr_evs 240 SAt
 		tr_moves DRAINING_KISS, SING, ICY_WIND, PETAL_DANCE
 	tr_mon 43, SEADRAMON, FEMALE
-		tr_extra WATER_ABSORB
+		tr_extra SWIFT_SWIM
 		tr_evs 120 SAt, 120 HP
 		tr_moves ICE_BEAM, ANCIENTPOWER, CONFUSE_RAY, SURF
 	end_trainer
@@ -7802,11 +7802,11 @@ LoreleiGroup:
 		tr_evs 252 HP, 4 SDf, 252 Def
 		tr_moves SURF, ICE_BEAM, REST, SLEEP_TALK
 	tr_mon 72, MTLETEMON @ ASSAULT_VEST, FEMALE
-		tr_extra SKILL_LINK, SPE_UP_SATK_DOWN
+		tr_extra RECKLESS, SPE_UP_SATK_DOWN
 		tr_evs 252 Atk, 4 SDf, 252 Spe
 		tr_moves EXPLOSION, ROCK_BLAST, ICICLE_SPEAR, ICE_SHARD
 	tr_mon 73, GEKOMON @ ROCKY_HELMET, FEMALE
-		tr_extra REGENERATOR, DEF_UP_ATK_DOWN
+		tr_extra DAMP, DEF_UP_ATK_DOWN
 		tr_evs 252 HP, 4 SDf, 252 Def
 		tr_moves PSYCHIC_M, SURF, RECOVER, CALM_MIND
 if DEF(FAITHFUL)
@@ -7825,7 +7825,7 @@ endc
 		tr_evs 252 SAt, 4 Def, 252 Spe
 		tr_moves SING, NASTY_PLOT, ICE_BEAM, PSYCHIC_M
 	tr_mon 74, SEADRAMON @ WHITE_HERB, FEMALE
-		tr_extra WATER_ABSORB, SPE_UP_ATK_DOWN
+		tr_extra SWIFT_SWIM, SPE_UP_ATK_DOWN
 		tr_evs 252 SAt, 4 Def, 252 Spe
 		tr_moves ICE_BEAM, SURF, SHELL_SMASH, PSYCHIC_M
 	end_trainer
@@ -7836,7 +7836,7 @@ endc
 		tr_evs 160 HP, 160 SDf
 		tr_moves AQUA_TAIL, ICE_BEAM, REST, SLEEP_TALK
 	tr_mon 57, MTLETEMON @ SILK_SCARF, FEMALE
-		tr_extra SHELL_ARMOR, SPE_UP_SATK_DOWN
+		tr_extra BATTLE_ARMOR, SPE_UP_SATK_DOWN
 		tr_evs 252 Atk, 68 Spe
 		tr_moves EXPLOSION, ROLLOUT, ICICLE_CRASH, WATERFALL
 	tr_mon 58, GEKOMON @ TWISTEDSPOON, FEMALE
@@ -7852,7 +7852,7 @@ endc
 		tr_evs 68 SAt, 252 Spe
 		tr_moves DRAINING_KISS, NASTY_PLOT, ICE_BEAM, PSYCHIC_M
 	tr_mon 59, SEADRAMON @ CHESTO_BERRY, FEMALE
-		tr_extra WATER_ABSORB, SATK_UP_ATK_DOWN
+		tr_extra SWIFT_SWIM, SATK_UP_ATK_DOWN
 		tr_evs 160 HP, 80 SAt, 80 Spe
 		tr_moves ICE_BEAM, ANCIENTPOWER, REST, SURF
 	end_trainer
@@ -7864,11 +7864,11 @@ AgathaGroup:
 	def_trainer_class AGATHA
 	def_trainer 1, "Agatha"
 	tr_mon 62, KRYSALIMON @ SPELL_TAG, FEMALE
-		tr_extra CURSED_BODY
+		tr_extra SHED_SKIN
 		tr_evs 108 SAt, 252 Spe
 		tr_moves SHADOW_BALL, WILL_O_WISP, CURSE, DESTINY_BOND
 	tr_mon 62, DEVIMON @ POISON_BARB, FEMALE
-		tr_extra INNER_FOCUS
+		tr_extra UNNERVE
 		tr_evs 252 Atk, 108 Spe
 		tr_moves BRAVE_BIRD, CRUNCH, X_SCISSOR, POISON_JAB
 	tr_mon 61, MISDREAVUS @ EVIOLITE, FEMALE
@@ -7887,18 +7887,18 @@ else
 		tr_moves SWORDS_DANCE, BONEMERANG, FIRE_PUNCH, SHADOW_CLAW
 endc
 	tr_mon 63, DEVIMON @ KINGS_ROCK, FEMALE | PLAIN_FORM
-		tr_extra INNER_FOCUS
+		tr_extra UNNERVE
 		tr_evs 108 SAt, 252 Spe
 		tr_moves SLUDGE_BOMB, GLARE, CRUNCH, BODY_SLAM
 	tr_mon 65, KRYSALIMON @ QUICK_CLAW, FEMALE
-		tr_extra CURSED_BODY
+		tr_extra SHED_SKIN
 		tr_evs 108 SAt, 252 Spe
 		tr_moves SHADOW_BALL, THUNDERBOLT, WILL_O_WISP, DESTINY_BOND
 	end_trainer
 
 	def_trainer 2, "Agatha"
 	tr_mon 73, KRYSALIMON @ LEFTOVERS, FEMALE
-		tr_extra CURSED_BODY, SPE_UP_ATK_DOWN
+		tr_extra SHED_SKIN, SPE_UP_ATK_DOWN
 		tr_evs 252 SAt, 4 Def, 252 Spe
 		tr_moves HEX, WILL_O_WISP, FOCUS_BLAST, DESTINY_BOND
 	tr_mon 73, DEVIMON @ CHOICE_BAND, FEMALE
@@ -7910,14 +7910,14 @@ endc
 		tr_evs 252 SAt, 4 SDf, 252 Spe
 		tr_moves SHADOW_BALL, DAZZLINGLEAM, FLAMETHROWER, THUNDERBOLT
 	tr_mon 72, GREYMON @ FOCUS_SASH, FEMALE | PLAIN_FORM
-		tr_extra FLASH_FIRE, SPE_UP_ATK_DOWN
+		tr_extra SHEER_FORCE, SPE_UP_ATK_DOWN
 		tr_evs 252 SAt, 4 Def, 252 Spe
 		tr_moves FLAMETHROWER, HEX, WILL_O_WISP, FOCUS_BLAST
 	tr_mon 74, DEVIMON @ KINGS_ROCK, FEMALE | PLAIN_FORM
-		tr_extra INNER_FOCUS
+		tr_extra UNNERVE
 		tr_moves SLUDGE_BOMB, GLARE, CRUNCH, BODY_SLAM
 	tr_mon 75, KRYSALIMON @ CHOICE_SPECS, FEMALE
-		tr_extra SHADOW_TAG, SPE_UP_ATK_DOWN
+		tr_extra LEVITATE, SPE_UP_ATK_DOWN
 		tr_evs 252 SAt, 4 Def, 252 Spe
 		tr_moves SHADOW_BALL, FOCUS_BLAST, SLUDGE_BOMB, THUNDERBOLT
 	end_trainer
@@ -7929,11 +7929,11 @@ StevenGroup:
 	def_trainer_class STEVEN
 	def_trainer 1, "Steven"
 	tr_mon 61, HALSEMON @ LEFTOVERS, MALE
-		tr_extra STURDY
+		tr_extra WIND_RIDER
 		tr_evs 252 HP, 164 Def
 		tr_moves SPIKES, SCREECH, DRILL_PECK, STEEL_WING
 	tr_mon 60, WASPMON @ ROCKY_HELMET, MALE
-		tr_extra STURDY
+		tr_extra SNIPER
 		tr_evs 252 HP, 164 Atk
 		tr_moves EARTHQUAKE, GYRO_BALL, EXPLOSION, SPIKES
 if DEF(FAITHFUL)
@@ -7943,12 +7943,12 @@ if DEF(FAITHFUL)
 		tr_moves THUNDERBOLT, FLASH_CANNON, TRI_ATTACK, EXPLOSION
 else
 	tr_mon 58, SHELLMON @ WISE_GLASSES, MALE
-		tr_extra TORRENT
+		tr_extra SHELL_ARMOR
 		tr_evs 252 HP, 164 SAt
 		tr_moves SURF, ICE_BEAM, FLASH_CANNON, AURA_SPHERE
 endc
 	tr_mon 58, MAMMOTHMON @ NEVERMELTICE, MALE | PLAIN_FORM
-		tr_extra SAND_VEIL
+		tr_extra THICK_FAT
 		tr_evs 252 atk, 164 Spe
 		tr_moves IRON_HEAD, ICICLE_CRASH, EARTHQUAKE, RAPID_SPIN
 	tr_mon 58, AERODACTYL @ KINGS_ROCK, MALE
@@ -7956,19 +7956,19 @@ endc
 		tr_evs 252 Spe, 164 Atk
 		tr_moves ROCK_SLIDE, CRUNCH, AERIAL_ACE, IRON_HEAD
 	tr_mon 62, ANKYLOMON @ MUSCLE_BAND, MALE
-		tr_extra SAND_FORCE
+		tr_extra THICK_FAT
 		tr_evs 252 HP, 164 Atk
 		tr_moves EARTHQUAKE, STONE_EDGE, IRON_HEAD, SANDSTORM
 	end_trainer
 
 	def_trainer 2, "Steven"
 	tr_mon 78, HALSEMON @ ROCKY_HELMET, MALE
-		tr_extra STURDY, DEF_UP_SATK_DOWN
+		tr_extra WIND_RIDER, DEF_UP_SATK_DOWN
 		tr_evs 252 HP, 4 SDf, 252 Def
 		tr_moves SPIKES, ROOST, STEEL_WING, DRILL_PECK
 if DEF(FAITHFUL)
 	tr_mon 77, WASPMON @ LEFTOVERS, MALE
-		tr_extra STURDY, DEF_UP_SATK_DOWN
+		tr_extra SNIPER, DEF_UP_SATK_DOWN
 		tr_evs 252 HP, 4 SDf, 252 Def
 		tr_moves EARTHQUAKE, GYRO_BALL, BUG_BITE, TOXIC_SPIKES
 else
@@ -7978,7 +7978,7 @@ else
 		tr_moves EARTHQUAKE, STONE_EDGE, MEGAHORN, IRON_HEAD
 endc
 	tr_mon 76, MAMMOTHMON @ FOCUS_SASH, MALE | PLAIN_FORM
-		tr_extra SAND_RUSH, SPE_UP_SATK_DOWN
+		tr_extra FOREWARN, SPE_UP_SATK_DOWN
 		tr_evs 252 Atk, 4 Def, 252 Spe
 		tr_moves IRON_HEAD, ICICLE_CRASH, EARTHQUAKE, HAIL
 	tr_mon 76, AERODACTYL @ CHOICE_BAND, MALE
@@ -7986,7 +7986,7 @@ endc
 		tr_evs 252 Atk, 4 Def, 252 Spe
 		tr_moves ROCK_SLIDE, BRAVE_BIRD, EARTHQUAKE, IRON_HEAD
 	tr_mon 80, ANKYLOMON @ LIFE_ORB, MALE
-		tr_extra SHEER_FORCE, ATK_UP_SATK_DOWN
+		tr_extra SHELL_ARMOR, ATK_UP_SATK_DOWN
 		tr_evs 252 HP, 4 SDf, 252 Atk
 		tr_moves BULLDOZE, ROCK_SLIDE, IRON_HEAD, CRUNCH
 	end_trainer
@@ -8080,19 +8080,19 @@ CherylGroup:
 		tr_evs 252 HP, 36 Def
 		tr_moves SEISMIC_TOSS, FRESH_SNACK, HEAL_BELL, TOXIC
 	tr_mon 59, ANTYLAMON @ SOFT_SAND, FEMALE
-		tr_extra POISON_POINT, ATK_UP_SATK_DOWN
+		tr_extra LIMBER, ATK_UP_SATK_DOWN
 		tr_evs 252 HP, 36 Atk
 		tr_moves BODY_SLAM, EARTHQUAKE, POISON_JAB, ROCK_SLIDE
 	tr_mon 56, MTLTYRNMON @ LIGHT_CLAY, FEMALE
-		tr_extra UNAWARE, DEF_UP_ATK_DOWN
+		tr_extra INTIMIDATE, DEF_UP_ATK_DOWN
 		tr_evs 252 HP, 36 Def
 		tr_moves MOONBLAST, HEALINGLIGHT, REFLECT, LIGHT_SCREEN
 	tr_mon 56, MERAMON @ THROAT_SPRAY, FEMALE
-		tr_extra CUTE_CHARM, SATK_UP_ATK_DOWN
+		tr_extra FLAME_BODY, SATK_UP_ATK_DOWN
 		tr_evs 252 HP, 36 SAt
 		tr_moves SING, DISARM_VOICE, HYPER_VOICE, DISABLE
 	tr_mon 58, STRKDRAMON @ LEFTOVERS, FEMALE
-		tr_extra STEADFAST, SATK_UP_ATK_DOWN
+		tr_extra FLAME_BODY, SATK_UP_ATK_DOWN
 		tr_evs 252 HP, 36 SDf
 		tr_moves SCALD, KNOCK_OFF, RAIN_DANCE, SCARY_FACE
 	tr_mon 57, WOBBUFFET @ FOCUS_SASH, FEMALE
@@ -8107,19 +8107,19 @@ CherylGroup:
 		tr_evs 252 HP, 4 SDf, 252 Def
 		tr_moves SEISMIC_TOSS, FRESH_SNACK, HEAL_BELL, TOXIC
 	tr_mon 74, ANTYLAMON @ LIFE_ORB, FEMALE
-		tr_extra SHEER_FORCE, SATK_UP_ATK_DOWN
+		tr_extra JUSTIFIED, SATK_UP_ATK_DOWN
 		tr_evs 252 HP, 4 Def, 252 SAtk
 		tr_moves EARTH_POWER, SLUDGE_BOMB, ICE_BEAM, THUNDERBOLT
 	tr_mon 71, MTLTYRNMON @ FLAME_ORB, FEMALE
-		tr_extra MAGIC_GUARD, DEF_UP_ATK_DOWN
+		tr_extra BATTLE_ARMOR, DEF_UP_ATK_DOWN
 		tr_evs 252 HP, 252 Def, 4 SDf
 		tr_moves MOONBLAST, SUBSTITUTE, FLAMETHROWER, TRICK
 	tr_mon 71, MERAMON @ THROAT_SPRAY, FEMALE
-		tr_extra COMPETITIVE, SATK_UP_ATK_DOWN
+		tr_extra FLASH_FIRE, SATK_UP_ATK_DOWN
 		tr_evs 252 HP, 252 SAt, 4 Def
 		tr_moves HYPER_VOICE, MOONBLAST, KNOCK_OFF, ICY_WIND
 	tr_mon 73, STRKDRAMON @ SITRUS_BERRY, FEMALE
-		tr_extra NO_GUARD, ATK_UP_SATK_DOWN
+		tr_extra TOUGH_CLAWS, ATK_UP_SATK_DOWN
 		tr_evs 252 HP, 4 SDf, 252 Atk
 		tr_moves BELLY_DRUM, PLAY_ROUGH, WATERFALL, AQUA_JET
 	tr_mon 72, WOBBUFFET @ FOCUS_SASH, FEMALE
@@ -8135,7 +8135,7 @@ RileyGroup:
 	def_trainer_class RILEY
 	def_trainer 1, "Riley"
 	tr_mon 58, CYBRDRAMON @ PUNCHINGLOVE, MALE
-		tr_extra NO_GUARD, ATK_UP_SATK_DOWN
+		tr_extra ANGER_POINT, ATK_UP_SATK_DOWN
 		tr_evs 252 Atk, 36 HP
 		tr_moves DYNAMICPUNCH, KNOCK_OFF, STONE_EDGE, MACH_PUNCH
 	tr_mon 57, KIMERAMON @ SITRUS_BERRY, MALE
@@ -8147,7 +8147,7 @@ RileyGroup:
 		tr_evs 252 Atk, 36 HP
 		tr_moves ROCK_BLAST, DOUBLE_EDGE, BULLDOZE, IRON_TAIL
 	tr_mon 55, WRGROWLMON @ SOFT_SAND, MALE
-		tr_extra POISON_POINT, ATK_UP_SATK_DOWN
+		tr_extra BATTLE_ARMOR, ATK_UP_SATK_DOWN
 		tr_evs 252 Atk, 36 Spe
 		tr_moves EARTHQUAKE, POISON_JAB, MEGAHORN, TOXIC_SPIKES
 	tr_mon 56, ELECTIVIRE @ LIGHT_CLAY, MALE
@@ -8162,7 +8162,7 @@ RileyGroup:
 
 	def_trainer 2, "Riley"
 	tr_mon 75, CYBRDRAMON @ FLAME_ORB, MALE
-		tr_extra GUTS, ATK_UP_SATK_DOWN
+		tr_extra BATTLE_ARMOR, ATK_UP_SATK_DOWN
 		tr_evs 252 Atk, 252 HP, 4 Def
 		tr_moves CLOSE_COMBAT, STONE_EDGE, FACADE, MACH_PUNCH
 	tr_mon 74, KIMERAMON @ CHOICE_BAND, MALE
@@ -8174,7 +8174,7 @@ RileyGroup:
 		tr_evs 252 Atk, 252 SDf, 4 HP
 		tr_moves IRON_HEAD, STONE_EDGE, EARTHQUAKE, CLOSE_COMBAT
 	tr_mon 72, WRGROWLMON @ LIFE_ORB, MALE
-		tr_extra SHEER_FORCE, SPE_UP_SATK_DOWN
+		tr_extra MEGA_LAUNCHER, SPE_UP_SATK_DOWN
 		tr_evs 252 Atk, 252 Spe, 4 HP
 		tr_moves FIRE_PUNCH, ROCK_SLIDE, POISON_JAB, THUNDERPUNCH
 	tr_mon 73, ELECTIVIRE @ CHOICE_SCARF, MALE
@@ -8202,11 +8202,11 @@ endc
 		tr_evs 252 Def, 36 HP
 		tr_moves TOXIC, HEALINGLIGHT, CURSE, SUCKER_PUNCH
 	tr_mon 64, GOLEMON @ ASSAULT_VEST, MALE | PLAIN_FORM
-		tr_extra ROCK_HEAD, DEF_UP_SPE_DOWN
+		tr_extra STURDY, DEF_UP_SPE_DOWN
 		tr_evs 252 Def, 36 SDf
 		tr_moves THUNDERPUNCH, ROCK_SLIDE, FIRE_PUNCH, GYRO_BALL
 	tr_mon 62, SAKUYAMON @ DAMP_ROCK, MALE
-		tr_extra SWIFT_SWIM, SPE_UP_SATK_DOWN
+		tr_extra MAGIC_GUARD, SPE_UP_SATK_DOWN
 		tr_evs 252 Def, 36 Atk
 if DEF(FAITHFUL)
 		tr_moves RAIN_DANCE, WATERFALL, CROSS_CHOP, ICE_PUNCH
@@ -8214,11 +8214,11 @@ else
 		tr_moves RAIN_DANCE, WATERFALL, BRICK_BREAK, ICE_PUNCH
 endc
 	tr_mon 63, WASPMON @ ROCKY_HELMET, MALE
-		tr_extra STURDY, SDEF_UP_SATK_DOWN
+		tr_extra SNIPER, SDEF_UP_SATK_DOWN
 		tr_evs 252 Def, 36 SDf
 		tr_moves GYRO_BALL, SPIKES, LIGHT_SCREEN, VOLT_SWITCH
 	tr_mon 62, HALSEMON @ RED_CARD, MALE
-		tr_extra STURDY, SDEF_UP_SATK_DOWN
+		tr_extra WIND_RIDER, SDEF_UP_SATK_DOWN
 		tr_evs 252 Def, 36 HP
 		tr_moves SPIKES, DRILL_PECK, ROAR, ROOST
 	tr_mon 63, ANKYLOMON @ BLUNDRPOLICY, MALE
@@ -8233,15 +8233,15 @@ endc
 		tr_evs 252 Def, 252 Atk, 4 HP
 		tr_moves EXPLOSION, RETURN, STONE_EDGE, EARTHQUAKE
 	tr_mon 72, SAKUYAMON @ SITRUS_BERRY, MALE
-		tr_extra SWIFT_SWIM, SPE_UP_SATK_DOWN
+		tr_extra MAGIC_GUARD, SPE_UP_SATK_DOWN
 		tr_evs 252 Def, 156 Atk, 100 Spe
 		tr_moves RAIN_DANCE, WATERFALL, CLOSE_COMBAT, AQUA_JET
 	tr_mon 73, WASPMON @ LIGHT_CLAY, MALE
-		tr_extra STURDY, SDEF_UP_SATK_DOWN
+		tr_extra SNIPER, SDEF_UP_SATK_DOWN
 		tr_evs 252 Def, 156 HP, 100 SDf
 		tr_moves GYRO_BALL, SPIKES, LIGHT_SCREEN, VOLT_SWITCH
 	tr_mon 72, HALSEMON @ RED_CARD, MALE
-		tr_extra STURDY, SDEF_UP_SATK_DOWN
+		tr_extra WIND_RIDER, SDEF_UP_SATK_DOWN
 		tr_evs 252 Def, 252 HP, 4 SDf
 		tr_moves TOXIC, DRILL_PECK, ROAR, ROOST
 	tr_mon 73, ANKYLOMON @ WEAK_POLICY, MALE
@@ -8249,7 +8249,7 @@ endc
 		tr_evs 252 Def, 252 SDf, 4 HP
 		tr_moves IRON_HEAD, EARTHQUAKE, ROCK_SLIDE, CURSE
 	tr_mon 74, MTLETEMON @ WHITE_HERB, MALE
-		tr_extra SHELL_ARMOR, SPE_UP_ATK_DOWN
+		tr_extra BATTLE_ARMOR, SPE_UP_ATK_DOWN
 		tr_evs 252 Def, 252 SAtk, 4 Spe
 		tr_moves SHELL_SMASH, ICE_BEAM, HYDRO_PUMP, HP_GRASS
 	end_trainer
@@ -8274,23 +8274,23 @@ MarleyGroup:
 
 	def_trainer 2, "Marley"
 	tr_mon 60, KYUBIMON @ EJECT_BUTTON, FEMALE
-		tr_extra INTIMIDATE, SPE_UP_SATK_DOWN
+		tr_extra FLASH_FIRE, SPE_UP_SATK_DOWN
 		tr_evs 252 Spe, 36 Atk
 		tr_moves FLAME_CHARGE, CRUNCH, EXTREMESPEED, WILL_O_WISP
 	tr_mon 59, PEGASUSMON @ SILK_SCARF, FEMALE
-		tr_extra KEEN_EYE, SPE_UP_SATK_DOWN
+		tr_extra WIND_RIDER, SPE_UP_SATK_DOWN
 		tr_evs 252 Spe, 36 Atk
 		tr_moves DRILL_PECK, STEEL_WING, U_TURN, EXTREMESPEED
 	tr_mon 58, ANGEWOMON @ FOCUS_SASH, FEMALE
-		tr_extra STATIC, SPE_UP_SDEF_DOWN
+		tr_extra SERENE_GRACE, SPE_UP_SDEF_DOWN
 		tr_evs 252 Spe, 36 SAt
 		tr_moves THUNDERBOLT, VOLT_SWITCH, KNOCK_OFF, EXTREMESPEED
 	tr_mon 56, DEVIMON @ BLACK_SLUDGE, FEMALE
-		tr_extra INNER_FOCUS, SPE_UP_SATK_DOWN
+		tr_extra UNNERVE, SPE_UP_SATK_DOWN
 		tr_evs 252 Spe, 36 HP
 		tr_moves LEECH_LIFE, SLUDGE_BOMB, U_TURN, AIR_SLASH
 	tr_mon 56, DIABOROMON @ CHOICE_SPECS, FEMALE
-		tr_extra STATIC, SATK_UP_ATK_DOWN
+		tr_extra UNNERVE, SATK_UP_ATK_DOWN
 		tr_evs 252 Spe, 36 SAt
 		tr_moves THUNDERBOLT, VOLT_SWITCH, BUG_BUZZ, HP_GRASS
 	tr_mon 58, AERODACTYL @ HARD_STONE, FEMALE
@@ -8301,23 +8301,23 @@ MarleyGroup:
 
 	def_trainer 3, "Marley"
 	tr_mon 75, KYUBIMON @ EJECT_PACK, FEMALE
-		tr_extra INTIMIDATE, SPE_UP_SATK_DOWN
+		tr_extra FLASH_FIRE, SPE_UP_SATK_DOWN
 		tr_evs 252 Spe, 252 Atk, 4 HP
 		tr_moves FLARE_BLITZ, CLOSE_COMBAT, WILD_CHARGE, DRAGON_DANCE
 	tr_mon 74, PEGASUSMON @ PETAYA_BERRY, FEMALE
-		tr_extra NO_GUARD, SPE_UP_ATK_DOWN
+		tr_extra JUSTIFIED, SPE_UP_ATK_DOWN
 		tr_evs 252 Spe, 252 SAt, 4 HP
 		tr_moves HURRICANE, FOCUS_BLAST, HYPER_BEAM, ENDURE
 	tr_mon 73, ANGEWOMON @ CHOICE_SPECS, FEMALE
-		tr_extra LIGHTNING_ROD, SPE_UP_ATK_DOWN
+		tr_extra SNIPER, SPE_UP_ATK_DOWN
 		tr_evs 252 Spe, 252 SAt, 4 HP
 		tr_moves THUNDERBOLT, VOLT_SWITCH, FOCUS_BLAST, HP_ICE
 	tr_mon 71, DEVIMON @ BLACK_SLUDGE, FEMALE
-		tr_extra INNER_FOCUS, SPE_UP_SATK_DOWN
+		tr_extra UNNERVE, SPE_UP_SATK_DOWN
 		tr_evs 252 Spe, 252 HP, 4 Def
 		tr_moves SUPER_FANG, TOXIC, U_TURN, ROOST
 	tr_mon 71, DIABOROMON @ LIGHT_CLAY, FEMALE
-		tr_extra AFTERMATH, DEF_UP_ATK_DOWN
+		tr_extra ADAPTABILITY, DEF_UP_ATK_DOWN
 		tr_evs 252 Spe, 252 HP, 4 Def
 		tr_moves THUNDERBOLT, EXPLOSION, REFLECT, LIGHT_SCREEN
 	tr_mon 73, AERODACTYL @ LIFE_ORB, FEMALE
@@ -8337,7 +8337,7 @@ MiraGroup:
 		tr_evs 252 SAt, 36 HP
 		tr_moves DAZZLINGLEAM, AURA_SPHERE, AIR_SLASH, FRESH_SNACK
 	tr_mon 57, MGARGOMON @ RED_CARD, FEMALE
-		tr_extra TRACE, SPE_UP_ATK_DOWN
+		tr_extra MEGA_LAUNCHER, SPE_UP_ATK_DOWN
 		tr_evs 252 SAt, 36 Spe
 		tr_moves FUTURE_SIGHT, SUBSTITUTE, CALM_MIND, BATON_PASS
 	tr_mon 56, MAGMORTAR @ BINDING_BAND, FEMALE
@@ -8345,7 +8345,7 @@ MiraGroup:
 		tr_evs 252 SAt, 36 HP
 		tr_moves FLAME_CHARGE, FIRE_SPIN, FLASH_CANNON, CONFUSE_RAY
 	tr_mon 55, HKABUTRMON @ PERSIM_BERRY, FEMALE
-		tr_extra EFFECT_SPORE, DEF_UP_ATK_DOWN
+		tr_extra MOXIE, DEF_UP_ATK_DOWN
 		tr_evs 252 SAt, 36 HP
 		tr_moves PETAL_DANCE, STUN_SPORE, HEALINGLIGHT, SLUDGE_BOMB
 	tr_mon 56, MAGNEZONE @ MAGNET, FEMALE
@@ -8360,15 +8360,15 @@ MiraGroup:
 
 	def_trainer 2, "Mira"
 	tr_mon 75, MGARGOMON @ LIFE_ORB, FEMALE
-		tr_extra MAGIC_GUARD, SPE_UP_ATK_DOWN
+		tr_extra STURDY, SPE_UP_ATK_DOWN
 		tr_evs 252 SAt, 252 Spe, 4 HP
 		tr_moves PSYCHIC_M, SHADOW_BALL, CALM_MIND, BATON_PASS
 	tr_mon 74, KRYSALIMON @ FOCUS_SASH, FEMALE
-		tr_extra SHADOW_TAG, SPE_UP_ATK_DOWN
+		tr_extra LEVITATE, SPE_UP_ATK_DOWN
 		tr_evs 252 SAt, 252 Spe, 4 HP
 		tr_moves SHADOW_BALL, SLUDGE_BOMB, DESTINY_BOND, NASTY_PLOT
 	tr_mon 71, HKABUTRMON @ BIG_ROOT, FEMALE
-		tr_extra CHLOROPHYLL, SPE_UP_ATK_DOWN
+		tr_extra GUTS, SPE_UP_ATK_DOWN
 		tr_evs 252 SAt, 252 Spe, 4 HP
 		tr_moves GIGA_DRAIN, EARTH_POWER, SLUDGE_BOMB, SUNNY_DAY
 	tr_mon 73, MAGMORTAR @ BLUNDRPOLICY, FEMALE
@@ -8419,15 +8419,15 @@ AnabelGroup:
 		tr_evs 252 SDf, 252 HP, 4 Def
 		tr_moves GIGA_IMPACT, REST, SLEEP_TALK, CRUNCH
 	tr_mon 73, SHELLMON @ WHITE_HERB, FEMALE
-		tr_extra MEGA_LAUNCHER, SATK_UP_ATK_DOWN
+		tr_extra WEAK_ARMOR, SATK_UP_ATK_DOWN
 		tr_evs 252 SDf, 252 Spe, 4 SAt
 		tr_moves WATER_PULSE, DARK_PULSE, FLASH_CANNON, SHELL_SMASH
 	tr_mon 71, DINOBEEMON @ POWER_HERB, FEMALE
-		tr_extra CHLOROPHYLL, DEF_UP_ATK_DOWN
+		tr_extra SWARM, DEF_UP_ATK_DOWN
 		tr_evs 252 SDf, 252 HP, 4 SAt
 		tr_moves SOLAR_BEAM, MOONBLAST, HEALINGLIGHT, EARTH_POWER
 	tr_mon 72, AEROVDRMON @ THROAT_SPRAY, FEMALE
-		tr_extra DRIZZLE, DEF_UP_ATK_DOWN
+		tr_extra WIND_RIDER, DEF_UP_ATK_DOWN
 		tr_evs 252 SDf, 252 HP, 4 Def
 		tr_moves SCALD, GIGA_DRAIN, HYPER_VOICE, PERISH_SONG
 	tr_mon 73, MR__MIME @ EVIOLITE, FEMALE
@@ -8488,7 +8488,7 @@ endc
 		tr_evs 252 Spe, 132 SAt
 		tr_moves FIRE_BLAST, FOCUS_BLAST, PSYCHIC, HP_ICE
 	tr_mon 63, TYRANNOMON, FEMALE
-		tr_extra SOLAR_POWER
+		tr_extra INTIMIDATE
 		tr_evs 252 Spe, 132 SAt
 		tr_moves FIRE_BLAST, AIR_SLASH, DRAGON_PULSE, FOCUS_BLAST
 	tr_mon 61, KIMERAMON, FEMALE
@@ -8496,14 +8496,14 @@ endc
 		tr_evs 132 Atk, 252 Spe
 		tr_moves DRAGON_CLAW, FIRE_PUNCH, EARTHQUAKE, WING_ATTACK
 	tr_mon 62, KYUBIMON, FEMALE
-		tr_extra INTIMIDATE
+		tr_extra FLASH_FIRE
 		tr_evs 132 Atk, 252 Spe
 		tr_moves FLARE_BLITZ, OUTRAGE, WILD_CHARGE, EXTREMESPEED
 	tr_mon 65, ZMILENIUMN @ CHARCOAL, FEMALE
 if DEF(FAITHFUL)
 		tr_extra PRESSURE
 else
-		tr_extra DROUGHT
+		tr_extra UNNERVE
 endc
 		tr_evs 252 SAt, 132 Spe
 		tr_moves FIRE_BLAST, AIR_SLASH, SOLAR_BEAM, SUNNY_DAY
@@ -8524,7 +8524,7 @@ endc
 		tr_evs 252 HP, 132 Def
 		tr_moves SURF, ICE_BEAM, CALM_MIND, RECOVER
 	tr_mon 62, SEADRAMON, MALE
-		tr_extra HYDRATION
+		tr_extra INTIMIDATE
 		tr_evs 252 HP, 132 SAt
 		tr_moves SURF, ICE_BEAM, RAIN_DANCE, REST
 	tr_mon 63, SHELLMON, MALE
@@ -8543,7 +8543,7 @@ endc
 if DEF(FAITHFUL)
 		tr_extra PRESSURE
 else
-		tr_extra SNOW_WARNING
+		tr_extra FILTER
 endc
 		tr_evs 252 Spe, 132 HP
 		tr_moves ICE_BEAM, AIR_SLASH, ROOST, REFLECT
@@ -8568,7 +8568,7 @@ endc
 		tr_evs 252 Atk, 132 Spe
 		tr_moves THUNDERPUNCH, CROSS_CHOP, IRON_TAIL, BULK_UP
 	tr_mon 63, BOTAMON, MALE
-		tr_extra CHLOROPHYLL
+		tr_extra OBLIVIOUS
 		tr_evs 252 SAt, 132 Spe
 		tr_moves SUNNY_DAY, GROWTH, GIGA_DRAIN, HP_FIRE
 	tr_mon 61, SNORLAX, MALE
@@ -8576,14 +8576,14 @@ endc
 		tr_evs 252 Def, 132 HP
 		tr_moves BODY_SLAM, FIRE_PUNCH, CURSE, REST
 	tr_mon 64, GATOMON @ LIGHT_BALL, MALE | PIKACHU_SPARK_FORM
-		tr_extra STATIC
+		tr_extra TOUGH_CLAWS
 		tr_evs 252 Spe, 132 SAt
 		tr_moves THUNDER_WAVE, THUNDERBOLT, SURF, NASTY_PLOT
 	tr_mon 65, MMILENIUMN @ MAGNET, MALE
 if DEF(FAITHFUL)
 		tr_extra PRESSURE
 else
-		tr_extra DRIZZLE
+		tr_extra LEVITATE
 endc
 		tr_evs 252 Spe, 132 SAt
 		tr_moves THUNDER, HURRICANE, RAIN_DANCE, ROOST
@@ -8600,7 +8600,7 @@ FlanneryGroup:
 		tr_evs 252 SAt, 172 Spe
 		tr_moves EARTH_POWER, FLAMETHROWER, RECOVER, SHELL_SMASH
 	tr_mon 63, KYUBIMON, FEMALE
-		tr_extra INTIMIDATE
+		tr_extra FLASH_FIRE
 		tr_evs 252 Atk, 172 Spe
 		tr_moves FLARE_BLITZ, OUTRAGE, CRUNCH, EXTREMESPEED
 	tr_mon 63, HOUNDOOM, FEMALE
@@ -8608,11 +8608,11 @@ FlanneryGroup:
 		tr_evs 172 SAt, 252 Spe
 		tr_moves FLAMETHROWER, DARK_PULSE, SUCKER_PUNCH, DESTINY_BOND
 	tr_mon 63, SKLGREYMON, FEMALE
-		tr_extra FLASH_FIRE
+		tr_extra CURSED_BODY
 		tr_evs 252 Atk, 172 Spe
 		tr_moves FLARE_BLITZ, PLAY_ROUGH, EXTREMESPEED, MEGAHORN
 	tr_mon 61, VALKYRIMON, FEMALE
-		tr_extra FLASH_FIRE
+		tr_extra WIND_RIDER
 		tr_evs 172 SAt, 252 Spe
 		tr_moves FIRE_BLAST, HEX, ENERGY_BALL, WILL_O_WISP
 	tr_mon 66, MAGMORTAR, FEMALE
@@ -8627,7 +8627,7 @@ FlanneryGroup:
 		tr_evs 252 SAt, 4 SDf, 252 Spe
 		tr_moves EARTH_POWER, FLAMETHROWER, ANCIENTPOWER, SHELL_SMASH
 	tr_mon 73, KYUBIMON @ CHOICE_BAND, FEMALE
-		tr_extra INTIMIDATE, SPE_UP_SATK_DOWN
+		tr_extra FLASH_FIRE, SPE_UP_SATK_DOWN
 		tr_evs 252 Atk, 4 Def, 252 Spe
 		tr_moves FLARE_BLITZ, WILD_CHARGE, CLOSE_COMBAT, CRUNCH
 	tr_mon 73, HOUNDOOM @ LEFTOVERS, FEMALE
@@ -8635,11 +8635,11 @@ FlanneryGroup:
 		tr_evs 252 SAt, 4 Def, 252 Spe
 		tr_moves FLAMETHROWER, DARK_PULSE, SOLAR_BEAM, SUNNY_DAY
 	tr_mon 73, SKLGREYMON @ LIFE_ORB, FEMALE
-		tr_extra FLAME_BODY, SPE_UP_SATK_DOWN
+		tr_extra MEGA_LAUNCHER, SPE_UP_SATK_DOWN
 		tr_evs 252 Atk, 4 Def, 252 Spe
 		tr_moves FLARE_BLITZ, PLAY_ROUGH, WILD_CHARGE, MEGAHORN
 	tr_mon 72, VALKYRIMON @ HEAT_ROCK, FEMALE
-		tr_extra DROUGHT, SPE_UP_ATK_DOWN
+		tr_extra JUSTIFIED, SPE_UP_ATK_DOWN
 		tr_evs 252 SAt, 4 SDf, 252 Spe
 		tr_moves FLAMETHROWER, SOLAR_BEAM, SHADOW_BALL, SUNNY_DAY
 	tr_mon 75, MAGMORTAR @ ASSAULT_VEST, FEMALE
@@ -8659,20 +8659,20 @@ MayleneGroup:
 		tr_evs 140 Atk, 252 Spe
 		tr_moves FEINT_ATTACK, DOUBLE_KICK, RAPID_SPIN, PURSUIT
 	tr_mon 59, SUKEMON, MALE
-		tr_extra RECKLESS
+		tr_extra GLUTTONY
 		tr_evs 252 Atk, 140 Spe
 		tr_moves HI_JUMP_KICK, DOUBLE_EDGE, BULK_UP, STONE_EDGE
 	tr_mon 59, CORALMON, MALE
-		tr_extra IRON_FIST
+		tr_extra NATURAL_CURE
 		tr_evs 196 Atk, 196 Spe
 		tr_moves DRAIN_PUNCH, ICE_PUNCH, FIRE_PUNCH, MACH_PUNCH
 if DEF(FAITHFUL)
 	tr_mon 62, SHADRAMON, FEMALE
-		tr_extra MOXIE
+		tr_extra FLAME_BODY
 		tr_evs 140 Atk, 252 Spe
 		tr_moves ENDURE, MEGAHORN, REVERSAL, NIGHT_SLASH
 	tr_mon 62, GALLANTMON, FEMALE
-		tr_extra ANGER_POINT
+		tr_extra BATTLE_ARMOR
 		tr_evs 140 Atk, 252 Spe ; faithful, so no Gorilla Tactics
 		tr_moves CLOSE_COMBAT, OUTRAGE, GUNK_SHOT, FEINT_ATTACK
 else
@@ -8686,7 +8686,7 @@ else
 		tr_moves FLAMETHROWER, FOCUS_BLAST, FLASH_CANNON, HYPER_BEAM
 endc
 	tr_mon 63, CYBRDRAMON, FEMALE
-		tr_extra NO_GUARD
+		tr_extra ANGER_POINT
 		tr_evs 140 HP, 252 Atk
 		tr_moves DYNAMICPUNCH, BULK_UP, KNOCK_OFF, MACH_PUNCH
 	end_trainer
@@ -8697,20 +8697,20 @@ endc
 		tr_evs 252 HP, 4 SDf, 252 Def
 		tr_moves TOXIC, REST, SLEEP_TALK, HI_JUMP_KICK
 	tr_mon 72, SUKEMON @ CHOICE_BAND, MALE
-		tr_extra RECKLESS, SPE_UP_SATK_DOWN
+		tr_extra GLUTTONY, SPE_UP_SATK_DOWN
 		tr_evs 252 Atk, 4 SDf, 252 Spe
 		tr_moves HI_JUMP_KICK, DOUBLE_EDGE, KNOCK_OFF, POISON_JAB
 	tr_mon 72, CORALMON @ PUNCHINGLOVE, MALE
-		tr_extra IRON_FIST, ATK_UP_SATK_DOWN
+		tr_extra NATURAL_CURE, ATK_UP_SATK_DOWN
 		tr_evs 252 HP, 4 SDf, 252 Atk
 		tr_moves DRAIN_PUNCH, MACH_PUNCH, ICE_PUNCH, FIRE_PUNCH
 if DEF(FAITHFUL)
 	tr_mon 73, SHADRAMON @ FOCUS_SASH, FEMALE
-		tr_extra MOXIE, SPE_UP_ATK_DOWN
+		tr_extra FLAME_BODY, SPE_UP_ATK_DOWN
 		tr_evs 252 Atk, 4 Def, 252 Spe
 		tr_moves MEGAHORN, CLOSE_COMBAT, STONE_EDGE, KNOCK_OFF
 	tr_mon 73, GALLANTMON @ CHOICE_SCARF, FEMALE
-		tr_extra DEFIANT, ATK_UP_SATK_DOWN
+		tr_extra FILTER, ATK_UP_SATK_DOWN
 		tr_evs 252 Atk, 4 Def, 252 Spe
 		tr_moves CLOSE_COMBAT, GUNK_SHOT, STONE_EDGE, U_TURN
 else
@@ -8724,7 +8724,7 @@ else
 		tr_moves FIRE_BLAST, THUNDERBOLT, FOCUS_BLAST, HP_ICE
 endc
 	tr_mon 75, CYBRDRAMON @ FLAME_ORB, FEMALE
-		tr_extra GUTS, ATK_UP_SATK_DOWN
+		tr_extra BATTLE_ARMOR, ATK_UP_SATK_DOWN
 		tr_evs 252 HP, 4 Def, 252 Atk
 		tr_moves CLOSE_COMBAT, KNOCK_OFF, FACADE, MACH_PUNCH
 	end_trainer
@@ -8740,11 +8740,11 @@ MarlonGroup:
 		tr_evs 200 SDf
 		tr_moves RECOVER, RAIN_DANCE, SURF, BULLDOZE
 	tr_mon 31, PLESIOMON, MALE
-		tr_extra LIQUID_OOZE
+		tr_extra MARVEL_SCALE
 		tr_evs 200 Spe
 		tr_moves BUBBLE_BEAM, POWER_WHIP, TOXIC, VENOSHOCK
 	tr_mon 28, SHELLMON, MALE
-		tr_extra TORRENT
+		tr_extra SHELL_ARMOR
 		tr_evs 200 HP
 		tr_moves WATER_PULSE, PROTECT, RAIN_DANCE, RAPID_SPIN
 	tr_mon 29, MANTINE, MALE
@@ -8763,11 +8763,11 @@ MarlonGroup:
 		tr_evs 68 HP, 252 SDf
 		tr_moves AQUA_TAIL, EARTHQUAKE, CURSE, RECOVER
 	tr_mon 60, PLESIOMON @ SITRUS_BERRY, MALE
-		tr_extra LIQUID_OOZE
+		tr_extra MARVEL_SCALE
 		tr_evs 68 SAt, 252 Spe
 		tr_moves SCALD, SLUDGE_BOMB, ICE_BEAM, POWER_WHIP
 	tr_mon 58, SHELLMON, MALE
-		tr_extra TORRENT
+		tr_extra SHELL_ARMOR
 		tr_evs 252 HP, 68 SAt
 		tr_moves SURF, FLASH_CANNON, ICE_BEAM, EARTHQUAKE
 	tr_mon 59, MANTINE, MALE
@@ -8779,14 +8779,14 @@ MarlonGroup:
 		tr_evs 252 SAt, 68 Spe
 		tr_moves HYDRO_PUMP, ICE_BEAM, THUNDERBOLT, RECOVER
 	tr_mon 57, MTLETEMON, MALE
-		tr_extra SKILL_LINK
+		tr_extra RECKLESS
 		tr_evs 252 Atk, 68 Spe
 		tr_moves ICICLE_SPEAR, ROCK_BLAST, PIN_MISSILE, HYDRO_PUMP
 	end_trainer
 
 	def_trainer 3, "Marlon"
 	tr_mon 72, MTLETEMON @ FOCUS_SASH, MALE
-		tr_extra SKILL_LINK, SPE_UP_SATK_DOWN
+		tr_extra RECKLESS, SPE_UP_SATK_DOWN
 		tr_evs 252 Atk, 4 Def, 252 Spe
 		tr_moves ICICLE_SPEAR, ROCK_BLAST, SPIKES, EXPLOSION
 	tr_mon 72, QUAGSIRE @ ROCKY_HELMET, MALE
@@ -8794,11 +8794,11 @@ MarlonGroup:
 		tr_evs 252 HP, 4 SDf, 252 Def
 		tr_moves SCALD, ICE_BEAM, EARTHQUAKE, RECOVER
 	tr_mon 75, PLESIOMON @ BLACK_SLUDGE, MALE
-		tr_extra LIQUID_OOZE, SPE_UP_SATK_DOWN
+		tr_extra MARVEL_SCALE, SPE_UP_SATK_DOWN
 		tr_evs 252 HP, 4 SAt, 252 Spe
 		tr_moves SCALD, VENOSHOCK, ICE_BEAM, TOXIC
 	tr_mon 73, SHELLMON @ ASSAULT_VEST, MALE
-		tr_extra MEGA_LAUNCHER, SATK_UP_ATK_DOWN
+		tr_extra WEAK_ARMOR, SATK_UP_ATK_DOWN
 		tr_evs 252 HP, 4 SDf, 252 SAt
 		tr_moves WATER_PULSE, DRAGON_PULSE, AURA_SPHERE, DARK_PULSE
 	tr_mon 74, MANTINE @ LEFTOVERS, MALE
@@ -8818,7 +8818,7 @@ ValerieGroup:
 	def_trainer_class VALERIE
 	def_trainer 1, "Valerie"
 	tr_mon 37, MTLTYRNMON, FEMALE
-		tr_extra MAGIC_GUARD
+		tr_extra BATTLE_ARMOR
 		tr_evs 224 HP
 		tr_moves DISARM_VOICE, MINIMIZE, BATON_PASS, METRONOME
 	tr_mon 37, MR__MIME, FEMALE
@@ -8826,11 +8826,11 @@ ValerieGroup:
 		tr_evs 224 HP
 		tr_moves PSYBEAM, CONFUSE_RAY, LIGHT_SCREEN, REFLECT
 	tr_mon 36, STRKDRAMON, FEMALE
-		tr_extra NO_GUARD
+		tr_extra TOUGH_CLAWS
 		tr_evs 224 Atk
 		tr_moves PLAY_ROUGH, AQUA_TAIL, DIZZY_PUNCH, ROLLOUT
 	tr_mon 38, VEEMON, FEMALE
-		tr_extra SERENE_GRACE
+		tr_extra GUTS
 		tr_evs 224 SAt
 		tr_moves ANCIENTPOWER, FRESH_SNACK, DAZZLINGLEAM, ENCORE
 	tr_mon 40, SYLVEON @ SITRUS_BERRY, FEMALE
@@ -8841,7 +8841,7 @@ ValerieGroup:
 
 	def_trainer 2, "Valerie"
 	tr_mon 57, MTLTYRNMON @ LEFTOVERS, FEMALE
-		tr_extra MAGIC_GUARD
+		tr_extra BATTLE_ARMOR
 		tr_evs 252 HP, 68 Def
 		tr_moves MOONBLAST, CALM_MIND, HEALINGLIGHT, METRONOME
 	tr_mon 57, MR__MIME @ QUICK_CLAW, FEMALE
@@ -8849,11 +8849,11 @@ ValerieGroup:
 		tr_evs 252 HP, 68 Def
 		tr_moves PSYCHIC_M, DAZZLINGLEAM, LIGHT_SCREEN, REFLECT
 	tr_mon 56, STRKDRAMON @ MUSCLE_BAND, FEMALE
-		tr_extra NO_GUARD
+		tr_extra TOUGH_CLAWS
 		tr_evs 252 Atk, 68 Spe
 		tr_moves PLAY_ROUGH, WATERFALL, DIZZY_PUNCH, CLOSE_COMBAT
 	tr_mon 56, SKLGREYMON @ KINGS_ROCK, FEMALE | PLAIN_FORM
-		tr_extra FLASH_FIRE
+		tr_extra CURSED_BODY
 		tr_evs 252 Atk, 68 Spe
 		tr_moves EXTREMESPEED, ZEN_HEADBUTT, PLAY_ROUGH, SWORDS_DANCE
 	tr_mon 58, TOGEKISS @ WISE_GLASSES, FEMALE
@@ -8868,7 +8868,7 @@ ValerieGroup:
 
 	def_trainer 3, "Valerie"
 	tr_mon 73, MTLTYRNMON @ LEFTOVERS, FEMALE
-		tr_extra MAGIC_GUARD, DEF_UP_ATK_DOWN
+		tr_extra BATTLE_ARMOR, DEF_UP_ATK_DOWN
 		tr_evs 252 HP, 4 SDf, 252 Def
 		tr_moves MOONBLAST, CALM_MIND, FRESH_SNACK, THUNDER_WAVE
 	tr_mon 73, MR__MIME @ LIGHT_CLAY, FEMALE
@@ -8876,11 +8876,11 @@ ValerieGroup:
 		tr_evs 252 HP, 4 SAt, 252 Spe
 		tr_moves PSYCHIC_M, DAZZLINGLEAM, LIGHT_SCREEN, REFLECT
 	tr_mon 72, STRKDRAMON @ SITRUS_BERRY, FEMALE
-		tr_extra NO_GUARD, ATK_UP_SATK_DOWN
+		tr_extra TOUGH_CLAWS, ATK_UP_SATK_DOWN
 		tr_evs 248 HP, 8 Def, 252 Atk
 		tr_moves PLAY_ROUGH, WATERFALL, AQUA_JET, BELLY_DRUM
 	tr_mon 72, SKLGREYMON @ WIDE_LENS, FEMALE | PLAIN_FORM
-		tr_extra FLASH_FIRE, SPE_UP_SATK_DOWN
+		tr_extra CURSED_BODY, SPE_UP_SATK_DOWN
 		tr_evs 252 Atk, 4 Def, 252 Spe
 		tr_moves SWORDS_DANCE, ZEN_HEADBUTT, PLAY_ROUGH, HYPNOSIS
 	tr_mon 74, TOGEKISS @ CHOICE_SCARF, FEMALE
@@ -8900,11 +8900,11 @@ KukuiGroup:
 	def_trainer_class KUKUI
 	def_trainer 1, "Kukui"
 	tr_mon 67, COELAMON @ THICK_CLUB, MALE | PLAIN_FORM
-		tr_extra SHEER_FORCE
+		tr_extra SOLID_ROCK
 		tr_evs 236 Atk, 252 Spe
 		tr_moves FLARE_BLITZ, SHADOW_CLAW, FLAME_CHARGE, BONEMERANG
 	tr_mon 65, VALKYRIMON, MALE | PLAIN_FORM
-		tr_extra DROUGHT
+		tr_extra JUSTIFIED
 		tr_evs 252 SAt, 236 Spe
 		tr_moves BLIZZARD, DAZZLINGLEAM, CALM_MIND, DARK_PULSE
 	tr_mon 66, MAGNEZONE
@@ -8924,18 +8924,18 @@ endc
 		tr_evs 236 Atk, 252 Spe
 		tr_moves DOUBLE_EDGE, FEINT_ATTACK, SUCKER_PUNCH, HYPER_FANG
 	tr_mon 68, DIGMON @ SITRUS_BERRY, MALE | PLAIN_FORM
-		tr_extra HARVEST
+		tr_extra HYPER_CUTTER
 		tr_evs 236 SAt, 252 Spe
 		tr_moves GIGA_DRAIN, FLAMETHROWER, DRAGON_PULSE, SUBSTITUTE
 	end_trainer
 
 	def_trainer 2, "Kukui"
 	tr_mon 74, COELAMON @ THICK_CLUB, MALE | PLAIN_FORM
-		tr_extra SHEER_FORCE, ATK_UP_SATK_DOWN
+		tr_extra SOLID_ROCK, ATK_UP_SATK_DOWN
 		tr_evs 252 HP, 4 Def, 252 Atk
 		tr_moves FLARE_BLITZ, SHADOW_CLAW, EARTHQUAKE, SWORDS_DANCE
 	tr_mon 72, VALKYRIMON @ FOCUS_SASH, MALE | PLAIN_FORM
-		tr_extra DROUGHT, SPE_UP_ATK_DOWN
+		tr_extra JUSTIFIED, SPE_UP_ATK_DOWN
 		tr_evs 252 SAt, 4 Def, 252 Spe
 		tr_moves MOONBLAST, BLIZZARD, EXTRASENSORY, NASTY_PLOT
 	tr_mon 73, MAGNEZONE @ ASSAULT_VEST
@@ -8947,11 +8947,11 @@ endc
 		tr_evs 252 HP, 4 SDf, 252 Def
 		tr_moves CURSE, BODY_SLAM, EARTHQUAKE, REST
 	tr_mon 72, RAREMON @ FIGY_BERRY, MALE | PLAIN_FORM
-		tr_extra STICKY_HOLD, SDEF_UP_SATK_DOWN
+		tr_extra CORROSION, SDEF_UP_SATK_DOWN
 		tr_evs 252 HP, 4 Def, 252 SDf
 		tr_moves CURSE, POISON_JAB, KNOCK_OFF, FIRE_PUNCH
 	tr_mon 75, DIGMON @ CUSTAP_BERRY, MALE | PLAIN_FORM
-		tr_extra HARVEST, SATK_UP_ATK_DOWN
+		tr_extra HYPER_CUTTER, SATK_UP_ATK_DOWN
 		tr_evs 252 HP, 4 Def, 252 SAt
 		tr_moves GIGA_DRAIN, DRAGON_PULSE, FLAMETHROWER, ENDURE
 	end_trainer
@@ -8967,7 +8967,7 @@ PiersGroup:
 		tr_evs 96 Spe
 		tr_moves WING_ATTACK, PURSUIT, HAZE, ASTONISH
 	tr_mon 17, SUBMARIMON, MALE | PLAIN_FORM
-		tr_extra POISON_POINT
+		tr_extra SWIFT_SWIM
 		tr_evs 96 Spe
 		tr_moves DEFENSE_CURL, ROLLOUT, POISON_STING, AQUA_JET
 	tr_mon 17, RAREMON, MALE | PLAIN_FORM
@@ -8975,7 +8975,7 @@ PiersGroup:
 		tr_evs 96 HP
 		tr_moves VENOSHOCK, BITE, ACID, DEFENSE_CURL
 	tr_mon 19, GABUMON @ ORAN_BERRY, MALE | PLAIN_FORM
-		tr_extra RUN_AWAY
+		tr_extra FUR_COAT
 		tr_evs 96 Atk
 		tr_moves HYPER_FANG, SUCKER_PUNCH, PURSUIT, FOCUS_ENERGY
 	end_trainer
@@ -8994,7 +8994,7 @@ PiersGroup:
 		tr_evs 252 HP, 4 SDf, 252 Atk
 		tr_moves GUNK_SHOT, KNOCK_OFF, FIRE_PUNCH, ICE_PUNCH
 	tr_mon LEVEL_FROM_BADGES + 14, FLAMEDRMON @ WIDE_LENS, MALE | PLAIN_FORM
-		tr_extra STATIC, SPE_UP_ATK_DOWN
+		tr_extra FLASH_FIRE, SPE_UP_ATK_DOWN
 		tr_evs 252 SAt, 4 Def, 252 Spe
 		tr_moves DARK_PULSE, THUNDERBOLT, DREAM_EATER, HYPNOSIS
 if DEF(FAITHFUL)
@@ -9009,7 +9009,7 @@ else
 		tr_moves DARK_PULSE, PSYCHIC, DAZZLINGLEAM, NASTY_PLOT
 endc
 	tr_mon LEVEL_FROM_BADGES + 19, GABUMON @ FIGY_BERRY, MALE | PLAIN_FORM
-		tr_extra RUN_AWAY, SPE_UP_SATK_DOWN
+		tr_extra FUR_COAT, SPE_UP_SATK_DOWN
 		tr_evs 252 Atk, 4 Def, 252 Spe
 		tr_moves SWORDS_DANCE, CRUNCH, DOUBLE_EDGE, SUCKER_PUNCH
 	end_trainer
@@ -9025,7 +9025,7 @@ LarryGroup:
 		tr_evs 252 Atk, 4 Def, 252 Spe
 		tr_moves BODY_SLAM, EARTHQUAKE, STONE_EDGE, ZEN_HEADBUTT
 	tr_mon 55, PATAMON @ SCOPE_LENS, MALE
-		tr_extra SNIPER
+		tr_extra SCRAPPY
 		tr_evs 4 HP, 252 Atk, 252 Spe
 		tr_moves DRILL_PECK, FACADE, U_TURN, THIEF
 if DEF(FAITHFUL)
@@ -9035,16 +9035,16 @@ if DEF(FAITHFUL)
 		tr_moves PSYCHIC_M, LIGHT_SCREEN, REFLECT, RETURN
 else
 	tr_mon 56, KYUBIMON @ CHOICE_BAND, MALE
-		tr_extra INTIMIDATE
+		tr_extra FLASH_FIRE
 		tr_evs 252 Atk, 4 Def, 252 Spe
 		tr_moves EXTREMESPEED, FLARE_BLITZ, WILD_CHARGE, CLOSE_COMBAT
 endc
 	tr_mon 56, GABUMON @ LUM_BERRY, MALE | PLAIN_FORM
-		tr_extra RUN_AWAY
+		tr_extra FUR_COAT
 		tr_evs 4 HP, 252 Atk, 252 Spe
 		tr_moves FACADE, SUCKER_PUNCH, U_TURN, SWORDS_DANCE
 	tr_mon 54, MONZAEMON @ TOXIC_ORB, MALE
-		tr_extra QUICK_FEET
+		tr_extra CUTE_CHARM
 		tr_evs 252 Spe, 36 Atk
 		tr_moves GUNK_SHOT, SLASH, CRUNCH, PLAY_ROUGH
 	tr_mon 57, DUDUNSPARCE @ LEFTOVERS, MALE | DUDUNSPARCE_TWO_SEGMENT_FORM
@@ -9067,7 +9067,7 @@ endc
 		tr_evs 252 Atk, 4 Def, 252 Spe
 		tr_moves DOUBLE_EDGE, EARTHQUAKE, STONE_EDGE, ZEN_HEADBUTT
 	tr_mon 73, PATAMON @ SCOPE_LENS, MALE
-		tr_extra SNIPER, ATK_UP_SATK_DOWN
+		tr_extra SCRAPPY, ATK_UP_SATK_DOWN
 		tr_evs 4 HP, 252 Atk, 252 Spe
 		tr_moves DRILL_PECK, FACADE, U_TURN, THIEF
 if DEF(FAITHFUL)
@@ -9077,12 +9077,12 @@ if DEF(FAITHFUL)
 		tr_moves PSYCHIC_M, LIGHT_SCREEN, REFLECT, THUNDER_WAVE
 else
 	tr_mon 74, KYUBIMON @ CHOICE_BAND, MALE
-		tr_extra INTIMIDATE, ATK_UP_SATK_DOWN
+		tr_extra FLASH_FIRE, ATK_UP_SATK_DOWN
 		tr_evs 252 Atk, 4 Def, 252 Spe
 		tr_moves EXTREMESPEED, FLARE_BLITZ, WILD_CHARGE, CLOSE_COMBAT
 endc
 	tr_mon 74, GABUMON @ LUM_BERRY, MALE | PLAIN_FORM
-		tr_extra RUN_AWAY, ATK_UP_SATK_DOWN
+		tr_extra FUR_COAT, ATK_UP_SATK_DOWN
 		tr_evs 4 HP, 252 Atk, 252 Spe
 		tr_moves FACADE, SUCKER_PUNCH, U_TURN, SWORDS_DANCE
 	tr_mon 72, URSALUNA @ FLAME_ORB, MALE
@@ -9110,7 +9110,7 @@ VictorGroup:
 	def_trainer_class VICTOR
 	def_trainer 1, "Victor"
 	tr_mon 69, "Puka", GATOMON @ LIGHT_BALL, MALE | PIKACHU_SURF_FORM
-		tr_extra LIGHTNING_ROD, SPE_UP_DEF_DOWN
+		tr_extra JUSTIFIED, SPE_UP_DEF_DOWN
 		tr_evs 252 SAt, 4 Atk, 252 Spe
 		tr_moves SURF, THUNDERBOLT, THUNDER_WAVE, EXTREMESPEED
 	end_trainer
@@ -9154,11 +9154,11 @@ YellowGroup:
 	def_trainer_class YELLOW
 	def_trainer 1, "Yellow"
 	tr_mon LEVEL_FROM_BADGES + 5, "Ratty", MOTIMON @ SITRUS_BERRY, FEMALE
-		tr_extra GUTS, ATK_UP_SATK_DOWN
+		tr_extra CUTE_CHARM, ATK_UP_SATK_DOWN
 		tr_evs 240 Atk
 		tr_moves SUCKER_PUNCH, QUICK_ATTACK, HYPER_FANG, SWORDS_DANCE
 	tr_mon LEVEL_FROM_BADGES + 3, "Kitty", STINGMON @ SITRUS_BERRY, FEMALE
-		tr_extra TINTED_LENS, SPE_UP_ATK_DOWN
+		tr_extra INFILTRATOR, SPE_UP_ATK_DOWN
 		tr_evs 240 Spe
 		tr_moves BUG_BUZZ, SUPERSONIC, STUN_SPORE, PSYCHIC_M
 	tr_mon LEVEL_FROM_BADGES + 6, "Dody", BETAMON, FEMALE
@@ -9166,7 +9166,7 @@ YellowGroup:
 		tr_evs 240 Spe
 		tr_moves SWORDS_DANCE, ACROBATICS, RETURN, MUD_SLAP
 	tr_mon LEVEL_FROM_BADGES + 5, "Gravvy", MONOCROMON @ EVIOLITE, FEMALE
-		tr_extra STURDY, ATK_UP_SATK_DOWN
+		tr_extra ROCK_HEAD, ATK_UP_SATK_DOWN
 		tr_evs 240 HP
 		tr_moves ROLLOUT, DEFENSE_CURL, EARTHQUAKE, ROCK_BLAST
 	tr_mon LEVEL_FROM_BADGES + 4, "Omny", OMANYTE @ SITRUS_BERRY, FEMALE
@@ -9174,7 +9174,7 @@ YellowGroup:
 		tr_evs 240 HP
 		tr_moves SURF, PROTECT, ANCIENTPOWER, AURORA_BEAM
 	tr_mon LEVEL_FROM_BADGES + 8, "Chuchu", GATOMON @ LIGHT_BALL, FEMALE | PIKACHU_YELLOW_FORM
-		tr_extra STATIC, SPE_UP_DEF_DOWN
+		tr_extra TOUGH_CLAWS, SPE_UP_DEF_DOWN
 		tr_evs 240 SAt
 		tr_moves SURF, FLY, THUNDERBOLT, QUICK_ATTACK
 	end_trainer
@@ -9189,11 +9189,11 @@ YellowGroup:
 		tr_evs 252 Atk, 4 Def, 252 Spe
 		tr_moves SWORDS_DANCE, QUICK_ATTACK, BODY_SLAM, CRUNCH
 	tr_mon 71, "Free", STINGMON @ SILVERPOWDER, FEMALE
-		tr_extra TINTED_LENS, SPE_UP_ATK_DOWN
+		tr_extra INFILTRATOR, SPE_UP_ATK_DOWN
 		tr_evs 252 SAt, 4 SDf, 252 Spe
 		tr_moves PSYCHIC_M, BUG_BUZZ, SLEEP_POWDER, AIR_SLASH
 	tr_mon 74, "Dody", CHERUBIMON @ SHARP_BEAK, FEMALE
-		tr_extra TANGLED_FEET, SPE_UP_SATK_DOWN
+		tr_extra VOLT_ABSORB, SPE_UP_SATK_DOWN
 		tr_evs 252 Atk, 4 Def, 252 Spe
 		tr_moves DRILL_PECK, THRASH, DOUBLE_TEAM, BODY_SLAM
 	tr_mon 73, "Gravvy", GOLEMON @ CUSTAP_BERRY, FEMALE
@@ -9201,7 +9201,7 @@ YellowGroup:
 		tr_evs 252 HP, 4 SDf, 252 Atk
 		tr_moves ROLLOUT, DEFENSE_CURL, EARTHQUAKE, STONE_EDGE
 	tr_mon 75, "Chuchu", GATOMON @ LIGHT_BALL, FEMALE | PIKACHU_YELLOW_FORM
-		tr_extra STATIC, SPE_UP_DEF_DOWN
+		tr_extra TOUGH_CLAWS, SPE_UP_DEF_DOWN
 		tr_evs 252 SAt, 4 Atk, 252 Spe
 		tr_moves SURF, FLY, THUNDERBOLT, EXTREMESPEED
 	end_trainer
@@ -9213,11 +9213,11 @@ WalkerGroup:
 	def_trainer_class WALKER
 	def_trainer 1, "Walker"
 	tr_mon LEVEL_FROM_BADGES + 5, HAWKMON, MALE
-		tr_extra INSOMNIA
+		tr_extra KEEN_EYE
 		tr_evs 184 Spe
 		tr_moves AERIAL_ACE, NIGHT_SHADE, REFLECT, EXTRASENSORY
 	tr_mon LEVEL_FROM_BADGES + 6, ANGEMON @ EVIOLITE, MALE
-		tr_extra KEEN_EYE
+		tr_extra SERENE_GRACE
 		tr_evs 184 SAt
 		tr_moves MUD_SLAP, ROOST, SWIFT, AIR_SLASH
 	tr_mon LEVEL_FROM_BADGES + 5, AERODACTYL, MALE
@@ -9225,22 +9225,22 @@ WalkerGroup:
 		tr_evs 184 Atk
 		tr_moves WING_ATTACK, SUPERSONIC, BITE, ANCIENTPOWER
 	tr_mon LEVEL_FROM_BADGES + 8, HALSEMON @ SITRUS_BERRY, MALE
-		tr_extra STURDY
+		tr_extra WIND_RIDER
 		tr_evs 184 HP
 		tr_moves METAL_CLAW, FURY_STRIKES, DRILL_PECK, SWIFT
 	end_trainer
 
 	def_trainer 2, "Walker"
 	tr_mon 75, HALSEMON @ ROCKY_HELMET, MALE
-		tr_extra STURDY, DEF_UP_SATK_DOWN
+		tr_extra WIND_RIDER, DEF_UP_SATK_DOWN
 		tr_evs 252 HP, 4 SDf, 252 Def
 		tr_moves ROOST, SPIKES, STEEL_WING, TOXIC
 	tr_mon 72, HAWKMON @ CHOICE_SPECS, MALE
-		tr_extra TINTED_LENS, SPE_UP_ATK_DOWN
+		tr_extra JUSTIFIED, SPE_UP_ATK_DOWN
 		tr_evs 252 SAt, 4 SDf, 252 Spe
 		tr_moves AIR_SLASH, PSYCHIC_M, SHADOW_BALL, HYPER_VOICE
 	tr_mon 74, PEGASUSMON @ LIFE_ORB, MALE
-		tr_extra NO_GUARD, SPE_UP_ATK_DOWN
+		tr_extra JUSTIFIED, SPE_UP_ATK_DOWN
 		tr_evs 252 SAt, 4 Def, 252 Spe
 		tr_moves ROOST, HURRICANE, FOCUS_BLAST, U_TURN
 	tr_mon 73, AERODACTYL @ POWER_HERB, MALE
@@ -9248,7 +9248,7 @@ WalkerGroup:
 		tr_evs 252 Atk, 4 Def, 252 Spe
 		tr_moves ROCK_SLIDE, CRUNCH, IRON_HEAD, FLY
 	tr_mon 73, TYRANNOMON @ LEFTOVERS, MALE
-		tr_extra BLAZE, SPE_UP_SATK_DOWN
+		tr_extra TOUGH_CLAWS, SPE_UP_SATK_DOWN
 		tr_evs 252 Atk, 4 def, 252 Spe
 if DEF(FAITHFUL)
 		tr_moves SWORDS_DANCE, FLARE_BLITZ, ROCK_SLIDE, AERIAL_ACE
@@ -9298,7 +9298,7 @@ endc
 		tr_evs 252 Atk, 4 Def, 252 Spe
 		tr_moves DRAGON_DANCE, OUTRAGE, AQUA_TAIL, EARTHQUAKE
 	tr_mon 67, EBONWUMON @ KINGS_ROCK, MALE
-		tr_extra SAND_STREAM
+		tr_extra SHELL_ARMOR
 		tr_evs 252 Atk, 4 SDf, 252 HP
 		tr_moves EARTHQUAKE, STONE_EDGE, CRUNCH, FIRE_PUNCH
 	tr_mon 66, HONCHKROW @ QUICK_CLAW, MALE
@@ -9318,7 +9318,7 @@ endc
 		tr_moves ICE_BEAM, AIR_SLASH, ROOST, SUBSTITUTE
 	tr_mon 71, TYRANNOMON @ CHARCOAL, MALE
 if DEF(FAITHFUL)
-		tr_extra DROUGHT, SPE_UP_ATK_DOWN
+		tr_extra SHEER_FORCE, SPE_UP_ATK_DOWN
 		tr_evs 252 SAt, 4 Def, 252 Spe
 		tr_moves FIRE_BLAST, SOLAR_BEAM, FOCUS_BLAST, AIR_SLASH
 else
@@ -9327,11 +9327,11 @@ else
 		tr_moves FLARE_BLITZ, DRAGON_CLAW, THUNDERPUNCH, SWORDS_DANCE
 endc
 	tr_mon 73, KIMERAMON @ LUM_BERRY, MALE
-		tr_extra MULTISCALE, SPE_UP_SATK_DOWN
+		tr_extra TOUGH_CLAWS, SPE_UP_SATK_DOWN
 		tr_evs 252 Atk, 4 Def, 252 Spe
 		tr_moves DRAGON_DANCE, OUTRAGE, AQUA_TAIL, EARTHQUAKE
 	tr_mon 72, EBONWUMON @ ASSAULT_VEST, MALE
-		tr_extra SAND_STREAM, ATK_UP_SATK_DOWN
+		tr_extra SHELL_ARMOR, ATK_UP_SATK_DOWN
 		tr_evs 252 HP, 4 SDf, 252 Atk
 		tr_moves EARTHQUAKE, STONE_EDGE, CRUNCH, ICE_PUNCH
 	tr_mon 71, PORYGON_Z @ LIFE_ORB, MALE
@@ -9339,7 +9339,7 @@ endc
 		tr_evs 252 SAt, 4 SDf, 252 Spe
 		tr_moves THUNDERBOLT, DARK_PULSE, TRI_ATTACK, AGILITY
 	tr_mon 75, MMILENIUMN @ CHOICE_SPECS, MALE
-		tr_extra STATIC, SPE_UP_ATK_DOWN
+		tr_extra MAGIC_GUARD, SPE_UP_ATK_DOWN
 		tr_evs 252 SAt, 4 Def, 252 Spe
 		tr_moves VOLT_SWITCH, THUNDERBOLT, HURRICANE, EXTRASENSORY
 	end_trainer
@@ -9370,19 +9370,19 @@ ReiGroup:
 		tr_evs 68 Atk, 252 Spe
 		tr_moves DRILL_PECK, SUCKER_PUNCH, PURSUIT, BRAVE_BIRD
 	tr_mon 57, HAWKMON @ QUICK_CLAW, FEMALE
-		tr_extra INSOMNIA
+		tr_extra KEEN_EYE
 		tr_evs 68 SAt, 252 Spe
 		tr_moves SHADOW_BALL, AIR_SLASH, HYPNOSIS, DREAM_EATER
 	tr_mon 57, MGARGOMON @ WISE_GLASSES, FEMALE
-		tr_extra MAGIC_GUARD
+		tr_extra STURDY
 		tr_evs 68 SAt, 252 Spe
 		tr_moves PSYCHIC_M, FOCUS_BLAST, SHADOW_BALL, THUNDER_WAVE
 	tr_mon 58, SKLGREYMON @ KINGS_ROCK, FEMALE
-		tr_extra FLASH_FIRE
+		tr_extra CURSED_BODY
 		tr_evs 68 HP, 252 Spe
 		tr_moves FIRE_BLAST, MEGAHORN, POISON_JAB, WILL_O_WISP
 	tr_mon 60, VALKYRIMON @ LEFTOVERS, FEMALE
-		tr_extra DROUGHT
+		tr_extra JUSTIFIED
 		tr_evs 68 SAt, 252 Spe
 		tr_moves NASTY_PLOT, FLAMETHROWER, ENERGY_BALL, SHADOW_BALL
 	end_trainer
@@ -9397,19 +9397,19 @@ ReiGroup:
 		tr_evs 252 Atk, 4 Def, 252 Spe
 		tr_moves DOUBLE_EDGE, SUCKER_PUNCH, PURSUIT, BRAVE_BIRD
 	tr_mon 72, HAWKMON @ ZOOM_LENS, FEMALE
-		tr_extra TINTED_LENS, DEF_UP_ATK_DOWN
+		tr_extra JUSTIFIED, DEF_UP_ATK_DOWN
 		tr_evs 252 HP, 4 SDf, 252 Def
 		tr_moves CALM_MIND, AIR_SLASH, HYPNOSIS, DREAM_EATER
 	tr_mon 72, MGARGOMON @ FOCUS_SASH, FEMALE
-		tr_extra MAGIC_GUARD, SPE_UP_ATK_DOWN
+		tr_extra STURDY, SPE_UP_ATK_DOWN
 		tr_evs 252 SAt, 4 SDf, 252 Spe
 		tr_moves PSYCHIC_M, FOCUS_BLAST, SHADOW_BALL, COUNTER
 	tr_mon 73, SKLGREYMON @ LIFE_ORB, FEMALE
-		tr_extra FLAME_BODY, SPE_UP_SATK_DOWN
+		tr_extra MEGA_LAUNCHER, SPE_UP_SATK_DOWN
 		tr_evs 252 Atk, 4 Def, 252 Spe
 		tr_moves FLARE_BLITZ, MEGAHORN, LOW_KICK, SWORDS_DANCE
 	tr_mon 75, VALKYRIMON @ LEFTOVERS, FEMALE
-		tr_extra DROUGHT, SPE_UP_ATK_DOWN
+		tr_extra JUSTIFIED, SPE_UP_ATK_DOWN
 		tr_evs 252 SAt, 4 SDf, 252 Spe
 		tr_moves NASTY_PLOT, FIRE_BLAST, ENERGY_BALL, SHADOW_BALL
 	end_trainer

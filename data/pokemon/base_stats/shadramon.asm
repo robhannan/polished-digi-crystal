@@ -7,7 +7,7 @@
 	db NO_ITEM, NO_ITEM ; held items
 	dn GENDER_F50, HATCH_MEDIUM_SLOW ; gender ratio, step cycles to hatch
 
-	abilities_for SHADRAMON, MOXIE, GUTS, SKILL_LINK
+	abilities_for SHADRAMON, FLAME_BODY, SWARM, TINTED_LENS
 	db GROWTH_SLOW ; growth rate
 	dn EGG_BUG, EGG_BUG ; egg groups
 

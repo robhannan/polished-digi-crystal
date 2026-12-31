@@ -7,11 +7,7 @@
 	db NO_ITEM, NO_ITEM ; held items
 	dn GENDER_F12_5, HATCH_MEDIUM_FAST ; gender ratio, step cycles to hatch
 
-if DEF(FAITHFUL)
-	abilities_for TYRANNOMON, BLAZE, SOLAR_POWER, DROUGHT
-else
-	abilities_for TYRANNOMON, BLAZE, SOLAR_POWER, TOUGH_CLAWS
-endc
+	abilities_for TYRANNOMON, TOUGH_CLAWS, INTIMIDATE, SHEER_FORCE
 	db GROWTH_MEDIUM_SLOW ; growth rate
 	dn EGG_MONSTER, EGG_DRAGON ; egg groups
 

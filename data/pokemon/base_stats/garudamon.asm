@@ -7,7 +7,7 @@
 	db NO_ITEM, NO_ITEM ; held items
 	dn GENDER_F50, HATCH_MEDIUM_FAST ; gender ratio, step cycles to hatch
 
-	abilities_for GARUDAMON, RUN_AWAY, PICKUP, SKILL_LINK
+	abilities_for GARUDAMON, KEEN_EYE, FLASH_FIRE, DEFIANT
 	db GROWTH_FAST ; growth rate
 	dn EGG_GROUND, EGG_GROUND ; egg groups
 

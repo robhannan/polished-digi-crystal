@@ -7,7 +7,7 @@
 	db NO_ITEM, NO_ITEM ; held items
 	dn GENDER_F50, HATCH_FAST ; gender ratio, step cycles to hatch
 
-	abilities_for GUMMYMON, SWARM, EARLY_BIRD, RATTLED
+	abilities_for GUMMYMON, CUTE_CHARM, PICKUP, LIGHT_METAL
 	db GROWTH_FAST ; growth rate
 	dn EGG_BUG, EGG_BUG ; egg groups
 

@@ -7,11 +7,7 @@
 	db SHED_SHELL, SILVERPOWDER ; held items
 	dn GENDER_F50, HATCH_FAST ; gender ratio, step cycles to hatch
 
-if DEF(FAITHFUL)
-	abilities_for STINGMON, COMPOUND_EYES, COMPOUND_EYES, TINTED_LENS
-else
-	abilities_for STINGMON, COMPOUND_EYES, LEVITATE, TINTED_LENS
-endc
+	abilities_for STINGMON, SNIPER, SWARM, INFILTRATOR
 	db GROWTH_MEDIUM_FAST ; growth rate
 	dn EGG_BUG, EGG_BUG ; egg groups
 

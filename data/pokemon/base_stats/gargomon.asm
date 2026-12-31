@@ -7,7 +7,7 @@
 	db NO_ITEM, MOON_STONE ; held items
 	dn GENDER_F75, HATCH_FASTER ; gender ratio, step cycles to hatch
 
-	abilities_for GARGOMON, CUTE_CHARM, MAGIC_GUARD, CUTE_CHARM
+	abilities_for GARGOMON, SCRAPPY, SNIPER, SKILL_LINK
 	db GROWTH_FAST ; growth rate
 	dn EGG_NONE, EGG_NONE ; egg groups
 
