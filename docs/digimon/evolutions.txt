@@ -85,7 +85,7 @@ Swimmon: digimental Reliability > Submarimon; L28 > Coelamon
 Coralmon: L26 night > Seadramon; L26 > Shellmon
 
 ## Champion
-Greymon: dna Devimon 40 > Kimeramon; L40 neglect > Skullgreymon; L40 wins60 > Megadramon; L40 > Metalgreymon
+Greymon: dna Devimon+Garurumon+Kabuterimon 40 > Kimeramon; L40 neglect > Skullgreymon; L40 wins60 > Megadramon; L40 > Metalgreymon
 Togemon: L40 night > Cherrymon; L40 > Lilymon
 Ikkakumon: L40 friend > Whamon; L40 > Zudomon
 ExVeemon: dna Stingmon 40 > Paildramon; L40 friend > MagnaAngemon; L40 > Aeroveedramon
@@ -99,7 +99,7 @@ Shurimon: L40 night > Taomon; L40 > Lilymon
 Ankylomon: dna Angemon 40 > Shakkoumon; L40 neglect > Skullgreymon; L40 friend > MagnaAngemon; L40 > Triceramon
 Digmon: L40 friend > Megakabuterimon; L40 > Triceramon
 Submarimon: L40 wins60 > Megaseadramon; L40 > Whamon
-Angemon: dna Ankylomon 40 > Shakkoumon; dna Devimon 40 > Kimeramon; L42 neglect > Myotismon; L42 friend > Angewomon; L42 > MagnaAngemon
+Angemon: dna Ankylomon 40 > Shakkoumon; L42 neglect > Myotismon; L42 friend > Angewomon; L42 > MagnaAngemon
 Pegasusmon: L40 friend > Garudamon; L40 > MagnaAngemon
 Gatomon: dna Aquilamon 40 > Silphymon; L40 night > LadyDevimon; L40 > Angewomon
 Nefertimon: L40 friend > Taomon; L40 > Angewomon
@@ -107,10 +107,10 @@ Shadramon: L40 night > Okuwamon; L40 > Garudamon
 Tyrannomon: L40 neglect > Skullgreymon; L40 wins60 > Megadramon; L40 > Metaltyranomon
 Growlmon: L40 neglect > Skullgreymon; L40 wins60 > Megadramon; L40 > Wargrowlmon
 Strikedramon: L40 friend > Weregarurumon; L40 > Cyberdramon
-Garurumon: dna Devimon 40 > Kimeramon; L40 friend > Mammothmon; L40 > Weregarurumon
+Garurumon: dna Devimon+Greymon+Kabuterimon 40 > Kimeramon; L40 friend > Mammothmon; L40 > Weregarurumon
 Frigimon: L40 friend > Monzaemon; L40 > Mammothmon
-Kabuterimon: dna Devimon 40 > Kimeramon; L40 neglect > Skullgreymon; L40 night > Cherrymon; L40 > Megakabuterimon
-Kuwagamon: dna Devimon 40 > Kimeramon; L40 friend > Megakabuterimon; L40 night > Cherrymon; L40 > Okuwamon
+Kabuterimon: dna Devimon+Greymon+Garurumon 40 > Kimeramon; L40 neglect > Skullgreymon; L40 night > Cherrymon; L40 > Megakabuterimon
+Kuwagamon: L40 friend > Megakabuterimon; L40 night > Cherrymon; L40 > Okuwamon
 Waspmon: L40 night > Okuwamon; L40 > Megakabuterimon
 Honeybeemon: L40 friend > Lilymon; L40 > Okuwamon
 Birdramon: L40 friend > Parrotmon; L40 wins60 > Aeroveedramon; L40 > Garudamon
@@ -119,7 +119,7 @@ Gargomon: L40 friend > Antylamon; L40 > Rapidmon
 Endigomon: L40 friend > Rapidmon; L40 > Antylamon
 Kyubimon: L40 friend > Monzaemon; L40 night > LadyDevimon; L40 > Taomon
 Wizardmon: L40 friend > Weregarurumon; L40 night > Phantomon; L40 > Myotismon
-Devimon: dna Kabuterimon/Greymon/Garurumon/Angemon/Kuwagamon/Monochromon 40 > Kimeramon; L42 neglect > Phantomon; L42 friend > LadyDevimon; L42 > Myotismon
+Devimon: dna Greymon+Garurumon+Kabuterimon 40 > Kimeramon; L42 neglect > Phantomon; L42 friend > LadyDevimon; L42 > Myotismon
 Leomon: L40 wins60 > Metalgreymon; L40 night > Weregarurumon; L40 > Saberleomon
 Ogremon: L40 friend > Andromon; L40 > Etemon
 Meramon: L40 friend > Weregarurumon; L40 night > Phantomon; L40 > Andromon
@@ -128,7 +128,7 @@ Guardromon: L40 friend > Datamon; L40 wins60 > Megadramon; L40 > Andromon
 Porymon: L40 wins60 > Datamon; L40 > WarPorymon
 Woodmon: L40 friend > Taomon; L40 > Cherrymon
 Boarmon: L40 wins60 > Triceramon; L40 > Mammothmon
-Monochromon: dna Devimon 40 > Kimeramon; L40 wins60 > Megadramon; L40 atk > Mammothmon; L40 def > Triceramon
+Monochromon: L40 wins60 > Megadramon; L40 atk > Mammothmon; L40 def > Triceramon
 Golemon: L40 friend > Mammothmon; L40 > Triceramon
 Numemon: L38 friend > Monzaemon; L38 > Etemon
 Sukemon: L38 friend > Monzaemon; L38 > Etemon
