@@ -192,12 +192,13 @@ BlankNarrowTiles:
 	; fallthrough
 UploadNarrowTiles:
 ; Copy c 1bpp tiles at de (in WRAM0 or this bank) to the line tiles from a onwards.
+	; hl = a * TILE_SIZE
+	swap a
 	ld l, a
-	ld h, 0
-	add hl, hl
-	add hl, hl
-	add hl, hl
-	add hl, hl
+	and $f
+	ld h, a
+	xor l
+	ld l, a
 	set 7, h ; $8000 + a tiles
 	bit 3, h
 	jr nz, .got_address
@@ -794,10 +795,9 @@ SetBattleTextboxAttributes::
 	ld c, l
 	pop hl
 	call IsNarrowTextCell
-	ld a, PAL_BATTLE_BG_TEXT
-	jr nc, .got_attribute
-	ld a, PAL_BATTLE_BG_TEXT | BG_BANK1
-.got_attribute
+	sbc a
+	and BG_BANK1
+	or PAL_BATTLE_BG_TEXT
 	ld [bc], a
 	inc hl
 	dec de
