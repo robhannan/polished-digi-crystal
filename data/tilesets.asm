@@ -98,14 +98,12 @@ TilesetJohtoTraditionalColl:: INCBIN "data/tilesets/johto_traditional_collision.
 
 SECTION "Tileset Graphics - johto modern vram1", ROMX
 
-TilesetJohtoModernGFX1::
-TilesetJohtoCoastGFX1:: INCBIN "gfx/tilesets/johto_modern.johto_common.2bpp.vram0.lzp"
+TilesetJohtoModernGFX1:: INCBIN "gfx/tilesets/johto_modern.johto_common.2bpp.vram0.lzp"
 
 
 SECTION "Tileset Graphics - johto modern vram2", ROMX
 
-TilesetJohtoModernGFX2::
-TilesetJohtoCoastGFX2:: INCBIN "gfx/tilesets/johto_modern.johto_common.2bpp.vram1.lzp"
+TilesetJohtoModernGFX2:: INCBIN "gfx/tilesets/johto_modern.johto_common.2bpp.vram1.lzp"
 
 
 SECTION "Tileset Data - johto modern", ROMX
@@ -113,6 +111,16 @@ SECTION "Tileset Data - johto modern", ROMX
 TilesetJohtoModernMeta:: INCBIN "data/tilesets/johto_modern_metatiles.bin.lzp"
 TilesetJohtoModernAttr:: INCBIN "data/tilesets/johto_modern_attributes.bin.lzp"
 TilesetJohtoModernColl:: INCBIN "data/tilesets/johto_modern_collision.bin.lzp"
+
+
+SECTION "Tileset Graphics - johto coast vram1", ROMX
+
+TilesetJohtoCoastGFX1:: INCBIN "gfx/tilesets/johto_coast.johto_common.2bpp.vram0.lzp"
+
+
+SECTION "Tileset Graphics - johto coast vram2", ROMX
+
+TilesetJohtoCoastGFX2:: INCBIN "gfx/tilesets/johto_coast.johto_common.2bpp.vram1.lzp"
 
 
 SECTION "Tileset Data - johto coast", ROMX
