@@ -54,7 +54,7 @@ class Game:
 
 	def address(self, name):
 		bank, address = self.sym[name]
-		return (bank, address) if address >= 0xd000 else address
+		return (bank, address) if 0xd000 <= address < 0xe000 else address
 
 	def get(self, name):
 		return self.boy.memory[self.address(name)]
@@ -75,6 +75,19 @@ class Game:
 		self.boy.memory[regs.SP + 1] = regs.PC >> 8
 		regs.A, regs.HL, regs.PC = bank, address, self.sym['FarCall_hl'][1]
 
+	def run_script(self, name):
+		"""Queue a map script, which the game runs once the map is idle.
+
+		Calling StartBattle directly leaves the player's map sprite on the
+		battle screen, because the map is never put away.
+		"""
+		bank, address = self.sym[name]
+		position = self.address('wMapReentryScriptAddress')
+		self.set('wMapReentryScriptBank', bank)
+		for offset, byte in enumerate((address & 0xff, address >> 8)):
+			self.boy.memory[position[0], position[1] + offset] = byte
+		self.set('wMapReentryScriptQueueFlag', 1)
+
 	def battle(self, species):
 		"""Return a screenshot and the two species that took part."""
 		self.state.seek(0)
@@ -87,7 +100,7 @@ class Game:
 		for name, value in (('wOtherTrainerClass', 0), ('wTempWildMonSpecies', species),
 				('wWildMonForm', 1), ('wCurPartyLevel', 40), ('wBattleType', 0)):
 			self.set(name, value)
-		self.call('StartBattle')
+		self.run_script('WildBattleScript')
 		for i in range(75):
 			if i in (45, 55):
 				self.boy.button('a', 3)
