@@ -2520,9 +2520,8 @@ _Pokedex_Search:
 
 .SearchOptionRanges:
 	db 2 ; by Number/by Name
-	assert UNKNOWN_T == NUM_TYPES - 1
-	db NUM_TYPES ; discount UNKNOWN_T
-	db NUM_TYPES ; discount UNKNOWN_T
+	db NUM_TYPES + 1
+	db NUM_TYPES + 1
 	db NUM_EGG_GROUPS + 1
 	db NUM_EGG_GROUPS + 1
 	db NUM_BODY_COLORS + 1

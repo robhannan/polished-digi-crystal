@@ -1,7 +1,7 @@
 	bst 600,  91, 134,  95, 100, 100,  80
 	;   bst   hp  atk  def  sat  sdf  spe
 
-	db DRAGON, FLYING ; type
+	db UNKNOWN_T, UNKNOWN_T ; type
 	db 45 ; catch rate
 	db 218 ; base exp
 	db NO_ITEM, DRAGON_SCALE ; held items

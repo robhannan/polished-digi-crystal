@@ -11,6 +11,7 @@ import subprocess
 from collections import Counter
 
 from roster import LINE_WIDTH, label, load_roster, read, species_by_id, width
+from species import stats_file
 
 problems = []
 
@@ -82,6 +83,13 @@ def check_families(species):
 	return links
 
 
+def check_unknown_type(roster):
+	"""??? is only for the Digimon the roster gives it to."""
+	for row in roster:
+		found = 'UNKNOWN_T' in read(stats_file(row))
+		check(found == (row['type1'] == 'UNKNOWN'), f"types: {row['digimon']} should{'' if not found else ' not'} be ???")
+
+
 def check_art():
 	for path in tracked('gfx/pokemon'):
 		if path.endswith('/back.png'):
@@ -101,6 +109,7 @@ if __name__ == '__main__':
 	done = check_names(roster, species)
 	check_text()
 	links = check_families(species)
+	check_unknown_type(roster)
 	check_art()
 	for problem in problems:
 		print(problem)
