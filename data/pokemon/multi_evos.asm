@@ -15,23 +15,8 @@ MACRO multi_evo
 ENDM
 
 MultipleEvolutions:
-	multi_evo GATOMON
-	multi_evo GATOMON, PIKACHU_FLY_FORM, EVOLVE_GATOMON
-	multi_evo GATOMON, PIKACHU_SURF_FORM, EVOLVE_GATOMON
-	multi_evo OGREMON
-	multi_evo TAOMON
-	multi_evo OTAMAMON
-	multi_evo OTAMAMON, GALARIAN_FORM, EVOLVE_SLOWPOKE_GALARIAN
-	multi_evo GUARDROMON
-	multi_evo CHUUMON
-	multi_evo LADYDVIMON
-	multi_evo SABRLEOMON
-	multi_evo KUWAGAMON
 	multi_evo EEVEE
 	multi_evo MIME_JR_
-	multi_evo MONZAEMON
 	multi_evo STANTLER
-	multi_evo KUDAMON, DUDUNSPARCE_TWO_SEGMENT_FORM, EVOLVE_KUDAMON
-	multi_evo KUDAMON, DUDUNSPARCE_THREE_SEGMENT_FORM, EVOLVE_KUDAMON
 	multi_evo VEEMON
 	dw -1

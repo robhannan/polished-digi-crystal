@@ -724,8 +724,8 @@ BukamonEggSpeciesMoves:
 	db AQUA_JET
 	db $ff
 
-TsunomonEggSpeciesMoves:
-	dp TSUNOMON, PLAIN_FORM
+PunimonEggSpeciesMoves:
+	dp PUNIMON, PLAIN_FORM
 	db CHARM
 	db FOCUS_ENERGY
 	db PURSUIT

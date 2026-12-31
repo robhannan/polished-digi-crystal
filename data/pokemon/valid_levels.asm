@@ -2,7 +2,7 @@ ValidPokemonLevels: ; for Wonder Trade
 	table_width 2
 	;  min, max
 	db   1,  15 ; Nyokomon
-	db  16,  31 ; Punimon
+	db   1,  19 ; Punimon
 	db  32, 100 ; Botamon
 	db   1,  15 ; Guilmon
 	db  16,  35 ; Growlmon
@@ -161,7 +161,7 @@ ValidPokemonLevels: ; for Wonder Trade
 	db   1,  17 ; Bukamon
 	db  18,  29 ; Gomamon
 	db  30, 100 ; Ikkakumon
-	db   1,  14 ; Tsunomon
+	db  20, 100 ; Tsunomon
 	db  15, 100 ; Salamon
 	db   1,  19 ; Poromon
 	db  20, 100 ; Hawkmon

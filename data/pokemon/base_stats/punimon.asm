@@ -8,7 +8,7 @@
 	dn GENDER_F12_5, HATCH_MEDIUM_FAST ; gender ratio, step cycles to hatch
 
 	abilities_for PUNIMON, OVERGROW, CHLOROPHYLL, EFFECT_SPORE
-	db GROWTH_MEDIUM_SLOW ; growth rate
+	db GROWTH_MEDIUM_FAST ; growth rate
 	dn EGG_MONSTER, EGG_PLANT ; egg groups
 
 	ev_yield 1 SAt, 1 SDf
