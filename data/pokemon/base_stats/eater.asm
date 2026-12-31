@@ -2,7 +2,7 @@
 	bst 450, 250,  05,  05,  35, 105,  50
 	;   bst   hp  atk  def  sat  sdf  spe
 
-	db NORMAL, NORMAL ; type
+	db UNKNOWN_T, UNKNOWN_T ; type
 	db 30 ; catch rate
 	db 255 ; base exp
 	db OVAL_STONE, LUCKY_EGG ; held items

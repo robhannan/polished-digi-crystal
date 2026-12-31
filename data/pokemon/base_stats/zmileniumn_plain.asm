@@ -1,7 +1,7 @@
 	bst 580,  90, 100,  90, 125,  85,  90
 	;   bst   hp  atk  def  sat  sdf  spe
 
-	db FIRE, FLYING ; type
+	db UNKNOWN_T, UNKNOWN_T ; type
 	db 3 ; catch rate
 	db 217 ; base exp
 	db ALWAYS_ITEM_2, LUM_BERRY ; held items
