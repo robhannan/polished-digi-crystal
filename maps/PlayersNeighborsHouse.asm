@@ -18,7 +18,7 @@ PlayersNeighborsHouse_MapScriptHeader:
 	object_event  5,  4, SPRITE_SCHOOLBOY, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, (1 << EVE) | (1 << NITE), 0, OBJECTTYPE_COMMAND, jumptextfaceplayer, PlayersNeighborsHusbandText, -1
 
 PlayersNeighborsDaughterText:
-	text "Pikachu is an"
+	text "Gatomon is an"
 	line "evolved #mon."
 
 	para "I was amazed by"

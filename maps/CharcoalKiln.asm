@@ -24,7 +24,7 @@ CharcoalKilnBoss:
 	iftrue_jumptextfaceplayer .Text2
 	jumpthistextfaceplayer
 
-	text "All the Slowpoke"
+	text "All the Otamamon"
 	line "have disappeared"
 	cont "from the town."
 
@@ -38,7 +38,7 @@ CharcoalKilnBoss:
 	done
 
 .Text2:
-	text "The Slowpoke have"
+	text "The Otamamon have"
 	line "returned…"
 
 	para "But my Apprentice"
@@ -76,7 +76,7 @@ CharcoalKilnApprentice:
 
 .Text1:
 	text "Where have all the"
-	line "Slowpoke gone?"
+	line "Otamamon gone?"
 
 	para "Are they out play-"
 	line "ing somewhere?"
@@ -95,9 +95,9 @@ CharcoalKilnApprentice:
 	done
 
 .Text3:
-	text "The Slowpoke came"
+	text "The Otamamon came"
 	line "back, and you even"
-	cont "found Farfetch'd."
+	cont "found Hagurumon."
 
 	para "You're the cool-"
 	line "est, man!"
@@ -105,11 +105,11 @@ CharcoalKilnApprentice:
 
 CharcoalKilnFarfetchdScript:
 	faceplayer
-	showcrytext .Text, FARFETCH_D
+	showcrytext .Text, HAGURUMON
 	end
 
 .Text:
-	text "Farfetch'd: Kwaa!"
+	text "Hagurumon: Kwaa!"
 	done
 
 CharcoalKilnBucketText:

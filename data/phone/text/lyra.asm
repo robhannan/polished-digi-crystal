@@ -129,9 +129,10 @@ LyraPhoneSpecialText_FirstBadge:
 	para "I just got my"
 	line "first Gym Badge!"
 
-	para "Falkner's Pidgeot"
-	line "is strong, but"
-	cont "mine beat him!"
+	para "Falkner's"
+	line "Pegasusmon is"
+	cont "strong, but mine"
+	cont "beat him!"
 
 	para "I just had to tell"
 	line "you, <PLAYER>."

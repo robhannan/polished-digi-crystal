@@ -19,9 +19,9 @@ CeladonMansion1F_MapScriptHeader:
 
 	def_object_events
 	object_event  1,  5, SPRITE_GRANNY, SPRITEMOVEDATA_SPINRANDOM_SLOW, 0, 0, -1, 0, OBJECTTYPE_SCRIPT, 0, CeladonMansionManagerScript, -1
-	pokemon_event  2,  6, MEOWTH, SPRITEMOVEDATA_POKEMON, -1, PAL_MON_TAN_BROWN, CeladonMansion1FMeowthText, -1
-	pokemon_event  3,  4, CLEFAIRY, SPRITEMOVEDATA_POKEMON, -1, PAL_MON_TAN_PINK, CeladonMansion1FClefairyText, -1
-	pokemon_event  4,  4, NIDORAN_F, SPRITEMOVEDATA_POKEMON, -1, PAL_MON_WHITE_AZURE, CeladonMansion1FNidoranFText, -1
+	pokemon_event  2,  6, GABUMON, SPRITEMOVEDATA_POKEMON, -1, PAL_MON_TAN_BROWN, CeladonMansion1FMeowthText, -1
+	pokemon_event  3,  4, VEEMON, SPRITEMOVEDATA_POKEMON, -1, PAL_MON_TAN_PINK, CeladonMansion1FClefairyText, -1
+	pokemon_event  4,  4, VEEMON, SPRITEMOVEDATA_POKEMON, -1, PAL_MON_WHITE_AZURE, CeladonMansion1FNidoranFText, -1
 
 CeladonMansionManagersSuiteSign:
 	jumpthistext
@@ -196,15 +196,15 @@ CeladonMansionManagerScript:
 	db "Bitter@" ; sdf
 
 CeladonMansion1FMeowthText:
-	text "Meowth: Meow!"
+	text "Gabumon: Meow!"
 	done
 
 CeladonMansion1FClefairyText:
-	text "Clefairy: Clef"
+	text "Veemon: Clef"
 	line "cleff!"
 	done
 
 CeladonMansion1FNidoranFText:
-	text "Nidoran: Kya"
+	text "Veemon: Kya"
 	line "kyaoo!"
 	done

@@ -154,7 +154,7 @@ Route3CableCarGatePokefanMText:
 	text "A few years ago"
 	line "I sold a weird-"
 
-	para "colored Magikarp"
+	para "colored Swimmon"
 	line "to this boy…"
 
 	para "I thought there"

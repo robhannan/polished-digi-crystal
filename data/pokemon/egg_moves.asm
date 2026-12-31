@@ -4,8 +4,8 @@ INCLUDE "data/pokemon/egg_move_pointers.asm"
 
 EggSpeciesMoves::
 
-BulbasaurEggSpeciesMoves:
-	dp BULBASAUR, PLAIN_FORM
+NyokomonEggSpeciesMoves:
+	dp NYOKOMON, PLAIN_FORM
 	db CHARM
 	db PETAL_DANCE
 	db LIGHT_SCREEN
@@ -13,8 +13,8 @@ BulbasaurEggSpeciesMoves:
 	db POWER_WHIP
 	db $ff
 
-CharmanderEggSpeciesMoves:
-	dp CHARMANDER, PLAIN_FORM
+GuilmonEggSpeciesMoves:
+	dp GUILMON, PLAIN_FORM
 	db ANCIENTPOWER
 	db BELLY_DRUM
 	db BITE
@@ -25,8 +25,8 @@ CharmanderEggSpeciesMoves:
 	db OUTRAGE
 	db $ff
 
-SquirtleEggSpeciesMoves:
-	dp SQUIRTLE, PLAIN_FORM
+GarurumonEggSpeciesMoves:
+	dp GARURUMON, PLAIN_FORM
 	db CONFUSION
 	db CRUNCH
 	db FORESIGHT
@@ -35,16 +35,16 @@ SquirtleEggSpeciesMoves:
 	db AQUA_JET
 	db $ff
 
-WormmonEggSpeciesMoves:
-	dp WORMMON, PLAIN_FORM
+MinomonEggSpeciesMoves:
+	dp MINOMON, PLAIN_FORM
 	db $ff
 
-WeedleEggSpeciesMoves:
-	dp WEEDLE, PLAIN_FORM
+NyaromonEggSpeciesMoves:
+	dp NYAROMON, PLAIN_FORM
 	db $ff
 
-PidgeyEggSpeciesMoves:
-	dp PIDGEY, PLAIN_FORM
+MkabutrmonEggSpeciesMoves:
+	dp MKABUTRMON, PLAIN_FORM
 	db PECK
 	db FEINT_ATTACK
 	db FORESIGHT
@@ -56,8 +56,8 @@ PidgeyEggSpeciesMoves:
 	db BRAVE_BIRD
 	db $ff
 
-PunimonPlainEggSpeciesMoves:
-	dp PUNIMON, PLAIN_FORM
+MotimonPlainEggSpeciesMoves:
+	dp MOTIMON, PLAIN_FORM
 	db FURY_STRIKES
 	db REVERSAL
 	db SCREECH
@@ -65,8 +65,8 @@ PunimonPlainEggSpeciesMoves:
 	db COUNTER
 	db $ff
 
-PunimonAlolanEggSpeciesMoves:
-	dp PUNIMON, ALOLAN_FORM
+MotimonAlolanEggSpeciesMoves:
+	dp MOTIMON, ALOLAN_FORM
 	db FURY_STRIKES
 	db REVERSAL
 	db SCREECH
@@ -74,8 +74,8 @@ PunimonAlolanEggSpeciesMoves:
 	db COUNTER
 	db $ff
 
-SpearowEggSpeciesMoves:
-	dp SPEAROW, PLAIN_FORM
+TokomonEggSpeciesMoves:
+	dp TOKOMON, PLAIN_FORM
 	db ASTONISH
 	db FEINT_ATTACK
 	db QUICK_ATTACK
@@ -83,16 +83,16 @@ SpearowEggSpeciesMoves:
 	db TRI_ATTACK
 	db $ff
 
-EkansEggSpeciesMoves:
-	dp EKANS, NO_FORM
+GazimonEggSpeciesMoves:
+	dp GAZIMON, NO_FORM
 	db CRUNCH
 	db DISABLE
 	db PURSUIT
 	db SCARY_FACE
 	db $ff
 
-SandshrewPlainEggSpeciesMoves:
-	dp SANDSHREW, PLAIN_FORM
+NefertimonPlainEggSpeciesMoves:
+	dp NEFERTIMON, PLAIN_FORM
 	db METAL_CLAW
 	db RAPID_SPIN
 	db SAFEGUARD
@@ -100,8 +100,8 @@ SandshrewPlainEggSpeciesMoves:
 	db NIGHT_SLASH
 	db $ff
 
-SandshrewAlolanEggSpeciesMoves:
-	dp SANDSHREW, ALOLAN_FORM
+NefertimonAlolanEggSpeciesMoves:
+	dp NEFERTIMON, ALOLAN_FORM
 	db AMNESIA
 	db RAPID_SPIN
 	db SAFEGUARD
@@ -111,8 +111,8 @@ SandshrewAlolanEggSpeciesMoves:
 	db NIGHT_SLASH
 	db $ff
 
-NidoranFEggSpeciesMoves:
-	dp NIDORAN_F, PLAIN_FORM
+MegadramonEggSpeciesMoves:
+	dp MEGADRAMON, PLAIN_FORM
 	db CHARM
 	db DISABLE
 	db FOCUS_ENERGY
@@ -121,8 +121,8 @@ NidoranFEggSpeciesMoves:
 	db TAKE_DOWN
 	db $ff
 
-NidoranMEggSpeciesMoves:
-	dp NIDORAN_M, PLAIN_FORM
+MgnangemonEggSpeciesMoves:
+	dp MGNANGEMON, PLAIN_FORM
 	db AMNESIA
 	db CONFUSION
 	db DISABLE
@@ -132,8 +132,8 @@ NidoranMEggSpeciesMoves:
 	db COUNTER
 	db $ff
 
-VulpixPlainEggSpeciesMoves:
-	dp VULPIX, PLAIN_FORM
+GkuwagamonPlainEggSpeciesMoves:
+	dp GKUWAGAMON, PLAIN_FORM
 	db FLAME_CHARGE
 	db DISABLE
 	db FLARE_BLITZ
@@ -145,8 +145,8 @@ VulpixPlainEggSpeciesMoves:
 	db ROAR
 	db $ff
 
-VulpixAlolanEggSpeciesMoves:
-	dp VULPIX, ALOLAN_FORM
+GkuwagamonAlolanEggSpeciesMoves:
+	dp GKUWAGAMON, ALOLAN_FORM
 	db DISABLE
 	db BLIZZARD
 	db HYPNOSIS
@@ -157,8 +157,8 @@ VulpixAlolanEggSpeciesMoves:
 	db ROAR
 	db $ff
 
-ZubatEggSpeciesMoves:
-	dp ZUBAT, PLAIN_FORM
+PagumonEggSpeciesMoves:
+	dp PAGUMON, PLAIN_FORM
 	db FEINT_ATTACK
 	db GUST
 	db HYPNOSIS
@@ -169,16 +169,16 @@ ZubatEggSpeciesMoves:
 	db BRAVE_BIRD
 	db $ff
 
-OddishEggSpeciesMoves:
-	dp ODDISH, PLAIN_FORM
+GoblimonEggSpeciesMoves:
+	dp GOBLIMON, PLAIN_FORM
 	db CHARM
 	db RAZOR_LEAF
 	db HEALINGLIGHT
 	db SWORDS_DANCE
 	db $ff
 
-ParasEggSpeciesMoves:
-	dp PARAS, PLAIN_FORM
+MushroomonEggSpeciesMoves:
+	dp MUSHROOMON, PLAIN_FORM
 	db AGILITY
 	db LEECH_SEED
 	db METAL_CLAW
@@ -188,8 +188,8 @@ ParasEggSpeciesMoves:
 	db SHADOW_CLAW
 	db $ff
 
-VenonatEggSpeciesMoves:
-	dp VENONAT, PLAIN_FORM
+KunemonEggSpeciesMoves:
+	dp KUNEMON, PLAIN_FORM
 	db AGILITY
 	db BATON_PASS
 	db HEALINGLIGHT
@@ -197,8 +197,8 @@ VenonatEggSpeciesMoves:
 	db TOXIC_SPIKES
 	db $ff
 
-DiglettPlainEggSpeciesMoves:
-	dp DIGLETT, PLAIN_FORM
+RosemonPlainEggSpeciesMoves:
+	dp ROSEMON, PLAIN_FORM
 	db ANCIENTPOWER
 	db FEINT_ATTACK
 	db HEADBUTT
@@ -207,8 +207,8 @@ DiglettPlainEggSpeciesMoves:
 	db SCREECH
 	db $ff
 
-DiglettAlolanEggSpeciesMoves:
-	dp DIGLETT, ALOLAN_FORM
+RosemonAlolanEggSpeciesMoves:
+	dp ROSEMON, ALOLAN_FORM
 	db ANCIENTPOWER
 	db FEINT_ATTACK
 	db HEADBUTT
@@ -217,8 +217,8 @@ DiglettAlolanEggSpeciesMoves:
 	db SCREECH
 	db $ff
 
-MeowthPlainEggSpeciesMoves:
-	dp MEOWTH, PLAIN_FORM
+MtlgarurmnPlainEggSpeciesMoves:
+	dp MTLGARURMN, PLAIN_FORM
 	db CHARM
 	db HYPNOSIS
 	db AMNESIA
@@ -226,8 +226,8 @@ MeowthPlainEggSpeciesMoves:
 	db NIGHT_SLASH
 	db $ff
 
-MeowthAlolanEggSpeciesMoves:
-	dp MEOWTH, ALOLAN_FORM
+MtlgarurmnAlolanEggSpeciesMoves:
+	dp MTLGARURMN, ALOLAN_FORM
 	db CHARM
 	db HYPNOSIS
 	db AMNESIA
@@ -235,8 +235,8 @@ MeowthAlolanEggSpeciesMoves:
 	db NIGHT_SLASH
 	db $ff
 
-MeowthGalarianEggSpeciesMoves:
-	dp MEOWTH, GALARIAN_FORM
+MtlgarurmnGalarianEggSpeciesMoves:
+	dp MTLGARURMN, GALARIAN_FORM
 	db CHARM
 	db HYPNOSIS
 	db AMNESIA
@@ -244,8 +244,8 @@ MeowthGalarianEggSpeciesMoves:
 	db NIGHT_SLASH
 	db $ff
 
-PsyduckEggSpeciesMoves:
-	dp PSYDUCK, PLAIN_FORM
+SeraphimonEggSpeciesMoves:
+	dp SERAPHIMON, PLAIN_FORM
 	db CONFUSE_RAY
 	db CROSS_CHOP
 	db ENCORE
@@ -258,8 +258,8 @@ PsyduckEggSpeciesMoves:
 	db PSYCHIC_M
 	db $ff
 
-MankeyEggSpeciesMoves:
-	dp MANKEY, PLAIN_FORM
+OphanimonEggSpeciesMoves:
+	dp OPHANIMON, PLAIN_FORM
 	db ENCORE
 	db FORESIGHT
 	db BULK_UP
@@ -271,8 +271,8 @@ MankeyEggSpeciesMoves:
 	db CLOSE_COMBAT
 	db $ff
 
-GrowlithePlainEggSpeciesMoves:
-	dp GROWLITHE, PLAIN_FORM
+RenamonPlainEggSpeciesMoves:
+	dp RENAMON, PLAIN_FORM
 	db DOUBLE_KICK
 	db FIRE_SPIN
 	db HEALINGLIGHT
@@ -284,8 +284,8 @@ GrowlithePlainEggSpeciesMoves:
 	db CLOSE_COMBAT
 	db $ff
 
-GrowlitheHisuianEggSpeciesMoves:
-	dp GROWLITHE, HISUIAN_FORM
+RenamonHisuianEggSpeciesMoves:
+	dp RENAMON, HISUIAN_FORM
 	db DOUBLE_KICK
 	db FIRE_SPIN
 	db HEALINGLIGHT
@@ -297,8 +297,8 @@ GrowlitheHisuianEggSpeciesMoves:
 	db CLOSE_COMBAT
 	db $ff
 
-PoliwagEggSpeciesMoves:
-	dp POLIWAG, PLAIN_FORM
+BetamonEggSpeciesMoves:
+	dp BETAMON, PLAIN_FORM
 	db ENCORE
 	db HAZE
 	db SPLASH
@@ -306,16 +306,16 @@ PoliwagEggSpeciesMoves:
 	db WATER_PULSE
 	db $ff
 
-AbraEggSpeciesMoves:
-	dp ABRA, PLAIN_FORM
+WizardmonEggSpeciesMoves:
+	dp WIZARDMON, PLAIN_FORM
 	db BARRIER
 	db ENCORE
 	db LIGHT_SCREEN
 	db KNOCK_OFF
 	db $ff
 
-MachopEggSpeciesMoves:
-	dp MACHOP, PLAIN_FORM
+MegidramonEggSpeciesMoves:
+	dp MEGIDRAMON, PLAIN_FORM
 	db BULLET_PUNCH
 	db ENCORE
 	db BULK_UP
@@ -325,8 +325,8 @@ MachopEggSpeciesMoves:
 	db KNOCK_OFF
 	db $ff
 
-BellsproutEggSpeciesMoves:
-	dp BELLSPROUT, PLAIN_FORM
+LalamonEggSpeciesMoves:
+	dp LALAMON, PLAIN_FORM
 	db ENCORE
 	db LEECH_LIFE
 	db SWORDS_DANCE
@@ -335,8 +335,8 @@ BellsproutEggSpeciesMoves:
 	db POWER_WHIP
 	db $ff
 
-TentacoolEggSpeciesMoves:
-	dp TENTACOOL, PLAIN_FORM
+UveedramonEggSpeciesMoves:
+	dp UVEEDRAMON, PLAIN_FORM
 	db AURORA_BEAM
 	db CONFUSE_RAY
 	db HAZE
@@ -346,18 +346,18 @@ TentacoolEggSpeciesMoves:
 	db KNOCK_OFF
 	db $ff
 
-GeodudePlainEggSpeciesMoves:
-	dp GEODUDE, PLAIN_FORM
+GotsumonPlainEggSpeciesMoves:
+	dp GOTSUMON, PLAIN_FORM
 	db ROCK_SLIDE
 	db $ff
 
-GeodudeAlolanEggSpeciesMoves:
-	dp GEODUDE, ALOLAN_FORM
+GotsumonAlolanEggSpeciesMoves:
+	dp GOTSUMON, ALOLAN_FORM
 	db ROCK_SLIDE
 	db $ff
 
-PonytaPlainEggSpeciesMoves:
-	dp PONYTA, PLAIN_FORM
+TriceramonPlainEggSpeciesMoves:
+	dp TRICERAMON, PLAIN_FORM
 	db CHARM
 	db DOUBLE_KICK
 	db HYPNOSIS
@@ -368,8 +368,8 @@ PonytaPlainEggSpeciesMoves:
 	db PLAY_ROUGH
 	db $ff
 
-PonytaGalarianEggSpeciesMoves:
-	dp PONYTA, GALARIAN_FORM
+TriceramonGalarianEggSpeciesMoves:
+	dp TRICERAMON, GALARIAN_FORM
 	db CHARM
 	db DOUBLE_KICK
 	db HYPNOSIS
@@ -382,9 +382,9 @@ PonytaGalarianEggSpeciesMoves:
 	db PLAY_ROUGH
 	db $ff
 
-SlowpokePlainEggSpeciesMoves:
-	dp SLOWPOKE, PLAIN_FORM
-	dp SLOWPOKE, GALARIAN_FORM
+OtamamonPlainEggSpeciesMoves:
+	dp OTAMAMON, PLAIN_FORM
+	dp OTAMAMON, GALARIAN_FORM
 	db BELLY_DRUM
 	db FUTURE_SIGHT
 	db STOMP
@@ -392,8 +392,8 @@ SlowpokePlainEggSpeciesMoves:
 	db ZEN_HEADBUTT
 	db $ff
 
-SlowpokeGalarianEggSpeciesMoves:
-	dp SLOWPOKE, GALARIAN_FORM
+OtamamonGalarianEggSpeciesMoves:
+	dp OTAMAMON, GALARIAN_FORM
 	db BELLY_DRUM
 	db FUTURE_SIGHT
 	db STOMP
@@ -401,12 +401,12 @@ SlowpokeGalarianEggSpeciesMoves:
 	db ZEN_HEADBUTT
 	db $ff
 
-MagnemiteEggSpeciesMoves:
-	dp MAGNEMITE, PLAIN_FORM
+HagurumonEggSpeciesMoves:
+	dp HAGURUMON, PLAIN_FORM
 	db $ff
 
-FarfetchDGalarianEggSpeciesMoves:
-	dp FARFETCH_D, GALARIAN_FORM
+AndromonGalarianEggSpeciesMoves:
+	dp ANDROMON, GALARIAN_FORM
 	db COUNTER
 	db FORESIGHT
 	db GUST
@@ -416,8 +416,8 @@ FarfetchDGalarianEggSpeciesMoves:
 	db ROOST
 	db $ff
 
-FarfetchDPlainEggSpeciesMoves:
-	dp FARFETCH_D, PLAIN_FORM
+AndromonPlainEggSpeciesMoves:
+	dp ANDROMON, PLAIN_FORM
 	db FORESIGHT
 	db GUST
 	db QUICK_ATTACK
@@ -426,8 +426,8 @@ FarfetchDPlainEggSpeciesMoves:
 	db ROOST
 	db $ff
 
-DoduoEggSpeciesMoves:
-	dp DODUO, PLAIN_FORM
+ShgngkomonEggSpeciesMoves:
+	dp SHGNGKOMON, PLAIN_FORM
 	db FEINT_ATTACK
 	db HAZE
 	db SUPERSONIC
@@ -435,8 +435,8 @@ DoduoEggSpeciesMoves:
 	db BRAVE_BIRD
 	db $ff
 
-SeelEggSpeciesMoves:
-	dp SEEL, PLAIN_FORM
+AlgomonEggSpeciesMoves:
+	dp ALGOMON, PLAIN_FORM
 	db DISABLE
 	db LICK
 	db PECK
@@ -446,8 +446,8 @@ SeelEggSpeciesMoves:
 	db ICICLE_SPEAR
 	db $ff
 
-GrimerPlainEggSpeciesMoves:
-	dp GRIMER, PLAIN_FORM
+NumemonPlainEggSpeciesMoves:
+	dp NUMEMON, PLAIN_FORM
 	db HAZE
 	db LICK
 	db MEAN_LOOK
@@ -455,8 +455,8 @@ GrimerPlainEggSpeciesMoves:
 	db SHADOW_CLAW
 	db $ff
 
-GrimerAlolanEggSpeciesMoves:
-	dp GRIMER, ALOLAN_FORM
+NumemonAlolanEggSpeciesMoves:
+	dp NUMEMON, ALOLAN_FORM
 	db HAZE
 	db LICK
 	db MEAN_LOOK
@@ -464,8 +464,8 @@ GrimerAlolanEggSpeciesMoves:
 	db PURSUIT
 	db $ff
 
-ShellderEggSpeciesMoves:
-	dp SHELLDER, PLAIN_FORM
+DatamonEggSpeciesMoves:
+	dp DATAMON, PLAIN_FORM
 	db BARRIER
 	db BUBBLE_BEAM
 	db RAPID_SPIN
@@ -487,23 +487,23 @@ TsumemonEggSpeciesMoves:
 	db FEINT_ATTACK
 	db $ff
 
-OnixEggSpeciesMoves:
-	dp ONIX, PLAIN_FORM
+ArmdilomonEggSpeciesMoves:
+	dp ARMDILOMON, PLAIN_FORM
 	db DEFENSE_CURL
 	db ROCK_SLIDE
 	db EARTHQUAKE
 	db ROCK_BLAST
 	db $ff
 
-DrowzeeEggSpeciesMoves:
-	dp DROWZEE, PLAIN_FORM
+TapirmonEggSpeciesMoves:
+	dp TAPIRMON, PLAIN_FORM
 	db BARRIER
 	db LIGHT_SCREEN
 	db BELLY_DRUM
 	db $ff
 
-KrabbyEggSpeciesMoves:
-	dp KRABBY, PLAIN_FORM
+CrabmonEggSpeciesMoves:
+	dp CRABMON, PLAIN_FORM
 	db AGILITY
 	db HAZE
 	db AMNESIA
@@ -512,24 +512,24 @@ KrabbyEggSpeciesMoves:
 	db KNOCK_OFF
 	db $ff
 
-VoltorbPlainEggSpeciesMoves:
-	dp VOLTORB, PLAIN_FORM
+InfermonPlainEggSpeciesMoves:
+	dp INFERMON, PLAIN_FORM
 	db $ff
 
-VoltorbHisuianEggSpeciesMoves:
-	dp VOLTORB, HISUIAN_FORM
+InfermonHisuianEggSpeciesMoves:
+	dp INFERMON, HISUIAN_FORM
 	db $ff
 
-ExeggcuteEggSpeciesMoves:
-	dp EXEGGCUTE, PLAIN_FORM
+ChuumonEggSpeciesMoves:
+	dp CHUUMON, PLAIN_FORM
 	db MEGA_DRAIN
 	db HEALINGLIGHT
 	db ANCIENTPOWER
 	db REFLECT
 	db $ff
 
-CuboneEggSpeciesMoves:
-	dp CUBONE, PLAIN_FORM
+SabrleomonEggSpeciesMoves:
+	dp SABRLEOMON, PLAIN_FORM
 	db ANCIENTPOWER
 	db BELLY_DRUM
 	db DOUBLE_KICK
@@ -540,21 +540,21 @@ CuboneEggSpeciesMoves:
 	db IRON_HEAD
 	db $ff
 
-LickitungEggSpeciesMoves:
-	dp LICKITUNG, PLAIN_FORM
+GesomonEggSpeciesMoves:
+	dp GESOMON, PLAIN_FORM
 	db THRASH
 	db $ff
 
-KoffingEggSpeciesMoves:
-	dp KOFFING, PLAIN_FORM
+LadydvimonEggSpeciesMoves:
+	dp LADYDVIMON, PLAIN_FORM
 	db PSYBEAM
 	db SCREECH
 	db DESTINY_BOND
 	db PAIN_SPLIT
 	db $ff
 
-RhyhornEggSpeciesMoves:
-	dp RHYHORN, PLAIN_FORM
+MrnkimeramEggSpeciesMoves:
+	dp MRNKIMERAM, PLAIN_FORM
 	db CRUNCH
 	db MAGNITUDE
 	db PURSUIT
@@ -564,8 +564,8 @@ RhyhornEggSpeciesMoves:
 	db COUNTER
 	db $ff
 
-TangelaEggSpeciesMoves:
-	dp TANGELA, PLAIN_FORM
+ShurimonEggSpeciesMoves:
+	dp SHURIMON, PLAIN_FORM
 	db CONFUSION
 	db AMNESIA
 	db LEECH_SEED
@@ -592,8 +592,8 @@ HorseaEggSpeciesMoves:
 	db WATER_PULSE
 	db $ff
 
-GoldeenEggSpeciesMoves:
-	dp GOLDEEN, PLAIN_FORM
+GizamonEggSpeciesMoves:
+	dp GIZAMON, PLAIN_FORM
 	db AQUA_TAIL
 	db HYDRO_PUMP
 	db PSYBEAM
@@ -604,8 +604,8 @@ StaryuEggSpeciesMoves:
 	dp STARYU, PLAIN_FORM
 	db $ff
 
-ScytherEggSpeciesMoves:
-	dp SCYTHER, PLAIN_FORM
+KuwagamonEggSpeciesMoves:
+	dp KUWAGAMON, PLAIN_FORM
 	db BATON_PASS
 	db BUG_BUZZ
 	db REVERSAL
@@ -623,12 +623,12 @@ PinsirEggSpeciesMoves:
 	db CLOSE_COMBAT
 	db $ff
 
-MagikarpEggSpeciesMoves:
-	dp MAGIKARP, NO_FORM
+SwimmonEggSpeciesMoves:
+	dp SWIMMON, NO_FORM
 	db $ff
 
-LaprasEggSpeciesMoves:
-	dp LAPRAS, PLAIN_FORM
+SeadramonEggSpeciesMoves:
+	dp SEADRAMON, PLAIN_FORM
 	db AURORA_BEAM
 	db DRAGON_DANCE
 	db FORESIGHT
@@ -641,8 +641,8 @@ EeveeEggSpeciesMoves:
 	db CHARM
 	db $ff
 
-PorygonEggSpeciesMoves:
-	dp PORYGON, PLAIN_FORM
+PorymonEggSpeciesMoves:
+	dp PORYMON, PLAIN_FORM
 	db $ff
 
 OmanyteEggSpeciesMoves:
@@ -724,8 +724,8 @@ BukamonEggSpeciesMoves:
 	db AQUA_JET
 	db $ff
 
-SentretEggSpeciesMoves:
-	dp SENTRET, PLAIN_FORM
+TsunomonEggSpeciesMoves:
+	dp TSUNOMON, PLAIN_FORM
 	db CHARM
 	db FOCUS_ENERGY
 	db PURSUIT
@@ -746,8 +746,8 @@ PoromonEggSpeciesMoves:
 	db HURRICANE
 	db $ff
 
-LedybaEggSpeciesMoves:
-	dp LEDYBA, PLAIN_FORM
+GummymonEggSpeciesMoves:
+	dp GUMMYMON, PLAIN_FORM
 	db DIZZY_PUNCH
 	db ENCORE
 	db PSYBEAM
@@ -757,8 +757,8 @@ LedybaEggSpeciesMoves:
 	db DRAIN_PUNCH
 	db $ff
 
-SpinarakEggSpeciesMoves:
-	dp SPINARAK, PLAIN_FORM
+KokomonEggSpeciesMoves:
+	dp KOKOMON, PLAIN_FORM
 	db BATON_PASS
 	db DISABLE
 	db MEGAHORN
@@ -770,8 +770,8 @@ SpinarakEggSpeciesMoves:
 	db TOXIC_SPIKES
 	db $ff
 
-ChinchouEggSpeciesMoves:
-	dp CHINCHOU, PLAIN_FORM
+EndigomonEggSpeciesMoves:
+	dp ENDIGOMON, PLAIN_FORM
 	db AGILITY
 	db HAZE
 	db PSYBEAM
@@ -780,16 +780,16 @@ ChinchouEggSpeciesMoves:
 	db WATER_PULSE
 	db $ff
 
-PichuEggSpeciesMoves:
-	dp PICHU, PLAIN_FORM
+MtlgreymonEggSpeciesMoves:
+	dp MTLGREYMON, PLAIN_FORM
 	db DISARM_VOICE
 	db DOUBLE_SLAP
 	db ENCORE
 	db REVERSAL
 	db $ff
 
-CleffaEggSpeciesMoves:
-	dp CLEFFA, PLAIN_FORM
+GargomonEggSpeciesMoves:
+	dp GARGOMON, PLAIN_FORM
 	db CALM_MIND
 	db BELLY_DRUM
 	db AMNESIA
@@ -797,8 +797,8 @@ CleffaEggSpeciesMoves:
 	db FRESH_SNACK
 	db $ff
 
-IgglybuffEggSpeciesMoves:
-	dp IGGLYBUFF, PLAIN_FORM
+LilymonEggSpeciesMoves:
+	dp LILYMON, PLAIN_FORM
 	db FEINT_ATTACK
 	db PERISH_SONG
 	db MOONBLAST
@@ -814,8 +814,8 @@ DemiveemonEggSpeciesMoves:
 	db PECK
 	db $ff
 
-AmpharosEggSpeciesMoves:
-	dp AMPHAROS, PLAIN_FORM
+PaildramonEggSpeciesMoves:
+	dp PAILDRAMON, PLAIN_FORM
 	db AGILITY
 	db REFLECT
 	db MUD_SLAP
@@ -826,14 +826,14 @@ AmpharosEggSpeciesMoves:
 	db SAFEGUARD
 	db $ff
 
-HoppipEggSpeciesMoves:
-	dp HOPPIP, PLAIN_FORM
+YokomonEggSpeciesMoves:
+	dp YOKOMON, PLAIN_FORM
 	db ENCORE
 	db SEED_BOMB
 	db $ff
 
-AipomEggSpeciesMoves:
-	dp AIPOM, PLAIN_FORM
+GarudamonEggSpeciesMoves:
+	dp GARUDAMON, PLAIN_FORM
 	db COUNTER
 	db PURSUIT
 	db $ff
@@ -902,16 +902,16 @@ GirafarigEggSpeciesMoves:
 	db CALM_MIND
 	db $ff
 
-PinecoEggSpeciesMoves:
-	dp PINECO, PLAIN_FORM
+FanbeemonEggSpeciesMoves:
+	dp FANBEEMON, PLAIN_FORM
 	db PIN_MISSILE
 	db SWIFT
 	db REFLECT
 	db TOXIC_SPIKES
 	db $ff
 
-DunsparceEggSpeciesMoves:
-	dp DUNSPARCE, NO_FORM
+KudamonEggSpeciesMoves:
+	dp KUDAMON, NO_FORM
 	db AGILITY
 	db ASTONISH
 	db BITE
@@ -931,8 +931,8 @@ GligarEggSpeciesMoves:
 	db NIGHT_SLASH
 	db $ff
 
-SnubbullEggSpeciesMoves:
-	dp SNUBBULL, PLAIN_FORM
+ElecmonEggSpeciesMoves:
+	dp ELECMON, PLAIN_FORM
 	db FEINT_ATTACK
 	db LEER
 	db METRONOME
@@ -943,8 +943,8 @@ SnubbullEggSpeciesMoves:
 	db CLOSE_COMBAT
 	db $ff
 
-QwilfishEggSpeciesMoves:
-	dp QWILFISH, PLAIN_FORM
+SubmarimonEggSpeciesMoves:
+	dp SUBMARIMON, PLAIN_FORM
 	db BUBBLE_BEAM
 	db HAZE
 	db SUPERSONIC
@@ -952,12 +952,12 @@ QwilfishEggSpeciesMoves:
 	db WATER_PULSE
 	db $ff
 
-QwilfishHisuianEggSpeciesMoves:
-	dp QWILFISH, HISUIAN_FORM
+SubmarimonHisuianEggSpeciesMoves:
+	dp SUBMARIMON, HISUIAN_FORM
 	db $ff
 
-ShuckleEggSpeciesMoves:
-	dp SHUCKLE, PLAIN_FORM
+ShakkoumonEggSpeciesMoves:
+	dp SHAKKOUMON, PLAIN_FORM
 	db ROLLOUT
 	db ACID
 	db KNOCK_OFF
@@ -965,15 +965,15 @@ ShuckleEggSpeciesMoves:
 	db ROCK_BLAST
 	db $ff
 
-HeracrossEggSpeciesMoves:
-	dp HERACROSS, PLAIN_FORM
+ShadramonEggSpeciesMoves:
+	dp SHADRAMON, PLAIN_FORM
 	db ROCK_BLAST
 	db DEFENSE_CURL
 	db PURSUIT
 	db $ff
 
-SneaselEggSpeciesMoves:
-	dp SNEASEL, PLAIN_FORM
+SilphymonEggSpeciesMoves:
+	dp SILPHYMON, PLAIN_FORM
 	db BITE
 	db FORESIGHT
 	db PURSUIT
@@ -983,12 +983,12 @@ SneaselEggSpeciesMoves:
 	db ICE_SHARD
 	db $ff
 
-SneaselHisuianEggSpeciesMoves:
-	dp SNEASEL, HISUIAN_FORM
+SilphymonHisuianEggSpeciesMoves:
+	dp SILPHYMON, HISUIAN_FORM
 	db $ff
 
-TeddiursaEggSpeciesMoves:
-	dp TEDDIURSA, PLAIN_FORM
+ImpmonEggSpeciesMoves:
+	dp IMPMON, PLAIN_FORM
 	db BELLY_DRUM
 	db CROSS_CHOP
 	db CRUNCH
@@ -1003,14 +1003,14 @@ TeddiursaEggSpeciesMoves:
 	db CLOSE_COMBAT
 	db $ff
 
-SlugmaEggSpeciesMoves:
-	dp SLUGMA, PLAIN_FORM
+MseadramonEggSpeciesMoves:
+	dp MSEADRAMON, PLAIN_FORM
 	db SMOKESCREEN
 	db CURSE
 	db $ff
 
-SwinubEggSpeciesMoves:
-	dp SWINUB, PLAIN_FORM
+FrigimonEggSpeciesMoves:
+	dp FRIGIMON, PLAIN_FORM
 	db AVALANCHE
 	db BITE
 	db TAKE_DOWN
@@ -1073,8 +1073,8 @@ DelibirdEggSpeciesMoves:
 	db SPLASH
 	db $ff
 
-SkarmoryEggSpeciesMoves:
-	dp SKARMORY, PLAIN_FORM
+HalsemonEggSpeciesMoves:
+	dp HALSEMON, PLAIN_FORM
 	db DRILL_PECK
 	db PURSUIT
 	db BRAVE_BIRD
@@ -1111,8 +1111,8 @@ StantlerEggSpeciesMoves:
 	db RAGE
 	db $ff
 
-TyrogueEggSpeciesMoves:
-	dp TYROGUE, PLAIN_FORM
+KuramonEggSpeciesMoves:
+	dp KURAMON, PLAIN_FORM
 	db BULLET_PUNCH
 	db HI_JUMP_KICK
 	db MACH_PUNCH
@@ -1120,22 +1120,22 @@ TyrogueEggSpeciesMoves:
 	db RAPID_SPIN
 	db $ff
 
-SmoochumEggSpeciesMoves:
-	dp SMOOCHUM, PLAIN_FORM
+FloramonEggSpeciesMoves:
+	dp FLORAMON, PLAIN_FORM
 	db BULK_UP
 	db NASTY_PLOT
 	db $ff
 
-ElekidEggSpeciesMoves:
-	dp ELEKID, PLAIN_FORM
+KiwimonEggSpeciesMoves:
+	dp KIWIMON, PLAIN_FORM
 	db BARRIER
 	db CROSS_CHOP
 	db KARATE_CHOP
 	db BULK_UP
 	db $ff
 
-MagbyEggSpeciesMoves:
-	dp MAGBY, PLAIN_FORM
+ParrotmonEggSpeciesMoves:
+	dp PARROTMON, PLAIN_FORM
 	db BARRIER
 	db BELLY_DRUM
 	db CROSS_CHOP

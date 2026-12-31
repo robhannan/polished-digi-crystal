@@ -79,11 +79,11 @@ CeladonEusine:
 	iftruefwd .OwnSuicune
 	showtext EusineShowsSuicuneText
 	reanchormap
-	pokepic SUICUNE
-	cry SUICUNE
+	pokepic BAIHUMON
+	cry BAIHUMON
 	waitbutton
 	closepokepic
-	setmonval SUICUNE
+	setmonval BAIHUMON
 	special SpecialSeenMon
 .OwnSuicune
 	jumpthistext
@@ -143,7 +143,7 @@ EusinesHouseGrampsScript:
 	line "is in Johto,"
 
 	para "searching far and"
-	line "wide for Suicune."
+	line "wide for Baihumon."
 
 	para "I taught him all"
 	line "about the legend-"
@@ -169,11 +169,11 @@ EusinesHouseGrampsScript:
 
 ReceivedAbraDollText:
 	text "<PLAYER> received"
-	line "Abra Doll."
+	line "Wizardmon Doll."
 	done
 
 AbraDollSentHomeText:
-	text "Abra Doll"
+	text "Wizardmon Doll"
 	line "was sent home."
 	done
 
@@ -234,7 +234,7 @@ EusineShowsEnteiText:
 
 EusineShowsSuicuneText:
 	text "This, of course,"
-	line "is Suicune:"
+	line "is Baihumon:"
 	done
 
 EusinesHouseGrampsThankYouGiftText:

@@ -131,7 +131,7 @@ Route45Dragon_tamerScript:
 
 	para "dragons' unyield-"
 	line "ing focus."
-	cont "Go, Dragonite!"
+	cont "Go, Kimeramon!"
 	done
 
 .BeatenText:

@@ -95,7 +95,8 @@ BrentRoute25GossipText:
 
 BrentAbraGossipText:
 	text "Did you know…?"
-	line "Abra was the first"
+	line "Wizardmon was the"
+	cont "first"
 
 	para "#mon that Bill"
 	line "ostensibly caught."

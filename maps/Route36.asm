@@ -33,7 +33,7 @@ Route36_MapScriptHeader:
 	object_event 21,  9, SPRITE_WEIRD_TREE, SPRITEMOVEDATA_SUDOWOODO, 0, 0, -1, 0, OBJECTTYPE_SCRIPT, 0, SudowoodoScript, EVENT_ROUTE_36_SUDOWOODO
 	object_event 33,  6, SPRITE_SCHOOLBOY, SPRITEMOVEDATA_WANDER, 1, 1, -1, 0, OBJECTTYPE_SCRIPT, 0, ArthurScript, EVENT_ROUTE_36_ARTHUR_OF_THURSDAY
 	object_event 19, 12, SPRITE_CUTE_GIRL, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, Route36FloriaScript, EVENT_FLORIA_AT_SUDOWOODO
-	pokemon_event  7,  6, SUICUNE, SPRITEMOVEDATA_POKEMON, -1, PAL_MON_WHITE_AZURE, ClearText, EVENT_SAW_SUICUNE_ON_ROUTE_36
+	pokemon_event  7,  6, BAIHUMON, SPRITEMOVEDATA_POKEMON, -1, PAL_MON_WHITE_AZURE, ClearText, EVENT_SAW_SUICUNE_ON_ROUTE_36
 	object_event 12,  6, SPRITE_ACE_TRAINER_F, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, 0, OBJECTTYPE_SCRIPT, 0, Route36CooltrainerfChiaraScript, -1
 	object_event  6, 13, SPRITE_PSYCHIC, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, 0, OBJECTTYPE_GENERICTRAINER, 3, GenericTrainerPsychicMark, -1
 	object_event 17, 14, SPRITE_SCHOOLBOY, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, 0, OBJECTTYPE_TRAINER, 5, TrainerSchoolboyAlan1, -1
@@ -94,7 +94,7 @@ WateredWeirdTreeScript:: ; export (for when you use Squirtbottle from pack)
 	applyonemovement ROUTE36_WEIRD_TREE, tree_shake
 	showtext SudowoodoAttackedText
 	loadvar VAR_BATTLETYPE, BATTLETYPE_TRAP
-	loadwildmon SUDOWOODO, 20
+	loadwildmon STINGMON, 20
 	startbattle
 	setevent EVENT_FOUGHT_SUDOWOODO
 	ifequalfwd $2, DidntCatchSudowoodo
@@ -387,7 +387,7 @@ Route36CooltrainerfChiaraScript:
 
 .IntroText:
 	text "I saw how you woke"
-	line "up that Sudowoodo."
+	line "up that Stingmon."
 
 	para "You did great!"
 

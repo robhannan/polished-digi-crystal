@@ -4,155 +4,155 @@ ENDM
 
 MiniIconPointers:
 	table_width 7
-	mini_icon Bulbasaur
-	mini_icon Ivysaur
-	mini_icon Venusaur
-	mini_icon Charmander
-	mini_icon Charmeleon
-	mini_icon Charizard
-	mini_icon Squirtle
-	mini_icon Wartortle
-	mini_icon Blastoise
-	mini_icon Wormmon
-	mini_icon Metapod
-	mini_icon Butterfree
-	mini_icon Weedle
-	mini_icon Kakuna
-	mini_icon Beedrill
-	mini_icon Pidgey
-	mini_icon Pidgeotto
-	mini_icon Pidgeot
+	mini_icon Nyokomon
 	mini_icon Punimon
-	mini_icon Tsunomon
-	mini_icon Spearow
-	mini_icon Fearow
-	mini_icon Ekans
-	mini_icon Arbok
-	mini_icon Pikachu
-	mini_icon Raichu
-	mini_icon Sandshrew
-	mini_icon Sandslash
-	mini_icon NidoranF
-	mini_icon Nidorina
-	mini_icon Nidoqueen
-	mini_icon NidoranM
-	mini_icon Nidorino
-	mini_icon Nidoking
-	mini_icon Clefairy
-	mini_icon Clefable
-	mini_icon Vulpix
-	mini_icon Ninetales
-	mini_icon Jigglypuff
-	mini_icon Wigglytuff
-	mini_icon Zubat
-	mini_icon Golbat
-	mini_icon Oddish
-	mini_icon Gloom
-	mini_icon Vileplume
-	mini_icon Paras
-	mini_icon Parasect
-	mini_icon Venonat
-	mini_icon Venomoth
-	mini_icon Diglett
-	mini_icon Dugtrio
-	mini_icon Meowth
-	mini_icon Persian
-	mini_icon Psyduck
-	mini_icon Golduck
-	mini_icon Mankey
-	mini_icon Primeape
-	mini_icon Growlithe
-	mini_icon Arcanine
-	mini_icon Poliwag
-	mini_icon Poliwhirl
-	mini_icon Poliwrath
-	mini_icon Abra
-	mini_icon Kadabra
-	mini_icon Alakazam
-	mini_icon Machop
-	mini_icon Machoke
-	mini_icon Machamp
-	mini_icon Bellsprout
-	mini_icon Weepinbell
-	mini_icon Victreebel
-	mini_icon Tentacool
-	mini_icon Tentacruel
-	mini_icon Geodude
-	mini_icon Graveler
-	mini_icon Golem
-	mini_icon Ponyta
-	mini_icon Rapidash
-	mini_icon Slowpoke
-	mini_icon Slowbro
-	mini_icon Magnemite
-	mini_icon Magneton
-	mini_icon FarfetchD
-	mini_icon Doduo
-	mini_icon Dodrio
-	mini_icon Seel
-	mini_icon Dewgong
-	mini_icon Grimer
-	mini_icon Muk
-	mini_icon Shellder
-	mini_icon Cloyster
+	mini_icon Botamon
+	mini_icon Guilmon
+	mini_icon Growlmon
+	mini_icon Tyrannomon
+	mini_icon Garurumon
+	mini_icon Wrgarurmon
+	mini_icon Shellmon
+	mini_icon Minomon
+	mini_icon Wormmon
+	mini_icon Stingmon
+	mini_icon Nyaromon
+	mini_icon Tentomon
+	mini_icon Kabutrimon
+	mini_icon Mkabutrmon
+	mini_icon Angemon
+	mini_icon Pegasusmon
+	mini_icon Motimon
+	mini_icon Gabumon
+	mini_icon Tokomon
+	mini_icon Patamon
+	mini_icon Gazimon
+	mini_icon Etemon
+	mini_icon Gatomon
+	mini_icon Angewomon
+	mini_icon Nefertimon
+	mini_icon Mammothmon
+	mini_icon Megadramon
+	mini_icon Rapidmon
+	mini_icon Antylamon
+	mini_icon Mgnangemon
+	mini_icon Okuwamon
+	mini_icon Wrgrowlmon
+	mini_icon Mchndramon
+	mini_icon Mtltyrnmon
+	mini_icon Gkuwagamon
+	mini_icon Valkyrimon
+	mini_icon Candlemon
+	mini_icon Meramon
+	mini_icon Pagumon
+	mini_icon Dmidevimon
+	mini_icon Goblimon
+	mini_icon Ogremon
+	mini_icon Hkabutrmon
+	mini_icon Mushroomon
+	mini_icon Phoenixmon
+	mini_icon Kunemon
+	mini_icon Vikemon
+	mini_icon Rosemon
+	mini_icon Wargreymon
+	mini_icon Mtlgarurmn
+	mini_icon Omnimon
+	mini_icon Seraphimon
+	mini_icon Holydramon
+	mini_icon Ophanimon
+	mini_icon Gallantmon
+	mini_icon Renamon
+	mini_icon Kyubimon
+	mini_icon Betamon
+	mini_icon Taomon
+	mini_icon Sakuyamon
+	mini_icon Wizardmon
+	mini_icon Phantomon
+	mini_icon Mgargomon
+	mini_icon Megidramon
+	mini_icon Strkdramon
+	mini_icon Cybrdramon
+	mini_icon Lalamon
+	mini_icon Woodmon
+	mini_icon Cherrymon
+	mini_icon Uveedramon
+	mini_icon Plesiomon
+	mini_icon Gotsumon
+	mini_icon Monocromon
+	mini_icon Golemon
+	mini_icon Triceramon
+	mini_icon Sklgreymon
+	mini_icon Otamamon
+	mini_icon Gekomon
+	mini_icon Hagurumon
+	mini_icon Guardromon
+	mini_icon Andromon
+	mini_icon Shgngkomon
+	mini_icon Cherubimon
+	mini_icon Algomon
+	mini_icon Whamon
+	mini_icon Numemon
+	mini_icon Raremon
+	mini_icon Datamon
+	mini_icon Mtletemon
 	mini_icon Tsumemon
 	mini_icon Keramon
+	mini_icon Krysalimon
+	mini_icon Armdilomon
+	mini_icon Tapirmon
+	mini_icon Boarmon
+	mini_icon Crabmon
+	mini_icon Coelamon
 	mini_icon Infermon
-	mini_icon Onix
-	mini_icon Drowzee
-	mini_icon Hypno
-	mini_icon Krabby
-	mini_icon Kingler
-	mini_icon Voltorb
-	mini_icon Electrode
-	mini_icon Exeggcute
-	mini_icon Exeggutor
-	mini_icon Cubone
-	mini_icon Marowak
-	mini_icon Hitmonlee
-	mini_icon Hitmonchan
-	mini_icon Lickitung
-	mini_icon Koffing
-	mini_icon Weezing
-	mini_icon Rhyhorn
-	mini_icon Rhydon
-	mini_icon Chansey
-	mini_icon Tangela
+	mini_icon Diaboromon
+	mini_icon Chuumon
+	mini_icon Digmon
+	mini_icon Sabrleomon
+	mini_icon Mtlseadrmn
+	mini_icon Sukemon
+	mini_icon Coralmon
+	mini_icon Gesomon
+	mini_icon Ladydvimon
+	mini_icon Myotismon
+	mini_icon Mrnkimeram
+	mini_icon Apocalymon
+	mini_icon Eater
+	mini_icon Shurimon
 	mini_icon Kangaskhan
 	mini_icon Horsea
 	mini_icon Seadra
-	mini_icon Goldeen
+	mini_icon Gizamon
 	mini_icon Seaking
 	mini_icon Staryu
 	mini_icon Starmie
 	mini_icon MrMime
-	mini_icon Scyther
+	mini_icon Kuwagamon
 	mini_icon Jynx
 	mini_icon Electabuzz
 	mini_icon Magmar
 	mini_icon Pinsir
 	mini_icon Tauros
-	mini_icon Magikarp
+	mini_icon Swimmon
 	mini_icon Gyarados
-	mini_icon Lapras
+	mini_icon Seadramon
 	mini_icon Ditto
 	mini_icon Eevee
 	mini_icon Vaporeon
 	mini_icon Jolteon
 	mini_icon Flareon
-	mini_icon Porygon
+	mini_icon Porymon
 	mini_icon Omanyte
 	mini_icon Omastar
 	mini_icon Kabuto
 	mini_icon Kabutops
 	mini_icon Aerodactyl
 	mini_icon Snorlax
-	mini_icon Articuno
-	mini_icon Zapdos
-	mini_icon Moltres
+	mini_icon Mileniumon
+	mini_icon Mmileniumn
+	mini_icon Zmileniumn
 	mini_icon Dratini
 	mini_icon Dragonair
-	mini_icon Dragonite
+	mini_icon Kimeramon
 	mini_icon Mewtwo
 	mini_icon Mew
 	mini_icon Tanemon
@@ -160,40 +160,40 @@ MiniIconPointers:
 	mini_icon Togemon
 	mini_icon Koromon
 	mini_icon Agumon
-	mini_icon Typhlosion
+	mini_icon Greymon
 	mini_icon Bukamon
 	mini_icon Gomamon
-	mini_icon Feraligatr
-	mini_icon Sentret
-	mini_icon Furret
+	mini_icon Ikkakumon
+	mini_icon Tsunomon
+	mini_icon Salamon
 	mini_icon Poromon
-	mini_icon Noctowl
-	mini_icon Ledyba
-	mini_icon Ledian
-	mini_icon Spinarak
-	mini_icon Ariados
-	mini_icon Crobat
-	mini_icon Chinchou
-	mini_icon Lanturn
-	mini_icon Pichu
-	mini_icon Cleffa
-	mini_icon Igglybuff
+	mini_icon Hawkmon
+	mini_icon Gummymon
+	mini_icon Terriermon
+	mini_icon Kokomon
+	mini_icon Lopmon
+	mini_icon Devimon
+	mini_icon Endigomon
+	mini_icon Zudomon
+	mini_icon Mtlgreymon
+	mini_icon Gargomon
+	mini_icon Lilymon
 	mini_icon Demiveemon
 	mini_icon Veemon
 	mini_icon Veedramon
 	mini_icon Exveemon
 	mini_icon Flamedrmon
 	mini_icon Raidramon
-	mini_icon Ampharos
-	mini_icon Bellossom
-	mini_icon Marill
-	mini_icon Azumarill
-	mini_icon Sudowoodo
-	mini_icon Politoed
-	mini_icon Hoppip
-	mini_icon Skiploom
-	mini_icon Jumpluff
-	mini_icon Aipom
+	mini_icon Paildramon
+	mini_icon Dinobeemon
+	mini_icon Impdrmondm
+	mini_icon Impdrmonfm
+	mini_icon Magnamon
+	mini_icon Aerovdrmon
+	mini_icon Yokomon
+	mini_icon Biyomon
+	mini_icon Birdramon
+	mini_icon Garudamon
 	mini_icon Sunkern
 	mini_icon Sunflora
 	mini_icon Yanma
@@ -207,54 +207,54 @@ MiniIconPointers:
 	mini_icon UnownA
 	mini_icon Wobbuffet
 	mini_icon Girafarig
-	mini_icon Pineco
-	mini_icon Forretress
-	mini_icon Dunsparce
+	mini_icon Fanbeemon
+	mini_icon Waspmon
+	mini_icon Kudamon
 	mini_icon Gligar
-	mini_icon Steelix
-	mini_icon Snubbull
-	mini_icon Granbull
-	mini_icon Qwilfish
-	mini_icon Scizor
-	mini_icon Shuckle
-	mini_icon Heracross
-	mini_icon Sneasel
-	mini_icon Teddiursa
-	mini_icon Ursaring
-	mini_icon Slugma
+	mini_icon Ankylomon
+	mini_icon Elecmon
+	mini_icon Leomon
+	mini_icon Submarimon
+	mini_icon Hunybeemon
+	mini_icon Shakkoumon
+	mini_icon Shadramon
+	mini_icon Silphymon
+	mini_icon Impmon
+	mini_icon Monzaemon
+	mini_icon Mseadramon
 	mini_icon Magcargo
-	mini_icon Swinub
+	mini_icon Frigimon
 	mini_icon Piloswine
 	mini_icon Corsola
 	mini_icon Remoraid
 	mini_icon Octillery
 	mini_icon Delibird
 	mini_icon Mantine
-	mini_icon Skarmory
+	mini_icon Halsemon
 	mini_icon Houndour
 	mini_icon Houndoom
 	mini_icon Kingdra
 	mini_icon Phanpy
 	mini_icon Donphan
-	mini_icon Porygon2
+	mini_icon Warporymon
 	mini_icon Stantler
 	mini_icon Smeargle
-	mini_icon Tyrogue
+	mini_icon Kuramon
 	mini_icon Hitmontop
-	mini_icon Smoochum
-	mini_icon Elekid
-	mini_icon Magby
+	mini_icon Floramon
+	mini_icon Kiwimon
+	mini_icon Parrotmon
 	mini_icon Miltank
 	mini_icon Blissey
 	mini_icon Raikou
 	mini_icon Entei
-	mini_icon Suicune
+	mini_icon Baihumon
 	mini_icon Larvitar
 	mini_icon Pupitar
-	mini_icon Tyranitar
-	mini_icon Lugia
-	mini_icon HoOh
-	mini_icon Celebi
+	mini_icon Ebonwumon
+	mini_icon Azulongmon
+	mini_icon Zhuqiaomon
+	mini_icon Hanglngmon
 	mini_icon Azurill
 	mini_icon Wynaut
 	mini_icon Ambipom
@@ -325,22 +325,22 @@ MiniIconPointers:
 	mini_icon UnownExclamation
 	mini_icon UnownQuestion
 
-	mini_icon Arbok ; Kanto
-	mini_icon Arbok ; Orange
-	mini_icon Arbok ; Koga
-	mini_icon Arbok ; Agatha
-	mini_icon Arbok ; Ariana
+	mini_icon Etemon ; Kanto
+	mini_icon Etemon ; Orange
+	mini_icon Etemon ; Koga
+	mini_icon Etemon ; Agatha
+	mini_icon Etemon ; Ariana
 
-	mini_icon PikachuFly ; Fly
-	mini_icon PikachuSurf ; Surf
-	mini_icon Pikachu ; Pika
-	mini_icon Pikachu ; Chuchu
-	mini_icon Pikachu ; Spark
+	mini_icon GatomonFly ; Fly
+	mini_icon GatomonSurf ; Surf
+	mini_icon Gatomon ; Pika
+	mini_icon Gatomon ; Chuchu
+	mini_icon Gatomon ; Spark
 
-	mini_icon Pichu ; Spiky
+	mini_icon Mtlgreymon ; Spiky
 
 rept NUM_MAGIKARP - 1
-	mini_icon Magikarp
+	mini_icon Swimmon
 endr
 
 	assert_table_length NUM_SPECIES + NUM_COSMETIC_FORMS
@@ -351,46 +351,46 @@ endr
 
 	mini_icon DudunsparceThreeSegment
 
-	mini_icon PunimonAlolan
-	mini_icon TsunomonAlolan
-	mini_icon RaichuAlolan
-	mini_icon SandshrewAlolan
-	mini_icon SandslashAlolan
-	mini_icon VulpixAlolan
-	mini_icon NinetalesAlolan
-	mini_icon DiglettAlolan
-	mini_icon DugtrioAlolan
-	mini_icon MeowthAlolan
-	mini_icon PersianAlolan
-	mini_icon GeodudeAlolan
-	mini_icon GravelerAlolan
-	mini_icon GolemAlolan
-	mini_icon GrimerAlolan
-	mini_icon MukAlolan
-	mini_icon ExeggutorAlolan
-	mini_icon MarowakAlolan
+	mini_icon MotimonAlolan
+	mini_icon GabumonAlolan
+	mini_icon AngewomonAlolan
+	mini_icon NefertimonAlolan
+	mini_icon MammothmonAlolan
+	mini_icon GkuwagamonAlolan
+	mini_icon ValkyrimonAlolan
+	mini_icon RosemonAlolan
+	mini_icon WargreymonAlolan
+	mini_icon MtlgarurmnAlolan
+	mini_icon OmnimonAlolan
+	mini_icon GotsumonAlolan
+	mini_icon MonocromonAlolan
+	mini_icon GolemonAlolan
+	mini_icon NumemonAlolan
+	mini_icon RaremonAlolan
+	mini_icon DigmonAlolan
+	mini_icon MtlseadrmnAlolan
 
-	mini_icon MeowthGalarian
-	mini_icon PonytaGalarian
-	mini_icon RapidashGalarian
-	mini_icon SlowpokeGalarian
-	mini_icon SlowbroGalarian
-	mini_icon FarfetchDGalarian
-	mini_icon WeezingGalarian
+	mini_icon MtlgarurmnGalarian
+	mini_icon TriceramonGalarian
+	mini_icon SklgreymonGalarian
+	mini_icon OtamamonGalarian
+	mini_icon GekomonGalarian
+	mini_icon AndromonGalarian
+	mini_icon MyotismonGalarian
 	mini_icon MrMimeGalarian
-	mini_icon ArticunoGalarian
-	mini_icon ZapdosGalarian
-	mini_icon MoltresGalarian
+	mini_icon MileniumonGalarian
+	mini_icon MmileniumnGalarian
+	mini_icon ZmileniumnGalarian
 	mini_icon SlowkingGalarian
 	mini_icon CorsolaGalarian
 
-	mini_icon GrowlitheHisuian
-	mini_icon ArcanineHisuian
-	mini_icon VoltorbHisuian
-	mini_icon ElectrodeHisuian
-	mini_icon TyphlosionHisuian
-	mini_icon QwilfishHisuian
-	mini_icon SneaselHisuian
+	mini_icon RenamonHisuian
+	mini_icon KyubimonHisuian
+	mini_icon InfermonHisuian
+	mini_icon DiaboromonHisuian
+	mini_icon GreymonHisuian
+	mini_icon SubmarimonHisuian
+	mini_icon SilphymonHisuian
 
 	mini_icon WooperPaldean
 	mini_icon TaurosPaldean

@@ -511,33 +511,33 @@ ExplodingTrap22:
 VoltorbExplodingTrap:
 	special FadeOutPalettes
 	special LoadMapPalettes
-	cry VOLTORB
+	cry KERAMON
 	special FadeInPalettes_EnableDynNoApply
 	setlasttalked -1
 	loadvar VAR_BATTLETYPE, BATTLETYPE_TRAP
-	loadwildmon VOLTORB, 30
+	loadwildmon KERAMON, 30
 	startbattle
 	end
 
 GeodudeExplodingTrap:
 	special FadeOutPalettes
 	special LoadMapPalettes
-	cry GEODUDE
+	cry GOTSUMON
 	special FadeInPalettes_EnableDynNoApply
 	setlasttalked -1
 	loadvar VAR_BATTLETYPE, BATTLETYPE_TRAP
-	loadwildmon GEODUDE, 28
+	loadwildmon GOTSUMON, 28
 	startbattle
 	end
 
 KoffingExplodingTrap:
 	special FadeOutPalettes
 	special LoadMapPalettes
-	cry KOFFING
+	cry GAZIMON
 	special FadeInPalettes_EnableDynNoApply
 	setlasttalked -1
 	loadvar VAR_BATTLETYPE, BATTLETYPE_TRAP
-	loadwildmon KOFFING, 28
+	loadwildmon GAZIMON, 28
 	startbattle
 	end
 
@@ -577,7 +577,7 @@ GenericTrainerGruntM16:
 TeamRocketBaseB1FSecurityCamera:
 	jumpthistext
 
-	text "It's a Persian"
+	text "It's a Flamedrmon"
 	line "statue…"
 
 	para "Its eyes are oddly"

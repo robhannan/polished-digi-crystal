@@ -159,7 +159,7 @@ LakeOfRageLanceScript:
 	line "of Gyarados but"
 	cont "nothing else…"
 
-	para "So the Magikarp"
+	para "So the Swimmon"
 	line "are being forced"
 	cont "to evolve…"
 	done
@@ -196,7 +196,7 @@ LakeOfRageLanceScript:
 	text "Lance: Excellent!"
 
 	para "It seems that the"
-	line "lake's Magikarp"
+	line "lake's Swimmon"
 
 	para "are being forced"
 	line "to evolve."
@@ -355,7 +355,7 @@ GenericTrainerCooltrainerfLois:
 
 	text "Come to think of"
 	line "it, I've seen a"
-	cont "pink Butterfree."
+	cont "pink Stingmon."
 	done
 
 .SeenText:
@@ -429,8 +429,8 @@ LakeOfRageGrampsScript:
 	done
 
 .Text2:
-	text "Hahah! The Magi-"
-	line "karp are biting!"
+	text "Hahah! The Swimmon"
+	line "are biting!"
 	done
 
 LakeOfRageSuperNerdText:

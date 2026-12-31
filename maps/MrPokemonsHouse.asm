@@ -364,7 +364,7 @@ MrPokemonText_GimmeTheScale:
 
 	para "It must have kept"
 	line "its coloration as"
-	cont "a Magikarp!"
+	cont "a Swimmon!"
 
 	para "That could be"
 	line "one of a kind!"

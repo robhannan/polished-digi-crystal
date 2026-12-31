@@ -360,7 +360,7 @@ Bug_catcherArnie1BeatenText:
 	done
 
 BugCatcherArnieAfterBattleText:
-	text "My Venonat won me"
+	text "My Kunemon won me"
 	line "the Bug-Catching"
 
 	para "Contest at the"

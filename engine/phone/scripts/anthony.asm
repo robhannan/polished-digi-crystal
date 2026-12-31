@@ -52,7 +52,7 @@ AnthonyTriesDunsparceSwarm:
 	checkflag ENGINE_DUNSPARCE_SWARM
 	iftruefwd .Generic
 	setflag ENGINE_DUNSPARCE_SWARM
-	getmonname DUNSPARCE, STRING_BUFFER_4
+	getmonname KUDAMON, STRING_BUFFER_4
 	swarm SWARM_DUNSPARCE, DARK_CAVE_VIOLET_ENTRANCE
 	getlandmarkname DARK_CAVE, STRING_BUFFER_5
 	farsjump AnthonySwarmScript

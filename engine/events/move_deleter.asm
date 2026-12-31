@@ -131,9 +131,9 @@ MoveDeletion:
 	ld [hl], a
 	ld a, MON_SPECIES
 	call GetPartyParamLocationAndValue
-	cp LOW(PIKACHU)
+	cp LOW(GATOMON)
 	ret nz
-	assert !HIGH(PIKACHU)
+	assert !HIGH(GATOMON)
 	ld bc, MON_FORM - MON_SPECIES
 	add hl, bc
 	ld a, [hl]
@@ -151,6 +151,6 @@ MoveDeletion:
 	ld [hl], a
 
 	; Register this Pikachu as seen+caught in the dex.
-	ld c, PIKACHU
+	ld c, GATOMON
 	ld b, a
 	jmp SetSeenAndCaughtMon

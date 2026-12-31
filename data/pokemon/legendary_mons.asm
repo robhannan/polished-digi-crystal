@@ -1,15 +1,15 @@
 LegendaryMons::
-	dp ARTICUNO
-	dp ZAPDOS
-	dp MOLTRES
+	dp MILENIUMON
+	dp MMILENIUMN
+	dp ZMILENIUMN
 	dp RAIKOU
 	dp ENTEI
-	dp SUICUNE
+	dp BAIHUMON
 UberMons::
 ; banned from Battle Tower
 	dp MEWTWO
 	dp MEW
-	dp LUGIA
-	dp HO_OH
-	dp CELEBI
+	dp AZULONGMON
+	dp ZHUQIAOMON
+	dp HANGLNGMON
 	db 0

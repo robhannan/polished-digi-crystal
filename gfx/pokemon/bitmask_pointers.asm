@@ -1,154 +1,154 @@
 BitmasksPointers:
 	table_width 2
-	dw BulbasaurBitmasks
-	dw IvysaurBitmasks
-	dw VenusaurBitmasks
-	dw CharmanderBitmasks
-	dw CharmeleonBitmasks
-	dw CharizardBitmasks
-	dw SquirtleBitmasks
-	dw WartortleBitmasks
-	dw BlastoiseBitmasks
+	dw NyokomonBitmasks
+	dw PunimonBitmasks
+	dw BotamonBitmasks
+	dw GuilmonBitmasks
+	dw GrowlmonBitmasks
+	dw TyrannomonBitmasks
+	dw GarurumonBitmasks
+	dw WrgarurmonBitmasks
+	dw ShellmonBitmasks
+	dw MinomonBitmasks
 	dw WormmonBitmasks
-	dw MetapodBitmasks
-	dw ButterfreeBitmasks
-	dw WeedleBitmasks
-	dw KakunaBitmasks
-	dw BeedrillBitmasks
-	dw PidgeyBitmasks
-	dw PidgeottoBitmasks
-	dw PidgeotBitmasks
-	dw PunimonPlainBitmasks
-	dw TsunomonPlainBitmasks
-	dw SpearowBitmasks
-	dw FearowBitmasks
-	dw EkansBitmasks
-	dw ArbokJohtoBitmasks
-	dw PikachuPlainBitmasks
-	dw RaichuPlainBitmasks
-	dw SandshrewPlainBitmasks
-	dw SandslashPlainBitmasks
-	dw NidoranFBitmasks
-	dw NidorinaBitmasks
-	dw NidoqueenBitmasks
-	dw NidoranMBitmasks
-	dw NidorinoBitmasks
-	dw NidokingBitmasks
-	dw ClefairyBitmasks
-	dw ClefableBitmasks
-	dw VulpixPlainBitmasks
-	dw NinetalesPlainBitmasks
-	dw JigglypuffBitmasks
-	dw WigglytuffBitmasks
-	dw ZubatBitmasks
-	dw GolbatBitmasks
-	dw OddishBitmasks
-	dw GloomBitmasks
-	dw VileplumeBitmasks
-	dw ParasBitmasks
-	dw ParasectBitmasks
-	dw VenonatBitmasks
-	dw VenomothBitmasks
-	dw DiglettPlainBitmasks
-	dw DugtrioPlainBitmasks
-	dw MeowthPlainBitmasks
-	dw PersianPlainBitmasks
-	dw PsyduckBitmasks
-	dw GolduckBitmasks
-	dw MankeyBitmasks
-	dw PrimeapeBitmasks
-	dw GrowlithePlainBitmasks
-	dw ArcaninePlainBitmasks
-	dw PoliwagBitmasks
-	dw PoliwhirlBitmasks
-	dw PoliwrathBitmasks
-	dw AbraBitmasks
-	dw KadabraBitmasks
-	dw AlakazamBitmasks
-	dw MachopBitmasks
-	dw MachokeBitmasks
-	dw MachampBitmasks
-	dw BellsproutBitmasks
-	dw WeepinbellBitmasks
-	dw VictreebelBitmasks
-	dw TentacoolBitmasks
-	dw TentacruelBitmasks
-	dw GeodudePlainBitmasks
-	dw GravelerPlainBitmasks
-	dw GolemPlainBitmasks
-	dw PonytaPlainBitmasks
-	dw RapidashPlainBitmasks
-	dw SlowpokePlainBitmasks
-	dw SlowbroPlainBitmasks
-	dw MagnemiteBitmasks
-	dw MagnetonBitmasks
-	dw FarfetchDPlainBitmasks
-	dw DoduoBitmasks
-	dw DodrioBitmasks
-	dw SeelBitmasks
-	dw DewgongBitmasks
-	dw GrimerPlainBitmasks
-	dw MukPlainBitmasks
-	dw ShellderBitmasks
-	dw CloysterBitmasks
+	dw StingmonBitmasks
+	dw NyaromonBitmasks
+	dw TentomonBitmasks
+	dw KabutrimonBitmasks
+	dw MkabutrmonBitmasks
+	dw AngemonBitmasks
+	dw PegasusmonBitmasks
+	dw MotimonPlainBitmasks
+	dw GabumonPlainBitmasks
+	dw TokomonBitmasks
+	dw PatamonBitmasks
+	dw GazimonBitmasks
+	dw EtemonJohtoBitmasks
+	dw GatomonPlainBitmasks
+	dw AngewomonPlainBitmasks
+	dw NefertimonPlainBitmasks
+	dw MammothmonPlainBitmasks
+	dw MegadramonBitmasks
+	dw RapidmonBitmasks
+	dw AntylamonBitmasks
+	dw MgnangemonBitmasks
+	dw OkuwamonBitmasks
+	dw WrgrowlmonBitmasks
+	dw MchndramonBitmasks
+	dw MtltyrnmonBitmasks
+	dw GkuwagamonPlainBitmasks
+	dw ValkyrimonPlainBitmasks
+	dw CandlemonBitmasks
+	dw MeramonBitmasks
+	dw PagumonBitmasks
+	dw DmidevimonBitmasks
+	dw GoblimonBitmasks
+	dw OgremonBitmasks
+	dw HkabutrmonBitmasks
+	dw MushroomonBitmasks
+	dw PhoenixmonBitmasks
+	dw KunemonBitmasks
+	dw VikemonBitmasks
+	dw RosemonPlainBitmasks
+	dw WargreymonPlainBitmasks
+	dw MtlgarurmnPlainBitmasks
+	dw OmnimonPlainBitmasks
+	dw SeraphimonBitmasks
+	dw HolydramonBitmasks
+	dw OphanimonBitmasks
+	dw GallantmonBitmasks
+	dw RenamonPlainBitmasks
+	dw KyubimonPlainBitmasks
+	dw BetamonBitmasks
+	dw TaomonBitmasks
+	dw SakuyamonBitmasks
+	dw WizardmonBitmasks
+	dw PhantomonBitmasks
+	dw MgargomonBitmasks
+	dw MegidramonBitmasks
+	dw StrkdramonBitmasks
+	dw CybrdramonBitmasks
+	dw LalamonBitmasks
+	dw WoodmonBitmasks
+	dw CherrymonBitmasks
+	dw UveedramonBitmasks
+	dw PlesiomonBitmasks
+	dw GotsumonPlainBitmasks
+	dw MonocromonPlainBitmasks
+	dw GolemonPlainBitmasks
+	dw TriceramonPlainBitmasks
+	dw SklgreymonPlainBitmasks
+	dw OtamamonPlainBitmasks
+	dw GekomonPlainBitmasks
+	dw HagurumonBitmasks
+	dw GuardromonBitmasks
+	dw AndromonPlainBitmasks
+	dw ShgngkomonBitmasks
+	dw CherubimonBitmasks
+	dw AlgomonBitmasks
+	dw WhamonBitmasks
+	dw NumemonPlainBitmasks
+	dw RaremonPlainBitmasks
+	dw DatamonBitmasks
+	dw MtletemonBitmasks
 	dw TsumemonBitmasks
 	dw KeramonBitmasks
-	dw InfermonBitmasks
-	dw OnixBitmasks
-	dw DrowzeeBitmasks
-	dw HypnoBitmasks
-	dw KrabbyBitmasks
-	dw KinglerBitmasks
-	dw VoltorbPlainBitmasks
-	dw ElectrodePlainBitmasks
-	dw ExeggcuteBitmasks
-	dw ExeggutorPlainBitmasks
-	dw CuboneBitmasks
-	dw MarowakPlainBitmasks
-	dw HitmonleeBitmasks
-	dw HitmonchanBitmasks
-	dw LickitungBitmasks
-	dw KoffingBitmasks
-	dw WeezingPlainBitmasks
-	dw RhyhornBitmasks
-	dw RhydonBitmasks
-	dw ChanseyBitmasks
-	dw TangelaBitmasks
+	dw KrysalimonBitmasks
+	dw ArmdilomonBitmasks
+	dw TapirmonBitmasks
+	dw BoarmonBitmasks
+	dw CrabmonBitmasks
+	dw CoelamonBitmasks
+	dw InfermonPlainBitmasks
+	dw DiaboromonPlainBitmasks
+	dw ChuumonBitmasks
+	dw DigmonPlainBitmasks
+	dw SabrleomonBitmasks
+	dw MtlseadrmnPlainBitmasks
+	dw SukemonBitmasks
+	dw CoralmonBitmasks
+	dw GesomonBitmasks
+	dw LadydvimonBitmasks
+	dw MyotismonPlainBitmasks
+	dw MrnkimeramBitmasks
+	dw ApocalymonBitmasks
+	dw EaterBitmasks
+	dw ShurimonBitmasks
 	dw KangaskhanBitmasks
 	dw HorseaBitmasks
 	dw SeadraBitmasks
-	dw GoldeenBitmasks
+	dw GizamonBitmasks
 	dw SeakingBitmasks
 	dw StaryuBitmasks
 	dw StarmieBitmasks
 	dw MrMimePlainBitmasks
-	dw ScytherBitmasks
+	dw KuwagamonBitmasks
 	dw JynxBitmasks
 	dw ElectabuzzBitmasks
 	dw MagmarBitmasks
 	dw PinsirBitmasks
 	dw TaurosPlainBitmasks
-	dw MagikarpPlainBitmasks
+	dw SwimmonPlainBitmasks
 	dw GyaradosPlainBitmasks
-	dw LaprasBitmasks
+	dw SeadramonBitmasks
 	dw DittoBitmasks
 	dw EeveeBitmasks
 	dw VaporeonBitmasks
 	dw JolteonBitmasks
 	dw FlareonBitmasks
-	dw PorygonBitmasks
+	dw PorymonBitmasks
 	dw OmanyteBitmasks
 	dw OmastarBitmasks
 	dw KabutoBitmasks
 	dw KabutopsBitmasks
 	dw AerodactylBitmasks
 	dw SnorlaxBitmasks
-	dw ArticunoPlainBitmasks
-	dw ZapdosPlainBitmasks
-	dw MoltresPlainBitmasks
+	dw MileniumonPlainBitmasks
+	dw MmileniumnPlainBitmasks
+	dw ZmileniumnPlainBitmasks
 	dw DratiniBitmasks
 	dw DragonairBitmasks
-	dw DragoniteBitmasks
+	dw KimeramonBitmasks
 	dw MewtwoPlainBitmasks
 	dw MewBitmasks
 	dw TanemonBitmasks
@@ -156,40 +156,40 @@ BitmasksPointers:
 	dw TogemonBitmasks
 	dw KoromonBitmasks
 	dw AgumonBitmasks
-	dw TyphlosionPlainBitmasks
+	dw GreymonPlainBitmasks
 	dw BukamonBitmasks
 	dw GomamonBitmasks
-	dw FeraligatrBitmasks
-	dw SentretBitmasks
-	dw FurretBitmasks
+	dw IkkakumonBitmasks
+	dw TsunomonBitmasks
+	dw SalamonBitmasks
 	dw PoromonBitmasks
-	dw NoctowlBitmasks
-	dw LedybaBitmasks
-	dw LedianBitmasks
-	dw SpinarakBitmasks
-	dw AriadosBitmasks
-	dw CrobatBitmasks
-	dw ChinchouBitmasks
-	dw LanturnBitmasks
-	dw PichuPlainBitmasks
-	dw CleffaBitmasks
-	dw IgglybuffBitmasks
+	dw HawkmonBitmasks
+	dw GummymonBitmasks
+	dw TerriermonBitmasks
+	dw KokomonBitmasks
+	dw LopmonBitmasks
+	dw DevimonBitmasks
+	dw EndigomonBitmasks
+	dw ZudomonBitmasks
+	dw MtlgreymonPlainBitmasks
+	dw GargomonBitmasks
+	dw LilymonBitmasks
 	dw DemiveemonBitmasks
 	dw VeemonBitmasks
 	dw VeedramonBitmasks
 	dw ExveemonBitmasks
 	dw FlamedrmonBitmasks
 	dw RaidramonBitmasks
-	dw AmpharosBitmasks
-	dw BellossomBitmasks
-	dw MarillBitmasks
-	dw AzumarillBitmasks
-	dw SudowoodoBitmasks
-	dw PolitoedBitmasks
-	dw HoppipBitmasks
-	dw SkiploomBitmasks
-	dw JumpluffBitmasks
-	dw AipomBitmasks
+	dw PaildramonBitmasks
+	dw DinobeemonBitmasks
+	dw ImpdrmondmBitmasks
+	dw ImpdrmonfmBitmasks
+	dw MagnamonBitmasks
+	dw AerovdrmonBitmasks
+	dw YokomonBitmasks
+	dw BiyomonBitmasks
+	dw BirdramonBitmasks
+	dw GarudamonBitmasks
 	dw SunkernBitmasks
 	dw SunfloraBitmasks
 	dw YanmaBitmasks
@@ -203,54 +203,54 @@ BitmasksPointers:
 	dw UnownABitmasks
 	dw WobbuffetBitmasks
 	dw GirafarigBitmasks
-	dw PinecoBitmasks
-	dw ForretressBitmasks
-	dw DunsparceBitmasks
+	dw FanbeemonBitmasks
+	dw WaspmonBitmasks
+	dw KudamonBitmasks
 	dw GligarBitmasks
-	dw SteelixBitmasks
-	dw SnubbullBitmasks
-	dw GranbullBitmasks
-	dw QwilfishPlainBitmasks
-	dw ScizorBitmasks
-	dw ShuckleBitmasks
-	dw HeracrossBitmasks
-	dw SneaselPlainBitmasks
-	dw TeddiursaBitmasks
-	dw UrsaringBitmasks
-	dw SlugmaBitmasks
+	dw AnkylomonBitmasks
+	dw ElecmonBitmasks
+	dw LeomonBitmasks
+	dw SubmarimonPlainBitmasks
+	dw HunybeemonBitmasks
+	dw ShakkoumonBitmasks
+	dw ShadramonBitmasks
+	dw SilphymonPlainBitmasks
+	dw ImpmonBitmasks
+	dw MonzaemonBitmasks
+	dw MseadramonBitmasks
 	dw MagcargoBitmasks
-	dw SwinubBitmasks
+	dw FrigimonBitmasks
 	dw PiloswineBitmasks
 	dw CorsolaPlainBitmasks
 	dw RemoraidBitmasks
 	dw OctilleryBitmasks
 	dw DelibirdBitmasks
 	dw MantineBitmasks
-	dw SkarmoryBitmasks
+	dw HalsemonBitmasks
 	dw HoundourBitmasks
 	dw HoundoomBitmasks
 	dw KingdraBitmasks
 	dw PhanpyBitmasks
 	dw DonphanBitmasks
-	dw Porygon2Bitmasks
+	dw WarporymonBitmasks
 	dw StantlerBitmasks
 	dw SmeargleBitmasks
-	dw TyrogueBitmasks
+	dw KuramonBitmasks
 	dw HitmontopBitmasks
-	dw SmoochumBitmasks
-	dw ElekidBitmasks
-	dw MagbyBitmasks
+	dw FloramonBitmasks
+	dw KiwimonBitmasks
+	dw ParrotmonBitmasks
 	dw MiltankBitmasks
 	dw BlisseyBitmasks
 	dw RaikouBitmasks
 	dw EnteiBitmasks
-	dw SuicuneBitmasks
+	dw BaihumonBitmasks
 	dw LarvitarBitmasks
 	dw PupitarBitmasks
-	dw TyranitarBitmasks
-	dw LugiaBitmasks
-	dw HoOhBitmasks
-	dw CelebiBitmasks
+	dw EbonwumonBitmasks
+	dw AzulongmonBitmasks
+	dw ZhuqiaomonBitmasks
+	dw HanglngmonBitmasks
 	dw AzurillBitmasks
 	dw WynautBitmasks
 	dw AmbipomBitmasks
@@ -321,39 +321,39 @@ BitmasksPointers:
 	dw UnownExclamationBitmasks
 	dw UnownQuestionBitmasks
 
-	dw ArbokKantoBitmasks
-	dw ArbokOrangeBitmasks
-	dw ArbokKogaBitmasks
-	dw ArbokAgathaBitmasks
-	dw ArbokArianaBitmasks
+	dw EtemonKantoBitmasks
+	dw EtemonOrangeBitmasks
+	dw EtemonKogaBitmasks
+	dw EtemonAgathaBitmasks
+	dw EtemonArianaBitmasks
 
-	dw PikachuFlyBitmasks
-	dw PikachuSurfBitmasks
-	dw PikachuPikaBitmasks
-	dw PikachuChuchuBitmasks
-	dw PikachuSparkBitmasks
+	dw GatomonFlyBitmasks
+	dw GatomonSurfBitmasks
+	dw GatomonPikaBitmasks
+	dw GatomonChuchuBitmasks
+	dw GatomonSparkBitmasks
 
-	dw PichuSpikyBitmasks
+	dw MtlgreymonSpikyBitmasks
 
-	dw MagikarpSkellyBitmasks
-	dw MagikarpCalico1Bitmasks
-	dw MagikarpCalico2Bitmasks
-	dw MagikarpCalico3Bitmasks
-	dw MagikarpTwoToneBitmasks
-	dw MagikarpOrcaBitmasks
-	dw MagikarpDapplesBitmasks
-	dw MagikarpTigerBitmasks
+	dw SwimmonSkellyBitmasks
+	dw SwimmonCalico1Bitmasks
+	dw SwimmonCalico2Bitmasks
+	dw SwimmonCalico3Bitmasks
+	dw SwimmonTwoToneBitmasks
+	dw SwimmonOrcaBitmasks
+	dw SwimmonDapplesBitmasks
+	dw SwimmonTigerBitmasks
 	dw MagikarpZebraBitmasks
-	dw MagikarpStripeBitmasks
-	dw MagikarpBubblesBitmasks
-	dw MagikarpDiamondsBitmasks
-	dw MagikarpPatchesBitmasks
-	dw MagikarpForehead1Bitmasks
-	dw MagikarpMask1Bitmasks
-	dw MagikarpForehead2Bitmasks
-	dw MagikarpMask2Bitmasks
-	dw MagikarpSaucyBitmasks
-	dw MagikarpRaindropBitmasks
+	dw SwimmonStripeBitmasks
+	dw SwimmonBubblesBitmasks
+	dw SwimmonDiamondsBitmasks
+	dw SwimmonPatchesBitmasks
+	dw SwimmonForehead1Bitmasks
+	dw SwimmonMask1Bitmasks
+	dw SwimmonForehead2Bitmasks
+	dw SwimmonMask2Bitmasks
+	dw SwimmonSaucyBitmasks
+	dw SwimmonRaindropBitmasks
 
 	assert_table_length NUM_SPECIES + NUM_COSMETIC_FORMS
 
@@ -363,46 +363,46 @@ BitmasksPointers:
 
 	dw DudunsparceThreeSegmentBitmasks
 
-	dw PunimonAlolanBitmasks
-	dw TsunomonAlolanBitmasks
-	dw RaichuAlolanBitmasks
-	dw SandshrewAlolanBitmasks
-	dw SandslashAlolanBitmasks
-	dw VulpixAlolanBitmasks
-	dw NinetalesAlolanBitmasks
-	dw DiglettAlolanBitmasks
-	dw DugtrioAlolanBitmasks
-	dw MeowthAlolanBitmasks
-	dw PersianAlolanBitmasks
-	dw GeodudeAlolanBitmasks
-	dw GravelerAlolanBitmasks
-	dw GolemAlolanBitmasks
-	dw GrimerAlolanBitmasks
-	dw MukAlolanBitmasks
-	dw ExeggutorAlolanBitmasks
-	dw MarowakAlolanBitmasks
+	dw MotimonAlolanBitmasks
+	dw GabumonAlolanBitmasks
+	dw AngewomonAlolanBitmasks
+	dw NefertimonAlolanBitmasks
+	dw MammothmonAlolanBitmasks
+	dw GkuwagamonAlolanBitmasks
+	dw ValkyrimonAlolanBitmasks
+	dw RosemonAlolanBitmasks
+	dw WargreymonAlolanBitmasks
+	dw MtlgarurmnAlolanBitmasks
+	dw OmnimonAlolanBitmasks
+	dw GotsumonAlolanBitmasks
+	dw MonocromonAlolanBitmasks
+	dw GolemonAlolanBitmasks
+	dw NumemonAlolanBitmasks
+	dw RaremonAlolanBitmasks
+	dw DigmonAlolanBitmasks
+	dw MtlseadrmnAlolanBitmasks
 
-	dw MeowthGalarianBitmasks
-	dw PonytaGalarianBitmasks
-	dw RapidashGalarianBitmasks
-	dw SlowpokeGalarianBitmasks
-	dw SlowbroGalarianBitmasks
-	dw FarfetchDGalarianBitmasks
-	dw WeezingGalarianBitmasks
+	dw MtlgarurmnGalarianBitmasks
+	dw TriceramonGalarianBitmasks
+	dw SklgreymonGalarianBitmasks
+	dw OtamamonGalarianBitmasks
+	dw GekomonGalarianBitmasks
+	dw AndromonGalarianBitmasks
+	dw MyotismonGalarianBitmasks
 	dw MrMimeGalarianBitmasks
-	dw ArticunoGalarianBitmasks
-	dw ZapdosGalarianBitmasks
-	dw MoltresGalarianBitmasks
+	dw MileniumonGalarianBitmasks
+	dw MmileniumnGalarianBitmasks
+	dw ZmileniumnGalarianBitmasks
 	dw SlowkingGalarianBitmasks
 	dw CorsolaGalarianBitmasks
 
-	dw GrowlitheHisuianBitmasks
-	dw ArcanineHisuianBitmasks
-	dw VoltorbHisuianBitmasks
-	dw ElectrodeHisuianBitmasks
-	dw TyphlosionHisuianBitmasks
-	dw QwilfishHisuianBitmasks
-	dw SneaselHisuianBitmasks
+	dw RenamonHisuianBitmasks
+	dw KyubimonHisuianBitmasks
+	dw InfermonHisuianBitmasks
+	dw DiaboromonHisuianBitmasks
+	dw GreymonHisuianBitmasks
+	dw SubmarimonHisuianBitmasks
+	dw SilphymonHisuianBitmasks
 
 	dw WooperPaldeanBitmasks
 	dw TaurosPaldeanBitmasks

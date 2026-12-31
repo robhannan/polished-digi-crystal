@@ -11,9 +11,9 @@ BeverlyMadeMonEvenCuterText:
 BeverlyDefeatedMonText:
 	text "I happened to come"
 	line "across a wild"
-	cont "Snubbull recently."
+	cont "Elecmon recently."
 
-	para "My Snubbull, I"
+	para "My Elecmon, I"
 	line "assure you, was"
 
 	para "far cuter than the"
@@ -22,7 +22,7 @@ BeverlyDefeatedMonText:
 
 BeverlyLostAMonText:
 	text "I happened to see"
-	line "a wild Marill the"
+	line "a wild Veemon the"
 
 	para "other day."
 	line "Or so I thought."

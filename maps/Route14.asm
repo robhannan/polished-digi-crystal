@@ -51,14 +51,14 @@ PokefanmTrevorSeenText:
 
 PokefanmTrevorBeatenText:
 	text "Where did I meet"
-	line "this Psyduck?"
+	line "this Patamon?"
 	done
 
 GenericTrainerPokefanmCarter:
 	generictrainer POKEFANM, CARTER, EVENT_BEAT_POKEFANM_CARTER, PokefanmCarterSeenText, PokefanmCarterBeatenText
 
-	text "Squirtle, Charman-"
-	line "der and Bulbasaur…"
+	text "Garurumon, Guilmon"
+	line "and Nyokomon…"
 
 	para "I think that's a"
 	line "well-balanced mix."

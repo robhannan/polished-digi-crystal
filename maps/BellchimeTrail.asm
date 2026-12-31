@@ -164,7 +164,7 @@ BellchimeTrailValerieScript:
 .IntroText:
 	text "If it isn't the"
 	line "trainer who faced"
-	cont "Suicune…"
+	cont "Baihumon…"
 
 	para "I am Valerie."
 	line "I come to this"

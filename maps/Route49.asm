@@ -90,8 +90,9 @@ GenericTrainerTamerJordan:
 GenericTrainerAromaLadyPeony:
 	generictrainer AROMA_LADY, PEONY, EVENT_BEAT_AROMA_LADY_PEONY, .SeenText, .BeatenText
 
-	text "My Bellossom loves"
-	line "living on this"
+	text "My Dinobeemon"
+	line "loves living on"
+	cont "this"
 
 	para "peaceful little"
 	line "island."
@@ -99,11 +100,11 @@ GenericTrainerAromaLadyPeony:
 
 .SeenText:
 	text "Do you want to see"
-	line "my Bellossom?"
+	line "my Dinobeemon?"
 	done
 
 .BeatenText:
-	text "Aww… Bellossom"
+	text "Aww… Dinobeemon"
 	line "didn't want to"
 	cont "battle…"
 	done

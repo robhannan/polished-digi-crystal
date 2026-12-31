@@ -20,10 +20,10 @@ FuchsiaAquarium2F_MapScriptHeader:
 	def_object_events
 	object_event  1,  4, SPRITE_AQUARIUM_MON, SPRITEMOVEDATA_ADMIN_MEOWTH, 0, REMORAID, -1, PAL_NPC_AQUA_BLUE, OBJECTTYPE_DONOTHING, NO_FORM, DoNothingScript, -1
 	object_event  2,  4, SPRITE_AQUARIUM_MON, SPRITEMOVEDATA_AQUARIUM_TOP, 0, MANTINE, -1, PAL_NPC_AQUA_BLUE, OBJECTTYPE_DONOTHING, NO_FORM, DoNothingScript, -1
-	object_event  6,  4, SPRITE_AQUARIUM_MON, SPRITEMOVEDATA_AQUARIUM_BOTTOM, 0, SQUIRTLE, -1, PAL_NPC_AQUA_BLUE, OBJECTTYPE_DONOTHING, NO_FORM, DoNothingScript, EVENT_TEMPORARY_UNTIL_MAP_RELOAD_1
-	object_event  6,  4, SPRITE_AQUARIUM_MON, SPRITEMOVEDATA_ADMIN_MEOWTH, 0, SEEL, -1, PAL_NPC_AQUA_BLUE, OBJECTTYPE_DONOTHING, NO_FORM, DoNothingScript, EVENT_TEMPORARY_UNTIL_MAP_RELOAD_2
-	object_event 15,  4, SPRITE_AQUARIUM_MON, SPRITEMOVEDATA_AQUARIUM_BOTTOM, 0, SHELLDER, -1, PAL_NPC_AQUA_PURPLE, OBJECTTYPE_DONOTHING, NO_FORM, DoNothingScript, EVENT_TEMPORARY_UNTIL_MAP_RELOAD_1
-	object_event 15,  4, SPRITE_AQUARIUM_MON, SPRITEMOVEDATA_AQUARIUM_BOTTOM, 0, KRABBY, -1, PAL_NPC_AQUA_RED, OBJECTTYPE_DONOTHING, NO_FORM, DoNothingScript, EVENT_TEMPORARY_UNTIL_MAP_RELOAD_2
+	object_event  6,  4, SPRITE_AQUARIUM_MON, SPRITEMOVEDATA_AQUARIUM_BOTTOM, 0, GARURUMON, -1, PAL_NPC_AQUA_BLUE, OBJECTTYPE_DONOTHING, NO_FORM, DoNothingScript, EVENT_TEMPORARY_UNTIL_MAP_RELOAD_1
+	object_event  6,  4, SPRITE_AQUARIUM_MON, SPRITEMOVEDATA_ADMIN_MEOWTH, 0, GOBLIMON, -1, PAL_NPC_AQUA_BLUE, OBJECTTYPE_DONOTHING, NO_FORM, DoNothingScript, EVENT_TEMPORARY_UNTIL_MAP_RELOAD_2
+	object_event 15,  4, SPRITE_AQUARIUM_MON, SPRITEMOVEDATA_AQUARIUM_BOTTOM, 0, HAGURUMON, -1, PAL_NPC_AQUA_PURPLE, OBJECTTYPE_DONOTHING, NO_FORM, DoNothingScript, EVENT_TEMPORARY_UNTIL_MAP_RELOAD_1
+	object_event 15,  4, SPRITE_AQUARIUM_MON, SPRITEMOVEDATA_AQUARIUM_BOTTOM, 0, CRABMON, -1, PAL_NPC_AQUA_RED, OBJECTTYPE_DONOTHING, NO_FORM, DoNothingScript, EVENT_TEMPORARY_UNTIL_MAP_RELOAD_2
 	object_event 16,  4, SPRITE_AQUARIUM_MON, SPRITEMOVEDATA_AQUARIUM_BOTTOM, 0, STARYU, -1, PAL_NPC_AQUA_BROWN, OBJECTTYPE_DONOTHING, NO_FORM, DoNothingScript, -1
 	object_event 12,  8, SPRITE_POKEFAN_M, SPRITEMOVEDATA_WALK_LEFT_RIGHT, 0, 1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, FuchsiaAquarium2FPokefanMScript, -1
 	object_event 16, 7, SPRITE_POKEFAN_F, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, PAL_NPC_PURPLE, OBJECTTYPE_COMMAND, jumptextfaceplayer, FuchsiaAquarium2FPokefanFText, -1
@@ -80,27 +80,27 @@ FuchsiaAquarium1FSquirtleOrSeelSign:
 	iftruefwd .weekend
 	showtext .SquirtleText
 	reanchormap
-	pokepic SQUIRTLE
-	cry SQUIRTLE
+	pokepic GARURUMON
+	cry GARURUMON
 	waitbutton
 	closepokepic
-	setmonval SQUIRTLE
+	setmonval GARURUMON
 	special SpecialSeenMon
 	end
 
 .weekend:
 	showtext .SeelText
 	reanchormap
-	pokepic SEEL
-	cry SEEL
+	pokepic GOBLIMON
+	cry GOBLIMON
 	waitbutton
 	closepokepic
-	setmonval SEEL
+	setmonval GOBLIMON
 	special SpecialSeenMon
 	end
 
 .SquirtleText:
-	text "Name: Squirtle"
+	text "Name: Garurumon"
 
 	para "Its shell pattern"
 	line "resembles an old"
@@ -110,11 +110,11 @@ FuchsiaAquarium1FSquirtleOrSeelSign:
 	line "made commemorative"
 
 	para "¥100 coins featur-"
-	line "ing Squirtle."
+	line "ing Garurumon."
 	done
 
 .SeelText:
-	text "Name: Seel"
+	text "Name: Goblimon"
 
 	para "This #mon does"
 	line "not drink water--"
@@ -129,33 +129,34 @@ FuchsiaAquarium1FShellderOrKrabbySign:
 	iftruefwd .weekend
 	showtext .ShellderText
 	reanchormap
-	pokepic SHELLDER
-	cry SHELLDER
+	pokepic HAGURUMON
+	cry HAGURUMON
 	waitbutton
 	closepokepic
-	setmonval SHELLDER
+	setmonval HAGURUMON
 	special SpecialSeenMon
 	end
 
 .weekend:
 	showtext .KrabbyText
 	reanchormap
-	pokepic KRABBY
-	cry KRABBY
+	pokepic CRABMON
+	cry CRABMON
 	waitbutton
 	closepokepic
-	setmonval KRABBY
+	setmonval CRABMON
 	special SpecialSeenMon
 	end
 
 .ShellderText:
-	text "Name: Shellder"
+	text "Name: Hagurumon"
 
 	para "It changes shape"
 	line "drastically when"
 
-	para "it bites a Slow-"
-	line "poke to coevolve,"
+	para "it bites an"
+	line "Otamamon to"
+	cont "coevolve,"
 
 	para "but this is not"
 	line "considered a"
@@ -163,10 +164,10 @@ FuchsiaAquarium1FShellderOrKrabbySign:
 	done
 
 .KrabbyText:
-	text "Name: Krabby"
+	text "Name: Crabmon"
 
 	para "Fishers used to"
-	line "release Krabby"
+	line "release Crabmon"
 
 	para "they caught with"
 	line "shells resembling"
@@ -175,7 +176,7 @@ FuchsiaAquarium1FShellderOrKrabbySign:
 	para "This may have re-"
 	line "sulted in more"
 
-	para "surviving Krabby"
+	para "surviving Crabmon"
 	line "today with shell"
 
 	para "patterns that look"
@@ -227,7 +228,7 @@ FuchsiaAquarium2FPokefanMScript:
 
 .Text2:
 	text "One time I hit a"
-	line "Chansey with a"
+	line "Eater with a"
 	cont "rock, and it fled"
 
 	para "as fast as if it"

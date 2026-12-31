@@ -108,7 +108,7 @@ GenericTrainerHikerGerard:
 	text "This place makes"
 	line "me so nervous."
 
-	para "What if a Diglett"
+	para "What if a Floramon"
 	line "attacks me out of"
 	cont "nowhere?"
 	done
@@ -170,13 +170,13 @@ GenericTrainerBlackbeltInigo:
 GenericTrainerEngineerSmith:
 	generictrainer ENGINEER, SMITH, EVENT_BEAT_ENGINEER_SMITH, .SeenText, .BeatenText
 
-	text "Those Diglett are"
+	text "Those Floramon are"
 	line "just natural"
 	cont "engineers."
 	done
 
 .SeenText:
-	text "How did Diglett"
+	text "How did Floramon"
 	line "create such a long"
 	cont "tunnel?"
 	done
@@ -187,20 +187,21 @@ GenericTrainerEngineerSmith:
 
 DiglettsCaveCooltrainerfText:
 	text "Look at all these"
-	line "cute Diglett!"
+	line "cute Floramon!"
 
 	para "I swear I saw one"
 	line "with a blue nose!"
 	done
 
 DiglettsCavePokefanMText:
-	text "A bunch of Diglett"
-	line "popped out of the"
+	text "A bunch of"
+	line "Floramon popped"
+	cont "out of the"
 
 	para "ground! That was"
 	line "shocking."
 
-	para "I heard Diglett"
+	para "I heard Floramon"
 	line "on Cinnabar Island"
 	cont "look different."
 	done

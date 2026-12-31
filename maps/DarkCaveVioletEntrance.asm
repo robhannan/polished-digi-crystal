@@ -17,7 +17,7 @@ DarkCaveVioletEntrance_MapScriptHeader:
 	bg_event 26,  3, BGEVENT_ITEM + ELIXIR, EVENT_DARK_CAVE_VIOLET_ENTRANCE_HIDDEN_ELIXIR
 
 	def_object_events
-	pokemon_event 10, 2, URSARING, SPRITEMOVEDATA_POKEMON, -1, PAL_MON_YELLOW_BROWN, ClearText, EVENT_DARK_CAVE_URSARING
+	pokemon_event 10, 2, MONZAEMON, SPRITEMOVEDATA_POKEMON, -1, PAL_MON_YELLOW_BROWN, ClearText, EVENT_DARK_CAVE_URSARING
 	object_event  9,  2, SPRITE_PIDGEOTTO_SIDE, SPRITEMOVEDATA_POKEMON, 0, 0, -1, 0, OBJECTTYPE_SCRIPT, 0, ObjectEvent, EVENT_DARK_CAVE_PIDGEOTTO
 	object_event  8,  2, SPRITE_FALKNER, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, 0, OBJECTTYPE_SCRIPT, 0, ObjectEvent, EVENT_DARK_CAVE_FALKNER
 	itemball_event  6,  8, POTION, 1, EVENT_DARK_CAVE_VIOLET_ENTRANCE_POTION
@@ -80,13 +80,13 @@ DarkCaveVioletEntranceFalknerTrigger:
 	writetext DarkCaveVioletEntranceFalknerAttackText
 	pause 30
 	closetext
-	cry PIDGEOTTO
+	cry ANGEMON
 	waitsfx
 	playsound SFX_TACKLE
 	applymovement DARKCAVEVIOLETENTRANCE_PIDGEOTTO, DarkCaveVioletEntranceMovementData_PidgeottoAttack
 	waitsfx
 	pause 30
-	cry URSARING
+	cry MONZAEMON
 	pause 30
 	disappear DARKCAVEVIOLETENTRANCE_URSARING
 	pause 15
@@ -122,12 +122,12 @@ DarkCaveVioletEntranceMovementData_FalknerLeave:
 
 DarkCaveVioletEntranceFalknerAttackText:
 	text "Falkner: Use Wing"
-	line "Attack, Pidgeotto!"
+	line "Attack, Angemon!"
 	done
 
 DarkCaveVioletEntranceFalknerReturnText:
 	text "Good job,"
-	line "Pidgeotto."
+	line "Angemon."
 	done
 
 DarkCaveVioletEntranceFalknerIntroText:
@@ -149,7 +149,7 @@ DarkCaveVioletEntranceFalknerExplanationText:
 	para "I don't explore"
 	line "caves for fun,"
 
-	para "but that Ursaring"
+	para "but that Monzaemon"
 	line "was attacking"
 
 	para "trainers too weak"

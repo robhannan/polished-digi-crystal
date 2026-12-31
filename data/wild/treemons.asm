@@ -30,101 +30,101 @@ ENDM
 
 TreeMonSet_City:
 TreeMonSet_Canyon:
-	tree_mon 80, SPEAROW,    10
-	tree_mon 20, AIPOM,      10
+	tree_mon 80, TOKOMON,    10
+	tree_mon 20, HAWKMON,    10
 	db -1
 	; rare
-	tree_mon 50, SPEAROW,    10
-	tree_mon 30, HERACROSS,  10
-	tree_mon 20, AIPOM,      10
+	tree_mon 50, TOKOMON,    10
+	tree_mon 30, SHADRAMON,  10
+	tree_mon 20, HAWKMON,    10
 	db -1
 
 TreeMonSet_Town:
-	tree_mon 65, SPEAROW,    10
-	tree_mon 15, EKANS,      10
-	tree_mon 20, AIPOM,      10
+	tree_mon 65, TOKOMON,    10
+	tree_mon 15, GAZIMON,    10
+	tree_mon 20, HAWKMON,    10
 	db -1
 	; rare
-	tree_mon 60, SPEAROW,    10
-	tree_mon 30, HERACROSS,  10
-	tree_mon 10, MEOWTH,     10
+	tree_mon 60, TOKOMON,    10
+	tree_mon 30, SHADRAMON,  10
+	tree_mon 10, GABUMON,    10
 	db -1
 
 TreeMonSet_Route:
 	tree_mon 50, POROMON,    10
-	tree_mon 15, SPINARAK,   10
-	tree_mon 15, LEDYBA,     10
-	tree_mon 20, EXEGGCUTE,  10
+	tree_mon 15, KOKOMON,    10
+	tree_mon 15, GUMMYMON,   10
+	tree_mon 20, CHUUMON,    10
 	db -1
 	; rare
 	tree_mon 40, MURKROW,    10
-	tree_mon 40, PINECO,     10
-	tree_mon 20, EXEGGCUTE,  10
+	tree_mon 40, FANBEEMON,  10
+	tree_mon 20, CHUUMON,    10
 	db -1
 
 TreeMonSet_Kanto:
 	tree_mon 65, POROMON,    10
-	tree_mon 15, EKANS,      10
-	tree_mon 20, EXEGGCUTE,  10
+	tree_mon 15, GAZIMON,    10
+	tree_mon 20, CHUUMON,    10
 	db -1
 	; rare
 	tree_mon 40, MURKROW,    10
-	tree_mon 40, PINECO,     10
-	tree_mon 20, EXEGGCUTE,  10
+	tree_mon 40, FANBEEMON,  10
+	tree_mon 20, CHUUMON,    10
 	db -1
 
 TreeMonSet_Lake:
 	tree_mon 65, POROMON,    10
-	tree_mon 15, VENONAT,    10
-	tree_mon 20, EXEGGCUTE,  10
+	tree_mon 15, KUNEMON,    10
+	tree_mon 20, CHUUMON,    10
 	db -1
 	; rare
 	tree_mon 50, POROMON,    10
-	tree_mon 30, PINECO,     10
-	tree_mon 20, EXEGGCUTE,  10
+	tree_mon 30, FANBEEMON,  10
+	tree_mon 20, CHUUMON,    10
 	db -1
 
 TreeMonSet_Forest:
 	tree_mon 50, POROMON,    10
-	tree_mon 30, PINECO,     10
-	tree_mon 10, NOCTOWL,    10
-	tree_mon  5, BUTTERFREE, 10
-	tree_mon  5, BEEDRILL,   10
+	tree_mon 30, FANBEEMON,  10
+	tree_mon 10, HAWKMON,    10
+	tree_mon  5, STINGMON,   10
+	tree_mon  5, KABUTRIMON, 10
 	db -1
 	; rare
 	tree_mon 60, POROMON,    10
-	tree_mon 15, WORMMON,    10
-	tree_mon 15, WEEDLE,     10
-	tree_mon  5, METAPOD,    10
-	tree_mon  5, KAKUNA,     10
+	tree_mon 15, MINOMON,    10
+	tree_mon 15, NYAROMON,   10
+	tree_mon  5, WORMMON,    10
+	tree_mon  5, TENTOMON,   10
 	db -1
 
 TreeMonSet_Apricorns:
-	tree_mon 50, SPEAROW,               10
-	tree_mon 20, EKANS,                 10
-	tree_mon 20, AIPOM,                 10
-	tree_mon 10, VOLTORB, HISUIAN_FORM, 10
+	tree_mon 50, TOKOMON,               10
+	tree_mon 20, GAZIMON,               10
+	tree_mon 20, HAWKMON,               10
+	tree_mon 10, KERAMON, PLAIN_FORM,   10
 	db -1
 	; rare
-	tree_mon 40, SPEAROW,               10
-	tree_mon 20, VOLTORB, HISUIAN_FORM, 10
-	tree_mon 20, HERACROSS,             10
-	tree_mon 20, MEOWTH,                10
+	tree_mon 40, TOKOMON,               10
+	tree_mon 20, KERAMON, PLAIN_FORM,   10
+	tree_mon 20, SHADRAMON,             10
+	tree_mon 20, GABUMON,               10
 	db -1
 
 TreeMonSet_NoisyForest:
-	tree_mon 60, PINECO,                  LEVEL_FROM_BADGES - 3
-	tree_mon  5, FORRETRESS,              LEVEL_FROM_BADGES + 2
-	tree_mon 35, ELECTRODE, HISUIAN_FORM, LEVEL_FROM_BADGES + 0
+	tree_mon 60, FANBEEMON,               LEVEL_FROM_BADGES - 3
+	tree_mon  5, WASPMON,                 LEVEL_FROM_BADGES + 2
+	tree_mon 35, DIABOROMON, HISUIAN_FORM, LEVEL_FROM_BADGES + 0
 	db -1
 	; rare
-	tree_mon 60, ELECTRODE, HISUIAN_FORM, LEVEL_FROM_BADGES + 0
-	tree_mon 30, PINECO,                  LEVEL_FROM_BADGES - 2
-	tree_mon 10, FORRETRESS,              LEVEL_FROM_BADGES + 3
+	tree_mon 60, DIABOROMON, HISUIAN_FORM, LEVEL_FROM_BADGES + 0
+	tree_mon 30, FANBEEMON,               LEVEL_FROM_BADGES - 2
+	tree_mon 10, WASPMON,                 LEVEL_FROM_BADGES + 3
 	db -1
 
 TreeMonSet_Rock:
-	tree_mon 70, KRABBY,     15
-	tree_mon 25, GEODUDE,    15
-	tree_mon  5, SHUCKLE,    15
+	tree_mon 70, CRABMON,    15
+	tree_mon 25, GOTSUMON,   15
+	tree_mon  5, SHAKKOUMON, 15
 	db -1

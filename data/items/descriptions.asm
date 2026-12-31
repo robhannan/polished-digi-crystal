@@ -1006,7 +1006,7 @@ BerserkGeneDesc:
 	done
 
 LightBallDesc:
-	text "Boost Pikachu's"
+	text "Boost Gatomon's"
 	next "Attack and Sp.Atk."
 	done
 
@@ -1016,13 +1016,13 @@ LeekDesc:
 	done
 
 ThickClubDesc:
-	text "Boost Cubone's and"
-	next "Marowak's Attack."
+	text "Boost Hawkmon's and"
+	next "Coelamon's Attack."
 	done
 
 LuckyPunchDesc:
 	text "Ups critical hit"
-	next "ratio of Chansey."
+	next "ratio of Eater."
 	done
 
 MetalPowderDesc:
@@ -1402,8 +1402,8 @@ FlowerMailDesc:
 	done
 
 SurfMailDesc:
-	text "Lapras-print Mail."
-	next "(Hold)"
+	text "Seadramon-print"
+	next "Mail. (Hold)"
 	done
 
 LiteBlueMailDesc:

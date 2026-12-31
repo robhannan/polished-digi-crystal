@@ -42,7 +42,7 @@ BugCatchingContestant1AScript:
 BugCatchingContestant2AScript:
 	jumpthistextfaceplayer
 
-	text "Lou: My Parasect"
+	text "Lou: My Birdramon"
 	line "puts #mon to"
 	cont "sleep with Spore."
 	done
@@ -70,7 +70,8 @@ BugCatchingContestant5AScript:
 	jumpthistextfaceplayer
 
 	text "Benny: Ssh! You'll"
-	line "scare off Scyther."
+	line "scare off"
+	cont "Kuwagamon."
 
 	para "I'll talk to you"
 	line "later."

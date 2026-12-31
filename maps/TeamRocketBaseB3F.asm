@@ -432,7 +432,7 @@ GruntF5AfterBattleText:
 	text "The password to"
 	line "the boss's room is"
 
-	para "SlowpokeTail."
+	para "OtamamonTail."
 
 	para "But it's useless"
 	line "unless you have"
@@ -469,7 +469,7 @@ GruntM28AfterBattleText:
 	line "the boss's room…"
 
 	para "Uh…, I think it is"
-	line "Tsunomon Tail."
+	line "Gabumon Tail."
 	done
 
 RocketScientistRossSeenText:

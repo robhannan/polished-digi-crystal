@@ -9,23 +9,23 @@ AsleepTreeMons:
 	assert_table_length NUM_DAYTIMES
 .Nite
 .Eve
+	dp MINOMON
 	dp WORMMON
-	dp METAPOD
-	dp BUTTERFREE
-	dp WEEDLE
-	dp KAKUNA
-	dp BEEDRILL
-	dp SPEAROW
-	dp EKANS
-	dp EXEGGCUTE
-	dp LEDYBA
+	dp STINGMON
+	dp NYAROMON
+	dp TENTOMON
+	dp KABUTRIMON
+	dp TOKOMON
+	dp GAZIMON
+	dp CHUUMON
+	dp GUMMYMON
 	db 0 ; end
 
 .Morn
 .Day
-	dp VENONAT
+	dp KUNEMON
 	dp POROMON
-	dp NOCTOWL
-	dp SPINARAK
-	dp HERACROSS
+	dp HAWKMON
+	dp KOKOMON
+	dp SHADRAMON
 	db 0 ; end

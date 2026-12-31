@@ -1464,13 +1464,13 @@ MACRO species_battle_item
 ENDM
 
 .ValidBattleItemTable:
-	species_battle_item LIGHT_BALL, PIKACHU
-	species_battle_item LEEK, FARFETCH_D
+	species_battle_item LIGHT_BALL, GATOMON
+	species_battle_item LEEK, ANDROMON
 	species_battle_item LEEK, SIRFETCH_D
-	species_battle_item LUCKY_PUNCH, CHANSEY
+	species_battle_item LUCKY_PUNCH, EATER
 	species_battle_item QUICK_POWDER, DITTO
-	species_battle_item THICK_CLUB, CUBONE
-	species_battle_item THICK_CLUB, MAROWAK
+	species_battle_item THICK_CLUB, SABRLEOMON
+	species_battle_item THICK_CLUB, MTLSEADRMN
 	db -1
 
 OpponentCanLoseItem:

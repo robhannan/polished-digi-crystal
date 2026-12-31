@@ -37,7 +37,7 @@ CeladonDeptStoreRoofGameboyKid2Script:
 
 .Text:
 	text "Yay! I'm finally"
-	line "getting a Porygon!"
+	line "getting a Porymon!"
 
 	para "I'm no good at the"
 	line "slots, so I could"

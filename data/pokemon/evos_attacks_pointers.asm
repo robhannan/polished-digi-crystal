@@ -4,155 +4,155 @@
 
 EvosAttacksPointers::
 	table_width 2
-	dw BulbasaurEvosAttacks
-	dw IvysaurEvosAttacks
-	dw VenusaurEvosAttacks
-	dw CharmanderEvosAttacks
-	dw CharmeleonEvosAttacks
-	dw CharizardEvosAttacks
-	dw SquirtleEvosAttacks
-	dw WartortleEvosAttacks
-	dw BlastoiseEvosAttacks
+	dw NyokomonEvosAttacks
+	dw PunimonEvosAttacks
+	dw BotamonEvosAttacks
+	dw GuilmonEvosAttacks
+	dw GrowlmonEvosAttacks
+	dw TyrannomonEvosAttacks
+	dw GarurumonEvosAttacks
+	dw WrgarurmonEvosAttacks
+	dw ShellmonEvosAttacks
+	dw MinomonEvosAttacks
 	dw WormmonEvosAttacks
-	dw MetapodEvosAttacks
-	dw ButterfreeEvosAttacks
-	dw WeedleEvosAttacks
-	dw KakunaEvosAttacks
-	dw BeedrillEvosAttacks
-	dw PidgeyEvosAttacks
-	dw PidgeottoEvosAttacks
-	dw PidgeotEvosAttacks
-	dw PunimonPlainEvosAttacks
-	dw TsunomonPlainEvosAttacks
-	dw SpearowEvosAttacks
-	dw FearowEvosAttacks
-	dw EkansEvosAttacks
-	dw ArbokEvosAttacks
-	dw PikachuEvosAttacks
-	dw RaichuPlainEvosAttacks
-	dw SandshrewPlainEvosAttacks
-	dw SandslashPlainEvosAttacks
-	dw NidoranFEvosAttacks
-	dw NidorinaEvosAttacks
-	dw NidoqueenEvosAttacks
-	dw NidoranMEvosAttacks
-	dw NidorinoEvosAttacks
-	dw NidokingEvosAttacks
-	dw ClefairyEvosAttacks
-	dw ClefableEvosAttacks
-	dw VulpixPlainEvosAttacks
-	dw NinetalesPlainEvosAttacks
-	dw JigglypuffEvosAttacks
-	dw WigglytuffEvosAttacks
-	dw ZubatEvosAttacks
-	dw GolbatEvosAttacks
-	dw OddishEvosAttacks
-	dw GloomEvosAttacks
-	dw VileplumeEvosAttacks
-	dw ParasEvosAttacks
-	dw ParasectEvosAttacks
-	dw VenonatEvosAttacks
-	dw VenomothEvosAttacks
-	dw DiglettPlainEvosAttacks
-	dw DugtrioPlainEvosAttacks
-	dw MeowthPlainEvosAttacks
-	dw PersianPlainEvosAttacks
-	dw PsyduckEvosAttacks
-	dw GolduckEvosAttacks
-	dw MankeyEvosAttacks
-	dw PrimeapeEvosAttacks
-	dw GrowlithePlainEvosAttacks
-	dw ArcaninePlainEvosAttacks
-	dw PoliwagEvosAttacks
-	dw PoliwhirlEvosAttacks
-	dw PoliwrathEvosAttacks
-	dw AbraEvosAttacks
-	dw KadabraEvosAttacks
-	dw AlakazamEvosAttacks
-	dw MachopEvosAttacks
-	dw MachokeEvosAttacks
-	dw MachampEvosAttacks
-	dw BellsproutEvosAttacks
-	dw WeepinbellEvosAttacks
-	dw VictreebelEvosAttacks
-	dw TentacoolEvosAttacks
-	dw TentacruelEvosAttacks
-	dw GeodudePlainEvosAttacks
-	dw GravelerPlainEvosAttacks
-	dw GolemPlainEvosAttacks
-	dw PonytaPlainEvosAttacks
-	dw RapidashPlainEvosAttacks
-	dw SlowpokePlainEvosAttacks
-	dw SlowbroPlainEvosAttacks
-	dw MagnemiteEvosAttacks
-	dw MagnetonEvosAttacks
-	dw FarfetchDPlainEvosAttacks
-	dw DoduoEvosAttacks
-	dw DodrioEvosAttacks
-	dw SeelEvosAttacks
-	dw DewgongEvosAttacks
-	dw GrimerPlainEvosAttacks
-	dw MukPlainEvosAttacks
-	dw ShellderEvosAttacks
-	dw CloysterEvosAttacks
+	dw StingmonEvosAttacks
+	dw NyaromonEvosAttacks
+	dw TentomonEvosAttacks
+	dw KabutrimonEvosAttacks
+	dw MkabutrmonEvosAttacks
+	dw AngemonEvosAttacks
+	dw PegasusmonEvosAttacks
+	dw MotimonPlainEvosAttacks
+	dw GabumonPlainEvosAttacks
+	dw TokomonEvosAttacks
+	dw PatamonEvosAttacks
+	dw GazimonEvosAttacks
+	dw EtemonEvosAttacks
+	dw GatomonEvosAttacks
+	dw AngewomonPlainEvosAttacks
+	dw NefertimonPlainEvosAttacks
+	dw MammothmonPlainEvosAttacks
+	dw MegadramonEvosAttacks
+	dw RapidmonEvosAttacks
+	dw AntylamonEvosAttacks
+	dw MgnangemonEvosAttacks
+	dw OkuwamonEvosAttacks
+	dw WrgrowlmonEvosAttacks
+	dw MchndramonEvosAttacks
+	dw MtltyrnmonEvosAttacks
+	dw GkuwagamonPlainEvosAttacks
+	dw ValkyrimonPlainEvosAttacks
+	dw CandlemonEvosAttacks
+	dw MeramonEvosAttacks
+	dw PagumonEvosAttacks
+	dw DmidevimonEvosAttacks
+	dw GoblimonEvosAttacks
+	dw OgremonEvosAttacks
+	dw HkabutrmonEvosAttacks
+	dw MushroomonEvosAttacks
+	dw PhoenixmonEvosAttacks
+	dw KunemonEvosAttacks
+	dw VikemonEvosAttacks
+	dw RosemonPlainEvosAttacks
+	dw WargreymonPlainEvosAttacks
+	dw MtlgarurmnPlainEvosAttacks
+	dw OmnimonPlainEvosAttacks
+	dw SeraphimonEvosAttacks
+	dw HolydramonEvosAttacks
+	dw OphanimonEvosAttacks
+	dw GallantmonEvosAttacks
+	dw RenamonPlainEvosAttacks
+	dw KyubimonPlainEvosAttacks
+	dw BetamonEvosAttacks
+	dw TaomonEvosAttacks
+	dw SakuyamonEvosAttacks
+	dw WizardmonEvosAttacks
+	dw PhantomonEvosAttacks
+	dw MgargomonEvosAttacks
+	dw MegidramonEvosAttacks
+	dw StrkdramonEvosAttacks
+	dw CybrdramonEvosAttacks
+	dw LalamonEvosAttacks
+	dw WoodmonEvosAttacks
+	dw CherrymonEvosAttacks
+	dw UveedramonEvosAttacks
+	dw PlesiomonEvosAttacks
+	dw GotsumonPlainEvosAttacks
+	dw MonocromonPlainEvosAttacks
+	dw GolemonPlainEvosAttacks
+	dw TriceramonPlainEvosAttacks
+	dw SklgreymonPlainEvosAttacks
+	dw OtamamonPlainEvosAttacks
+	dw GekomonPlainEvosAttacks
+	dw HagurumonEvosAttacks
+	dw GuardromonEvosAttacks
+	dw AndromonPlainEvosAttacks
+	dw ShgngkomonEvosAttacks
+	dw CherubimonEvosAttacks
+	dw AlgomonEvosAttacks
+	dw WhamonEvosAttacks
+	dw NumemonPlainEvosAttacks
+	dw RaremonPlainEvosAttacks
+	dw DatamonEvosAttacks
+	dw MtletemonEvosAttacks
 	dw TsumemonEvosAttacks
 	dw KeramonEvosAttacks
-	dw InfermonEvosAttacks
-	dw OnixEvosAttacks
-	dw DrowzeeEvosAttacks
-	dw HypnoEvosAttacks
-	dw KrabbyEvosAttacks
-	dw KinglerEvosAttacks
-	dw VoltorbPlainEvosAttacks
-	dw ElectrodePlainEvosAttacks
-	dw ExeggcuteEvosAttacks
-	dw ExeggutorPlainEvosAttacks
-	dw CuboneEvosAttacks
-	dw MarowakPlainEvosAttacks
-	dw HitmonleeEvosAttacks
-	dw HitmonchanEvosAttacks
-	dw LickitungEvosAttacks
-	dw KoffingEvosAttacks
-	dw WeezingPlainEvosAttacks
-	dw RhyhornEvosAttacks
-	dw RhydonEvosAttacks
-	dw ChanseyEvosAttacks
-	dw TangelaEvosAttacks
+	dw KrysalimonEvosAttacks
+	dw ArmdilomonEvosAttacks
+	dw TapirmonEvosAttacks
+	dw BoarmonEvosAttacks
+	dw CrabmonEvosAttacks
+	dw CoelamonEvosAttacks
+	dw InfermonPlainEvosAttacks
+	dw DiaboromonPlainEvosAttacks
+	dw ChuumonEvosAttacks
+	dw DigmonPlainEvosAttacks
+	dw SabrleomonEvosAttacks
+	dw MtlseadrmnPlainEvosAttacks
+	dw SukemonEvosAttacks
+	dw CoralmonEvosAttacks
+	dw GesomonEvosAttacks
+	dw LadydvimonEvosAttacks
+	dw MyotismonPlainEvosAttacks
+	dw MrnkimeramEvosAttacks
+	dw ApocalymonEvosAttacks
+	dw EaterEvosAttacks
+	dw ShurimonEvosAttacks
 	dw KangaskhanEvosAttacks
 	dw HorseaEvosAttacks
 	dw SeadraEvosAttacks
-	dw GoldeenEvosAttacks
+	dw GizamonEvosAttacks
 	dw SeakingEvosAttacks
 	dw StaryuEvosAttacks
 	dw StarmieEvosAttacks
 	dw MrMimePlainEvosAttacks
-	dw ScytherEvosAttacks
+	dw KuwagamonEvosAttacks
 	dw JynxEvosAttacks
 	dw ElectabuzzEvosAttacks
 	dw MagmarEvosAttacks
 	dw PinsirEvosAttacks
 	dw TaurosPlainEvosAttacks
-	dw MagikarpEvosAttacks
+	dw SwimmonEvosAttacks
 	dw GyaradosEvosAttacks
-	dw LaprasEvosAttacks
+	dw SeadramonEvosAttacks
 	dw DittoEvosAttacks
 	dw EeveeEvosAttacks
 	dw VaporeonEvosAttacks
 	dw JolteonEvosAttacks
 	dw FlareonEvosAttacks
-	dw PorygonEvosAttacks
+	dw PorymonEvosAttacks
 	dw OmanyteEvosAttacks
 	dw OmastarEvosAttacks
 	dw KabutoEvosAttacks
 	dw KabutopsEvosAttacks
 	dw AerodactylEvosAttacks
 	dw SnorlaxEvosAttacks
-	dw ArticunoPlainEvosAttacks
-	dw ZapdosPlainEvosAttacks
-	dw MoltresPlainEvosAttacks
+	dw MileniumonPlainEvosAttacks
+	dw MmileniumnPlainEvosAttacks
+	dw ZmileniumnPlainEvosAttacks
 	dw DratiniEvosAttacks
 	dw DragonairEvosAttacks
-	dw DragoniteEvosAttacks
+	dw KimeramonEvosAttacks
 	dw MewtwoEvosAttacks
 	dw MewEvosAttacks
 	dw TanemonEvosAttacks
@@ -160,40 +160,40 @@ EvosAttacksPointers::
 	dw TogemonEvosAttacks
 	dw KoromonEvosAttacks
 	dw AgumonEvosAttacks
-	dw TyphlosionPlainEvosAttacks
+	dw GreymonPlainEvosAttacks
 	dw BukamonEvosAttacks
 	dw GomamonEvosAttacks
-	dw FeraligatrEvosAttacks
-	dw SentretEvosAttacks
-	dw FurretEvosAttacks
+	dw IkkakumonEvosAttacks
+	dw TsunomonEvosAttacks
+	dw SalamonEvosAttacks
 	dw PoromonEvosAttacks
-	dw NoctowlEvosAttacks
-	dw LedybaEvosAttacks
-	dw LedianEvosAttacks
-	dw SpinarakEvosAttacks
-	dw AriadosEvosAttacks
-	dw CrobatEvosAttacks
-	dw ChinchouEvosAttacks
-	dw LanturnEvosAttacks
-	dw PichuEvosAttacks
-	dw CleffaEvosAttacks
-	dw IgglybuffEvosAttacks
+	dw HawkmonEvosAttacks
+	dw GummymonEvosAttacks
+	dw TerriermonEvosAttacks
+	dw KokomonEvosAttacks
+	dw LopmonEvosAttacks
+	dw DevimonEvosAttacks
+	dw EndigomonEvosAttacks
+	dw ZudomonEvosAttacks
+	dw MtlgreymonEvosAttacks
+	dw GargomonEvosAttacks
+	dw LilymonEvosAttacks
 	dw DemiveemonEvosAttacks
 	dw VeemonEvosAttacks
 	dw VeedramonEvosAttacks
 	dw ExveemonEvosAttacks
 	dw FlamedrmonEvosAttacks
 	dw RaidramonEvosAttacks
-	dw AmpharosEvosAttacks
-	dw BellossomEvosAttacks
-	dw MarillEvosAttacks
-	dw AzumarillEvosAttacks
-	dw SudowoodoEvosAttacks
-	dw PolitoedEvosAttacks
-	dw HoppipEvosAttacks
-	dw SkiploomEvosAttacks
-	dw JumpluffEvosAttacks
-	dw AipomEvosAttacks
+	dw PaildramonEvosAttacks
+	dw DinobeemonEvosAttacks
+	dw ImpdrmondmEvosAttacks
+	dw ImpdrmonfmEvosAttacks
+	dw MagnamonEvosAttacks
+	dw AerovdrmonEvosAttacks
+	dw YokomonEvosAttacks
+	dw BiyomonEvosAttacks
+	dw BirdramonEvosAttacks
+	dw GarudamonEvosAttacks
 	dw SunkernEvosAttacks
 	dw SunfloraEvosAttacks
 	dw YanmaEvosAttacks
@@ -207,54 +207,54 @@ EvosAttacksPointers::
 	dw UnownEvosAttacks
 	dw WobbuffetEvosAttacks
 	dw GirafarigEvosAttacks
-	dw PinecoEvosAttacks
-	dw ForretressEvosAttacks
-	dw DunsparceEvosAttacks
+	dw FanbeemonEvosAttacks
+	dw WaspmonEvosAttacks
+	dw KudamonEvosAttacks
 	dw GligarEvosAttacks
-	dw SteelixEvosAttacks
-	dw SnubbullEvosAttacks
-	dw GranbullEvosAttacks
-	dw QwilfishPlainEvosAttacks
-	dw ScizorEvosAttacks
-	dw ShuckleEvosAttacks
-	dw HeracrossEvosAttacks
-	dw SneaselPlainEvosAttacks
-	dw TeddiursaEvosAttacks
-	dw UrsaringEvosAttacks
-	dw SlugmaEvosAttacks
+	dw AnkylomonEvosAttacks
+	dw ElecmonEvosAttacks
+	dw LeomonEvosAttacks
+	dw SubmarimonPlainEvosAttacks
+	dw HunybeemonEvosAttacks
+	dw ShakkoumonEvosAttacks
+	dw ShadramonEvosAttacks
+	dw SilphymonPlainEvosAttacks
+	dw ImpmonEvosAttacks
+	dw MonzaemonEvosAttacks
+	dw MseadramonEvosAttacks
 	dw MagcargoEvosAttacks
-	dw SwinubEvosAttacks
+	dw FrigimonEvosAttacks
 	dw PiloswineEvosAttacks
 	dw CorsolaPlainEvosAttacks
 	dw RemoraidEvosAttacks
 	dw OctilleryEvosAttacks
 	dw DelibirdEvosAttacks
 	dw MantineEvosAttacks
-	dw SkarmoryEvosAttacks
+	dw HalsemonEvosAttacks
 	dw HoundourEvosAttacks
 	dw HoundoomEvosAttacks
 	dw KingdraEvosAttacks
 	dw PhanpyEvosAttacks
 	dw DonphanEvosAttacks
-	dw Porygon2EvosAttacks
+	dw WarporymonEvosAttacks
 	dw StantlerEvosAttacks
 	dw SmeargleEvosAttacks
-	dw TyrogueEvosAttacks
+	dw KuramonEvosAttacks
 	dw HitmontopEvosAttacks
-	dw SmoochumEvosAttacks
-	dw ElekidEvosAttacks
-	dw MagbyEvosAttacks
+	dw FloramonEvosAttacks
+	dw KiwimonEvosAttacks
+	dw ParrotmonEvosAttacks
 	dw MiltankEvosAttacks
 	dw BlisseyEvosAttacks
 	dw RaikouEvosAttacks
 	dw EnteiEvosAttacks
-	dw SuicuneEvosAttacks
+	dw BaihumonEvosAttacks
 	dw LarvitarEvosAttacks
 	dw PupitarEvosAttacks
-	dw TyranitarEvosAttacks
-	dw LugiaEvosAttacks
-	dw HoOhEvosAttacks
-	dw CelebiEvosAttacks
+	dw EbonwumonEvosAttacks
+	dw AzulongmonEvosAttacks
+	dw ZhuqiaomonEvosAttacks
+	dw HanglngmonEvosAttacks
 	dw AzurillEvosAttacks
 	dw WynautEvosAttacks
 	dw AmbipomEvosAttacks
@@ -303,46 +303,46 @@ EvosAttacksPointers::
 
 	dw DudunsparceEvosAttacks
 
-	dw PunimonAlolanEvosAttacks
-	dw TsunomonPlainEvosAttacks ; TsunomonAlolan
-	dw RaichuAlolanEvosAttacks
-	dw SandshrewAlolanEvosAttacks
-	dw SandslashAlolanEvosAttacks
-	dw VulpixAlolanEvosAttacks
-	dw NinetalesAlolanEvosAttacks
-	dw DiglettAlolanEvosAttacks
-	dw DugtrioAlolanEvosAttacks
-	dw MeowthAlolanEvosAttacks
-	dw PersianAlolanEvosAttacks
-	dw GeodudeAlolanEvosAttacks
-	dw GravelerAlolanEvosAttacks
-	dw GolemAlolanEvosAttacks
-	dw GrimerAlolanEvosAttacks
-	dw MukAlolanEvosAttacks
-	dw ExeggutorAlolanEvosAttacks
-	dw MarowakAlolanEvosAttacks
+	dw MotimonAlolanEvosAttacks
+	dw GabumonPlainEvosAttacks  ; GabumonAlolan
+	dw AngewomonAlolanEvosAttacks
+	dw NefertimonAlolanEvosAttacks
+	dw MammothmonAlolanEvosAttacks
+	dw GkuwagamonAlolanEvosAttacks
+	dw ValkyrimonAlolanEvosAttacks
+	dw RosemonAlolanEvosAttacks
+	dw WargreymonAlolanEvosAttacks
+	dw MtlgarurmnAlolanEvosAttacks
+	dw OmnimonAlolanEvosAttacks
+	dw GotsumonAlolanEvosAttacks
+	dw MonocromonAlolanEvosAttacks
+	dw GolemonAlolanEvosAttacks
+	dw NumemonAlolanEvosAttacks
+	dw RaremonAlolanEvosAttacks
+	dw DigmonAlolanEvosAttacks
+	dw MtlseadrmnAlolanEvosAttacks
 
-	dw MeowthGalarianEvosAttacks
-	dw PonytaGalarianEvosAttacks
-	dw RapidashGalarianEvosAttacks
-	dw SlowpokeGalarianEvosAttacks
-	dw SlowbroGalarianEvosAttacks
-	dw FarfetchDGalarianEvosAttacks
-	dw WeezingGalarianEvosAttacks
+	dw MtlgarurmnGalarianEvosAttacks
+	dw TriceramonGalarianEvosAttacks
+	dw SklgreymonGalarianEvosAttacks
+	dw OtamamonGalarianEvosAttacks
+	dw GekomonGalarianEvosAttacks
+	dw AndromonGalarianEvosAttacks
+	dw MyotismonGalarianEvosAttacks
 	dw MrMimeGalarianEvosAttacks
-	dw ArticunoGalarianEvosAttacks
-	dw ZapdosGalarianEvosAttacks
-	dw MoltresGalarianEvosAttacks
+	dw MileniumonGalarianEvosAttacks
+	dw MmileniumnGalarianEvosAttacks
+	dw ZmileniumnGalarianEvosAttacks
 	dw SlowkingGalarianEvosAttacks
 	dw CorsolaGalarianEvosAttacks
 
-	dw GrowlitheHisuianEvosAttacks
-	dw ArcanineHisuianEvosAttacks
-	dw VoltorbHisuianEvosAttacks
-	dw ElectrodeHisuianEvosAttacks
-	dw TyphlosionHisuianEvosAttacks
-	dw QwilfishHisuianEvosAttacks
-	dw SneaselHisuianEvosAttacks
+	dw RenamonHisuianEvosAttacks
+	dw KyubimonHisuianEvosAttacks
+	dw InfermonHisuianEvosAttacks
+	dw DiaboromonHisuianEvosAttacks
+	dw GreymonHisuianEvosAttacks
+	dw SubmarimonHisuianEvosAttacks
+	dw SilphymonHisuianEvosAttacks
 
 	dw WooperPaldeanEvosAttacks
 	dw TaurosPaldeanEvosAttacks

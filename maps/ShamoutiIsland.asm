@@ -24,7 +24,7 @@ ShamoutiIsland_MapScriptHeader:
 	object_event 16,  7, SPRITE_BLANK_FRUIT, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, ObjectEvent, EVENT_SHAMOUTI_ISLAND_ALOLAN_EXEGGUTOR
 	fruittree_event 34, 13, FRUITTREE_SHAMOUTI_ISLAND, FIGY_BERRY, PAL_NPC_BROWN
 	object_event 24, 14, SPRITE_AROMA_LADY, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, ShamoutiIslandWilhomenaScript, EVENT_SHAMOUTI_ISLAND_WILHOMENA
-	pokemon_event 25, 14, MARILL, SPRITEMOVEDATA_POKEMON, -1, PAL_MON_WHITE_BLUE, ShamoutiIslandPikabluText, EVENT_SHAMOUTI_ISLAND_WILHOMENA
+	pokemon_event 25, 14, VEEMON, SPRITEMOVEDATA_POKEMON, -1, PAL_MON_WHITE_BLUE, ShamoutiIslandPikabluText, EVENT_SHAMOUTI_ISLAND_WILHOMENA
 	object_event 20,  2, SPRITE_FAT_GUY, SPRITEMOVEDATA_SPINCLOCKWISE, 0, 0, (1 << DAY), PAL_NPC_BROWN, OBJECTTYPE_COMMAND, jumptextfaceplayer, ShamoutiIslandFisherText, -1
 	object_event 23,  2, SPRITE_FAT_GUY, SPRITEMOVEDATA_SPINCOUNTERCLOCKWISE, 0, 0, (1 << DAY), PAL_NPC_BROWN, OBJECTTYPE_COMMAND, jumptextfaceplayer, ShamoutiIslandFisherText, -1
 	object_event 12, 15, SPRITE_GRAMPS, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, 0, OBJECTTYPE_SCRIPT, 0, ShamoutiIslandGrampsScript, -1
@@ -57,11 +57,11 @@ ShamoutiIslandAlolanExeggutorScript:
 	applyonemovement SHAMOUTIISLAND_ALOLAN_EXEGGUTOR, exeggutor_shake
 	opentext
 	writetext .WokeUpText
-	cry EXEGGUTOR, ALOLAN_FORM
+	cry DIGMON, ALOLAN_FORM
 	pause 15
 	closetext
 	loadvar VAR_BATTLETYPE, BATTLETYPE_FORCEITEM
-	loadwildmon EXEGGUTOR, ALOLAN_FORM, 60
+	loadwildmon DIGMON, ALOLAN_FORM, 60
 	startbattle
 	disappear SHAMOUTIISLAND_ALOLAN_EXEGGUTOR
 	disappear SHAMOUTIISLAND_ALOLAN_EXEGGUTOR_HEAD
@@ -99,7 +99,7 @@ ShamoutiIslandWilhomenaScript:
 	jumpthisopenedtext
 
 .Text2:
-	text "A shiny Pikachu"
+	text "A shiny Gatomon"
 	line "would be a real"
 	cont "“Pikablu”."
 
@@ -107,7 +107,7 @@ ShamoutiIslandWilhomenaScript:
 	line "one, but I'm very"
 
 	para "happy with my"
-	line "little Marill."
+	line "little Veemon."
 	done
 
 .Text1:

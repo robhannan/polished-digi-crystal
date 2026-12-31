@@ -18,10 +18,10 @@ BurnedTowerB1F_MapScriptHeader:
 	def_object_events
 	pokemon_event  7,  3, RAIKOU, SPRITEMOVEDATA_POKEMON, -1, PAL_MON_WHITE_YELLOW, ClearText, EVENT_BURNED_TOWER_B1F_BEASTS_1
 	pokemon_event 12,  3, ENTEI, SPRITEMOVEDATA_POKEMON, -1, PAL_MON_TAN_RED, ClearText, EVENT_BURNED_TOWER_B1F_BEASTS_1
-	pokemon_event 10,  4, SUICUNE, SPRITEMOVEDATA_POKEMON, -1, PAL_MON_WHITE_AZURE, ClearText, EVENT_BURNED_TOWER_B1F_BEASTS_1
+	pokemon_event 10,  4, BAIHUMON, SPRITEMOVEDATA_POKEMON, -1, PAL_MON_WHITE_AZURE, ClearText, EVENT_BURNED_TOWER_B1F_BEASTS_1
 	pokemon_event  7,  3, RAIKOU, SPRITEMOVEDATA_STILL, -1, PAL_MON_LITEGRAY_GRAY, ClearText, EVENT_BURNED_TOWER_B1F_BEASTS_2
 	pokemon_event 12,  3, ENTEI, SPRITEMOVEDATA_STILL, -1, PAL_MON_LITEGRAY_GRAY, ClearText, EVENT_BURNED_TOWER_B1F_BEASTS_2
-	pokemon_event 10,  4, SUICUNE, SPRITEMOVEDATA_STILL, -1, PAL_MON_LITEGRAY_GRAY, ClearText, EVENT_BURNED_TOWER_B1F_BEASTS_2
+	pokemon_event 10,  4, BAIHUMON, SPRITEMOVEDATA_STILL, -1, PAL_MON_LITEGRAY_GRAY, ClearText, EVENT_BURNED_TOWER_B1F_BEASTS_2
 	object_event 10, 12, SPRITE_EUSINE, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, 0, OBJECTTYPE_SCRIPT, 0, BurnedTowerB1FEusine, EVENT_EUSINE_IN_BURNED_TOWER
 	strengthboulder_event 17, 8
 	tmhmball_event 16,  4, TM_FLAME_CHARGE, EVENT_BURNED_TOWER_B1F_TM_FLAME_CHARGE
@@ -62,7 +62,7 @@ ReleaseTheBeasts:
 	pause 5
 	disappear BURNEDTOWERB1F_SUICUNE2
 	pause 15
-	cry SUICUNE
+	cry BAIHUMON
 	pause 15
 	playsound SFX_WARP_FROM
 	turnobject PLAYER, LEFT
@@ -83,7 +83,7 @@ ReleaseTheBeasts:
 	applymovement BURNEDTOWERB1F_SUICUNE1, BurnedTowerSuicuneMovement2
 	turnobject PLAYER, UP
 	pause 20
-	cry SUICUNE
+	cry BAIHUMON
 	pause 30
 	playsound SFX_WARP_FROM
 	applymovement BURNEDTOWERB1F_SUICUNE1, BurnedTowerSuicuneMovement3
@@ -187,14 +187,14 @@ BurnedTowerB1FEusineText:
 
 	para "I was shocked!"
 
-	para "Suicune raced by"
+	para "Baihumon raced by"
 	line "like a blur, right"
 
 	para "in front of my"
 	line "eyes!"
 
 	para "For ten years I"
-	line "chased Suicune,"
+	line "chased Baihumon,"
 
 	para "and I finally got"
 	line "to see it."
@@ -216,7 +216,7 @@ BurnedTowerB1FEusineText:
 	line "get close."
 
 	para "I'm going to track"
-	line "Suicune."
+	line "Baihumon."
 
 	para "<PLAYER>, let's"
 	line "meet again!"

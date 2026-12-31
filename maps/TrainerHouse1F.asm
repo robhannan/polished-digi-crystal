@@ -144,7 +144,8 @@ TrainerHouseIllegibleText:
 	line "A strategy memo?"
 
 	para "This writing looks"
-	line "like Onix tracks…"
+	line "like Armdilomon"
+	cont "tracks…"
 
 	para "It's completely"
 	line "illegible…"

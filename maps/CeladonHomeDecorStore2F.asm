@@ -96,7 +96,7 @@ CeladonHomeDecorStore2FClerkScript:
 	db 4 ; items
 	db "Pink      ¥62000@"
 	db "PolkaDot  ¥94000@"
-	db "Pikachu  ¥126000@"
+	db "Gatomon  ¥126000@"
 	db "Cancel@"
 
 CeladonHomeDecorStore2FClerkText:
@@ -127,11 +127,11 @@ PolkaDotBedSentText:
 
 BoughtPikachuBedText:
 	text "<PLAYER> bought"
-	line "Pikachu Bed."
+	line "Gatomon Bed."
 	done
 
 PikachuBedSentText:
-	text "Pikachu Bed"
+	text "Gatomon Bed"
 	line "was sent home."
 	done
 
@@ -150,7 +150,7 @@ CeladonHomeDecorStore2FPokefanfText:
 	line "cost more than"
 	cont "generic ones."
 
-	para "But the Pikachu"
+	para "But the Gatomon"
 	line "Bed is so cute…"
 	done
 

@@ -166,7 +166,7 @@ GenericTrainerGentlemanPreston:
 
 	text "Jasmine used to"
 	line "use Rock #mon"
-	cont "like Onix."
+	cont "like Armdilomon."
 	done
 
 GenericTrainerSailorTerrell:

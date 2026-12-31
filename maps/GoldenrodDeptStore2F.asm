@@ -38,8 +38,9 @@ GoldenrodDeptStore2FYoungsterText:
 	done
 
 GoldenrodDeptStore2FCooltrainerFText:
-	text "I got my Abra at"
-	line "the Game Corner."
+	text "I got my Wizardmon"
+	line "at the Game"
+	cont "Corner."
 
 	para "Now it's my best"
 	line "partner."

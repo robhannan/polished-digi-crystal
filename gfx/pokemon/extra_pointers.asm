@@ -1,154 +1,154 @@
 AnimationExtraPointers:
 	table_width 2
-	dw BulbasaurAnimationExtra
-	dw IvysaurAnimationExtra
-	dw VenusaurAnimationExtra
-	dw CharmanderAnimationExtra
-	dw CharmeleonAnimationExtra
-	dw CharizardAnimationExtra
-	dw SquirtleAnimationExtra
-	dw WartortleAnimationExtra
-	dw BlastoiseAnimationExtra
+	dw NyokomonAnimationExtra
+	dw PunimonAnimationExtra
+	dw BotamonAnimationExtra
+	dw GuilmonAnimationExtra
+	dw GrowlmonAnimationExtra
+	dw TyrannomonAnimationExtra
+	dw GarurumonAnimationExtra
+	dw WrgarurmonAnimationExtra
+	dw ShellmonAnimationExtra
+	dw MinomonAnimationExtra
 	dw WormmonAnimationExtra
-	dw MetapodAnimationExtra
-	dw ButterfreeAnimationExtra
-	dw WeedleAnimationExtra
-	dw KakunaAnimationExtra
-	dw BeedrillAnimationExtra
-	dw PidgeyAnimationExtra
-	dw PidgeottoAnimationExtra
-	dw PidgeotAnimationExtra
-	dw PunimonPlainAnimationExtra
-	dw TsunomonPlainAnimationExtra
-	dw SpearowAnimationExtra
-	dw FearowAnimationExtra
-	dw EkansAnimationExtra
-	dw ArbokJohtoAnimationExtra
-	dw PikachuPlainAnimationExtra
-	dw RaichuPlainAnimationExtra
-	dw SandshrewPlainAnimationExtra
-	dw SandslashPlainAnimationExtra
-	dw NidoranFAnimationExtra
-	dw NidorinaAnimationExtra
-	dw NidoqueenAnimationExtra
-	dw NidoranMAnimationExtra
-	dw NidorinoAnimationExtra
-	dw NidokingAnimationExtra
-	dw ClefairyAnimationExtra
-	dw ClefableAnimationExtra
-	dw VulpixPlainAnimationExtra
-	dw NinetalesPlainAnimationExtra
-	dw JigglypuffAnimationExtra
-	dw WigglytuffAnimationExtra
-	dw ZubatAnimationExtra
-	dw GolbatAnimationExtra
-	dw OddishAnimationExtra
-	dw GloomAnimationExtra
-	dw VileplumeAnimationExtra
-	dw ParasAnimationExtra
-	dw ParasectAnimationExtra
-	dw VenonatAnimationExtra
-	dw VenomothAnimationExtra
-	dw DiglettPlainAnimationExtra
-	dw DugtrioPlainAnimationExtra
-	dw MeowthPlainAnimationExtra
-	dw PersianPlainAnimationExtra
-	dw PsyduckAnimationExtra
-	dw GolduckAnimationExtra
-	dw MankeyAnimationExtra
-	dw PrimeapeAnimationExtra
-	dw GrowlithePlainAnimationExtra
-	dw ArcaninePlainAnimationExtra
-	dw PoliwagAnimationExtra
-	dw PoliwhirlAnimationExtra
-	dw PoliwrathAnimationExtra
-	dw AbraAnimationExtra
-	dw KadabraAnimationExtra
-	dw AlakazamAnimationExtra
-	dw MachopAnimationExtra
-	dw MachokeAnimationExtra
-	dw MachampAnimationExtra
-	dw BellsproutAnimationExtra
-	dw WeepinbellAnimationExtra
-	dw VictreebelAnimationExtra
-	dw TentacoolAnimationExtra
-	dw TentacruelAnimationExtra
-	dw GeodudePlainAnimationExtra
-	dw GravelerPlainAnimationExtra
-	dw GolemPlainAnimationExtra
-	dw PonytaPlainAnimationExtra
-	dw RapidashPlainAnimationExtra
-	dw SlowpokePlainAnimationExtra
-	dw SlowbroPlainAnimationExtra
-	dw MagnemiteAnimationExtra
-	dw MagnetonAnimationExtra
-	dw FarfetchDPlainAnimationExtra
-	dw DoduoAnimationExtra
-	dw DodrioAnimationExtra
-	dw SeelAnimationExtra
-	dw DewgongAnimationExtra
-	dw GrimerPlainAnimationExtra
-	dw MukPlainAnimationExtra
-	dw ShellderAnimationExtra
-	dw CloysterAnimationExtra
+	dw StingmonAnimationExtra
+	dw NyaromonAnimationExtra
+	dw TentomonAnimationExtra
+	dw KabutrimonAnimationExtra
+	dw MkabutrmonAnimationExtra
+	dw AngemonAnimationExtra
+	dw PegasusmonAnimationExtra
+	dw MotimonPlainAnimationExtra
+	dw GabumonPlainAnimationExtra
+	dw TokomonAnimationExtra
+	dw PatamonAnimationExtra
+	dw GazimonAnimationExtra
+	dw EtemonJohtoAnimationExtra
+	dw GatomonPlainAnimationExtra
+	dw AngewomonPlainAnimationExtra
+	dw NefertimonPlainAnimationExtra
+	dw MammothmonPlainAnimationExtra
+	dw MegadramonAnimationExtra
+	dw RapidmonAnimationExtra
+	dw AntylamonAnimationExtra
+	dw MgnangemonAnimationExtra
+	dw OkuwamonAnimationExtra
+	dw WrgrowlmonAnimationExtra
+	dw MchndramonAnimationExtra
+	dw MtltyrnmonAnimationExtra
+	dw GkuwagamonPlainAnimationExtra
+	dw ValkyrimonPlainAnimationExtra
+	dw CandlemonAnimationExtra
+	dw MeramonAnimationExtra
+	dw PagumonAnimationExtra
+	dw DmidevimonAnimationExtra
+	dw GoblimonAnimationExtra
+	dw OgremonAnimationExtra
+	dw HkabutrmonAnimationExtra
+	dw MushroomonAnimationExtra
+	dw PhoenixmonAnimationExtra
+	dw KunemonAnimationExtra
+	dw VikemonAnimationExtra
+	dw RosemonPlainAnimationExtra
+	dw WargreymonPlainAnimationExtra
+	dw MtlgarurmnPlainAnimationExtra
+	dw OmnimonPlainAnimationExtra
+	dw SeraphimonAnimationExtra
+	dw HolydramonAnimationExtra
+	dw OphanimonAnimationExtra
+	dw GallantmonAnimationExtra
+	dw RenamonPlainAnimationExtra
+	dw KyubimonPlainAnimationExtra
+	dw BetamonAnimationExtra
+	dw TaomonAnimationExtra
+	dw SakuyamonAnimationExtra
+	dw WizardmonAnimationExtra
+	dw PhantomonAnimationExtra
+	dw MgargomonAnimationExtra
+	dw MegidramonAnimationExtra
+	dw StrkdramonAnimationExtra
+	dw CybrdramonAnimationExtra
+	dw LalamonAnimationExtra
+	dw WoodmonAnimationExtra
+	dw CherrymonAnimationExtra
+	dw UveedramonAnimationExtra
+	dw PlesiomonAnimationExtra
+	dw GotsumonPlainAnimationExtra
+	dw MonocromonPlainAnimationExtra
+	dw GolemonPlainAnimationExtra
+	dw TriceramonPlainAnimationExtra
+	dw SklgreymonPlainAnimationExtra
+	dw OtamamonPlainAnimationExtra
+	dw GekomonPlainAnimationExtra
+	dw HagurumonAnimationExtra
+	dw GuardromonAnimationExtra
+	dw AndromonPlainAnimationExtra
+	dw ShgngkomonAnimationExtra
+	dw CherubimonAnimationExtra
+	dw AlgomonAnimationExtra
+	dw WhamonAnimationExtra
+	dw NumemonPlainAnimationExtra
+	dw RaremonPlainAnimationExtra
+	dw DatamonAnimationExtra
+	dw MtletemonAnimationExtra
 	dw TsumemonAnimationExtra
 	dw KeramonAnimationExtra
-	dw InfermonAnimationExtra
-	dw OnixAnimationExtra
-	dw DrowzeeAnimationExtra
-	dw HypnoAnimationExtra
-	dw KrabbyAnimationExtra
-	dw KinglerAnimationExtra
-	dw VoltorbPlainAnimationExtra
-	dw ElectrodePlainAnimationExtra
-	dw ExeggcuteAnimationExtra
-	dw ExeggutorPlainAnimationExtra
-	dw CuboneAnimationExtra
-	dw MarowakPlainAnimationExtra
-	dw HitmonleeAnimationExtra
-	dw HitmonchanAnimationExtra
-	dw LickitungAnimationExtra
-	dw KoffingAnimationExtra
-	dw WeezingPlainAnimationExtra
-	dw RhyhornAnimationExtra
-	dw RhydonAnimationExtra
-	dw ChanseyAnimationExtra
-	dw TangelaAnimationExtra
+	dw KrysalimonAnimationExtra
+	dw ArmdilomonAnimationExtra
+	dw TapirmonAnimationExtra
+	dw BoarmonAnimationExtra
+	dw CrabmonAnimationExtra
+	dw CoelamonAnimationExtra
+	dw InfermonPlainAnimationExtra
+	dw DiaboromonPlainAnimationExtra
+	dw ChuumonAnimationExtra
+	dw DigmonPlainAnimationExtra
+	dw SabrleomonAnimationExtra
+	dw MtlseadrmnPlainAnimationExtra
+	dw SukemonAnimationExtra
+	dw CoralmonAnimationExtra
+	dw GesomonAnimationExtra
+	dw LadydvimonAnimationExtra
+	dw MyotismonPlainAnimationExtra
+	dw MrnkimeramAnimationExtra
+	dw ApocalymonAnimationExtra
+	dw EaterAnimationExtra
+	dw ShurimonAnimationExtra
 	dw KangaskhanAnimationExtra
 	dw HorseaAnimationExtra
 	dw SeadraAnimationExtra
-	dw GoldeenAnimationExtra
+	dw GizamonAnimationExtra
 	dw SeakingAnimationExtra
 	dw StaryuAnimationExtra
 	dw StarmieAnimationExtra
 	dw MrMimePlainAnimationExtra
-	dw ScytherAnimationExtra
+	dw KuwagamonAnimationExtra
 	dw JynxAnimationExtra
 	dw ElectabuzzAnimationExtra
 	dw MagmarAnimationExtra
 	dw PinsirAnimationExtra
 	dw TaurosPlainAnimationExtra
-	dw MagikarpPlainAnimationExtra
+	dw SwimmonPlainAnimationExtra
 	dw GyaradosPlainAnimationExtra
-	dw LaprasAnimationExtra
+	dw SeadramonAnimationExtra
 	dw DittoAnimationExtra
 	dw EeveeAnimationExtra
 	dw VaporeonAnimationExtra
 	dw JolteonAnimationExtra
 	dw FlareonAnimationExtra
-	dw PorygonAnimationExtra
+	dw PorymonAnimationExtra
 	dw OmanyteAnimationExtra
 	dw OmastarAnimationExtra
 	dw KabutoAnimationExtra
 	dw KabutopsAnimationExtra
 	dw AerodactylAnimationExtra
 	dw SnorlaxAnimationExtra
-	dw ArticunoPlainAnimationExtra
-	dw ZapdosPlainAnimationExtra
-	dw MoltresPlainAnimationExtra
+	dw MileniumonPlainAnimationExtra
+	dw MmileniumnPlainAnimationExtra
+	dw ZmileniumnPlainAnimationExtra
 	dw DratiniAnimationExtra
 	dw DragonairAnimationExtra
-	dw DragoniteAnimationExtra
+	dw KimeramonAnimationExtra
 	dw MewtwoPlainAnimationExtra
 	dw MewAnimationExtra
 	dw TanemonAnimationExtra
@@ -156,40 +156,40 @@ AnimationExtraPointers:
 	dw TogemonAnimationExtra
 	dw KoromonAnimationExtra
 	dw AgumonAnimationExtra
-	dw TyphlosionPlainAnimationExtra
+	dw GreymonPlainAnimationExtra
 	dw BukamonAnimationExtra
 	dw GomamonAnimationExtra
-	dw FeraligatrAnimationExtra
-	dw SentretAnimationExtra
-	dw FurretAnimationExtra
+	dw IkkakumonAnimationExtra
+	dw TsunomonAnimationExtra
+	dw SalamonAnimationExtra
 	dw PoromonAnimationExtra
-	dw NoctowlAnimationExtra
-	dw LedybaAnimationExtra
-	dw LedianAnimationExtra
-	dw SpinarakAnimationExtra
-	dw AriadosAnimationExtra
-	dw CrobatAnimationExtra
-	dw ChinchouAnimationExtra
-	dw LanturnAnimationExtra
-	dw PichuPlainAnimationExtra
-	dw CleffaAnimationExtra
-	dw IgglybuffAnimationExtra
+	dw HawkmonAnimationExtra
+	dw GummymonAnimationExtra
+	dw TerriermonAnimationExtra
+	dw KokomonAnimationExtra
+	dw LopmonAnimationExtra
+	dw DevimonAnimationExtra
+	dw EndigomonAnimationExtra
+	dw ZudomonAnimationExtra
+	dw MtlgreymonPlainAnimationExtra
+	dw GargomonAnimationExtra
+	dw LilymonAnimationExtra
 	dw DemiveemonAnimationExtra
 	dw VeemonAnimationExtra
 	dw VeedramonAnimationExtra
 	dw ExveemonAnimationExtra
 	dw FlamedrmonAnimationExtra
 	dw RaidramonAnimationExtra
-	dw AmpharosAnimationExtra
-	dw BellossomAnimationExtra
-	dw MarillAnimationExtra
-	dw AzumarillAnimationExtra
-	dw SudowoodoAnimationExtra
-	dw PolitoedAnimationExtra
-	dw HoppipAnimationExtra
-	dw SkiploomAnimationExtra
-	dw JumpluffAnimationExtra
-	dw AipomAnimationExtra
+	dw PaildramonAnimationExtra
+	dw DinobeemonAnimationExtra
+	dw ImpdrmondmAnimationExtra
+	dw ImpdrmonfmAnimationExtra
+	dw MagnamonAnimationExtra
+	dw AerovdrmonAnimationExtra
+	dw YokomonAnimationExtra
+	dw BiyomonAnimationExtra
+	dw BirdramonAnimationExtra
+	dw GarudamonAnimationExtra
 	dw SunkernAnimationExtra
 	dw SunfloraAnimationExtra
 	dw YanmaAnimationExtra
@@ -203,54 +203,54 @@ AnimationExtraPointers:
 	dw UnownAAnimationExtra
 	dw WobbuffetAnimationExtra
 	dw GirafarigAnimationExtra
-	dw PinecoAnimationExtra
-	dw ForretressAnimationExtra
-	dw DunsparceAnimationExtra
+	dw FanbeemonAnimationExtra
+	dw WaspmonAnimationExtra
+	dw KudamonAnimationExtra
 	dw GligarAnimationExtra
-	dw SteelixAnimationExtra
-	dw SnubbullAnimationExtra
-	dw GranbullAnimationExtra
-	dw QwilfishPlainAnimationExtra
-	dw ScizorAnimationExtra
-	dw ShuckleAnimationExtra
-	dw HeracrossAnimationExtra
-	dw SneaselPlainAnimationExtra
-	dw TeddiursaAnimationExtra
-	dw UrsaringAnimationExtra
-	dw SlugmaAnimationExtra
+	dw AnkylomonAnimationExtra
+	dw ElecmonAnimationExtra
+	dw LeomonAnimationExtra
+	dw SubmarimonPlainAnimationExtra
+	dw HunybeemonAnimationExtra
+	dw ShakkoumonAnimationExtra
+	dw ShadramonAnimationExtra
+	dw SilphymonPlainAnimationExtra
+	dw ImpmonAnimationExtra
+	dw MonzaemonAnimationExtra
+	dw MseadramonAnimationExtra
 	dw MagcargoAnimationExtra
-	dw SwinubAnimationExtra
+	dw FrigimonAnimationExtra
 	dw PiloswineAnimationExtra
 	dw CorsolaPlainAnimationExtra
 	dw RemoraidAnimationExtra
 	dw OctilleryAnimationExtra
 	dw DelibirdAnimationExtra
 	dw MantineAnimationExtra
-	dw SkarmoryAnimationExtra
+	dw HalsemonAnimationExtra
 	dw HoundourAnimationExtra
 	dw HoundoomAnimationExtra
 	dw KingdraAnimationExtra
 	dw PhanpyAnimationExtra
 	dw DonphanAnimationExtra
-	dw Porygon2AnimationExtra
+	dw WarporymonAnimationExtra
 	dw StantlerAnimationExtra
 	dw SmeargleAnimationExtra
-	dw TyrogueAnimationExtra
+	dw KuramonAnimationExtra
 	dw HitmontopAnimationExtra
-	dw SmoochumAnimationExtra
-	dw ElekidAnimationExtra
-	dw MagbyAnimationExtra
+	dw FloramonAnimationExtra
+	dw KiwimonAnimationExtra
+	dw ParrotmonAnimationExtra
 	dw MiltankAnimationExtra
 	dw BlisseyAnimationExtra
 	dw RaikouAnimationExtra
 	dw EnteiAnimationExtra
-	dw SuicuneAnimationExtra
+	dw BaihumonAnimationExtra
 	dw LarvitarAnimationExtra
 	dw PupitarAnimationExtra
-	dw TyranitarAnimationExtra
-	dw LugiaAnimationExtra
-	dw HoOhAnimationExtra
-	dw CelebiAnimationExtra
+	dw EbonwumonAnimationExtra
+	dw AzulongmonAnimationExtra
+	dw ZhuqiaomonAnimationExtra
+	dw HanglngmonAnimationExtra
 	dw AzurillAnimationExtra
 	dw WynautAnimationExtra
 	dw AmbipomAnimationExtra
@@ -321,39 +321,39 @@ AnimationExtraPointers:
 	dw UnownExclamationAnimationExtra
 	dw UnownQuestionAnimationExtra
 
-	dw ArbokKantoAnimationExtra
-	dw ArbokOrangeAnimationExtra
-	dw ArbokKogaAnimationExtra
-	dw ArbokAgathaAnimationExtra
-	dw ArbokArianaAnimationExtra
+	dw EtemonKantoAnimationExtra
+	dw EtemonOrangeAnimationExtra
+	dw EtemonKogaAnimationExtra
+	dw EtemonAgathaAnimationExtra
+	dw EtemonArianaAnimationExtra
 
-	dw PikachuFlyAnimationExtra
-	dw PikachuSurfAnimationExtra
-	dw PikachuPikaAnimationExtra
-	dw PikachuChuchuAnimationExtra
-	dw PikachuSparkAnimationExtra
+	dw GatomonFlyAnimationExtra
+	dw GatomonSurfAnimationExtra
+	dw GatomonPikaAnimationExtra
+	dw GatomonChuchuAnimationExtra
+	dw GatomonSparkAnimationExtra
 
-	dw PichuSpikyAnimationExtra
+	dw MtlgreymonSpikyAnimationExtra
 
-	dw MagikarpSkellyAnimationExtra
-	dw MagikarpCalico1AnimationExtra
-	dw MagikarpCalico2AnimationExtra
-	dw MagikarpCalico3AnimationExtra
-	dw MagikarpTwoToneAnimationExtra
-	dw MagikarpOrcaAnimationExtra
-	dw MagikarpDapplesAnimationExtra
-	dw MagikarpTigerAnimationExtra
+	dw SwimmonSkellyAnimationExtra
+	dw SwimmonCalico1AnimationExtra
+	dw SwimmonCalico2AnimationExtra
+	dw SwimmonCalico3AnimationExtra
+	dw SwimmonTwoToneAnimationExtra
+	dw SwimmonOrcaAnimationExtra
+	dw SwimmonDapplesAnimationExtra
+	dw SwimmonTigerAnimationExtra
 	dw MagikarpZebraAnimationExtra
-	dw MagikarpStripeAnimationExtra
-	dw MagikarpBubblesAnimationExtra
-	dw MagikarpDiamondsAnimationExtra
-	dw MagikarpPatchesAnimationExtra
-	dw MagikarpForehead1AnimationExtra
-	dw MagikarpMask1AnimationExtra
-	dw MagikarpForehead2AnimationExtra
-	dw MagikarpMask2AnimationExtra
-	dw MagikarpSaucyAnimationExtra
-	dw MagikarpRaindropAnimationExtra
+	dw SwimmonStripeAnimationExtra
+	dw SwimmonBubblesAnimationExtra
+	dw SwimmonDiamondsAnimationExtra
+	dw SwimmonPatchesAnimationExtra
+	dw SwimmonForehead1AnimationExtra
+	dw SwimmonMask1AnimationExtra
+	dw SwimmonForehead2AnimationExtra
+	dw SwimmonMask2AnimationExtra
+	dw SwimmonSaucyAnimationExtra
+	dw SwimmonRaindropAnimationExtra
 
 	assert_table_length NUM_SPECIES + NUM_COSMETIC_FORMS
 
@@ -363,46 +363,46 @@ AnimationExtraPointers:
 
 	dw DudunsparceThreeSegmentAnimationExtra
 
-	dw PunimonAlolanAnimationExtra
-	dw TsunomonAlolanAnimationExtra
-	dw RaichuAlolanAnimationExtra
-	dw SandshrewAlolanAnimationExtra
-	dw SandslashAlolanAnimationExtra
-	dw VulpixAlolanAnimationExtra
-	dw NinetalesAlolanAnimationExtra
-	dw DiglettAlolanAnimationExtra
-	dw DugtrioAlolanAnimationExtra
-	dw MeowthAlolanAnimationExtra
-	dw PersianAlolanAnimationExtra
-	dw GeodudeAlolanAnimationExtra
-	dw GravelerAlolanAnimationExtra
-	dw GolemAlolanAnimationExtra
-	dw GrimerAlolanAnimationExtra
-	dw MukAlolanAnimationExtra
-	dw ExeggutorAlolanAnimationExtra
-	dw MarowakAlolanAnimationExtra
+	dw MotimonAlolanAnimationExtra
+	dw GabumonAlolanAnimationExtra
+	dw AngewomonAlolanAnimationExtra
+	dw NefertimonAlolanAnimationExtra
+	dw MammothmonAlolanAnimationExtra
+	dw GkuwagamonAlolanAnimationExtra
+	dw ValkyrimonAlolanAnimationExtra
+	dw RosemonAlolanAnimationExtra
+	dw WargreymonAlolanAnimationExtra
+	dw MtlgarurmnAlolanAnimationExtra
+	dw OmnimonAlolanAnimationExtra
+	dw GotsumonAlolanAnimationExtra
+	dw MonocromonAlolanAnimationExtra
+	dw GolemonAlolanAnimationExtra
+	dw NumemonAlolanAnimationExtra
+	dw RaremonAlolanAnimationExtra
+	dw DigmonAlolanAnimationExtra
+	dw MtlseadrmnAlolanAnimationExtra
 
-	dw MeowthGalarianAnimationExtra
-	dw PonytaGalarianAnimationExtra
-	dw RapidashGalarianAnimationExtra
-	dw SlowpokeGalarianAnimationExtra
-	dw SlowbroGalarianAnimationExtra
-	dw FarfetchDGalarianAnimationExtra
-	dw WeezingGalarianAnimationExtra
+	dw MtlgarurmnGalarianAnimationExtra
+	dw TriceramonGalarianAnimationExtra
+	dw SklgreymonGalarianAnimationExtra
+	dw OtamamonGalarianAnimationExtra
+	dw GekomonGalarianAnimationExtra
+	dw AndromonGalarianAnimationExtra
+	dw MyotismonGalarianAnimationExtra
 	dw MrMimeGalarianAnimationExtra
-	dw ArticunoGalarianAnimationExtra
-	dw ZapdosGalarianAnimationExtra
-	dw MoltresGalarianAnimationExtra
+	dw MileniumonGalarianAnimationExtra
+	dw MmileniumnGalarianAnimationExtra
+	dw ZmileniumnGalarianAnimationExtra
 	dw SlowkingGalarianAnimationExtra
 	dw CorsolaGalarianAnimationExtra
 
-	dw GrowlitheHisuianAnimationExtra
-	dw ArcanineHisuianAnimationExtra
-	dw VoltorbHisuianAnimationExtra
-	dw ElectrodeHisuianAnimationExtra
-	dw TyphlosionHisuianAnimationExtra
-	dw QwilfishHisuianAnimationExtra
-	dw SneaselHisuianAnimationExtra
+	dw RenamonHisuianAnimationExtra
+	dw KyubimonHisuianAnimationExtra
+	dw InfermonHisuianAnimationExtra
+	dw DiaboromonHisuianAnimationExtra
+	dw GreymonHisuianAnimationExtra
+	dw SubmarimonHisuianAnimationExtra
+	dw SilphymonHisuianAnimationExtra
 
 	dw WooperPaldeanAnimationExtra
 	dw TaurosPaldeanAnimationExtra

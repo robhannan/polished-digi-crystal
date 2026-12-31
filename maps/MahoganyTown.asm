@@ -151,7 +151,7 @@ endc
 
 
 MahoganyTownGrampsText_ClearedRocketHideout:
-	text "Magikarp have"
+	text "Swimmon have"
 	line "returned to Lake"
 	cont "of Rage."
 

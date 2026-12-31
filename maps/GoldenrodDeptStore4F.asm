@@ -40,8 +40,9 @@ GoldenrodDeptStore4FBugCatcherText:
 	para "evolve if exposed"
 	line "to a Linking Cord:"
 
-	para "Machoke, Graveler,"
-	line "Kadabra, and"
+	para "Strkdramon,"
+	line "Monocromon,"
+	cont "Krysalimon, and"
 	cont "Keramon!"
 	done
 
@@ -53,10 +54,11 @@ GoldenrodDeptStore4FGameboyKidText:
 	line "a certain item."
 
 	para "I know of four:"
-	line "Poliwhirl, Onix,"
+	line "Kyubimon,"
+	cont "Armdilomon,"
 
-	para "Slowpoke and, um,"
-	line "Scyther."
+	para "Otamamon and, um,"
+	line "Kuwagamon."
 
 	para "I heard there are"
 	line "others too."

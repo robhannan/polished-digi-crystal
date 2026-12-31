@@ -2,37 +2,37 @@
 
 WithdrawUsers:
 ; Defense Curl += Withdraw
-	dp SQUIRTLE
-	dp WARTORTLE
-	dp BLASTOISE
-	dp SLOWBRO
-	dp SHELLDER
-	dp CLOYSTER
+	dp GARURUMON
+	dp WRGARURMON
+	dp SHELLMON
+	dp GEKOMON
+	dp DATAMON
+	dp MTLETEMON
 	dp OMANYTE
 	dp OMASTAR
 	db 0
 
 HardenUsers:
 ; Defense Curl += Harden
-	dp METAPOD
-	dp KAKUNA
-	dp GRIMER
-	dp MUK
-	dp ONIX
-	dp STEELIX
-	dp KRABBY
-	dp KINGLER
+	dp WORMMON
+	dp TENTOMON
+	dp NUMEMON
+	dp RAREMON
+	dp ARMDILOMON
+	dp ANKYLOMON
+	dp CRABMON
+	dp COELAMON
 	dp STARYU
 	dp STARMIE
 	dp KABUTO
 	dp KABUTOPS
-	dp HERACROSS
+	dp SHADRAMON
 	dp GLIGAR
-	dp SLUGMA
+	dp MSEADRAMON
 	dp MAGCARGO
 	dp CORSOLA
 	dp PUPITAR
-	dp TYRANITAR
+	dp EBONWUMON
 	dp GLISCOR
 	dp CURSOLA
 	dp KLEAVOR

@@ -365,7 +365,7 @@ PicnickerTiffany1Script:
 	iftruefwd .HasFairyFeather
 	checkcellnum PHONE_PICNICKER_TIFFANY
 	iftruefwd .NumberAccepted
-	checkpoke CLEFAIRY
+	checkpoke VEEMON
 	iffalsefwd .NoClefairy
 	checkevent EVENT_TIFFANY_ASKED_FOR_PHONE_NUMBER
 	iftruefwd .AskedAlready
@@ -446,7 +446,7 @@ PicnickerTiffany1Script:
 .NoClefairy:
 	jumpthisopenedtext
 
-	text "Isn't my Clefairy"
+	text "Isn't my Veemon"
 	line "just the most"
 	cont "adorable thing?"
 	done
@@ -522,7 +522,7 @@ PokemaniacRonSeenText:
 	done
 
 PokemaniacRonBeatenText:
-	text "My Nidoking did"
+	text "My WrGrowlmon did"
 	line "pretty right on!"
 	done
 

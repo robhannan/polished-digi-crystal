@@ -194,7 +194,7 @@ CinnabarLabCelebiEventScript:
 	waitsfx
 	opentext
 	writetext CinnabarLabCelebiText
-	cry CELEBI
+	cry HANGLNGMON
 	waitsfx
 	closetext
 	turnobject PLAYER, LEFT
@@ -445,5 +445,5 @@ CinnabarLabGiovanniStopText:
 	done
 
 CinnabarLabCelebiText:
-	text "Celebi: Biii!"
+	text "Hanglngmon: Biii!"
 	done

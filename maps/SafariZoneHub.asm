@@ -28,9 +28,9 @@ SafariZoneHub_MapScriptHeader:
 GenericTrainerBug_maniacKai:
 	generictrainer BUG_MANIAC, KAI, EVENT_BEAT_BUG_MANIAC_KAI, Bug_maniacKaiSeenText, Bug_maniacKaiBeatenText
 
-	text "Venonat is so"
+	text "Kunemon is so"
 	line "similar to"
-	cont "Butterfree!"
+	cont "Stingmon!"
 
 	para "Their weight,"
 	line "their eyes,"
@@ -41,14 +41,14 @@ GenericTrainerBug_maniacKai:
 	done
 
 Bug_maniacKaiSeenText:
-	text "My Venonat evolved"
-	line "into a Venomoth?!"
+	text "My Kunemon evolved"
+	line "into a Vikemon?!"
 	done
 
 Bug_maniacKaiBeatenText:
 	text "I thought it would"
 	line "for sure evolve"
-	cont "into Butterfree!"
+	cont "into Stingmon!"
 	done
 
 SafariZoneHubAreaSignText:

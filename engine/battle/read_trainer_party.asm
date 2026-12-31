@@ -297,11 +297,11 @@ SetDynamicForm:
 	inc b ; ld b, PLAIN_FORM ; (don't overwrite other parts of b)
 
 	; Check for Arbok.
-	assert !HIGH(ARBOK)
+	assert !HIGH(ETEMON)
 	bit MON_EXTSPECIES_F, b
 	ret nz
 	ld a, c
-	cp LOW(ARBOK)
+	cp LOW(ETEMON)
 	ret nz
 
 	push bc

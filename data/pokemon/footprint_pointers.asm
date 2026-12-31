@@ -1,155 +1,155 @@
 FootprintPointers::
 	table_width 2
 	farbank "Pokédex Footprints"
-	fardw BulbasaurFootprint
-	fardw IvysaurFootprint
-	fardw VenusaurFootprint
-	fardw CharmanderFootprint
-	fardw CharmeleonFootprint
-	fardw CharizardFootprint
-	fardw SquirtleFootprint
-	fardw WartortleFootprint
-	fardw BlastoiseFootprint
-	fardw WormmonFootprint
-	fardw MetapodFootprint
-	fardw ButterfreeFootprint
-	fardw WeedleFootprint
-	fardw KakunaFootprint
-	fardw BeedrillFootprint
-	fardw PidgeyFootprint
-	fardw PidgeottoFootprint
-	fardw PidgeotFootprint
+	fardw NyokomonFootprint
 	fardw PunimonFootprint
-	fardw TsunomonFootprint
-	fardw SpearowFootprint
-	fardw FearowFootprint
-	fardw EkansFootprint
-	fardw ArbokFootprint
-	fardw PikachuFootprint
-	fardw RaichuFootprint
-	fardw SandshrewFootprint
-	fardw SandslashFootprint
-	fardw NidoranFFootprint
-	fardw NidorinaFootprint
-	fardw NidoqueenFootprint
-	fardw NidoranMFootprint
-	fardw NidorinoFootprint
-	fardw NidokingFootprint
-	fardw ClefairyFootprint
-	fardw ClefableFootprint
-	fardw VulpixFootprint
-	fardw NinetalesFootprint
-	fardw JigglypuffFootprint
-	fardw WigglytuffFootprint
-	fardw ZubatFootprint
-	fardw GolbatFootprint
-	fardw OddishFootprint
-	fardw GloomFootprint
-	fardw VileplumeFootprint
-	fardw ParasFootprint
-	fardw ParasectFootprint
-	fardw VenonatFootprint
-	fardw VenomothFootprint
-	fardw DiglettFootprint
-	fardw DugtrioFootprint
-	fardw MeowthFootprint
-	fardw PersianFootprint
-	fardw PsyduckFootprint
-	fardw GolduckFootprint
-	fardw MankeyFootprint
-	fardw PrimeapeFootprint
-	fardw GrowlitheFootprint
-	fardw ArcanineFootprint
-	fardw PoliwagFootprint
-	fardw PoliwhirlFootprint
-	fardw PoliwrathFootprint
-	fardw AbraFootprint
-	fardw KadabraFootprint
-	fardw AlakazamFootprint
-	fardw MachopFootprint
-	fardw MachokeFootprint
-	fardw MachampFootprint
-	fardw BellsproutFootprint
-	fardw WeepinbellFootprint
-	fardw VictreebelFootprint
-	fardw TentacoolFootprint
-	fardw TentacruelFootprint
-	fardw GeodudeFootprint
-	fardw GravelerFootprint
-	fardw GolemFootprint
-	fardw PonytaFootprint
-	fardw RapidashFootprint
-	fardw SlowpokeFootprint
-	fardw SlowbroFootprint
-	fardw MagnemiteFootprint
-	fardw MagnetonFootprint
-	fardw FarfetchDFootprint
-	fardw DoduoFootprint
-	fardw DodrioFootprint
-	fardw SeelFootprint
-	fardw DewgongFootprint
-	fardw GrimerFootprint
-	fardw MukFootprint
-	fardw ShellderFootprint
-	fardw CloysterFootprint
+	fardw BotamonFootprint
+	fardw GuilmonFootprint
+	fardw GrowlmonFootprint
+	fardw TyrannomonFootprint
+	fardw GarurumonFootprint
+	fardw WrgarurmonFootprint
+	fardw ShellmonFootprint
+	fardw MinomonFootprint
+	fardw WormmonFootprint
+	fardw StingmonFootprint
+	fardw NyaromonFootprint
+	fardw TentomonFootprint
+	fardw KabutrimonFootprint
+	fardw MkabutrmonFootprint
+	fardw AngemonFootprint
+	fardw PegasusmonFootprint
+	fardw MotimonFootprint
+	fardw GabumonFootprint
+	fardw TokomonFootprint
+	fardw PatamonFootprint
+	fardw GazimonFootprint
+	fardw EtemonFootprint
+	fardw GatomonFootprint
+	fardw AngewomonFootprint
+	fardw NefertimonFootprint
+	fardw MammothmonFootprint
+	fardw MegadramonFootprint
+	fardw RapidmonFootprint
+	fardw AntylamonFootprint
+	fardw MgnangemonFootprint
+	fardw OkuwamonFootprint
+	fardw WrgrowlmonFootprint
+	fardw MchndramonFootprint
+	fardw MtltyrnmonFootprint
+	fardw GkuwagamonFootprint
+	fardw ValkyrimonFootprint
+	fardw CandlemonFootprint
+	fardw MeramonFootprint
+	fardw PagumonFootprint
+	fardw DmidevimonFootprint
+	fardw GoblimonFootprint
+	fardw OgremonFootprint
+	fardw HkabutrmonFootprint
+	fardw MushroomonFootprint
+	fardw PhoenixmonFootprint
+	fardw KunemonFootprint
+	fardw VikemonFootprint
+	fardw RosemonFootprint
+	fardw WargreymonFootprint
+	fardw MtlgarurmnFootprint
+	fardw OmnimonFootprint
+	fardw SeraphimonFootprint
+	fardw HolydramonFootprint
+	fardw OphanimonFootprint
+	fardw GallantmonFootprint
+	fardw RenamonFootprint
+	fardw KyubimonFootprint
+	fardw BetamonFootprint
+	fardw TaomonFootprint
+	fardw SakuyamonFootprint
+	fardw WizardmonFootprint
+	fardw PhantomonFootprint
+	fardw MgargomonFootprint
+	fardw MegidramonFootprint
+	fardw StrkdramonFootprint
+	fardw CybrdramonFootprint
+	fardw LalamonFootprint
+	fardw WoodmonFootprint
+	fardw CherrymonFootprint
+	fardw UveedramonFootprint
+	fardw PlesiomonFootprint
+	fardw GotsumonFootprint
+	fardw MonocromonFootprint
+	fardw GolemonFootprint
+	fardw TriceramonFootprint
+	fardw SklgreymonFootprint
+	fardw OtamamonFootprint
+	fardw GekomonFootprint
+	fardw HagurumonFootprint
+	fardw GuardromonFootprint
+	fardw AndromonFootprint
+	fardw ShgngkomonFootprint
+	fardw CherubimonFootprint
+	fardw AlgomonFootprint
+	fardw WhamonFootprint
+	fardw NumemonFootprint
+	fardw RaremonFootprint
+	fardw DatamonFootprint
+	fardw MtletemonFootprint
 	fardw TsumemonFootprint
 	fardw KeramonFootprint
+	fardw KrysalimonFootprint
+	fardw ArmdilomonFootprint
+	fardw TapirmonFootprint
+	fardw BoarmonFootprint
+	fardw CrabmonFootprint
+	fardw CoelamonFootprint
 	fardw InfermonFootprint
-	fardw OnixFootprint
-	fardw DrowzeeFootprint
-	fardw HypnoFootprint
-	fardw KrabbyFootprint
-	fardw KinglerFootprint
-	fardw VoltorbFootprint
-	fardw ElectrodeFootprint
-	fardw ExeggcuteFootprint
-	fardw ExeggutorFootprint
-	fardw CuboneFootprint
-	fardw MarowakFootprint
-	fardw HitmonleeFootprint
-	fardw HitmonchanFootprint
-	fardw LickitungFootprint
-	fardw KoffingFootprint
-	fardw WeezingFootprint
-	fardw RhyhornFootprint
-	fardw RhydonFootprint
-	fardw ChanseyFootprint
-	fardw TangelaFootprint
+	fardw DiaboromonFootprint
+	fardw ChuumonFootprint
+	fardw DigmonFootprint
+	fardw SabrleomonFootprint
+	fardw MtlseadrmnFootprint
+	fardw SukemonFootprint
+	fardw CoralmonFootprint
+	fardw GesomonFootprint
+	fardw LadydvimonFootprint
+	fardw MyotismonFootprint
+	fardw MrnkimeramFootprint
+	fardw ApocalymonFootprint
+	fardw EaterFootprint
+	fardw ShurimonFootprint
 	fardw KangaskhanFootprint
 	fardw HorseaFootprint
 	fardw SeadraFootprint
-	fardw GoldeenFootprint
+	fardw GizamonFootprint
 	fardw SeakingFootprint
 	fardw StaryuFootprint
 	fardw StarmieFootprint
 	fardw MrMimeFootprint
-	fardw ScytherFootprint
+	fardw KuwagamonFootprint
 	fardw JynxFootprint
 	fardw ElectabuzzFootprint
 	fardw MagmarFootprint
 	fardw PinsirFootprint
 	fardw TaurosFootprint
-	fardw MagikarpFootprint
+	fardw SwimmonFootprint
 	fardw GyaradosFootprint
-	fardw LaprasFootprint
+	fardw SeadramonFootprint
 	fardw DittoFootprint
 	fardw EeveeFootprint
 	fardw VaporeonFootprint
 	fardw JolteonFootprint
 	fardw FlareonFootprint
-	fardw PorygonFootprint
+	fardw PorymonFootprint
 	fardw OmanyteFootprint
 	fardw OmastarFootprint
 	fardw KabutoFootprint
 	fardw KabutopsFootprint
 	fardw AerodactylFootprint
 	fardw SnorlaxFootprint
-	fardw ArticunoFootprint
-	fardw ZapdosFootprint
-	fardw MoltresFootprint
+	fardw MileniumonFootprint
+	fardw MmileniumnFootprint
+	fardw ZmileniumnFootprint
 	fardw DratiniFootprint
 	fardw DragonairFootprint
-	fardw DragoniteFootprint
+	fardw KimeramonFootprint
 	fardw MewtwoFootprint
 	fardw MewFootprint
 	fardw TanemonFootprint
@@ -157,40 +157,40 @@ FootprintPointers::
 	fardw TogemonFootprint
 	fardw KoromonFootprint
 	fardw AgumonFootprint
-	fardw TyphlosionFootprint
+	fardw GreymonFootprint
 	fardw BukamonFootprint
 	fardw GomamonFootprint
-	fardw FeraligatrFootprint
-	fardw SentretFootprint
-	fardw FurretFootprint
+	fardw IkkakumonFootprint
+	fardw TsunomonFootprint
+	fardw SalamonFootprint
 	fardw PoromonFootprint
-	fardw NoctowlFootprint
-	fardw LedybaFootprint
-	fardw LedianFootprint
-	fardw SpinarakFootprint
-	fardw AriadosFootprint
-	fardw CrobatFootprint
-	fardw ChinchouFootprint
-	fardw LanturnFootprint
-	fardw PichuFootprint
-	fardw CleffaFootprint
-	fardw IgglybuffFootprint
+	fardw HawkmonFootprint
+	fardw GummymonFootprint
+	fardw TerriermonFootprint
+	fardw KokomonFootprint
+	fardw LopmonFootprint
+	fardw DevimonFootprint
+	fardw EndigomonFootprint
+	fardw ZudomonFootprint
+	fardw MtlgreymonFootprint
+	fardw GargomonFootprint
+	fardw LilymonFootprint
 	fardw DemiveemonFootprint
 	fardw VeemonFootprint
 	fardw VeedramonFootprint
 	fardw ExveemonFootprint
 	fardw FlamedrmonFootprint
 	fardw RaidramonFootprint
-	fardw AmpharosFootprint
-	fardw BellossomFootprint
-	fardw MarillFootprint
-	fardw AzumarillFootprint
-	fardw SudowoodoFootprint
-	fardw PolitoedFootprint
-	fardw HoppipFootprint
-	fardw SkiploomFootprint
-	fardw JumpluffFootprint
-	fardw AipomFootprint
+	fardw PaildramonFootprint
+	fardw DinobeemonFootprint
+	fardw ImpdrmondmFootprint
+	fardw ImpdrmonfmFootprint
+	fardw MagnamonFootprint
+	fardw AerovdrmonFootprint
+	fardw YokomonFootprint
+	fardw BiyomonFootprint
+	fardw BirdramonFootprint
+	fardw GarudamonFootprint
 	fardw SunkernFootprint
 	fardw SunfloraFootprint
 	fardw YanmaFootprint
@@ -204,54 +204,54 @@ FootprintPointers::
 	fardw UnownFootprint
 	fardw WobbuffetFootprint
 	fardw GirafarigFootprint
-	fardw PinecoFootprint
-	fardw ForretressFootprint
-	fardw DunsparceFootprint
+	fardw FanbeemonFootprint
+	fardw WaspmonFootprint
+	fardw KudamonFootprint
 	fardw GligarFootprint
-	fardw SteelixFootprint
-	fardw SnubbullFootprint
-	fardw GranbullFootprint
-	fardw QwilfishFootprint
-	fardw ScizorFootprint
-	fardw ShuckleFootprint
-	fardw HeracrossFootprint
-	fardw SneaselFootprint
-	fardw TeddiursaFootprint
-	fardw UrsaringFootprint
-	fardw SlugmaFootprint
+	fardw AnkylomonFootprint
+	fardw ElecmonFootprint
+	fardw LeomonFootprint
+	fardw SubmarimonFootprint
+	fardw HunybeemonFootprint
+	fardw ShakkoumonFootprint
+	fardw ShadramonFootprint
+	fardw SilphymonFootprint
+	fardw ImpmonFootprint
+	fardw MonzaemonFootprint
+	fardw MseadramonFootprint
 	fardw MagcargoFootprint
-	fardw SwinubFootprint
+	fardw FrigimonFootprint
 	fardw PiloswineFootprint
 	fardw CorsolaFootprint
 	fardw RemoraidFootprint
 	fardw OctilleryFootprint
 	fardw DelibirdFootprint
 	fardw MantineFootprint
-	fardw SkarmoryFootprint
+	fardw HalsemonFootprint
 	fardw HoundourFootprint
 	fardw HoundoomFootprint
 	fardw KingdraFootprint
 	fardw PhanpyFootprint
 	fardw DonphanFootprint
-	fardw Porygon2Footprint
+	fardw WarporymonFootprint
 	fardw StantlerFootprint
 	fardw SmeargleFootprint
-	fardw TyrogueFootprint
+	fardw KuramonFootprint
 	fardw HitmontopFootprint
-	fardw SmoochumFootprint
-	fardw ElekidFootprint
-	fardw MagbyFootprint
+	fardw FloramonFootprint
+	fardw KiwimonFootprint
+	fardw ParrotmonFootprint
 	fardw MiltankFootprint
 	fardw BlisseyFootprint
 	fardw RaikouFootprint
 	fardw EnteiFootprint
-	fardw SuicuneFootprint
+	fardw BaihumonFootprint
 	fardw LarvitarFootprint
 	fardw PupitarFootprint
-	fardw TyranitarFootprint
-	fardw LugiaFootprint
-	fardw HoOhFootprint
-	fardw CelebiFootprint
+	fardw EbonwumonFootprint
+	fardw AzulongmonFootprint
+	fardw ZhuqiaomonFootprint
+	fardw HanglngmonFootprint
 	fardw AzurillFootprint
 	fardw WynautFootprint
 	fardw AmbipomFootprint
@@ -300,46 +300,46 @@ FootprintPointers::
 
 	fardw DudunsparceFootprint
 
-	fardw PunimonFootprint
-	fardw TsunomonFootprint
-	fardw RaichuFootprint
-	fardw SandshrewFootprint
-	fardw SandslashFootprint
-	fardw VulpixFootprint
-	fardw NinetalesFootprint
-	fardw DiglettFootprint
-	fardw DugtrioFootprint
-	fardw MeowthFootprint
-	fardw PersianFootprint
-	fardw GeodudeFootprint
-	fardw GravelerFootprint
-	fardw GolemFootprint
-	fardw GrimerFootprint
-	fardw MukFootprint
-	fardw ExeggutorFootprint
-	fardw MarowakFootprint
+	fardw MotimonFootprint
+	fardw GabumonFootprint
+	fardw AngewomonFootprint
+	fardw NefertimonFootprint
+	fardw MammothmonFootprint
+	fardw GkuwagamonFootprint
+	fardw ValkyrimonFootprint
+	fardw RosemonFootprint
+	fardw WargreymonFootprint
+	fardw MtlgarurmnFootprint
+	fardw OmnimonFootprint
+	fardw GotsumonFootprint
+	fardw MonocromonFootprint
+	fardw GolemonFootprint
+	fardw NumemonFootprint
+	fardw RaremonFootprint
+	fardw DigmonFootprint
+	fardw MtlseadrmnFootprint
 
-	fardw MeowthFootprint
-	fardw PonytaFootprint
-	fardw RapidashFootprint
-	fardw SlowpokeFootprint
-	fardw SlowbroFootprint
-	fardw FarfetchDFootprint
-	fardw WeezingFootprint
+	fardw MtlgarurmnFootprint
+	fardw TriceramonFootprint
+	fardw SklgreymonFootprint
+	fardw OtamamonFootprint
+	fardw GekomonFootprint
+	fardw AndromonFootprint
+	fardw MyotismonFootprint
 	fardw MrMimeFootprint
-	fardw ArticunoFootprint
-	fardw ZapdosFootprint
-	fardw MoltresFootprint
+	fardw MileniumonFootprint
+	fardw MmileniumnFootprint
+	fardw ZmileniumnFootprint
 	fardw SlowkingFootprint
 	fardw CorsolaFootprint
 
-	fardw GrowlitheFootprint
-	fardw ArcanineFootprint
-	fardw VoltorbFootprint
-	fardw ElectrodeFootprint
-	fardw TyphlosionFootprint
-	fardw QwilfishFootprint
-	fardw SneaselFootprint
+	fardw RenamonFootprint
+	fardw KyubimonFootprint
+	fardw InfermonFootprint
+	fardw DiaboromonFootprint
+	fardw GreymonFootprint
+	fardw SubmarimonFootprint
+	fardw SilphymonFootprint
 
 	fardw WooperFootprint
 	fardw TaurosFootprint

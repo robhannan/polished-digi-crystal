@@ -309,19 +309,19 @@ _LookTownMapText::
 SECTION "_LookPikachuPosterText", ROMX
 _LookPikachuPosterText::
 	text "It's a poster of a"
-	line "cute Pikachu."
+	line "cute Gatomon."
 	done
 
 SECTION "_LookClefairyPosterText", ROMX
 _LookClefairyPosterText::
 	text "It's a poster of a"
-	line "cute Clefairy."
+	line "cute Veemon."
 	done
 
 SECTION "_LookJigglypuffPosterText", ROMX
 _LookJigglypuffPosterText::
 	text "It's a poster of a"
-	line "cute Marill."
+	line "cute Veemon."
 	done
 
 SECTION "_LookAdorableDecoText", ROMX
@@ -2620,7 +2620,7 @@ ContestJudging_ThirdPlaceScoreText::
 SECTION "_MagikarpGuruMeasureText", ROMX
 _MagikarpGuruMeasureText::
 	text "Let me measure"
-	line "that Magikarp."
+	line "that Swimmon."
 
 	para "…Hm, it measures"
 	line ""
@@ -4341,15 +4341,16 @@ WonderTradePromptText::
 
 SECTION "WonderTradeCantTradeSpikyEaredPichuText", ROMX
 WonderTradeCantTradeSpikyEaredPichuText::
-	text "This Pichu appears"
-	line "to have traveled"
-	cont "through time."
+	text "This Koromon"
+	line "appears to have"
+	cont "traveled through"
+	cont "time."
 
 	para "It would be risky"
 	line "to transfer it,"
 
 	para "so it's best for"
-	line "Pichu to stay"
+	line "Koromon to stay"
 	cont "where it is."
 	prompt
 

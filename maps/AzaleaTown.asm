@@ -41,10 +41,10 @@ AzaleaTown_MapScriptHeader:
 	object_event  7,  9, SPRITE_CAMPER, SPRITEMOVEDATA_WALK_LEFT_RIGHT, 0, 1, -1, 0, OBJECTTYPE_COMMAND, jumptextfaceplayer, AzaleaTownYoungsterText, -1
 	object_event 31,  9, SPRITE_ROCKET, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, 0, OBJECTTYPE_COMMAND, jumptextfaceplayer, AzaleaTownRocket1Text, EVENT_AZALEA_TOWN_SLOWPOKETAIL_ROCKET
 	object_event 10, 16, SPRITE_ROCKET, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, 0, OBJECTTYPE_COMMAND, jumptextfaceplayer, AzaleaTownRocket2Text, EVENT_SLOWPOKE_WELL_ROCKETS
-	object_event  8, 17, SPRITE_MON_ICON, SPRITEMOVEDATA_POKEMON, 0, SLOWPOKE, -1, PAL_MON_WHITE_PINK, OBJECTTYPE_SCRIPT, PLAIN_FORM, AzaleaTownSlowpokeScript, EVENT_AZALEA_TOWN_SLOWPOKES
-	object_event 18,  9, SPRITE_MON_ICON, SPRITEMOVEDATA_POKEMON, 0, SLOWPOKE, -1, PAL_MON_WHITE_PINK, OBJECTTYPE_SCRIPT, PLAIN_FORM, AzaleaTownSlowpokeScript, EVENT_AZALEA_TOWN_SLOWPOKES
-	object_event 30,  9, SPRITE_MON_ICON, SPRITEMOVEDATA_POKEMON, 0, SLOWPOKE, -1, PAL_MON_WHITE_PINK, OBJECTTYPE_SCRIPT, PLAIN_FORM, AzaleaTownSlowpokeScript, EVENT_AZALEA_TOWN_SLOWPOKES
-	object_event 14, 15, SPRITE_MON_ICON, SPRITEMOVEDATA_POKEMON, 0, SLOWPOKE, -1, PAL_MON_WHITE_PINK, OBJECTTYPE_SCRIPT, PLAIN_FORM, AzaleaTownSlowpokeScript, EVENT_AZALEA_TOWN_SLOWPOKES
+	object_event  8, 17, SPRITE_MON_ICON, SPRITEMOVEDATA_POKEMON, 0, OTAMAMON, -1, PAL_MON_WHITE_PINK, OBJECTTYPE_SCRIPT, PLAIN_FORM, AzaleaTownSlowpokeScript, EVENT_AZALEA_TOWN_SLOWPOKES
+	object_event 18,  9, SPRITE_MON_ICON, SPRITEMOVEDATA_POKEMON, 0, OTAMAMON, -1, PAL_MON_WHITE_PINK, OBJECTTYPE_SCRIPT, PLAIN_FORM, AzaleaTownSlowpokeScript, EVENT_AZALEA_TOWN_SLOWPOKES
+	object_event 30,  9, SPRITE_MON_ICON, SPRITEMOVEDATA_POKEMON, 0, OTAMAMON, -1, PAL_MON_WHITE_PINK, OBJECTTYPE_SCRIPT, PLAIN_FORM, AzaleaTownSlowpokeScript, EVENT_AZALEA_TOWN_SLOWPOKES
+	object_event 14, 15, SPRITE_MON_ICON, SPRITEMOVEDATA_POKEMON, 0, OTAMAMON, -1, PAL_MON_WHITE_PINK, OBJECTTYPE_SCRIPT, PLAIN_FORM, AzaleaTownSlowpokeScript, EVENT_AZALEA_TOWN_SLOWPOKES
 	pokemon_event 14, 12, WOOPER, SPRITEMOVEDATA_POKEMON, -1, PAL_MON_PURPLE_AZURE, AzaleaTownWoosterText, EVENT_SLOWPOKE_WELL_SLOWPOKES
 	pokemon_event 14, 12, QUAGSIRE, SPRITEMOVEDATA_POKEMON, -1, PAL_MON_WHITE_AZURE, AzaleaTownWoosterText, EVENT_AZALEA_TOWN_SLOWPOKES
 	fruittree_event  8,  2, FRUITTREE_AZALEA_TOWN, WHT_APRICORN, PAL_NPC_ENV_WHITE
@@ -265,11 +265,11 @@ SlowpokeWellSignText:
 	line "Rainmaker Well."
 
 	para "Locals believe"
-	line "that a Slowpoke's"
+	line "that an Otamamon's"
 	cont "yawn summons rain."
 
 	para "Records show that"
-	line "a Slowpoke's yawn"
+	line "an Otamamon's yawn"
 
 	para "ended a drought"
 	line "400 years ago."
@@ -305,7 +305,7 @@ AzaleaTownGrampsScript:
 	iftrue_jumptextfaceplayer .Text2
 	jumpthistextfaceplayer
 
-	text "The Slowpoke have"
+	text "The Otamamon have"
 	line "disappeared from"
 	cont "town…"
 
@@ -315,7 +315,7 @@ AzaleaTownGrampsScript:
 	done
 
 .Text2:
-	text "The Slowpoke have"
+	text "The Otamamon have"
 	line "returned."
 
 	para "Knowing them, they"
@@ -348,8 +348,8 @@ AzaleaTownTeacherScript:
 
 .Text1:
 	text "It hasn't rained"
-	line "since the Slow-"
-	cont "poke vanished."
+	line "since the"
+	cont "Otamamon vanished."
 
 	para "My poor Wooster"
 	line "can't thrive in"
@@ -362,7 +362,7 @@ AzaleaTownTeacherScript:
 	cont "evolved!"
 
 	para "Oh? You brought"
-	line "the Slowpoke back?"
+	line "the Otamamon back?"
 
 	para "They brought the"
 	line "rain with them!"
@@ -405,7 +405,7 @@ AzaleaTownRocket1Text:
 
 AzaleaTownRocket2Text:
 	text "Do you know about"
-	line "SlowpokeTail? I"
+	line "OtamamonTail? I"
 	cont "heard it's tasty!"
 
 	para "Aren't you glad I"
@@ -415,7 +415,7 @@ AzaleaTownRocket2Text:
 AzaleaTownSlowpokeScript:
 	opentext
 	writethistext
-		text "Slowpoke: …"
+		text "Otamamon: …"
 
 		para "…… …… ……"
 		done
@@ -423,7 +423,7 @@ AzaleaTownSlowpokeScript:
 	writethistext
 		text "…… ……Yawn?"
 		done
-	cry SLOWPOKE
+	cry OTAMAMON
 	waitendtext
 
 AzaleaTownKurtScript:

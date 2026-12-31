@@ -20,7 +20,7 @@ TiffanyDefeatedMonText:
 	text " a while"
 	line "ago…"
 
-	para "My Clefairy came"
+	para "My Veemon came"
 	line "close to fainting!"
 
 	para "Isn't that awful?"
@@ -40,7 +40,7 @@ TiffanyLostAMonText:
 	text " a while"
 	line "ago…"
 
-	para "My Clefairy got"
+	para "My Veemon got"
 	line "frightened, so we"
 
 	para "ran away as fast"
@@ -48,7 +48,7 @@ TiffanyLostAMonText:
 
 	para "I just can't help"
 	line "feeling protective"
-	cont "of my Clefairy."
+	cont "of my Veemon."
 	done
 
 TiffanyBattleRematchText:
@@ -59,7 +59,7 @@ TiffanyBattleRematchText:
 	line "battle?"
 
 	para "I'll be waiting"
-	line "with Clefairy on"
+	line "with Veemon on"
 	cont ""
 	text_ram wStringBuffer5
 	text "."
@@ -70,7 +70,7 @@ TiffanyItsAwfulText:
 	text "!"
 
 	para "It's awful."
-	line "My Clefairy…"
+	line "My Veemon…"
 
 	para "Huh? <PLAYER>?"
 
@@ -88,7 +88,7 @@ TiffanyHangUpText:
 TiffanyFoundItemText:
 	text "I bought a set of"
 	line "Fairy Feathers"
-	cont "for my Clefairy."
+	cont "for my Veemon."
 
 	para "I got too many, so"
 	line "I'll give you one!"
@@ -101,14 +101,14 @@ TiffanyFoundItemText:
 
 TiffanyNoItemText:
 	text "I love dressing up"
-	line "my Clefairy!"
+	line "my Veemon!"
 	done
 
 TiffanyAsleepText:
 	text "What's wrong?"
 	line "Can't you visit?"
 
-	para "Clefairy got tired"
+	para "Veemon got tired"
 	line "and fell asleep."
 
 	para "I'm not sure if I"
@@ -126,7 +126,7 @@ TiffanyHurryText:
 
 	para "I'm sure this will"
 	line "look good on your"
-	cont "Clefairy."
+	cont "Veemon."
 
 	para "Please hurry to"
 	line ""

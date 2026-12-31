@@ -55,8 +55,8 @@ FuchsiaCity_MapScriptHeader:
 	pokemon_event 25,  6, TAUROS, NO_FORM, SPRITEMOVEDATA_POKEMON, 1 << DAY, PAL_MON_TAN_BROWN, EmptyString, -1
 	pokemon_event 25,  5, TAUROS, PALDEAN_FORM, SPRITEMOVEDATA_POKEMON, 1 << EVE, PAL_MON_WHITE_BLACK, EmptyString, -1
 	pokemon_event 26,  5, TAUROS, TAUROS_PALDEAN_WATER_FORM, SPRITEMOVEDATA_POKEMON, 1 << NITE, PAL_MON_BLUE_BLACK, EmptyString, -1
-	pokemon_event 31,  5, CHANSEY, SPRITEMOVEDATA_POKEMON, -1, PAL_MON_TAN_PINK, EmptyString, -1
-	pokemon_event 30, 12, SLOWPOKE, SPRITEMOVEDATA_POKEMON, -1, PAL_MON_WHITE_PINK, EmptyString, -1
+	pokemon_event 31,  5, EATER, SPRITEMOVEDATA_POKEMON, -1, PAL_MON_TAN_PINK, EmptyString, -1
+	pokemon_event 30, 12, OTAMAMON, SPRITEMOVEDATA_POKEMON, -1, PAL_MON_WHITE_PINK, EmptyString, -1
 	object_event  8, 17, SPRITE_LAPRAS, SPRITEMOVEDATA_SWIM_AROUND, 2, 1, -1, 0, OBJECTTYPE_DONOTHING, NO_FORM, DoNothingScript, -1
 	smashrock_event  6, 39
 	object_event  9, 39, SPRITE_ENGINEER, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, ObjectEvent, -1
@@ -274,16 +274,16 @@ FuchsiaCityZooTaurosSign:
 FuchsiaCityZooChanseySign:
 	showtext .ChanseyText
 	reanchormap
-	pokepic CHANSEY
-	cry CHANSEY
+	pokepic EATER
+	cry EATER
 	waitbutton
 	closepokepic
-	setmonval CHANSEY
+	setmonval EATER
 	special SpecialSeenMon
 	end
 
 .ChanseyText:
-	text "Name: Chansey"
+	text "Name: Eater"
 
 	para "It walks carefully"
 	line "to prevent its"
@@ -297,16 +297,16 @@ FuchsiaCityZooChanseySign:
 FuchsiaCityZooSlowpokeSign:
 	showtext .SlowpokeText
 	reanchormap
-	pokepic SLOWPOKE
-	cry SLOWPOKE
+	pokepic OTAMAMON
+	cry OTAMAMON
 	waitbutton
 	closepokepic
-	setmonval SLOWPOKE
+	setmonval OTAMAMON
 	special SpecialSeenMon
 	end
 
 .SlowpokeText:
-	text "Name: Slowpoke"
+	text "Name: Otamamon"
 
 	para "It is content to"
 	line "loll about without"
@@ -318,16 +318,16 @@ FuchsiaCityZooSlowpokeSign:
 FuchsiaCityZooLaprasSign:
 	showtext .LaprasText
 	reanchormap
-	pokepic LAPRAS
-	cry LAPRAS
+	pokepic SEADRAMON
+	cry SEADRAMON
 	waitbutton
 	closepokepic
-	setmonval LAPRAS
+	setmonval SEADRAMON
 	special SpecialSeenMon
 	end
 
 .LaprasText:
-	text "Name: Lapras"
+	text "Name: Seadramon"
 
 	para "This “king of the"
 	line "seas” is able to"

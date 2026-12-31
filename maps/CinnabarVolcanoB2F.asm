@@ -14,7 +14,7 @@ CinnabarVolcanoB2F_MapScriptHeader:
 	def_bg_events
 
 	def_object_events
-	object_event 18, 22, SPRITE_AQUARIUM_MON, SPRITEMOVEDATA_POKEMON, 0, MOLTRES, -1, PAL_NPC_MOLTRES, OBJECTTYPE_SCRIPT, PLAIN_FORM, CinnabarVolcanoMoltres, EVENT_CINNABAR_VOLCANO_MOLTRES
+	object_event 18, 22, SPRITE_AQUARIUM_MON, SPRITEMOVEDATA_POKEMON, 0, ZMILENIUMN, -1, PAL_NPC_MOLTRES, OBJECTTYPE_SCRIPT, PLAIN_FORM, CinnabarVolcanoMoltres, EVENT_CINNABAR_VOLCANO_MOLTRES
 	object_event 12, 24, SPRITE_LAWRENCE, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, 0, OBJECTTYPE_SCRIPT, 0, ObjectEvent, EVENT_LAWRENCE_FINAL_BIRD
 	smashrock_event 21, 19
 	itemball_event 19,  4, FLAME_ORB, 1, EVENT_CINNABAR_VOLCANO_B2F_FLAME_ORB
@@ -84,10 +84,10 @@ CinnabarVolcanoMoltres:
 	faceplayer
 	opentext
 	writetext MoltresText
-	cry MOLTRES
+	cry ZMILENIUMN
 	pause 15
 	closetext
-	loadwildmon MOLTRES, 65
+	loadwildmon ZMILENIUMN, 65
 	loadvar VAR_BATTLETYPE, BATTLETYPE_LEGENDARY
 	startbattle
 	disappear CINNABARVOLCANOB2F_MOLTRES
@@ -116,7 +116,7 @@ CinnabarVolcanoB2FLawrenceSpeechText:
 	line "again, <PLAYER>."
 
 	para "So you are search-"
-	line "ing for Moltres"
+	line "ing for ZMileniumn"
 	cont "here too."
 	cont "Did I inspire you?"
 

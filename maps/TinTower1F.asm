@@ -17,7 +17,7 @@ TinTower1F_MapScriptHeader:
 	def_bg_events
 
 	def_object_events
-	pokemon_event  7,  9, SUICUNE, SPRITEMOVEDATA_POKEMON, -1, PAL_MON_WHITE_AZURE, ClearText, EVENT_TIN_TOWER_1F_SUICUNE
+	pokemon_event  7,  9, BAIHUMON, SPRITEMOVEDATA_POKEMON, -1, PAL_MON_WHITE_AZURE, ClearText, EVENT_TIN_TOWER_1F_SUICUNE
 	pokemon_event  5,  9, RAIKOU, SPRITEMOVEDATA_POKEMON, -1, PAL_MON_WHITE_YELLOW, ClearText, EVENT_TIN_TOWER_1F_RAIKOU
 	pokemon_event 10,  9, ENTEI, SPRITEMOVEDATA_POKEMON, -1, PAL_MON_TAN_RED, ClearText, EVENT_TIN_TOWER_1F_ENTEI
 	object_event  6,  3, SPRITE_EUSINE, SPRITEMOVEDATA_SPINRANDOM_SLOW, 0, 0, -1, 0, OBJECTTYPE_SCRIPT, 0, TinTower1FEusineAfterHoOhScript, EVENT_TIN_TOWER_1F_EUSINE
@@ -122,9 +122,9 @@ TinTower1FSuicuneBattleScript:
 	pause 10
 	applymovement PLAYER, TinTower1FPlayerBacksUpMovement
 	applymovement TINTOWER1F_SUICUNE, TinTower1FSuicuneApproachesMovement
-	cry SUICUNE
+	cry BAIHUMON
 	pause 20
-	loadwildmon SUICUNE, 40
+	loadwildmon BAIHUMON, 40
 	loadvar VAR_BATTLETYPE, BATTLETYPE_LEGENDARY
 	startbattle
 	dontrestartmapmusic
@@ -181,8 +181,8 @@ TinTower1FSage4Script:
 	iftruefwd .FoughtHoOh
 	jumpthistextfaceplayer
 
-	text "Ho-Oh appears to"
-	line "have descended"
+	text "Zhuqiaomon appears"
+	line "to have descended"
 
 	para "upon this, the"
 	line "Bell Tower!"
@@ -273,10 +273,11 @@ TinTower1FSage6Script:
 	jumpthistextfaceplayer
 
 	text "Of the legendary"
-	line "#mon, Suicune"
+	line "#mon, Baihumon"
 
 	para "is said to be the"
-	line "closest to Ho-Oh."
+	line "closest to"
+	cont "Zhuqiaomon."
 
 	para "I hear there may"
 	line "also be a link to"
@@ -288,7 +289,7 @@ TinTower1FSage6Script:
 	line "must be sharing a"
 
 	para "cooperative bond"
-	line "with Suicune."
+	line "with Baihumon."
 	done
 
 TinTower1FEusineAfterHoOhScript:
@@ -407,13 +408,14 @@ TinTowerEusineSuicuneText:
 	para "That was truly"
 	line "inspiring to see."
 
-	para "Suicune was tough,"
-	line "but you were even"
+	para "Baihumon was"
+	line "tough, but you"
+	cont "were even"
 
 	para "more incredible,"
 	line "<PLAYER>."
 
-	para "I heard Suicune's"
+	para "I heard Baihumon's"
 	line "mystic power"
 
 	para "summons a rainbow-"
@@ -476,16 +478,17 @@ endc
 
 	para "In other words…"
 
-	para "Ho-Oh descended"
-	line "from the sky and"
+	para "Zhuqiaomon"
+	line "descended from the"
+	cont "sky and"
 
 	para "gave new life to"
 	line "the three #mon."
 
 	para "They are…"
 
-	para "Suicune, Entei and"
-	line "Raikou."
+	para "Baihumon, Entei"
+	line "and Raikou."
 
 	para "That is what they"
 	line "say."

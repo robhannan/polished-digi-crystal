@@ -117,7 +117,7 @@ Route48JessieJamesSeenText:
 	para "You know what"
 	line "#mon lives in"
 	cont "that forest?"
-	cont "Pikachu!"
+	cont "Gatomon!"
 
 	para "The boss will be"
 	line "pleased if we"
@@ -181,7 +181,7 @@ Route48NurseText1:
 
 	para "You drove away"
 	line "Team Rocket and"
-	cont "saved the Pikachu!"
+	cont "saved the Gatomon!"
 
 	para "Thank you so much!"
 

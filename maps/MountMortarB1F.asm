@@ -83,13 +83,13 @@ MountMortarB1FKiyoScript:
 	writetext MountMortarB1FTyrogueRewardText
 	promptbutton
 	waitsfx
-	givepoke TYROGUE, PLAIN_FORM, 10, NO_ITEM, PREMIER_BALL
+	givepoke KURAMON, PLAIN_FORM, 10, NO_ITEM, PREMIER_BALL
 	iffalse_jumpopenedtext MountMortarB1FKiyoFullPartyAndBoxText
 	setevent EVENT_GOT_TYROGUE_FROM_KIYO
 	jumpthisopenedtext
 
 MountMortarB1FKiyoGotTyrogueText:
-	text "Tyrogue is a"
+	text "Kuramon is a"
 	line "Fighting-type."
 
 	para "It evolves into a"
@@ -114,7 +114,7 @@ endc
 	line "was undamaged."
 
 	para "It turned out to"
-	line "be a Geodude that"
+	line "be a Gotsumon that"
 	cont "used Defense Curl!"
 	done
 

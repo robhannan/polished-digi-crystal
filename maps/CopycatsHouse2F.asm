@@ -13,9 +13,9 @@ CopycatsHouse2F_MapScriptHeader:
 
 	def_object_events
 	object_event  4,  3, SPRITE_COPYCAT, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, PAL_NPC_TEAL, OBJECTTYPE_SCRIPT, 0, CopycatScript, -1
-	object_event  6,  4, SPRITE_MON_ICON, SPRITEMOVEDATA_POKEMON, 0, DODRIO, -1, PAL_MON_TAN_BROWN, OBJECTTYPE_SCRIPT, NO_FORM, CopycatsDodrioScript, -1
-	object_event  6,  1, SPRITE_MON_ICON, SPRITEMOVEDATA_STILL, 0, CLEFAIRY, -1, PAL_MON_TAN_PINK, OBJECTTYPE_SCRIPT, NO_FORM, CopycatsHouse2FDollScript, EVENT_COPYCATS_HOUSE_2F_DOLL
-	object_event  2,  1, SPRITE_MON_ICON, SPRITEMOVEDATA_STILL, 0, INFERMON, -1, PAL_MON_WHITE_RED, OBJECTTYPE_SCRIPT, NO_FORM, CopycatsHouse2FDollScript, -1
+	object_event  6,  4, SPRITE_MON_ICON, SPRITEMOVEDATA_POKEMON, 0, CHERUBIMON, -1, PAL_MON_TAN_BROWN, OBJECTTYPE_SCRIPT, NO_FORM, CopycatsDodrioScript, -1
+	object_event  6,  1, SPRITE_MON_ICON, SPRITEMOVEDATA_STILL, 0, VEEMON, -1, PAL_MON_TAN_PINK, OBJECTTYPE_SCRIPT, NO_FORM, CopycatsHouse2FDollScript, EVENT_COPYCATS_HOUSE_2F_DOLL
+	object_event  2,  1, SPRITE_MON_ICON, SPRITEMOVEDATA_STILL, 0, KRYSALIMON, -1, PAL_MON_WHITE_RED, OBJECTTYPE_SCRIPT, NO_FORM, CopycatsHouse2FDollScript, -1
 	object_event  7,  1, SPRITE_MON_ICON, SPRITEMOVEDATA_STILL, 0, MURKROW, -1, PAL_MON_YELLOW_BLUE, OBJECTTYPE_SCRIPT, NO_FORM, CopycatsHouse2FDollScript, -1
 	pokemon_event  0,  4, DITTO, SPRITEMOVEDATA_POKEMON, -1, PAL_MON_TAN_PURPLE, CopycatsHouse2FDittoText, -1
 
@@ -213,7 +213,7 @@ CopycatFoundLostItemScript:
 
 .FoundDollText:
 	text "Copycat: Yay!"
-	line "That's my Clefairy"
+	line "That's my Veemon"
 	cont "# Doll!"
 
 	para "See the tear where"
@@ -360,7 +360,7 @@ endr
 CopycatsDodrioScript:
 	opentext
 	writetext .Text1
-	cry DODRIO
+	cry CHERUBIMON
 	promptbutton
 	jumpthisopenedtext
 
@@ -372,7 +372,8 @@ CopycatsDodrioScript:
 	done
 
 .Text1:
-	text "Dodrio: Gii giii!"
+	text "Cherubimon: Gii"
+	line "giii!"
 	done
 
 CopycatsHouse2FDollScript:

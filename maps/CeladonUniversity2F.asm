@@ -188,13 +188,13 @@ CeladonUniversity2FWestwoodsOfficeSignText:
 
 CeladonUniversity2FMagikarpSign:
 	reanchormap
-	pokepic MAGIKARP, MAGIKARP_ORCA_FORM
-	cry MAGIKARP
+	pokepic SWIMMON, MAGIKARP_ORCA_FORM
+	cry SWIMMON
 	waitbutton
 	closepokepic
 	jumpthistext
 
-	text "A Magikarp is"
+	text "A Swimmon is"
 	line "swimming around."
 	done
 
@@ -207,5 +207,5 @@ CeladonUniversity2FCuboneSign:
 
 	text "It's the Thick Club"
 	line "and skull helmet"
-	cont "of a Cubone."
+	cont "of a Hawkmon."
 	done

@@ -68,14 +68,15 @@ CeladonUniversityClassroom3ChildText:
 
 CeladonUniversityClassroom3LassText:
 	text "My instructor said"
-	line "that Magneton is a"
+	line "that Guardromon is"
+	cont "a"
 
 	para "union of three"
-	line "Magnemite, but"
+	line "Hagurumon, but"
 
-	para "Magneton is 10"
+	para "Guardromon is 10"
 	line "times heavier than"
-	cont "Magnemite."
+	cont "Hagurumon."
 
 	para "How does that"
 	line "work?!"

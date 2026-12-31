@@ -242,18 +242,18 @@ GenericTrainerPokefanmJoshua:
 	text "You look like you"
 	line "have many #mon,"
 
-	para "but Pikachu is"
+	para "but Gatomon is"
 	line "still the best."
 	done
 
 PokefanmJoshuaSeenText:
 	text "Nihihi! Would you"
 	line "like to battle my"
-	cont "Pikachu gang?"
+	cont "Gatomon gang?"
 	done
 
 PokefanmJoshuaBeatenText:
-	text "Pi-Pikachu!"
+	text "Pi-Gatomon!"
 	done
 
 GenericTrainerHikerKenny:
@@ -271,7 +271,8 @@ GenericTrainerHikerKenny:
 HikerKennySeenText:
 	text "I should go to"
 	line "Rock Tunnel to get"
-	cont "myself an Onix."
+	cont "myself an"
+	cont "Armdilomon."
 	done
 
 HikerKennyBeatenText:

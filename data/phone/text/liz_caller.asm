@@ -140,7 +140,7 @@ LizSurfPikachuGossipText:
 	para "But I can't seem"
 	line "to get a hold of a"
 
-	para "Surf Pikachu Doll."
+	para "Surf Gatomon Doll."
 	line "None of my friends"
 
 	para "have it. It must"
@@ -227,12 +227,12 @@ LizBugCatchingContestGossipText:
 
 	para "I did once, but"
 	line "all I could catch"
-	cont "was a Wormmon."
+	cont "was a Minomon."
 
 	para "But guess what!"
 
 	para "I won with that"
-	line "Wormmon. Isn't"
+	line "Minomon. Isn't"
 	cont "that great?"
 	done
 

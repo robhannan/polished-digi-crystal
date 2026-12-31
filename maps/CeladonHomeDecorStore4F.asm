@@ -52,7 +52,7 @@ BigLaprasDollScript:
 	waitbutton
 	jumpthisopenedtext
 
-	text "Big Lapras Doll"
+	text "Big Seadramon Doll"
 	line "was sent home."
 	done
 
@@ -96,8 +96,9 @@ BigOnixDollScript:
 	waitbutton
 	jumpthisopenedtext
 
-	text "Big Onix Doll"
-	line "was sent home."
+	text "Big Armdilomon"
+	line "Doll was sent"
+	cont "home."
 	done
 
 BigDollClerkText:
@@ -117,7 +118,8 @@ BigDollClerkNoSaleText:
 
 BigDollClerkSellLaprasText:
 	text "Clerk: You like"
-	line "the Lapras doll?"
+	line "the Seadramon"
+	cont "doll?"
 
 	para "It'll cost you"
 	line "¥300,000."
@@ -133,15 +135,16 @@ BigDollClerkSellSnorlaxText:
 
 BigDollClerkSellOnixText:
 	text "Clerk: You like"
-	line "the Onix doll?"
+	line "the Armdilomon"
+	cont "doll?"
 
 	para "It'll cost you"
 	line "¥250,000."
 	done
 
 BoughtBigLaprasDollText:
-	text "<PLAYER> bought"
-	line "Big Lapras Doll."
+	text "<PLAYER> bought Big"
+	line "Seadramon Doll."
 	done
 
 
@@ -152,14 +155,14 @@ BoughtBigSnorlaxDollText:
 
 
 BoughtBigOnixDollText:
-	text "<PLAYER> bought"
-	line "Big Onix Doll."
+	text "<PLAYER> bought Big"
+	line "Armdilomon Doll."
 	done
 
 
 BigLaprasDollText:
 	text "It's a jumbo-size"
-	line "Lapras Doll!"
+	line "Seadramon Doll!"
 	done
 
 BigSnorlaxDollText:
@@ -169,7 +172,7 @@ BigSnorlaxDollText:
 
 BigOnixDollText:
 	text "It's a jumbo-size"
-	line "Onix Doll!"
+	line "Armdilomon Doll!"
 	done
 
 CeladonHomeDecorStore4FDirectoryText:

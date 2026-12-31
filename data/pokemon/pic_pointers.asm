@@ -4,155 +4,155 @@ ENDM
 
 PokemonPicPointers::
 	table_width 7
-	pics Bulbasaur
-	pics Ivysaur
-	pics Venusaur
-	pics Charmander
-	pics Charmeleon
-	pics Charizard
-	pics Squirtle
-	pics Wartortle
-	pics Blastoise
+	pics Nyokomon
+	pics Punimon
+	pics Botamon
+	pics Guilmon
+	pics Growlmon
+	pics Tyrannomon
+	pics Garurumon
+	pics Wrgarurmon
+	pics Shellmon
+	pics Minomon
 	pics Wormmon
-	pics Metapod
-	pics Butterfree
-	pics Weedle
-	pics Kakuna
-	pics Beedrill
-	pics Pidgey
-	pics Pidgeotto
-	pics Pidgeot
-	pics PunimonPlain
-	pics TsunomonPlain
-	pics Spearow
-	pics Fearow
-	pics Ekans
-	pics ArbokJohto
-	pics PikachuPlain
-	pics RaichuPlain
-	pics SandshrewPlain
-	pics SandslashPlain
-	pics NidoranF
-	pics Nidorina
-	pics Nidoqueen
-	pics NidoranM
-	pics Nidorino
-	pics Nidoking
-	pics Clefairy
-	pics Clefable
-	pics VulpixPlain
-	pics NinetalesPlain
-	pics Jigglypuff
-	pics Wigglytuff
-	pics Zubat
-	pics Golbat
-	pics Oddish
-	pics Gloom
-	pics Vileplume
-	pics Paras
-	pics Parasect
-	pics Venonat
-	pics Venomoth
-	pics DiglettPlain
-	pics DugtrioPlain
-	pics MeowthPlain
-	pics PersianPlain
-	pics Psyduck
-	pics Golduck
-	pics Mankey
-	pics Primeape
-	pics GrowlithePlain
-	pics ArcaninePlain
-	pics Poliwag
-	pics Poliwhirl
-	pics Poliwrath
-	pics Abra
-	pics Kadabra
-	pics Alakazam
-	pics Machop
-	pics Machoke
-	pics Machamp
-	pics Bellsprout
-	pics Weepinbell
-	pics Victreebel
-	pics Tentacool
-	pics Tentacruel
-	pics GeodudePlain
-	pics GravelerPlain
-	pics GolemPlain
-	pics PonytaPlain
-	pics RapidashPlain
-	pics SlowpokePlain
-	pics SlowbroPlain
-	pics Magnemite
-	pics Magneton
-	pics FarfetchDPlain
-	pics Doduo
-	pics Dodrio
-	pics Seel
-	pics Dewgong
-	pics GrimerPlain
-	pics MukPlain
-	pics Shellder
-	pics Cloyster
+	pics Stingmon
+	pics Nyaromon
+	pics Tentomon
+	pics Kabutrimon
+	pics Mkabutrmon
+	pics Angemon
+	pics Pegasusmon
+	pics MotimonPlain
+	pics GabumonPlain
+	pics Tokomon
+	pics Patamon
+	pics Gazimon
+	pics EtemonJohto
+	pics GatomonPlain
+	pics AngewomonPlain
+	pics NefertimonPlain
+	pics MammothmonPlain
+	pics Megadramon
+	pics Rapidmon
+	pics Antylamon
+	pics Mgnangemon
+	pics Okuwamon
+	pics Wrgrowlmon
+	pics Mchndramon
+	pics Mtltyrnmon
+	pics GkuwagamonPlain
+	pics ValkyrimonPlain
+	pics Candlemon
+	pics Meramon
+	pics Pagumon
+	pics Dmidevimon
+	pics Goblimon
+	pics Ogremon
+	pics Hkabutrmon
+	pics Mushroomon
+	pics Phoenixmon
+	pics Kunemon
+	pics Vikemon
+	pics RosemonPlain
+	pics WargreymonPlain
+	pics MtlgarurmnPlain
+	pics OmnimonPlain
+	pics Seraphimon
+	pics Holydramon
+	pics Ophanimon
+	pics Gallantmon
+	pics RenamonPlain
+	pics KyubimonPlain
+	pics Betamon
+	pics Taomon
+	pics Sakuyamon
+	pics Wizardmon
+	pics Phantomon
+	pics Mgargomon
+	pics Megidramon
+	pics Strkdramon
+	pics Cybrdramon
+	pics Lalamon
+	pics Woodmon
+	pics Cherrymon
+	pics Uveedramon
+	pics Plesiomon
+	pics GotsumonPlain
+	pics MonocromonPlain
+	pics GolemonPlain
+	pics TriceramonPlain
+	pics SklgreymonPlain
+	pics OtamamonPlain
+	pics GekomonPlain
+	pics Hagurumon
+	pics Guardromon
+	pics AndromonPlain
+	pics Shgngkomon
+	pics Cherubimon
+	pics Algomon
+	pics Whamon
+	pics NumemonPlain
+	pics RaremonPlain
+	pics Datamon
+	pics Mtletemon
 	pics Tsumemon
 	pics Keramon
-	pics Infermon
-	pics Onix
-	pics Drowzee
-	pics Hypno
-	pics Krabby
-	pics Kingler
-	pics VoltorbPlain
-	pics ElectrodePlain
-	pics Exeggcute
-	pics ExeggutorPlain
-	pics Cubone
-	pics MarowakPlain
-	pics Hitmonlee
-	pics Hitmonchan
-	pics Lickitung
-	pics Koffing
-	pics WeezingPlain
-	pics Rhyhorn
-	pics Rhydon
-	pics Chansey
-	pics Tangela
+	pics Krysalimon
+	pics Armdilomon
+	pics Tapirmon
+	pics Boarmon
+	pics Crabmon
+	pics Coelamon
+	pics InfermonPlain
+	pics DiaboromonPlain
+	pics Chuumon
+	pics DigmonPlain
+	pics Sabrleomon
+	pics MtlseadrmnPlain
+	pics Sukemon
+	pics Coralmon
+	pics Gesomon
+	pics Ladydvimon
+	pics MyotismonPlain
+	pics Mrnkimeram
+	pics Apocalymon
+	pics Eater
+	pics Shurimon
 	pics Kangaskhan
 	pics Horsea
 	pics Seadra
-	pics Goldeen
+	pics Gizamon
 	pics Seaking
 	pics Staryu
 	pics Starmie
 	pics MrMimePlain
-	pics Scyther
+	pics Kuwagamon
 	pics Jynx
 	pics Electabuzz
 	pics Magmar
 	pics Pinsir
 	pics TaurosPlain
-	pics MagikarpPlain
+	pics SwimmonPlain
 	pics GyaradosPlain
-	pics Lapras
+	pics Seadramon
 	pics Ditto
 	pics Eevee
 	pics Vaporeon
 	pics Jolteon
 	pics Flareon
-	pics Porygon
+	pics Porymon
 	pics Omanyte
 	pics Omastar
 	pics Kabuto
 	pics Kabutops
 	pics Aerodactyl
 	pics Snorlax
-	pics ArticunoPlain
-	pics ZapdosPlain
-	pics MoltresPlain
+	pics MileniumonPlain
+	pics MmileniumnPlain
+	pics ZmileniumnPlain
 	pics Dratini
 	pics Dragonair
-	pics Dragonite
+	pics Kimeramon
 	pics MewtwoPlain
 	pics Mew
 	pics Tanemon
@@ -160,40 +160,40 @@ PokemonPicPointers::
 	pics Togemon
 	pics Koromon
 	pics Agumon
-	pics TyphlosionPlain
+	pics GreymonPlain
 	pics Bukamon
 	pics Gomamon
-	pics Feraligatr
-	pics Sentret
-	pics Furret
+	pics Ikkakumon
+	pics Tsunomon
+	pics Salamon
 	pics Poromon
-	pics Noctowl
-	pics Ledyba
-	pics Ledian
-	pics Spinarak
-	pics Ariados
-	pics Crobat
-	pics Chinchou
-	pics Lanturn
-	pics PichuPlain
-	pics Cleffa
-	pics Igglybuff
+	pics Hawkmon
+	pics Gummymon
+	pics Terriermon
+	pics Kokomon
+	pics Lopmon
+	pics Devimon
+	pics Endigomon
+	pics Zudomon
+	pics MtlgreymonPlain
+	pics Gargomon
+	pics Lilymon
 	pics Demiveemon
 	pics Veemon
 	pics Veedramon
 	pics Exveemon
 	pics Flamedrmon
 	pics Raidramon
-	pics Ampharos
-	pics Bellossom
-	pics Marill
-	pics Azumarill
-	pics Sudowoodo
-	pics Politoed
-	pics Hoppip
-	pics Skiploom
-	pics Jumpluff
-	pics Aipom
+	pics Paildramon
+	pics Dinobeemon
+	pics Impdrmondm
+	pics Impdrmonfm
+	pics Magnamon
+	pics Aerovdrmon
+	pics Yokomon
+	pics Biyomon
+	pics Birdramon
+	pics Garudamon
 	pics Sunkern
 	pics Sunflora
 	pics Yanma
@@ -207,54 +207,54 @@ PokemonPicPointers::
 	pics UnownA
 	pics Wobbuffet
 	pics Girafarig
-	pics Pineco
-	pics Forretress
-	pics Dunsparce
+	pics Fanbeemon
+	pics Waspmon
+	pics Kudamon
 	pics Gligar
-	pics Steelix
-	pics Snubbull
-	pics Granbull
-	pics QwilfishPlain
-	pics Scizor
-	pics Shuckle
-	pics Heracross
-	pics SneaselPlain
-	pics Teddiursa
-	pics Ursaring
-	pics Slugma
+	pics Ankylomon
+	pics Elecmon
+	pics Leomon
+	pics SubmarimonPlain
+	pics Hunybeemon
+	pics Shakkoumon
+	pics Shadramon
+	pics SilphymonPlain
+	pics Impmon
+	pics Monzaemon
+	pics Mseadramon
 	pics Magcargo
-	pics Swinub
+	pics Frigimon
 	pics Piloswine
 	pics CorsolaPlain
 	pics Remoraid
 	pics Octillery
 	pics Delibird
 	pics Mantine
-	pics Skarmory
+	pics Halsemon
 	pics Houndour
 	pics Houndoom
 	pics Kingdra
 	pics Phanpy
 	pics Donphan
-	pics Porygon2
+	pics Warporymon
 	pics Stantler
 	pics Smeargle
-	pics Tyrogue
+	pics Kuramon
 	pics Hitmontop
-	pics Smoochum
-	pics Elekid
-	pics Magby
+	pics Floramon
+	pics Kiwimon
+	pics Parrotmon
 	pics Miltank
 	pics Blissey
 	pics Raikou
 	pics Entei
-	pics Suicune
+	pics Baihumon
 	pics Larvitar
 	pics Pupitar
-	pics Tyranitar
-	pics Lugia
-	pics HoOh
-	pics Celebi
+	pics Ebonwumon
+	pics Azulongmon
+	pics Zhuqiaomon
+	pics Hanglngmon
 	pics Azurill
 	pics Wynaut
 	pics Ambipom
@@ -325,39 +325,39 @@ PokemonPicPointers::
 	pics UnownExclamation
 	pics UnownQuestion
 
-	pics ArbokKanto
-	pics ArbokOrange
-	pics ArbokKoga
-	pics ArbokAgatha
-	pics ArbokAriana
+	pics EtemonKanto
+	pics EtemonOrange
+	pics EtemonKoga
+	pics EtemonAgatha
+	pics EtemonAriana
 
-	pics PikachuFly
-	pics PikachuSurf
-	pics PikachuPika
-	pics PikachuChuchu
-	pics PikachuSpark
+	pics GatomonFly
+	pics GatomonSurf
+	pics GatomonPika
+	pics GatomonChuchu
+	pics GatomonSpark
 
-	pics PichuSpiky
+	pics MtlgreymonSpiky
 
-	pics MagikarpSkelly
-	pics MagikarpCalico1
-	pics MagikarpCalico2
-	pics MagikarpCalico3
-	pics MagikarpTwoTone
-	pics MagikarpOrca
-	pics MagikarpDapples
-	pics MagikarpTiger
+	pics SwimmonSkelly
+	pics SwimmonCalico1
+	pics SwimmonCalico2
+	pics SwimmonCalico3
+	pics SwimmonTwoTone
+	pics SwimmonOrca
+	pics SwimmonDapples
+	pics SwimmonTiger
 	pics MagikarpZebra
-	pics MagikarpStripe
-	pics MagikarpBubbles
-	pics MagikarpDiamonds
-	pics MagikarpPatches
-	pics MagikarpForehead1
-	pics MagikarpMask1
-	pics MagikarpForehead2
-	pics MagikarpMask2
-	pics MagikarpSaucy
-	pics MagikarpRaindrop
+	pics SwimmonStripe
+	pics SwimmonBubbles
+	pics SwimmonDiamonds
+	pics SwimmonPatches
+	pics SwimmonForehead1
+	pics SwimmonMask1
+	pics SwimmonForehead2
+	pics SwimmonMask2
+	pics SwimmonSaucy
+	pics SwimmonRaindrop
 
 	assert_table_length NUM_SPECIES + NUM_COSMETIC_FORMS
 
@@ -367,46 +367,46 @@ PokemonPicPointers::
 
 	pics DudunsparceThreeSegment
 
-	pics PunimonAlolan
-	pics TsunomonAlolan
-	pics RaichuAlolan
-	pics SandshrewAlolan
-	pics SandslashAlolan
-	pics VulpixAlolan
-	pics NinetalesAlolan
-	pics DiglettAlolan
-	pics DugtrioAlolan
-	pics MeowthAlolan
-	pics PersianAlolan
-	pics GeodudeAlolan
-	pics GravelerAlolan
-	pics GolemAlolan
-	pics GrimerAlolan
-	pics MukAlolan
-	pics ExeggutorAlolan
-	pics MarowakAlolan
+	pics MotimonAlolan
+	pics GabumonAlolan
+	pics AngewomonAlolan
+	pics NefertimonAlolan
+	pics MammothmonAlolan
+	pics GkuwagamonAlolan
+	pics ValkyrimonAlolan
+	pics RosemonAlolan
+	pics WargreymonAlolan
+	pics MtlgarurmnAlolan
+	pics OmnimonAlolan
+	pics GotsumonAlolan
+	pics MonocromonAlolan
+	pics GolemonAlolan
+	pics NumemonAlolan
+	pics RaremonAlolan
+	pics DigmonAlolan
+	pics MtlseadrmnAlolan
 
-	pics MeowthGalarian
-	pics PonytaGalarian
-	pics RapidashGalarian
-	pics SlowpokeGalarian
-	pics SlowbroGalarian
-	pics FarfetchDGalarian
-	pics WeezingGalarian
+	pics MtlgarurmnGalarian
+	pics TriceramonGalarian
+	pics SklgreymonGalarian
+	pics OtamamonGalarian
+	pics GekomonGalarian
+	pics AndromonGalarian
+	pics MyotismonGalarian
 	pics MrMimeGalarian
-	pics ArticunoGalarian
-	pics ZapdosGalarian
-	pics MoltresGalarian
+	pics MileniumonGalarian
+	pics MmileniumnGalarian
+	pics ZmileniumnGalarian
 	pics SlowkingGalarian
 	pics CorsolaGalarian
 
-	pics GrowlitheHisuian
-	pics ArcanineHisuian
-	pics VoltorbHisuian
-	pics ElectrodeHisuian
-	pics TyphlosionHisuian
-	pics QwilfishHisuian
-	pics SneaselHisuian
+	pics RenamonHisuian
+	pics KyubimonHisuian
+	pics InfermonHisuian
+	pics DiaboromonHisuian
+	pics GreymonHisuian
+	pics SubmarimonHisuian
+	pics SilphymonHisuian
 
 	pics WooperPaldean
 	pics TaurosPaldean

@@ -1,466 +1,466 @@
-; Unique icons by Blue Emerald, Soloo993, Chamber, Lake, Neslug, Pikachu253, and Ryta
+; Unique icons by Blue Emerald, Soloo993, Chamber, Lake, Neslug, Gatomon253, and Ryta
 ; http://www.pokecommunity.com/showthread.php?t=338470
 
-SECTION "Bulbasaur Mini Icon", ROMX
-BulbasaurMini::     INCBIN "gfx/minis/bulbasaur.2bpp.lzp"
-BulbasaurMiniMask:: INCBIN "gfx/minis/bulbasaur_mask.1bpp.lzp"
-BulbasaurIcon::     INCBIN "gfx/icons/bulbasaur.2bpp.lzp"
-
-SECTION "Ivysaur Mini Icon", ROMX
-IvysaurMini::     INCBIN "gfx/minis/ivysaur.2bpp.lzp"
-IvysaurMiniMask:: INCBIN "gfx/minis/ivysaur_mask.1bpp.lzp"
-IvysaurIcon::     INCBIN "gfx/icons/ivysaur.2bpp.lzp"
-
-SECTION "Venusaur Mini Icon", ROMX
-VenusaurMini::     INCBIN "gfx/minis/venusaur.2bpp.lzp"
-VenusaurMiniMask:: INCBIN "gfx/minis/venusaur_mask.1bpp.lzp"
-VenusaurIcon::     INCBIN "gfx/icons/venusaur.2bpp.lzp"
-
-SECTION "Charmander Mini Icon", ROMX
-CharmanderMini::     INCBIN "gfx/minis/charmander.2bpp.lzp"
-CharmanderMiniMask:: INCBIN "gfx/minis/charmander_mask.1bpp.lzp"
-CharmanderIcon::     INCBIN "gfx/icons/charmander.2bpp.lzp"
-
-SECTION "Charmeleon Mini Icon", ROMX
-CharmeleonMini::     INCBIN "gfx/minis/charmeleon.2bpp.lzp"
-CharmeleonMiniMask:: INCBIN "gfx/minis/charmeleon_mask.1bpp.lzp"
-CharmeleonIcon::     INCBIN "gfx/icons/charmeleon.2bpp.lzp"
-
-SECTION "Charizard Mini Icon", ROMX
-CharizardMini::     INCBIN "gfx/minis/charizard.2bpp.lzp"
-CharizardMiniMask:: INCBIN "gfx/minis/charizard_mask.1bpp.lzp"
-CharizardIcon::     INCBIN "gfx/icons/charizard.2bpp.lzp"
-
-SECTION "Squirtle Mini Icon", ROMX
-SquirtleMini::     INCBIN "gfx/minis/squirtle.2bpp.lzp"
-SquirtleMiniMask:: INCBIN "gfx/minis/squirtle_mask.1bpp.lzp"
-SquirtleIcon::     INCBIN "gfx/icons/squirtle.2bpp.lzp"
-
-SECTION "Wartortle Mini Icon", ROMX
-WartortleMini::     INCBIN "gfx/minis/wartortle.2bpp.lzp"
-WartortleMiniMask:: INCBIN "gfx/minis/wartortle_mask.1bpp.lzp"
-WartortleIcon::     INCBIN "gfx/icons/wartortle.2bpp.lzp"
-
-SECTION "Blastoise Mini Icon", ROMX
-BlastoiseMini::     INCBIN "gfx/minis/blastoise.2bpp.lzp"
-BlastoiseMiniMask:: INCBIN "gfx/minis/blastoise_mask.1bpp.lzp"
-BlastoiseIcon::     INCBIN "gfx/icons/blastoise.2bpp.lzp"
-
-SECTION "Wormmon Mini Icon", ROMX
-WormmonMini::      INCBIN "gfx/minis/wormmon.2bpp.lzp"
-WormmonMiniMask:: INCBIN "gfx/minis/wormmon_mask.1bpp.lzp"
-WormmonIcon::      INCBIN "gfx/icons/wormmon.2bpp.lzp"
-
-SECTION "Metapod Mini Icon", ROMX
-MetapodMini::     INCBIN "gfx/minis/metapod.2bpp.lzp"
-MetapodMiniMask:: INCBIN "gfx/minis/metapod_mask.1bpp.lzp"
-MetapodIcon::     INCBIN "gfx/icons/metapod.2bpp.lzp"
-
-SECTION "Butterfree Mini Icon", ROMX
-ButterfreeMini::     INCBIN "gfx/minis/butterfree.2bpp.lzp"
-ButterfreeMiniMask:: INCBIN "gfx/minis/butterfree_mask.1bpp.lzp"
-ButterfreeIcon::     INCBIN "gfx/icons/butterfree.2bpp.lzp"
-
-SECTION "Weedle Mini Icon", ROMX
-WeedleMini::     INCBIN "gfx/minis/weedle.2bpp.lzp"
-WeedleMiniMask:: INCBIN "gfx/minis/weedle_mask.1bpp.lzp"
-WeedleIcon::     INCBIN "gfx/icons/weedle.2bpp.lzp"
-
-SECTION "Kakuna Mini Icon", ROMX
-KakunaMini::     INCBIN "gfx/minis/kakuna.2bpp.lzp"
-KakunaMiniMask:: INCBIN "gfx/minis/kakuna_mask.1bpp.lzp"
-KakunaIcon::     INCBIN "gfx/icons/kakuna.2bpp.lzp"
-
-SECTION "Beedrill Mini Icon", ROMX
-BeedrillMini::     INCBIN "gfx/minis/beedrill.2bpp.lzp"
-BeedrillMiniMask:: INCBIN "gfx/minis/beedrill_mask.1bpp.lzp"
-BeedrillIcon::     INCBIN "gfx/icons/beedrill.2bpp.lzp"
-
-SECTION "Pidgey Mini Icon", ROMX
-PidgeyMini::     INCBIN "gfx/minis/pidgey.2bpp.lzp"
-PidgeyMiniMask:: INCBIN "gfx/minis/pidgey_mask.1bpp.lzp"
-PidgeyIcon::     INCBIN "gfx/icons/pidgey.2bpp.lzp"
-
-SECTION "Pidgeotto Mini Icon", ROMX
-PidgeottoMini::     INCBIN "gfx/minis/pidgeotto.2bpp.lzp"
-PidgeottoMiniMask:: INCBIN "gfx/minis/pidgeotto_mask.1bpp.lzp"
-PidgeottoIcon::     INCBIN "gfx/icons/pidgeotto.2bpp.lzp"
-
-SECTION "Pidgeot Mini Icon", ROMX
-PidgeotMini::     INCBIN "gfx/minis/pidgeot.2bpp.lzp"
-PidgeotMiniMask:: INCBIN "gfx/minis/pidgeot_mask.1bpp.lzp"
-PidgeotIcon::     INCBIN "gfx/icons/pidgeot.2bpp.lzp"
+SECTION "Nyokomon Mini Icon", ROMX
+NyokomonMini::     INCBIN "gfx/minis/nyokomon.2bpp.lzp"
+NyokomonMiniMask:: INCBIN "gfx/minis/nyokomon_mask.1bpp.lzp"
+NyokomonIcon::     INCBIN "gfx/icons/nyokomon.2bpp.lzp"
 
 SECTION "Punimon Mini Icon", ROMX
 PunimonMini::     INCBIN "gfx/minis/punimon.2bpp.lzp"
 PunimonMiniMask:: INCBIN "gfx/minis/punimon_mask.1bpp.lzp"
 PunimonIcon::     INCBIN "gfx/icons/punimon.2bpp.lzp"
 
-SECTION "Tsunomon Mini Icon", ROMX
-TsunomonMini::     INCBIN "gfx/minis/tsunomon.2bpp.lzp"
-TsunomonMiniMask:: INCBIN "gfx/minis/tsunomon_mask.1bpp.lzp"
-TsunomonIcon::     INCBIN "gfx/icons/tsunomon.2bpp.lzp"
-
-SECTION "Spearow Mini Icon", ROMX
-SpearowMini::     INCBIN "gfx/minis/spearow.2bpp.lzp"
-SpearowMiniMask:: INCBIN "gfx/minis/spearow_mask.1bpp.lzp"
-SpearowIcon::     INCBIN "gfx/icons/spearow.2bpp.lzp"
-
-SECTION "Fearow Mini Icon", ROMX
-FearowMini::     INCBIN "gfx/minis/fearow.2bpp.lzp"
-FearowMiniMask:: INCBIN "gfx/minis/fearow_mask.1bpp.lzp"
-FearowIcon::     INCBIN "gfx/icons/fearow.2bpp.lzp"
-
-SECTION "Ekans Mini Icon", ROMX
-EkansMini::     INCBIN "gfx/minis/ekans.2bpp.lzp"
-EkansMiniMask:: INCBIN "gfx/minis/ekans_mask.1bpp.lzp"
-EkansIcon::     INCBIN "gfx/icons/ekans.2bpp.lzp"
-
-SECTION "Arbok Mini Icon", ROMX
-ArbokMini::     INCBIN "gfx/minis/arbok.2bpp.lzp"
-ArbokMiniMask:: INCBIN "gfx/minis/arbok_mask.1bpp.lzp"
-ArbokIcon::     INCBIN "gfx/icons/arbok.2bpp.lzp"
-
-SECTION "Pikachu Mini Icon", ROMX
-PikachuMini::         INCBIN "gfx/minis/pikachu.2bpp.lzp"
-PikachuFlyMini::      INCBIN "gfx/minis/pikachu_fly.2bpp.lzp"
-PikachuSurfMini::     INCBIN "gfx/minis/pikachu_surf.2bpp.lzp"
-PikachuMiniMask::     INCBIN "gfx/minis/pikachu_mask.1bpp.lzp"
-PikachuFlyMiniMask::  INCBIN "gfx/minis/pikachu_fly_mask.1bpp.lzp"
-PikachuSurfMiniMask:: INCBIN "gfx/minis/pikachu_surf_mask.1bpp.lzp"
-PikachuIcon::
-PikachuFlyIcon::
-PikachuSurfIcon::     INCBIN "gfx/icons/pikachu.2bpp.lzp"
-
-SECTION "Raichu Mini Icon", ROMX
-RaichuMini::     INCBIN "gfx/minis/raichu.2bpp.lzp"
-RaichuMiniMask:: INCBIN "gfx/minis/raichu_mask.1bpp.lzp"
-RaichuIcon::     INCBIN "gfx/icons/raichu.2bpp.lzp"
-
-SECTION "Sandshrew Mini Icon", ROMX
-SandshrewMini::     INCBIN "gfx/minis/sandshrew.2bpp.lzp"
-SandshrewMiniMask:: INCBIN "gfx/minis/sandshrew_mask.1bpp.lzp"
-SandshrewIcon::     INCBIN "gfx/icons/sandshrew.2bpp.lzp"
-
-SECTION "Sandslash Mini Icon", ROMX
-SandslashMini::     INCBIN "gfx/minis/sandslash.2bpp.lzp"
-SandslashMiniMask:: INCBIN "gfx/minis/sandslash_mask.1bpp.lzp"
-SandslashIcon::     INCBIN "gfx/icons/sandslash.2bpp.lzp"
-
-SECTION "NidoranF Mini Icon", ROMX
-NidoranFMini::     INCBIN "gfx/minis/nidoran_f.2bpp.lzp"
-NidoranFMiniMask:: INCBIN "gfx/minis/nidoran_f_mask.1bpp.lzp"
-NidoranFIcon::     INCBIN "gfx/icons/nidoran_f.2bpp.lzp"
-
-SECTION "Nidorina Mini Icon", ROMX
-NidorinaMini::     INCBIN "gfx/minis/nidorina.2bpp.lzp"
-NidorinaMiniMask:: INCBIN "gfx/minis/nidorina_mask.1bpp.lzp"
-NidorinaIcon::     INCBIN "gfx/icons/nidorina.2bpp.lzp"
-
-SECTION "Nidoqueen Mini Icon", ROMX
-NidoqueenMini::     INCBIN "gfx/minis/nidoqueen.2bpp.lzp"
-NidoqueenMiniMask:: INCBIN "gfx/minis/nidoqueen_mask.1bpp.lzp"
-NidoqueenIcon::     INCBIN "gfx/icons/nidoqueen.2bpp.lzp"
-
-SECTION "NidoranM Mini Icon", ROMX
-NidoranMMini::     INCBIN "gfx/minis/nidoran_m.2bpp.lzp"
-NidoranMMiniMask:: INCBIN "gfx/minis/nidoran_m_mask.1bpp.lzp"
-NidoranMIcon::     INCBIN "gfx/icons/nidoran_m.2bpp.lzp"
-
-SECTION "Nidorino Mini Icon", ROMX
-NidorinoMini::     INCBIN "gfx/minis/nidorino.2bpp.lzp"
-NidorinoMiniMask:: INCBIN "gfx/minis/nidorino_mask.1bpp.lzp"
-NidorinoIcon::     INCBIN "gfx/icons/nidorino.2bpp.lzp"
-
-SECTION "Nidoking Mini Icon", ROMX
-NidokingMini::     INCBIN "gfx/minis/nidoking.2bpp.lzp"
-NidokingMiniMask:: INCBIN "gfx/minis/nidoking_mask.1bpp.lzp"
-NidokingIcon::     INCBIN "gfx/icons/nidoking.2bpp.lzp"
-
-SECTION "Clefairy Mini Icon", ROMX
-ClefairyMini::     INCBIN "gfx/minis/clefairy.2bpp.lzp"
-ClefairyMiniMask:: INCBIN "gfx/minis/clefairy_mask.1bpp.lzp"
-ClefairyIcon::     INCBIN "gfx/icons/clefairy.2bpp.lzp"
-
-SECTION "Clefable Mini Icon", ROMX
-ClefableMini::     INCBIN "gfx/minis/clefable.2bpp.lzp"
-ClefableMiniMask:: INCBIN "gfx/minis/clefable_mask.1bpp.lzp"
-ClefableIcon::     INCBIN "gfx/icons/clefable.2bpp.lzp"
-
-SECTION "Vulpix Mini Icon", ROMX
-VulpixMini::     INCBIN "gfx/minis/vulpix.2bpp.lzp"
-VulpixMiniMask:: INCBIN "gfx/minis/vulpix_mask.1bpp.lzp"
-VulpixIcon::     INCBIN "gfx/icons/vulpix.2bpp.lzp"
-
-SECTION "Ninetales Mini Icon", ROMX
-NinetalesMini::     INCBIN "gfx/minis/ninetales.2bpp.lzp"
-NinetalesMiniMask:: INCBIN "gfx/minis/ninetales_mask.1bpp.lzp"
-NinetalesIcon::     INCBIN "gfx/icons/ninetales.2bpp.lzp"
-
-SECTION "Jigglypuff Mini Icon", ROMX
-JigglypuffMini::     INCBIN "gfx/minis/jigglypuff.2bpp.lzp"
-JigglypuffMiniMask:: INCBIN "gfx/minis/jigglypuff_mask.1bpp.lzp"
-JigglypuffIcon::     INCBIN "gfx/icons/jigglypuff.2bpp.lzp"
-
-SECTION "Wigglytuff Mini Icon", ROMX
-WigglytuffMini::     INCBIN "gfx/minis/wigglytuff.2bpp.lzp"
-WigglytuffMiniMask:: INCBIN "gfx/minis/wigglytuff_mask.1bpp.lzp"
-WigglytuffIcon::     INCBIN "gfx/icons/wigglytuff.2bpp.lzp"
-
-SECTION "Zubat Mini Icon", ROMX
-ZubatMini::     INCBIN "gfx/minis/zubat.2bpp.lzp"
-ZubatMiniMask:: INCBIN "gfx/minis/zubat_mask.1bpp.lzp"
-ZubatIcon::     INCBIN "gfx/icons/zubat.2bpp.lzp"
-
-SECTION "Golbat Mini Icon", ROMX
-GolbatMini::     INCBIN "gfx/minis/golbat.2bpp.lzp"
-GolbatMiniMask:: INCBIN "gfx/minis/golbat_mask.1bpp.lzp"
-GolbatIcon::     INCBIN "gfx/icons/golbat.2bpp.lzp"
-
-SECTION "Oddish Mini Icon", ROMX
-OddishMini::     INCBIN "gfx/minis/oddish.2bpp.lzp"
-OddishMiniMask:: INCBIN "gfx/minis/oddish_mask.1bpp.lzp"
-OddishIcon::     INCBIN "gfx/icons/oddish.2bpp.lzp"
-
-SECTION "Gloom Mini Icon", ROMX
-GloomMini::     INCBIN "gfx/minis/gloom.2bpp.lzp"
-GloomMiniMask:: INCBIN "gfx/minis/gloom_mask.1bpp.lzp"
-GloomIcon::     INCBIN "gfx/icons/gloom.2bpp.lzp"
-
-SECTION "Vileplume Mini Icon", ROMX
-VileplumeMini::     INCBIN "gfx/minis/vileplume.2bpp.lzp"
-VileplumeMiniMask:: INCBIN "gfx/minis/vileplume_mask.1bpp.lzp"
-VileplumeIcon::     INCBIN "gfx/icons/vileplume.2bpp.lzp"
-
-SECTION "Paras Mini Icon", ROMX
-ParasMini::     INCBIN "gfx/minis/paras.2bpp.lzp"
-ParasMiniMask:: INCBIN "gfx/minis/paras_mask.1bpp.lzp"
-ParasIcon::     INCBIN "gfx/icons/paras.2bpp.lzp"
-
-SECTION "Parasect Mini Icon", ROMX
-ParasectMini::     INCBIN "gfx/minis/parasect.2bpp.lzp"
-ParasectMiniMask:: INCBIN "gfx/minis/parasect_mask.1bpp.lzp"
-ParasectIcon::     INCBIN "gfx/icons/parasect.2bpp.lzp"
-
-SECTION "Venonat Mini Icon", ROMX
-VenonatMini::     INCBIN "gfx/minis/venonat.2bpp.lzp"
-VenonatMiniMask:: INCBIN "gfx/minis/venonat_mask.1bpp.lzp"
-VenonatIcon::     INCBIN "gfx/icons/venonat.2bpp.lzp"
-
-SECTION "Venomoth Mini Icon", ROMX
-VenomothMini::     INCBIN "gfx/minis/venomoth.2bpp.lzp"
-VenomothMiniMask:: INCBIN "gfx/minis/venomoth_mask.1bpp.lzp"
-VenomothIcon::     INCBIN "gfx/icons/venomoth.2bpp.lzp"
-
-SECTION "Diglett Mini Icon", ROMX
-DiglettMini::     INCBIN "gfx/minis/diglett.2bpp.lzp"
-DiglettMiniMask:: INCBIN "gfx/minis/diglett_mask.1bpp.lzp"
-DiglettIcon::     INCBIN "gfx/icons/diglett.2bpp.lzp"
-
-SECTION "Dugtrio Mini Icon", ROMX
-DugtrioMini::     INCBIN "gfx/minis/dugtrio.2bpp.lzp"
-DugtrioMiniMask:: INCBIN "gfx/minis/dugtrio_mask.1bpp.lzp"
-DugtrioIcon::     INCBIN "gfx/icons/dugtrio.2bpp.lzp"
-
-SECTION "Meowth Mini Icon", ROMX
-MeowthMini::     INCBIN "gfx/minis/meowth.2bpp.lzp"
-MeowthMiniMask:: INCBIN "gfx/minis/meowth_mask.1bpp.lzp"
-MeowthIcon::     INCBIN "gfx/icons/meowth.2bpp.lzp"
-
-SECTION "Persian Mini Icon", ROMX
-PersianMini::     INCBIN "gfx/minis/persian.2bpp.lzp"
-PersianMiniMask:: INCBIN "gfx/minis/persian_mask.1bpp.lzp"
-PersianIcon::     INCBIN "gfx/icons/persian.2bpp.lzp"
-
-SECTION "Psyduck Mini Icon", ROMX
-PsyduckMini::     INCBIN "gfx/minis/psyduck.2bpp.lzp"
-PsyduckMiniMask:: INCBIN "gfx/minis/psyduck_mask.1bpp.lzp"
-PsyduckIcon::     INCBIN "gfx/icons/psyduck.2bpp.lzp"
-
-SECTION "Golduck Mini Icon", ROMX
-GolduckMini::     INCBIN "gfx/minis/golduck.2bpp.lzp"
-GolduckMiniMask:: INCBIN "gfx/minis/golduck_mask.1bpp.lzp"
-GolduckIcon::     INCBIN "gfx/icons/golduck.2bpp.lzp"
-
-SECTION "Mankey Mini Icon", ROMX
-MankeyMini::     INCBIN "gfx/minis/mankey.2bpp.lzp"
-MankeyMiniMask:: INCBIN "gfx/minis/mankey_mask.1bpp.lzp"
-MankeyIcon::     INCBIN "gfx/icons/mankey.2bpp.lzp"
-
-SECTION "Primeape Mini Icon", ROMX
-PrimeapeMini::     INCBIN "gfx/minis/primeape.2bpp.lzp"
-PrimeapeMiniMask:: INCBIN "gfx/minis/primeape_mask.1bpp.lzp"
-PrimeapeIcon::     INCBIN "gfx/icons/primeape.2bpp.lzp"
-
-SECTION "Growlithe Mini Icon", ROMX
-GrowlitheMini::     INCBIN "gfx/minis/growlithe.2bpp.lzp"
-GrowlitheMiniMask:: INCBIN "gfx/minis/growlithe_mask.1bpp.lzp"
-GrowlitheIcon::     INCBIN "gfx/icons/growlithe.2bpp.lzp"
-
-SECTION "Arcanine Mini Icon", ROMX
-ArcanineMini::     INCBIN "gfx/minis/arcanine.2bpp.lzp"
-ArcanineMiniMask:: INCBIN "gfx/minis/arcanine_mask.1bpp.lzp"
-ArcanineIcon::     INCBIN "gfx/icons/arcanine.2bpp.lzp"
-
-SECTION "Poliwag Mini Icon", ROMX
-PoliwagMini::     INCBIN "gfx/minis/poliwag.2bpp.lzp"
-PoliwagMiniMask:: INCBIN "gfx/minis/poliwag_mask.1bpp.lzp"
-PoliwagIcon::     INCBIN "gfx/icons/poliwag.2bpp.lzp"
-
-SECTION "Poliwhirl Mini Icon", ROMX
-PoliwhirlMini::     INCBIN "gfx/minis/poliwhirl.2bpp.lzp"
-PoliwhirlMiniMask:: INCBIN "gfx/minis/poliwhirl_mask.1bpp.lzp"
-PoliwhirlIcon::     INCBIN "gfx/icons/poliwhirl.2bpp.lzp"
-
-SECTION "Poliwrath Mini Icon", ROMX
-PoliwrathMini::     INCBIN "gfx/minis/poliwrath.2bpp.lzp"
-PoliwrathMiniMask:: INCBIN "gfx/minis/poliwrath_mask.1bpp.lzp"
-PoliwrathIcon::     INCBIN "gfx/icons/poliwrath.2bpp.lzp"
-
-SECTION "Abra Mini Icon", ROMX
-AbraMini::     INCBIN "gfx/minis/abra.2bpp.lzp"
-AbraMiniMask:: INCBIN "gfx/minis/abra_mask.1bpp.lzp"
-AbraIcon::     INCBIN "gfx/icons/abra.2bpp.lzp"
-
-SECTION "Kadabra Mini Icon", ROMX
-KadabraMini::     INCBIN "gfx/minis/kadabra.2bpp.lzp"
-KadabraMiniMask:: INCBIN "gfx/minis/kadabra_mask.1bpp.lzp"
-KadabraIcon::     INCBIN "gfx/icons/kadabra.2bpp.lzp"
-
-SECTION "Alakazam Mini Icon", ROMX
-AlakazamMini::     INCBIN "gfx/minis/alakazam.2bpp.lzp"
-AlakazamMiniMask:: INCBIN "gfx/minis/alakazam_mask.1bpp.lzp"
-AlakazamIcon::     INCBIN "gfx/icons/alakazam.2bpp.lzp"
-
-SECTION "Machop Mini Icon", ROMX
-MachopMini::     INCBIN "gfx/minis/machop.2bpp.lzp"
-MachopMiniMask:: INCBIN "gfx/minis/machop_mask.1bpp.lzp"
-MachopIcon::     INCBIN "gfx/icons/machop.2bpp.lzp"
-
-SECTION "Machoke Mini Icon", ROMX
-MachokeMini::     INCBIN "gfx/minis/machoke.2bpp.lzp"
-MachokeMiniMask:: INCBIN "gfx/minis/machoke_mask.1bpp.lzp"
-MachokeIcon::     INCBIN "gfx/icons/machoke.2bpp.lzp"
-
-SECTION "Machamp Mini Icon", ROMX
-MachampMini::     INCBIN "gfx/minis/machamp.2bpp.lzp"
-MachampMiniMask:: INCBIN "gfx/minis/machamp_mask.1bpp.lzp"
-MachampIcon::     INCBIN "gfx/icons/machamp.2bpp.lzp"
-
-SECTION "Bellsprout Mini Icon", ROMX
-BellsproutMini::     INCBIN "gfx/minis/bellsprout.2bpp.lzp"
-BellsproutMiniMask:: INCBIN "gfx/minis/bellsprout_mask.1bpp.lzp"
-BellsproutIcon::     INCBIN "gfx/icons/bellsprout.2bpp.lzp"
-
-SECTION "Weepinbell Mini Icon", ROMX
-WeepinbellMini::     INCBIN "gfx/minis/weepinbell.2bpp.lzp"
-WeepinbellMiniMask:: INCBIN "gfx/minis/weepinbell_mask.1bpp.lzp"
-WeepinbellIcon::     INCBIN "gfx/icons/weepinbell.2bpp.lzp"
-
-SECTION "Victreebel Mini Icon", ROMX
-VictreebelMini::     INCBIN "gfx/minis/victreebel.2bpp.lzp"
-VictreebelMiniMask:: INCBIN "gfx/minis/victreebel_mask.1bpp.lzp"
-VictreebelIcon::     INCBIN "gfx/icons/victreebel.2bpp.lzp"
-
-SECTION "Tentacool Mini Icon", ROMX
-TentacoolMini::     INCBIN "gfx/minis/tentacool.2bpp.lzp"
-TentacoolMiniMask:: INCBIN "gfx/minis/tentacool_mask.1bpp.lzp"
-TentacoolIcon::     INCBIN "gfx/icons/tentacool.2bpp.lzp"
-
-SECTION "Tentacruel Mini Icon", ROMX
-TentacruelMini::     INCBIN "gfx/minis/tentacruel.2bpp.lzp"
-TentacruelMiniMask:: INCBIN "gfx/minis/tentacruel_mask.1bpp.lzp"
-TentacruelIcon::     INCBIN "gfx/icons/tentacruel.2bpp.lzp"
-
-SECTION "Geodude Mini Icon", ROMX
-GeodudeMini::     INCBIN "gfx/minis/geodude.2bpp.lzp"
-GeodudeMiniMask:: INCBIN "gfx/minis/geodude_mask.1bpp.lzp"
-GeodudeIcon::     INCBIN "gfx/icons/geodude.2bpp.lzp"
-
-SECTION "Graveler Mini Icon", ROMX
-GravelerMini::     INCBIN "gfx/minis/graveler.2bpp.lzp"
-GravelerMiniMask:: INCBIN "gfx/minis/graveler_mask.1bpp.lzp"
-GravelerIcon::     INCBIN "gfx/icons/graveler.2bpp.lzp"
-
-SECTION "Golem Mini Icon", ROMX
-GolemMini::     INCBIN "gfx/minis/golem.2bpp.lzp"
-GolemMiniMask:: INCBIN "gfx/minis/golem_mask.1bpp.lzp"
-GolemIcon::     INCBIN "gfx/icons/golem.2bpp.lzp"
-
-SECTION "Ponyta Mini Icon", ROMX
-PonytaMini::     INCBIN "gfx/minis/ponyta.2bpp.lzp"
-PonytaMiniMask:: INCBIN "gfx/minis/ponyta_mask.1bpp.lzp"
-PonytaIcon::     INCBIN "gfx/icons/ponyta.2bpp.lzp"
-
-SECTION "Rapidash Mini Icon", ROMX
-RapidashMini::     INCBIN "gfx/minis/rapidash.2bpp.lzp"
-RapidashMiniMask:: INCBIN "gfx/minis/rapidash_mask.1bpp.lzp"
-RapidashIcon::     INCBIN "gfx/icons/rapidash.2bpp.lzp"
-
-SECTION "Slowpoke Mini Icon", ROMX
-SlowpokeMini::     INCBIN "gfx/minis/slowpoke.2bpp.lzp"
-SlowpokeMiniMask:: INCBIN "gfx/minis/slowpoke_mask.1bpp.lzp"
-SlowpokeIcon::     INCBIN "gfx/icons/slowpoke.2bpp.lzp"
-
-SECTION "Slowbro Mini Icon", ROMX
-SlowbroMini::     INCBIN "gfx/minis/slowbro.2bpp.lzp"
-SlowbroMiniMask:: INCBIN "gfx/minis/slowbro_mask.1bpp.lzp"
-SlowbroIcon::     INCBIN "gfx/icons/slowbro.2bpp.lzp"
-
-SECTION "Magnemite Mini Icon", ROMX
-MagnemiteMini::     INCBIN "gfx/minis/magnemite.2bpp.lzp"
-MagnemiteMiniMask:: INCBIN "gfx/minis/magnemite_mask.1bpp.lzp"
-MagnemiteIcon::     INCBIN "gfx/icons/magnemite.2bpp.lzp"
-
-SECTION "Magneton Mini Icon", ROMX
-MagnetonMini::     INCBIN "gfx/minis/magneton.2bpp.lzp"
-MagnetonMiniMask:: INCBIN "gfx/minis/magneton_mask.1bpp.lzp"
-MagnetonIcon::     INCBIN "gfx/icons/magneton.2bpp.lzp"
-
-SECTION "FarfetchD Mini Icon", ROMX
-FarfetchDMini::     INCBIN "gfx/minis/farfetch_d.2bpp.lzp"
-FarfetchDMiniMask:: INCBIN "gfx/minis/farfetch_d_mask.1bpp.lzp"
-FarfetchDIcon::     INCBIN "gfx/icons/farfetch_d.2bpp.lzp"
-
-SECTION "Doduo Mini Icon", ROMX
-DoduoMini::     INCBIN "gfx/minis/doduo.2bpp.lzp"
-DoduoMiniMask:: INCBIN "gfx/minis/doduo_mask.1bpp.lzp"
-DoduoIcon::     INCBIN "gfx/icons/doduo.2bpp.lzp"
-
-SECTION "Dodrio Mini Icon", ROMX
-DodrioMini::     INCBIN "gfx/minis/dodrio.2bpp.lzp"
-DodrioMiniMask:: INCBIN "gfx/minis/dodrio_mask.1bpp.lzp"
-DodrioIcon::     INCBIN "gfx/icons/dodrio.2bpp.lzp"
-
-SECTION "Seel Mini Icon", ROMX
-SeelMini::     INCBIN "gfx/minis/seel.2bpp.lzp"
-SeelMiniMask:: INCBIN "gfx/minis/seel_mask.1bpp.lzp"
-SeelIcon::     INCBIN "gfx/icons/seel.2bpp.lzp"
-
-SECTION "Dewgong Mini Icon", ROMX
-DewgongMini::     INCBIN "gfx/minis/dewgong.2bpp.lzp"
-DewgongMiniMask:: INCBIN "gfx/minis/dewgong_mask.1bpp.lzp"
-DewgongIcon::     INCBIN "gfx/icons/dewgong.2bpp.lzp"
-
-SECTION "Grimer Mini Icon", ROMX
-GrimerMini::     INCBIN "gfx/minis/grimer.2bpp.lzp"
-GrimerMiniMask:: INCBIN "gfx/minis/grimer_mask.1bpp.lzp"
-GrimerIcon::     INCBIN "gfx/icons/grimer.2bpp.lzp"
-
-SECTION "Muk Mini Icon", ROMX
-MukMini::     INCBIN "gfx/minis/muk.2bpp.lzp"
-MukMiniMask:: INCBIN "gfx/minis/muk_mask.1bpp.lzp"
-MukIcon::     INCBIN "gfx/icons/muk.2bpp.lzp"
-
-SECTION "Shellder Mini Icon", ROMX
-ShellderMini::     INCBIN "gfx/minis/shellder.2bpp.lzp"
-ShellderMiniMask:: INCBIN "gfx/minis/shellder_mask.1bpp.lzp"
-ShellderIcon::     INCBIN "gfx/icons/shellder.2bpp.lzp"
-
-SECTION "Cloyster Mini Icon", ROMX
-CloysterMini::     INCBIN "gfx/minis/cloyster.2bpp.lzp"
-CloysterMiniMask:: INCBIN "gfx/minis/cloyster_mask.1bpp.lzp"
-CloysterIcon::     INCBIN "gfx/icons/cloyster.2bpp.lzp"
+SECTION "Botamon Mini Icon", ROMX
+BotamonMini::     INCBIN "gfx/minis/botamon.2bpp.lzp"
+BotamonMiniMask:: INCBIN "gfx/minis/botamon_mask.1bpp.lzp"
+BotamonIcon::     INCBIN "gfx/icons/botamon.2bpp.lzp"
+
+SECTION "Guilmon Mini Icon", ROMX
+GuilmonMini::     INCBIN "gfx/minis/guilmon.2bpp.lzp"
+GuilmonMiniMask:: INCBIN "gfx/minis/guilmon_mask.1bpp.lzp"
+GuilmonIcon::     INCBIN "gfx/icons/guilmon.2bpp.lzp"
+
+SECTION "Growlmon Mini Icon", ROMX
+GrowlmonMini::     INCBIN "gfx/minis/growlmon.2bpp.lzp"
+GrowlmonMiniMask:: INCBIN "gfx/minis/growlmon_mask.1bpp.lzp"
+GrowlmonIcon::     INCBIN "gfx/icons/growlmon.2bpp.lzp"
+
+SECTION "Tyrannomon Mini Icon", ROMX
+TyrannomonMini::     INCBIN "gfx/minis/tyrannomon.2bpp.lzp"
+TyrannomonMiniMask:: INCBIN "gfx/minis/tyrannomon_mask.1bpp.lzp"
+TyrannomonIcon::     INCBIN "gfx/icons/tyrannomon.2bpp.lzp"
+
+SECTION "Garurumon Mini Icon", ROMX
+GarurumonMini::     INCBIN "gfx/minis/garurumon.2bpp.lzp"
+GarurumonMiniMask:: INCBIN "gfx/minis/garurumon_mask.1bpp.lzp"
+GarurumonIcon::     INCBIN "gfx/icons/garurumon.2bpp.lzp"
+
+SECTION "Wrgarurmon Mini Icon", ROMX
+WrgarurmonMini::     INCBIN "gfx/minis/wrgarurmon.2bpp.lzp"
+WrgarurmonMiniMask:: INCBIN "gfx/minis/wrgarurmon_mask.1bpp.lzp"
+WrgarurmonIcon::     INCBIN "gfx/icons/wrgarurmon.2bpp.lzp"
+
+SECTION "Shellmon Mini Icon", ROMX
+ShellmonMini::     INCBIN "gfx/minis/shellmon.2bpp.lzp"
+ShellmonMiniMask:: INCBIN "gfx/minis/shellmon_mask.1bpp.lzp"
+ShellmonIcon::     INCBIN "gfx/icons/shellmon.2bpp.lzp"
+
+SECTION "Minomon Mini Icon", ROMX
+MinomonMini::      INCBIN "gfx/minis/minomon.2bpp.lzp"
+MinomonMiniMask:: INCBIN "gfx/minis/minomon_mask.1bpp.lzp"
+MinomonIcon::      INCBIN "gfx/icons/minomon.2bpp.lzp"
+
+SECTION "Wormmon Mini Icon", ROMX
+WormmonMini::     INCBIN "gfx/minis/wormmon.2bpp.lzp"
+WormmonMiniMask:: INCBIN "gfx/minis/wormmon_mask.1bpp.lzp"
+WormmonIcon::     INCBIN "gfx/icons/wormmon.2bpp.lzp"
+
+SECTION "Stingmon Mini Icon", ROMX
+StingmonMini::     INCBIN "gfx/minis/stingmon.2bpp.lzp"
+StingmonMiniMask:: INCBIN "gfx/minis/stingmon_mask.1bpp.lzp"
+StingmonIcon::     INCBIN "gfx/icons/stingmon.2bpp.lzp"
+
+SECTION "Nyaromon Mini Icon", ROMX
+NyaromonMini::     INCBIN "gfx/minis/nyaromon.2bpp.lzp"
+NyaromonMiniMask:: INCBIN "gfx/minis/nyaromon_mask.1bpp.lzp"
+NyaromonIcon::     INCBIN "gfx/icons/nyaromon.2bpp.lzp"
+
+SECTION "Tentomon Mini Icon", ROMX
+TentomonMini::     INCBIN "gfx/minis/tentomon.2bpp.lzp"
+TentomonMiniMask:: INCBIN "gfx/minis/tentomon_mask.1bpp.lzp"
+TentomonIcon::     INCBIN "gfx/icons/tentomon.2bpp.lzp"
+
+SECTION "Kabutrimon Mini Icon", ROMX
+KabutrimonMini::     INCBIN "gfx/minis/kabutrimon.2bpp.lzp"
+KabutrimonMiniMask:: INCBIN "gfx/minis/kabutrimon_mask.1bpp.lzp"
+KabutrimonIcon::     INCBIN "gfx/icons/kabutrimon.2bpp.lzp"
+
+SECTION "Mkabutrmon Mini Icon", ROMX
+MkabutrmonMini::     INCBIN "gfx/minis/mkabutrmon.2bpp.lzp"
+MkabutrmonMiniMask:: INCBIN "gfx/minis/mkabutrmon_mask.1bpp.lzp"
+MkabutrmonIcon::     INCBIN "gfx/icons/mkabutrmon.2bpp.lzp"
+
+SECTION "Angemon Mini Icon", ROMX
+AngemonMini::     INCBIN "gfx/minis/angemon.2bpp.lzp"
+AngemonMiniMask:: INCBIN "gfx/minis/angemon_mask.1bpp.lzp"
+AngemonIcon::     INCBIN "gfx/icons/angemon.2bpp.lzp"
+
+SECTION "Pegasusmon Mini Icon", ROMX
+PegasusmonMini::     INCBIN "gfx/minis/pegasusmon.2bpp.lzp"
+PegasusmonMiniMask:: INCBIN "gfx/minis/pegasusmon_mask.1bpp.lzp"
+PegasusmonIcon::     INCBIN "gfx/icons/pegasusmon.2bpp.lzp"
+
+SECTION "Motimon Mini Icon", ROMX
+MotimonMini::     INCBIN "gfx/minis/motimon.2bpp.lzp"
+MotimonMiniMask:: INCBIN "gfx/minis/motimon_mask.1bpp.lzp"
+MotimonIcon::     INCBIN "gfx/icons/motimon.2bpp.lzp"
+
+SECTION "Gabumon Mini Icon", ROMX
+GabumonMini::     INCBIN "gfx/minis/gabumon.2bpp.lzp"
+GabumonMiniMask:: INCBIN "gfx/minis/gabumon_mask.1bpp.lzp"
+GabumonIcon::     INCBIN "gfx/icons/gabumon.2bpp.lzp"
+
+SECTION "Tokomon Mini Icon", ROMX
+TokomonMini::     INCBIN "gfx/minis/tokomon.2bpp.lzp"
+TokomonMiniMask:: INCBIN "gfx/minis/tokomon_mask.1bpp.lzp"
+TokomonIcon::     INCBIN "gfx/icons/tokomon.2bpp.lzp"
+
+SECTION "Patamon Mini Icon", ROMX
+PatamonMini::     INCBIN "gfx/minis/patamon.2bpp.lzp"
+PatamonMiniMask:: INCBIN "gfx/minis/patamon_mask.1bpp.lzp"
+PatamonIcon::     INCBIN "gfx/icons/patamon.2bpp.lzp"
+
+SECTION "Gazimon Mini Icon", ROMX
+GazimonMini::     INCBIN "gfx/minis/gazimon.2bpp.lzp"
+GazimonMiniMask:: INCBIN "gfx/minis/gazimon_mask.1bpp.lzp"
+GazimonIcon::     INCBIN "gfx/icons/gazimon.2bpp.lzp"
+
+SECTION "Etemon Mini Icon", ROMX
+EtemonMini::     INCBIN "gfx/minis/etemon.2bpp.lzp"
+EtemonMiniMask:: INCBIN "gfx/minis/etemon_mask.1bpp.lzp"
+EtemonIcon::     INCBIN "gfx/icons/etemon.2bpp.lzp"
+
+SECTION "Gatomon Mini Icon", ROMX
+GatomonMini::         INCBIN "gfx/minis/gatomon.2bpp.lzp"
+GatomonFlyMini::      INCBIN "gfx/minis/gatomon_fly.2bpp.lzp"
+GatomonSurfMini::     INCBIN "gfx/minis/gatomon_surf.2bpp.lzp"
+GatomonMiniMask::     INCBIN "gfx/minis/gatomon_mask.1bpp.lzp"
+GatomonFlyMiniMask::  INCBIN "gfx/minis/gatomon_fly_mask.1bpp.lzp"
+GatomonSurfMiniMask:: INCBIN "gfx/minis/gatomon_surf_mask.1bpp.lzp"
+GatomonIcon::
+GatomonFlyIcon::
+GatomonSurfIcon::     INCBIN "gfx/icons/gatomon.2bpp.lzp"
+
+SECTION "Angewomon Mini Icon", ROMX
+AngewomonMini::     INCBIN "gfx/minis/angewomon.2bpp.lzp"
+AngewomonMiniMask:: INCBIN "gfx/minis/angewomon_mask.1bpp.lzp"
+AngewomonIcon::     INCBIN "gfx/icons/angewomon.2bpp.lzp"
+
+SECTION "Nefertimon Mini Icon", ROMX
+NefertimonMini::     INCBIN "gfx/minis/nefertimon.2bpp.lzp"
+NefertimonMiniMask:: INCBIN "gfx/minis/nefertimon_mask.1bpp.lzp"
+NefertimonIcon::     INCBIN "gfx/icons/nefertimon.2bpp.lzp"
+
+SECTION "Mammothmon Mini Icon", ROMX
+MammothmonMini::     INCBIN "gfx/minis/mammothmon.2bpp.lzp"
+MammothmonMiniMask:: INCBIN "gfx/minis/mammothmon_mask.1bpp.lzp"
+MammothmonIcon::     INCBIN "gfx/icons/mammothmon.2bpp.lzp"
+
+SECTION "Megadramon Mini Icon", ROMX
+MegadramonMini::     INCBIN "gfx/minis/megadramon.2bpp.lzp"
+MegadramonMiniMask:: INCBIN "gfx/minis/megadramon_mask.1bpp.lzp"
+MegadramonIcon::     INCBIN "gfx/icons/megadramon.2bpp.lzp"
+
+SECTION "Rapidmon Mini Icon", ROMX
+RapidmonMini::     INCBIN "gfx/minis/rapidmon.2bpp.lzp"
+RapidmonMiniMask:: INCBIN "gfx/minis/rapidmon_mask.1bpp.lzp"
+RapidmonIcon::     INCBIN "gfx/icons/rapidmon.2bpp.lzp"
+
+SECTION "Antylamon Mini Icon", ROMX
+AntylamonMini::     INCBIN "gfx/minis/antylamon.2bpp.lzp"
+AntylamonMiniMask:: INCBIN "gfx/minis/antylamon_mask.1bpp.lzp"
+AntylamonIcon::     INCBIN "gfx/icons/antylamon.2bpp.lzp"
+
+SECTION "Mgnangemon Mini Icon", ROMX
+MgnangemonMini::     INCBIN "gfx/minis/mgnangemon.2bpp.lzp"
+MgnangemonMiniMask:: INCBIN "gfx/minis/mgnangemon_mask.1bpp.lzp"
+MgnangemonIcon::     INCBIN "gfx/icons/mgnangemon.2bpp.lzp"
+
+SECTION "Okuwamon Mini Icon", ROMX
+OkuwamonMini::     INCBIN "gfx/minis/okuwamon.2bpp.lzp"
+OkuwamonMiniMask:: INCBIN "gfx/minis/okuwamon_mask.1bpp.lzp"
+OkuwamonIcon::     INCBIN "gfx/icons/okuwamon.2bpp.lzp"
+
+SECTION "Wrgrowlmon Mini Icon", ROMX
+WrgrowlmonMini::     INCBIN "gfx/minis/wrgrowlmon.2bpp.lzp"
+WrgrowlmonMiniMask:: INCBIN "gfx/minis/wrgrowlmon_mask.1bpp.lzp"
+WrgrowlmonIcon::     INCBIN "gfx/icons/wrgrowlmon.2bpp.lzp"
+
+SECTION "Mchndramon Mini Icon", ROMX
+MchndramonMini::     INCBIN "gfx/minis/mchndramon.2bpp.lzp"
+MchndramonMiniMask:: INCBIN "gfx/minis/mchndramon_mask.1bpp.lzp"
+MchndramonIcon::     INCBIN "gfx/icons/mchndramon.2bpp.lzp"
+
+SECTION "Mtltyrnmon Mini Icon", ROMX
+MtltyrnmonMini::     INCBIN "gfx/minis/mtltyrnmon.2bpp.lzp"
+MtltyrnmonMiniMask:: INCBIN "gfx/minis/mtltyrnmon_mask.1bpp.lzp"
+MtltyrnmonIcon::     INCBIN "gfx/icons/mtltyrnmon.2bpp.lzp"
+
+SECTION "Gkuwagamon Mini Icon", ROMX
+GkuwagamonMini::     INCBIN "gfx/minis/gkuwagamon.2bpp.lzp"
+GkuwagamonMiniMask:: INCBIN "gfx/minis/gkuwagamon_mask.1bpp.lzp"
+GkuwagamonIcon::     INCBIN "gfx/icons/gkuwagamon.2bpp.lzp"
+
+SECTION "Valkyrimon Mini Icon", ROMX
+ValkyrimonMini::     INCBIN "gfx/minis/valkyrimon.2bpp.lzp"
+ValkyrimonMiniMask:: INCBIN "gfx/minis/valkyrimon_mask.1bpp.lzp"
+ValkyrimonIcon::     INCBIN "gfx/icons/valkyrimon.2bpp.lzp"
+
+SECTION "Candlemon Mini Icon", ROMX
+CandlemonMini::     INCBIN "gfx/minis/candlemon.2bpp.lzp"
+CandlemonMiniMask:: INCBIN "gfx/minis/candlemon_mask.1bpp.lzp"
+CandlemonIcon::     INCBIN "gfx/icons/candlemon.2bpp.lzp"
+
+SECTION "Meramon Mini Icon", ROMX
+MeramonMini::     INCBIN "gfx/minis/meramon.2bpp.lzp"
+MeramonMiniMask:: INCBIN "gfx/minis/meramon_mask.1bpp.lzp"
+MeramonIcon::     INCBIN "gfx/icons/meramon.2bpp.lzp"
+
+SECTION "Pagumon Mini Icon", ROMX
+PagumonMini::     INCBIN "gfx/minis/pagumon.2bpp.lzp"
+PagumonMiniMask:: INCBIN "gfx/minis/pagumon_mask.1bpp.lzp"
+PagumonIcon::     INCBIN "gfx/icons/pagumon.2bpp.lzp"
+
+SECTION "Dmidevimon Mini Icon", ROMX
+DmidevimonMini::     INCBIN "gfx/minis/dmidevimon.2bpp.lzp"
+DmidevimonMiniMask:: INCBIN "gfx/minis/dmidevimon_mask.1bpp.lzp"
+DmidevimonIcon::     INCBIN "gfx/icons/dmidevimon.2bpp.lzp"
+
+SECTION "Goblimon Mini Icon", ROMX
+GoblimonMini::     INCBIN "gfx/minis/goblimon.2bpp.lzp"
+GoblimonMiniMask:: INCBIN "gfx/minis/goblimon_mask.1bpp.lzp"
+GoblimonIcon::     INCBIN "gfx/icons/goblimon.2bpp.lzp"
+
+SECTION "Ogremon Mini Icon", ROMX
+OgremonMini::     INCBIN "gfx/minis/ogremon.2bpp.lzp"
+OgremonMiniMask:: INCBIN "gfx/minis/ogremon_mask.1bpp.lzp"
+OgremonIcon::     INCBIN "gfx/icons/ogremon.2bpp.lzp"
+
+SECTION "Hkabutrmon Mini Icon", ROMX
+HkabutrmonMini::     INCBIN "gfx/minis/hkabutrmon.2bpp.lzp"
+HkabutrmonMiniMask:: INCBIN "gfx/minis/hkabutrmon_mask.1bpp.lzp"
+HkabutrmonIcon::     INCBIN "gfx/icons/hkabutrmon.2bpp.lzp"
+
+SECTION "Mushroomon Mini Icon", ROMX
+MushroomonMini::     INCBIN "gfx/minis/mushroomon.2bpp.lzp"
+MushroomonMiniMask:: INCBIN "gfx/minis/mushroomon_mask.1bpp.lzp"
+MushroomonIcon::     INCBIN "gfx/icons/mushroomon.2bpp.lzp"
+
+SECTION "Phoenixmon Mini Icon", ROMX
+PhoenixmonMini::     INCBIN "gfx/minis/phoenixmon.2bpp.lzp"
+PhoenixmonMiniMask:: INCBIN "gfx/minis/phoenixmon_mask.1bpp.lzp"
+PhoenixmonIcon::     INCBIN "gfx/icons/phoenixmon.2bpp.lzp"
+
+SECTION "Kunemon Mini Icon", ROMX
+KunemonMini::     INCBIN "gfx/minis/kunemon.2bpp.lzp"
+KunemonMiniMask:: INCBIN "gfx/minis/kunemon_mask.1bpp.lzp"
+KunemonIcon::     INCBIN "gfx/icons/kunemon.2bpp.lzp"
+
+SECTION "Vikemon Mini Icon", ROMX
+VikemonMini::     INCBIN "gfx/minis/vikemon.2bpp.lzp"
+VikemonMiniMask:: INCBIN "gfx/minis/vikemon_mask.1bpp.lzp"
+VikemonIcon::     INCBIN "gfx/icons/vikemon.2bpp.lzp"
+
+SECTION "Rosemon Mini Icon", ROMX
+RosemonMini::     INCBIN "gfx/minis/rosemon.2bpp.lzp"
+RosemonMiniMask:: INCBIN "gfx/minis/rosemon_mask.1bpp.lzp"
+RosemonIcon::     INCBIN "gfx/icons/rosemon.2bpp.lzp"
+
+SECTION "Wargreymon Mini Icon", ROMX
+WargreymonMini::     INCBIN "gfx/minis/wargreymon.2bpp.lzp"
+WargreymonMiniMask:: INCBIN "gfx/minis/wargreymon_mask.1bpp.lzp"
+WargreymonIcon::     INCBIN "gfx/icons/wargreymon.2bpp.lzp"
+
+SECTION "Mtlgarurmn Mini Icon", ROMX
+MtlgarurmnMini::     INCBIN "gfx/minis/mtlgarurmn.2bpp.lzp"
+MtlgarurmnMiniMask:: INCBIN "gfx/minis/mtlgarurmn_mask.1bpp.lzp"
+MtlgarurmnIcon::     INCBIN "gfx/icons/mtlgarurmn.2bpp.lzp"
+
+SECTION "Omnimon Mini Icon", ROMX
+OmnimonMini::     INCBIN "gfx/minis/omnimon.2bpp.lzp"
+OmnimonMiniMask:: INCBIN "gfx/minis/omnimon_mask.1bpp.lzp"
+OmnimonIcon::     INCBIN "gfx/icons/omnimon.2bpp.lzp"
+
+SECTION "Seraphimon Mini Icon", ROMX
+SeraphimonMini::     INCBIN "gfx/minis/seraphimon.2bpp.lzp"
+SeraphimonMiniMask:: INCBIN "gfx/minis/seraphimon_mask.1bpp.lzp"
+SeraphimonIcon::     INCBIN "gfx/icons/seraphimon.2bpp.lzp"
+
+SECTION "Holydramon Mini Icon", ROMX
+HolydramonMini::     INCBIN "gfx/minis/holydramon.2bpp.lzp"
+HolydramonMiniMask:: INCBIN "gfx/minis/holydramon_mask.1bpp.lzp"
+HolydramonIcon::     INCBIN "gfx/icons/holydramon.2bpp.lzp"
+
+SECTION "Ophanimon Mini Icon", ROMX
+OphanimonMini::     INCBIN "gfx/minis/ophanimon.2bpp.lzp"
+OphanimonMiniMask:: INCBIN "gfx/minis/ophanimon_mask.1bpp.lzp"
+OphanimonIcon::     INCBIN "gfx/icons/ophanimon.2bpp.lzp"
+
+SECTION "Gallantmon Mini Icon", ROMX
+GallantmonMini::     INCBIN "gfx/minis/gallantmon.2bpp.lzp"
+GallantmonMiniMask:: INCBIN "gfx/minis/gallantmon_mask.1bpp.lzp"
+GallantmonIcon::     INCBIN "gfx/icons/gallantmon.2bpp.lzp"
+
+SECTION "Renamon Mini Icon", ROMX
+RenamonMini::     INCBIN "gfx/minis/renamon.2bpp.lzp"
+RenamonMiniMask:: INCBIN "gfx/minis/renamon_mask.1bpp.lzp"
+RenamonIcon::     INCBIN "gfx/icons/renamon.2bpp.lzp"
+
+SECTION "Kyubimon Mini Icon", ROMX
+KyubimonMini::     INCBIN "gfx/minis/kyubimon.2bpp.lzp"
+KyubimonMiniMask:: INCBIN "gfx/minis/kyubimon_mask.1bpp.lzp"
+KyubimonIcon::     INCBIN "gfx/icons/kyubimon.2bpp.lzp"
+
+SECTION "Betamon Mini Icon", ROMX
+BetamonMini::     INCBIN "gfx/minis/betamon.2bpp.lzp"
+BetamonMiniMask:: INCBIN "gfx/minis/betamon_mask.1bpp.lzp"
+BetamonIcon::     INCBIN "gfx/icons/betamon.2bpp.lzp"
+
+SECTION "Taomon Mini Icon", ROMX
+TaomonMini::     INCBIN "gfx/minis/taomon.2bpp.lzp"
+TaomonMiniMask:: INCBIN "gfx/minis/taomon_mask.1bpp.lzp"
+TaomonIcon::     INCBIN "gfx/icons/taomon.2bpp.lzp"
+
+SECTION "Sakuyamon Mini Icon", ROMX
+SakuyamonMini::     INCBIN "gfx/minis/sakuyamon.2bpp.lzp"
+SakuyamonMiniMask:: INCBIN "gfx/minis/sakuyamon_mask.1bpp.lzp"
+SakuyamonIcon::     INCBIN "gfx/icons/sakuyamon.2bpp.lzp"
+
+SECTION "Wizardmon Mini Icon", ROMX
+WizardmonMini::     INCBIN "gfx/minis/wizardmon.2bpp.lzp"
+WizardmonMiniMask:: INCBIN "gfx/minis/wizardmon_mask.1bpp.lzp"
+WizardmonIcon::     INCBIN "gfx/icons/wizardmon.2bpp.lzp"
+
+SECTION "Phantomon Mini Icon", ROMX
+PhantomonMini::     INCBIN "gfx/minis/phantomon.2bpp.lzp"
+PhantomonMiniMask:: INCBIN "gfx/minis/phantomon_mask.1bpp.lzp"
+PhantomonIcon::     INCBIN "gfx/icons/phantomon.2bpp.lzp"
+
+SECTION "Mgargomon Mini Icon", ROMX
+MgargomonMini::     INCBIN "gfx/minis/mgargomon.2bpp.lzp"
+MgargomonMiniMask:: INCBIN "gfx/minis/mgargomon_mask.1bpp.lzp"
+MgargomonIcon::     INCBIN "gfx/icons/mgargomon.2bpp.lzp"
+
+SECTION "Megidramon Mini Icon", ROMX
+MegidramonMini::     INCBIN "gfx/minis/megidramon.2bpp.lzp"
+MegidramonMiniMask:: INCBIN "gfx/minis/megidramon_mask.1bpp.lzp"
+MegidramonIcon::     INCBIN "gfx/icons/megidramon.2bpp.lzp"
+
+SECTION "Strkdramon Mini Icon", ROMX
+StrkdramonMini::     INCBIN "gfx/minis/strkdramon.2bpp.lzp"
+StrkdramonMiniMask:: INCBIN "gfx/minis/strkdramon_mask.1bpp.lzp"
+StrkdramonIcon::     INCBIN "gfx/icons/strkdramon.2bpp.lzp"
+
+SECTION "Cybrdramon Mini Icon", ROMX
+CybrdramonMini::     INCBIN "gfx/minis/cybrdramon.2bpp.lzp"
+CybrdramonMiniMask:: INCBIN "gfx/minis/cybrdramon_mask.1bpp.lzp"
+CybrdramonIcon::     INCBIN "gfx/icons/cybrdramon.2bpp.lzp"
+
+SECTION "Lalamon Mini Icon", ROMX
+LalamonMini::     INCBIN "gfx/minis/lalamon.2bpp.lzp"
+LalamonMiniMask:: INCBIN "gfx/minis/lalamon_mask.1bpp.lzp"
+LalamonIcon::     INCBIN "gfx/icons/lalamon.2bpp.lzp"
+
+SECTION "Woodmon Mini Icon", ROMX
+WoodmonMini::     INCBIN "gfx/minis/woodmon.2bpp.lzp"
+WoodmonMiniMask:: INCBIN "gfx/minis/woodmon_mask.1bpp.lzp"
+WoodmonIcon::     INCBIN "gfx/icons/woodmon.2bpp.lzp"
+
+SECTION "Cherrymon Mini Icon", ROMX
+CherrymonMini::     INCBIN "gfx/minis/cherrymon.2bpp.lzp"
+CherrymonMiniMask:: INCBIN "gfx/minis/cherrymon_mask.1bpp.lzp"
+CherrymonIcon::     INCBIN "gfx/icons/cherrymon.2bpp.lzp"
+
+SECTION "Uveedramon Mini Icon", ROMX
+UveedramonMini::     INCBIN "gfx/minis/uveedramon.2bpp.lzp"
+UveedramonMiniMask:: INCBIN "gfx/minis/uveedramon_mask.1bpp.lzp"
+UveedramonIcon::     INCBIN "gfx/icons/uveedramon.2bpp.lzp"
+
+SECTION "Plesiomon Mini Icon", ROMX
+PlesiomonMini::     INCBIN "gfx/minis/plesiomon.2bpp.lzp"
+PlesiomonMiniMask:: INCBIN "gfx/minis/plesiomon_mask.1bpp.lzp"
+PlesiomonIcon::     INCBIN "gfx/icons/plesiomon.2bpp.lzp"
+
+SECTION "Gotsumon Mini Icon", ROMX
+GotsumonMini::     INCBIN "gfx/minis/gotsumon.2bpp.lzp"
+GotsumonMiniMask:: INCBIN "gfx/minis/gotsumon_mask.1bpp.lzp"
+GotsumonIcon::     INCBIN "gfx/icons/gotsumon.2bpp.lzp"
+
+SECTION "Monocromon Mini Icon", ROMX
+MonocromonMini::     INCBIN "gfx/minis/monocromon.2bpp.lzp"
+MonocromonMiniMask:: INCBIN "gfx/minis/monocromon_mask.1bpp.lzp"
+MonocromonIcon::     INCBIN "gfx/icons/monocromon.2bpp.lzp"
+
+SECTION "Golemon Mini Icon", ROMX
+GolemonMini::     INCBIN "gfx/minis/golemon.2bpp.lzp"
+GolemonMiniMask:: INCBIN "gfx/minis/golemon_mask.1bpp.lzp"
+GolemonIcon::     INCBIN "gfx/icons/golemon.2bpp.lzp"
+
+SECTION "Triceramon Mini Icon", ROMX
+TriceramonMini::     INCBIN "gfx/minis/triceramon.2bpp.lzp"
+TriceramonMiniMask:: INCBIN "gfx/minis/triceramon_mask.1bpp.lzp"
+TriceramonIcon::     INCBIN "gfx/icons/triceramon.2bpp.lzp"
+
+SECTION "Sklgreymon Mini Icon", ROMX
+SklgreymonMini::     INCBIN "gfx/minis/sklgreymon.2bpp.lzp"
+SklgreymonMiniMask:: INCBIN "gfx/minis/sklgreymon_mask.1bpp.lzp"
+SklgreymonIcon::     INCBIN "gfx/icons/sklgreymon.2bpp.lzp"
+
+SECTION "Otamamon Mini Icon", ROMX
+OtamamonMini::     INCBIN "gfx/minis/otamamon.2bpp.lzp"
+OtamamonMiniMask:: INCBIN "gfx/minis/otamamon_mask.1bpp.lzp"
+OtamamonIcon::     INCBIN "gfx/icons/otamamon.2bpp.lzp"
+
+SECTION "Gekomon Mini Icon", ROMX
+GekomonMini::     INCBIN "gfx/minis/gekomon.2bpp.lzp"
+GekomonMiniMask:: INCBIN "gfx/minis/gekomon_mask.1bpp.lzp"
+GekomonIcon::     INCBIN "gfx/icons/gekomon.2bpp.lzp"
+
+SECTION "Hagurumon Mini Icon", ROMX
+HagurumonMini::     INCBIN "gfx/minis/hagurumon.2bpp.lzp"
+HagurumonMiniMask:: INCBIN "gfx/minis/hagurumon_mask.1bpp.lzp"
+HagurumonIcon::     INCBIN "gfx/icons/hagurumon.2bpp.lzp"
+
+SECTION "Guardromon Mini Icon", ROMX
+GuardromonMini::     INCBIN "gfx/minis/guardromon.2bpp.lzp"
+GuardromonMiniMask:: INCBIN "gfx/minis/guardromon_mask.1bpp.lzp"
+GuardromonIcon::     INCBIN "gfx/icons/guardromon.2bpp.lzp"
+
+SECTION "Andromon Mini Icon", ROMX
+AndromonMini::     INCBIN "gfx/minis/andromon.2bpp.lzp"
+AndromonMiniMask:: INCBIN "gfx/minis/andromon_mask.1bpp.lzp"
+AndromonIcon::     INCBIN "gfx/icons/andromon.2bpp.lzp"
+
+SECTION "Shgngkomon Mini Icon", ROMX
+ShgngkomonMini::     INCBIN "gfx/minis/shgngkomon.2bpp.lzp"
+ShgngkomonMiniMask:: INCBIN "gfx/minis/shgngkomon_mask.1bpp.lzp"
+ShgngkomonIcon::     INCBIN "gfx/icons/shgngkomon.2bpp.lzp"
+
+SECTION "Cherubimon Mini Icon", ROMX
+CherubimonMini::     INCBIN "gfx/minis/cherubimon.2bpp.lzp"
+CherubimonMiniMask:: INCBIN "gfx/minis/cherubimon_mask.1bpp.lzp"
+CherubimonIcon::     INCBIN "gfx/icons/cherubimon.2bpp.lzp"
+
+SECTION "Algomon Mini Icon", ROMX
+AlgomonMini::     INCBIN "gfx/minis/algomon.2bpp.lzp"
+AlgomonMiniMask:: INCBIN "gfx/minis/algomon_mask.1bpp.lzp"
+AlgomonIcon::     INCBIN "gfx/icons/algomon.2bpp.lzp"
+
+SECTION "Whamon Mini Icon", ROMX
+WhamonMini::     INCBIN "gfx/minis/whamon.2bpp.lzp"
+WhamonMiniMask:: INCBIN "gfx/minis/whamon_mask.1bpp.lzp"
+WhamonIcon::     INCBIN "gfx/icons/whamon.2bpp.lzp"
+
+SECTION "Numemon Mini Icon", ROMX
+NumemonMini::     INCBIN "gfx/minis/numemon.2bpp.lzp"
+NumemonMiniMask:: INCBIN "gfx/minis/numemon_mask.1bpp.lzp"
+NumemonIcon::     INCBIN "gfx/icons/numemon.2bpp.lzp"
+
+SECTION "Raremon Mini Icon", ROMX
+RaremonMini::     INCBIN "gfx/minis/raremon.2bpp.lzp"
+RaremonMiniMask:: INCBIN "gfx/minis/raremon_mask.1bpp.lzp"
+RaremonIcon::     INCBIN "gfx/icons/raremon.2bpp.lzp"
+
+SECTION "Datamon Mini Icon", ROMX
+DatamonMini::     INCBIN "gfx/minis/datamon.2bpp.lzp"
+DatamonMiniMask:: INCBIN "gfx/minis/datamon_mask.1bpp.lzp"
+DatamonIcon::     INCBIN "gfx/icons/datamon.2bpp.lzp"
+
+SECTION "Mtletemon Mini Icon", ROMX
+MtletemonMini::     INCBIN "gfx/minis/mtletemon.2bpp.lzp"
+MtletemonMiniMask:: INCBIN "gfx/minis/mtletemon_mask.1bpp.lzp"
+MtletemonIcon::     INCBIN "gfx/icons/mtletemon.2bpp.lzp"
 
 SECTION "Tsumemon Mini Icon", ROMX
 TsumemonMini::   INCBIN "gfx/minis/tsumemon.2bpp.lzp"
@@ -472,110 +472,110 @@ KeramonMini::     INCBIN "gfx/minis/keramon.2bpp.lzp"
 KeramonMiniMask:: INCBIN "gfx/minis/keramon_mask.1bpp.lzp"
 KeramonIcon::     INCBIN "gfx/icons/keramon.2bpp.lzp"
 
+SECTION "Krysalimon Mini Icon", ROMX
+KrysalimonMini::   INCBIN "gfx/minis/krysalimon.2bpp.lzp"
+KrysalimonMiniMask:: INCBIN "gfx/minis/krysalimon_mask.1bpp.lzp"
+KrysalimonIcon::   INCBIN "gfx/icons/krysalimon.2bpp.lzp"
+
+SECTION "Armdilomon Mini Icon", ROMX
+ArmdilomonMini::     INCBIN "gfx/minis/armdilomon.2bpp.lzp"
+ArmdilomonMiniMask:: INCBIN "gfx/minis/armdilomon_mask.1bpp.lzp"
+ArmdilomonIcon::     INCBIN "gfx/icons/armdilomon.2bpp.lzp"
+
+SECTION "Tapirmon Mini Icon", ROMX
+TapirmonMini::     INCBIN "gfx/minis/tapirmon.2bpp.lzp"
+TapirmonMiniMask:: INCBIN "gfx/minis/tapirmon_mask.1bpp.lzp"
+TapirmonIcon::     INCBIN "gfx/icons/tapirmon.2bpp.lzp"
+
+SECTION "Boarmon Mini Icon", ROMX
+BoarmonMini::     INCBIN "gfx/minis/boarmon.2bpp.lzp"
+BoarmonMiniMask:: INCBIN "gfx/minis/boarmon_mask.1bpp.lzp"
+BoarmonIcon::     INCBIN "gfx/icons/boarmon.2bpp.lzp"
+
+SECTION "Crabmon Mini Icon", ROMX
+CrabmonMini::     INCBIN "gfx/minis/crabmon.2bpp.lzp"
+CrabmonMiniMask:: INCBIN "gfx/minis/crabmon_mask.1bpp.lzp"
+CrabmonIcon::     INCBIN "gfx/icons/crabmon.2bpp.lzp"
+
+SECTION "Coelamon Mini Icon", ROMX
+CoelamonMini::     INCBIN "gfx/minis/coelamon.2bpp.lzp"
+CoelamonMiniMask:: INCBIN "gfx/minis/coelamon_mask.1bpp.lzp"
+CoelamonIcon::     INCBIN "gfx/icons/coelamon.2bpp.lzp"
+
 SECTION "Infermon Mini Icon", ROMX
-InfermonMini::   INCBIN "gfx/minis/infermon.2bpp.lzp"
+InfermonMini::     INCBIN "gfx/minis/infermon.2bpp.lzp"
 InfermonMiniMask:: INCBIN "gfx/minis/infermon_mask.1bpp.lzp"
-InfermonIcon::   INCBIN "gfx/icons/infermon.2bpp.lzp"
+InfermonIcon::     INCBIN "gfx/icons/infermon.2bpp.lzp"
 
-SECTION "Onix Mini Icon", ROMX
-OnixMini::     INCBIN "gfx/minis/onix.2bpp.lzp"
-OnixMiniMask:: INCBIN "gfx/minis/onix_mask.1bpp.lzp"
-OnixIcon::     INCBIN "gfx/icons/onix.2bpp.lzp"
+SECTION "Diaboromon Mini Icon", ROMX
+DiaboromonMini::     INCBIN "gfx/minis/diaboromon.2bpp.lzp"
+DiaboromonMiniMask:: INCBIN "gfx/minis/diaboromon_mask.1bpp.lzp"
+DiaboromonIcon::     INCBIN "gfx/icons/diaboromon.2bpp.lzp"
 
-SECTION "Drowzee Mini Icon", ROMX
-DrowzeeMini::     INCBIN "gfx/minis/drowzee.2bpp.lzp"
-DrowzeeMiniMask:: INCBIN "gfx/minis/drowzee_mask.1bpp.lzp"
-DrowzeeIcon::     INCBIN "gfx/icons/drowzee.2bpp.lzp"
+SECTION "Chuumon Mini Icon", ROMX
+ChuumonMini::     INCBIN "gfx/minis/chuumon.2bpp.lzp"
+ChuumonMiniMask:: INCBIN "gfx/minis/chuumon_mask.1bpp.lzp"
+ChuumonIcon::     INCBIN "gfx/icons/chuumon.2bpp.lzp"
 
-SECTION "Hypno Mini Icon", ROMX
-HypnoMini::     INCBIN "gfx/minis/hypno.2bpp.lzp"
-HypnoMiniMask:: INCBIN "gfx/minis/hypno_mask.1bpp.lzp"
-HypnoIcon::     INCBIN "gfx/icons/hypno.2bpp.lzp"
+SECTION "Digmon Mini Icon", ROMX
+DigmonMini::     INCBIN "gfx/minis/digmon.2bpp.lzp"
+DigmonMiniMask:: INCBIN "gfx/minis/digmon_mask.1bpp.lzp"
+DigmonIcon::     INCBIN "gfx/icons/digmon.2bpp.lzp"
 
-SECTION "Krabby Mini Icon", ROMX
-KrabbyMini::     INCBIN "gfx/minis/krabby.2bpp.lzp"
-KrabbyMiniMask:: INCBIN "gfx/minis/krabby_mask.1bpp.lzp"
-KrabbyIcon::     INCBIN "gfx/icons/krabby.2bpp.lzp"
+SECTION "Sabrleomon Mini Icon", ROMX
+SabrleomonMini::     INCBIN "gfx/minis/sabrleomon.2bpp.lzp"
+SabrleomonMiniMask:: INCBIN "gfx/minis/sabrleomon_mask.1bpp.lzp"
+SabrleomonIcon::     INCBIN "gfx/icons/sabrleomon.2bpp.lzp"
 
-SECTION "Kingler Mini Icon", ROMX
-KinglerMini::     INCBIN "gfx/minis/kingler.2bpp.lzp"
-KinglerMiniMask:: INCBIN "gfx/minis/kingler_mask.1bpp.lzp"
-KinglerIcon::     INCBIN "gfx/icons/kingler.2bpp.lzp"
+SECTION "Mtlseadrmn Mini Icon", ROMX
+MtlseadrmnMini::     INCBIN "gfx/minis/mtlseadrmn.2bpp.lzp"
+MtlseadrmnMiniMask:: INCBIN "gfx/minis/mtlseadrmn_mask.1bpp.lzp"
+MtlseadrmnIcon::     INCBIN "gfx/icons/mtlseadrmn.2bpp.lzp"
 
-SECTION "Voltorb Mini Icon", ROMX
-VoltorbMini::     INCBIN "gfx/minis/voltorb.2bpp.lzp"
-VoltorbMiniMask:: INCBIN "gfx/minis/voltorb_mask.1bpp.lzp"
-VoltorbIcon::     INCBIN "gfx/icons/voltorb.2bpp.lzp"
+SECTION "Sukemon Mini Icon", ROMX
+SukemonMini::     INCBIN "gfx/minis/sukemon.2bpp.lzp"
+SukemonMiniMask:: INCBIN "gfx/minis/sukemon_mask.1bpp.lzp"
+SukemonIcon::     INCBIN "gfx/icons/sukemon.2bpp.lzp"
 
-SECTION "Electrode Mini Icon", ROMX
-ElectrodeMini::     INCBIN "gfx/minis/electrode.2bpp.lzp"
-ElectrodeMiniMask:: INCBIN "gfx/minis/electrode_mask.1bpp.lzp"
-ElectrodeIcon::     INCBIN "gfx/icons/electrode.2bpp.lzp"
+SECTION "Coralmon Mini Icon", ROMX
+CoralmonMini::     INCBIN "gfx/minis/coralmon.2bpp.lzp"
+CoralmonMiniMask:: INCBIN "gfx/minis/coralmon_mask.1bpp.lzp"
+CoralmonIcon::     INCBIN "gfx/icons/coralmon.2bpp.lzp"
 
-SECTION "Exeggcute Mini Icon", ROMX
-ExeggcuteMini::     INCBIN "gfx/minis/exeggcute.2bpp.lzp"
-ExeggcuteMiniMask:: INCBIN "gfx/minis/exeggcute_mask.1bpp.lzp"
-ExeggcuteIcon::     INCBIN "gfx/icons/exeggcute.2bpp.lzp"
+SECTION "Gesomon Mini Icon", ROMX
+GesomonMini::     INCBIN "gfx/minis/gesomon.2bpp.lzp"
+GesomonMiniMask:: INCBIN "gfx/minis/gesomon_mask.1bpp.lzp"
+GesomonIcon::     INCBIN "gfx/icons/gesomon.2bpp.lzp"
 
-SECTION "Exeggutor Mini Icon", ROMX
-ExeggutorMini::     INCBIN "gfx/minis/exeggutor.2bpp.lzp"
-ExeggutorMiniMask:: INCBIN "gfx/minis/exeggutor_mask.1bpp.lzp"
-ExeggutorIcon::     INCBIN "gfx/icons/exeggutor.2bpp.lzp"
+SECTION "Ladydvimon Mini Icon", ROMX
+LadydvimonMini::     INCBIN "gfx/minis/ladydvimon.2bpp.lzp"
+LadydvimonMiniMask:: INCBIN "gfx/minis/ladydvimon_mask.1bpp.lzp"
+LadydvimonIcon::     INCBIN "gfx/icons/ladydvimon.2bpp.lzp"
 
-SECTION "Cubone Mini Icon", ROMX
-CuboneMini::     INCBIN "gfx/minis/cubone.2bpp.lzp"
-CuboneMiniMask:: INCBIN "gfx/minis/cubone_mask.1bpp.lzp"
-CuboneIcon::     INCBIN "gfx/icons/cubone.2bpp.lzp"
+SECTION "Myotismon Mini Icon", ROMX
+MyotismonMini::     INCBIN "gfx/minis/myotismon.2bpp.lzp"
+MyotismonMiniMask:: INCBIN "gfx/minis/myotismon_mask.1bpp.lzp"
+MyotismonIcon::     INCBIN "gfx/icons/myotismon.2bpp.lzp"
 
-SECTION "Marowak Mini Icon", ROMX
-MarowakMini::     INCBIN "gfx/minis/marowak.2bpp.lzp"
-MarowakMiniMask:: INCBIN "gfx/minis/marowak_mask.1bpp.lzp"
-MarowakIcon::     INCBIN "gfx/icons/marowak.2bpp.lzp"
+SECTION "Mrnkimeram Mini Icon", ROMX
+MrnkimeramMini::     INCBIN "gfx/minis/mrnkimeram.2bpp.lzp"
+MrnkimeramMiniMask:: INCBIN "gfx/minis/mrnkimeram_mask.1bpp.lzp"
+MrnkimeramIcon::     INCBIN "gfx/icons/mrnkimeram.2bpp.lzp"
 
-SECTION "Hitmonlee Mini Icon", ROMX
-HitmonleeMini::     INCBIN "gfx/minis/hitmonlee.2bpp.lzp"
-HitmonleeMiniMask:: INCBIN "gfx/minis/hitmonlee_mask.1bpp.lzp"
-HitmonleeIcon::     INCBIN "gfx/icons/hitmonlee.2bpp.lzp"
+SECTION "Apocalymon Mini Icon", ROMX
+ApocalymonMini::     INCBIN "gfx/minis/apocalymon.2bpp.lzp"
+ApocalymonMiniMask:: INCBIN "gfx/minis/apocalymon_mask.1bpp.lzp"
+ApocalymonIcon::     INCBIN "gfx/icons/apocalymon.2bpp.lzp"
 
-SECTION "Hitmonchan Mini Icon", ROMX
-HitmonchanMini::     INCBIN "gfx/minis/hitmonchan.2bpp.lzp"
-HitmonchanMiniMask:: INCBIN "gfx/minis/hitmonchan_mask.1bpp.lzp"
-HitmonchanIcon::     INCBIN "gfx/icons/hitmonchan.2bpp.lzp"
+SECTION "Eater Mini Icon", ROMX
+EaterMini::     INCBIN "gfx/minis/eater.2bpp.lzp"
+EaterMiniMask:: INCBIN "gfx/minis/eater_mask.1bpp.lzp"
+EaterIcon::     INCBIN "gfx/icons/eater.2bpp.lzp"
 
-SECTION "Lickitung Mini Icon", ROMX
-LickitungMini::     INCBIN "gfx/minis/lickitung.2bpp.lzp"
-LickitungMiniMask:: INCBIN "gfx/minis/lickitung_mask.1bpp.lzp"
-LickitungIcon::     INCBIN "gfx/icons/lickitung.2bpp.lzp"
-
-SECTION "Koffing Mini Icon", ROMX
-KoffingMini::     INCBIN "gfx/minis/koffing.2bpp.lzp"
-KoffingMiniMask:: INCBIN "gfx/minis/koffing_mask.1bpp.lzp"
-KoffingIcon::     INCBIN "gfx/icons/koffing.2bpp.lzp"
-
-SECTION "Weezing Mini Icon", ROMX
-WeezingMini::     INCBIN "gfx/minis/weezing.2bpp.lzp"
-WeezingMiniMask:: INCBIN "gfx/minis/weezing_mask.1bpp.lzp"
-WeezingIcon::     INCBIN "gfx/icons/weezing.2bpp.lzp"
-
-SECTION "Rhyhorn Mini Icon", ROMX
-RhyhornMini::     INCBIN "gfx/minis/rhyhorn.2bpp.lzp"
-RhyhornMiniMask:: INCBIN "gfx/minis/rhyhorn_mask.1bpp.lzp"
-RhyhornIcon::     INCBIN "gfx/icons/rhyhorn.2bpp.lzp"
-
-SECTION "Rhydon Mini Icon", ROMX
-RhydonMini::     INCBIN "gfx/minis/rhydon.2bpp.lzp"
-RhydonMiniMask:: INCBIN "gfx/minis/rhydon_mask.1bpp.lzp"
-RhydonIcon::     INCBIN "gfx/icons/rhydon.2bpp.lzp"
-
-SECTION "Chansey Mini Icon", ROMX
-ChanseyMini::     INCBIN "gfx/minis/chansey.2bpp.lzp"
-ChanseyMiniMask:: INCBIN "gfx/minis/chansey_mask.1bpp.lzp"
-ChanseyIcon::     INCBIN "gfx/icons/chansey.2bpp.lzp"
-
-SECTION "Tangela Mini Icon", ROMX
-TangelaMini::     INCBIN "gfx/minis/tangela.2bpp.lzp"
-TangelaMiniMask:: INCBIN "gfx/minis/tangela_mask.1bpp.lzp"
-TangelaIcon::     INCBIN "gfx/icons/tangela.2bpp.lzp"
+SECTION "Shurimon Mini Icon", ROMX
+ShurimonMini::     INCBIN "gfx/minis/shurimon.2bpp.lzp"
+ShurimonMiniMask:: INCBIN "gfx/minis/shurimon_mask.1bpp.lzp"
+ShurimonIcon::     INCBIN "gfx/icons/shurimon.2bpp.lzp"
 
 SECTION "Kangaskhan Mini Icon", ROMX
 KangaskhanMini::     INCBIN "gfx/minis/kangaskhan.2bpp.lzp"
@@ -592,10 +592,10 @@ SeadraMini::     INCBIN "gfx/minis/seadra.2bpp.lzp"
 SeadraMiniMask:: INCBIN "gfx/minis/seadra_mask.1bpp.lzp"
 SeadraIcon::     INCBIN "gfx/icons/seadra.2bpp.lzp"
 
-SECTION "Goldeen Mini Icon", ROMX
-GoldeenMini::     INCBIN "gfx/minis/goldeen.2bpp.lzp"
-GoldeenMiniMask:: INCBIN "gfx/minis/goldeen_mask.1bpp.lzp"
-GoldeenIcon::     INCBIN "gfx/icons/goldeen.2bpp.lzp"
+SECTION "Gizamon Mini Icon", ROMX
+GizamonMini::     INCBIN "gfx/minis/gizamon.2bpp.lzp"
+GizamonMiniMask:: INCBIN "gfx/minis/gizamon_mask.1bpp.lzp"
+GizamonIcon::     INCBIN "gfx/icons/gizamon.2bpp.lzp"
 
 SECTION "Seaking Mini Icon", ROMX
 SeakingMini::     INCBIN "gfx/minis/seaking.2bpp.lzp"
@@ -617,10 +617,10 @@ MrMimeMini::     INCBIN "gfx/minis/mr__mime.2bpp.lzp"
 MrMimeMiniMask:: INCBIN "gfx/minis/mr__mime_mask.1bpp.lzp"
 MrMimeIcon::     INCBIN "gfx/icons/mr__mime.2bpp.lzp"
 
-SECTION "Scyther Mini Icon", ROMX
-ScytherMini::     INCBIN "gfx/minis/scyther.2bpp.lzp"
-ScytherMiniMask:: INCBIN "gfx/minis/scyther_mask.1bpp.lzp"
-ScytherIcon::     INCBIN "gfx/icons/scyther.2bpp.lzp"
+SECTION "Kuwagamon Mini Icon", ROMX
+KuwagamonMini::     INCBIN "gfx/minis/kuwagamon.2bpp.lzp"
+KuwagamonMiniMask:: INCBIN "gfx/minis/kuwagamon_mask.1bpp.lzp"
+KuwagamonIcon::     INCBIN "gfx/icons/kuwagamon.2bpp.lzp"
 
 SECTION "Jynx Mini Icon", ROMX
 JynxMini::     INCBIN "gfx/minis/jynx.2bpp.lzp"
@@ -647,20 +647,20 @@ TaurosMini::     INCBIN "gfx/minis/tauros.2bpp.lzp"
 TaurosMiniMask:: INCBIN "gfx/minis/tauros_mask.1bpp.lzp"
 TaurosIcon::     INCBIN "gfx/icons/tauros.2bpp.lzp"
 
-SECTION "Magikarp Mini Icon", ROMX
-MagikarpMini::     INCBIN "gfx/minis/magikarp.2bpp.lzp"
-MagikarpMiniMask:: INCBIN "gfx/minis/magikarp_mask.1bpp.lzp"
-MagikarpIcon::     INCBIN "gfx/icons/magikarp.2bpp.lzp"
+SECTION "Swimmon Mini Icon", ROMX
+SwimmonMini::     INCBIN "gfx/minis/swimmon.2bpp.lzp"
+SwimmonMiniMask:: INCBIN "gfx/minis/swimmon_mask.1bpp.lzp"
+SwimmonIcon::     INCBIN "gfx/icons/swimmon.2bpp.lzp"
 
 SECTION "Gyarados Mini Icon", ROMX
 GyaradosMini::     INCBIN "gfx/minis/gyarados.2bpp.lzp"
 GyaradosMiniMask:: INCBIN "gfx/minis/gyarados_mask.1bpp.lzp"
 GyaradosIcon::     INCBIN "gfx/icons/gyarados.2bpp.lzp"
 
-SECTION "Lapras Mini Icon", ROMX
-LaprasMini::     INCBIN "gfx/minis/lapras.2bpp.lzp"
-LaprasMiniMask:: INCBIN "gfx/minis/lapras_mask.1bpp.lzp"
-LaprasIcon::     INCBIN "gfx/icons/lapras.2bpp.lzp"
+SECTION "Seadramon Mini Icon", ROMX
+SeadramonMini::     INCBIN "gfx/minis/seadramon.2bpp.lzp"
+SeadramonMiniMask:: INCBIN "gfx/minis/seadramon_mask.1bpp.lzp"
+SeadramonIcon::     INCBIN "gfx/icons/seadramon.2bpp.lzp"
 
 SECTION "Ditto Mini Icon", ROMX
 DittoMini::     INCBIN "gfx/minis/ditto.2bpp.lzp"
@@ -687,10 +687,10 @@ FlareonMini::     INCBIN "gfx/minis/flareon.2bpp.lzp"
 FlareonMiniMask:: INCBIN "gfx/minis/flareon_mask.1bpp.lzp"
 FlareonIcon::     INCBIN "gfx/icons/flareon.2bpp.lzp"
 
-SECTION "Porygon Mini Icon", ROMX
-PorygonMini::     INCBIN "gfx/minis/porygon.2bpp.lzp"
-PorygonMiniMask:: INCBIN "gfx/minis/porygon_mask.1bpp.lzp"
-PorygonIcon::     INCBIN "gfx/icons/porygon.2bpp.lzp"
+SECTION "Porymon Mini Icon", ROMX
+PorymonMini::     INCBIN "gfx/minis/porymon.2bpp.lzp"
+PorymonMiniMask:: INCBIN "gfx/minis/porymon_mask.1bpp.lzp"
+PorymonIcon::     INCBIN "gfx/icons/porymon.2bpp.lzp"
 
 SECTION "Omanyte Mini Icon", ROMX
 OmanyteMini::     INCBIN "gfx/minis/omanyte.2bpp.lzp"
@@ -722,20 +722,20 @@ SnorlaxMini::     INCBIN "gfx/minis/snorlax.2bpp.lzp"
 SnorlaxMiniMask:: INCBIN "gfx/minis/snorlax_mask.1bpp.lzp"
 SnorlaxIcon::     INCBIN "gfx/icons/snorlax.2bpp.lzp"
 
-SECTION "Articuno Mini Icon", ROMX
-ArticunoMini::     INCBIN "gfx/minis/articuno.2bpp.lzp"
-ArticunoMiniMask:: INCBIN "gfx/minis/articuno_mask.1bpp.lzp"
-ArticunoIcon::     INCBIN "gfx/icons/articuno.2bpp.lzp"
+SECTION "Mileniumon Mini Icon", ROMX
+MileniumonMini::     INCBIN "gfx/minis/mileniumon.2bpp.lzp"
+MileniumonMiniMask:: INCBIN "gfx/minis/mileniumon_mask.1bpp.lzp"
+MileniumonIcon::     INCBIN "gfx/icons/mileniumon.2bpp.lzp"
 
-SECTION "Zapdos Mini Icon", ROMX
-ZapdosMini::     INCBIN "gfx/minis/zapdos.2bpp.lzp"
-ZapdosMiniMask:: INCBIN "gfx/minis/zapdos_mask.1bpp.lzp"
-ZapdosIcon::     INCBIN "gfx/icons/zapdos.2bpp.lzp"
+SECTION "Mmileniumn Mini Icon", ROMX
+MmileniumnMini::     INCBIN "gfx/minis/mmileniumn.2bpp.lzp"
+MmileniumnMiniMask:: INCBIN "gfx/minis/mmileniumn_mask.1bpp.lzp"
+MmileniumnIcon::     INCBIN "gfx/icons/mmileniumn.2bpp.lzp"
 
-SECTION "Moltres Mini Icon", ROMX
-MoltresMini::     INCBIN "gfx/minis/moltres.2bpp.lzp"
-MoltresMiniMask:: INCBIN "gfx/minis/moltres_mask.1bpp.lzp"
-MoltresIcon::     INCBIN "gfx/icons/moltres.2bpp.lzp"
+SECTION "Zmileniumn Mini Icon", ROMX
+ZmileniumnMini::     INCBIN "gfx/minis/zmileniumn.2bpp.lzp"
+ZmileniumnMiniMask:: INCBIN "gfx/minis/zmileniumn_mask.1bpp.lzp"
+ZmileniumnIcon::     INCBIN "gfx/icons/zmileniumn.2bpp.lzp"
 
 SECTION "Dratini Mini Icon", ROMX
 DratiniMini::     INCBIN "gfx/minis/dratini.2bpp.lzp"
@@ -747,10 +747,10 @@ DragonairMini::     INCBIN "gfx/minis/dragonair.2bpp.lzp"
 DragonairMiniMask:: INCBIN "gfx/minis/dragonair_mask.1bpp.lzp"
 DragonairIcon::     INCBIN "gfx/icons/dragonair.2bpp.lzp"
 
-SECTION "Dragonite Mini Icon", ROMX
-DragoniteMini::     INCBIN "gfx/minis/dragonite.2bpp.lzp"
-DragoniteMiniMask:: INCBIN "gfx/minis/dragonite_mask.1bpp.lzp"
-DragoniteIcon::     INCBIN "gfx/icons/dragonite.2bpp.lzp"
+SECTION "Kimeramon Mini Icon", ROMX
+KimeramonMini::     INCBIN "gfx/minis/kimeramon.2bpp.lzp"
+KimeramonMiniMask:: INCBIN "gfx/minis/kimeramon_mask.1bpp.lzp"
+KimeramonIcon::     INCBIN "gfx/icons/kimeramon.2bpp.lzp"
 
 SECTION "Mewtwo Mini Icon", ROMX
 MewtwoMini::     INCBIN "gfx/minis/mewtwo.2bpp.lzp"
@@ -787,10 +787,10 @@ AgumonMini::      INCBIN "gfx/minis/agumon.2bpp.lzp"
 AgumonMiniMask:: INCBIN "gfx/minis/agumon_mask.1bpp.lzp"
 AgumonIcon::      INCBIN "gfx/icons/agumon.2bpp.lzp"
 
-SECTION "Typhlosion Mini Icon", ROMX
-TyphlosionMini::     INCBIN "gfx/minis/typhlosion.2bpp.lzp"
-TyphlosionMiniMask:: INCBIN "gfx/minis/typhlosion_mask.1bpp.lzp"
-TyphlosionIcon::     INCBIN "gfx/icons/typhlosion.2bpp.lzp"
+SECTION "Greymon Mini Icon", ROMX
+GreymonMini::     INCBIN "gfx/minis/greymon.2bpp.lzp"
+GreymonMiniMask:: INCBIN "gfx/minis/greymon_mask.1bpp.lzp"
+GreymonIcon::     INCBIN "gfx/icons/greymon.2bpp.lzp"
 
 SECTION "Bukamon Mini Icon", ROMX
 BukamonMini::      INCBIN "gfx/minis/bukamon.2bpp.lzp"
@@ -802,80 +802,80 @@ GomamonMini::      INCBIN "gfx/minis/gomamon.2bpp.lzp"
 GomamonMiniMask:: INCBIN "gfx/minis/gomamon_mask.1bpp.lzp"
 GomamonIcon::      INCBIN "gfx/icons/gomamon.2bpp.lzp"
 
-SECTION "Feraligatr Mini Icon", ROMX
-FeraligatrMini::     INCBIN "gfx/minis/feraligatr.2bpp.lzp"
-FeraligatrMiniMask:: INCBIN "gfx/minis/feraligatr_mask.1bpp.lzp"
-FeraligatrIcon::     INCBIN "gfx/icons/feraligatr.2bpp.lzp"
+SECTION "Ikkakumon Mini Icon", ROMX
+IkkakumonMini::     INCBIN "gfx/minis/ikkakumon.2bpp.lzp"
+IkkakumonMiniMask:: INCBIN "gfx/minis/ikkakumon_mask.1bpp.lzp"
+IkkakumonIcon::     INCBIN "gfx/icons/ikkakumon.2bpp.lzp"
 
-SECTION "Sentret Mini Icon", ROMX
-SentretMini::     INCBIN "gfx/minis/sentret.2bpp.lzp"
-SentretMiniMask:: INCBIN "gfx/minis/sentret_mask.1bpp.lzp"
-SentretIcon::     INCBIN "gfx/icons/sentret.2bpp.lzp"
+SECTION "Tsunomon Mini Icon", ROMX
+TsunomonMini::     INCBIN "gfx/minis/tsunomon.2bpp.lzp"
+TsunomonMiniMask:: INCBIN "gfx/minis/tsunomon_mask.1bpp.lzp"
+TsunomonIcon::     INCBIN "gfx/icons/tsunomon.2bpp.lzp"
 
-SECTION "Furret Mini Icon", ROMX
-FurretMini::     INCBIN "gfx/minis/furret.2bpp.lzp"
-FurretMiniMask:: INCBIN "gfx/minis/furret_mask.1bpp.lzp"
-FurretIcon::     INCBIN "gfx/icons/furret.2bpp.lzp"
+SECTION "Salamon Mini Icon", ROMX
+SalamonMini::     INCBIN "gfx/minis/salamon.2bpp.lzp"
+SalamonMiniMask:: INCBIN "gfx/minis/salamon_mask.1bpp.lzp"
+SalamonIcon::     INCBIN "gfx/icons/salamon.2bpp.lzp"
 
 SECTION "Poromon Mini Icon", ROMX
 PoromonMini::      INCBIN "gfx/minis/poromon.2bpp.lzp"
 PoromonMiniMask:: INCBIN "gfx/minis/poromon_mask.1bpp.lzp"
 PoromonIcon::      INCBIN "gfx/icons/poromon.2bpp.lzp"
 
-SECTION "Noctowl Mini Icon", ROMX
-NoctowlMini::     INCBIN "gfx/minis/noctowl.2bpp.lzp"
-NoctowlMiniMask:: INCBIN "gfx/minis/noctowl_mask.1bpp.lzp"
-NoctowlIcon::     INCBIN "gfx/icons/noctowl.2bpp.lzp"
+SECTION "Hawkmon Mini Icon", ROMX
+HawkmonMini::     INCBIN "gfx/minis/hawkmon.2bpp.lzp"
+HawkmonMiniMask:: INCBIN "gfx/minis/hawkmon_mask.1bpp.lzp"
+HawkmonIcon::     INCBIN "gfx/icons/hawkmon.2bpp.lzp"
 
-SECTION "Ledyba Mini Icon", ROMX
-LedybaMini::     INCBIN "gfx/minis/ledyba.2bpp.lzp"
-LedybaMiniMask:: INCBIN "gfx/minis/ledyba_mask.1bpp.lzp"
-LedybaIcon::     INCBIN "gfx/icons/ledyba.2bpp.lzp"
+SECTION "Gummymon Mini Icon", ROMX
+GummymonMini::     INCBIN "gfx/minis/gummymon.2bpp.lzp"
+GummymonMiniMask:: INCBIN "gfx/minis/gummymon_mask.1bpp.lzp"
+GummymonIcon::     INCBIN "gfx/icons/gummymon.2bpp.lzp"
 
-SECTION "Ledian Mini Icon", ROMX
-LedianMini::     INCBIN "gfx/minis/ledian.2bpp.lzp"
-LedianMiniMask:: INCBIN "gfx/minis/ledian_mask.1bpp.lzp"
-LedianIcon::     INCBIN "gfx/icons/ledian.2bpp.lzp"
+SECTION "Terriermon Mini Icon", ROMX
+TerriermonMini::     INCBIN "gfx/minis/terriermon.2bpp.lzp"
+TerriermonMiniMask:: INCBIN "gfx/minis/terriermon_mask.1bpp.lzp"
+TerriermonIcon::     INCBIN "gfx/icons/terriermon.2bpp.lzp"
 
-SECTION "Spinarak Mini Icon", ROMX
-SpinarakMini::     INCBIN "gfx/minis/spinarak.2bpp.lzp"
-SpinarakMiniMask:: INCBIN "gfx/minis/spinarak_mask.1bpp.lzp"
-SpinarakIcon::     INCBIN "gfx/icons/spinarak.2bpp.lzp"
+SECTION "Kokomon Mini Icon", ROMX
+KokomonMini::     INCBIN "gfx/minis/kokomon.2bpp.lzp"
+KokomonMiniMask:: INCBIN "gfx/minis/kokomon_mask.1bpp.lzp"
+KokomonIcon::     INCBIN "gfx/icons/kokomon.2bpp.lzp"
 
-SECTION "Ariados Mini Icon", ROMX
-AriadosMini::     INCBIN "gfx/minis/ariados.2bpp.lzp"
-AriadosMiniMask:: INCBIN "gfx/minis/ariados_mask.1bpp.lzp"
-AriadosIcon::     INCBIN "gfx/icons/ariados.2bpp.lzp"
+SECTION "Lopmon Mini Icon", ROMX
+LopmonMini::     INCBIN "gfx/minis/lopmon.2bpp.lzp"
+LopmonMiniMask:: INCBIN "gfx/minis/lopmon_mask.1bpp.lzp"
+LopmonIcon::     INCBIN "gfx/icons/lopmon.2bpp.lzp"
 
-SECTION "Crobat Mini Icon", ROMX
-CrobatMini::     INCBIN "gfx/minis/crobat.2bpp.lzp"
-CrobatMiniMask:: INCBIN "gfx/minis/crobat_mask.1bpp.lzp"
-CrobatIcon::     INCBIN "gfx/icons/crobat.2bpp.lzp"
+SECTION "Devimon Mini Icon", ROMX
+DevimonMini::     INCBIN "gfx/minis/devimon.2bpp.lzp"
+DevimonMiniMask:: INCBIN "gfx/minis/devimon_mask.1bpp.lzp"
+DevimonIcon::     INCBIN "gfx/icons/devimon.2bpp.lzp"
 
-SECTION "Chinchou Mini Icon", ROMX
-ChinchouMini::     INCBIN "gfx/minis/chinchou.2bpp.lzp"
-ChinchouMiniMask:: INCBIN "gfx/minis/chinchou_mask.1bpp.lzp"
-ChinchouIcon::     INCBIN "gfx/icons/chinchou.2bpp.lzp"
+SECTION "Endigomon Mini Icon", ROMX
+EndigomonMini::     INCBIN "gfx/minis/endigomon.2bpp.lzp"
+EndigomonMiniMask:: INCBIN "gfx/minis/endigomon_mask.1bpp.lzp"
+EndigomonIcon::     INCBIN "gfx/icons/endigomon.2bpp.lzp"
 
-SECTION "Lanturn Mini Icon", ROMX
-LanturnMini::     INCBIN "gfx/minis/lanturn.2bpp.lzp"
-LanturnMiniMask:: INCBIN "gfx/minis/lanturn_mask.1bpp.lzp"
-LanturnIcon::     INCBIN "gfx/icons/lanturn.2bpp.lzp"
+SECTION "Zudomon Mini Icon", ROMX
+ZudomonMini::     INCBIN "gfx/minis/zudomon.2bpp.lzp"
+ZudomonMiniMask:: INCBIN "gfx/minis/zudomon_mask.1bpp.lzp"
+ZudomonIcon::     INCBIN "gfx/icons/zudomon.2bpp.lzp"
 
-SECTION "Pichu Mini Icon", ROMX
-PichuMini::     INCBIN "gfx/minis/pichu.2bpp.lzp"
-PichuMiniMask:: INCBIN "gfx/minis/pichu_mask.1bpp.lzp"
-PichuIcon::     INCBIN "gfx/icons/pichu.2bpp.lzp"
+SECTION "Mtlgreymon Mini Icon", ROMX
+MtlgreymonMini::     INCBIN "gfx/minis/mtlgreymon.2bpp.lzp"
+MtlgreymonMiniMask:: INCBIN "gfx/minis/mtlgreymon_mask.1bpp.lzp"
+MtlgreymonIcon::     INCBIN "gfx/icons/mtlgreymon.2bpp.lzp"
 
-SECTION "Cleffa Mini Icon", ROMX
-CleffaMini::     INCBIN "gfx/minis/cleffa.2bpp.lzp"
-CleffaMiniMask:: INCBIN "gfx/minis/cleffa_mask.1bpp.lzp"
-CleffaIcon::     INCBIN "gfx/icons/cleffa.2bpp.lzp"
+SECTION "Gargomon Mini Icon", ROMX
+GargomonMini::     INCBIN "gfx/minis/gargomon.2bpp.lzp"
+GargomonMiniMask:: INCBIN "gfx/minis/gargomon_mask.1bpp.lzp"
+GargomonIcon::     INCBIN "gfx/icons/gargomon.2bpp.lzp"
 
-SECTION "Igglybuff Mini Icon", ROMX
-IgglybuffMini::     INCBIN "gfx/minis/igglybuff.2bpp.lzp"
-IgglybuffMiniMask:: INCBIN "gfx/minis/igglybuff_mask.1bpp.lzp"
-IgglybuffIcon::     INCBIN "gfx/icons/igglybuff.2bpp.lzp"
+SECTION "Lilymon Mini Icon", ROMX
+LilymonMini::     INCBIN "gfx/minis/lilymon.2bpp.lzp"
+LilymonMiniMask:: INCBIN "gfx/minis/lilymon_mask.1bpp.lzp"
+LilymonIcon::     INCBIN "gfx/icons/lilymon.2bpp.lzp"
 
 SECTION "Demiveemon Mini Icon", ROMX
 DemiveemonMini:: INCBIN "gfx/minis/demiveemon.2bpp.lzp"
@@ -907,55 +907,55 @@ RaidramonMini::   INCBIN "gfx/minis/raidramon.2bpp.lzp"
 RaidramonMiniMask:: INCBIN "gfx/minis/raidramon_mask.1bpp.lzp"
 RaidramonIcon::   INCBIN "gfx/icons/raidramon.2bpp.lzp"
 
-SECTION "Ampharos Mini Icon", ROMX
-AmpharosMini::     INCBIN "gfx/minis/ampharos.2bpp.lzp"
-AmpharosMiniMask:: INCBIN "gfx/minis/ampharos_mask.1bpp.lzp"
-AmpharosIcon::     INCBIN "gfx/icons/ampharos.2bpp.lzp"
+SECTION "Paildramon Mini Icon", ROMX
+PaildramonMini::     INCBIN "gfx/minis/paildramon.2bpp.lzp"
+PaildramonMiniMask:: INCBIN "gfx/minis/paildramon_mask.1bpp.lzp"
+PaildramonIcon::     INCBIN "gfx/icons/paildramon.2bpp.lzp"
 
-SECTION "Bellossom Mini Icon", ROMX
-BellossomMini::     INCBIN "gfx/minis/bellossom.2bpp.lzp"
-BellossomMiniMask:: INCBIN "gfx/minis/bellossom_mask.1bpp.lzp"
-BellossomIcon::     INCBIN "gfx/icons/bellossom.2bpp.lzp"
+SECTION "Dinobeemon Mini Icon", ROMX
+DinobeemonMini::     INCBIN "gfx/minis/dinobeemon.2bpp.lzp"
+DinobeemonMiniMask:: INCBIN "gfx/minis/dinobeemon_mask.1bpp.lzp"
+DinobeemonIcon::     INCBIN "gfx/icons/dinobeemon.2bpp.lzp"
 
-SECTION "Marill Mini Icon", ROMX
-MarillMini::     INCBIN "gfx/minis/marill.2bpp.lzp"
-MarillMiniMask:: INCBIN "gfx/minis/marill_mask.1bpp.lzp"
-MarillIcon::     INCBIN "gfx/icons/marill.2bpp.lzp"
+SECTION "Impdrmondm Mini Icon", ROMX
+ImpdrmondmMini::     INCBIN "gfx/minis/impdrmondm.2bpp.lzp"
+ImpdrmondmMiniMask:: INCBIN "gfx/minis/impdrmondm_mask.1bpp.lzp"
+ImpdrmondmIcon::     INCBIN "gfx/icons/impdrmondm.2bpp.lzp"
 
-SECTION "Azumarill Mini Icon", ROMX
-AzumarillMini::     INCBIN "gfx/minis/azumarill.2bpp.lzp"
-AzumarillMiniMask:: INCBIN "gfx/minis/azumarill_mask.1bpp.lzp"
-AzumarillIcon::     INCBIN "gfx/icons/azumarill.2bpp.lzp"
+SECTION "Impdrmonfm Mini Icon", ROMX
+ImpdrmonfmMini::     INCBIN "gfx/minis/impdrmonfm.2bpp.lzp"
+ImpdrmonfmMiniMask:: INCBIN "gfx/minis/impdrmonfm_mask.1bpp.lzp"
+ImpdrmonfmIcon::     INCBIN "gfx/icons/impdrmonfm.2bpp.lzp"
 
-SECTION "Sudowoodo Mini Icon", ROMX
-SudowoodoMini::     INCBIN "gfx/minis/sudowoodo.2bpp.lzp"
-SudowoodoMiniMask:: INCBIN "gfx/minis/sudowoodo_mask.1bpp.lzp"
-SudowoodoIcon::     INCBIN "gfx/icons/sudowoodo.2bpp.lzp"
+SECTION "Magnamon Mini Icon", ROMX
+MagnamonMini::     INCBIN "gfx/minis/magnamon.2bpp.lzp"
+MagnamonMiniMask:: INCBIN "gfx/minis/magnamon_mask.1bpp.lzp"
+MagnamonIcon::     INCBIN "gfx/icons/magnamon.2bpp.lzp"
 
-SECTION "Politoed Mini Icon", ROMX
-PolitoedMini::     INCBIN "gfx/minis/politoed.2bpp.lzp"
-PolitoedMiniMask:: INCBIN "gfx/minis/politoed_mask.1bpp.lzp"
-PolitoedIcon::     INCBIN "gfx/icons/politoed.2bpp.lzp"
+SECTION "Aerovdrmon Mini Icon", ROMX
+AerovdrmonMini::     INCBIN "gfx/minis/aerovdrmon.2bpp.lzp"
+AerovdrmonMiniMask:: INCBIN "gfx/minis/aerovdrmon_mask.1bpp.lzp"
+AerovdrmonIcon::     INCBIN "gfx/icons/aerovdrmon.2bpp.lzp"
 
-SECTION "Hoppip Mini Icon", ROMX
-HoppipMini::     INCBIN "gfx/minis/hoppip.2bpp.lzp"
-HoppipMiniMask:: INCBIN "gfx/minis/hoppip_mask.1bpp.lzp"
-HoppipIcon::     INCBIN "gfx/icons/hoppip.2bpp.lzp"
+SECTION "Yokomon Mini Icon", ROMX
+YokomonMini::     INCBIN "gfx/minis/yokomon.2bpp.lzp"
+YokomonMiniMask:: INCBIN "gfx/minis/yokomon_mask.1bpp.lzp"
+YokomonIcon::     INCBIN "gfx/icons/yokomon.2bpp.lzp"
 
-SECTION "Skiploom Mini Icon", ROMX
-SkiploomMini::     INCBIN "gfx/minis/skiploom.2bpp.lzp"
-SkiploomMiniMask:: INCBIN "gfx/minis/skiploom_mask.1bpp.lzp"
-SkiploomIcon::     INCBIN "gfx/icons/skiploom.2bpp.lzp"
+SECTION "Biyomon Mini Icon", ROMX
+BiyomonMini::     INCBIN "gfx/minis/biyomon.2bpp.lzp"
+BiyomonMiniMask:: INCBIN "gfx/minis/biyomon_mask.1bpp.lzp"
+BiyomonIcon::     INCBIN "gfx/icons/biyomon.2bpp.lzp"
 
-SECTION "Jumpluff Mini Icon", ROMX
-JumpluffMini::     INCBIN "gfx/minis/jumpluff.2bpp.lzp"
-JumpluffMiniMask:: INCBIN "gfx/minis/jumpluff_mask.1bpp.lzp"
-JumpluffIcon::     INCBIN "gfx/icons/jumpluff.2bpp.lzp"
+SECTION "Birdramon Mini Icon", ROMX
+BirdramonMini::     INCBIN "gfx/minis/birdramon.2bpp.lzp"
+BirdramonMiniMask:: INCBIN "gfx/minis/birdramon_mask.1bpp.lzp"
+BirdramonIcon::     INCBIN "gfx/icons/birdramon.2bpp.lzp"
 
-SECTION "Aipom Mini Icon", ROMX
-AipomMini::     INCBIN "gfx/minis/aipom.2bpp.lzp"
-AipomMiniMask:: INCBIN "gfx/minis/aipom_mask.1bpp.lzp"
-AipomIcon::     INCBIN "gfx/icons/aipom.2bpp.lzp"
+SECTION "Garudamon Mini Icon", ROMX
+GarudamonMini::     INCBIN "gfx/minis/garudamon.2bpp.lzp"
+GarudamonMiniMask:: INCBIN "gfx/minis/garudamon_mask.1bpp.lzp"
+GarudamonIcon::     INCBIN "gfx/icons/garudamon.2bpp.lzp"
 
 SECTION "Sunkern Mini Icon", ROMX
 SunkernMini::     INCBIN "gfx/minis/sunkern.2bpp.lzp"
@@ -1022,90 +1022,90 @@ GirafarigMini::     INCBIN "gfx/minis/girafarig.2bpp.lzp"
 GirafarigMiniMask:: INCBIN "gfx/minis/girafarig_mask.1bpp.lzp"
 GirafarigIcon::     INCBIN "gfx/icons/girafarig.2bpp.lzp"
 
-SECTION "Pineco Mini Icon", ROMX
-PinecoMini::     INCBIN "gfx/minis/pineco.2bpp.lzp"
-PinecoMiniMask:: INCBIN "gfx/minis/pineco_mask.1bpp.lzp"
-PinecoIcon::     INCBIN "gfx/icons/pineco.2bpp.lzp"
+SECTION "Fanbeemon Mini Icon", ROMX
+FanbeemonMini::     INCBIN "gfx/minis/fanbeemon.2bpp.lzp"
+FanbeemonMiniMask:: INCBIN "gfx/minis/fanbeemon_mask.1bpp.lzp"
+FanbeemonIcon::     INCBIN "gfx/icons/fanbeemon.2bpp.lzp"
 
-SECTION "Forretress Mini Icon", ROMX
-ForretressMini::     INCBIN "gfx/minis/forretress.2bpp.lzp"
-ForretressMiniMask:: INCBIN "gfx/minis/forretress_mask.1bpp.lzp"
-ForretressIcon::     INCBIN "gfx/icons/forretress.2bpp.lzp"
+SECTION "Waspmon Mini Icon", ROMX
+WaspmonMini::     INCBIN "gfx/minis/waspmon.2bpp.lzp"
+WaspmonMiniMask:: INCBIN "gfx/minis/waspmon_mask.1bpp.lzp"
+WaspmonIcon::     INCBIN "gfx/icons/waspmon.2bpp.lzp"
 
-SECTION "Dunsparce Mini Icon", ROMX
-DunsparceMini::     INCBIN "gfx/minis/dunsparce.2bpp.lzp"
-DunsparceMiniMask:: INCBIN "gfx/minis/dunsparce_mask.1bpp.lzp"
-DunsparceIcon::     INCBIN "gfx/icons/dunsparce.2bpp.lzp"
+SECTION "Kudamon Mini Icon", ROMX
+KudamonMini::     INCBIN "gfx/minis/kudamon.2bpp.lzp"
+KudamonMiniMask:: INCBIN "gfx/minis/kudamon_mask.1bpp.lzp"
+KudamonIcon::     INCBIN "gfx/icons/kudamon.2bpp.lzp"
 
 SECTION "Gligar Mini Icon", ROMX
 GligarMini::     INCBIN "gfx/minis/gligar.2bpp.lzp"
 GligarMiniMask:: INCBIN "gfx/minis/gligar_mask.1bpp.lzp"
 GligarIcon::     INCBIN "gfx/icons/gligar.2bpp.lzp"
 
-SECTION "Steelix Mini Icon", ROMX
-SteelixMini::     INCBIN "gfx/minis/steelix.2bpp.lzp"
-SteelixMiniMask:: INCBIN "gfx/minis/steelix_mask.1bpp.lzp"
-SteelixIcon::     INCBIN "gfx/icons/steelix.2bpp.lzp"
+SECTION "Ankylomon Mini Icon", ROMX
+AnkylomonMini::     INCBIN "gfx/minis/ankylomon.2bpp.lzp"
+AnkylomonMiniMask:: INCBIN "gfx/minis/ankylomon_mask.1bpp.lzp"
+AnkylomonIcon::     INCBIN "gfx/icons/ankylomon.2bpp.lzp"
 
-SECTION "Snubbull Mini Icon", ROMX
-SnubbullMini::     INCBIN "gfx/minis/snubbull.2bpp.lzp"
-SnubbullMiniMask:: INCBIN "gfx/minis/snubbull_mask.1bpp.lzp"
-SnubbullIcon::     INCBIN "gfx/icons/snubbull.2bpp.lzp"
+SECTION "Elecmon Mini Icon", ROMX
+ElecmonMini::     INCBIN "gfx/minis/elecmon.2bpp.lzp"
+ElecmonMiniMask:: INCBIN "gfx/minis/elecmon_mask.1bpp.lzp"
+ElecmonIcon::     INCBIN "gfx/icons/elecmon.2bpp.lzp"
 
-SECTION "Granbull Mini Icon", ROMX
-GranbullMini::     INCBIN "gfx/minis/granbull.2bpp.lzp"
-GranbullMiniMask:: INCBIN "gfx/minis/granbull_mask.1bpp.lzp"
-GranbullIcon::     INCBIN "gfx/icons/granbull.2bpp.lzp"
+SECTION "Leomon Mini Icon", ROMX
+LeomonMini::     INCBIN "gfx/minis/leomon.2bpp.lzp"
+LeomonMiniMask:: INCBIN "gfx/minis/leomon_mask.1bpp.lzp"
+LeomonIcon::     INCBIN "gfx/icons/leomon.2bpp.lzp"
 
-SECTION "Qwilfish Mini Icon", ROMX
-QwilfishMini::     INCBIN "gfx/minis/qwilfish.2bpp.lzp"
-QwilfishMiniMask:: INCBIN "gfx/minis/qwilfish_mask.1bpp.lzp"
-QwilfishIcon::     INCBIN "gfx/icons/qwilfish.2bpp.lzp"
+SECTION "Submarimon Mini Icon", ROMX
+SubmarimonMini::     INCBIN "gfx/minis/submarimon.2bpp.lzp"
+SubmarimonMiniMask:: INCBIN "gfx/minis/submarimon_mask.1bpp.lzp"
+SubmarimonIcon::     INCBIN "gfx/icons/submarimon.2bpp.lzp"
 
-SECTION "Scizor Mini Icon", ROMX
-ScizorMini::     INCBIN "gfx/minis/scizor.2bpp.lzp"
-ScizorMiniMask:: INCBIN "gfx/minis/scizor_mask.1bpp.lzp"
-ScizorIcon::     INCBIN "gfx/icons/scizor.2bpp.lzp"
+SECTION "Hunybeemon Mini Icon", ROMX
+HunybeemonMini::     INCBIN "gfx/minis/hunybeemon.2bpp.lzp"
+HunybeemonMiniMask:: INCBIN "gfx/minis/hunybeemon_mask.1bpp.lzp"
+HunybeemonIcon::     INCBIN "gfx/icons/hunybeemon.2bpp.lzp"
 
-SECTION "Shuckle Mini Icon", ROMX
-ShuckleMini::     INCBIN "gfx/minis/shuckle.2bpp.lzp"
-ShuckleMiniMask:: INCBIN "gfx/minis/shuckle_mask.1bpp.lzp"
-ShuckleIcon::     INCBIN "gfx/icons/shuckle.2bpp.lzp"
+SECTION "Shakkoumon Mini Icon", ROMX
+ShakkoumonMini::     INCBIN "gfx/minis/shakkoumon.2bpp.lzp"
+ShakkoumonMiniMask:: INCBIN "gfx/minis/shakkoumon_mask.1bpp.lzp"
+ShakkoumonIcon::     INCBIN "gfx/icons/shakkoumon.2bpp.lzp"
 
-SECTION "Heracross Mini Icon", ROMX
-HeracrossMini::     INCBIN "gfx/minis/heracross.2bpp.lzp"
-HeracrossMiniMask:: INCBIN "gfx/minis/heracross_mask.1bpp.lzp"
-HeracrossIcon::     INCBIN "gfx/icons/heracross.2bpp.lzp"
+SECTION "Shadramon Mini Icon", ROMX
+ShadramonMini::     INCBIN "gfx/minis/shadramon.2bpp.lzp"
+ShadramonMiniMask:: INCBIN "gfx/minis/shadramon_mask.1bpp.lzp"
+ShadramonIcon::     INCBIN "gfx/icons/shadramon.2bpp.lzp"
 
-SECTION "Sneasel Mini Icon", ROMX
-SneaselMini::     INCBIN "gfx/minis/sneasel.2bpp.lzp"
-SneaselMiniMask:: INCBIN "gfx/minis/sneasel_mask.1bpp.lzp"
-SneaselIcon::     INCBIN "gfx/icons/sneasel.2bpp.lzp"
+SECTION "Silphymon Mini Icon", ROMX
+SilphymonMini::     INCBIN "gfx/minis/silphymon.2bpp.lzp"
+SilphymonMiniMask:: INCBIN "gfx/minis/silphymon_mask.1bpp.lzp"
+SilphymonIcon::     INCBIN "gfx/icons/silphymon.2bpp.lzp"
 
-SECTION "Teddiursa Mini Icon", ROMX
-TeddiursaMini::     INCBIN "gfx/minis/teddiursa.2bpp.lzp"
-TeddiursaMiniMask:: INCBIN "gfx/minis/teddiursa_mask.1bpp.lzp"
-TeddiursaIcon::     INCBIN "gfx/icons/teddiursa.2bpp.lzp"
+SECTION "Impmon Mini Icon", ROMX
+ImpmonMini::     INCBIN "gfx/minis/impmon.2bpp.lzp"
+ImpmonMiniMask:: INCBIN "gfx/minis/impmon_mask.1bpp.lzp"
+ImpmonIcon::     INCBIN "gfx/icons/impmon.2bpp.lzp"
 
-SECTION "Ursaring Mini Icon", ROMX
-UrsaringMini::     INCBIN "gfx/minis/ursaring.2bpp.lzp"
-UrsaringMiniMask:: INCBIN "gfx/minis/ursaring_mask.1bpp.lzp"
-UrsaringIcon::     INCBIN "gfx/icons/ursaring.2bpp.lzp"
+SECTION "Monzaemon Mini Icon", ROMX
+MonzaemonMini::     INCBIN "gfx/minis/monzaemon.2bpp.lzp"
+MonzaemonMiniMask:: INCBIN "gfx/minis/monzaemon_mask.1bpp.lzp"
+MonzaemonIcon::     INCBIN "gfx/icons/monzaemon.2bpp.lzp"
 
-SECTION "Slugma Mini Icon", ROMX
-SlugmaMini::     INCBIN "gfx/minis/slugma.2bpp.lzp"
-SlugmaMiniMask:: INCBIN "gfx/minis/slugma_mask.1bpp.lzp"
-SlugmaIcon::     INCBIN "gfx/icons/slugma.2bpp.lzp"
+SECTION "Mseadramon Mini Icon", ROMX
+MseadramonMini::     INCBIN "gfx/minis/mseadramon.2bpp.lzp"
+MseadramonMiniMask:: INCBIN "gfx/minis/mseadramon_mask.1bpp.lzp"
+MseadramonIcon::     INCBIN "gfx/icons/mseadramon.2bpp.lzp"
 
 SECTION "Magcargo Mini Icon", ROMX
 MagcargoMini::     INCBIN "gfx/minis/magcargo.2bpp.lzp"
 MagcargoMiniMask:: INCBIN "gfx/minis/magcargo_mask.1bpp.lzp"
 MagcargoIcon::     INCBIN "gfx/icons/magcargo.2bpp.lzp"
 
-SECTION "Swinub Mini Icon", ROMX
-SwinubMini::     INCBIN "gfx/minis/swinub.2bpp.lzp"
-SwinubMiniMask:: INCBIN "gfx/minis/swinub_mask.1bpp.lzp"
-SwinubIcon::     INCBIN "gfx/icons/swinub.2bpp.lzp"
+SECTION "Frigimon Mini Icon", ROMX
+FrigimonMini::     INCBIN "gfx/minis/frigimon.2bpp.lzp"
+FrigimonMiniMask:: INCBIN "gfx/minis/frigimon_mask.1bpp.lzp"
+FrigimonIcon::     INCBIN "gfx/icons/frigimon.2bpp.lzp"
 
 SECTION "Piloswine Mini Icon", ROMX
 PiloswineMini::     INCBIN "gfx/minis/piloswine.2bpp.lzp"
@@ -1137,10 +1137,10 @@ MantineMini::     INCBIN "gfx/minis/mantine.2bpp.lzp"
 MantineMiniMask:: INCBIN "gfx/minis/mantine_mask.1bpp.lzp"
 MantineIcon::     INCBIN "gfx/icons/mantine.2bpp.lzp"
 
-SECTION "Skarmory Mini Icon", ROMX
-SkarmoryMini::     INCBIN "gfx/minis/skarmory.2bpp.lzp"
-SkarmoryMiniMask:: INCBIN "gfx/minis/skarmory_mask.1bpp.lzp"
-SkarmoryIcon::     INCBIN "gfx/icons/skarmory.2bpp.lzp"
+SECTION "Halsemon Mini Icon", ROMX
+HalsemonMini::     INCBIN "gfx/minis/halsemon.2bpp.lzp"
+HalsemonMiniMask:: INCBIN "gfx/minis/halsemon_mask.1bpp.lzp"
+HalsemonIcon::     INCBIN "gfx/icons/halsemon.2bpp.lzp"
 
 SECTION "Houndour Mini Icon", ROMX
 HoundourMini::     INCBIN "gfx/minis/houndour.2bpp.lzp"
@@ -1167,10 +1167,10 @@ DonphanMini::     INCBIN "gfx/minis/donphan.2bpp.lzp"
 DonphanMiniMask:: INCBIN "gfx/minis/donphan_mask.1bpp.lzp"
 DonphanIcon::     INCBIN "gfx/icons/donphan.2bpp.lzp"
 
-SECTION "Porygon2 Mini Icon", ROMX
-Porygon2Mini::     INCBIN "gfx/minis/porygon2.2bpp.lzp"
-Porygon2MiniMask:: INCBIN "gfx/minis/porygon2_mask.1bpp.lzp"
-Porygon2Icon::     INCBIN "gfx/icons/porygon2.2bpp.lzp"
+SECTION "Warporymon Mini Icon", ROMX
+WarporymonMini::     INCBIN "gfx/minis/warporymon.2bpp.lzp"
+WarporymonMiniMask:: INCBIN "gfx/minis/warporymon_mask.1bpp.lzp"
+WarporymonIcon::     INCBIN "gfx/icons/warporymon.2bpp.lzp"
 
 SECTION "Stantler Mini Icon", ROMX
 StantlerMini::     INCBIN "gfx/minis/stantler.2bpp.lzp"
@@ -1182,30 +1182,30 @@ SmeargleMini::     INCBIN "gfx/minis/smeargle.2bpp.lzp"
 SmeargleMiniMask:: INCBIN "gfx/minis/smeargle_mask.1bpp.lzp"
 SmeargleIcon::     INCBIN "gfx/icons/smeargle.2bpp.lzp"
 
-SECTION "Tyrogue Mini Icon", ROMX
-TyrogueMini::     INCBIN "gfx/minis/tyrogue.2bpp.lzp"
-TyrogueMiniMask:: INCBIN "gfx/minis/tyrogue_mask.1bpp.lzp"
-TyrogueIcon::     INCBIN "gfx/icons/tyrogue.2bpp.lzp"
+SECTION "Kuramon Mini Icon", ROMX
+KuramonMini::     INCBIN "gfx/minis/kuramon.2bpp.lzp"
+KuramonMiniMask:: INCBIN "gfx/minis/kuramon_mask.1bpp.lzp"
+KuramonIcon::     INCBIN "gfx/icons/kuramon.2bpp.lzp"
 
 SECTION "Hitmontop Mini Icon", ROMX
 HitmontopMini::     INCBIN "gfx/minis/hitmontop.2bpp.lzp"
 HitmontopMiniMask:: INCBIN "gfx/minis/hitmontop_mask.1bpp.lzp"
 HitmontopIcon::     INCBIN "gfx/icons/hitmontop.2bpp.lzp"
 
-SECTION "Smoochum Mini Icon", ROMX
-SmoochumMini::     INCBIN "gfx/minis/smoochum.2bpp.lzp"
-SmoochumMiniMask:: INCBIN "gfx/minis/smoochum_mask.1bpp.lzp"
-SmoochumIcon::     INCBIN "gfx/icons/smoochum.2bpp.lzp"
+SECTION "Floramon Mini Icon", ROMX
+FloramonMini::     INCBIN "gfx/minis/floramon.2bpp.lzp"
+FloramonMiniMask:: INCBIN "gfx/minis/floramon_mask.1bpp.lzp"
+FloramonIcon::     INCBIN "gfx/icons/floramon.2bpp.lzp"
 
-SECTION "Elekid Mini Icon", ROMX
-ElekidMini::     INCBIN "gfx/minis/elekid.2bpp.lzp"
-ElekidMiniMask:: INCBIN "gfx/minis/elekid_mask.1bpp.lzp"
-ElekidIcon::     INCBIN "gfx/icons/elekid.2bpp.lzp"
+SECTION "Kiwimon Mini Icon", ROMX
+KiwimonMini::     INCBIN "gfx/minis/kiwimon.2bpp.lzp"
+KiwimonMiniMask:: INCBIN "gfx/minis/kiwimon_mask.1bpp.lzp"
+KiwimonIcon::     INCBIN "gfx/icons/kiwimon.2bpp.lzp"
 
-SECTION "Magby Mini Icon", ROMX
-MagbyMini::     INCBIN "gfx/minis/magby.2bpp.lzp"
-MagbyMiniMask:: INCBIN "gfx/minis/magby_mask.1bpp.lzp"
-MagbyIcon::     INCBIN "gfx/icons/magby.2bpp.lzp"
+SECTION "Parrotmon Mini Icon", ROMX
+ParrotmonMini::     INCBIN "gfx/minis/parrotmon.2bpp.lzp"
+ParrotmonMiniMask:: INCBIN "gfx/minis/parrotmon_mask.1bpp.lzp"
+ParrotmonIcon::     INCBIN "gfx/icons/parrotmon.2bpp.lzp"
 
 SECTION "Miltank Mini Icon", ROMX
 MiltankMini::     INCBIN "gfx/minis/miltank.2bpp.lzp"
@@ -1227,10 +1227,10 @@ EnteiMini::     INCBIN "gfx/minis/entei.2bpp.lzp"
 EnteiMiniMask:: INCBIN "gfx/minis/entei_mask.1bpp.lzp"
 EnteiIcon::     INCBIN "gfx/icons/entei.2bpp.lzp"
 
-SECTION "Suicune Mini Icon", ROMX
-SuicuneMini::     INCBIN "gfx/minis/suicune.2bpp.lzp"
-SuicuneMiniMask:: INCBIN "gfx/minis/suicune_mask.1bpp.lzp"
-SuicuneIcon::     INCBIN "gfx/icons/suicune.2bpp.lzp"
+SECTION "Baihumon Mini Icon", ROMX
+BaihumonMini::     INCBIN "gfx/minis/baihumon.2bpp.lzp"
+BaihumonMiniMask:: INCBIN "gfx/minis/baihumon_mask.1bpp.lzp"
+BaihumonIcon::     INCBIN "gfx/icons/baihumon.2bpp.lzp"
 
 SECTION "Larvitar Mini Icon", ROMX
 LarvitarMini::     INCBIN "gfx/minis/larvitar.2bpp.lzp"
@@ -1242,25 +1242,25 @@ PupitarMini::     INCBIN "gfx/minis/pupitar.2bpp.lzp"
 PupitarMiniMask:: INCBIN "gfx/minis/pupitar_mask.1bpp.lzp"
 PupitarIcon::     INCBIN "gfx/icons/pupitar.2bpp.lzp"
 
-SECTION "Tyranitar Mini Icon", ROMX
-TyranitarMini::     INCBIN "gfx/minis/tyranitar.2bpp.lzp"
-TyranitarMiniMask:: INCBIN "gfx/minis/tyranitar_mask.1bpp.lzp"
-TyranitarIcon::     INCBIN "gfx/icons/tyranitar.2bpp.lzp"
+SECTION "Ebonwumon Mini Icon", ROMX
+EbonwumonMini::     INCBIN "gfx/minis/ebonwumon.2bpp.lzp"
+EbonwumonMiniMask:: INCBIN "gfx/minis/ebonwumon_mask.1bpp.lzp"
+EbonwumonIcon::     INCBIN "gfx/icons/ebonwumon.2bpp.lzp"
 
-SECTION "Lugia Mini Icon", ROMX
-LugiaMini::     INCBIN "gfx/minis/lugia.2bpp.lzp"
-LugiaMiniMask:: INCBIN "gfx/minis/lugia_mask.1bpp.lzp"
-LugiaIcon::     INCBIN "gfx/icons/lugia.2bpp.lzp"
+SECTION "Azulongmon Mini Icon", ROMX
+AzulongmonMini::     INCBIN "gfx/minis/azulongmon.2bpp.lzp"
+AzulongmonMiniMask:: INCBIN "gfx/minis/azulongmon_mask.1bpp.lzp"
+AzulongmonIcon::     INCBIN "gfx/icons/azulongmon.2bpp.lzp"
 
-SECTION "HoOh Mini Icon", ROMX
-HoOhMini::     INCBIN "gfx/minis/ho_oh.2bpp.lzp"
-HoOhMiniMask:: INCBIN "gfx/minis/ho_oh_mask.1bpp.lzp"
-HoOhIcon::     INCBIN "gfx/icons/ho_oh.2bpp.lzp"
+SECTION "Zhuqiaomon Mini Icon", ROMX
+ZhuqiaomonMini::     INCBIN "gfx/minis/zhuqiaomon.2bpp.lzp"
+ZhuqiaomonMiniMask:: INCBIN "gfx/minis/zhuqiaomon_mask.1bpp.lzp"
+ZhuqiaomonIcon::     INCBIN "gfx/icons/zhuqiaomon.2bpp.lzp"
 
-SECTION "Celebi Mini Icon", ROMX
-CelebiMini::     INCBIN "gfx/minis/celebi.2bpp.lzp"
-CelebiMiniMask:: INCBIN "gfx/minis/celebi_mask.1bpp.lzp"
-CelebiIcon::     INCBIN "gfx/icons/celebi.2bpp.lzp"
+SECTION "Hanglngmon Mini Icon", ROMX
+HanglngmonMini::     INCBIN "gfx/minis/hanglngmon.2bpp.lzp"
+HanglngmonMiniMask:: INCBIN "gfx/minis/hanglngmon_mask.1bpp.lzp"
+HanglngmonIcon::     INCBIN "gfx/icons/hanglngmon.2bpp.lzp"
 
 SECTION "Azurill Mini Icon", ROMX
 AzurillMini::     INCBIN "gfx/minis/azurill.2bpp.lzp"
@@ -1384,7 +1384,7 @@ MamoswineIcon::     INCBIN "gfx/icons/mamoswine.2bpp.lzp"
 
 SECTION "PorygonZ Mini Icon", ROMX
 PorygonZMini::     INCBIN "gfx/minis/porygon_z.2bpp.lzp"
-PorygonZMiniMask:: INCBIN "gfx/minis/porygon_z_mask.1bpp.lzp"
+PorygonZMiniMask:: INCBIN "gfx/minis/porymon_z_mask.1bpp.lzp"
 PorygonZIcon::     INCBIN "gfx/icons/porygon_z.2bpp.lzp"
 
 SECTION "Sylveon Mini Icon", ROMX
@@ -1602,150 +1602,150 @@ MewtwoArmoredMini::     INCBIN "gfx/minis/mewtwo_armored.2bpp.lzp"
 MewtwoArmoredMiniMask:: INCBIN "gfx/minis/mewtwo_armored_mask.1bpp.lzp"
 MewtwoArmoredIcon::     INCBIN "gfx/icons/mewtwo_armored.2bpp.lzp"
 
-SECTION "PunimonAlolan Mini Icon", ROMX
-PunimonAlolanMini::     INCBIN "gfx/minis/punimon_alolan.2bpp.lzp"
-PunimonAlolanMiniMask:: INCBIN "gfx/minis/punimon_alolan_mask.1bpp.lzp"
-PunimonAlolanIcon::     INCBIN "gfx/icons/punimon_alolan.2bpp.lzp"
+SECTION "MotimonAlolan Mini Icon", ROMX
+MotimonAlolanMini::     INCBIN "gfx/minis/motimon_alolan.2bpp.lzp"
+MotimonAlolanMiniMask:: INCBIN "gfx/minis/motimon_alolan_mask.1bpp.lzp"
+MotimonAlolanIcon::     INCBIN "gfx/icons/motimon_alolan.2bpp.lzp"
 
-SECTION "TsunomonAlolan Mini Icon", ROMX
-TsunomonAlolanMini::     INCBIN "gfx/minis/tsunomon_alolan.2bpp.lzp"
-TsunomonAlolanMiniMask:: INCBIN "gfx/minis/tsunomon_alolan_mask.1bpp.lzp"
-TsunomonAlolanIcon::     INCBIN "gfx/icons/tsunomon_alolan.2bpp.lzp"
+SECTION "GabumonAlolan Mini Icon", ROMX
+GabumonAlolanMini::     INCBIN "gfx/minis/gabumon_alolan.2bpp.lzp"
+GabumonAlolanMiniMask:: INCBIN "gfx/minis/gabumon_alolan_mask.1bpp.lzp"
+GabumonAlolanIcon::     INCBIN "gfx/icons/gabumon_alolan.2bpp.lzp"
 
-SECTION "RaichuAlolan Mini Icon", ROMX
-RaichuAlolanMini::     INCBIN "gfx/minis/raichu_alolan.2bpp.lzp"
-RaichuAlolanMiniMask:: INCBIN "gfx/minis/raichu_alolan_mask.1bpp.lzp"
-RaichuAlolanIcon::     INCBIN "gfx/icons/raichu_alolan.2bpp.lzp"
+SECTION "AngewomonAlolan Mini Icon", ROMX
+AngewomonAlolanMini::     INCBIN "gfx/minis/angewomon_alolan.2bpp.lzp"
+AngewomonAlolanMiniMask:: INCBIN "gfx/minis/angewomon_alolan_mask.1bpp.lzp"
+AngewomonAlolanIcon::     INCBIN "gfx/icons/angewomon_alolan.2bpp.lzp"
 
-SECTION "SandshrewAlolan Mini Icon", ROMX
-SandshrewAlolanMini::     INCBIN "gfx/minis/sandshrew_alolan.2bpp.lzp"
-SandshrewAlolanMiniMask:: INCBIN "gfx/minis/sandshrew_alolan_mask.1bpp.lzp"
-SandshrewAlolanIcon::     INCBIN "gfx/icons/sandshrew_alolan.2bpp.lzp"
+SECTION "NefertimonAlolan Mini Icon", ROMX
+NefertimonAlolanMini::     INCBIN "gfx/minis/nefertimon_alolan.2bpp.lzp"
+NefertimonAlolanMiniMask:: INCBIN "gfx/minis/nefertimon_alolan_mask.1bpp.lzp"
+NefertimonAlolanIcon::     INCBIN "gfx/icons/nefertimon_alolan.2bpp.lzp"
 
-SECTION "SandslashAlolan Mini Icon", ROMX
-SandslashAlolanMini::     INCBIN "gfx/minis/sandslash_alolan.2bpp.lzp"
-SandslashAlolanMiniMask:: INCBIN "gfx/minis/sandslash_alolan_mask.1bpp.lzp"
-SandslashAlolanIcon::     INCBIN "gfx/icons/sandslash_alolan.2bpp.lzp"
+SECTION "MammothmonAlolan Mini Icon", ROMX
+MammothmonAlolanMini::     INCBIN "gfx/minis/mammothmon_alolan.2bpp.lzp"
+MammothmonAlolanMiniMask:: INCBIN "gfx/minis/mammothmon_alolan_mask.1bpp.lzp"
+MammothmonAlolanIcon::     INCBIN "gfx/icons/mammothmon_alolan.2bpp.lzp"
 
-SECTION "VulpixAlolan Mini Icon", ROMX
-VulpixAlolanMini::     INCBIN "gfx/minis/vulpix_alolan.2bpp.lzp"
-VulpixAlolanMiniMask:: INCBIN "gfx/minis/vulpix_alolan_mask.1bpp.lzp"
-VulpixAlolanIcon::     INCBIN "gfx/icons/vulpix_alolan.2bpp.lzp"
+SECTION "GkuwagamonAlolan Mini Icon", ROMX
+GkuwagamonAlolanMini::     INCBIN "gfx/minis/gkuwagamon_alolan.2bpp.lzp"
+GkuwagamonAlolanMiniMask:: INCBIN "gfx/minis/gkuwagamon_alolan_mask.1bpp.lzp"
+GkuwagamonAlolanIcon::     INCBIN "gfx/icons/gkuwagamon_alolan.2bpp.lzp"
 
-SECTION "NinetalesAlolan Mini Icon", ROMX
-NinetalesAlolanMini::     INCBIN "gfx/minis/ninetales_alolan.2bpp.lzp"
-NinetalesAlolanMiniMask:: INCBIN "gfx/minis/ninetales_alolan_mask.1bpp.lzp"
-NinetalesAlolanIcon::     INCBIN "gfx/icons/ninetales_alolan.2bpp.lzp"
+SECTION "ValkyrimonAlolan Mini Icon", ROMX
+ValkyrimonAlolanMini::     INCBIN "gfx/minis/valkyrimon_alolan.2bpp.lzp"
+ValkyrimonAlolanMiniMask:: INCBIN "gfx/minis/valkyrimon_alolan_mask.1bpp.lzp"
+ValkyrimonAlolanIcon::     INCBIN "gfx/icons/valkyrimon_alolan.2bpp.lzp"
 
-SECTION "DiglettAlolan Mini Icon", ROMX
-DiglettAlolanMini::     INCBIN "gfx/minis/diglett_alolan.2bpp.lzp"
-DiglettAlolanMiniMask:: INCBIN "gfx/minis/diglett_alolan_mask.1bpp.lzp"
-DiglettAlolanIcon::     INCBIN "gfx/icons/diglett_alolan.2bpp.lzp"
+SECTION "RosemonAlolan Mini Icon", ROMX
+RosemonAlolanMini::     INCBIN "gfx/minis/rosemon_alolan.2bpp.lzp"
+RosemonAlolanMiniMask:: INCBIN "gfx/minis/rosemon_alolan_mask.1bpp.lzp"
+RosemonAlolanIcon::     INCBIN "gfx/icons/rosemon_alolan.2bpp.lzp"
 
-SECTION "DugtrioAlolan Mini Icon", ROMX
-DugtrioAlolanMini::     INCBIN "gfx/minis/dugtrio_alolan.2bpp.lzp"
-DugtrioAlolanMiniMask:: INCBIN "gfx/minis/dugtrio_alolan_mask.1bpp.lzp"
-DugtrioAlolanIcon::     INCBIN "gfx/icons/dugtrio_alolan.2bpp.lzp"
+SECTION "WargreymonAlolan Mini Icon", ROMX
+WargreymonAlolanMini::     INCBIN "gfx/minis/wargreymon_alolan.2bpp.lzp"
+WargreymonAlolanMiniMask:: INCBIN "gfx/minis/wargreymon_alolan_mask.1bpp.lzp"
+WargreymonAlolanIcon::     INCBIN "gfx/icons/wargreymon_alolan.2bpp.lzp"
 
-SECTION "MeowthAlolan Mini Icon", ROMX
-MeowthAlolanMini::     INCBIN "gfx/minis/meowth_alolan.2bpp.lzp"
-MeowthAlolanMiniMask:: INCBIN "gfx/minis/meowth_alolan_mask.1bpp.lzp"
-MeowthAlolanIcon::     INCBIN "gfx/icons/meowth_alolan.2bpp.lzp"
+SECTION "MtlgarurmnAlolan Mini Icon", ROMX
+MtlgarurmnAlolanMini::     INCBIN "gfx/minis/mtlgarurmn_alolan.2bpp.lzp"
+MtlgarurmnAlolanMiniMask:: INCBIN "gfx/minis/mtlgarurmn_alolan_mask.1bpp.lzp"
+MtlgarurmnAlolanIcon::     INCBIN "gfx/icons/mtlgarurmn_alolan.2bpp.lzp"
 
-SECTION "PersianAlolan Mini Icon", ROMX
-PersianAlolanMini::     INCBIN "gfx/minis/persian_alolan.2bpp.lzp"
-PersianAlolanMiniMask:: INCBIN "gfx/minis/persian_alolan_mask.1bpp.lzp"
-PersianAlolanIcon::     INCBIN "gfx/icons/persian_alolan.2bpp.lzp"
+SECTION "OmnimonAlolan Mini Icon", ROMX
+OmnimonAlolanMini::     INCBIN "gfx/minis/omnimon_alolan.2bpp.lzp"
+OmnimonAlolanMiniMask:: INCBIN "gfx/minis/omnimon_alolan_mask.1bpp.lzp"
+OmnimonAlolanIcon::     INCBIN "gfx/icons/omnimon_alolan.2bpp.lzp"
 
-SECTION "GeodudeAlolan Mini Icon", ROMX
-GeodudeAlolanMini::     INCBIN "gfx/minis/geodude_alolan.2bpp.lzp"
-GeodudeAlolanMiniMask:: INCBIN "gfx/minis/geodude_alolan_mask.1bpp.lzp"
-GeodudeAlolanIcon::     INCBIN "gfx/icons/geodude_alolan.2bpp.lzp"
+SECTION "GotsumonAlolan Mini Icon", ROMX
+GotsumonAlolanMini::     INCBIN "gfx/minis/gotsumon_alolan.2bpp.lzp"
+GotsumonAlolanMiniMask:: INCBIN "gfx/minis/gotsumon_alolan_mask.1bpp.lzp"
+GotsumonAlolanIcon::     INCBIN "gfx/icons/gotsumon_alolan.2bpp.lzp"
 
-SECTION "GravelerAlolan Mini Icon", ROMX
-GravelerAlolanMini::     INCBIN "gfx/minis/graveler_alolan.2bpp.lzp"
-GravelerAlolanMiniMask:: INCBIN "gfx/minis/graveler_alolan_mask.1bpp.lzp"
-GravelerAlolanIcon::     INCBIN "gfx/icons/graveler_alolan.2bpp.lzp"
+SECTION "MonocromonAlolan Mini Icon", ROMX
+MonocromonAlolanMini::     INCBIN "gfx/minis/monocromon_alolan.2bpp.lzp"
+MonocromonAlolanMiniMask:: INCBIN "gfx/minis/monocromon_alolan_mask.1bpp.lzp"
+MonocromonAlolanIcon::     INCBIN "gfx/icons/monocromon_alolan.2bpp.lzp"
 
-SECTION "GolemAlolan Mini Icon", ROMX
-GolemAlolanMini::     INCBIN "gfx/minis/golem_alolan.2bpp.lzp"
-GolemAlolanMiniMask:: INCBIN "gfx/minis/golem_alolan_mask.1bpp.lzp"
-GolemAlolanIcon::     INCBIN "gfx/icons/golem_alolan.2bpp.lzp"
+SECTION "GolemonAlolan Mini Icon", ROMX
+GolemonAlolanMini::     INCBIN "gfx/minis/golemon_alolan.2bpp.lzp"
+GolemonAlolanMiniMask:: INCBIN "gfx/minis/golemon_alolan_mask.1bpp.lzp"
+GolemonAlolanIcon::     INCBIN "gfx/icons/golemon_alolan.2bpp.lzp"
 
-SECTION "GrimerAlolan Mini Icon", ROMX
-GrimerAlolanMini::     INCBIN "gfx/minis/grimer_alolan.2bpp.lzp"
-GrimerAlolanMiniMask:: INCBIN "gfx/minis/grimer_alolan_mask.1bpp.lzp"
-GrimerAlolanIcon::     INCBIN "gfx/icons/grimer_alolan.2bpp.lzp"
+SECTION "NumemonAlolan Mini Icon", ROMX
+NumemonAlolanMini::     INCBIN "gfx/minis/numemon_alolan.2bpp.lzp"
+NumemonAlolanMiniMask:: INCBIN "gfx/minis/numemon_alolan_mask.1bpp.lzp"
+NumemonAlolanIcon::     INCBIN "gfx/icons/numemon_alolan.2bpp.lzp"
 
-SECTION "MukAlolan Mini Icon", ROMX
-MukAlolanMini::     INCBIN "gfx/minis/muk_alolan.2bpp.lzp"
-MukAlolanMiniMask:: INCBIN "gfx/minis/muk_alolan_mask.1bpp.lzp"
-MukAlolanIcon::     INCBIN "gfx/icons/muk_alolan.2bpp.lzp"
+SECTION "RaremonAlolan Mini Icon", ROMX
+RaremonAlolanMini::     INCBIN "gfx/minis/raremon_alolan.2bpp.lzp"
+RaremonAlolanMiniMask:: INCBIN "gfx/minis/raremon_alolan_mask.1bpp.lzp"
+RaremonAlolanIcon::     INCBIN "gfx/icons/raremon_alolan.2bpp.lzp"
 
-SECTION "ExeggutorAlolan Mini Icon", ROMX
-ExeggutorAlolanMini::     INCBIN "gfx/minis/exeggutor_alolan.2bpp.lzp"
-ExeggutorAlolanMiniMask:: INCBIN "gfx/minis/exeggutor_alolan_mask.1bpp.lzp"
-ExeggutorAlolanIcon::     INCBIN "gfx/icons/exeggutor_alolan.2bpp.lzp"
+SECTION "DigmonAlolan Mini Icon", ROMX
+DigmonAlolanMini::     INCBIN "gfx/minis/digmon_alolan.2bpp.lzp"
+DigmonAlolanMiniMask:: INCBIN "gfx/minis/digmon_alolan_mask.1bpp.lzp"
+DigmonAlolanIcon::     INCBIN "gfx/icons/digmon_alolan.2bpp.lzp"
 
-SECTION "MarowakAlolan Mini Icon", ROMX
-MarowakAlolanMini::     INCBIN "gfx/minis/marowak_alolan.2bpp.lzp"
-MarowakAlolanMiniMask:: INCBIN "gfx/minis/marowak_alolan_mask.1bpp.lzp"
-MarowakAlolanIcon::     INCBIN "gfx/icons/marowak_alolan.2bpp.lzp"
+SECTION "MtlseadrmnAlolan Mini Icon", ROMX
+MtlseadrmnAlolanMini::     INCBIN "gfx/minis/mtlseadrmn_alolan.2bpp.lzp"
+MtlseadrmnAlolanMiniMask:: INCBIN "gfx/minis/mtlseadrmn_alolan_mask.1bpp.lzp"
+MtlseadrmnAlolanIcon::     INCBIN "gfx/icons/mtlseadrmn_alolan.2bpp.lzp"
 
-SECTION "MeowthGalarian Mini Icon", ROMX
-MeowthGalarianMini::     INCBIN "gfx/minis/meowth_galarian.2bpp.lzp"
-MeowthGalarianMiniMask:: INCBIN "gfx/minis/meowth_galarian_mask.1bpp.lzp"
-MeowthGalarianIcon::     INCBIN "gfx/icons/meowth_galarian.2bpp.lzp"
+SECTION "MtlgarurmnGalarian Mini Icon", ROMX
+MtlgarurmnGalarianMini::     INCBIN "gfx/minis/mtlgarurmn_galarian.2bpp.lzp"
+MtlgarurmnGalarianMiniMask:: INCBIN "gfx/minis/mtlgarurmn_galarian_mask.1bpp.lzp"
+MtlgarurmnGalarianIcon::     INCBIN "gfx/icons/mtlgarurmn_galarian.2bpp.lzp"
 
-SECTION "PonytaGalarian Mini Icon", ROMX
-PonytaGalarianMini::     INCBIN "gfx/minis/ponyta_galarian.2bpp.lzp"
-PonytaGalarianMiniMask:: INCBIN "gfx/minis/ponyta_galarian_mask.1bpp.lzp"
-PonytaGalarianIcon::     INCBIN "gfx/icons/ponyta_galarian.2bpp.lzp"
+SECTION "TriceramonGalarian Mini Icon", ROMX
+TriceramonGalarianMini::     INCBIN "gfx/minis/triceramon_galarian.2bpp.lzp"
+TriceramonGalarianMiniMask:: INCBIN "gfx/minis/triceramon_galarian_mask.1bpp.lzp"
+TriceramonGalarianIcon::     INCBIN "gfx/icons/triceramon_galarian.2bpp.lzp"
 
-SECTION "RapidashGalarian Mini Icon", ROMX
-RapidashGalarianMini::     INCBIN "gfx/minis/rapidash_galarian.2bpp.lzp"
-RapidashGalarianMiniMask:: INCBIN "gfx/minis/rapidash_galarian_mask.1bpp.lzp"
-RapidashGalarianIcon::     INCBIN "gfx/icons/rapidash_galarian.2bpp.lzp"
+SECTION "SklgreymonGalarian Mini Icon", ROMX
+SklgreymonGalarianMini::     INCBIN "gfx/minis/sklgreymon_galarian.2bpp.lzp"
+SklgreymonGalarianMiniMask:: INCBIN "gfx/minis/sklgreymon_galarian_mask.1bpp.lzp"
+SklgreymonGalarianIcon::     INCBIN "gfx/icons/sklgreymon_galarian.2bpp.lzp"
 
-SECTION "SlowpokeGalarian Mini Icon", ROMX
-SlowpokeGalarianMini::     INCBIN "gfx/minis/slowpoke_galarian.2bpp.lzp"
-SlowpokeGalarianMiniMask:: INCBIN "gfx/minis/slowpoke_galarian_mask.1bpp.lzp"
-SlowpokeGalarianIcon::     INCBIN "gfx/icons/slowpoke_galarian.2bpp.lzp"
+SECTION "OtamamonGalarian Mini Icon", ROMX
+OtamamonGalarianMini::     INCBIN "gfx/minis/otamamon_galarian.2bpp.lzp"
+OtamamonGalarianMiniMask:: INCBIN "gfx/minis/otamamon_galarian_mask.1bpp.lzp"
+OtamamonGalarianIcon::     INCBIN "gfx/icons/otamamon_galarian.2bpp.lzp"
 
-SECTION "SlowbroGalarian Mini Icon", ROMX
-SlowbroGalarianMini::     INCBIN "gfx/minis/slowbro_galarian.2bpp.lzp"
-SlowbroGalarianMiniMask:: INCBIN "gfx/minis/slowbro_galarian_mask.1bpp.lzp"
-SlowbroGalarianIcon::     INCBIN "gfx/icons/slowbro_galarian.2bpp.lzp"
+SECTION "GekomonGalarian Mini Icon", ROMX
+GekomonGalarianMini::     INCBIN "gfx/minis/gekomon_galarian.2bpp.lzp"
+GekomonGalarianMiniMask:: INCBIN "gfx/minis/gekomon_galarian_mask.1bpp.lzp"
+GekomonGalarianIcon::     INCBIN "gfx/icons/gekomon_galarian.2bpp.lzp"
 
-SECTION "FarfetchDGalarian Mini Icon", ROMX
-FarfetchDGalarianMini::     INCBIN "gfx/minis/farfetch_d_galarian.2bpp.lzp"
-FarfetchDGalarianMiniMask:: INCBIN "gfx/minis/farfetch_d_galarian_mask.1bpp.lzp"
-FarfetchDGalarianIcon::     INCBIN "gfx/icons/farfetch_d_galarian.2bpp.lzp"
+SECTION "AndromonGalarian Mini Icon", ROMX
+AndromonGalarianMini::     INCBIN "gfx/minis/andromon_galarian.2bpp.lzp"
+AndromonGalarianMiniMask:: INCBIN "gfx/minis/andromon_galarian_mask.1bpp.lzp"
+AndromonGalarianIcon::     INCBIN "gfx/icons/andromon_galarian.2bpp.lzp"
 
-SECTION "WeezingGalarian Mini Icon", ROMX
-WeezingGalarianMini::     INCBIN "gfx/minis/weezing_galarian.2bpp.lzp"
-WeezingGalarianMiniMask:: INCBIN "gfx/minis/weezing_galarian_mask.1bpp.lzp"
-WeezingGalarianIcon::     INCBIN "gfx/icons/weezing_galarian.2bpp.lzp"
+SECTION "MyotismonGalarian Mini Icon", ROMX
+MyotismonGalarianMini::     INCBIN "gfx/minis/myotismon_galarian.2bpp.lzp"
+MyotismonGalarianMiniMask:: INCBIN "gfx/minis/myotismon_galarian_mask.1bpp.lzp"
+MyotismonGalarianIcon::     INCBIN "gfx/icons/myotismon_galarian.2bpp.lzp"
 
 SECTION "MrMimeGalarian Mini Icon", ROMX
 MrMimeGalarianMini::     INCBIN "gfx/minis/mr__mime_galarian.2bpp.lzp"
 MrMimeGalarianMiniMask:: INCBIN "gfx/minis/mr__mime_galarian_mask.1bpp.lzp"
 MrMimeGalarianIcon::     INCBIN "gfx/icons/mr__mime_galarian.2bpp.lzp"
 
-SECTION "ArticunoGalarian Mini Icon", ROMX
-ArticunoGalarianMini::     INCBIN "gfx/minis/articuno_galarian.2bpp.lzp"
-ArticunoGalarianMiniMask:: INCBIN "gfx/minis/articuno_galarian_mask.1bpp.lzp"
-ArticunoGalarianIcon::     INCBIN "gfx/icons/articuno_galarian.2bpp.lzp"
+SECTION "MileniumonGalarian Mini Icon", ROMX
+MileniumonGalarianMini::     INCBIN "gfx/minis/mileniumon_galarian.2bpp.lzp"
+MileniumonGalarianMiniMask:: INCBIN "gfx/minis/mileniumon_galarian_mask.1bpp.lzp"
+MileniumonGalarianIcon::     INCBIN "gfx/icons/mileniumon_galarian.2bpp.lzp"
 
-SECTION "ZapdosGalarian Mini Icon", ROMX
-ZapdosGalarianMini::     INCBIN "gfx/minis/zapdos_galarian.2bpp.lzp"
-ZapdosGalarianMiniMask:: INCBIN "gfx/minis/zapdos_galarian_mask.1bpp.lzp"
-ZapdosGalarianIcon::     INCBIN "gfx/icons/zapdos_galarian.2bpp.lzp"
+SECTION "MmileniumnGalarian Mini Icon", ROMX
+MmileniumnGalarianMini::     INCBIN "gfx/minis/mmileniumn_galarian.2bpp.lzp"
+MmileniumnGalarianMiniMask:: INCBIN "gfx/minis/mmileniumn_galarian_mask.1bpp.lzp"
+MmileniumnGalarianIcon::     INCBIN "gfx/icons/mmileniumn_galarian.2bpp.lzp"
 
-SECTION "MoltresGalarian Mini Icon", ROMX
-MoltresGalarianMini::     INCBIN "gfx/minis/moltres_galarian.2bpp.lzp"
-MoltresGalarianMiniMask:: INCBIN "gfx/minis/moltres_galarian_mask.1bpp.lzp"
-MoltresGalarianIcon::     INCBIN "gfx/icons/moltres_galarian.2bpp.lzp"
+SECTION "ZmileniumnGalarian Mini Icon", ROMX
+ZmileniumnGalarianMini::     INCBIN "gfx/minis/zmileniumn_galarian.2bpp.lzp"
+ZmileniumnGalarianMiniMask:: INCBIN "gfx/minis/zmileniumn_galarian_mask.1bpp.lzp"
+ZmileniumnGalarianIcon::     INCBIN "gfx/icons/zmileniumn_galarian.2bpp.lzp"
 
 SECTION "SlowkingGalarian Mini Icon", ROMX
 SlowkingGalarianMini::     INCBIN "gfx/minis/slowking_galarian.2bpp.lzp"
@@ -1757,40 +1757,40 @@ CorsolaGalarianMini::     INCBIN "gfx/minis/corsola_galarian.2bpp.lzp"
 CorsolaGalarianMiniMask:: INCBIN "gfx/minis/corsola_galarian_mask.1bpp.lzp"
 CorsolaGalarianIcon::     INCBIN "gfx/icons/corsola_galarian.2bpp.lzp"
 
-SECTION "GrowlitheHisuian Mini Icon", ROMX
-GrowlitheHisuianMini::     INCBIN "gfx/minis/growlithe_hisuian.2bpp.lzp"
-GrowlitheHisuianMiniMask:: INCBIN "gfx/minis/growlithe_hisuian_mask.1bpp.lzp"
-GrowlitheHisuianIcon::     INCBIN "gfx/icons/growlithe_hisuian.2bpp.lzp"
+SECTION "RenamonHisuian Mini Icon", ROMX
+RenamonHisuianMini::     INCBIN "gfx/minis/renamon_hisuian.2bpp.lzp"
+RenamonHisuianMiniMask:: INCBIN "gfx/minis/renamon_hisuian_mask.1bpp.lzp"
+RenamonHisuianIcon::     INCBIN "gfx/icons/renamon_hisuian.2bpp.lzp"
 
-SECTION "ArcanineHisuian Mini Icon", ROMX
-ArcanineHisuianMini::     INCBIN "gfx/minis/arcanine_hisuian.2bpp.lzp"
-ArcanineHisuianMiniMask:: INCBIN "gfx/minis/arcanine_hisuian_mask.1bpp.lzp"
-ArcanineHisuianIcon::     INCBIN "gfx/icons/arcanine_hisuian.2bpp.lzp"
+SECTION "KyubimonHisuian Mini Icon", ROMX
+KyubimonHisuianMini::     INCBIN "gfx/minis/kyubimon_hisuian.2bpp.lzp"
+KyubimonHisuianMiniMask:: INCBIN "gfx/minis/kyubimon_hisuian_mask.1bpp.lzp"
+KyubimonHisuianIcon::     INCBIN "gfx/icons/kyubimon_hisuian.2bpp.lzp"
 
-SECTION "VoltorbHisuian Mini Icon", ROMX
-VoltorbHisuianMini::     INCBIN "gfx/minis/voltorb_hisuian.2bpp.lzp"
-VoltorbHisuianMiniMask:: INCBIN "gfx/minis/voltorb_hisuian_mask.1bpp.lzp"
-VoltorbHisuianIcon::     INCBIN "gfx/icons/voltorb_hisuian.2bpp.lzp"
+SECTION "InfermonHisuian Mini Icon", ROMX
+InfermonHisuianMini::     INCBIN "gfx/minis/infermon_hisuian.2bpp.lzp"
+InfermonHisuianMiniMask:: INCBIN "gfx/minis/infermon_hisuian_mask.1bpp.lzp"
+InfermonHisuianIcon::     INCBIN "gfx/icons/infermon_hisuian.2bpp.lzp"
 
-SECTION "ElectrodeHisuian Mini Icon", ROMX
-ElectrodeHisuianMini::     INCBIN "gfx/minis/electrode_hisuian.2bpp.lzp"
-ElectrodeHisuianMiniMask:: INCBIN "gfx/minis/electrode_hisuian_mask.1bpp.lzp"
-ElectrodeHisuianIcon::     INCBIN "gfx/icons/electrode_hisuian.2bpp.lzp"
+SECTION "DiaboromonHisuian Mini Icon", ROMX
+DiaboromonHisuianMini::     INCBIN "gfx/minis/diaboromon_hisuian.2bpp.lzp"
+DiaboromonHisuianMiniMask:: INCBIN "gfx/minis/diaboromon_hisuian_mask.1bpp.lzp"
+DiaboromonHisuianIcon::     INCBIN "gfx/icons/diaboromon_hisuian.2bpp.lzp"
 
-SECTION "TyphlosionHisuian Mini Icon", ROMX
-TyphlosionHisuianMini::     INCBIN "gfx/minis/typhlosion_hisuian.2bpp.lzp"
-TyphlosionHisuianMiniMask:: INCBIN "gfx/minis/typhlosion_hisuian_mask.1bpp.lzp"
-TyphlosionHisuianIcon::     INCBIN "gfx/icons/typhlosion_hisuian.2bpp.lzp"
+SECTION "GreymonHisuian Mini Icon", ROMX
+GreymonHisuianMini::     INCBIN "gfx/minis/greymon_hisuian.2bpp.lzp"
+GreymonHisuianMiniMask:: INCBIN "gfx/minis/greymon_hisuian_mask.1bpp.lzp"
+GreymonHisuianIcon::     INCBIN "gfx/icons/greymon_hisuian.2bpp.lzp"
 
-SECTION "QwilfishHisuian Mini Icon", ROMX
-QwilfishHisuianMini::     INCBIN "gfx/minis/qwilfish_hisuian.2bpp.lzp"
-QwilfishHisuianMiniMask:: INCBIN "gfx/minis/qwilfish_hisuian_mask.1bpp.lzp"
-QwilfishHisuianIcon::     INCBIN "gfx/icons/qwilfish_hisuian.2bpp.lzp"
+SECTION "SubmarimonHisuian Mini Icon", ROMX
+SubmarimonHisuianMini::     INCBIN "gfx/minis/submarimon_hisuian.2bpp.lzp"
+SubmarimonHisuianMiniMask:: INCBIN "gfx/minis/submarimon_hisuian_mask.1bpp.lzp"
+SubmarimonHisuianIcon::     INCBIN "gfx/icons/submarimon_hisuian.2bpp.lzp"
 
-SECTION "SneaselHisuian Mini Icon", ROMX
-SneaselHisuianMini::     INCBIN "gfx/minis/sneasel_hisuian.2bpp.lzp"
-SneaselHisuianMiniMask:: INCBIN "gfx/minis/sneasel_hisuian_mask.1bpp.lzp"
-SneaselHisuianIcon::     INCBIN "gfx/icons/sneasel_hisuian.2bpp.lzp"
+SECTION "SilphymonHisuian Mini Icon", ROMX
+SilphymonHisuianMini::     INCBIN "gfx/minis/silphymon_hisuian.2bpp.lzp"
+SilphymonHisuianMiniMask:: INCBIN "gfx/minis/silphymon_hisuian_mask.1bpp.lzp"
+SilphymonHisuianIcon::     INCBIN "gfx/icons/silphymon_hisuian.2bpp.lzp"
 
 SECTION "WooperPaldean Mini Icon", ROMX
 WooperPaldeanMini::     INCBIN "gfx/minis/wooper_paldean.2bpp.lzp"

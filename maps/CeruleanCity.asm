@@ -40,7 +40,7 @@ CeruleanCity_MapScriptHeader:
 	object_event  7,  6, SPRITE_SCHOOLBOY, SPRITEMOVEDATA_SPINRANDOM_SLOW, 0, 1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, CeruleanCityYoungsterScript, -1
 	object_event 30, 20, SPRITE_COOL_DUDE, SPRITEMOVEDATA_WALK_LEFT_RIGHT, 0, 1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, CeruleanCityCooltrainerMScript, -1
 	object_event 28, 12, SPRITE_POKEMANIAC, SPRITEMOVEDATA_WANDER, 1, 1, -1, PAL_NPC_BLUE, OBJECTTYPE_COMMAND, jumptextfaceplayer, CeruleanCitySuperNerdText, -1
-	pokemon_event 20, 18, SLOWBRO, SPRITEMOVEDATA_STILL, -1, PAL_MON_WHITE_PINK, CeruleanCitySlowbroText, -1
+	pokemon_event 20, 18, GEKOMON, SPRITEMOVEDATA_STILL, -1, PAL_MON_WHITE_PINK, CeruleanCitySlowbroText, -1
 	object_event 10, 17, SPRITE_FAT_GUY, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, CeruleanCityFisherScript, -1
 	object_event  2,  8, SPRITE_ACE_TRAINER_M, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, 0, OBJECTTYPE_COMMAND, jumptextfaceplayer, CeruleanCaveGuardText, EVENT_BEAT_BLUE
 	cuttree_event 44, 14, EVENT_ROUTE_9_CUT_TREE
@@ -102,7 +102,7 @@ CeruleanCityCooltrainerFScript:
 	writetext CeruleanCityCooltrainerFText2
 	waitbutton
 	writetext CeruleanCitySlowbroText
-	cry SLOWBRO
+	cry GEKOMON
 	waitbutton
 	writetext CeruleanCityCooltrainerFText3
 	waitendtext
@@ -167,17 +167,17 @@ CeruleanCitySuperNerdText:
 	done
 
 CeruleanCitySlowbroText:
-	text "Slowbro: Yarah?"
+	text "Gekomon: Yarah?"
 	done
 
 CeruleanCityCooltrainerFText1:
-	text "My Slowbro and I"
+	text "My Gekomon and I"
 	line "make an awesome"
 	cont "combination!"
 	done
 
 CeruleanCityCooltrainerFText2:
-	text "Slowbro, show me"
+	text "Gekomon, show me"
 	line "your Confusion!"
 	done
 

@@ -9,14 +9,14 @@ GalarianArticunoEvent:
 	farcall CopySpritePalToOBPal7
 
 	call ClearSpriteAnims
-	ld hl, ArticunoGalarianIcon
+	ld hl, MileniumonGalarianIcon
 	ld de, vTiles0 tile $84
-	lb bc, BANK(ArticunoGalarianIcon), 4 * 2
+	lb bc, BANK(MileniumonGalarianIcon), 4 * 2
 	call DecompressRequest2bpp
 
-	ld hl, ArticunoGalarianIcon
+	ld hl, MileniumonGalarianIcon
 	ld de, vTiles0 tile $8c
-	lb bc, BANK(ArticunoGalarianIcon), 4 * 2
+	lb bc, BANK(MileniumonGalarianIcon), 4 * 2
 	call DecompressRequest2bpp
 	jr DoCelebiEvent
 
@@ -31,14 +31,14 @@ GalarianMoltresEvent:
 	farcall CopySpritePalToOBPal7
 
 	call ClearSpriteAnims
-	ld hl, MoltresGalarianIcon
+	ld hl, ZmileniumnGalarianIcon
 	ld de, vTiles0 tile $84
-	lb bc, BANK(MoltresGalarianIcon), 4 * 2
+	lb bc, BANK(ZmileniumnGalarianIcon), 4 * 2
 	call DecompressRequest2bpp
 
-	ld hl, MoltresGalarianIcon
+	ld hl, ZmileniumnGalarianIcon
 	ld de, vTiles0 tile $8c
-	lb bc, BANK(MoltresGalarianIcon), 4 * 2
+	lb bc, BANK(ZmileniumnGalarianIcon), 4 * 2
 	call DecompressRequest2bpp
 	jr DoCelebiEvent
 
@@ -53,14 +53,14 @@ GalarianZapdosEvent:
 	farcall CopySpritePalToOBPal7
 
 	call ClearSpriteAnims
-	ld hl, ZapdosGalarianIcon
+	ld hl, MmileniumnGalarianIcon
 	ld de, vTiles0 tile $84
-	lb bc, BANK(ZapdosGalarianIcon), 4 * 2
+	lb bc, BANK(MmileniumnGalarianIcon), 4 * 2
 	call DecompressRequest2bpp
 
-	ld hl, ZapdosGalarianIcon
+	ld hl, MmileniumnGalarianIcon
 	ld de, vTiles0 tile $8c
-	lb bc, BANK(ZapdosGalarianIcon), 4 * 2
+	lb bc, BANK(MmileniumnGalarianIcon), 4 * 2
 	call DecompressRequest2bpp
 	jr DoCelebiEvent
 

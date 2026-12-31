@@ -6156,7 +6156,7 @@ CheckValidMagikarpLength:
 ; Return carry if the Magikarp length is invalid for the current area
 
 	ld a, [wTempEnemyMonSpecies]
-	cp MAGIKARP
+	cp SWIMMON
 	jr nz, .okay
 
 ; Get Magikarp's length
