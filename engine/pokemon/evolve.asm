@@ -441,6 +441,9 @@ CheckHowToEvolve:
 	ld a, [wTempMonItem]
 	cp e
 	jmp nz, .next
+	; Digicores are kept, so they can be passed on to another Digimon.
+	cp RAZOR_FANG
+	jmp nz, .proceed
 	xor a
 	ld [wTempMonItem], a
 	jmp .proceed
