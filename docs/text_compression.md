@@ -35,7 +35,7 @@ match, a displacement points to the end of that length's symbol group.
 | --- | --- |
 | `$00–$7e` | Index into the dictionary of two-character pairs |
 | `$7f–$eb` | Literal charmap byte |
-| `$ec–$fb` | Shifted charmap byte in `$4d–$5c`, including n-grams, controls and terminators |
+| `$ec–$fc` | Shifted charmap byte in `$4c–$5c`, including n-grams, controls and terminators |
 | `$ff` | Escape followed by an eight-bit token |
 
 A pair contains only letters and spaces. The reader returns the first character

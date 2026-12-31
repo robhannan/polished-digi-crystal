@@ -316,9 +316,8 @@ BTText_EnterBattle:
 	db "Enter battle?@"
 
 BTText_SameSpecies:
-	text "The #mon must"
-	line "be of different"
-	cont "species!"
+	text "The #mon must be"
+	line "of different species!"
 	prompt
 
 BTText_SameItem:

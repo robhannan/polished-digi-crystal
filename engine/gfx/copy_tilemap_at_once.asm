@@ -1,5 +1,4 @@
 _SafeCopyTilemapAtOnce::
-	farcall UpdateNarrowTextCells
 	ldh a, [hBGMapMode]
 	push af
 	ldh a, [hMapAnims]
@@ -10,6 +9,8 @@ _SafeCopyTilemapAtOnce::
 	assert NO_BG_MAP_TRANSFER == 0
 	ldh [hBGMapMode], a
 	ldh [hMapAnims], a
+	; This takes a while, so VBlank must not copy tiles without their attributes.
+	farcall UpdateNarrowTextCells
 
 	ld a, b
 	and %11

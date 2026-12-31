@@ -192,12 +192,13 @@ BlankNarrowTiles:
 	; fallthrough
 UploadNarrowTiles:
 ; Copy c 1bpp tiles at de (in WRAM0 or this bank) to the line tiles from a onwards.
+	; hl = a * TILE_SIZE
+	swap a
 	ld l, a
-	ld h, 0
-	add hl, hl
-	add hl, hl
-	add hl, hl
-	add hl, hl
+	and $f
+	ld h, a
+	xor l
+	ld l, a
 	set 7, h ; $8000 + a tiles
 	bit 3, h
 	jr nz, .got_address
@@ -586,6 +587,12 @@ ClearBottomRadioLine::
 	hlcoord TEXTBOX_INNERX, TEXTBOX_INNERY + 1
 	lb bc, 2, TEXTBOX_INNERW
 	call ClearBox
+	; The next line gets the tiles that the top one has on screen, so take them
+	; off first.
+	ld a, [wNarrowTextCells]
+	and a
+	ret z
+	farcall CopyTextboxRowsWithoutTransfer
 	jmp _NextNarrowTextLine
 
 CheckNarrowTextCells::
@@ -788,10 +795,9 @@ SetBattleTextboxAttributes::
 	ld c, l
 	pop hl
 	call IsNarrowTextCell
-	ld a, PAL_BATTLE_BG_TEXT
-	jr nc, .got_attribute
-	ld a, PAL_BATTLE_BG_TEXT | BG_BANK1
-.got_attribute
+	sbc a
+	and BG_BANK1
+	or PAL_BATTLE_BG_TEXT
 	ld [bc], a
 	inc hl
 	dec de
@@ -800,16 +806,13 @@ SetBattleTextboxAttributes::
 	jr nz, .loop
 	ret
 
-GetNarrowTextWidth::
-; Add the width in pixels of the string at hl to b, up to 255.
-	ld a, [hli]
-	cp '@'
-	ret z
-	push hl
+GetNarrowCharWidth::
+; Return the width in pixels of character a in a.
 	sub FIRST_VWF_CHAR
 	jr nc, .valid
 	ld a, FAILSAFE_VWF_CHAR - FIRST_VWF_CHAR
 .valid
+	push hl
 	add LOW(VWFWidths)
 	ld l, a
 	adc HIGH(VWFWidths)
@@ -817,8 +820,25 @@ GetNarrowTextWidth::
 	ld h, a
 	ld a, [hl]
 	pop hl
-	add b
-	ld b, a
-	jr nc, GetNarrowTextWidth
-	ld b, $ff
+	ret
+
+GetNarrowTextX::
+; Return in a how many pixels of the text line come before coordinates de.
+	ld a, [wNarrowTextPos]
+	cp e
+	jr nz, .new_position
+	ld a, [wNarrowTextPos + 1]
+	cp d
+	ld a, [wNarrowTextX]
+	ret z
+.new_position
+	ld a, e
+	sub LOW(wTilemap + TEXTBOX_INNERY * SCREEN_WIDTH + TEXTBOX_INNERX)
+	cp SCREEN_WIDTH * 2
+	jr c, .got_column
+	sub SCREEN_WIDTH * 2
+.got_column
+	add a
+	add a
+	add a
 	ret

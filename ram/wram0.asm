@@ -1502,6 +1502,11 @@ wPaletteSwapNeedsReload:: db
 wPaletteSwapReloadMask:: db
 
 
+SECTION "In Pokegear", WRAM0
+
+wInPokegear:: db ; whether message boxes use the Pokégear interface palette
+
+
 SECTION "Narrow Text", WRAM0
 
 wNarrowTextEnabled:: db ; whether PlaceString is printing to a message box
@@ -1522,6 +1527,9 @@ wNarrowTextLength:: db
 wNarrowTextLine:: ds 1 + NARROW_LINE_LENGTH ; "@", then the characters so far
 
 wNarrowTextNumber:: ds 12
+
+wNarrowTextWrapChar:: db ; what to print for "<WRAP>", or zero for nothing
+wNarrowTextWrapRoom:: db ; pixels left while deciding that
 
 ; The attributes that go with wTempTileMap
 wNarrowTextSaved:: db

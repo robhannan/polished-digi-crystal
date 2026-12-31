@@ -67,7 +67,8 @@ SpeechTextbox::
 	lb bc, TEXTBOX_INNERH, TEXTBOX_INNERW
 Textbox::
 ; Draw a text box at hl with room for b lines of c characters each.
-; Places a border around the textbox, then switches the palette to 7.
+; Places a border around the textbox, then switches the palette to 7, or to 0 in
+; the Pokégear, where 7 belongs to the town map.
 	push bc
 	push hl
 	call TextboxBorder
@@ -79,6 +80,10 @@ Textbox::
 	inc b
 	inc c
 	inc c
+	ld a, [wInPokegear]
+	and a
+	ld a, 0 ; no-optimize a = 0
+	jr nz, FillBoxWithByte
 	ld a, PAL_BG_TEXT
 	jr FillBoxWithByte
 
@@ -235,8 +240,9 @@ _PlaceLiteralChar:
 NextChar::
 	inc de
 PlaceNextChar::
-	; charmap order: commands, then ngrams, then specials, then literals
 	ld a, [de]
+PlaceCharFromA:
+	; charmap order: commands, then ngrams, then specials, then literals
 	cp BATTLEEXTRA_GFX_START
 	jr nc, _PlaceLiteralChar
 	cp SPECIALS_START
@@ -285,6 +291,7 @@ _bc_::
 	ret
 
 SpecialCharacters:
+	dw WrapChar         ; "<WRAP>"
 	dw DoneText         ; "<DONE>"
 	dw FinishString     ; "@"
 	dw PromptText       ; "<PROMPT>"
@@ -330,6 +337,23 @@ LineChar::
 	hlcoord TEXTBOX_INNERX, TEXTBOX_INNERY + 2
 	push hl
 	jr NextChar
+
+WrapChar:
+; Print either a space or a line break.
+	ld a, d
+	cp HIGH(hCompressedTextBuffer)
+	jr z, .resolved ; DecompressString has done it
+	ldh a, [hROMBank]
+	ldh [hTextSourceBank], a
+	call SwapHLDE
+	ld b, 0
+	farcall ResolveTextWrap
+	call SwapHLDE
+.resolved
+	ld a, [wNarrowTextWrapChar]
+	and a
+	jmp z, NextChar
+	jmp PlaceCharFromA
 
 ContText::
 	ld a, [wTextboxFlags]
@@ -466,12 +490,7 @@ PlaceEnemysName::
 	rst PlaceString
 	ld h, b
 	ld l, c
-	ld a, [wTextboxFlags]
-	bit NEWLINE_ENEMY_F, a
 	ld de, SpaceText
-	jr z, .no_wordwrap
-	ld de, ContChar
-.no_wordwrap
 	rst PlaceString
 	push bc
 	farcall Battle_GetTrainerName
@@ -841,6 +860,10 @@ DecompressString::
 
 .character_loop
 	call ReadHuffmanChar
+	cp '<WRAP>'
+	jr nz, .not_wrap
+	farcall ResolveTextWrap
+.not_wrap
 
 	push hl ; push string position
 	push bc ; push bit-reading state

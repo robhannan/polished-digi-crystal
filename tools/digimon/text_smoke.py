@@ -7,8 +7,8 @@ Starts a new game, then runs scenarios: scripts on the map, shops, menus and
 battles. It reads the text back from the pixels, in the regular or the narrow
 font, and fails if a line is not made of whole letters, old text flashes up,
 the screen does not catch up with wTilemap and wAttrmap, letters share tiles
-with the map or sprites, expected text is missing, the map looks different
-afterwards, or the game hangs or crashes. It works on ROMs with either font.
+with the map or sprites, the box isn't white, expected text is missing, the map
+looks different afterwards, or the game hangs or crashes. It works on ROMs with either font.
 
 For each scenario OUTDIR gets a contact sheet, with bad frames labelled in red,
 and the text that was read, so two ROMs can be compared with diff. --part 1/2
@@ -36,6 +36,8 @@ SETTLE = 12  # frames the visible map may lag behind wTilemap
 PAGE = 10  # frames a box must stay the same to be put on the contact sheet
 SHOWN = 12  # errors printed for each scenario
 FLASH = 4  # text that jumps into view for this long or less is a glitch
+STEADY = 4  # frames a box must stay the same for its background to be checked, since screens fade
+WHITE = 248  # the brightest that a color gets
 UNKNOWN, GARBLED = '\u25a1', '\u2588'
 
 
@@ -384,6 +386,8 @@ class Smoke(Game):
 			self.compare_maps(record, screen)
 			self.compare_tiles(record, screen)
 			self.check_mirrored(record, screen)
+			if record.still >= STEADY:
+				self.check_paper(record, screen)
 			if record.still == PAGE and content != record.paged:
 				record.paged = content
 				record.shoot(screen.image, f'{record.frames}')
@@ -422,6 +426,16 @@ class Smoke(Game):
 			row, col = divmod(int(late[0]), SCREEN_COLS)
 			record.error('stale map', f'{len(late)} cells, first at row {row + BOX_TOP} column {col}, differ from wTilemap '
 				f'or wAttrmap after {SETTLE} frames', screen.image)
+
+	def check_paper(self, record, screen):
+		"""Text and borders are on white, so any other background comes from a wrong palette."""
+		colors = screen.ndarray[BOX_TOP * 8:, :, :3].reshape(6, 8, SCREEN_COLS, 8, 3).max(axis=(1, 3))
+		# Sprites and icons can fill some cells, but not most of a row.
+		tinted = (colors < WHITE).any(axis=2)
+		rows = [row + BOX_TOP for row in range(6) if tinted[row].sum() > SCREEN_COLS // 2]
+		if rows:
+			record.error('box colour', f'rows {rows[0]} to {rows[-1]} have {tuple(map(int, colors[rows[0] - BOX_TOP, 10]))} '
+				'for a background', screen.image)
 
 	def check_mirrored(self, record, screen):
 		"""Attributes left over from another screen show as flipped letters."""
@@ -801,6 +815,47 @@ def phone(game):
 	return 'Hello?', 'Should I save it?'
 
 
+def pokegear(game):
+	"""The clock, phone and radio, where the text palette belongs to the town map."""
+	game.set('wStatusFlags', game.get('wStatusFlags') | 1)  # has the Pokédex, so the Pokégear is third
+	game.poke('wPokegearFlags', 0xff)
+	game.press('start', after=60)
+	game.press('down', 'down', 'a')
+	game.wait('exit.')
+	game.tick(30)
+	game.snap('clock')
+	# Jack can only be added now, or he might call first.
+	game.poke('wPhoneList', 1 << PHONE['PHONE_MOM'] - 1 | 1 << PHONE['PHONE_SCHOOLBOY_JACK'] - 1)
+	game.press('right', after=120)
+	game.snap('map')
+	game.press('right')
+	game.wait('to call?')
+	game.tick(30)
+	game.snap('phone')
+	game.press('down')
+	game.press('a', after=60)
+	game.snap('phone menu')
+	game.choose('Delete')
+	game.mash(lambda: game.cursor_at('Yes'), what='the question')
+	game.snap('delete')
+	game.press('a', after=60)
+	game.press('up')
+	game.press('a', after=60)
+	game.choose('Call')
+	game.mash(lambda: 'Click!' in game.record.text(), what='the call')
+	game.wait(lambda: game.record.now[14][0].startswith('Whom'), what='the phone card')
+	game.press('right', after=120)
+	game.snap('radio')
+	for _ in range(40):
+		if game.record.now[14][0]:
+			break
+		game.press('up', after=6)
+	game.tick(900)
+	game.snap('station')
+	game.leave()
+	return 'Press any button to exit.', 'Whom do you want to call?', 'Click!',
+
+
 def pc(game):
 	game.script('opentext', game.special('Special_PlayersHousePC'), 'closetext')
 	game.mash(lambda: game.cursor_at(''), what='the PC menu')
@@ -1057,8 +1112,8 @@ def screens(game):
 	return 'Choose a Digimon.', 'Back on the map, safe and sound.',
 
 
-SCENARIOS = [intro, speeds, paragraphs, sign, yes_no, mart, items, phone, pc, save, egg, bag, party, wild, win, faint, trainer, picture, center,
-	screens]
+SCENARIOS = [intro, speeds, paragraphs, sign, yes_no, mart, items, phone, pokegear, pc, save, egg, bag, party, wild, win, faint, trainer, picture,
+	center, screens]
 
 
 def run(game, scenario, delay=0):

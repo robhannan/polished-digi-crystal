@@ -743,42 +743,41 @@ Special_HyperTrain:
 
 .TrainWhichStat:
 	text "Train which of"
-	line ""
+	wrap ""
 	text_ram wStringBuffer1
 	text "'s stats?"
 	done
 
 .TextCantTrainEgg:
 	text "An Egg? I get that"
-	line "you're hyped to"
-	cont "have it, but I"
-	cont "can't train it yet!"
+	line "you're hyped to have it,"
+	cont "but I can't train it yet!"
 	prompt
 
 .TextNotEnoughLevels:
 	text "Oh no… No, no, no!"
-	line ""
+	wrap ""
 	text_ram wStringBuffer1
 	text " hasn't"
-	cont "leveled up enough"
-	cont "to be ready!"
+	wrap "leveled up enough"
+	wrap "to be ready!"
 	prompt
 
 .TextNotMaxEffort:
 	text "Oh no… No, no, no!"
-	line ""
+	wrap ""
 	text_ram wStringBuffer1
 	text " hasn't"
-	cont "maxed their effort"
-	cont "in that stat!"
+	wrap "maxed their effort"
+	wrap "in that stat!"
 	prompt
 
 .TextAlreadyHypedUp:
 	text "But "
 	text_ram wStringBuffer1
 	text " is"
-	line "already hyped up"
-	cont "in that stat!"
+	wrap "already hyped up"
+	wrap "in that stat!"
 	prompt
 
 RecalculatePartyMonStats:
