@@ -2,8 +2,8 @@
 	;   bst   hp  atk  def  sat  sdf  spe
 
 	db DRAGON, DRAGON ; type
-	db 190 ; catch rate
-	db 73 ; base exp
+	db 75 ; catch rate
+	db 155 ; base exp
 	db NO_ITEM, NO_ITEM ; held items
 	dn GENDER_F50, HATCH_MEDIUM_FAST ; gender ratio, step cycles to hatch
 
@@ -11,7 +11,7 @@
 	db GROWTH_FAST ; growth rate
 	dn EGG_FLYING, EGG_FLYING ; egg groups
 
-	ev_yield 1 SAt
+	ev_yield 2 Def
 
 	; tm/hm learnset
 	tmhm CURSE, CALM_MIND, TOXIC, HIDDEN_POWER, SUNNY_DAY, LIGHT_SCREEN, PROTECT, RAIN_DANCE, GIGA_DRAIN, SOLAR_BEAM, RETURN, PSYCHIC, SHADOW_BALL, DOUBLE_TEAM, REFLECT, SWIFT, AERIAL_ACE, SUBSTITUTE, FACADE, REST, ATTRACT, THIEF, STEEL_WING, DAZZLINGLEAM, ROOST, U_TURN, FLASH, THUNDER_WAVE, BATON_PASS, DOUBLE_EDGE, DREAM_EATER, ENDURE, SKILL_SWAP, SLEEP_TALK, SUCKER_PUNCH, SWAGGER, TRICK, TRICK_ROOM, ZEN_HEADBUTT

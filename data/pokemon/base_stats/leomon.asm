@@ -3,7 +3,7 @@
 
 	db FIGHTING, FIGHTING ; type
 	db 75 ; catch rate
-	db 178 ; base exp
+	db 155 ; base exp
 	db NO_ITEM, NO_ITEM ; held items
 	dn GENDER_F75, HATCH_MEDIUM_FAST ; gender ratio, step cycles to hatch
 

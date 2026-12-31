@@ -11,7 +11,7 @@ import subprocess
 from collections import Counter
 
 from roster import LINE_WIDTH, label, load_roster, read, species_by_id, width
-from species import stat_line, stats, stats_file, types
+from species import FIELDS, stats, stats_file
 
 # Stat total of each stage, give or take 20
 STAGE_TOTALS = {0: 200, 1: 260, 2: 330, 3: 430, 4: 510, 5: 590, 6: 670}
@@ -86,18 +86,14 @@ def check_families(species):
 	return links
 
 
-def check_types(roster):
-	for row in roster:
-		found = set(re.findall(r'\tdb (\w+), (\w+) ; type', read(stats_file(row))))
-		check(found == {tuple(types(row))}, f"types: {row['digimon']} is {found}, not {types(row)}")
-
-
-def check_stats(roster):
+def check_species_data(roster):
 	for row in roster:
 		name, total = row['digimon'], STAGE_TOTALS[int(row['stage'][0])]
 		check(abs(sum(stats(row)) - total) <= 20, f'stats: {name} adds up to {sum(stats(row))}, not about {total}')
-		found = set(re.findall(r'\tbst .*\n', read(stats_file(row))))
-		check(found == {stat_line(row)}, f'stats: {name} does not match the roster')
+		text = read(stats_file(row))
+		for field, lines in FIELDS.items():
+			check(all(set(re.findall(pattern, text)) == {line(row)} for pattern, line in lines),
+				f'{field}: {name} does not match the roster')
 
 
 def check_art():
@@ -119,8 +115,7 @@ if __name__ == '__main__':
 	done = check_names(roster, species)
 	check_text()
 	links = check_families(species)
-	check_types(roster)
-	check_stats(roster)
+	check_species_data(roster)
 	check_art()
 	for problem in problems:
 		print(problem)

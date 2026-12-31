@@ -2,8 +2,8 @@
 	;   bst   hp  atk  def  sat  sdf  spe
 
 	db NORMAL, NORMAL ; type
-	db 255 ; catch rate
-	db 57 ; base exp
+	db 190 ; catch rate
+	db 55 ; base exp
 	db NO_ITEM, ORAN_BERRY ; held items
 	dn GENDER_F50, HATCH_FAST ; gender ratio, step cycles to hatch
 

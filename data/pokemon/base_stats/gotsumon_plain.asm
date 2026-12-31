@@ -2,8 +2,8 @@
 	;   bst   hp  atk  def  sat  sdf  spe
 
 	db ROCK, ROCK ; type
-	db 255 ; catch rate
-	db 86 ; base exp
+	db 120 ; catch rate
+	db 99 ; base exp
 	db NO_ITEM, EVERSTONE ; held items
 	dn GENDER_F50, HATCH_FAST ; gender ratio, step cycles to hatch
 
