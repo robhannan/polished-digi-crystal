@@ -917,9 +917,9 @@ AnimateFlagTiles1:
 	maskbits 2, 1
 	swap a
 
-	add LOW(vTiles4 tile $4e)
+	add LOW(vTiles4 tile $0b)
 	ld l, a
-	adc HIGH(vTiles4 tile $4e)
+	adc HIGH(vTiles4 tile $0b)
 	sub l
 	ld h, a
 
@@ -935,9 +935,9 @@ AnimateFlagTiles2:
 	maskbits 2, 1
 	swap a
 
-	add LOW(vTiles4 tile $52)
+	add LOW(vTiles4 tile $0f)
 	ld l, a
-	adc HIGH(vTiles4 tile $52)
+	adc HIGH(vTiles4 tile $0f)
 	sub l
 	ld h, a
 
