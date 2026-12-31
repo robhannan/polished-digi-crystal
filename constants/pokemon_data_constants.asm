@@ -354,6 +354,7 @@ DEF NUM_EVOLVE_METHODS EQU const_value
 	shift_const EVO_NIGHT
 	shift_const EVO_FRIENDLY  ; happiness of HAPPINESS_TO_EVOLVE or more
 	shift_const EVO_NEGLECTED ; happiness below BASE_HAPPINESS
+	shift_const EVO_TEN_WINS  ; times 1 to 15, for up to 150 battles won
 
 ; EVOLVE_STAT triggers
 	const_def 1

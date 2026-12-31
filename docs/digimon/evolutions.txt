@@ -1,5 +1,5 @@
 # How Digimon evolve. After changing this, run tools/digimon/evolutions.py apply.
-# The wins and faint routes are not in the game yet, and dna routes live in
+# The faint route is not in the game yet, and dna routes live in
 # data/pokemon/dna_fusions.asm.
 # Checked against the evolutions listed on Wikimon, December 2026.
 #
@@ -14,6 +14,7 @@
 #   L28 friend     reach level 28 with high friendship
 #   L28 neglect    reach level 28 with low friendship
 #   L28 wins20     reach level 28 having taken part in 20 won battles
+#                  since hatching or last evolving; in tens, up to 150
 #   digimental Courage  use the Digimental of Courage
 #   dna Stingmon 40  fuse with Stingmon, both level 40 or higher; the first Digimon leads
 #   L60 faint      still fainted at the end of a battle you win, level 60 or higher

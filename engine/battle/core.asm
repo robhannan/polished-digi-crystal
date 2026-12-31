@@ -8126,6 +8126,7 @@ ExitBattle:
 	and $f
 	ret nz
 	call CheckPayDay
+	farcall CountBattleWon
 	xor a
 	ld [wForceEvolution], a
 	farcall EvolveAfterBattle

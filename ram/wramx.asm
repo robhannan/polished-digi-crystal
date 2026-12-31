@@ -488,7 +488,8 @@ wTempMonNickname:: ds MON_NAME_LENGTH
 wTempMonOT:: ds PLAYER_NAME_LENGTH
 wTempMonExtra::
 wTempMonHyperTraining:: db
-	ds 2 ; the other 2 extra bytes
+wTempMonWins:: db
+	ds 1 ; the other extra byte
 NEXTU
 wEncodedTempMon:: savemon_struct wEncodedTempMon
 ENDU
@@ -1524,7 +1525,8 @@ for n, 1, PARTY_LENGTH + 1
 wPartyMon{d:n}OT:: ds PLAYER_NAME_LENGTH
 wPartyMon{d:n}Extra::
 wPartyMon{d:n}HyperTraining:: db
-	ds 2 ; the other 2 extra bytes
+wPartyMon{d:n}Wins:: db ; battles won since evolving
+	ds 1 ; the other extra byte
 endr
 
 wPartyMonNicknames::

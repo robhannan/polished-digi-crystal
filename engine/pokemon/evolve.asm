@@ -107,6 +107,44 @@ GetNextEvolution:
 	and a
 	ret
 
+CountBattleWon:
+; Counts a won battle for each party Digimon that took part in it.
+	ld a, [wInBattleTowerBattle]
+	and a
+	ret nz
+
+	; Catching the enemy is not a win.
+	ld hl, wEnemyMonHP
+	ld a, [hli]
+	or [hl]
+	ret nz
+
+	; Combine the participants against each enemy.
+	ld hl, wPartyParticipants
+	ld b, PARTY_LENGTH
+	xor a
+.participants_loop
+	or [hl]
+	inc hl
+	dec b
+	jr nz, .participants_loop
+
+	ld c, a
+	ld hl, wPartyMon1Wins
+	ld de, wPartyMon2Wins - wPartyMon1Wins
+	ld b, PARTY_LENGTH
+.count_loop
+	srl c
+	jr nc, .next
+	inc [hl]
+	jr nz, .next
+	dec [hl] ; stay at 255
+.next
+	add hl, de
+	dec b
+	jr nz, .count_loop
+	ret
+
 CompareEvolutionTime:
 ; Compares evolution param in a with current time of day.
 ; Returns carry if if applies.
@@ -139,6 +177,25 @@ CheckEvolutionCondition:
 	cp BASE_HAPPINESS
 	ret nc
 .neglected_ok
+	; Compare battles won to ten times the upper bits.
+	ld a, d
+	and -EVO_TEN_WINS
+	assert EVO_TEN_WINS == 16
+	rrca ; * 8
+	ld b, a
+	rrca
+	rrca ; * 2
+	add b
+	ld b, a
+	push bc
+	ld a, [wCurPartyMon]
+	ld hl, wPartyMon1Wins
+	call SkipNames
+	pop bc
+	ld a, [hl]
+	cp b
+	ccf
+	ret nc
 	ld a, d
 	and EVO_DAY | EVO_NIGHT
 	assert EVO_DAY + 1 == TR_MORNDAY && EVO_NIGHT + 1 == TR_EVENITE
@@ -480,6 +537,12 @@ TryToEvolve:
 	call UpdateSpeciesNameIfNotNicknamed
 	call GetBaseData
 	farcall KeepTempMonLevel
+
+	; Start counting battles won again.
+	ld a, [wCurPartyMon]
+	ld hl, wPartyMon1Wins
+	call SkipNames
+	ld [hl], 0
 
 	ld hl, wTempMonEVs - 1
 	ld de, wTempMonMaxHP
