@@ -86,7 +86,7 @@ GetNextEvolution:
 	ret z
 	dec a
 
-	ld e, [hl]
+	ld e, [hl] ; no-optimize b|c|d|e = *hl++|*hl-- (a is the evolution method)
 	inc hl
 	cp EVOLVE_PARTY
 	jr z, .extra_param
@@ -97,12 +97,12 @@ GetNextEvolution:
 	cp EVOLVE_HOLDING
 	jr nz, .no_extra_param
 .extra_param
-	ld d, [hl]
+	ld d, [hl] ; no-optimize b|c|d|e = *hl++|*hl-- (a is the evolution method)
 	inc hl
 .no_extra_param
-	ld c, [hl]
+	ld c, [hl] ; no-optimize b|c|d|e = *hl++|*hl-- (a is the evolution method)
 	inc hl
-	ld b, [hl]
+	ld b, [hl] ; no-optimize b|c|d|e = *hl++|*hl-- (a is the evolution method)
 	inc hl ; allows us to iterate evolutions by re-running GetNextEvolution
 	and a
 	ret
