@@ -757,3 +757,4 @@ INCLUDE "engine/text/weekday.asm"
 SECTION "Text decoder", ROMX
 
 INCLUDE "engine/text/compressed_text.asm"
+INCLUDE "engine/text/text_wrap.asm"

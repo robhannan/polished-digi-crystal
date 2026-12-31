@@ -8,7 +8,7 @@ from collections import Counter
 # Define tokens from the charmap
 TOKENS = [
 	"<START>", "<RAM>", "<WAIT>", "<ASM>", "<NUM>", "<PAUSE>", "<SOUND>", "<DAY>", "<FAR>",
-	"<DONE>", "<PROMPT>", "<LNBRK>", "<NEXT>", "<LINE>", "<CONT>", "<PARA>", "<TARGET>",
+	"<DONE>", "<PROMPT>", "<WRAP>", "<LNBRK>", "<NEXT>", "<LINE>", "<CONT>", "<PARA>", "<TARGET>",
 	"<USER>", "<ENEMY>", "<CTXT>", "¯", "<MALE>", "<FEMALE>", "<SHINY>", "<BALL>",
 	"<HP1>", "<HP2>", "<NOHP>", "<FULLHP>", "<HPEND>", "◢", "—", "◣", "<NONO>",
 	"<XP1>", "<XP2>", "<NOXP>", "<FULLXP>", "<XPEND>", " ", "A", "B", "C", "D", "E", "F",

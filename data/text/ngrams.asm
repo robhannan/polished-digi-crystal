@@ -1,4 +1,4 @@
-NgramStrings:
+NgramStrings::
 	table_width 1
 	dr .Poke
 	dr .Pokemon

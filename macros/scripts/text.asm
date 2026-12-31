@@ -131,6 +131,14 @@ MACRO cont
 	_dtxt "<CONT>", \#
 ENDM
 
+MACRO wrap
+; Continue after a space if the text up to the next break fits, which is any of
+; these macros, a `text_asm`, or the end of the text. If not, start a new line
+; like `line`, or like `cont` when already at the bottom line. A `line` or `cont`
+; can't follow in the same paragraph, as there is no telling where it would go.
+	_dtxt "<WRAP>", \#
+ENDM
+
 MACRO para
 ; Start a new paragraph.
 	_dtxt "<PARA>", \#

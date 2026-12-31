@@ -146,8 +146,6 @@ PopBCDEHL::
 	pop hl
 	ret
 
-ContChar:
-	db "<CONT>@"
 
 
 SECTION "serial", ROM0[$0058]

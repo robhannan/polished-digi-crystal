@@ -1523,6 +1523,9 @@ wNarrowTextLine:: ds 1 + NARROW_LINE_LENGTH ; "@", then the characters so far
 
 wNarrowTextNumber:: ds 12
 
+wNarrowTextWrapChar:: db ; what to print for "<WRAP>", or zero for nothing
+wNarrowTextWrapRoom:: db ; pixels left while deciding that
+
 ; The attributes that go with wTempTileMap
 wNarrowTextSaved:: db
 wNarrowTextSavedSerial:: db

@@ -800,16 +800,13 @@ SetBattleTextboxAttributes::
 	jr nz, .loop
 	ret
 
-GetNarrowTextWidth::
-; Add the width in pixels of the string at hl to b, up to 255.
-	ld a, [hli]
-	cp '@'
-	ret z
-	push hl
+GetNarrowCharWidth::
+; Return the width in pixels of character a in a.
 	sub FIRST_VWF_CHAR
 	jr nc, .valid
 	ld a, FAILSAFE_VWF_CHAR - FIRST_VWF_CHAR
 .valid
+	push hl
 	add LOW(VWFWidths)
 	ld l, a
 	adc HIGH(VWFWidths)
@@ -817,8 +814,25 @@ GetNarrowTextWidth::
 	ld h, a
 	ld a, [hl]
 	pop hl
-	add b
-	ld b, a
-	jr nc, GetNarrowTextWidth
-	ld b, $ff
+	ret
+
+GetNarrowTextX::
+; Return in a how many pixels of the text line come before coordinates de.
+	ld a, [wNarrowTextPos]
+	cp e
+	jr nz, .new_position
+	ld a, [wNarrowTextPos + 1]
+	cp d
+	ld a, [wNarrowTextX]
+	ret z
+.new_position
+	ld a, e
+	sub LOW(wTilemap + TEXTBOX_INNERY * SCREEN_WIDTH + TEXTBOX_INNERX)
+	cp SCREEN_WIDTH * 2
+	jr c, .got_column
+	sub SCREEN_WIDTH * 2
+.got_column
+	add a
+	add a
+	add a
 	ret
