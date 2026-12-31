@@ -1,0 +1,125 @@
+# Plan: remaining Digimon
+
+Source: `Digidex.xlsx`. Every row is captured in [`roster.csv`](roster.csv), which is the working list for this plan.
+
+## Where things stand
+
+| | Count |
+|---|---|
+| Digimon in the sheet | 188 |
+| Already in the right slot | 16 |
+| In the game, but in a different slot from the sheet | 4 |
+| Still to add | 168 |
+| Sheet rows with no Digimon assigned | 62 |
+| Species Polished has that the sheet does not list | 38 (excluding Weedle and Egg) |
+
+- **Front art:** the sheet has 181 of 188. Missing: Mushroommon, Kunemon, Chuumon, Gizamon, Waspmon, Datamon, WarPorymon. Nine sprites use more than 4 colours and need reducing.
+- **Back art:** 2 (Koromon, Agumon). **Shiny art:** 14.
+- **ROM space:** about 82 KB free. The new single-frame fronts are smaller than the animated ones they replace, so space is not expected to be a constraint.
+- **Not in the sheet:** evolutions, stats, moves, abilities, Pokédex text, cries, icons. These have to be designed.
+
+## Decided
+
+- **Slots follow the sheet.** Four shipped Digimon move: Wormmon to Metapod, Punimon to Ivysaur, Tsunomon to Sentret, Infermon to Voltorb.
+- **A slot is storage, not always a swap.** Digimon lines widen as they evolve, so late-dex space ran out and some Ultimates and Megas sit in early slots. 39 are marked `slot-only` in the roster: Ultimate or later in a slot whose Pokémon had under 450 base stats. They take the index only. Old stats, evolutions, encounters, trainers and gifts do not carry over.
+- **Encounters wait until every Digimon is in.** Until then, references to a `slot-only` Pokémon use the roster's `stand_in`: an In-Training, Rookie or Champion chosen by type and strength. These are temporary.
+- **Nyaromon takes Weedle.**
+- **Gargomon is a Champion**, between Terriermon and Rapidmon.
+- **`???` is a real type** for Kimeramon, the three Millenniummon and Eater: neutral both ways, with no resistances, weaknesses or immunities. Use the existing `UNKNOWN_T`, which already has a name, icon and colours. It has no entries in either type chart, and missing entries count as neutral.
+- **No new moves for now.** Existing moves are likely to be rebranded later, so learnsets use the current moves as they are, and `???` Digimon go without a same-type attack until then.
+
+## Still open
+
+The evolution tree is waiting on your review and blocks wave 3. The others have defaults.
+
+1. **Evolution tree (on hold).** Slots do not follow Digimon lines, so inherited Pokémon evolutions would be nonsense. `roster.csv` has a 155-link draft, each rated for confidence. Nothing is built from it until you have reviewed it.
+2. **Stage as a power level.** Slots carry unsuitable stats: Mega slots range from 250 to 680 BST. *Default: new stats per stage* (Fresh 200, In-Training 260, Rookie 330, Champion 430, Ultimate 510, Mega 590, Ultra 670; roughly ±20).
+3. **Unassigned Pokémon.** *Default: leave them in place and decide later.*
+4. **Regional forms.** At least 35 target slots also have an alternate form (Alolan, Galarian, cosmetic Magikarp and so on). *Default: stop them appearing and give them the Digimon's data and art, so no old Pokémon shows up under a Digimon name.*
+5. **Shipped types.** The sheet makes Demiveemon and Veemon pure Dragon; the game has Normal/Dragon and Fairy/Flying. *Default: apply the sheet to all shipped Digimon.*
+
+## Waves
+
+The orchestrator owns shared files, merges and gates. Workers only edit files listed for them, each in its own worktree.
+
+### Wave 0: tooling (orchestrator, sequential)
+- Freeze `roster.csv`. Extend it with stats, abilities and moves as they are decided.
+- Add scripts under `tools/digimon/`:
+  - `rename`: applies every rename **simultaneously**. Slots shuffle (Caterpie becomes Minomon while Metapod becomes Wormmon), so one-at-a-time replacement corrupts data. It must match whole names: `Mew`/`Meowth`, `Pidgeot`/`Pidgeotto`, `Kabuto`/`Kabutops`, `Porygon`/`Porygon2`, `Natu`/`nature`, Slowpoke Well.
+  - `sprites`: sheet art to 4-shade PNG, palettes and a 48x48 placeholder back.
+  - `validate`: roster against constants, 10-character names, 18-character text lines, evolution reachability, egg parents, growth rate shared within each line, leftover species names.
+  - `smoke`: emulator run covering every front and back, a battle per species and every evolution link.
+- **Gate:** the validator passes on the current game, and re-running `sprites` reproduces shipped art.
+
+### Wave 1: identity pass (orchestrator, sequential)
+All renames, including the four moves, go in one mechanical change because it touches nearly every shared table. Evolutions, forms and art follow as separate changes.
+- Every table indexed by species, plus labels, folders, scripts and dialogue. Internal names that only contain a species name (cries, event flags, sprites, map labels) stay, and so do the place names Slowpoke Well and Diglett's Cave.
+- Import 181 fronts and update the four shipped sprites the sheet has redrawn (Poromon, Tsumemon, Bukamon, Raidramon). The seven without art get a clear placeholder.
+- In wild, trainer, map and event data, `slot-only` references get the `stand_in` instead of the new occupant.
+- Inherited Pokémon evolutions out of converted slots are switched off until wave 3. Evolutions already shipped keep working.
+- Rename first and change behaviour later, so this commit can be checked by reversing the map and diffing.
+- **Gate:** standard, faithful and VC builds with no warnings; all sprites checked in the emulator.
+
+### Wave 2: species data (4 workers, parallel)
+Split by line, so each evolution family has one owner. Each worker edits only `base_stats/<species>.asm` for its families and returns its learnsets and Pokédex entries as fragments. The orchestrator merges those into the shared files.
+
+| Worker | Lines |
+|---|---|
+| A | Agumon, Gabumon, Guilmon, Veemon, Wormmon |
+| B | Biyomon, Tentomon, Kunemon, Fanbeemon, Hawkmon, Patamon, Salamon, Kudamon |
+| C | Palmon and all plant lines, Gomamon and all water lines, Armadillomon, Gotsumon |
+| D | Terriermon, Lopmon, Keramon, Impmon, Demidevimon, Hagurumon, Chuumon, remaining singles, legendaries |
+
+- Growth rates, egg parents and egg moves depend on the tree, so they are set in wave 3.
+- `???`: set it on the five species and make it selectable in the Pokédex type search, which currently leaves it out.
+- **Gate:** types match the sheet and stats fit the stage band. In the emulator, every type hits a `???` Digimon for neutral damage. Check the reverse with a temporary test move that is not committed.
+
+### Wave 3: evolutions (orchestrator, sequential, blocked on the tree review)
+- Replace `evos_attacks` links, growth rates, egg parents, egg moves, evolution moves, Wonder Trade levels, Elm's advice and Pokédex family order.
+- Shared targets need one breeding parent. For example, Togemon can come from Palmon or Lalamon; the egg follows the high-confidence link.
+- Settle Pokémon links that cross the boundary. 25 lead out of converted slots (such as Magikarp to Gyarados and Chansey to Blissey) and 5 lead in (such as Dragonair to Dragonite, which becomes Kimeramon). *Default: remove the outgoing links, keep the leftover Pokémon catchable in the wild, and make the five targets reachable from their Digimon line or an event.*
+- **Gate:** the emulator exercises every link; every Digimon is obtainable.
+
+### Wave 4: world and balance (3 workers, parallel, after every Digimon is in)
+
+| Worker | Owns |
+|---|---|
+| E | `data/wild`, grottoes, Bug Contest, roaming and static encounters |
+| F | `data/trainers`, Battle Tower, rival and gym teams |
+| G | `maps`, phone and radio text, gifts, in-game trades, fossils |
+
+- Replace all `stand_in` references with deliberate placements, and place the Digimon that are not obtainable yet.
+- Keep each location's levels and swap the species for one of a suitable stage.
+- Species-specific engine behaviour needs a decision each: Farfetch'd, Cubone, Chansey and Pikachu held items; Shuckle's berry and gift; Magikarp's size contest; the roaming beasts.
+- Kanto starter gifts become Nyokomon, Guilmon and Garurumon. Garurumon is a Champion, so replace it, for example with Betamon.
+- **Gate:** no stage outside its level band; every map script still builds; a scripted run from the start to the first gym.
+
+### Wave 5: presentation (parallel by asset type)
+- Backs: 186 placeholders at the start; cropped fronts until real art exists.
+- Shinies: use the 14 supplied; derive the rest by palette shift and mark them as placeholders.
+- Menu icons, footprints, cries and Pokédex text. Icons are the most visible gap, because party and box screens still show the old Pokémon.
+- The seven missing fronts need art from you.
+
+## Pull requests
+
+One concern per pull request, each buildable and titled with gitmoji. Waves 0 and 1 are a stack, each based on the one before:
+
+1. 📝 plan and roster
+2. 🔧 tools
+3. 🚚 species renames
+4. ➖ switch off inherited evolutions
+5. ♻️ regional and cosmetic forms share the Digimon's art and data
+6. 🍱 front art
+7. 🍱 placeholder backs
+
+Start a new save after the renames: species change slots, so Digimon in old saves would turn into different ones.
+
+## Main risks
+
+| Risk | Handling |
+|---|---|
+| Rename collisions | Simultaneous whole-name mapping, checked by reversing it |
+| Levels lost on evolving, as nearly happened with Veemon | Validator enforces one growth rate per line |
+| Eggs hatching into the wrong line | Validator checks egg parents against the tree |
+| Workers conflicting in shared tables | Only the orchestrator edits them |
+| Half-converted game between waves | Shipped evolutions keep working and stand-ins cover encounters while wave 3 waits; no release before wave 4 |
