@@ -21,6 +21,7 @@ DEF TEXTBOX_INNERY EQU TEXTBOX_Y + 2
 ; Two sets of bank 1 tiles for drawing the text lines (see engine/gfx/narrow_text.asm)
 DEF NARROW_TEXT_TILE        EQU $bd ; to $e0
 DEF NARROW_BATTLE_TEXT_TILE EQU $af ; to $d2
+DEF NARROW_PC_TEXT_TILE     EQU $45 ; to $68, in the block below $80
 DEF NARROW_LINE_LENGTH      EQU TEXTBOX_INNERW * 8 / 3 ; most letters are at least 3 pixels wide
 
 ; see gfx/frames/*.png

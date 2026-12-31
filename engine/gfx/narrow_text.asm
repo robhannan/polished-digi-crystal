@@ -8,7 +8,13 @@ DEF NARROW_TILEMAP_TO_ATTRMAP EQUS "(wAttrmap - wTilemap)"
 
 GetNarrowTileBase:
 ; Return the first of the two sets of line tiles in a and b.
-; Battles keep Pokémon animation frames where the overworld's set would go.
+; Battles keep Pokémon animation frames where the overworld's set would go, and
+; Bill's PC has its icons there.
+	ld a, [wNarrowTextInPC]
+	and a
+	ld b, NARROW_PC_TEXT_TILE
+	ld a, b
+	ret nz
 	ldh a, [rWBK]
 	push af
 	ld a, BANK(wBattleMode)
@@ -193,6 +199,10 @@ UploadNarrowTiles:
 	add hl, hl
 	add hl, hl
 	set 7, h ; $8000 + a tiles
+	bit 3, h
+	jr nz, .got_address
+	set 4, h ; tiles below $80 are at $9000
+.got_address
 	ldh a, [hBGMapMode]
 	push af
 	xor a
@@ -636,6 +646,15 @@ _UpdateNarrowTextCells:
 	jr z, .line_tile
 	cp NARROW_BATTLE_TEXT_TILE + TEXTBOX_INNERW
 	jr z, .line_tile
+	cp NARROW_PC_TEXT_TILE
+	jr z, .maybe_pc_tile
+	cp NARROW_PC_TEXT_TILE + TEXTBOX_INNERW
+	jr nz, .not_line_tile
+.maybe_pc_tile
+	ld a, [wNarrowTextInPC]
+	and a
+	jr nz, .line_tile
+.not_line_tile
 	ld a, [de]
 	and a
 	jr z, .next

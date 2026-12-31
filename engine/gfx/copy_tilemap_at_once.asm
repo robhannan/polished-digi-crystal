@@ -105,6 +105,7 @@ VBlankSafeCopyTilemapAtOnce::
 ; line tiles need their attributes to be updated at the same time
 	ld a, [wNarrowTextCells]
 	and a
+	ld b, TEXTBOX_INNERH
 	call nz, CopyTextboxAttributesInHBlank
 ; if we only need to update tiles, copy the remaining half in hblank
 	hlcoord 0, 9
@@ -250,11 +251,11 @@ CopyTilemapInHBlank:
 	ret
 
 CopyTextboxAttributesInHBlank:
+; Copy the attributes of b rows from the top one inside the message box.
 	ld a, 1
 	ldh [rVBK], a
 	hlcoord 0, TEXTBOX_INNERY - 1, wAttrmap
 	ld de, TILEMAP_WIDTH * (TEXTBOX_INNERY - 1)
-	ld b, TEXTBOX_INNERH
 	call CopyTilemapInHBlank
 	xor a
 	ldh [rVBK], a
@@ -273,7 +274,7 @@ CopyTextboxRowsWithoutTransfer::
 	ret
 
 CopyTextboxRowsAtOnce::
-; Copy the rows inside the message box, with their attributes, before the
+; Copy the message box below its top border, with its attributes, before the
 ; screen gets drawn that far. Expects [hBGMapMode] to be off.
 	ldh a, [rLCDC]
 	bit B_LCDC_ENABLE, a
@@ -283,10 +284,11 @@ CopyTextboxRowsAtOnce::
 	cp (TEXTBOX_Y - 3) * TILE_WIDTH
 	jr nc, .wait
 	di
+	ld b, TEXTBOX_INNERH + 1
 	call CopyTextboxAttributesInHBlank
 	hlcoord 0, TEXTBOX_INNERY - 1
 	ld de, TILEMAP_WIDTH * (TEXTBOX_INNERY - 1)
-	ld b, TEXTBOX_INNERH
+	ld b, TEXTBOX_INNERH + 1
 	call CopyTilemapInHBlank
 	reti
 

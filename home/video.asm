@@ -146,7 +146,10 @@ WaitTop::
 
 CopyTextLineAttributes:
 ; Copy the attributes of the message box text lines to the BG map at hl.
+; The interrupted code might be loading tiles, so go back to its VRAM bank.
 	push hl
+	ldh a, [rVBK]
+	push af
 	ld [wSPBuffer], sp
 	ld a, 1
 	ldh [rVBK], a
@@ -166,11 +169,11 @@ for y, TEXTBOX_INNERY, TEXTBOX_INNERY + 3, 2
 		add hl, de
 	endc
 endr
-	xor a
-	ldh [rVBK], a
 	ld sp, wSPBuffer
 	pop hl
 	ld sp, hl
+	pop af
+	ldh [rVBK], a
 	pop hl
 	ret
 
