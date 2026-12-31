@@ -374,7 +374,10 @@ endr
 	or b
 	ld b, a
 .got_target_form
-	ld a, b
+	; Keep the gender, which shares a byte with the form.
+	ld a, [wTempMonForm]
+	and GENDER_MASK
+	or b
 	ld [wEvolutionNewForm], a
 	ld a, [wCurPartyMon]
 	ld hl, wPartyMonNicknames
