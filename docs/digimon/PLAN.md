@@ -52,8 +52,8 @@ The orchestrator owns shared files, merges and gates. Workers only edit files li
 - **Gate:** the validator passes on the current game, and re-running `sprites` reproduces shipped art.
 
 ### Wave 1: identity pass (orchestrator, sequential)
-One mechanical commit for all renames, including the four moves, because it touches nearly every shared table.
-- Every table indexed by species, plus labels, folders, scripts, dolls, event flags and passwords.
+All renames, including the four moves, go in one mechanical change because it touches nearly every shared table. Evolutions, forms and art follow as separate changes.
+- Every table indexed by species, plus labels, folders, scripts and dialogue. Internal names that only contain a species name (cries, event flags, sprites, map labels) stay, and so do the place names Slowpoke Well and Diglett's Cave.
 - Import 181 fronts and update the four shipped sprites the sheet has redrawn (Poromon, Tsumemon, Bukamon, Raidramon). The seven without art get a clear placeholder.
 - In wild, trainer, map and event data, `slot-only` references get the `stand_in` instead of the new occupant.
 - Inherited Pokémon evolutions out of converted slots are switched off until wave 3. Evolutions already shipped keep working.
@@ -102,7 +102,17 @@ Split by line, so each evolution family has one owner. Each worker edits only `b
 
 ## Pull requests
 
-One per wave, each buildable, titled with gitmoji. Suggested: 🔧 tooling, 🚚 renames and art, ✨ species data, ✨ evolutions, ⚖️ world balance, 💄 presentation. Start a new save after wave 1: species change slots, so Digimon in old saves would turn into different ones.
+One concern per pull request, each buildable and titled with gitmoji. Waves 0 and 1 are a stack, each based on the one before:
+
+1. 📝 plan and roster
+2. 🔧 tools
+3. 🚚 species renames
+4. ➖ switch off inherited evolutions
+5. ♻️ regional and cosmetic forms share the Digimon's art and data
+6. 🍱 front art
+7. 🍱 placeholder backs
+
+Start a new save after the renames: species change slots, so Digimon in old saves would turn into different ones.
 
 ## Main risks
 
