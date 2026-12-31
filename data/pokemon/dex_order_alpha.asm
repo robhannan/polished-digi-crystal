@@ -134,7 +134,6 @@ AlphabeticalPokedexOrder:
 	dp LARVITAR
 	dp LEAFEON
 	dp LEOMON
-	dp LICKILICKY
 	dp LILYMON
 	dp LOPMON
 	dp MAGCARGO
@@ -213,6 +212,7 @@ AlphabeticalPokedexOrder:
 	dp RAIDRAMON
 	dp RAIKOU
 	dp RAPIDMON
+	dp RAPIDMON_A
 	dp RAREMON
 	dp REMORAID
 	dp RENAMON

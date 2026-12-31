@@ -266,7 +266,7 @@ FootprintPointers::
 	fardw MantykeFootprint
 	fardw WeavileFootprint
 	fardw MagnezoneFootprint
-	fardw LickilickyFootprint
+	fardw RapidmonAFootprint
 	fardw RhyperiorFootprint
 	fardw TangrowthFootprint
 	fardw ElectivireFootprint

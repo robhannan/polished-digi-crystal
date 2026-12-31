@@ -90,15 +90,17 @@ class Game:
 
 	def battle(self, species):
 		"""Return a screenshot and the two species that took part."""
+		# The form byte also holds the ninth bit of the species.
+		species, form = species & 0xff, species >> 8 << 5 | 1
 		self.state.seek(0)
 		self.boy.load_state(self.state)
 		for name, value in (('wPartyCount', 0), ('wMonType', 0), ('wCurPartySpecies', species),
-				('wCurPartyLevel', 40), ('wCurForm', 1)):
+				('wCurPartyLevel', 40), ('wCurForm', form)):
 			self.set(name, value)
 		self.call('TryAddMonToParty')
 		self.boy.tick(90, False)
 		for name, value in (('wOtherTrainerClass', 0), ('wTempWildMonSpecies', species),
-				('wWildMonForm', 1), ('wCurPartyLevel', 40), ('wBattleType', 0)):
+				('wWildMonForm', form), ('wCurPartyLevel', 40), ('wBattleType', 0)):
 			self.set(name, value)
 		self.run_script('WildBattleScript')
 		for i in range(75):
@@ -126,7 +128,7 @@ def main():
 	for row in roster:
 		species = int(row['id'], 16)
 		shot, seen = game.battle(species)
-		if seen != (species, species):
+		if seen != (species & 0xff,) * 2:
 			bad += 1
 			print(f"{row['digimon']} ({row['id']}): battle had {seen}")
 		ImageDraw.Draw(shot).text((2, 60), row['id'], fill='red')

@@ -95,7 +95,7 @@ RuggedRoadNorthHikerScript:
 	opentext
 	writetext .Text1
 	promptbutton
-	verbosegiveitem OVAL_STONE, iffalse_endtext
+	verbosegiveitem HARD_STONE, iffalse_endtext
 	setevent EVENT_GOT_OVAL_STONE_FROM_RUGGED_ROAD
 	jumpthisopenedtext
 
@@ -118,7 +118,7 @@ RuggedRoadNorthHikerScript:
 	line "your side to reach"
 	cont "the top!"
 
-	para "This Oval Stone I"
+	para "This Hard Stone I"
 	line "found feels lucky."
 
 	para "Here, take it!"

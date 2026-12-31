@@ -15,7 +15,9 @@ import sys
 from roster import label, load_roster, read, write
 
 LIST = 'docs/digimon/evolutions.txt'
-DIGIMENTALS = {'Courage', 'Friendship', 'Love', 'Sincerity', 'Knowledge', 'Reliability', 'Hope', 'Light', 'Miracles'}
+DIGIMENTALS = {'Courage', 'Friendship', 'Love', 'Sincerity', 'Knowledge', 'Reliability', 'Hope', 'Light', 'Miracles', 'Fate'}
+# These lead straight to a Mega.
+GOLDEN = {'digimental Miracles', 'digimental Fate'}
 LEVEL = re.compile(r'L(\d+)((?: (?:day|night|atk|def|friend|neglect|faint|wins\d+))*)')
 CONDITIONS = {'day': 'EVO_DAY', 'night': 'EVO_NIGHT', 'friend': 'EVO_FRIENDLY', 'neglect': 'EVO_NEGLECTED'}
 STATS = {'atk': ['ATK_GT_DEF'], 'def': ['ATK_LT_DEF', 'ATK_EQ_DEF']}
@@ -53,7 +55,7 @@ def find_problems(links, stages):
 	for name, method, result in links:
 		routes[name].append((method, result))
 		if stages[result] != stages[name] + 1 and not (
-				method == 'digimental Miracles' or method.startswith('dna') or stages[name] >= 5):
+				method in GOLDEN or method.startswith('dna') or stages[name] >= 5):
 			problems.append(f'{name} skips a stage to {result}')
 		if method.startswith('dna '):
 			partner, level = method[4:].rsplit(' ', 1)

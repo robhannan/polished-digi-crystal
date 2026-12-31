@@ -1327,10 +1327,10 @@ MagnezoneMini::     INCBIN "gfx/minis/magnezone.2bpp.lzp"
 MagnezoneMiniMask:: INCBIN "gfx/minis/magnezone_mask.1bpp.lzp"
 MagnezoneIcon::     INCBIN "gfx/icons/magnezone.2bpp.lzp"
 
-SECTION "Lickilicky Mini Icon", ROMX
-LickilickyMini::     INCBIN "gfx/minis/lickilicky.2bpp.lzp"
-LickilickyMiniMask:: INCBIN "gfx/minis/lickilicky_mask.1bpp.lzp"
-LickilickyIcon::     INCBIN "gfx/icons/lickilicky.2bpp.lzp"
+SECTION "RapidmonA Mini Icon", ROMX
+RapidmonAMini::     INCBIN "gfx/minis/rapidmon_a.2bpp.lzp"
+RapidmonAMiniMask:: INCBIN "gfx/minis/rapidmon_a_mask.1bpp.lzp"
+RapidmonAIcon::     INCBIN "gfx/icons/rapidmon_a.2bpp.lzp"
 
 SECTION "Rhyperior Mini Icon", ROMX
 RhyperiorMini::     INCBIN "gfx/minis/rhyperior.2bpp.lzp"

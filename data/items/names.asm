@@ -286,7 +286,7 @@ endc
 	li "Magmarizer"
 	li "Razor Fang"
 	li "Razor Claw"
-	li "Oval Stone"
+	li "Fate"
 	li "Odd Souvenir"
 	li "Linking Cord"
 

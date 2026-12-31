@@ -5,7 +5,7 @@
 	db UNKNOWN_T, UNKNOWN_T ; type
 	db 3 ; catch rate
 	db 255 ; base exp
-	db OVAL_STONE, LUCKY_EGG ; held items
+	db NO_ITEM, LUCKY_EGG ; held items
 	dn GENDER_F100, HATCH_SLOWEST ; gender ratio, step cycles to hatch
 
 	abilities_for EATER, UNAWARE, REGENERATOR, SHADOW_TAG

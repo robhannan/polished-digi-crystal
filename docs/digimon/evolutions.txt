@@ -56,7 +56,7 @@ Guilmon: L28 neglect > Tyrannomon; L28 wins40 > Strikedramon; L28 > Growlmon
 Gabumon: L28 neglect > Numemon; L28 friend > Frigimon; L28 > Garurumon
 Tentomon: L26 friend > Waspmon; L26 night > Kuwagamon; L26 > Kabuterimon
 Biyomon: L26 friend > Aquilamon; L26 night > Kiwimon; L26 > Birdramon
-Terriermon: L28 friend > Endigomon; L28 > Gargomon
+Terriermon: digimental Fate > Rapidmon Armor; L28 friend > Endigomon; L28 > Gargomon
 Lopmon: L28 friend > Gargomon; L28 night > Wizardmon; L28 > Endigomon
 Renamon: L28 night > Garurumon; L28 > Kyubimon
 Kudamon: digimental Hope > Pegasusmon; L28 friend > Angemon; L28 > Kyubimon

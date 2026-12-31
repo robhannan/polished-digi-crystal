@@ -1138,10 +1138,10 @@ MantykeFrontpic: INCBIN "gfx/pokemon/mantyke/front.animated.2bpp.lzp"
 MantykeBackpic:  INCBIN "gfx/pokemon/mantyke/back.2bpp.lzp"
 MantykeFrames:   INCLUDE "gfx/pokemon/mantyke/frames.asm"
 
-SECTION "Lickilicky Pics", ROMX
-LickilickyFrontpic: INCBIN "gfx/pokemon/lickilicky/front.animated.2bpp.lzp"
-LickilickyBackpic:  INCBIN "gfx/pokemon/lickilicky/back.2bpp.lzp"
-LickilickyFrames:   INCLUDE "gfx/pokemon/lickilicky/frames.asm"
+SECTION "RapidmonA Pics", ROMX
+RapidmonAFrontpic: INCBIN "gfx/pokemon/rapidmon_a/front.animated.2bpp.lzp"
+RapidmonABackpic:  INCBIN "gfx/pokemon/rapidmon_a/back.2bpp.lzp"
+RapidmonAFrames:   INCLUDE "gfx/pokemon/rapidmon_a/frames.asm"
 
 SECTION "Leafeon Pics", ROMX
 LeafeonFrontpic: INCBIN "gfx/pokemon/leafeon/front.animated.2bpp.lzp"

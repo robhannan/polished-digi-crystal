@@ -265,7 +265,7 @@ BitmasksPointers:
 	dw MantykeBitmasks
 	dw WeavileBitmasks
 	dw MagnezoneBitmasks
-	dw LickilickyBitmasks
+	dw RapidmonABitmasks
 	dw RhyperiorBitmasks
 	dw TangrowthBitmasks
 	dw ElectivireBitmasks

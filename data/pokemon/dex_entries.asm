@@ -2569,15 +2569,15 @@ MagnezonePokedexEntry::
 	next "units generate"
 	next "magnetism.@"
 
-SECTION "LickilickyPokedexEntry", ROMX
-LickilickyPokedexEntry::
-	db "Licking@"
-	text "The long tongue is"
-	next "always soggy with"
-	next "slobber. The"
-	page "saliva contains a"
-	next "solvent that"
-	next "causes numbness.@"
+SECTION "RapidmonAPokedexEntry", ROMX
+RapidmonAPokedexEntry::
+	db "Holy Knight@"
+	text "The Digimental of"
+	next "Fate makes it"
+	next "shine like gold."
+	page "Its Golden Tri-"
+	next "angle can match"
+	next "even Magnamon.@"
 
 SECTION "RhyperiorPokedexEntry", ROMX
 RhyperiorPokedexEntry::

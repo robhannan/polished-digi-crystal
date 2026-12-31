@@ -208,8 +208,8 @@ HopeDigimentalIcon:: INCBIN "gfx/items/digimental_hope.2bpp.lzp"
 SECTION "KnowledgeDigimentalIcon", ROMX
 KnowledgeDigimentalIcon:: INCBIN "gfx/items/digimental_knowledge.2bpp.lzp"
 
-SECTION "OvalStoneIcon", ROMX
-OvalStoneIcon:: INCBIN "gfx/items/oval_stone.2bpp.lzp"
+SECTION "FateDigimentalIcon", ROMX
+FateDigimentalIcon:: INCBIN "gfx/items/digimental_fate.2bpp.lzp"
 
 SECTION "LightDigimentalIcon", ROMX
 LightDigimentalIcon:: INCBIN "gfx/items/digimental_light.2bpp.lzp"

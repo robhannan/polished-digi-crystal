@@ -283,7 +283,7 @@ DEF NUM_STONES EQU const_value - FIRST_STONE
 	const MAGMARIZER   ; db
 	const RAZOR_FANG   ; dc
 	const RAZOR_CLAW   ; dd
-	const OVAL_STONE   ; de
+	const DIGIMENTAL_FATE ; de
 	const ODD_SOUVENIR ; df
 	const LINKING_CORD ; e0
 
@@ -401,6 +401,7 @@ endc
 	const NAM_EXPERT_BELT
 	const NAM_FAIRYFEATHER
 	const NAM_FAST_BALL
+	const NAM_DIGIMENTAL_FATE
 	const NAM_FIGY_BERRY
 	const NAM_FLAME_ORB
 	const NAM_FLOWER_MAIL
@@ -496,7 +497,6 @@ endc
 	const NAM_ODD_SOUVENIR
 	const NAM_OLD_AMBER
 	const NAM_ORAN_BERRY
-	const NAM_OVAL_STONE
 	const NAM_PARALYZEHEAL
 	const NAM_PEARL
 	const NAM_PEARL_STRING

@@ -269,7 +269,7 @@ MiniIconPointers:
 	mini_icon Mantyke
 	mini_icon Weavile
 	mini_icon Magnezone
-	mini_icon Lickilicky
+	mini_icon RapidmonA
 	mini_icon Rhyperior
 	mini_icon Tangrowth
 	mini_icon Electivire

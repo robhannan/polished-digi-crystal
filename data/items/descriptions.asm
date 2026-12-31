@@ -221,7 +221,7 @@ ItemDescriptions:
 	dw MagmarizerDesc
 	dw RazorFangDesc
 	dw RazorClawDesc
-	dw OvalStoneDesc
+	dw FateDigimentalDesc
 	dw OddSouvenirDesc
 	dw LinkingCordDesc
 	dw SilverLeafDesc
@@ -688,6 +688,7 @@ HopeDigimentalDesc:
 KnowledgeDigimentalDesc:
 LightDigimentalDesc:
 MiraclesDigimentalDesc:
+FateDigimentalDesc:
 	text "A Digimental that"
 	next "evolves #mon."
 	done
@@ -1297,11 +1298,6 @@ ElectirizerDesc:
 MagmarizerDesc:
 	text "A box packed with"
 	next "magma energy."
-	done
-
-OvalStoneDesc:
-	text "A stone as round"
-	next "as a #mon Egg."
 	done
 
 OddSouvenirDesc:
