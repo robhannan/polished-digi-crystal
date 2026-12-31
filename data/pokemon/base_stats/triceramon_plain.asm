@@ -7,7 +7,7 @@
 	db NO_ITEM, MARANGABERRY ; held items
 	dn GENDER_F50, HATCH_MEDIUM_FAST ; gender ratio, step cycles to hatch
 
-	abilities_for TRICERAMON, RUN_AWAY, FLASH_FIRE, FLAME_BODY
+	abilities_for TRICERAMON, SOLID_ROCK, ROCK_HEAD, SAND_FORCE
 	db GROWTH_MEDIUM_FAST ; growth rate
 	dn EGG_GROUND, EGG_GROUND ; egg groups
 

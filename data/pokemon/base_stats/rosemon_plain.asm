@@ -7,7 +7,7 @@
 	db NO_ITEM, SOFT_SAND ; held items
 	dn GENDER_F50, HATCH_MEDIUM_FAST ; gender ratio, step cycles to hatch
 
-	abilities_for ROSEMON, SAND_VEIL, ARENA_TRAP, SAND_FORCE
+	abilities_for ROSEMON, POISON_POINT, CHLOROPHYLL, COMPETITIVE
 	db GROWTH_MEDIUM_FAST ; growth rate
 	dn EGG_GROUND, EGG_GROUND ; egg groups
 

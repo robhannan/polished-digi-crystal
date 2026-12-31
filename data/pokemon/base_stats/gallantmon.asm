@@ -7,11 +7,7 @@
 	db NO_ITEM, KEE_BERRY ; held items
 	dn GENDER_F50, HATCH_MEDIUM_FAST ; gender ratio, step cycles to hatch
 
-if DEF(FAITHFUL)
-	abilities_for GALLANTMON, VITAL_SPIRIT, ANGER_POINT, DEFIANT
-else
-	abilities_for GALLANTMON, GORILLA_TACTICS, ANGER_POINT, DEFIANT
-endc
+	abilities_for GALLANTMON, JUSTIFIED, BATTLE_ARMOR, FILTER
 	db GROWTH_MEDIUM_FAST ; growth rate
 	dn EGG_GROUND, EGG_GROUND ; egg groups
 

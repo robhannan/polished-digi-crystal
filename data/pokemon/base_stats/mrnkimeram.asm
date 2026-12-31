@@ -7,11 +7,7 @@
 	db NO_ITEM, PROTECTOR ; held items
 	dn GENDER_F50, HATCH_MEDIUM_FAST ; gender ratio, step cycles to hatch
 
-if DEF(FAITHFUL)
-	abilities_for MRNKIMERAM, LIGHTNING_ROD, ROCK_HEAD, RECKLESS
-else
-	abilities_for MRNKIMERAM, ROCK_HEAD, SOLID_ROCK, RECKLESS
-endc
+	abilities_for MRNKIMERAM, SWIFT_SWIM, INTIMIDATE, ADAPTABILITY
 	db GROWTH_SLOW ; growth rate
 	dn EGG_MONSTER, EGG_GROUND ; egg groups
 

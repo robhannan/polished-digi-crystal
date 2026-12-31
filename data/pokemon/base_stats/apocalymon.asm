@@ -7,11 +7,7 @@
 	db NO_ITEM, PROTECTOR ; held items
 	dn GENDER_F50, HATCH_MEDIUM_FAST ; gender ratio, step cycles to hatch
 
-if DEF(FAITHFUL)
-	abilities_for APOCALYMON, LIGHTNING_ROD, ROCK_HEAD, RECKLESS
-else
-	abilities_for APOCALYMON, ROCK_HEAD, SOLID_ROCK, RECKLESS
-endc
+	abilities_for APOCALYMON, PRESSURE, CURSED_BODY, PERISH_BODY
 	db GROWTH_SLOW ; growth rate
 	dn EGG_MONSTER, EGG_GROUND ; egg groups
 

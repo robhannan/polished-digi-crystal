@@ -7,7 +7,7 @@
 	db PEARL, BIG_PEARL ; held items
 	dn GENDER_F50, HATCH_MEDIUM_FAST ; gender ratio, step cycles to hatch
 
-	abilities_for DATAMON, SHELL_ARMOR, SKILL_LINK, OVERCOAT
+	abilities_for DATAMON, ANALYTIC, DOWNLOAD, NEUTRALIZING_GAS
 	db GROWTH_SLOW ; growth rate
 	dn EGG_WATER_3, EGG_WATER_3 ; egg groups
 

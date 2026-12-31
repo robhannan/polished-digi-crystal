@@ -7,7 +7,7 @@
 	db SILVER_LEAF, NO_ITEM ; held items
 	dn GENDER_F50, HATCH_MEDIUM_FAST ; gender ratio, step cycles to hatch
 
-	abilities_for GOBLIMON, CHLOROPHYLL, CHLOROPHYLL, RUN_AWAY
+	abilities_for GOBLIMON, GUTS, RUN_AWAY, SHEER_FORCE
 	db GROWTH_MEDIUM_SLOW ; growth rate
 	dn EGG_PLANT, EGG_PLANT ; egg groups
 

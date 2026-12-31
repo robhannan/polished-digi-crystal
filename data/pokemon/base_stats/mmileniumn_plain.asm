@@ -7,11 +7,7 @@
 	db ALWAYS_ITEM_2, LUM_BERRY ; held items
 	dn GENDER_UNKNOWN, HATCH_UNKNOWN ; gender ratio, step cycles to hatch
 
-if DEF(FAITHFUL)
-	abilities_for MMILENIUMN, PRESSURE, PRESSURE, STATIC
-else
-	abilities_for MMILENIUMN, PRESSURE, DRIZZLE, STATIC
-endc
+	abilities_for MMILENIUMN, PRESSURE, LEVITATE, MAGIC_GUARD
 	db GROWTH_SLOW ; growth rate
 	dn EGG_NONE, EGG_NONE ; egg groups
 

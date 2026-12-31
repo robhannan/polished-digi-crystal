@@ -7,7 +7,7 @@
 	db ORAN_BERRY, SITRUS_BERRY ; held items
 	dn GENDER_F50, HATCH_FAST ; gender ratio, step cycles to hatch
 
-	abilities_for SALAMON, RUN_AWAY, KEEN_EYE, FRISK
+	abilities_for SALAMON, SERENE_GRACE, CUTE_CHARM, JUSTIFIED
 	db GROWTH_MEDIUM_FAST ; growth rate
 	dn EGG_GROUND, EGG_GROUND ; egg groups
 

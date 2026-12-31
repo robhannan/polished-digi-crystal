@@ -7,11 +7,7 @@
 	db ALWAYS_ITEM_2, LUM_BERRY ; held items
 	dn GENDER_UNKNOWN, HATCH_UNKNOWN ; gender ratio, step cycles to hatch
 
-if DEF(FAITHFUL)
-	abilities_for AZULONGMON, PRESSURE, PRESSURE, MULTISCALE
-else
-	abilities_for AZULONGMON, PRESSURE, DRIZZLE, MULTISCALE
-endc
+	abilities_for AZULONGMON, PRESSURE, VOLT_ABSORB, DRIZZLE
 	db GROWTH_SLOW ; growth rate
 	dn EGG_NONE, EGG_NONE ; egg groups
 

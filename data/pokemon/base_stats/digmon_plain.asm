@@ -7,7 +7,7 @@
 	db NO_ITEM, MARANGABERRY ; held items
 	dn GENDER_F50, HATCH_MEDIUM_FAST ; gender ratio, step cycles to hatch
 
-	abilities_for DIGMON, CHLOROPHYLL, CHLOROPHYLL, HARVEST
+	abilities_for DIGMON, MOLD_BREAKER, SAND_FORCE, HYPER_CUTTER
 	db GROWTH_SLOW ; growth rate
 	dn EGG_PLANT, EGG_PLANT ; egg groups
 

@@ -7,7 +7,7 @@
 	db NO_ITEM, KINGS_ROCK ; held items
 	dn GENDER_F50, HATCH_MEDIUM_FAST ; gender ratio, step cycles to hatch
 
-	abilities_for GEKOMON, OBLIVIOUS, OWN_TEMPO, REGENERATOR
+	abilities_for GEKOMON, SOUNDPROOF, OWN_TEMPO, DAMP
 	db GROWTH_MEDIUM_FAST ; growth rate
 	dn EGG_MONSTER, EGG_WATER_1 ; egg groups
 

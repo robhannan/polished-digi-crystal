@@ -7,11 +7,7 @@
 	db NO_ITEM, NO_ITEM ; held items
 	dn GENDER_F50, HATCH_MEDIUM_FAST ; gender ratio, step cycles to hatch
 
-if DEF(FAITHFUL)
-	abilities_for FLAMEDRMON, STATIC, STATIC, STATIC
-else
-	abilities_for FLAMEDRMON, STATIC, FLUFFY, MOTOR_DRIVE
-endc
+	abilities_for FLAMEDRMON, FLASH_FIRE, TOUGH_CLAWS, RECKLESS
 	db GROWTH_FAST ; growth rate
 	dn EGG_MONSTER, EGG_GROUND ; egg groups
 

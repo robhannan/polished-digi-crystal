@@ -7,7 +7,7 @@
 	db NO_ITEM, RAWST_BERRY ; held items
 	dn GENDER_F50, HATCH_MEDIUM_FAST ; gender ratio, step cycles to hatch
 
-	abilities_for FRIGIMON, OBLIVIOUS, SNOW_CLOAK, THICK_FAT
+	abilities_for FRIGIMON, ICE_BODY, IRON_FIST, SNOW_WARNING
 	db GROWTH_SLOW ; growth rate
 	dn EGG_GROUND, EGG_GROUND ; egg groups
 

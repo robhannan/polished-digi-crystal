@@ -7,7 +7,7 @@
 	db NO_ITEM, NO_ITEM ; held items
 	dn GENDER_F50, HATCH_MEDIUM_FAST ; gender ratio, step cycles to hatch
 
-	abilities_for EXVEEMON, SYNCHRONIZE, EARLY_BIRD, MAGIC_BOUNCE
+	abilities_for EXVEEMON, GUTS, SHEER_FORCE, HUSTLE
 	db GROWTH_FAST ; growth rate
 	dn EGG_FLYING, EGG_FLYING ; egg groups
 

@@ -7,7 +7,7 @@
 	db ALWAYS_ITEM_2, ASPEAR_BERRY ; held items
 	dn GENDER_F25, HATCH_MEDIUM_FAST ; gender ratio, step cycles to hatch
 
-	abilities_for RENAMON, INTIMIDATE, FLASH_FIRE, JUSTIFIED
+	abilities_for RENAMON, INNER_FOCUS, LIMBER, SHARPNESS
 	db GROWTH_SLOW ; growth rate
 	dn EGG_GROUND, EGG_GROUND ; egg groups
 

@@ -8,7 +8,7 @@
 	db OVAL_STONE, LUCKY_EGG ; held items
 	dn GENDER_F100, HATCH_SLOWEST ; gender ratio, step cycles to hatch
 
-	abilities_for EATER, NATURAL_CURE, SERENE_GRACE, NATURAL_CURE
+	abilities_for EATER, UNAWARE, REGENERATOR, SHADOW_TAG
 	db GROWTH_FAST ; growth rate
 	dn EGG_FAIRY, EGG_FAIRY ; egg groups
 

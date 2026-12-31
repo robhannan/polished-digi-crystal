@@ -7,7 +7,7 @@
 	db SHED_SHELL, POISON_BARB ; held items
 	dn GENDER_F50, HATCH_FAST ; gender ratio, step cycles to hatch
 
-	abilities_for KABUTRIMON, SWARM, SNIPER, ADAPTABILITY
+	abilities_for KABUTRIMON, SWARM, STATIC, GUTS
 	db GROWTH_MEDIUM_FAST ; growth rate
 	dn EGG_BUG, EGG_BUG ; egg groups
 

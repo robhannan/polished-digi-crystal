@@ -7,7 +7,7 @@
 	db NO_ITEM, NO_ITEM ; held items
 	dn GENDER_F0, HATCH_MEDIUM_SLOW ; gender ratio, step cycles to hatch
 
-	abilities_for KURAMON, GUTS, STEADFAST, VITAL_SPIRIT
+	abilities_for KURAMON, RUN_AWAY, POISON_POINT, DOWNLOAD
 	db GROWTH_MEDIUM_FAST ; growth rate
 	dn EGG_NONE, EGG_NONE ; egg groups
 

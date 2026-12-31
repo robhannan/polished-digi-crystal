@@ -7,7 +7,7 @@
 	db ORAN_BERRY, LIGHT_BALL ; held items
 	dn GENDER_F50, HATCH_FASTER ; gender ratio, step cycles to hatch
 
-	abilities_for MTLGREYMON, STATIC, STATIC, LIGHTNING_ROD
+	abilities_for MTLGREYMON, BATTLE_ARMOR, FLASH_FIRE, MEGA_LAUNCHER
 	db GROWTH_MEDIUM_FAST ; growth rate
 	dn EGG_NONE, EGG_NONE ; egg groups
 

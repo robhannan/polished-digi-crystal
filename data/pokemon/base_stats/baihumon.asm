@@ -7,11 +7,7 @@
 	db ALWAYS_ITEM_2, MYSTIC_WATER ; held items
 	dn GENDER_UNKNOWN, HATCH_UNKNOWN ; gender ratio, step cycles to hatch
 
-if DEF(FAITHFUL)
-	abilities_for BAIHUMON, PRESSURE, PRESSURE, INNER_FOCUS
-else
-	abilities_for BAIHUMON, PRESSURE, INNER_FOCUS, WATER_ABSORB
-endc
+	abilities_for BAIHUMON, PRESSURE, INTIMIDATE, SNOW_WARNING
 	db GROWTH_SLOW ; growth rate
 	dn EGG_NONE, EGG_NONE ; egg groups
 

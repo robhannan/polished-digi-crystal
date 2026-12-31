@@ -7,11 +7,7 @@
 	db ALWAYS_ITEM_2, ASPEAR_BERRY ; held items
 	dn GENDER_F75, HATCH_MEDIUM_FAST ; gender ratio, step cycles to hatch
 
-if DEF(FAITHFUL)
-	abilities_for GKUWAGAMON, FLASH_FIRE, FLASH_FIRE, DROUGHT
-else
-	abilities_for GKUWAGAMON, FLASH_FIRE, FOREWARN, DROUGHT
-endc
+	abilities_for GKUWAGAMON, HYPER_CUTTER, MOLD_BREAKER, SHARPNESS
 	db GROWTH_MEDIUM_FAST ; growth rate
 	dn EGG_GROUND, EGG_GROUND ; egg groups
 

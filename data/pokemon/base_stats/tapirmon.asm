@@ -7,11 +7,7 @@
 	db NO_ITEM, NO_ITEM ; held items
 	dn GENDER_F50, HATCH_MEDIUM_FAST ; gender ratio, step cycles to hatch
 
-if DEF(FAITHFUL)
-	abilities_for TAPIRMON, INSOMNIA, FOREWARN, INNER_FOCUS
-else
-	abilities_for TAPIRMON, INSOMNIA, BAD_DREAMS, INNER_FOCUS
-endc
+	abilities_for TAPIRMON, FOREWARN, INSOMNIA, BAD_DREAMS
 	db GROWTH_MEDIUM_FAST ; growth rate
 	dn EGG_HUMANSHAPE, EGG_HUMANSHAPE ; egg groups
 

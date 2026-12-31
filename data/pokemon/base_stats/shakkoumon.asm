@@ -7,11 +7,7 @@
 	db ALWAYS_ITEM_2, BERRY_JUICE ; held items
 	dn GENDER_F50, HATCH_MEDIUM_FAST ; gender ratio, step cycles to hatch
 
-if DEF(FAITHFUL)
-	abilities_for SHAKKOUMON, STURDY, GLUTTONY, CONTRARY
-else
-	abilities_for SHAKKOUMON, SOLID_ROCK, GLUTTONY, CONTRARY
-endc
+	abilities_for SHAKKOUMON, CLEAR_BODY, MAGIC_BOUNCE, FILTER
 	db GROWTH_MEDIUM_SLOW ; growth rate
 	dn EGG_BUG, EGG_BUG ; egg groups
 

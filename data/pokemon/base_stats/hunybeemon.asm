@@ -7,7 +7,7 @@
 	db NO_ITEM, METAL_COAT ; held items
 	dn GENDER_F50, HATCH_MEDIUM_SLOW ; gender ratio, step cycles to hatch
 
-	abilities_for HUNYBEEMON, SWARM, TECHNICIAN, LIGHT_METAL
+	abilities_for HUNYBEEMON, HONEY_GATHER, PICKPOCKET, TECHNICIAN
 	db GROWTH_MEDIUM_FAST ; growth rate
 	dn EGG_BUG, EGG_BUG ; egg groups
 

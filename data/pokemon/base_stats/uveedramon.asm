@@ -7,7 +7,7 @@
 	db NO_ITEM, POISON_BARB ; held items
 	dn GENDER_F50, HATCH_MEDIUM_FAST ; gender ratio, step cycles to hatch
 
-	abilities_for UVEEDRAMON, CLEAR_BODY, LIQUID_OOZE, RAIN_DISH
+	abilities_for UVEEDRAMON, SPEED_BOOST, REGENERATOR, SHARPNESS
 	db GROWTH_SLOW ; growth rate
 	dn EGG_WATER_3, EGG_WATER_3 ; egg groups
 

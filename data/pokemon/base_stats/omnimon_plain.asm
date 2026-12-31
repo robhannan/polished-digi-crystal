@@ -7,11 +7,7 @@
 	db NO_ITEM, QUICK_CLAW ; held items
 	dn GENDER_F50, HATCH_MEDIUM_FAST ; gender ratio, step cycles to hatch
 
-if DEF(FAITHFUL)
-	abilities_for OMNIMON, LIMBER, TECHNICIAN, UNNERVE
-else
-	abilities_for OMNIMON, SUPER_LUCK, TECHNICIAN, UNNERVE
-endc
+	abilities_for OMNIMON, ADAPTABILITY, MEGA_LAUNCHER, SHARPNESS
 	db GROWTH_MEDIUM_FAST ; growth rate
 	dn EGG_GROUND, EGG_GROUND ; egg groups
 

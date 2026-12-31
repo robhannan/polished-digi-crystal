@@ -7,7 +7,7 @@
 	db NO_ITEM, NO_ITEM ; held items
 	dn GENDER_F50, HATCH_FAST ; gender ratio, step cycles to hatch
 
-	abilities_for NYAROMON, SHIELD_DUST, SHIELD_DUST, RUN_AWAY
+	abilities_for NYAROMON, LIMBER, CUTE_CHARM, SERENE_GRACE
 	db GROWTH_MEDIUM_FAST ; growth rate
 	dn EGG_BUG, EGG_BUG ; egg groups
 

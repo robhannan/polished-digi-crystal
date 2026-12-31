@@ -7,7 +7,7 @@
 	db LEPPA_BERRY, MOON_STONE ; held items
 	dn GENDER_F75, HATCH_FASTER ; gender ratio, step cycles to hatch
 
-	abilities_for MCHNDRAMON, CUTE_CHARM, MAGIC_GUARD, CUTE_CHARM
+	abilities_for MCHNDRAMON, BATTLE_ARMOR, MEGA_LAUNCHER, PRESSURE
 	db GROWTH_FAST ; growth rate
 	dn EGG_FAIRY, EGG_FAIRY ; egg groups
 

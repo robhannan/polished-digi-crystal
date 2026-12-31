@@ -7,7 +7,7 @@
 	db ORAN_BERRY, LIGHT_BALL ; held items
 	dn GENDER_F50, HATCH_FASTER ; gender ratio, step cycles to hatch
 
-	abilities_for GATOMON, STATIC, STATIC, LIGHTNING_ROD
+	abilities_for GATOMON, TOUGH_CLAWS, LIMBER, JUSTIFIED
 	db GROWTH_MEDIUM_FAST ; growth rate
 	dn EGG_GROUND, EGG_FAIRY ; egg groups
 

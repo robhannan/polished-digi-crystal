@@ -7,11 +7,7 @@
 	db ALWAYS_ITEM_2, SACRED_ASH ; held items
 	dn GENDER_UNKNOWN, HATCH_UNKNOWN ; gender ratio, step cycles to hatch
 
-if DEF(FAITHFUL)
-	abilities_for ZHUQIAOMON, PRESSURE, PRESSURE, REGENERATOR
-else
-	abilities_for ZHUQIAOMON, PRESSURE, DROUGHT, REGENERATOR
-endc
+	abilities_for ZHUQIAOMON, PRESSURE, FLASH_FIRE, DROUGHT
 	db GROWTH_SLOW ; growth rate
 	dn EGG_NONE, EGG_NONE ; egg groups
 

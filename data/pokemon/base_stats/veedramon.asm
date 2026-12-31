@@ -7,7 +7,7 @@
 	db NO_ITEM, NO_ITEM ; held items
 	dn GENDER_F50, HATCH_MEDIUM_FAST ; gender ratio, step cycles to hatch
 
-	abilities_for VEEDRAMON, SYNCHRONIZE, EARLY_BIRD, MAGIC_BOUNCE
+	abilities_for VEEDRAMON, INTIMIDATE, GUTS, SHEER_FORCE
 	db GROWTH_FAST ; growth rate
 	dn EGG_FLYING, EGG_FLYING ; egg groups
 

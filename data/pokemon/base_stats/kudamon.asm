@@ -7,11 +7,7 @@
 	db NO_ITEM, NO_ITEM ; held items
 	dn GENDER_F50, HATCH_MEDIUM_FAST ; gender ratio, step cycles to hatch
 
-if DEF(FAITHFUL)
-	abilities_for KUDAMON, SERENE_GRACE, RUN_AWAY, RATTLED
-else
-	abilities_for KUDAMON, SERENE_GRACE, RUN_AWAY, SAND_STREAM
-endc
+	abilities_for KUDAMON, SYNCHRONIZE, SERENE_GRACE, MAGIC_GUARD
 	db GROWTH_MEDIUM_FAST ; growth rate
 	dn EGG_GROUND, EGG_GROUND ; egg groups
 

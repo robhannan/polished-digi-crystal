@@ -7,7 +7,7 @@
 	db ALWAYS_ITEM_2, SITRUS_BERRY ; held items
 	dn GENDER_F50, HATCH_MEDIUM_FAST ; gender ratio, step cycles to hatch
 
-	abilities_for MONZAEMON, GUTS, QUICK_FEET, UNNERVE
+	abilities_for MONZAEMON, FLUFFY, CUTE_CHARM, UNNERVE
 	db GROWTH_MEDIUM_FAST ; growth rate
 	dn EGG_GROUND, EGG_GROUND ; egg groups
 

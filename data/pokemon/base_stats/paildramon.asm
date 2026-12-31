@@ -7,7 +7,7 @@
 	db NO_ITEM, NO_ITEM ; held items
 	dn GENDER_F50, HATCH_MEDIUM_FAST ; gender ratio, step cycles to hatch
 
-	abilities_for PAILDRAMON, STATIC, STATIC, MOLD_BREAKER
+	abilities_for PAILDRAMON, SNIPER, MOLD_BREAKER, ADAPTABILITY
 	db GROWTH_MEDIUM_SLOW ; growth rate
 	dn EGG_MONSTER, EGG_GROUND ; egg groups
 

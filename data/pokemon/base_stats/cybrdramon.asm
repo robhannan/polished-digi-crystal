@@ -7,7 +7,7 @@
 	db NO_ITEM, FOCUS_BAND ; held items
 	dn GENDER_F25, HATCH_MEDIUM_FAST ; gender ratio, step cycles to hatch
 
-	abilities_for CYBRDRAMON, GUTS, NO_GUARD, STEADFAST
+	abilities_for CYBRDRAMON, BATTLE_ARMOR, ANGER_POINT, SHARPNESS
 	db GROWTH_MEDIUM_SLOW ; growth rate
 	dn EGG_HUMANSHAPE, EGG_HUMANSHAPE ; egg groups
 

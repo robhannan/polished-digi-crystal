@@ -7,7 +7,7 @@
 	db NO_ITEM, EVERSTONE ; held items
 	dn GENDER_F50, HATCH_FAST ; gender ratio, step cycles to hatch
 
-	abilities_for MONOCROMON, ROCK_HEAD, STURDY, SAND_VEIL
+	abilities_for MONOCROMON, SOLID_ROCK, ROCK_HEAD, FLASH_FIRE
 	db GROWTH_MEDIUM_SLOW ; growth rate
 	dn EGG_MINERAL, EGG_MINERAL ; egg groups
 

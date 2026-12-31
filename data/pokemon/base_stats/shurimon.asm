@@ -7,7 +7,7 @@
 	db NO_ITEM, NO_ITEM ; held items
 	dn GENDER_F50, HATCH_MEDIUM_FAST ; gender ratio, step cycles to hatch
 
-	abilities_for SHURIMON, CHLOROPHYLL, LEAF_GUARD, REGENERATOR
+	abilities_for SHURIMON, SHARPNESS, SNIPER, INFILTRATOR
 	db GROWTH_MEDIUM_FAST ; growth rate
 	dn EGG_PLANT, EGG_PLANT ; egg groups
 

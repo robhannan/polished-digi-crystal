@@ -7,11 +7,7 @@
 	db NO_ITEM, SPELL_TAG ; held items
 	dn GENDER_F50, HATCH_MEDIUM_FAST ; gender ratio, step cycles to hatch
 
-if DEF(FAITHFUL)
-	abilities_for KRYSALIMON, CURSED_BODY, CURSED_BODY, SHADOW_TAG
-else
-	abilities_for KRYSALIMON, CURSED_BODY, LEVITATE, SHADOW_TAG
-endc
+	abilities_for KRYSALIMON, SHED_SKIN, CLEAR_BODY, LEVITATE
 	db GROWTH_MEDIUM_SLOW ; growth rate
 	dn EGG_INDETERMINATE, EGG_INDETERMINATE ; egg groups
 
