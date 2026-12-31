@@ -1823,7 +1823,7 @@ OnlyXWillBeAppliedText:
 XWillBeAppliedText:
 	text_decimal wItemQuantityChangeBuffer, 1, 3
 	text " will be"
-	line "applied. Proceed?"
+	wrap "applied. Proceed?"
 	done
 
 INCLUDE "data/items/wing_names.asm"
@@ -2766,7 +2766,7 @@ BallReplacedText:
 	text "Put "
 	text_ram wStringBuffer1
 	text " in"
-	line "the "
+	wrap "the "
 	text_ram wStringBuffer2
 	text "."
 	prompt
@@ -3139,14 +3139,13 @@ AbilityCap:
 
 ChangeAbilityToText:
 	text "Change ability to"
-	line ""
+	wrap ""
 	text_ram wStringBuffer1
 	text "?"
 	done
 
 AbilityChangedText:
-	text "The ability was"
-	line "changed!"
+	text "The ability was changed!"
 	prompt
 
 INCLUDE "engine/battle_anims/pokeball_wobble.asm"

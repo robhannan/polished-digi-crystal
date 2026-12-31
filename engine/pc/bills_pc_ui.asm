@@ -1461,8 +1461,7 @@ ManageBoxes:
 	jmp .loop
 
 .ContinueBoxUse:
-	text "Continue Box"
-	line "operations?"
+	text "Continue Box operations?"
 	done
 
 .StorageMonMenu:
@@ -2554,7 +2553,7 @@ BillsPC_PackFullText:
 BillsPC_MovedToPackText:
 	text "Moved "
 	text_ram wStringBuffer1
-	line "to Bag."
+	wrap "to Bag."
 	prompt
 
 BillsPC_Menu:
@@ -2617,13 +2616,13 @@ BillsPC_Item:
 .ItemIsSelected:
 	text_ram wStringBuffer2
 	text " is"
-	line "selected."
+	wrap "selected."
 	done
 
 .ItCanHoldAnItem:
 	text_ram wTempMonNickname
 	text " can"
-	line "hold an item."
+	wrap "hold an item."
 	done
 
 .MailMenu:
@@ -2687,8 +2686,7 @@ BillsPC_Item:
 	db -1
 
 BillsPC_EggsCantHoldItemsText:
-	text "Eggs can't hold"
-	line "items."
+	text "Eggs can't hold items."
 	prompt
 
 BillsPC_CanReleaseMon:
@@ -2863,14 +2861,12 @@ BillsPC_ReleaseAll:
 	jmp CloseWindow
 
 .ReallyReleaseBox:
-	text "Really release the"
-	line "entire Box?"
+	text "Really release the entire Box?"
 	done
 
 .CantRecallReleasedMons:
-	text "You can't recall"
-	line "released #mon."
-	cont "Are you sure?"
+	text "You can't recall released"
+	line "#mon. Are you sure?"
 	done
 
 .NothingThere:
@@ -2883,14 +2879,13 @@ BillsPC_ReleaseAll:
 ; so they're accurate.
 
 .NothingReleased:
-	text "You can't release"
-	line "Eggs."
+	text "You can't release Eggs."
 	prompt
 
 .ReleasedXMon:
 	text "Released "
 	text_decimal wTextDecimalByte, 1, 2
-	line "#mon."
+	wrap "#mon."
 	prompt
 
 .TheRestWasnt:
@@ -2958,13 +2953,12 @@ BillsPC_Release:
 	jmp CloseWindow
 
 .ReleasedEgg:
-	text "The Egg was sent"
-	line "to Prof.Elm."
+	text "The Egg was sent to Prof.Elm."
 	prompt
 
 .ReallyReleaseMon:
 	text "Really release"
-	line ""
+	wrap ""
 	text_ram wTempMonNickname
 	text "?"
 	done
@@ -2972,8 +2966,8 @@ BillsPC_Release:
 .WasReleasedOutside:
 	text_ram wStringBuffer1
 	text " was"
-	line "released outside."
-	cont "Bye, "
+	wrap "released outside."
+	wrap "Bye, "
 	text_ram wStringBuffer1
 	text "!"
 	prompt
@@ -3027,8 +3021,7 @@ BillsPC_Theme:
 	jmp BillsPC_RefreshTheme
 
 .PickAThemeText:
-	text "Please"
-	line "pick a theme."
+	text "Please pick a theme."
 	done
 
 .ThemeMenuDataHeader:
@@ -3107,8 +3100,7 @@ BillsPC_Change:
 	jr BillsPC_ChangeBox
 
 .PickABoxToChangeToText:
-	text "Pick a"
-	line "Box to change to."
+	text "Pick a Box to change to."
 	done
 
 .ChangeMenuDataHeader:
@@ -3447,13 +3439,11 @@ BillsPC_SwapStorage:
 	prompt
 
 .IsHoldingMail:
-	text "Held Mail must be"
-	line "removed first."
+	text "Held Mail must be removed first."
 	prompt
 
 .CantStoreMail:
-	text "Can't place Mail in"
-	line "storage."
+	text "Can't place Mail in storage."
 	prompt
 
 BillsPC_LastPartyMon:
@@ -3462,13 +3452,11 @@ BillsPC_LastPartyMon:
 	prompt
 
 BillsPC_MysteriousEgg:
-	text "That's a mysterious"
-	line "#mon Egg!"
+	text "That's a mysterious #mon Egg!"
 	prompt
 
 BillsPC_MustSaveToContinue:
-	text "Save the game to"
-	line "do this?"
+	text "Save the game to do this?"
 	done
 
 BillsPC_GameSaved:
