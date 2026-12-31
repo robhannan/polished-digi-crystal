@@ -2,127 +2,127 @@ EggSpeciesMovesPointers::
 	table_width 2
 	dw NyokomonEggSpeciesMoves          ; Nyokomon
 	dw PunimonEggSpeciesMoves           ; Punimon
-	dw NyokomonEggSpeciesMoves          ; Botamon
-	dw GuilmonEggSpeciesMoves           ; Guilmon
-	dw GuilmonEggSpeciesMoves           ; Growlmon
-	dw GuilmonEggSpeciesMoves           ; Tyrannomon
-	dw GarurumonEggSpeciesMoves         ; Garurumon
-	dw GarurumonEggSpeciesMoves         ; Wrgarurmon
-	dw GarurumonEggSpeciesMoves         ; Shellmon
+	dw BotamonEggSpeciesMoves           ; Botamon
+	dw DemiveemonEggSpeciesMoves        ; Guilmon
+	dw DemiveemonEggSpeciesMoves        ; Growlmon
+	dw PagumonEggSpeciesMoves           ; Tyrannomon
+	dw TsunomonEggSpeciesMoves          ; Garurumon
+	dw TsunomonEggSpeciesMoves          ; Wrgarurmon
+	dw BukamonEggSpeciesMoves           ; Shellmon
 	dw MinomonEggSpeciesMoves           ; Minomon
 	dw MinomonEggSpeciesMoves           ; Wormmon
 	dw MinomonEggSpeciesMoves           ; Stingmon
 	dw NyaromonEggSpeciesMoves          ; Nyaromon
-	dw NyaromonEggSpeciesMoves          ; Tentomon
-	dw NyaromonEggSpeciesMoves          ; Kabutrimon
-	dw MkabutrmonEggSpeciesMoves        ; Mkabutrmon
-	dw MkabutrmonEggSpeciesMoves        ; Angemon
-	dw MkabutrmonEggSpeciesMoves        ; Pegasusmon
+	dw MotimonPlainEggSpeciesMoves      ; Tentomon
+	dw MotimonPlainEggSpeciesMoves      ; Kabutrimon
+	dw MotimonPlainEggSpeciesMoves      ; Mkabutrmon
+	dw TokomonEggSpeciesMoves           ; Angemon
+	dw TokomonEggSpeciesMoves           ; Pegasusmon
 	dw MotimonPlainEggSpeciesMoves      ; Motimon
-	dw MotimonPlainEggSpeciesMoves      ; Gabumon
+	dw TsunomonEggSpeciesMoves          ; Gabumon
 	dw TokomonEggSpeciesMoves           ; Tokomon
 	dw TokomonEggSpeciesMoves           ; Patamon
-	dw GazimonEggSpeciesMoves           ; Gazimon
-	dw GazimonEggSpeciesMoves           ; Etemon
-	dw MtlgreymonEggSpeciesMoves        ; Gatomon
-	dw MtlgreymonEggSpeciesMoves        ; Angewomon
-	dw NefertimonPlainEggSpeciesMoves   ; Nefertimon
-	dw NefertimonPlainEggSpeciesMoves   ; Mammothmon
-	dw MegadramonEggSpeciesMoves        ; Megadramon
-	dw MegadramonEggSpeciesMoves        ; Rapidmon
-	dw MegadramonEggSpeciesMoves        ; Antylamon
-	dw MgnangemonEggSpeciesMoves        ; Mgnangemon
-	dw MgnangemonEggSpeciesMoves        ; Okuwamon
-	dw MgnangemonEggSpeciesMoves        ; Wrgrowlmon
-	dw GargomonEggSpeciesMoves          ; Mchndramon
-	dw GargomonEggSpeciesMoves          ; Mtltyrnmon
-	dw GkuwagamonPlainEggSpeciesMoves   ; Gkuwagamon
-	dw GkuwagamonPlainEggSpeciesMoves   ; Valkyrimon
-	dw LilymonEggSpeciesMoves           ; Candlemon
-	dw LilymonEggSpeciesMoves           ; Meramon
+	dw PagumonEggSpeciesMoves           ; Gazimon
+	dw BukamonEggSpeciesMoves           ; Etemon
+	dw NyaromonEggSpeciesMoves          ; Gatomon
+	dw NyaromonEggSpeciesMoves          ; Angewomon
+	dw NyaromonEggSpeciesMoves          ; Nefertimon
+	dw TokomonEggSpeciesMoves           ; Mammothmon
+	dw KoromonEggSpeciesMoves           ; Megadramon
+	dw GummymonEggSpeciesMoves          ; Rapidmon
+	dw KokomonEggSpeciesMoves           ; Antylamon
+	dw TokomonEggSpeciesMoves           ; Mgnangemon
+	dw MinomonEggSpeciesMoves           ; Okuwamon
+	dw DemiveemonEggSpeciesMoves        ; Wrgrowlmon
+	dw PagumonEggSpeciesMoves           ; Mchndramon
+	dw PagumonEggSpeciesMoves           ; Mtltyrnmon
+	dw MinomonEggSpeciesMoves           ; Gkuwagamon
+	dw PoromonEggSpeciesMoves           ; Valkyrimon
+	dw KoromonEggSpeciesMoves           ; Candlemon
+	dw KoromonEggSpeciesMoves           ; Meramon
 	dw PagumonEggSpeciesMoves           ; Pagumon
-	dw PagumonEggSpeciesMoves           ; Dmidevimon
-	dw GoblimonEggSpeciesMoves          ; Goblimon
-	dw GoblimonEggSpeciesMoves          ; Ogremon
-	dw GoblimonEggSpeciesMoves          ; Hkabutrmon
-	dw MushroomonEggSpeciesMoves        ; Mushroomon
-	dw MushroomonEggSpeciesMoves        ; Phoenixmon
-	dw KunemonEggSpeciesMoves           ; Kunemon
-	dw KunemonEggSpeciesMoves           ; Vikemon
-	dw RosemonPlainEggSpeciesMoves      ; Rosemon
-	dw RosemonPlainEggSpeciesMoves      ; Wargreymon
-	dw MtlgarurmnPlainEggSpeciesMoves   ; Mtlgarurmn
-	dw MtlgarurmnPlainEggSpeciesMoves   ; Omnimon
-	dw SeraphimonEggSpeciesMoves        ; Seraphimon
-	dw SeraphimonEggSpeciesMoves        ; Holydramon
-	dw OphanimonEggSpeciesMoves         ; Ophanimon
-	dw OphanimonEggSpeciesMoves         ; Gallantmon
-	dw RenamonPlainEggSpeciesMoves      ; Renamon
-	dw RenamonPlainEggSpeciesMoves      ; Kyubimon
-	dw BetamonEggSpeciesMoves           ; Betamon
-	dw BetamonEggSpeciesMoves           ; Taomon
-	dw BetamonEggSpeciesMoves           ; Sakuyamon
-	dw WizardmonEggSpeciesMoves         ; Wizardmon
-	dw WizardmonEggSpeciesMoves         ; Phantomon
-	dw WizardmonEggSpeciesMoves         ; Mgargomon
-	dw MegidramonEggSpeciesMoves        ; Megidramon
-	dw MegidramonEggSpeciesMoves        ; Strkdramon
-	dw MegidramonEggSpeciesMoves        ; Cybrdramon
-	dw LalamonEggSpeciesMoves           ; Lalamon
-	dw LalamonEggSpeciesMoves           ; Woodmon
-	dw LalamonEggSpeciesMoves           ; Cherrymon
-	dw UveedramonEggSpeciesMoves        ; Uveedramon
-	dw UveedramonEggSpeciesMoves        ; Plesiomon
-	dw GotsumonPlainEggSpeciesMoves     ; Gotsumon
-	dw GotsumonPlainEggSpeciesMoves     ; Monocromon
-	dw GotsumonPlainEggSpeciesMoves     ; Golemon
-	dw TriceramonPlainEggSpeciesMoves   ; Triceramon
-	dw TriceramonPlainEggSpeciesMoves   ; Sklgreymon
-	dw OtamamonPlainEggSpeciesMoves     ; Otamamon
-	dw OtamamonPlainEggSpeciesMoves     ; Gekomon
-	dw HagurumonEggSpeciesMoves         ; Hagurumon
-	dw HagurumonEggSpeciesMoves         ; Guardromon
-	dw AndromonPlainEggSpeciesMoves     ; Andromon
-	dw ShgngkomonEggSpeciesMoves        ; Shgngkomon
-	dw ShgngkomonEggSpeciesMoves        ; Cherubimon
-	dw AlgomonEggSpeciesMoves           ; Algomon
-	dw AlgomonEggSpeciesMoves           ; Whamon
-	dw NumemonPlainEggSpeciesMoves      ; Numemon
-	dw NumemonPlainEggSpeciesMoves      ; Raremon
-	dw DatamonEggSpeciesMoves           ; Datamon
-	dw DatamonEggSpeciesMoves           ; Mtletemon
+	dw KokomonEggSpeciesMoves           ; Dmidevimon
+	dw PagumonEggSpeciesMoves           ; Goblimon
+	dw PagumonEggSpeciesMoves           ; Ogremon
+	dw MotimonPlainEggSpeciesMoves      ; Hkabutrmon
+	dw TanemonEggSpeciesMoves           ; Mushroomon
+	dw PoromonEggSpeciesMoves           ; Phoenixmon
+	dw MinomonEggSpeciesMoves           ; Kunemon
+	dw BukamonEggSpeciesMoves           ; Vikemon
+	dw TanemonEggSpeciesMoves           ; Rosemon
+	dw KoromonEggSpeciesMoves           ; Wargreymon
+	dw TsunomonEggSpeciesMoves          ; Mtlgarurmn
+	dw KoromonEggSpeciesMoves           ; Omnimon
+	dw TokomonEggSpeciesMoves           ; Seraphimon
+	dw NyaromonEggSpeciesMoves          ; Holydramon
+	dw NyaromonEggSpeciesMoves          ; Ophanimon
+	dw DemiveemonEggSpeciesMoves        ; Gallantmon
+	dw GummymonEggSpeciesMoves          ; Renamon
+	dw GummymonEggSpeciesMoves          ; Kyubimon
+	dw BukamonEggSpeciesMoves           ; Betamon
+	dw GummymonEggSpeciesMoves          ; Taomon
+	dw GummymonEggSpeciesMoves          ; Sakuyamon
+	dw KokomonEggSpeciesMoves           ; Wizardmon
+	dw KokomonEggSpeciesMoves           ; Phantomon
+	dw GummymonEggSpeciesMoves          ; Mgargomon
+	dw PagumonEggSpeciesMoves           ; Megidramon
+	dw DemiveemonEggSpeciesMoves        ; Strkdramon
+	dw DemiveemonEggSpeciesMoves        ; Cybrdramon
+	dw TanemonEggSpeciesMoves           ; Lalamon
+	dw TanemonEggSpeciesMoves           ; Woodmon
+	dw MotimonPlainEggSpeciesMoves      ; Cherrymon
+	dw DemiveemonEggSpeciesMoves        ; Uveedramon
+	dw BukamonEggSpeciesMoves           ; Plesiomon
+	dw MotimonPlainEggSpeciesMoves      ; Gotsumon
+	dw MotimonPlainEggSpeciesMoves      ; Monocromon
+	dw MotimonPlainEggSpeciesMoves      ; Golemon
+	dw DemiveemonEggSpeciesMoves        ; Triceramon
+	dw KoromonEggSpeciesMoves           ; Sklgreymon
+	dw BukamonEggSpeciesMoves           ; Otamamon
+	dw BukamonEggSpeciesMoves           ; Gekomon
+	dw MotimonPlainEggSpeciesMoves      ; Hagurumon
+	dw MotimonPlainEggSpeciesMoves      ; Guardromon
+	dw KoromonEggSpeciesMoves           ; Andromon
+	dw BukamonEggSpeciesMoves           ; Shgngkomon
+	dw KokomonEggSpeciesMoves           ; Cherubimon
+	dw TsumemonEggSpeciesMoves          ; Algomon
+	dw BukamonEggSpeciesMoves           ; Whamon
+	dw BukamonEggSpeciesMoves           ; Numemon
+	dw PagumonEggSpeciesMoves           ; Raremon
+	dw PagumonEggSpeciesMoves           ; Datamon
+	dw BukamonEggSpeciesMoves           ; Mtletemon
 	dw TsumemonEggSpeciesMoves          ; Tsumemon
 	dw TsumemonEggSpeciesMoves          ; Keramon
 	dw TsumemonEggSpeciesMoves          ; Krysalimon
-	dw ArmdilomonEggSpeciesMoves        ; Armdilomon
-	dw TapirmonEggSpeciesMoves          ; Tapirmon
-	dw TapirmonEggSpeciesMoves          ; Boarmon
-	dw CrabmonEggSpeciesMoves           ; Crabmon
-	dw CrabmonEggSpeciesMoves           ; Coelamon
-	dw InfermonPlainEggSpeciesMoves     ; Infermon
-	dw InfermonPlainEggSpeciesMoves     ; Diaboromon
-	dw ChuumonEggSpeciesMoves           ; Chuumon
-	dw ChuumonEggSpeciesMoves           ; Digmon
-	dw SabrleomonEggSpeciesMoves        ; Sabrleomon
-	dw SabrleomonEggSpeciesMoves        ; Mtlseadrmn
-	dw KuramonEggSpeciesMoves           ; Sukemon
-	dw KuramonEggSpeciesMoves           ; Coralmon
-	dw GesomonEggSpeciesMoves           ; Gesomon
-	dw LadydvimonEggSpeciesMoves        ; Ladydvimon
-	dw LadydvimonEggSpeciesMoves        ; Myotismon
-	dw MrnkimeramEggSpeciesMoves        ; Mrnkimeram
-	dw MrnkimeramEggSpeciesMoves        ; Apocalymon
-	dw HappinyEggSpeciesMoves           ; Eater
-	dw ShurimonEggSpeciesMoves          ; Shurimon
+	dw DemiveemonEggSpeciesMoves        ; Armdilomon
+	dw TokomonEggSpeciesMoves           ; Tapirmon
+	dw TokomonEggSpeciesMoves           ; Boarmon
+	dw BukamonEggSpeciesMoves           ; Crabmon
+	dw BukamonEggSpeciesMoves           ; Coelamon
+	dw TsumemonEggSpeciesMoves          ; Infermon
+	dw TsumemonEggSpeciesMoves          ; Diaboromon
+	dw KoromonEggSpeciesMoves           ; Chuumon
+	dw DemiveemonEggSpeciesMoves        ; Digmon
+	dw PagumonEggSpeciesMoves           ; Sabrleomon
+	dw BukamonEggSpeciesMoves           ; Mtlseadrmn
+	dw KoromonEggSpeciesMoves           ; Sukemon
+	dw CoralmonEggSpeciesMoves          ; Coralmon
+	dw BukamonEggSpeciesMoves           ; Gesomon
+	dw NyaromonEggSpeciesMoves          ; Ladydvimon
+	dw KokomonEggSpeciesMoves           ; Myotismon
+	dw BukamonEggSpeciesMoves           ; Mrnkimeram
+	dw KokomonEggSpeciesMoves           ; Apocalymon
+	dw NoEggSpeciesMoves                ; Eater
+	dw PoromonEggSpeciesMoves           ; Shurimon
 	dw PoromonEggSpeciesMoves           ; Aquilamon
 	dw HorseaEggSpeciesMoves            ; Horsea
 	dw HorseaEggSpeciesMoves            ; Seadra
-	dw GizamonEggSpeciesMoves           ; Gizamon
+	dw BukamonEggSpeciesMoves           ; Gizamon
 	dw GizamonEggSpeciesMoves           ; Seaking
 	dw StaryuEggSpeciesMoves            ; Staryu
 	dw StaryuEggSpeciesMoves           ; Starmie
 	dw MimeJrEggSpeciesMoves            ; Mr.Mime
-	dw KuwagamonEggSpeciesMoves         ; Kuwagamon
+	dw MinomonEggSpeciesMoves           ; Kuwagamon
 	dw FloramonEggSpeciesMoves          ; Jynx
 	dw KiwimonEggSpeciesMoves           ; Electabuzz
 	dw ParrotmonEggSpeciesMoves         ; Magmar
@@ -130,13 +130,13 @@ EggSpeciesMovesPointers::
 	dw NoEggSpeciesMoves                ; Tauros
 	dw SwimmonEggSpeciesMoves           ; Swimmon
 	dw SwimmonEggSpeciesMoves           ; Gyarados
-	dw SeadramonEggSpeciesMoves         ; Seadramon
+	dw BukamonEggSpeciesMoves           ; Seadramon
 	dw NoEggSpeciesMoves                ; Ditto
 	dw EeveeEggSpeciesMoves             ; Eevee
 	dw EeveeEggSpeciesMoves             ; Vaporeon
 	dw EeveeEggSpeciesMoves             ; Jolteon
 	dw EeveeEggSpeciesMoves             ; Flareon
-	dw PorymonEggSpeciesMoves           ; Porymon
+	dw MotimonPlainEggSpeciesMoves      ; Porymon
 	dw OmanyteEggSpeciesMoves           ; Omanyte
 	dw OmanyteEggSpeciesMoves           ; Omastar
 	dw KabutoEggSpeciesMoves            ; Kabuto
@@ -148,7 +148,7 @@ EggSpeciesMovesPointers::
 	dw NoEggSpeciesMoves                ; Zmileniumn
 	dw DratiniEggSpeciesMoves           ; Dratini
 	dw DratiniEggSpeciesMoves           ; Dragonair
-	dw DratiniEggSpeciesMoves           ; Kimeramon
+	dw KoromonEggSpeciesMoves           ; Kimeramon
 	dw NoEggSpeciesMoves                ; Mewtwo
 	dw NoEggSpeciesMoves                ; Mew
 	dw TanemonEggSpeciesMoves           ; Tanemon
@@ -160,36 +160,36 @@ EggSpeciesMovesPointers::
 	dw BukamonEggSpeciesMoves           ; Bukamon
 	dw BukamonEggSpeciesMoves           ; Gomamon
 	dw BukamonEggSpeciesMoves           ; Ikkakumon
-	dw PunimonEggSpeciesMoves           ; Tsunomon
-	dw PunimonEggSpeciesMoves           ; Salamon
+	dw TsunomonEggSpeciesMoves          ; Tsunomon
+	dw NyaromonEggSpeciesMoves          ; Salamon
 	dw PoromonEggSpeciesMoves           ; Poromon
 	dw PoromonEggSpeciesMoves           ; Hawkmon
 	dw GummymonEggSpeciesMoves          ; Gummymon
 	dw GummymonEggSpeciesMoves          ; Terriermon
 	dw KokomonEggSpeciesMoves           ; Kokomon
 	dw KokomonEggSpeciesMoves           ; Lopmon
-	dw PagumonEggSpeciesMoves           ; Devimon
-	dw EndigomonEggSpeciesMoves         ; Endigomon
-	dw EndigomonEggSpeciesMoves         ; Zudomon
-	dw MtlgreymonEggSpeciesMoves        ; Mtlgreymon
-	dw GargomonEggSpeciesMoves          ; Gargomon
-	dw LilymonEggSpeciesMoves           ; Lilymon
+	dw KokomonEggSpeciesMoves           ; Devimon
+	dw KokomonEggSpeciesMoves           ; Endigomon
+	dw BukamonEggSpeciesMoves           ; Zudomon
+	dw KoromonEggSpeciesMoves           ; Mtlgreymon
+	dw GummymonEggSpeciesMoves          ; Gargomon
+	dw TanemonEggSpeciesMoves           ; Lilymon
 	dw DemiveemonEggSpeciesMoves        ; Demiveemon
 	dw DemiveemonEggSpeciesMoves        ; Veemon
 	dw DemiveemonEggSpeciesMoves        ; Veedramon
 	dw DemiveemonEggSpeciesMoves        ; Exveemon
 	dw DemiveemonEggSpeciesMoves        ; Flamedrmon
 	dw DemiveemonEggSpeciesMoves        ; Raidramon
-	dw PaildramonEggSpeciesMoves        ; Paildramon
-	dw GoblimonEggSpeciesMoves          ; Dinobeemon
-	dw AzurillEggSpeciesMoves           ; Impdrmondm
-	dw AzurillEggSpeciesMoves           ; Impdrmonfm
-	dw BonslyEggSpeciesMoves            ; Magnamon
-	dw BetamonEggSpeciesMoves           ; Aerovdrmon
+	dw DemiveemonEggSpeciesMoves        ; Paildramon
+	dw MinomonEggSpeciesMoves           ; Dinobeemon
+	dw DemiveemonEggSpeciesMoves        ; Impdrmondm
+	dw DemiveemonEggSpeciesMoves        ; Impdrmonfm
+	dw DemiveemonEggSpeciesMoves        ; Magnamon
+	dw DemiveemonEggSpeciesMoves        ; Aerovdrmon
 	dw YokomonEggSpeciesMoves           ; Yokomon
 	dw YokomonEggSpeciesMoves           ; Biyomon
 	dw YokomonEggSpeciesMoves           ; Birdramon
-	dw GarudamonEggSpeciesMoves         ; Garudamon
+	dw PoromonEggSpeciesMoves           ; Garudamon
 	dw SunkernEggSpeciesMoves           ; Sunkern
 	dw SunkernEggSpeciesMoves           ; Sunflora
 	dw YanmaEggSpeciesMoves             ; Yanma
@@ -203,43 +203,43 @@ EggSpeciesMovesPointers::
 	dw NoEggSpeciesMoves                ; Unown
 	dw WynautEggSpeciesMoves            ; Wobbuffet
 	dw GirafarigEggSpeciesMoves         ; Girafarig
-	dw FanbeemonEggSpeciesMoves         ; Fanbeemon
-	dw FanbeemonEggSpeciesMoves         ; Waspmon
-	dw KudamonEggSpeciesMoves           ; Kudamon
+	dw MotimonPlainEggSpeciesMoves      ; Fanbeemon
+	dw MotimonPlainEggSpeciesMoves      ; Waspmon
+	dw NyaromonEggSpeciesMoves          ; Kudamon
 	dw GligarEggSpeciesMoves            ; Gligar
-	dw ArmdilomonEggSpeciesMoves        ; Ankylomon
-	dw ElecmonEggSpeciesMoves           ; Elecmon
-	dw ElecmonEggSpeciesMoves           ; Leomon
-	dw SubmarimonEggSpeciesMoves        ; Submarimon
-	dw KuwagamonEggSpeciesMoves         ; Hunybeemon
-	dw ShakkoumonEggSpeciesMoves        ; Shakkoumon
-	dw ShadramonEggSpeciesMoves         ; Shadramon
-	dw SilphymonEggSpeciesMoves         ; Silphymon
-	dw ImpmonEggSpeciesMoves            ; Impmon
-	dw ImpmonEggSpeciesMoves            ; Monzaemon
-	dw MseadramonEggSpeciesMoves        ; Mseadramon
+	dw DemiveemonEggSpeciesMoves        ; Ankylomon
+	dw TsunomonEggSpeciesMoves          ; Elecmon
+	dw PagumonEggSpeciesMoves           ; Leomon
+	dw DemiveemonEggSpeciesMoves        ; Submarimon
+	dw MotimonPlainEggSpeciesMoves      ; Hunybeemon
+	dw TokomonEggSpeciesMoves           ; Shakkoumon
+	dw MinomonEggSpeciesMoves           ; Shadramon
+	dw NyaromonEggSpeciesMoves          ; Silphymon
+	dw PagumonEggSpeciesMoves           ; Impmon
+	dw BukamonEggSpeciesMoves           ; Monzaemon
+	dw BukamonEggSpeciesMoves           ; Mseadramon
 	dw MseadramonEggSpeciesMoves        ; Magcargo
-	dw FrigimonEggSpeciesMoves          ; Frigimon
+	dw TsunomonEggSpeciesMoves          ; Frigimon
 	dw FrigimonEggSpeciesMoves          ; Piloswine
 	dw CorsolaPlainEggSpeciesMoves      ; Corsola
 	dw RemoraidEggSpeciesMoves          ; Remoraid
 	dw RemoraidEggSpeciesMoves          ; Octillery
 	dw DelibirdEggSpeciesMoves          ; Delibird
 	dw MantykeEggSpeciesMoves           ; Mantine
-	dw HalsemonEggSpeciesMoves          ; Halsemon
+	dw PoromonEggSpeciesMoves           ; Halsemon
 	dw HoundourEggSpeciesMoves          ; Houndour
 	dw HoundourEggSpeciesMoves          ; Houndoom
 	dw HorseaEggSpeciesMoves            ; Kingdra
 	dw PhanpyEggSpeciesMoves            ; Phanpy
 	dw PhanpyEggSpeciesMoves            ; Donphan
-	dw PorymonEggSpeciesMoves           ; Warporymon
+	dw MotimonPlainEggSpeciesMoves      ; Warporymon
 	dw StantlerEggSpeciesMoves          ; Stantler
 	dw NoEggSpeciesMoves                ; Smeargle
 	dw KuramonEggSpeciesMoves           ; Kuramon
 	dw KuramonEggSpeciesMoves           ; Hitmontop
-	dw FloramonEggSpeciesMoves          ; Floramon
-	dw KiwimonEggSpeciesMoves           ; Kiwimon
-	dw ParrotmonEggSpeciesMoves         ; Parrotmon
+	dw TanemonEggSpeciesMoves           ; Floramon
+	dw TanemonEggSpeciesMoves           ; Kiwimon
+	dw YokomonEggSpeciesMoves           ; Parrotmon
 	dw MiltankEggSpeciesMoves           ; Miltank
 	dw HappinyEggSpeciesMoves           ; Blissey
 	dw NoEggSpeciesMoves                ; Raikou
@@ -247,7 +247,7 @@ EggSpeciesMovesPointers::
 	dw NoEggSpeciesMoves                ; Baihumon
 	dw LarvitarEggSpeciesMoves          ; Larvitar
 	dw LarvitarEggSpeciesMoves          ; Pupitar
-	dw LarvitarEggSpeciesMoves          ; Ebonwumon
+	dw NoEggSpeciesMoves                ; Ebonwumon
 	dw NoEggSpeciesMoves                ; Azulongmon
 	dw NoEggSpeciesMoves                ; Zhuqiaomon
 	dw NoEggSpeciesMoves                ; Hanglngmon

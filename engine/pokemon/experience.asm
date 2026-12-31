@@ -33,6 +33,24 @@ CalcLevel:
 	dec d
 	ret
 
+KeepTempMonLevel:
+; Species can grow at different rates. After wTempMon's species changes, set its
+; experience to the least for its level if it would change that level.
+	call CalcLevel
+	ld a, [wTempMonLevel]
+	cp MAX_LEVEL
+	jr z, .set_exp
+	cp d
+	ret z
+.set_exp
+	ld d, a
+	call CalcExpAtLevel
+	ld hl, hProduct + 1
+	ld de, wTempMonExp
+	ld bc, 3
+	rst CopyBytes
+	ret
+
 CalcExpAtLevel:
 ; (a/b)*n**3 + c*n**2 + d*n - e
 	ld a, d

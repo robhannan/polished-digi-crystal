@@ -18,5 +18,4 @@ MultipleEvolutions:
 	multi_evo EEVEE
 	multi_evo MIME_JR_
 	multi_evo STANTLER
-	multi_evo VEEMON
 	dw -1

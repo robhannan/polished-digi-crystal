@@ -10,6 +10,7 @@ import struct
 import subprocess
 from collections import Counter
 
+import evolutions
 from roster import LINE_WIDTH, label, load_roster, read, species_by_id, width
 from species import FIELDS, stats, stats_file
 
@@ -60,30 +61,21 @@ def check_text():
 			check('{' in line or width(line) <= LINE_WIDTH, f'{path}: line too wide: {line}')
 
 
-def check_families(species):
-	"""Changing growth rate on evolving would change a Digimon's level."""
-	growth, eggs = {}, {}
-	for name in species.values():
-		for path in (f'data/pokemon/base_stats/{name.lower()}{form}.asm' for form in ('', '_plain')):
-			if os.path.exists(path):
-				growth[name] = re.search(r'db (GROWTH_\w+)', read(path))[1]
-	pointers = re.findall(r'^\tdw (\w+)EggSpeciesMoves +; (\w+)', read('data/pokemon/egg_move_pointers.asm'), re.M)
-	for parent, name in pointers:
-		eggs.setdefault(name, parent)
-	labels = {label(name): name for name in species.values()}
-	source = None
-	links = 0
-	for line in read('data/pokemon/evos_attacks.asm').split('\n'):
-		if m := re.match(r'\tevos_attacks (\w+)', line):
-			source = labels.get(re.sub('Plain$', '', m[1]))
-		elif (m := re.match(r'\tevo_data (.+)', line)) and source:
-			target = next((w for w in reversed(re.findall(r'\w+', m[1])) if w in growth), None)
-			if not target:
-				continue
-			links += 1
-			check(growth[source] == growth[target], f'evolution: {source} is {growth[source]} but {target} is {growth[target]}')
-			check(eggs.get(label(source)) == eggs.get(label(target)), f'evolution: {source} and {target} hatch from different eggs')
-	return links
+def check_evolutions(roster):
+	"""The game has the evolutions, eggs and levels that the list asks for."""
+	stages = {row['digimon']: int(row['stage'][0]) for row in roster}
+	links = evolutions.load_evolutions()
+	for problem in evolutions.find_problems(links, stages):
+		check(False, f'{evolutions.LIST}: {problem}')
+	constants = {row['digimon']: row['constant'] for row in roster}
+	for path, text in evolutions.generate(links, stages, constants).items():
+		check(read(path) == text, f'{path}: does not match the list; run evolutions.py apply')
+	pointers = read(evolutions.EGG_POINTERS)
+	for row in roster:
+		no_eggs = 'EGG_NONE, EGG_NONE' in read(stats_file(row))
+		no_list = re.search(rf"dw NoEggSpeciesMoves +; {label(row['constant'])}$", pointers, re.M)
+		check(no_eggs or not no_list, f"egg: {row['digimon']} can breed but has no baby")
+	return len(links)
 
 
 def check_species_data(roster):
@@ -114,7 +106,7 @@ if __name__ == '__main__':
 	check_roster(roster)
 	done = check_names(roster, species)
 	check_text()
-	links = check_families(species)
+	links = check_evolutions(roster)
 	check_species_data(roster)
 	check_art()
 	for problem in problems:

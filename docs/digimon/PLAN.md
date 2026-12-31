@@ -30,9 +30,9 @@ Source: `Digidex.xlsx`. Every row is captured in [`roster.csv`](roster.csv), whi
 
 ## Still open
 
-The evolution list is waiting on your review and blocks wave 3. The others have defaults.
+The evolution list is approved. The others have defaults.
 
-1. **Evolution list (in review).** The new draft is `evolutions.txt`; check it with `tools/digimon/evolutions.py`. Nothing is built from it until you have approved it. Decided so far:
+1. **Evolution list (approved).** It is `evolutions.txt`. After changing it, run `tools/digimon/evolutions.py apply` to copy it into the game. Decided so far:
    - Most Digimon get at least two evolutions.
    - **DNA Digivolution** is a party menu option that shows when both partners are in the party and at the level. It asks first and uses up the partner. The result keeps the leader's nature, nickname, shininess, moves and item, the higher level and the better of each IV. The partner's item goes to the bag. Fusion is the only way to get its results. Splitting waits until de-digivolution comes up.
    - Other methods: level, Digimentals (the old evolution stones), friendship, neglect, time of day, Attack against Defense, and battles won (only battles the Digimon took part in).
@@ -52,7 +52,7 @@ The orchestrator owns shared files, merges and gates. Workers only edit files li
 - Add scripts under `tools/digimon/`:
   - `rename`: applies every rename **simultaneously**. Slots shuffle (Caterpie becomes Minomon while Metapod becomes Wormmon), so one-at-a-time replacement corrupts data. It must match whole names: `Mew`/`Meowth`, `Pidgeot`/`Pidgeotto`, `Kabuto`/`Kabutops`, `Porygon`/`Porygon2`, `Natu`/`nature`, Slowpoke Well.
   - `sprites`: sheet art to 4-shade PNG, palettes and a 48x48 placeholder back.
-  - `validate`: roster against constants, 10-character names, 18-character text lines, evolution reachability, egg parents, growth rate shared within each line, leftover species names.
+  - `validate`: roster against constants, 10-character names, 18-character text lines, evolutions, egg parents and Wonder Trade levels against the evolution list, leftover species names.
   - `smoke`: emulator run covering every front and back, a battle per species and every evolution link.
 - **Gate:** the validator passes on the current game, and re-running `sprites` reproduces shipped art.
 
@@ -79,7 +79,7 @@ Split by line, so each evolution family has one owner. Each worker edits only `b
 - `???`: set it on the five species and make it selectable in the Pokédex type search, which currently leaves it out.
 - **Gate:** types match the sheet and stats fit the stage band. In the emulator, every type hits a `???` Digimon for neutral damage. Check the reverse with a temporary test move that is not committed.
 
-### Wave 3: evolutions (orchestrator, sequential, blocked on the tree review)
+### Wave 3: evolutions (orchestrator, sequential)
 - Replace `evos_attacks` links, growth rates, egg parents, egg moves, evolution moves, Wonder Trade levels, Elm's advice and Pokédex family order.
 - Shared targets need one breeding parent. For example, Togemon can come from Palmon or Lalamon; the egg follows the high-confidence link.
 - Settle Pokémon links that cross the boundary. 25 lead out of converted slots (such as Magikarp to Gyarados and Chansey to Blissey) and 5 lead in (such as Dragonair to Dragonite, which becomes Kimeramon). *Default: remove the outgoing links, keep the leftover Pokémon catchable in the wild, and make the five targets reachable from their Digimon line or an event.*
@@ -124,7 +124,7 @@ Start a new save after the renames: species change slots, so Digimon in old save
 | Risk | Handling |
 |---|---|
 | Rename collisions | Simultaneous whole-name mapping, checked by reversing it |
-| Levels lost on evolving, as nearly happened with Veemon | Validator enforces one growth rate per line |
+| Levels lost on evolving, as nearly happened with Veemon | Evolving adjusts experience to keep the level |
 | Eggs hatching into the wrong line | Validator checks egg parents against the tree |
 | Workers conflicting in shared tables | Only the orchestrator edits them |
 | Half-converted game between waves | Shipped evolutions keep working and stand-ins cover encounters while wave 3 waits; no release before wave 4 |

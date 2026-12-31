@@ -13,8 +13,8 @@ NyokomonEggSpeciesMoves:
 	db POWER_WHIP
 	db $ff
 
-GuilmonEggSpeciesMoves:
-	dp GUILMON, PLAIN_FORM
+BotamonEggSpeciesMoves:
+	dp BOTAMON, PLAIN_FORM
 	db ANCIENTPOWER
 	db BELLY_DRUM
 	db BITE
@@ -25,8 +25,8 @@ GuilmonEggSpeciesMoves:
 	db OUTRAGE
 	db $ff
 
-GarurumonEggSpeciesMoves:
-	dp GARURUMON, PLAIN_FORM
+TsunomonEggSpeciesMoves:
+	dp TSUNOMON, PLAIN_FORM
 	db CONFUSION
 	db CRUNCH
 	db FORESIGHT
@@ -41,19 +41,6 @@ MinomonEggSpeciesMoves:
 
 NyaromonEggSpeciesMoves:
 	dp NYAROMON, PLAIN_FORM
-	db $ff
-
-MkabutrmonEggSpeciesMoves:
-	dp MKABUTRMON, PLAIN_FORM
-	db PECK
-	db FEINT_ATTACK
-	db FORESIGHT
-	db PURSUIT
-	db AIR_SLASH
-	db STEEL_WING
-	db CHARM
-	db EXTREMESPEED
-	db BRAVE_BIRD
 	db $ff
 
 MotimonPlainEggSpeciesMoves:
@@ -83,14 +70,6 @@ TokomonEggSpeciesMoves:
 	db TRI_ATTACK
 	db $ff
 
-GazimonEggSpeciesMoves:
-	dp GAZIMON, NO_FORM
-	db CRUNCH
-	db DISABLE
-	db PURSUIT
-	db SCARY_FACE
-	db $ff
-
 NefertimonPlainEggSpeciesMoves:
 	dp NEFERTIMON, PLAIN_FORM
 	db METAL_CLAW
@@ -109,27 +88,6 @@ NefertimonAlolanEggSpeciesMoves:
 	db ICICLE_CRASH
 	db ICICLE_SPEAR
 	db NIGHT_SLASH
-	db $ff
-
-MegadramonEggSpeciesMoves:
-	dp MEGADRAMON, PLAIN_FORM
-	db CHARM
-	db DISABLE
-	db FOCUS_ENERGY
-	db PURSUIT
-	db SUPERSONIC
-	db TAKE_DOWN
-	db $ff
-
-MgnangemonEggSpeciesMoves:
-	dp MGNANGEMON, PLAIN_FORM
-	db AMNESIA
-	db CONFUSION
-	db DISABLE
-	db SUPERSONIC
-	db TAKE_DOWN
-	db CALM_MIND
-	db COUNTER
 	db $ff
 
 GkuwagamonPlainEggSpeciesMoves:
@@ -167,34 +125,6 @@ PagumonEggSpeciesMoves:
 	db QUICK_ATTACK
 	db ZEN_HEADBUTT
 	db BRAVE_BIRD
-	db $ff
-
-GoblimonEggSpeciesMoves:
-	dp GOBLIMON, PLAIN_FORM
-	db CHARM
-	db RAZOR_LEAF
-	db HEALINGLIGHT
-	db SWORDS_DANCE
-	db $ff
-
-MushroomonEggSpeciesMoves:
-	dp MUSHROOMON, PLAIN_FORM
-	db AGILITY
-	db LEECH_SEED
-	db METAL_CLAW
-	db PSYBEAM
-	db PURSUIT
-	db SCREECH
-	db SHADOW_CLAW
-	db $ff
-
-KunemonEggSpeciesMoves:
-	dp KUNEMON, PLAIN_FORM
-	db AGILITY
-	db BATON_PASS
-	db HEALINGLIGHT
-	db SCREECH
-	db TOXIC_SPIKES
 	db $ff
 
 RosemonPlainEggSpeciesMoves:
@@ -244,20 +174,6 @@ MtlgarurmnGalarianEggSpeciesMoves:
 	db NIGHT_SLASH
 	db $ff
 
-SeraphimonEggSpeciesMoves:
-	dp SERAPHIMON, PLAIN_FORM
-	db CONFUSE_RAY
-	db CROSS_CHOP
-	db ENCORE
-	db FORESIGHT
-	db FUTURE_SIGHT
-	db HYPNOSIS
-	db PSYBEAM
-	db ICE_BEAM
-	db LIGHT_SCREEN
-	db PSYCHIC_M
-	db $ff
-
 OphanimonEggSpeciesMoves:
 	dp OPHANIMON, PLAIN_FORM
 	db ENCORE
@@ -295,55 +211,6 @@ RenamonHisuianEggSpeciesMoves:
 	db BODY_SLAM
 	db SAFEGUARD
 	db CLOSE_COMBAT
-	db $ff
-
-BetamonEggSpeciesMoves:
-	dp BETAMON, PLAIN_FORM
-	db ENCORE
-	db HAZE
-	db SPLASH
-	db BUBBLE_BEAM
-	db WATER_PULSE
-	db $ff
-
-WizardmonEggSpeciesMoves:
-	dp WIZARDMON, PLAIN_FORM
-	db BARRIER
-	db ENCORE
-	db LIGHT_SCREEN
-	db KNOCK_OFF
-	db $ff
-
-MegidramonEggSpeciesMoves:
-	dp MEGIDRAMON, PLAIN_FORM
-	db BULLET_PUNCH
-	db ENCORE
-	db BULK_UP
-	db LIGHT_SCREEN
-	db MACH_PUNCH
-	db CLOSE_COMBAT
-	db KNOCK_OFF
-	db $ff
-
-LalamonEggSpeciesMoves:
-	dp LALAMON, PLAIN_FORM
-	db ENCORE
-	db LEECH_LIFE
-	db SWORDS_DANCE
-	db REFLECT
-	db HEALINGLIGHT
-	db POWER_WHIP
-	db $ff
-
-UveedramonEggSpeciesMoves:
-	dp UVEEDRAMON, PLAIN_FORM
-	db AURORA_BEAM
-	db CONFUSE_RAY
-	db HAZE
-	db MIRROR_COAT
-	db RAPID_SPIN
-	db SAFEGUARD
-	db KNOCK_OFF
 	db $ff
 
 GotsumonPlainEggSpeciesMoves:
@@ -426,26 +293,6 @@ AndromonPlainEggSpeciesMoves:
 	db ROOST
 	db $ff
 
-ShgngkomonEggSpeciesMoves:
-	dp SHGNGKOMON, PLAIN_FORM
-	db FEINT_ATTACK
-	db HAZE
-	db SUPERSONIC
-	db QUICK_ATTACK
-	db BRAVE_BIRD
-	db $ff
-
-AlgomonEggSpeciesMoves:
-	dp ALGOMON, PLAIN_FORM
-	db DISABLE
-	db LICK
-	db PECK
-	db PERISH_SONG
-	db ENCORE
-	db WATER_PULSE
-	db ICICLE_SPEAR
-	db $ff
-
 NumemonPlainEggSpeciesMoves:
 	dp NUMEMON, PLAIN_FORM
 	db HAZE
@@ -464,18 +311,6 @@ NumemonAlolanEggSpeciesMoves:
 	db PURSUIT
 	db $ff
 
-DatamonEggSpeciesMoves:
-	dp DATAMON, PLAIN_FORM
-	db BARRIER
-	db BUBBLE_BEAM
-	db RAPID_SPIN
-	db SCREECH
-	db TAKE_DOWN
-	db WATER_PULSE
-	db ICICLE_SPEAR
-	db ROCK_BLAST
-	db $ff
-
 TsumemonEggSpeciesMoves:
 	dp TSUMEMON, PLAIN_FORM
 	db ASTONISH
@@ -487,23 +322,8 @@ TsumemonEggSpeciesMoves:
 	db FEINT_ATTACK
 	db $ff
 
-ArmdilomonEggSpeciesMoves:
-	dp ARMDILOMON, PLAIN_FORM
-	db DEFENSE_CURL
-	db ROCK_SLIDE
-	db EARTHQUAKE
-	db ROCK_BLAST
-	db $ff
-
-TapirmonEggSpeciesMoves:
-	dp TAPIRMON, PLAIN_FORM
-	db BARRIER
-	db LIGHT_SCREEN
-	db BELLY_DRUM
-	db $ff
-
-CrabmonEggSpeciesMoves:
-	dp CRABMON, PLAIN_FORM
+CoralmonEggSpeciesMoves:
+	dp CORALMON, PLAIN_FORM
 	db AGILITY
 	db HAZE
 	db AMNESIA
@@ -616,15 +436,6 @@ PinsirEggSpeciesMoves:
 
 SwimmonEggSpeciesMoves:
 	dp SWIMMON, NO_FORM
-	db $ff
-
-SeadramonEggSpeciesMoves:
-	dp SEADRAMON, PLAIN_FORM
-	db AURORA_BEAM
-	db DRAGON_DANCE
-	db FORESIGHT
-	db FUTURE_SIGHT
-	db HEAL_BELL
 	db $ff
 
 EeveeEggSpeciesMoves:
@@ -761,38 +572,12 @@ KokomonEggSpeciesMoves:
 	db TOXIC_SPIKES
 	db $ff
 
-EndigomonEggSpeciesMoves:
-	dp ENDIGOMON, PLAIN_FORM
-	db AGILITY
-	db HAZE
-	db PSYBEAM
-	db SCREECH
-	db SUPERSONIC
-	db WATER_PULSE
-	db $ff
-
 MtlgreymonEggSpeciesMoves:
 	dp MTLGREYMON, PLAIN_FORM
 	db DISARM_VOICE
 	db DOUBLE_SLAP
 	db ENCORE
 	db REVERSAL
-	db $ff
-
-GargomonEggSpeciesMoves:
-	dp GARGOMON, PLAIN_FORM
-	db CALM_MIND
-	db BELLY_DRUM
-	db AMNESIA
-	db SPLASH
-	db FRESH_SNACK
-	db $ff
-
-LilymonEggSpeciesMoves:
-	dp LILYMON, PLAIN_FORM
-	db FEINT_ATTACK
-	db PERISH_SONG
-	db MOONBLAST
 	db $ff
 
 DemiveemonEggSpeciesMoves:
@@ -803,18 +588,6 @@ DemiveemonEggSpeciesMoves:
 	db HEALINGLIGHT
 	db NASTY_PLOT
 	db PECK
-	db $ff
-
-PaildramonEggSpeciesMoves:
-	dp PAILDRAMON, PLAIN_FORM
-	db AGILITY
-	db REFLECT
-	db MUD_SLAP
-	db SCREECH
-	db THUNDERBOLT
-	db TAKE_DOWN
-	db BODY_SLAM
-	db SAFEGUARD
 	db $ff
 
 YokomonEggSpeciesMoves:
@@ -893,14 +666,6 @@ GirafarigEggSpeciesMoves:
 	db CALM_MIND
 	db $ff
 
-FanbeemonEggSpeciesMoves:
-	dp FANBEEMON, PLAIN_FORM
-	db PIN_MISSILE
-	db SWIFT
-	db REFLECT
-	db TOXIC_SPIKES
-	db $ff
-
 KudamonEggSpeciesMoves:
 	dp KUDAMON, NO_FORM
 	db AGILITY
@@ -922,18 +687,6 @@ GligarEggSpeciesMoves:
 	db NIGHT_SLASH
 	db $ff
 
-ElecmonEggSpeciesMoves:
-	dp ELECMON, PLAIN_FORM
-	db FEINT_ATTACK
-	db LEER
-	db METRONOME
-	db REFLECT
-	db CRUNCH
-	db HEAL_BELL
-	db LICK
-	db CLOSE_COMBAT
-	db $ff
-
 SubmarimonEggSpeciesMoves:
 	dp SUBMARIMON, PLAIN_FORM
 	db BUBBLE_BEAM
@@ -945,22 +698,6 @@ SubmarimonEggSpeciesMoves:
 
 SubmarimonHisuianEggSpeciesMoves:
 	dp SUBMARIMON, HISUIAN_FORM
-	db $ff
-
-ShakkoumonEggSpeciesMoves:
-	dp SHAKKOUMON, PLAIN_FORM
-	db ROLLOUT
-	db ACID
-	db KNOCK_OFF
-	db MUD_SLAP
-	db ROCK_BLAST
-	db $ff
-
-ShadramonEggSpeciesMoves:
-	dp SHADRAMON, PLAIN_FORM
-	db ROCK_BLAST
-	db DEFENSE_CURL
-	db PURSUIT
 	db $ff
 
 SilphymonEggSpeciesMoves:
@@ -1062,13 +799,6 @@ DelibirdEggSpeciesMoves:
 	db QUICK_ATTACK
 	db RAPID_SPIN
 	db SPLASH
-	db $ff
-
-HalsemonEggSpeciesMoves:
-	dp HALSEMON, PLAIN_FORM
-	db DRILL_PECK
-	db PURSUIT
-	db BRAVE_BIRD
 	db $ff
 
 HoundourEggSpeciesMoves:

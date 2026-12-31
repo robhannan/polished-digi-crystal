@@ -9,7 +9,7 @@
 
 	abilities_for EBONWUMON, SHELL_ARMOR, OVERCOAT, HARVEST
 	db GROWTH_SLOW ; growth rate
-	dn EGG_MONSTER, EGG_MONSTER ; egg groups
+	dn EGG_NONE, EGG_NONE ; egg groups
 
 	ev_yield 2 HP, 1 Def
 

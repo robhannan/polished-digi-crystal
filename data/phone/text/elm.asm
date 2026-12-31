@@ -371,6 +371,19 @@ ElmPhoneEvoText_Party:
 	cont "your party too."
 	prompt
 
+ElmPhoneEvoText_Several:
+	text_ram wStringBuffer3
+	line "can evolve in more"
+	cont "than one way!"
+
+	para "Its level matters,"
+	line "but so can the"
+
+	para "time of day, how"
+	line "it's treated, and"
+	cont "Digimentals."
+	prompt
+
 ElmPhoneEvoText_Egg:
 	text "Eggs don't evolve,"
 	line "they hatch!"
@@ -504,22 +517,6 @@ ElmPhoneEvoText_Eevee:
 	para "from the sun or"
 	line "moon if it's very"
 	cont "happy!"
-	prompt
-
-ElmPhoneEvoText_Veemon:
-	text_ram wStringBuffer3
-	line "evolves at level"
-
-	para "30, depending on"
-	line "whether Attack or"
-	cont "Defense is higher."
-
-	para "It also evolves"
-	line "when exposed to a"
-
-	para "Digimental of"
-	line "Courage or"
-	cont "Friendship."
 	prompt
 
 ElmPhoneEvoText_MimeJr:

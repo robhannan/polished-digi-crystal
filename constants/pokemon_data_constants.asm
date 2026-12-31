@@ -321,8 +321,10 @@ DEF NUM_HOF_TEAMS EQU 10
 	const EVOLVE_MOVE
 	const EVOLVE_CRIT ; only for Galarian Farfetch'd
 	const EVOLVE_PARTY ; only for Mantyke
+	const EVOLVE_LEVEL_IF ; a level, and an EVO_* condition
 ; multi_evo types for Lyra's info (used in data/pokemon/multi_evos.asm)
 	const EVOLVE_EGG
+	const EVOLVE_SEVERAL
 	const EVOLVE_GATOMON
 	const EVOLVE_OGREMON
 	const EVOLVE_TAOMON
@@ -338,7 +340,6 @@ DEF NUM_HOF_TEAMS EQU 10
 	const EVOLVE_MONZAEMON
 	const EVOLVE_STANTLER
 	const EVOLVE_KUDAMON
-	const EVOLVE_VEEMON
 DEF NUM_EVOLVE_METHODS EQU const_value
 
 ; EVOLVE_HAPPINESS triggers
@@ -346,6 +347,13 @@ DEF NUM_EVOLVE_METHODS EQU const_value
 	const TR_ANYTIME
 	const TR_MORNDAY
 	const TR_EVENITE
+
+; EVOLVE_LEVEL_IF conditions, which can be combined
+	const_def
+	shift_const EVO_DAY
+	shift_const EVO_NIGHT
+	shift_const EVO_FRIENDLY  ; happiness of HAPPINESS_TO_EVOLVE or more
+	shift_const EVO_NEGLECTED ; happiness below BASE_HAPPINESS
 
 ; EVOLVE_STAT triggers
 	const_def 1
