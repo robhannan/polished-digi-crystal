@@ -247,8 +247,8 @@ ZapdosText:
 	done
 
 Route10NorthElectrode:
-	cry DIABOROMON
-	loadwildmon DIABOROMON, 50
+	cry INFERMON
+	loadwildmon INFERMON, 50
 	startbattle
 	disappear LAST_TALKED
 	reloadmapafterbattle
