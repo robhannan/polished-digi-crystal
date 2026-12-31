@@ -91,7 +91,7 @@ GenericTrainerVeteranfJonet:
 	generictrainer VETERANF, JONET, EVENT_BEAT_VETERANF_JONET, VeteranfJonetSeenText, VeteranfJonetBeatenText
 
 	text "Did somebody"
-	line "capture ZMileniumn"
+	line "capture Phoenixmon"
 	cont "already?"
 	done
 
@@ -196,7 +196,7 @@ VeteranfJoanneBeatenText:
 
 VeteranfJonetSeenText:
 	text "There's supposed"
-	line "to be a ZMileniumn"
+	line "to be a Phoenixmon"
 	cont "roosting here."
 
 	para "I'm going to catch"

@@ -56,10 +56,10 @@ CherrygroveBayGalarianBirdsScript:
 	callasm GalarianMoltresEvent
 	opentext
 	farwritetext MoltresText
-	cry ZMILENIUMN
+	cry OPHANIMON
 	pause 15
 	closetext
-	loadwildmon ZMILENIUMN, GALARIAN_FORM, 65
+	loadwildmon OPHANIMON, 65
 	loadvar VAR_BATTLETYPE, BATTLETYPE_LEGENDARY
 	startbattle
 	setevent EVENT_CHERRYGROVE_BAY_FOUGHT_GALARIAN_MOLTRES
@@ -77,10 +77,10 @@ CherrygroveBayGalarianBirdsScript:
 	callasm GalarianArticunoEvent
 	opentext
 	farwritetext ArticunoText
-	cry MILENIUMON
+	cry SERAPHIMON
 	pause 15
 	closetext
-	loadwildmon MILENIUMON, GALARIAN_FORM, 65
+	loadwildmon SERAPHIMON, 65
 	loadvar VAR_BATTLETYPE, BATTLETYPE_LEGENDARY
 	startbattle
 	setevent EVENT_CHERRYGROVE_BAY_FOUGHT_GALARIAN_ARTICUNO
@@ -98,10 +98,10 @@ CherrygroveBayGalarianBirdsScript:
 	callasm GalarianZapdosEvent
 	opentext
 	farwritetext ZapdosText
-	cry MMILENIUMN
+	cry CHERUBIMON
 	pause 15
 	closetext
-	loadwildmon MMILENIUMN, GALARIAN_FORM, 65
+	loadwildmon CHERUBIMON, 65
 	loadvar VAR_BATTLETYPE, BATTLETYPE_LEGENDARY
 	startbattle
 	setevent EVENT_CHERRYGROVE_BAY_FOUGHT_GALARIAN_ZAPDOS

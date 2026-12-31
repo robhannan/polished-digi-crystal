@@ -70,6 +70,10 @@ def check_evolutions(roster):
 	constants = {row['digimon']: row['constant'] for row in roster}
 	for path, text in evolutions.generate(links, stages, constants).items():
 		check(read(path) == text, f'{path}: does not match the list; run evolutions.py apply')
+	# Millenniummon is met once; its later forms are only for players who evolve it
+	for path in tracked('maps'):
+		for name in re.findall(r'^\t(?:loadwildmon|givepoke|giveegg) (MMILENIUMN|ZMILENIUMN)\b', read(path), re.M):
+			check(False, f'{path}: {name} should only come from evolving')
 	pointers = read(evolutions.EGG_POINTERS)
 	for row in roster:
 		no_eggs = 'EGG_NONE, EGG_NONE' in read(stats_file(row))

@@ -22,9 +22,9 @@ Route10North_MapScriptHeader:
 	bg_event  7, 35, BGEVENT_JUMPTEXT, RockTunnelSignText
 
 	def_object_events
-	object_event 13, 44, SPRITE_MON_ICON, SPRITEMOVEDATA_POKEMON, 0, MMILENIUMN, -1, PAL_MON_YELLOW_BROWN, OBJECTTYPE_SCRIPT, PLAIN_FORM, Route10Zapdos, EVENT_ROUTE_10_ZAPDOS
+	object_event 13, 44, SPRITE_MON_ICON, SPRITEMOVEDATA_POKEMON, 0, VALKYRIMON, -1, PAL_MON_YELLOW_BROWN, OBJECTTYPE_SCRIPT, PLAIN_FORM, Route10Zapdos, EVENT_ROUTE_10_ZAPDOS
 	object_event  7, 52, SPRITE_LAWRENCE, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, 0, OBJECTTYPE_SCRIPT, 0, ObjectEvent, EVENT_LAWRENCE_ROUTE_10
-	object_event 14, 52, SPRITE_MON_ICON, SPRITEMOVEDATA_POKEMON, 0, MMILENIUMN, -1, PAL_MON_YELLOW_BROWN, OBJECTTYPE_SCRIPT, PLAIN_FORM, ObjectEvent, EVENT_LAWRENCES_ZAPDOS_ROUTE_10
+	object_event 14, 52, SPRITE_MON_ICON, SPRITEMOVEDATA_POKEMON, 0, VALKYRIMON, -1, PAL_MON_YELLOW_BROWN, OBJECTTYPE_SCRIPT, PLAIN_FORM, ObjectEvent, EVENT_LAWRENCES_ZAPDOS_ROUTE_10
 	object_event 12, 52, SPRITE_CHRIS, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, 0, OBJECTTYPE_SCRIPT, 0, ObjectEvent, EVENT_CHRIS_IN_NAVEL_ROCK
 	object_event 12, 52, SPRITE_KRIS, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, 0, OBJECTTYPE_SCRIPT, 0, ObjectEvent, EVENT_KRIS_IN_NAVEL_ROCK
 	object_event 12, 52, SPRITE_CRYS, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, 0, OBJECTTYPE_SCRIPT, 0, ObjectEvent, EVENT_CRYS_IN_NAVEL_ROCK
@@ -95,7 +95,7 @@ Route10NorthLawrenceScene:
 	turnobject ROUTE10_LAWRENCE, RIGHT
 	waitsfx
 	pause 15
-	cry MMILENIUMN
+	cry VALKYRIMON
 	waitsfx
 	turnobject ROUTE10_LAWRENCE, DOWN
 	showtext Route10NorthLawrenceFlyText
@@ -197,7 +197,7 @@ Route10NorthLawrenceEncounter2Script:
 	turnobject ROUTE10_LAWRENCE, LEFT
 	waitsfx
 	pause 15
-	cry MMILENIUMN
+	cry VALKYRIMON
 	waitsfx
 	turnobject ROUTE10_LAWRENCE, DOWN
 	showtext Route10NorthLawrenceFlyText
@@ -218,10 +218,10 @@ Route10Zapdos:
 	faceplayer
 	opentext
 	writetext ZapdosText
-	cry MMILENIUMN
+	cry VALKYRIMON
 	pause 15
 	closetext
-	loadwildmon MMILENIUMN, 65
+	loadwildmon VALKYRIMON, 65
 	loadvar VAR_BATTLETYPE, BATTLETYPE_LEGENDARY
 	startbattle
 	disappear ROUTE10_ZAPDOS
@@ -271,7 +271,7 @@ Route10NorthLawrenceGreetingText:
 
 Route10NorthLawrenceZapdosText:
 	text "Lawrence: That's"
-	line "a MMileniumn."
+	line "a Valkyrimon."
 
 	para "It must have been"
 	line "attracted by the"
@@ -293,7 +293,7 @@ Route10NorthLawrenceZapdosText:
 
 Route10NorthLawrenceFlyText:
 	text "Lawrence:"
-	line "MMileniumn, Fly!"
+	line "Valkyrimon, Fly!"
 	done
 
 Route10NorthLawrenceSpeechText:
@@ -301,7 +301,7 @@ Route10NorthLawrenceSpeechText:
 	line "again, <PLAYER>."
 
 	para "So you wanted that"
-	line "MMileniumn after"
+	line "Valkyrimon after"
 	cont "all."
 
 	para "I was starting"
@@ -319,7 +319,7 @@ Route10NorthLawrenceSpeechText:
 
 	para "resources, have"
 	line "not found"
-	cont "ZMileniumn…"
+	cont "Phoenixmon…"
 
 	para "Why have you"
 	line "succeeded where I"
