@@ -14,15 +14,16 @@
 	charmap "<PLURAL>", $09
 DEF NUM_TEXT_COMMANDS EQU $0a
 
-	; unused: $0a - $4c
+	; unused: $0a - $4b
 	; (Low values can be used for additional text commands; high values can be
 	; used for additional n-grams; or existing n-grams can be shifted down to
 	; make room for additional special characters.)
 
-	; n-grams: $4d - $51 (defined below)
+	; n-grams: $4c - $50 (defined below)
 
-DEF SPECIALS_START EQU $52
+DEF SPECIALS_START EQU $51
 
+	charmap "<WRAP>",   $51
 	charmap "<DONE>",   $52
 	charmap "@",        $53
 	charmap "<PROMPT>", $54
@@ -231,15 +232,15 @@ DEF FIRST_REGULAR_TEXT_CHAR EQU $7f
 
 	newcharmap compressing, no_ngrams
 
-DEF NGRAMS_START EQU $4d
-	charmap "#",        $4d
-	charmap "#mon",     $4e
-DEF NGRAMS_VAR_START EQU $4f
+DEF NGRAMS_START EQU $4c
+	charmap "#",        $4c
+	charmap "#mon",     $4d
+DEF NGRAMS_VAR_START EQU $4e
 	; these below are implemented as n-grams whose string is stored in WRAM
-	charmap "<PLAYER>", $4f
-	charmap "<RIVAL>",  $50
-	charmap "<TRENDY>", $51
-DEF NGRAMS_END EQU $51
+	charmap "<PLAYER>", $4e
+	charmap "<RIVAL>",  $4f
+	charmap "<TRENDY>", $50
+DEF NGRAMS_END EQU $50
 
 
 	newcharmap default, compressing

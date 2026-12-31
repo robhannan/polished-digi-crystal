@@ -543,8 +543,7 @@ SwitchAlreadyHoldingText:
 CantBeHeldText:
 	text_farend _ItemCantHeldText
 CantPlaceMailInStorageText:
-	text "Can't place Mail in"
-	line "storage."
+	text "Can't place Mail in storage."
 	prompt
 
 GetPartyItemLocation:
@@ -1355,8 +1354,7 @@ MoveScreenLoop:
 	db WHIRLPOOL, HM_WHIRLPOOL ; just in case there are wild-less whirlpools
 
 .MustSaveFirst:
-	text "Please save the"
-	line "game first."
+	text "Please save the game first."
 	prompt
 
 GetForgottenMoves::

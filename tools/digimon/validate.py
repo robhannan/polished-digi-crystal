@@ -12,7 +12,8 @@ from collections import Counter
 
 import encounters
 import evolutions
-from roster import LINE_WIDTH, label, load_roster, read, species_by_id, width
+import text_width
+from roster import label, load_roster, read, species_by_id
 from species import FIELDS, stats, stats_file
 
 # Stat total of each stage, give or take 20
@@ -56,10 +57,10 @@ def check_names(roster, species):
 
 
 def check_text():
-	pattern = re.compile(r'^\t+(?:text|line|cont|para) +"(.*)"$', re.M)
-	for path in tracked('maps', 'data/phone', 'data/text'):
-		for line in pattern.findall(read(path)):
-			check('{' in line or width(line) <= LINE_WIDTH, f'{path}: line too wide: {line}')
+	"""Every message fits its box, even with the longest names."""
+	text_width.find_problems(text_width.Font(), strict=True)
+	for problem in text_width.problems:
+		check(False, f'text: {problem}')
 
 
 def check_evolutions(roster):

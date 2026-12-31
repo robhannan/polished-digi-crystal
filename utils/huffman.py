@@ -47,8 +47,8 @@ def pairable(byte):
 
 
 def literal(byte):
-	if 0x4d <= byte <= 0x5c:
-		return byte + 0xec - 0x4d
+	if 0x4c <= byte <= 0x5c:
+		return byte + 0xec - 0x4c
 	if SPACE <= byte <= 0xeb:
 		return byte
 	raise ValueError(f"unencodable byte ${byte:02x}")

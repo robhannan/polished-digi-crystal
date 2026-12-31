@@ -70,7 +70,7 @@ def decode_pair(pairs, contexts, trees, bits):
 		if token < SPACE:
 			out.extend(pairs[token])
 		else:
-			out.append(token - (0xec - 0x4d) if token >= 0xec else token)
+			out.append(token - (0xec - 0x4c) if token >= 0xec else token)
 		last = out[-1]
 	return out, pos
 
