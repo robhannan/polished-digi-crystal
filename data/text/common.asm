@@ -4460,3 +4460,23 @@ CantChangeTradedMonBallTextData::
 	line "the Ball a traded"
 	cont "#mon is in."
 	prompt
+
+SECTION "_DNADigivolveText", ROMX
+_DNADigivolveText::
+	text_ram wStringBuffer2
+	text " will be"
+	line "used up for good."
+
+	para "DNA Digivolve into"
+	line ""
+	text_ram wStringBuffer1
+	text "?"
+	done
+
+SECTION "_DNARemoveMailText", ROMX
+_DNARemoveMailText::
+	text "Take the Mail from"
+	line ""
+	text_ram wStringBuffer2
+	text " first."
+	prompt

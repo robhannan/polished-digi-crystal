@@ -234,6 +234,11 @@ SECTION "Evolution", ROMX
 INCLUDE "engine/pokemon/evolve.asm"
 
 
+SECTION "DNA Digivolution", ROMX
+
+INCLUDE "engine/pokemon/dna_digivolution.asm"
+
+
 SECTION "bank11", ROMX
 
 INCLUDE "engine/battle/ai/move.asm"
