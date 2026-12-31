@@ -675,6 +675,7 @@ _ExitMenu::
 	ld d, h
 	ld e, l
 	call RestoreTileBackup
+	farcall UpdateNarrowTextCells
 
 .loop
 	call GetWindowStackTop

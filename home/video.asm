@@ -144,6 +144,36 @@ WaitTop::
 	ldh [hBGMapMode], a
 	ret
 
+CopyTextLineAttributes:
+; Copy the attributes of the message box text lines to the BG map at hl.
+	push hl
+	ld [wSPBuffer], sp
+	ld a, 1
+	ldh [rVBK], a
+	ld de, TEXTBOX_INNERY * TILEMAP_WIDTH + TEXTBOX_INNERX
+	add hl, de
+for y, TEXTBOX_INNERY, TEXTBOX_INNERY + 3, 2
+	coord sp, TEXTBOX_INNERX, y, wAttrmap
+	rept TEXTBOX_INNERW / 2
+		pop de
+		ld a, e
+		ld [hli], a
+		ld a, d
+		ld [hli], a
+	endr
+	if y == TEXTBOX_INNERY
+		ld de, 2 * TILEMAP_WIDTH - TEXTBOX_INNERW
+		add hl, de
+	endc
+endr
+	xor a
+	ldh [rVBK], a
+	ld sp, wSPBuffer
+	pop hl
+	ld sp, hl
+	pop hl
+	ret
+
 DEF HALF_HEIGHT EQU SCREEN_HEIGHT / 2
 
 UpdateBGMap::
@@ -248,6 +278,15 @@ UpdateBGMap::
 	ld l, a
 
 .DoBGMap1Tiles
+; The attributes tell line tiles from ordinary letters, so keep them in step.
+; They go first, since any tiles that are too late for this frame can wait.
+	ldh a, [hBGMapHalf]
+	and a
+	jr z, .gotAttributes
+	ld a, [wNarrowTextCells]
+	and a
+	call nz, CopyTextLineAttributes
+.gotAttributes
 	ld [wSPBuffer], sp
 ; Which half?
 	ldh a, [hBGMapHalf]

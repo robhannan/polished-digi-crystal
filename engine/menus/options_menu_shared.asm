@@ -368,6 +368,7 @@ OptionsShared_PlaceDescriptionText:
 	call Text_WaitBGMap
 	call TextScroll
 	call TextScroll
+	farcall _NextNarrowTextLine
 .noScroll
 
 	ld hl, wOptionsMenuDescriptionAddr
@@ -388,7 +389,7 @@ OptionsShared_PlaceDescriptionText:
 	dec a
 	jr nz, .wholeBox
 	bccoord TEXTBOX_INNERX, TEXTBOX_INNERY + 2
-	call PlaceWholeStringInBoxAtOnce
+	call PlaceNarrowStringInBox
 	jr .placed
 
 .wholeBox

@@ -4,6 +4,12 @@ ClearSpeechBox::
 ClearBox::
 ; Fill a c*b box at hl with blank tiles.
 	ld a, ' '
+	call FillBoxWithByte
+	ld a, [wNarrowTextCells]
+	and a
+	ret z
+	farjp UpdateNarrowTextCells
+
 FillBoxWithByte::
 .row
 	push bc
@@ -32,6 +38,11 @@ FillTileMap::
 	hlcoord 0, 0
 	ld bc, wTilemapEnd - wTilemap
 	rst ByteFill
+	ld a, [wNarrowTextCells]
+	and a
+	jr z, .no_line_tiles
+	farcall UpdateNarrowTextCells
+.no_line_tiles
 	; Update the BG Map.
 	ldh a, [rLCDC]
 	bit B_LCDC_ENABLE, a
@@ -144,7 +155,33 @@ PrintTextNoBox::
 	call ClearSpeechBox
 	pop hl
 PrintTextboxText::
+; Print to the message box in the narrow font.
 	bccoord TEXTBOX_INNERX, TEXTBOX_INNERY
+	; An empty string just leaves an ordinary blank box.
+	ld a, [hl]
+	cp '@'
+	jr z, PlaceWholeStringInBoxAtOnce
+	farcall _StartNarrowText
+	; fallthrough
+PlaceNarrowStringInBox::
+	ld a, [wNarrowTextEnabled]
+	push af
+	ld a, TRUE
+	ld [wNarrowTextEnabled], a
+	call PlaceWholeStringInBoxAtOnce
+	pop af
+	ld [wNarrowTextEnabled], a
+	ret
+
+PlaceNarrowString::
+; PlaceString over a message box that has narrow text.
+	ld a, TRUE
+	ld [wNarrowTextEnabled], a
+	rst PlaceString
+	xor a
+	ld [wNarrowTextEnabled], a
+	ret
+
 PlaceWholeStringInBoxAtOnce::
 	ld a, [wTextboxFlags]
 	push af
@@ -178,7 +215,16 @@ _PlaceString::
 SpaceChar::
 	ld a, ' '
 _PlaceLiteralChar:
+	ld b, a
+	ld a, [wNarrowTextEnabled]
+	and a
+	ld a, b
+	jr nz, .narrow
 	ld [hli], a
+	jr .placed
+.narrow
+	farcall _PlaceNarrowChar
+.placed
 	call PrintLetterDelay
 NextChar::
 	inc de
@@ -294,6 +340,7 @@ ContText::
 	call z, UnloadBlinkingCursor
 	call TextScroll
 	call TextScroll
+	farcall _NextNarrowTextLine
 	hlcoord TEXTBOX_INNERX, TEXTBOX_INNERY + 2
 	pop de
 	jmp NextChar
@@ -315,6 +362,11 @@ Paragraph::
 	call ButtonSound
 	call ClearSpeechBox
 	call UnloadBlinkingCursor
+	ld a, [wNarrowTextEnabled]
+	and a
+	jr z, .cleared
+	farcall _StartNarrowText
+.cleared
 	ld a, [wOptions1]
 	and AUTOSCROLL_MASK
 	cp AUTOSCROLL_AORB
@@ -437,6 +489,16 @@ TextCommand_PLURAL:
 
 	; Try to pattern match the previous string with the plural table below.
 	push hl
+	; Narrow text isn't in the tilemap, but its characters have been recorded.
+	call .CheckNarrow
+	jr z, .got_string
+	ld a, [wNarrowTextLength]
+	add LOW(wNarrowTextLine + 1)
+	ld c, a
+	adc HIGH(wNarrowTextLine + 1)
+	sub c
+	ld b, a
+.got_string
 	push bc
 
 	ld hl, PluralTable
@@ -474,8 +536,21 @@ TextCommand_PLURAL:
 	ld h, b
 	ld l, c
 	pop bc
+	call .CheckNarrow
+	jr z, .got_coords
+	farcall _RewindNarrowText
+.got_coords
 	rst PlaceString
 	pop hl
+	ret
+
+.CheckNarrow:
+; Return nz if the string is in wNarrowTextLine.
+	ld a, [wNarrowTextEnabled]
+	and a
+	ret z
+	ld a, [wNarrowTextPos + 1]
+	and a
 	ret
 
 .no_match
@@ -493,31 +568,7 @@ TextCommand_PLURAL:
 INCLUDE "data/text/plural_table.asm"
 
 TextScroll::
-	hlcoord TEXTBOX_INNERX, TEXTBOX_INNERY
-	decoord TEXTBOX_INNERX, TEXTBOX_INNERY - 1
-	ld a, TEXTBOX_INNERH - 1
-.col
-	push af
-	ld c, TEXTBOX_INNERW
-.row
-	ld a, [hli]
-	ld [de], a
-	inc de
-	dec c
-	jr nz, .row
-	inc de
-	inc de
-	inc hl
-	inc hl
-	pop af
-	dec a
-	jr nz, .col
-	hlcoord TEXTBOX_INNERX, TEXTBOX_INNERY + 2
-	ld a, ' '
-	ld bc, TEXTBOX_INNERW
-	rst ByteFill
-	ld c, 5
-	jmp DelayFrames
+	farjp _TextScroll
 
 Text_WaitBGMap::
 	push bc
@@ -681,7 +732,15 @@ TextCommand_PROMPT_BUTTON::
 TextCommand_ASM::
 	bit 7, h
 	jr nz, .not_rom
-	jp hl
+	; The function might use PlaceString for something else.
+	ld a, [wNarrowTextEnabled]
+	push af
+	xor a
+	ld [wNarrowTextEnabled], a
+	call _hl_
+	pop af
+	ld [wNarrowTextEnabled], a
+	ret
 
 .not_rom
 	ld [hl], '@'
@@ -703,10 +762,18 @@ TextCommand_DECIMAL::
 	ld a, b
 	and $f0
 	swap a
-	or PRINTNUM_DELAY | PRINTNUM_LEFTALIGN
+	or PRINTNUM_LEFTALIGN
 	ld b, a
+	; PlaceString handles the font and the text speed.
+	push hl
+	ld hl, wNarrowTextNumber
 	call PrintNum
-	jmp FinishString
+	ld [hl], '@'
+	pop hl
+	ld de, wNarrowTextNumber
+	rst PlaceString
+	pop hl
+	ret
 
 TextCommand_PAUSE::
 ; wait for button press or 30 frames

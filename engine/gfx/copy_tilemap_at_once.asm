@@ -1,4 +1,5 @@
 _SafeCopyTilemapAtOnce::
+	farcall UpdateNarrowTextCells
 	ldh a, [hBGMapMode]
 	push af
 	ldh a, [hMapAnims]
@@ -75,7 +76,7 @@ def NB_ROWS_BOTH_MAPS equ 3
 	ldh [hMapAnims], a
 	pop af
 	ldh [hBGMapMode], a
-	ret
+	farjp CheckNarrowTextCells
 
 VBlankSafeCopyTilemapAtOnce::
 	ldh a, [hSCX]
@@ -101,6 +102,10 @@ VBlankSafeCopyTilemapAtOnce::
 	ldh a, [hBGMapMode]
 	bit 7, a
 	jr z, .attrAndBGCopy
+; line tiles need their attributes to be updated at the same time
+	ld a, [wNarrowTextCells]
+	and a
+	call nz, CopyTextboxAttributesInHBlank
 ; if we only need to update tiles, copy the remaining half in hblank
 	hlcoord 0, 9
 	ld de, TILEMAP_WIDTH * 9
@@ -243,6 +248,47 @@ CopyTilemapInHBlank:
 	pop hl
 	ld sp, hl
 	ret
+
+CopyTextboxAttributesInHBlank:
+	ld a, 1
+	ldh [rVBK], a
+	hlcoord 0, TEXTBOX_INNERY - 1, wAttrmap
+	ld de, TILEMAP_WIDTH * (TEXTBOX_INNERY - 1)
+	ld b, TEXTBOX_INNERH
+	call CopyTilemapInHBlank
+	xor a
+	ldh [rVBK], a
+	ret
+
+CopyTextboxRowsWithoutTransfer::
+	farcall UpdateNarrowTextCells
+	ldh a, [hBGMapMode]
+	push af
+	xor a
+	assert NO_BG_MAP_TRANSFER == 0
+	ldh [hBGMapMode], a
+	call CopyTextboxRowsAtOnce
+	pop af
+	ldh [hBGMapMode], a
+	ret
+
+CopyTextboxRowsAtOnce::
+; Copy the rows inside the message box, with their attributes, before the
+; screen gets drawn that far. Expects [hBGMapMode] to be off.
+	ldh a, [rLCDC]
+	bit B_LCDC_ENABLE, a
+	ret z
+.wait
+	ldh a, [rLY]
+	cp (TEXTBOX_Y - 3) * TILE_WIDTH
+	jr nc, .wait
+	di
+	call CopyTextboxAttributesInHBlank
+	hlcoord 0, TEXTBOX_INNERY - 1
+	ld de, TILEMAP_WIDTH * (TEXTBOX_INNERY - 1)
+	ld b, TEXTBOX_INNERH
+	call CopyTilemapInHBlank
+	reti
 
 _CopyTilemapAtOnce::
 	ldh a, [hBGMapMode]

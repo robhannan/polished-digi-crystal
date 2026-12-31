@@ -69,6 +69,9 @@ GetMapSceneID::
 	ret
 
 LoadMapPart::
+	; This replaces any message box, with the attributes to match.
+	xor a
+	ld [wNarrowTextCells], a
 	farjp _LoadMapPart
 
 ReturnToMapFromSubmenu::
@@ -862,6 +865,7 @@ MapTextbox::
 	rst Bankswitch
 
 	push hl
+	call FinishLoadingTilesetGFX
 	call ClearSpritesUnderTextbox
 	call SpeechTextbox
 	call SafeUpdateSprites
@@ -1061,6 +1065,26 @@ _DoLoadTilesetGFX0:
 	ld hl, vTiles2 tile $13
 	ld c, $6c ; write tiles $13-$7e
 	jmp Request2bppInWRA6
+
+FinishLoadingTilesetGFX::
+; After crossing a map connection, NextOverworldFrame loads the new tileset over
+; several frames. That would erase message box text, so do it before opening one.
+	ldh a, [rVBK]
+	push af
+.loop
+	ld a, [wPendingOverworldGraphics]
+	and a
+	jr z, .done
+	dec a
+	ld [wPendingOverworldGraphics], a
+	call _LoadTilesetGFX
+	xor a
+	ldh [hTileAnimFrame], a
+	jr .loop
+.done
+	pop af
+	ldh [rVBK], a
+	ret
 
 LoadTilesetGFX::
 	xor a

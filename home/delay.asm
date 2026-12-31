@@ -8,9 +8,20 @@ ApplyAttrmapInVBlank::
 	jr _ApplyAttrOrTilemapInVBlank
 
 ApplyAttrAndTilemapInVBlank::
+	; Line tiles can't have their attributes updated some frames before them.
+	ld a, [wNarrowTextCells]
+	and a
+	jr z, .no_line_tiles
+	farcall CopyTextboxRowsWithoutTransfer
+.no_line_tiles
 	call ApplyAttrmapInVBlank
 
 ApplyTilemapInVBlank::
+	ld a, [wNarrowTextCells]
+	and a
+	jr z, .no_line_tiles
+	farcall UpdateNarrowTextCells
+.no_line_tiles
 	ld a, TRANSFER_TILEMAP
 _ApplyAttrOrTilemapInVBlank:
 	ldh [hBGMapMode], a

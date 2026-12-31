@@ -298,8 +298,7 @@ LinkTimeout:
 	call LinkTextbox
 	pop de
 	pop hl
-	bccoord 1, 14
-	call PlaceWholeStringInBoxAtOnce
+	call PrintTextNoBox
 	ld c, 15
 	call FadeToWhite
 	call ClearScreen
@@ -1144,8 +1143,7 @@ LinkTrade_TradeSummaryMenu:
 	call LinkTextbox
 	call Link_WaitBGMap
 	ld hl, .Text_CantTradeLastMon
-	bccoord 1, 14
-	call PlaceWholeStringInBoxAtOnce
+	call PrintTextNoBox
 	jr .cancel_trade
 
 .abnormal
@@ -1171,8 +1169,7 @@ LinkTrade_TradeSummaryMenu:
 	call LinkTextbox
 	call Link_WaitBGMap
 	ld hl, .Text_Abnormal
-	bccoord 1, 14
-	call PlaceWholeStringInBoxAtOnce
+	call PrintTextNoBox
 
 .cancel_trade
 	hlcoord 0, 12
@@ -1357,8 +1354,7 @@ LinkTrade:
 	ld [wNamedObjectIndex], a
 	call GetPokemonName
 	ld hl, .TradeThisForThat
-	bccoord 1, 14
-	call PlaceWholeStringInBoxAtOnce
+	call PrintTextNoBox
 	call LoadStandardMenuHeader
 	hlcoord 10, 7
 	lb bc, 3, 7

@@ -1500,3 +1500,27 @@ wResolvedObjectPals:: ds NUM_OBJECT_STRUCTS
 ; Invalidate the selected map rectangle palettes across text/menu rendering.
 wPaletteSwapNeedsReload:: db
 wPaletteSwapReloadMask:: db
+
+
+SECTION "Narrow Text", WRAM0
+
+wNarrowTextEnabled:: db ; whether PlaceString is printing to a message box
+wNarrowTextCells:: db ; whether any line tiles are on screen
+wNarrowTextCellMap:: ds TEXTBOX_INNERW * 2 ; which cells of the text lines have them
+wNarrowTextSerial:: db ; changes whenever the line tiles are given to new text
+
+; The line being printed
+wNarrowTextPos:: dw ; coordinates of the next letter
+wNarrowTextX:: db ; pixels from the left edge of the text box
+wNarrowTextTiles:: ds TILE_1BPP_SIZE * 2 ; the tile being filled, and the next one
+wNarrowTextStart:: dw ; coordinates of the first letter
+wNarrowTextStartX:: db
+wNarrowTextLength:: db
+wNarrowTextLine:: ds 1 + NARROW_LINE_LENGTH ; "@", then the characters so far
+
+wNarrowTextNumber:: ds 12
+
+; The attributes that go with wTempTileMap
+wNarrowTextSaved:: db
+wNarrowTextSavedSerial:: db
+wNarrowTextSavedCells:: ds TEXTBOX_INNERW * 2
