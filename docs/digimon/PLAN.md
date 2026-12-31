@@ -75,7 +75,7 @@ Split by line, so each evolution family has one owner. Each worker edits only `b
 ### Wave 3: evolutions (orchestrator, sequential)
 - Replace `evos_attacks` links, egg parents, evolution moves, Wonder Trade levels, Elm's advice and Pokédex family order.
 - Shared targets need one breeding parent. For example, Togemon can come from Palmon or Lalamon; the egg follows the high-confidence link.
-- Settle Pokémon links that cross the boundary. 25 lead out of converted slots (such as Magikarp to Gyarados and Chansey to Blissey) and 6 lead in (such as Dragonair to Dragonite, which becomes Kimeramon). *Default: remove the outgoing links, keep the leftover Pokémon catchable in the wild, and make the six targets reachable from their Digimon line or an event.*
+- Settle Pokémon links that cross the boundary. 25 lead out of converted slots (such as Magikarp to Gyarados and Chansey to Blissey) and 5 lead in (such as Dragonair to Dragonite, which becomes Kimeramon). *Default: remove the outgoing links, keep the leftover Pokémon catchable in the wild, and make the five targets reachable from their Digimon line or an event.*
 - **Gate:** the emulator exercises every link; every Digimon is obtainable.
 
 ### Wave 4: world and balance (3 workers, parallel)
