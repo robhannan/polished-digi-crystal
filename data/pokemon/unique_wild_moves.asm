@@ -19,7 +19,7 @@ UniqueWildMoves:
 	; wild mons
 	unique_moves CHERRYGROVE_BAY,  CORSOLA,    SUCKER_PUNCH ; HGSS tutor move
 	unique_moves SPROUT_TOWER,     BELLSPROUT, GROWTH       ; knows Growth early
-	unique_moves ROUTE_32_COAST,   FLAAFFY,    PURSUIT      ; Prism tutor move
+	unique_moves ROUTE_32_COAST,   RAIDRAMON,  PURSUIT      ; Prism tutor move
 	unique_moves RUINS_OF_ALPH,    SHUCKLE,    ANCIENTPOWER ; Sw/Sh move
 	unique_moves SLOWPOKE_WELL,    SLOWPOKE,   GROWTH       ; Prism tutor move
 	unique_moves ILEX_FOREST,      0,          0
@@ -45,18 +45,18 @@ UniqueWildMoves:
 	unique_moves MT_MOON,          0,          0
 	unique_moves CERULEAN_CAVE,    MACHAMP,    METRONOME    ; RBY TM move
 	unique_moves CERULEAN_CAVE,    GOLEM,      METRONOME    ; RBY TM move
-	unique_moves CERULEAN_CAVE,    GENGAR,     METRONOME    ; RBY TM move
+	unique_moves CERULEAN_CAVE,    INFERMON,   METRONOME    ; RBY TM move
 	unique_moves CERULEAN_CAVE,    ALAKAZAM,   METRONOME    ; RBY TM move
 	unique_moves CERULEAN_CAPE,    POLIWHIRL,  METRONOME    ; RBY TM move
 	unique_moves DIGLETTS_CAVE,    DUGTRIO,    SCREECH      ; Sw/Sh move
 	unique_moves ROCK_TUNNEL,      ELECTABUZZ, METRONOME    ; RBY TM move
 	unique_moves DIM_CAVE,         GRAVELER,   SUCKER_PUNCH ; HGSS tutor move
 	unique_moves DIM_CAVE,         RHYDON,     CRUNCH       ; Prism tutor move
-	unique_moves SOUL_HOUSE,       HAUNTER,    MOONBLAST    ; Prism tutor move
+	unique_moves SOUL_HOUSE,       KERAMON,    MOONBLAST    ; Prism tutor move
 	unique_moves SOUL_HOUSE,       MISDREAVUS, HEAL_BELL    ; HGSS tutor move
 	unique_moves LAV_RADIO_TOWER,  MAROWAK,    PERISH_SONG  ; Dream World move
 	unique_moves LUCKY_ISLAND,     CHANSEY,    TRI_ATTACK   ; RBY TM move
-	unique_moves LUCKY_ISLAND,     TOGETIC,    0
+	unique_moves LUCKY_ISLAND,     VEEMON,     0
 	unique_moves SAFARI_ZONE,      TANGELA,    LEECH_SEED   ; Dream World move (hub)
 	unique_moves SAFARI_ZONE,      TAUROS,     STOMP        ; RBY move (east)
 	unique_moves SAFARI_ZONE,      PINSIR,     SLASH        ; RBY move (north)

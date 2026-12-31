@@ -248,7 +248,7 @@
 	def_water_wildmons SCARY_CAVE_SHIPWRECK
 	db 6 percent ; encounter rate
 	wildmon  54, MISDREAVUS
-	wildmon  56, HAUNTER
+	wildmon  56, KERAMON
 	wildmon  58, LANTURN
 	end_water_wildmons
 

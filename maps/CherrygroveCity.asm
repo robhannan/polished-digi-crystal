@@ -100,10 +100,10 @@ CherrygroveRivalTriggerNorth:
 	turnobject PLAYER, RIGHT
 	playmusic MUSIC_RIVAL_ENCOUNTER
 	showtext CherrygroveRivalText_Seen
-	checkevent EVENT_GOT_TOTODILE_FROM_ELM
-	iftruefwd .Totodile
-	checkevent EVENT_GOT_CHIKORITA_FROM_ELM
-	iftruefwd .Chikorita
+	checkevent EVENT_GOT_BUKAMON_FROM_ELM
+	iftruefwd .Bukamon
+	checkevent EVENT_GOT_TANEMON_FROM_ELM
+	iftruefwd .Tanemon
 	winlosstext RivalCherrygroveWinText, RivalCherrygroveLossText
 	setlasttalked CHERRYGROVECITY_RIVAL
 	loadtrainer RIVAL0, 3
@@ -113,7 +113,7 @@ CherrygroveRivalTriggerNorth:
 	reloadmap
 	sjumpfwd .FinishRival
 
-.Totodile:
+.Bukamon:
 	winlosstext RivalCherrygroveWinText, RivalCherrygroveLossText
 	setlasttalked CHERRYGROVECITY_RIVAL
 	loadtrainer RIVAL0, 1
@@ -124,7 +124,7 @@ CherrygroveRivalTriggerNorth:
 	reloadmap
 	sjumpfwd .FinishRival
 
-.Chikorita:
+.Tanemon:
 	winlosstext RivalCherrygroveWinText, RivalCherrygroveLossText
 	setlasttalked CHERRYGROVECITY_RIVAL
 	loadtrainer RIVAL0, 2

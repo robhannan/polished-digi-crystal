@@ -42,7 +42,7 @@ GoldenrodDeptStore4FBugCatcherText:
 
 	para "Machoke, Graveler,"
 	line "Kadabra, and"
-	cont "Haunter!"
+	cont "Keramon!"
 	done
 
 GoldenrodDeptStore4FGameboyKidText:

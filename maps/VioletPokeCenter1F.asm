@@ -53,11 +53,11 @@ VioletPokeCenter1FElmsAideScript:
 .AskTakeEgg:
 	yesorno
 	iffalsefwd .RefusedEgg
-	giveegg TOGEPI
+	giveegg DEMIVEEMON
 	iffalse_jumpopenedtext .PartyAndBoxFull
-	setevent EVENT_GOT_TOGEPI_EGG_FROM_ELMS_AIDE
+	setevent EVENT_GOT_DEMIVEEMON_EGG_FROM_ELMS_AIDE
 	clearevent EVENT_ELMS_AIDE_IN_LAB
-	clearevent EVENT_TOGEPI_HATCHED
+	clearevent EVENT_DEMIVEEMON_HATCHED
 	setmapscene ROUTE_32, SCENE_ROUTE32_LYRA_GROTTOES
 	writetext .GoodbyeText
 	waitbutton

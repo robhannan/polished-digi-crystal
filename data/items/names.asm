@@ -7,7 +7,7 @@ ItemNames::
 	list_start
 	li "Park Ball"
 
-	li "Poké Ball"
+	li "Digi Ball"
 	li "Great Ball"
 	li "Ultra Ball"
 	li "Master Ball"
@@ -130,7 +130,7 @@ endc
 	li "Max Repel"
 
 	li "Escape Rope"
-	li "Poké Doll"
+	li "Digi Doll"
 
 	li "Mulch"
 

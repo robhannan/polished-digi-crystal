@@ -25,12 +25,12 @@ BuenasPasswordTable:
 	assert_table_length NUM_PASSWORD_CATEGORIES
 
                 ; string type, points, option 1, option 2, option 3
-.JohtoStarters: password_group BUENA_MON,    10, CYNDAQUIL, TOTODILE, CHIKORITA
+.JohtoStarters: password_group BUENA_MON,    10, KOROMON, BUKAMON, TANEMON
 .Beverages:     password_group BUENA_ITEM,   12, FRESH_WATER, SODA_POP, LEMONADE
 .HealingItems:  password_group BUENA_ITEM,   12, POTION, ANTIDOTE, PARALYZEHEAL
 .Balls:         password_group BUENA_ITEM,   12, POKE_BALL, GREAT_BALL, ULTRA_BALL
-.Pokemon1:      password_group BUENA_MON,    10, PIKACHU, RATTATA, GEODUDE
-.Pokemon2:      password_group BUENA_MON,    10, HOOTHOOT, SPINARAK, DROWZEE
+.Pokemon1:      password_group BUENA_MON,    10, PIKACHU, PUNIMON, GEODUDE
+.Pokemon2:      password_group BUENA_MON,    10, POROMON, SPINARAK, DROWZEE
 .JohtoTowns:    password_group BUENA_STRING, 16, "New Bark Town@", "Cherrygrove City@", "Azalea Town@"
 .Types:         password_group BUENA_STRING,  6, "Flying@", "Bug@", "Grass@"
 .Moves:         password_group BUENA_MOVE,   12, TACKLE, GROWL, MUD_SLAP

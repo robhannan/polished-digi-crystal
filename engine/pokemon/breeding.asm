@@ -343,13 +343,13 @@ HatchEggs:
 	call SetSeenAndCaughtMon
 	pop bc
 
-	; If we hatched a Togepi, set the relevant Prof Elm event flag.
-	ld de, TOGEPI
+	; If we hatched a Demiveemon, set the relevant Prof Elm event flag.
+	ld de, DEMIVEEMON
 	call CompareSpeciesWithDE
-	jr nz, .nottogepi
-	eventflagset EVENT_TOGEPI_HATCHED
+	jr nz, .notdemiveemon
+	eventflagset EVENT_DEMIVEEMON_HATCHED
 
-.nottogepi
+.notdemiveemon
 	call GetPartyPokemonName
 
 	; Write the species name to replace "Egg" (or "Bad Egg" I suppose...).

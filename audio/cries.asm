@@ -4,15 +4,15 @@ Cry_Marill:
 	channel 6, Cry_Marill_Ch6
 	channel 8, Cry_Marill_Ch8
 
-Cry_Togepi:
+Cry_Demiveemon:
 	channel_count 2
-	channel 5, Cry_Togepi_Ch5
-	channel 6, Cry_Togepi_Ch6
+	channel 5, Cry_Demiveemon_Ch5
+	channel 6, Cry_Demiveemon_Ch6
 
-Cry_Togetic:
+Cry_Veemon:
 	channel_count 2
-	channel 5, Cry_Togetic_Ch5
-	channel 6, Cry_Togetic_Ch6
+	channel 5, Cry_Veemon_Ch5
+	channel 6, Cry_Veemon_Ch6
 
 Cry_Spinarak:
 	channel_count 3
@@ -26,11 +26,11 @@ Cry_Raikou:
 	channel 6, Cry_Raikou_Ch6
 	channel 8, Cry_Raikou_Ch8
 
-Cry_Hoothoot:
+Cry_Poromon:
 	channel_count 3
-	channel 5, Cry_Hoothoot_Ch5
-	channel 6, Cry_Hoothoot_Ch6
-	channel 8, Cry_Hoothoot_Ch8
+	channel 5, Cry_Poromon_Ch5
+	channel 6, Cry_Poromon_Ch6
+	channel 8, Cry_Poromon_Ch8
 
 Cry_Sentret:
 	channel_count 2
@@ -43,22 +43,22 @@ Cry_Slowking:
 	channel 6, Cry_Slowking_Ch6
 	channel 8, Cry_Slowking_Ch8
 
-Cry_Mareep:
+Cry_Flamedrmon:
 	channel_count 2
-	channel 5, Cry_Mareep_Ch5
-	channel 6, Cry_Mareep_Ch6
+	channel 5, Cry_Flamedrmon_Ch5
+	channel 6, Cry_Flamedrmon_Ch6
 
-Cry_Cyndaquil:
+Cry_Koromon:
 	channel_count 3
-	channel 5, Cry_Cyndaquil_Ch5
-	channel 6, Cry_Cyndaquil_Ch6
-	channel 8, Cry_Cyndaquil_Ch8
+	channel 5, Cry_Koromon_Ch5
+	channel 6, Cry_Koromon_Ch6
+	channel 8, Cry_Koromon_Ch8
 
-Cry_Chikorita:
+Cry_Tanemon:
 	channel_count 3
-	channel 5, Cry_Chikorita_Ch5
-	channel 6, Cry_Chikorita_Ch6
-	channel 8, Cry_Chikorita_Ch8
+	channel 5, Cry_Tanemon_Ch5
+	channel 6, Cry_Tanemon_Ch6
+	channel 8, Cry_Tanemon_Ch8
 
 Cry_Gligar:
 	channel_count 2
@@ -100,11 +100,11 @@ Cry_Typhlosion:
 	channel 6, Cry_Typhlosion_Ch6
 	channel 8, Cry_Typhlosion_Ch8
 
-Cry_Natu:
+Cry_Veedramon:
 	channel_count 3
-	channel 5, Cry_Natu_Ch5
-	channel 6, Cry_Natu_Ch6
-	channel 8, Cry_Natu_Ch8
+	channel 5, Cry_Veedramon_Ch5
+	channel 6, Cry_Veedramon_Ch6
+	channel 8, Cry_Veedramon_Ch8
 
 Cry_Teddiursa:
 	channel_count 3
@@ -124,11 +124,11 @@ Cry_Ampharos:
 	channel 6, Cry_Ampharos_Ch6
 	channel 8, Cry_Ampharos_Ch8
 
-Cry_Totodile:
+Cry_Bukamon:
 	channel_count 3
-	channel 5, Cry_Totodile_Ch5
-	channel 6, Cry_Totodile_Ch6
-	channel 8, Cry_Totodile_Ch8
+	channel 5, Cry_Bukamon_Ch5
+	channel 6, Cry_Bukamon_Ch6
+	channel 8, Cry_Bukamon_Ch8
 
 Cry_Bellossom:
 	channel_count 3
@@ -345,10 +345,10 @@ Cry_Marill_Ch8:
 	noise_note 10, 6, 2, 108
 	sound_ret
 
-Cry_Togepi_Ch5:
+Cry_Demiveemon_Ch5:
 	pitch_offset 2
-Cry_Togepi_Ch6:
-Cry_Togetic_branch_f3022:
+Cry_Demiveemon_Ch6:
+Cry_Veemon_branch_f3022:
 	duty_cycle_pattern 1, 1, 0, 2
 	square_note 4, 15, 1, 1942
 	square_note 4, 15, 1, 1837
@@ -356,12 +356,12 @@ Cry_Togetic_branch_f3022:
 	square_note 16, 15, 1, 1959
 	sound_ret
 
-Cry_Togetic_Ch5:
+Cry_Veemon_Ch5:
 	pitch_offset 2
-Cry_Togetic_Ch6:
-Cry_Togetic_branch_f3038:
-	sound_call Cry_Togetic_branch_f3022
-	sound_loop 2, Cry_Togetic_branch_f3038
+Cry_Veemon_Ch6:
+Cry_Veemon_branch_f3038:
+	sound_call Cry_Veemon_branch_f3022
+	sound_loop 2, Cry_Veemon_branch_f3038
 	square_note 14, 0, 0, 0
 	square_note 8, 15, 2, 1986
 	sound_ret
@@ -423,7 +423,7 @@ Cry_Raikou_Ch8:
 	noise_note 16, 13, 2, 79
 	sound_ret
 
-Cry_Hoothoot_Ch5:
+Cry_Poromon_Ch5:
 	duty_cycle_pattern 1, 2, 1, 2
 	square_note 4, 7, 8, 1616
 	square_note 4, 15, 8, 1632
@@ -435,19 +435,19 @@ Cry_Hoothoot_Ch5:
 	square_note 4, 15, 1, 1652
 	sound_ret
 
-Cry_Hoothoot_Ch6:
+Cry_Poromon_Ch6:
 	duty_cycle_pattern 0, 2, 0, 2
-Cry_Hoothoot_branch_f30fb:
+Cry_Poromon_branch_f30fb:
 	square_note 2, 10, 1, 1536
-	sound_loop 3, Cry_Hoothoot_branch_f30fb
-Cry_Hoothoot_branch_f3103:
+	sound_loop 3, Cry_Poromon_branch_f30fb
+Cry_Poromon_branch_f3103:
 	square_note 2, 10, 1, 1584
-	sound_loop 4, Cry_Hoothoot_branch_f3103
+	sound_loop 4, Cry_Poromon_branch_f3103
 	square_note 4, 10, 2, 1588
 	square_note 4, 9, 1, 1592
 	sound_ret
 
-Cry_Hoothoot_Ch8:
+Cry_Poromon_Ch8:
 	noise_note 1, 6, 8, 54
 	noise_note 16, 8, 8, 106
 	noise_note 1, 9, 8, 94
@@ -466,14 +466,14 @@ Cry_Sentret_branch_f312b:
 	square_note 8, 15, 1, 1824
 	sound_ret
 
-Cry_Mareep_Ch5:
+Cry_Flamedrmon_Ch5:
 	pitch_offset 32
 	duty_cycle 0
-	sound_jump Cry_Mareep_branch_f3145
+	sound_jump Cry_Flamedrmon_branch_f3145
 
-Cry_Mareep_Ch6:
+Cry_Flamedrmon_Ch6:
 	duty_cycle_pattern 0, 0, 0, 1
-Cry_Mareep_branch_f3145:
+Cry_Flamedrmon_branch_f3145:
 Cry_Gligar_branch_f3145:
 	square_note 4, 3, -2, 1853
 	square_note 6, 15, 8, 1890
@@ -481,30 +481,30 @@ Cry_Gligar_branch_f3145:
 	square_note 6, 15, 1, 1886
 	sound_ret
 
-Cry_Cyndaquil_Ch5:
+Cry_Koromon_Ch5:
 	pitch_offset 32
-Cry_Cyndaquil_Ch6:
+Cry_Koromon_Ch6:
 	duty_cycle 2
 	square_note 8, 2, -7, 263
-Cry_Cyndaquil_branch_f315f:
+Cry_Koromon_branch_f315f:
 	square_note 0, 14, 1, 1155
 	square_note 0, 5, 1, 1102
-	sound_loop 4, Cry_Cyndaquil_branch_f315f
-Cry_Cyndaquil_branch_f316b:
+	sound_loop 4, Cry_Koromon_branch_f315f
+Cry_Koromon_branch_f316b:
 	square_note 0, 14, 1, 986
 	square_note 1, 5, 1, 786
-	sound_loop 4, Cry_Cyndaquil_branch_f316b
+	sound_loop 4, Cry_Koromon_branch_f316b
 	sound_ret
 
-Cry_Cyndaquil_Ch8:
+Cry_Koromon_Ch8:
 Cry_Gligar_Ch8:
 	noise_note 8, 3, -7, 82
 	noise_note 32, 9, 3, 79
 	sound_ret
 
-Cry_Chikorita_Ch5:
+Cry_Tanemon_Ch5:
 	pitch_offset 32
-Cry_Chikorita_Ch6:
+Cry_Tanemon_Ch6:
 	duty_cycle_pattern 0, 2, 0, 1
 	square_note 2, 12, 8, 1601
 	square_note 2, 4, 8, 1601
@@ -513,7 +513,7 @@ Cry_Chikorita_Ch6:
 	square_note 4, 15, 1, 1931
 	sound_ret
 
-Cry_Chikorita_Ch8:
+Cry_Tanemon_Ch8:
 	noise_note 4, 9, 1, 16
 	noise_note 8, 9, 4, 3
 	sound_ret
@@ -666,7 +666,7 @@ Cry_Typhlosion_Ch8:
 	noise_note 32, 7, 5, 95
 	sound_ret
 
-Cry_Natu_Ch5:
+Cry_Veedramon_Ch5:
 	duty_cycle_pattern 3, 1, 3, 2
 Cry_Mantine_branch_f32e9:
 Cry_Remoraid_branch_f32e9:
@@ -680,7 +680,7 @@ Cry_Mantine_branch_f32f5:
 	sound_ret
 
 Cry_Mantine_branch_f3302:
-Cry_Natu_Ch6:
+Cry_Veedramon_Ch6:
 Cry_Remoraid_Ch6:
 	duty_cycle_pattern 3, 3, 0, 2
 	square_note 4, 15, 8, 1970
@@ -693,7 +693,7 @@ Cry_Mantine_branch_f3310:
 	sound_ret
 
 Cry_Mantine_branch_f331d:
-Cry_Natu_Ch8:
+Cry_Veedramon_Ch8:
 Cry_Remoraid_Ch8:
 	noise_note 4, 8, 8, 5
 	noise_note 4, 8, 8, 4
@@ -759,7 +759,7 @@ Cry_Ampharos_Ch8:
 	noise_note 24, 13, 2, 91
 	sound_ret
 
-Cry_Totodile_Ch5:
+Cry_Bukamon_Ch5:
 	duty_cycle_pattern 0, 3, 0, 2
 	square_note 8, 15, 8, 816
 	square_note 8, 15, 8, 832
@@ -768,7 +768,7 @@ Cry_Totodile_Ch5:
 	square_note 32, 11, 2, 1972
 	sound_ret
 
-Cry_Totodile_Ch6:
+Cry_Bukamon_Ch6:
 	duty_cycle_pattern 0, 1, 0, 2
 	square_note 8, 14, 8, 800
 	square_note 8, 14, 8, 808
@@ -777,7 +777,7 @@ Cry_Totodile_Ch6:
 	square_note 32, 7, 2, 1924
 	sound_ret
 
-Cry_Totodile_Ch8:
+Cry_Bukamon_Ch8:
 	noise_note 2, 11, -6, 73
 	noise_note 5, 11, -6, 58
 	noise_note 2, 11, -6, 41
@@ -986,11 +986,11 @@ Cry_Weedle:
 	channel 6, Cry_Weedle_Ch6
 	channel 8, Cry_Weedle_Ch8
 
-Cry_Caterpie:
+Cry_Wormmon:
 	channel_count 3
-	channel 5, Cry_Caterpie_Ch5
-	channel 6, Cry_Caterpie_Ch6
-	channel 8, Cry_Caterpie_Ch8
+	channel 5, Cry_Wormmon_Ch5
+	channel 6, Cry_Wormmon_Ch6
+	channel 8, Cry_Wormmon_Ch8
 
 Cry_Ekans:
 	channel_count 3
@@ -1058,11 +1058,11 @@ Cry_Psyduck:
 	channel 6, Cry_Psyduck_Ch6
 	channel 8, Cry_Psyduck_Ch8
 
-Cry_Rattata:
+Cry_Punimon:
 	channel_count 3
-	channel 5, Cry_Rattata_Ch5
-	channel 6, Cry_Rattata_Ch6
-	channel 8, Cry_Rattata_Ch8
+	channel 5, Cry_Punimon_Ch5
+	channel 6, Cry_Punimon_Ch6
+	channel 8, Cry_Punimon_Ch8
 
 Cry_Vileplume:
 	channel_count 3
@@ -1660,21 +1660,21 @@ Cry_Clefairy_Ch6:
 Cry_Clefairy_Ch8:
 	sound_ret
 
-Cry_Caterpie_Ch5:
+Cry_Wormmon_Ch5:
 	duty_cycle_pattern 3, 3, 0, 0
 	square_note 15, 13, 7, 1920
 	square_note 4, 14, 6, 1952
 	square_note 15, 13, 2, 1856
 	sound_ret
 
-Cry_Caterpie_Ch6:
+Cry_Wormmon_Ch6:
 	duty_cycle_pattern 1, 1, 2, 2
 	square_note 15, 12, 7, 1875
 	square_note 5, 11, 6, 1906
 	square_note 15, 12, 2, 1809
 	sound_ret
 
-Cry_Caterpie_Ch8:
+Cry_Wormmon_Ch8:
 	noise_note 13, 15, 6, 76
 	noise_note 4, 14, 6, 60
 	noise_note 15, 15, 2, 76
@@ -2057,7 +2057,7 @@ Cry_Psyduck_Ch6:
 Cry_Psyduck_Ch8:
 	sound_ret
 
-Cry_Rattata_Ch5:
+Cry_Punimon_Ch5:
 	duty_cycle_pattern 0, 1, 0, 1
 	square_note 2, 3, -5, 897
 	square_note 7, 15, 5, 1537
@@ -2065,7 +2065,7 @@ Cry_Rattata_Ch5:
 	square_note 8, 9, 1, 897
 	sound_ret
 
-Cry_Rattata_Ch6:
+Cry_Punimon_Ch6:
 	duty_cycle_pattern 3, 2, 3, 2
 	square_note 2, 3, -6, 1456
 	square_note 7, 13, 5, 1885
@@ -2073,7 +2073,7 @@ Cry_Rattata_Ch6:
 	square_note 8, 6, 1, 1456
 	sound_ret
 
-Cry_Rattata_Ch8:
+Cry_Punimon_Ch8:
 	noise_note 2, 9, 2, 73
 	noise_note 7, 11, 5, 41
 	noise_note 1, 10, 2, 57

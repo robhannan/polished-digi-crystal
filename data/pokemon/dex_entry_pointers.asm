@@ -10,7 +10,7 @@ PokedexDataPointerTable:
 	dba SquirtlePokedexEntry
 	dba WartortlePokedexEntry
 	dba BlastoisePokedexEntry
-	dba CaterpiePokedexEntry
+	dba WormmonPokedexEntry
 	dba MetapodPokedexEntry
 	dba ButterfreePokedexEntry
 	dba WeedlePokedexEntry
@@ -19,8 +19,8 @@ PokedexDataPointerTable:
 	dba PidgeyPokedexEntry
 	dba PidgeottoPokedexEntry
 	dba PidgeotPokedexEntry
-	dba RattataPlainPokedexEntry
-	dba RaticatePlainPokedexEntry
+	dba PunimonPlainPokedexEntry
+	dba TsunomonPlainPokedexEntry
 	dba SpearowPokedexEntry
 	dba FearowPokedexEntry
 	dba EkansPokedexEntry
@@ -92,9 +92,9 @@ PokedexDataPointerTable:
 	dba MukPlainPokedexEntry
 	dba ShellderPokedexEntry
 	dba CloysterPokedexEntry
-	dba GastlyPokedexEntry
-	dba HaunterPokedexEntry
-	dba GengarPokedexEntry
+	dba TsumemonPokedexEntry
+	dba KeramonPokedexEntry
+	dba InfermonPokedexEntry
 	dba OnixPokedexEntry
 	dba DrowzeePokedexEntry
 	dba HypnoPokedexEntry
@@ -152,18 +152,18 @@ PokedexDataPointerTable:
 	dba DragonitePokedexEntry
 	dba MewtwoPlainPokedexEntry
 	dba MewPokedexEntry
-	dba ChikoritaPokedexEntry
-	dba BayleefPokedexEntry
-	dba MeganiumPokedexEntry
-	dba CyndaquilPokedexEntry
-	dba QuilavaPokedexEntry
+	dba TanemonPokedexEntry
+	dba PalmonPokedexEntry
+	dba TogemonPokedexEntry
+	dba KoromonPokedexEntry
+	dba AgumonPokedexEntry
 	dba TyphlosionPlainPokedexEntry
-	dba TotodilePokedexEntry
-	dba CroconawPokedexEntry
+	dba BukamonPokedexEntry
+	dba GomamonPokedexEntry
 	dba FeraligatrPokedexEntry
 	dba SentretPokedexEntry
 	dba FurretPokedexEntry
-	dba HoothootPokedexEntry
+	dba PoromonPokedexEntry
 	dba NoctowlPokedexEntry
 	dba LedybaPokedexEntry
 	dba LedianPokedexEntry
@@ -175,12 +175,12 @@ PokedexDataPointerTable:
 	dba PichuPokedexEntry
 	dba CleffaPokedexEntry
 	dba IgglybuffPokedexEntry
-	dba TogepiPokedexEntry
-	dba TogeticPokedexEntry
-	dba NatuPokedexEntry
-	dba XatuPokedexEntry
-	dba MareepPokedexEntry
-	dba FlaaffyPokedexEntry
+	dba DemiveemonPokedexEntry
+	dba VeemonPokedexEntry
+	dba VeedramonPokedexEntry
+	dba ExveemonPokedexEntry
+	dba FlamedrmonPokedexEntry
+	dba RaidramonPokedexEntry
 	dba AmpharosPokedexEntry
 	dba BellossomPokedexEntry
 	dba MarillPokedexEntry
@@ -300,8 +300,8 @@ PokedexDataPointerTable:
 
 	dba DudunsparcePokedexEntry
 
-	dba RattataAlolanPokedexEntry
-	dba RaticateAlolanPokedexEntry
+	dba PunimonAlolanPokedexEntry
+	dba TsunomonAlolanPokedexEntry
 	dba RaichuAlolanPokedexEntry
 	dba SandshrewAlolanPokedexEntry
 	dba SandslashAlolanPokedexEntry

@@ -235,7 +235,7 @@ CloudNineDescription:
 	done
 
 CompoundEyesDescription:
-	text "Boosts the Poké-"
+	text "Boosts the Digi-"
 	next "mon's accuracy."
 	done
 
@@ -718,7 +718,7 @@ WeakArmorDescription:
 	done
 
 LightMetalDescription:
-	text "Halves the Poké-"
+	text "Halves the Digi-"
 	next "mon's weight."
 	done
 

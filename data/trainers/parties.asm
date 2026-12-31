@@ -25,7 +25,7 @@ CalGroup:
 	def_trainer 1, "Cal"
 	tr_mon 60, TYPHLOSION @ QUICK_CLAW
 		tr_moves SUNNY_DAY, THUNDERPUNCH, FLAMETHROWER, SUBSTITUTE
-	tr_mon 60, MEGANIUM @ SITRUS_BERRY
+	tr_mon 60, TOGEMON @ SITRUS_BERRY
 		tr_moves GIGA_DRAIN, PROTECT, LEECH_SEED, TOXIC
 	tr_mon 60, FERALIGATR @ LUM_BERRY
 		tr_moves SURF, CRUNCH, ICE_PUNCH, ROCK_SLIDE
@@ -43,7 +43,7 @@ CarrieGroup:
 
 	def_trainer_class CARRIE
 	def_trainer 1, "Carrie"
-	tr_mon 60, MEGANIUM @ SITRUS_BERRY
+	tr_mon 60, TOGEMON @ SITRUS_BERRY
 		tr_moves GIGA_DRAIN, PROTECT, LEECH_SEED, TOXIC
 	tr_mon 60, TYPHLOSION @ QUICK_CLAW
 		tr_moves SUNNY_DAY, THUNDERPUNCH, FLAMETHROWER, SUBSTITUTE
@@ -65,7 +65,7 @@ JackyGroup:
 	def_trainer 1, "Jacky"
 	tr_mon 60, FERALIGATR @ LUM_BERRY
 		tr_moves SURF, CRUNCH, ICE_PUNCH, ROCK_SLIDE
-	tr_mon 60, MEGANIUM @ SITRUS_BERRY
+	tr_mon 60, TOGEMON @ SITRUS_BERRY
 		tr_moves GIGA_DRAIN, PROTECT, LEECH_SEED, TOXIC
 	tr_mon 60, TYPHLOSION @ QUICK_CLAW
 		tr_moves SUNNY_DAY, THUNDERPUNCH, FLAMETHROWER, SUBSTITUTE
@@ -83,7 +83,7 @@ EunaGroup:
 
 	def_trainer_class EUNA
 	def_trainer 1, "Euna"
-	tr_mon 60, MEGANIUM @ SITRUS_BERRY
+	tr_mon 60, TOGEMON @ SITRUS_BERRY
 		tr_moves GIGA_DRAIN, PROTECT, LEECH_SEED, TOXIC
 	tr_mon 60, TYPHLOSION @ QUICK_CLAW
 		tr_moves SUNNY_DAY, THUNDERPUNCH, FLAMETHROWER, SUBSTITUTE
@@ -103,11 +103,11 @@ FalknerGroup:
 
 	def_trainer_class FALKNER
 	def_trainer 1, "Falkner"
-	tr_mon 10, NATU, MALE
+	tr_mon 10, VEEDRAMON, MALE
 		tr_extra SYNCHRONIZE
 		tr_evs 32 HP
 		tr_moves PECK, LEER, NIGHT_SHADE, MUD_SLAP
-	tr_mon 11, HOOTHOOT, MALE
+	tr_mon 11, POROMON, MALE
 		tr_extra INSOMNIA
 		tr_evs 32 HP
 		tr_moves TACKLE, HYPNOSIS, PECK, CONFUSION
@@ -259,12 +259,12 @@ MortyGroup:
 
 	def_trainer_class MORTY
 	def_trainer 1, "Morty"
-	tr_mon 24, HAUNTER, MALE
+	tr_mon 24, KERAMON, MALE
 		tr_extra LEVITATE
 		tr_evs 64 Atk, 64 Spe
 		tr_moves HYPNOSIS, ICE_PUNCH, NIGHT_SHADE, SHADOW_CLAW
 if DEF(FAITHFUL)
-	tr_mon 24, HAUNTER, MALE
+	tr_mon 24, KERAMON, MALE
 		tr_extra LEVITATE
 		tr_evs 64 SAt, 64 Spe
 		tr_moves HYPNOSIS, CONFUSE_RAY, DISABLE, SHADOW_BALL
@@ -278,7 +278,7 @@ endc
 		tr_extra LEVITATE
 		tr_evs 64 SAt, 64 Spe
 		tr_moves DISARM_VOICE, DARK_PULSE, NASTY_PLOT, SHADOW_BALL
-	tr_mon 26, GENGAR @ WIDE_LENS, MALE
+	tr_mon 26, INFERMON @ WIDE_LENS, MALE
 if DEF(FAITHFUL)
 		tr_extra CURSED_BODY
 else
@@ -306,7 +306,7 @@ endc
 		tr_evs 4 HP, 252 SAt, 252 Spe
 		tr_moves SHADOW_BALL, THUNDERBOLT, DAZZLINGLEAM, NASTY_PLOT
 if DEF(FAITHFUL)
-	tr_mon 74, HAUNTER @ FOCUS_SASH, MALE
+	tr_mon 74, KERAMON @ FOCUS_SASH, MALE
 		tr_extra LEVITATE, SPE_UP_ATK_DOWN
 		tr_evs 4 HP, 252 SAt, 252 Spe
 		tr_moves DISABLE, SHADOW_BALL, DESTINY_BOND, PAIN_SPLIT
@@ -316,7 +316,7 @@ else
 		tr_evs 252 HP, 4 Def, 252 SAt
 		tr_moves MOONBLAST, AIR_SLASH, SHADOW_BALL, HURRICANE
 endc
-	tr_mon 75, GENGAR @ SPELL_TAG, MALE
+	tr_mon 75, INFERMON @ SPELL_TAG, MALE
 		tr_extra SHADOW_TAG, SPE_UP_ATK_DOWN
 		tr_evs 252 SAt, 4 Def, 252 Spe
 		tr_moves DISABLE, SHADOW_BALL, SLUDGE_BOMB, DESTINY_BOND
@@ -604,7 +604,7 @@ WillGroup:
 		tr_extra OWN_TEMPO
 		tr_evs 144 HP, 144 SDf
 		tr_moves SURF, CALM_MIND, FLAMETHROWER, PSYCHIC_M
-	tr_mon 51, XATU @ LEFTOVERS, MALE
+	tr_mon 51, EXVEEMON @ LEFTOVERS, MALE
 		tr_extra SYNCHRONIZE
 		tr_evs 4 HP, 252 SAt
 		tr_moves AIR_SLASH, CONFUSE_RAY, GIGA_DRAIN, FUTURE_SIGHT
@@ -631,7 +631,7 @@ WillGroup:
 		tr_extra DEF_UP_ATK_DOWN
 		tr_evs 252 HP, 4 SAt, 252 Def
 		tr_moves SURF, PSYCHIC_M, CALM_MIND, RECOVER
-	tr_mon 70, XATU @ LEFTOVERS, MALE
+	tr_mon 70, EXVEEMON @ LEFTOVERS, MALE
 		tr_extra SPE_UP_ATK_DOWN
 		tr_evs 252 HP, 4 SAt, 252 Spe
 		tr_moves RECOVER, FUTURE_SIGHT, DAZZLINGLEAM, CALM_MIND
@@ -772,7 +772,7 @@ KarenGroup:
 		tr_extra PRESSURE
 		tr_evs 252 Atk, 132 Spe
 		tr_moves SWORDS_DANCE, SCREECH, NIGHT_SLASH, ICE_PUNCH
-	tr_mon 55, GENGAR @ SPELL_TAG, FEMALE
+	tr_mon 55, INFERMON @ SPELL_TAG, FEMALE
 		tr_extra CURSED_BODY
 		tr_evs 252 SAt, 132 Spe
 		tr_moves SHADOW_BALL, WILL_O_WISP, CURSE, DESTINY_BOND
@@ -803,7 +803,7 @@ else
 endc
 		tr_evs 252 Atk, 4 Def, 252 Spe
 		tr_moves SWORDS_DANCE, ICE_SHARD, BITE, ICICLE_CRASH
-	tr_mon 74, GENGAR @ BLACK_SLUDGE, FEMALE
+	tr_mon 74, INFERMON @ BLACK_SLUDGE, FEMALE
 if DEF(FAITHFUL)
 		tr_extra CURSED_BODY, SPE_UP_ATK_DOWN
 else
@@ -1466,7 +1466,7 @@ LeafGroup:
 
 	def_trainer_class LEAF
 	def_trainer 1, "Green"
-	tr_mon 96, GENGAR @ BLACK_SLUDGE, FEMALE
+	tr_mon 96, INFERMON @ BLACK_SLUDGE, FEMALE
 if DEF(FAITHFUL)
 		tr_extra CURSED_BODY, SPE_UP_ATK_DOWN
 else
@@ -1519,18 +1519,18 @@ Rival0Group:
 
 	def_trainer_class RIVAL0
 	def_trainer 1, "boy"
-	tr_mon 4, RATTATA
-	tr_mon 5, CHIKORITA @ ORAN_BERRY
+	tr_mon 4, PUNIMON
+	tr_mon 5, TANEMON @ ORAN_BERRY
 	end_trainer
 
 	def_trainer 2, "boy"
-	tr_mon 4, RATTATA
-	tr_mon 5, CYNDAQUIL @ ORAN_BERRY
+	tr_mon 4, PUNIMON
+	tr_mon 5, KOROMON @ ORAN_BERRY
 	end_trainer
 
 	def_trainer 3, "boy"
-	tr_mon 4, RATTATA
-	tr_mon 5, TOTODILE @ ORAN_BERRY
+	tr_mon 4, PUNIMON
+	tr_mon 5, BUKAMON @ ORAN_BERRY
 	end_trainer
 
 
@@ -1540,7 +1540,7 @@ Rival1Group:
 	; For EV spreads, keep continuity until pre-E4 (need Surf to lose EVs).
 	def_trainer_class RIVAL1
 	def_trainer RIVAL1_4, "<RIVAL>"
-	tr_mon 14, GASTLY, MALE
+	tr_mon 14, TSUMEMON, MALE
 		tr_extra LEVITATE
 		tr_evs 72 Spe
 		tr_moves LICK, DISABLE, MEAN_LOOK, CURSE
@@ -1552,14 +1552,14 @@ Rival1Group:
 		tr_extra STURDY
 		tr_evs 72 HP
 		tr_moves DEFENSE_CURL, ROLLOUT, MAGNITUDE, RAPID_SPIN
-	tr_mon 18, BAYLEEF @ ORAN_BERRY, MALE
+	tr_mon 18, PALMON @ ORAN_BERRY, MALE
 		tr_extra OVERGROW
 		tr_evs 72 Atk
 		tr_moves RAZOR_LEAF, POISONPOWDER, HEALINGLIGHT, REFLECT ; No Light Screen
 	end_trainer
 
 	def_trainer RIVAL1_5, "<RIVAL>"
-	tr_mon 14, GASTLY, MALE
+	tr_mon 14, TSUMEMON, MALE
 		tr_extra LEVITATE
 		tr_evs 72 Spe
 		tr_moves LICK, DISABLE, MEAN_LOOK, CURSE
@@ -1571,14 +1571,14 @@ Rival1Group:
 		tr_extra STURDY
 		tr_evs 72 HP
 		tr_moves DEFENSE_CURL, ROLLOUT, MAGNITUDE, RAPID_SPIN
-	tr_mon 18, QUILAVA @ ORAN_BERRY, MALE
+	tr_mon 18, AGUMON @ ORAN_BERRY, MALE
 		tr_extra BLAZE
 		tr_evs 72 SAt
 		tr_moves QUICK_ATTACK, EMBER, SMOKESCREEN, LEER
 	end_trainer
 
 	def_trainer RIVAL1_6, "<RIVAL>"
-	tr_mon 14, GASTLY, MALE
+	tr_mon 14, TSUMEMON, MALE
 		tr_extra LEVITATE
 		tr_evs 72 Spe
 		tr_moves LICK, DISABLE, MEAN_LOOK, CURSE
@@ -1590,14 +1590,14 @@ Rival1Group:
 		tr_extra STURDY
 		tr_evs 72 HP
 		tr_moves DEFENSE_CURL, ROLLOUT, MAGNITUDE, RAPID_SPIN
-	tr_mon 18, CROCONAW @ ORAN_BERRY, MALE
+	tr_mon 18, GOMAMON @ ORAN_BERRY, MALE
 		tr_extra TORRENT
 		tr_evs 72 Spe
 		tr_moves WATER_GUN, RAGE, BITE, LEER
 	end_trainer
 
 	def_trainer RIVAL1_7, "<RIVAL>"
-	tr_mon 20, HAUNTER, MALE
+	tr_mon 20, KERAMON, MALE
 		tr_extra LEVITATE
 		tr_evs 104 Spe
 		tr_moves LICK, CONFUSE_RAY, MEAN_LOOK, CURSE
@@ -1613,14 +1613,14 @@ Rival1Group:
 		tr_extra INNER_FOCUS
 		tr_evs 104 Spe
 		tr_moves ABSORB, SUPERSONIC, BITE, CONFUSE_RAY
-	tr_mon 22, BAYLEEF @ ORAN_BERRY, MALE
+	tr_mon 22, PALMON @ ORAN_BERRY, MALE
 		tr_extra OVERGROW
 		tr_evs 72 Atk, 32 SAt
 		tr_moves REFLECT, RAZOR_LEAF, POISONPOWDER, DISARM_VOICE
 	end_trainer
 
 	def_trainer RIVAL1_8, "<RIVAL>"
-	tr_mon 20, HAUNTER, MALE
+	tr_mon 20, KERAMON, MALE
 		tr_extra LEVITATE
 		tr_evs 104 Spe
 		tr_moves LICK, CONFUSE_RAY, MEAN_LOOK, CURSE
@@ -1636,14 +1636,14 @@ Rival1Group:
 		tr_extra INNER_FOCUS
 		tr_evs 104 Spe
 		tr_moves ABSORB, SUPERSONIC, BITE, CONFUSE_RAY
-	tr_mon 22, QUILAVA @ ORAN_BERRY, MALE
+	tr_mon 22, AGUMON @ ORAN_BERRY, MALE
 		tr_extra BLAZE
 		tr_evs 72 SAt, 32 Spe
 		tr_moves LEER, SMOKESCREEN, EMBER, QUICK_ATTACK
 	end_trainer
 
 	def_trainer RIVAL1_9, "<RIVAL>"
-	tr_mon 20, HAUNTER, MALE
+	tr_mon 20, KERAMON, MALE
 		tr_extra LEVITATE
 		tr_evs 104 Spe
 		tr_moves LICK, CONFUSE_RAY, MEAN_LOOK, CURSE
@@ -1659,7 +1659,7 @@ Rival1Group:
 		tr_extra INNER_FOCUS
 		tr_evs 104 Spe
 		tr_moves ABSORB, SUPERSONIC, BITE, CONFUSE_RAY
-	tr_mon 22, CROCONAW @ ORAN_BERRY, MALE
+	tr_mon 22, GOMAMON @ ORAN_BERRY, MALE
 		tr_extra TORRENT
 		tr_evs 32 Atk, 72 Spe
 		tr_moves LEER, RAGE, WATER_GUN, BITE
@@ -1674,7 +1674,7 @@ Rival1Group:
 		tr_extra MAGNET_PULL
 		tr_evs 116 SAt, 116 Spe
 		tr_moves TRI_ATTACK, THUNDERBOLT, FLASH_CANNON, THUNDER_WAVE
-	tr_mon 39, HAUNTER, MALE
+	tr_mon 39, KERAMON, MALE
 		tr_extra LEVITATE
 		tr_evs 232 Spe
 		tr_moves PAIN_SPLIT, MEAN_LOOK, CONFUSE_RAY, SHADOW_BALL
@@ -1682,7 +1682,7 @@ Rival1Group:
 		tr_extra INNER_FOCUS
 		tr_evs 232 Atk
 		tr_moves SLASH, ICE_PUNCH, HONE_CLAWS, FEINT_ATTACK
-	tr_mon 43, MEGANIUM @ SITRUS_BERRY, MALE
+	tr_mon 43, TOGEMON @ SITRUS_BERRY, MALE
 		tr_extra OVERGROW
 		tr_evs 72 Atk, 160 SAt ; Still has some Atk EVs for continuity
 		tr_moves REFLECT, LIGHT_SCREEN, PETAL_DANCE, ANCIENTPOWER
@@ -1697,7 +1697,7 @@ Rival1Group:
 		tr_extra MAGNET_PULL
 		tr_evs 116 SAt, 116 Spe
 		tr_moves TRI_ATTACK, THUNDERBOLT, FLASH_CANNON, THUNDER_WAVE
-	tr_mon 39, HAUNTER, MALE
+	tr_mon 39, KERAMON, MALE
 		tr_extra LEVITATE
 		tr_evs 232 Spe
 		tr_moves PAIN_SPLIT, MEAN_LOOK, CONFUSE_RAY, SHADOW_BALL
@@ -1720,7 +1720,7 @@ Rival1Group:
 		tr_extra MAGNET_PULL
 		tr_evs 116 SAt, 116 Spe
 		tr_moves TRI_ATTACK, THUNDERBOLT, FLASH_CANNON, THUNDER_WAVE
-	tr_mon 39, HAUNTER, MALE
+	tr_mon 39, KERAMON, MALE
 		tr_extra LEVITATE
 		tr_evs 232 Spe
 		tr_moves PAIN_SPLIT, MEAN_LOOK, CONFUSE_RAY, SHADOW_BALL
@@ -1747,7 +1747,7 @@ Rival1Group:
 		tr_extra MAGNET_PULL
 		tr_evs 144 HP, 144 SAt
 		tr_moves THUNDERBOLT, TRI_ATTACK, THUNDER_WAVE, FLASH_CANNON
-	tr_mon 46, GENGAR @ SPELL_TAG, MALE
+	tr_mon 46, INFERMON @ SPELL_TAG, MALE
 		tr_extra CURSED_BODY
 		tr_evs 144 SAt, 144 Spe
 		tr_moves MEAN_LOOK, DARK_PULSE, SHADOW_BALL, CONFUSE_RAY
@@ -1755,7 +1755,7 @@ Rival1Group:
 		tr_extra SYNCHRONIZE
 		tr_evs 144 SAt, 144 Spe
 		tr_moves DISABLE, PSYCHIC_M, RECOVER, SHADOW_BALL
-	tr_mon 49, MEGANIUM @ SITRUS_BERRY, MALE
+	tr_mon 49, TOGEMON @ SITRUS_BERRY, MALE
 		tr_extra OVERGROW
 		tr_evs 144 HP, 144 SAt
 		tr_moves REFLECT, LIGHT_SCREEN, ENERGY_BALL, ANCIENTPOWER
@@ -1774,7 +1774,7 @@ def_trainer RIVAL1_14, "<RIVAL>"
 		tr_extra MAGNET_PULL
 		tr_evs 144 HP, 144 SAt
 		tr_moves THUNDERBOLT, TRI_ATTACK, THUNDER_WAVE, FLASH_CANNON
-	tr_mon 46, GENGAR @ SPELL_TAG, MALE
+	tr_mon 46, INFERMON @ SPELL_TAG, MALE
 		tr_extra CURSED_BODY
 		tr_evs 144 SAt, 144 Spe
 		tr_moves MEAN_LOOK, DARK_PULSE, SHADOW_BALL, CONFUSE_RAY
@@ -1801,7 +1801,7 @@ def_trainer RIVAL1_15, "<RIVAL>"
 		tr_extra MAGNET_PULL
 		tr_evs 144 HP, 144 SAt
 		tr_moves THUNDERBOLT, TRI_ATTACK, THUNDER_WAVE, FLASH_CANNON
-	tr_mon 46, GENGAR @ SPELL_TAG, MALE
+	tr_mon 46, INFERMON @ SPELL_TAG, MALE
 		tr_extra CURSED_BODY
 		tr_evs 144 SAt, 144 Spe
 		tr_moves MEAN_LOOK, DARK_PULSE, SHADOW_BALL, CONFUSE_RAY
@@ -1837,7 +1837,7 @@ else
 endc
 		tr_evs 252 SAt, 204 HP
 		tr_moves TRI_ATTACK, THUNDERBOLT, THUNDER_WAVE, FLASH_CANNON
-	tr_mon 63, GENGAR @ SPELL_TAG, MALE
+	tr_mon 63, INFERMON @ SPELL_TAG, MALE
 		tr_extra CURSED_BODY, SPE_UP_ATK_DOWN
 		tr_evs 252 SAt, 204 Spe
 		tr_moves MEAN_LOOK, CURSE, SHADOW_BALL, SLUDGE_BOMB
@@ -1845,7 +1845,7 @@ endc
 		tr_extra SATK_UP_ATK_DOWN
 		tr_evs 252 SAt, 204 Spe
 		tr_moves DISABLE, RECOVER, SHADOW_BALL, PSYCHIC_M
-	tr_mon 65, MEGANIUM @ MIRACLE_SEED, MALE
+	tr_mon 65, TOGEMON @ MIRACLE_SEED, MALE
 		tr_extra ATK_UP_SATK_DOWN
 		tr_evs 252 Atk, 204 Spe
 		tr_moves SEED_BOMB, EARTHQUAKE, BODY_SLAM, LIGHT_SCREEN
@@ -1868,7 +1868,7 @@ else
 endc
 		tr_evs 252 SAt, 204 HP
 		tr_moves TRI_ATTACK, THUNDERBOLT, THUNDER_WAVE, FLASH_CANNON
-	tr_mon 63, GENGAR @ SPELL_TAG, MALE
+	tr_mon 63, INFERMON @ SPELL_TAG, MALE
 		tr_extra CURSED_BODY, SPE_UP_ATK_DOWN
 		tr_evs 252 SAt, 204 Spe
 		tr_moves MEAN_LOOK, CURSE, SHADOW_BALL, SLUDGE_BOMB
@@ -1899,7 +1899,7 @@ else
 endc
 		tr_evs 252 SAt, 204 HP
 		tr_moves TRI_ATTACK, THUNDERBOLT, THUNDER_WAVE, FLASH_CANNON
-	tr_mon 63, GENGAR @ SPELL_TAG, MALE
+	tr_mon 63, INFERMON @ SPELL_TAG, MALE
 		tr_extra CURSED_BODY, SPE_UP_ATK_DOWN
 		tr_evs 252 SAt, 204 Spe
 		tr_moves MEAN_LOOK, CURSE, SHADOW_BALL, SLUDGE_BOMB
@@ -1930,7 +1930,7 @@ else
 endc
 		tr_evs 252 HP, 4 Def, 252 SAt
 		tr_moves VOLT_SWITCH, THUNDERBOLT, FLASH_CANNON, TRI_ATTACK
-	tr_mon 70, GENGAR @ EXPERT_BELT, MALE
+	tr_mon 70, INFERMON @ EXPERT_BELT, MALE
 if DEF(FAITHFUL)
 		tr_extra CURSED_BODY, SPE_UP_ATK_DOWN
 else
@@ -1942,7 +1942,7 @@ endc
 		tr_extra MAGIC_GUARD, SPE_UP_ATK_DOWN
 		tr_evs 252 SAt, 4 Def, 252 Spe
 		tr_moves PSYCHIC_M, TRI_ATTACK, FOCUS_BLAST, RECOVER
-	tr_mon 72, MEGANIUM @ LEFTOVERS, MALE, MALE
+	tr_mon 72, TOGEMON @ LEFTOVERS, MALE, MALE
 if DEF(FAITHFUL)
 		tr_extra LEAF_GUARD, ATK_UP_SATK_DOWN
 else
@@ -1969,7 +1969,7 @@ else
 endc
 		tr_evs 252 HP, 4 Def, 252 SAt
 		tr_moves VOLT_SWITCH, THUNDERBOLT, FLASH_CANNON, TRI_ATTACK
-	tr_mon 70, GENGAR @ EXPERT_BELT, MALE
+	tr_mon 70, INFERMON @ EXPERT_BELT, MALE
 if DEF(FAITHFUL)
 		tr_extra CURSED_BODY, SPE_UP_ATK_DOWN
 else
@@ -2004,7 +2004,7 @@ else
 endc
 		tr_evs 252 HP, 4 Def, 252 SAt
 		tr_moves VOLT_SWITCH, THUNDERBOLT, FLASH_CANNON, TRI_ATTACK
-	tr_mon 70, GENGAR @ EXPERT_BELT, MALE
+	tr_mon 70, INFERMON @ EXPERT_BELT, MALE
 if DEF(FAITHFUL)
 		tr_extra CURSED_BODY, SPE_UP_ATK_DOWN
 else
@@ -2028,15 +2028,15 @@ Lyra1Group:
 
 	def_trainer_class LYRA1
 	def_trainer LYRA1_1, "Lyra"
-	tr_mon 5, "Chicory", CHIKORITA
+	tr_mon 5, "Chicory", TANEMON
 	end_trainer
 
 	def_trainer LYRA1_2, "Lyra"
-	tr_mon 5, "Cinder", CYNDAQUIL
+	tr_mon 5, "Cinder", KOROMON
 	end_trainer
 
 	def_trainer LYRA1_3, "Lyra"
-	tr_mon 5, "Toto", TOTODILE
+	tr_mon 5, "Toto", BUKAMON
 	end_trainer
 
 	def_trainer LYRA1_4, "Lyra"
@@ -2046,10 +2046,10 @@ Lyra1Group:
 	tr_mon 17, MARILL
 		tr_evs 72 Atk
 		tr_moves DEFENSE_CURL, ROLLOUT, BUBBLE_BEAM, DIZZY_PUNCH ; default for level
-	tr_mon 15, MAREEP
+	tr_mon 15, FLAMEDRMON
 		tr_evs 36 HP, 36 SAt
 		tr_moves THUNDER_WAVE, THUNDERSHOCK, MUD_SLAP, SPARK ; default for level
-	tr_mon 18, "Chicory", BAYLEEF @ ORAN_BERRY
+	tr_mon 18, "Chicory", PALMON @ ORAN_BERRY
 		tr_evs 72 HP
 		tr_moves RAZOR_LEAF, POISONPOWDER, HEALINGLIGHT, REFLECT ; No Light Screen
 	end_trainer
@@ -2059,9 +2059,9 @@ Lyra1Group:
 		tr_evs 36 HP, 36 Spe
 	tr_mon 17, SUNKERN
 		tr_evs 36 SAt, 36 Spe
-	tr_mon 15, MAREEP
+	tr_mon 15, FLAMEDRMON
 		tr_evs 36 HP, 36 SAt
-	tr_mon 18, "Cinder", QUILAVA @ ORAN_BERRY
+	tr_mon 18, "Cinder", AGUMON @ ORAN_BERRY
 		tr_evs 72 Spe
 	end_trainer
 
@@ -2070,9 +2070,9 @@ Lyra1Group:
 		tr_evs 36 HP, 36 Spe
 	tr_mon 17, GROWLITHE
 		tr_evs 36 HP, 36 Atk
-	tr_mon 15, MAREEP
+	tr_mon 15, FLAMEDRMON
 		tr_evs 36 HP, 36 SAt
-	tr_mon 18, "Toto", CROCONAW @ ORAN_BERRY
+	tr_mon 18, "Toto", GOMAMON @ ORAN_BERRY
 		tr_evs 72 Atk
 	end_trainer
 
@@ -2083,9 +2083,9 @@ Lyra1Group:
 		tr_evs 100 HP, 100 Atk
 	tr_mon 34, AZUMARILL
 		tr_evs 200 Atk
-	tr_mon 32, FLAAFFY
+	tr_mon 32, RAIDRAMON
 		tr_evs 100 HP, 100 SAt
-	tr_mon 37, "Chicory", BAYLEEF @ ORAN_BERRY
+	tr_mon 37, "Chicory", PALMON @ ORAN_BERRY
 		tr_evs 200 HP
 	end_trainer
 
@@ -2096,9 +2096,9 @@ Lyra1Group:
 		tr_evs 100 SAt, 100 Spe
 	tr_mon 34, AZUMARILL
 		tr_evs 200 Atk
-	tr_mon 32, FLAAFFY
+	tr_mon 32, RAIDRAMON
 		tr_evs 100 HP, 100 SAt
-	tr_mon 37, "Cinder", QUILAVA @ ORAN_BERRY
+	tr_mon 37, "Cinder", AGUMON @ ORAN_BERRY
 		tr_evs 200 Spe
 	end_trainer
 
@@ -2109,9 +2109,9 @@ Lyra1Group:
 		tr_evs 100 SAt, 100 Spe
 	tr_mon 34, GROWLITHE
 		tr_evs 100 HP, 100 Atk
-	tr_mon 32, FLAAFFY
+	tr_mon 32, RAIDRAMON
 		tr_evs 100 HP, 100 SAt
-	tr_mon 37, "Toto", CROCONAW @ ORAN_BERRY
+	tr_mon 37, "Toto", GOMAMON @ ORAN_BERRY
 		tr_evs 200 Atk
 	end_trainer
 
@@ -2126,7 +2126,7 @@ Lyra1Group:
 		tr_evs 252 Atk, 12 Spe
 	tr_mon 46, AMPHAROS
 		tr_evs 132 HP, 132 SAt
-	tr_mon 47, "Chicory", MEGANIUM @ SITRUS_BERRY
+	tr_mon 47, "Chicory", TOGEMON @ SITRUS_BERRY
 		tr_evs 252 HP, 12 SAt
 	end_trainer
 
@@ -2186,7 +2186,7 @@ Lyra2Group:
 		tr_extra CUD_CHEW, SATK_UP_ATK_DOWN
 		tr_evs 252 HP, 4 Def, 252 SAt
 		tr_moves PSYCHIC_M, DARK_PULSE, THUNDER_WAVE, SUBSTITUTE
-	tr_mon 72, "Chicory", MEGANIUM @ LEFTOVERS, FEMALE
+	tr_mon 72, "Chicory", TOGEMON @ LEFTOVERS, FEMALE
 if DEF(FAITHFUL)
 		tr_extra LEAF_GUARD, SATK_UP_ATK_DOWN
 else
@@ -2256,20 +2256,20 @@ YoungsterGroup:
 
 	def_trainer_class YOUNGSTER
 	def_trainer JOEY1, "Joey"
-	tr_mon 5, RATTATA, MALE
+	tr_mon 5, PUNIMON, MALE
 		tr_extra GUTS, ATK_UP_SATK_DOWN
 		tr_dvs 15 All
 	end_trainer
 
 	def_trainer JOEY2, "Joey"
-	tr_mon 15, RATTATA @ ORAN_BERRY, MALE
+	tr_mon 15, PUNIMON @ ORAN_BERRY, MALE
 		tr_extra GUTS, ATK_UP_SATK_DOWN
 		tr_dvs 15 All
 		tr_evs 48 Atk, 48 Spe
 	end_trainer
 
 	def_trainer JOEY3, "Joey"
-	tr_mon 25, RATICATE @ ORAN_BERRY, MALE
+	tr_mon 25, TSUNOMON @ ORAN_BERRY, MALE
 		tr_extra GUTS, ATK_UP_SATK_DOWN
 		tr_dvs 15 All
 		tr_evs 80 Atk, 80 Spe
@@ -2277,7 +2277,7 @@ YoungsterGroup:
 	end_trainer
 
 	def_trainer JOEY4, "Joey"
-	tr_mon 30, RATICATE @ SITRUS_BERRY, MALE
+	tr_mon 30, TSUNOMON @ SITRUS_BERRY, MALE
 		tr_extra GUTS, ATK_UP_SATK_DOWN
 		tr_dvs 15 All
 		tr_evs 112 Atk, 112 Spe
@@ -2285,7 +2285,7 @@ YoungsterGroup:
 	end_trainer
 
 	def_trainer JOEY5, "Joey"
-	tr_mon 40, RATICATE @ SITRUS_BERRY, MALE
+	tr_mon 40, TSUNOMON @ SITRUS_BERRY, MALE
 		tr_extra GUTS, ATK_UP_SATK_DOWN
 		tr_dvs 15 All
 		tr_evs 160 Atk, 160 Spe
@@ -2293,12 +2293,12 @@ YoungsterGroup:
 	end_trainer
 
 	def_trainer MIKEY, "Mikey"
-	tr_mon 2, RATTATA
+	tr_mon 2, PUNIMON
 	tr_mon 4, PIDGEY
 	end_trainer
 
 	def_trainer ALBERT, "Albert"
-	tr_mon 8, RATTATA
+	tr_mon 8, PUNIMON
 	tr_mon 10, ZUBAT
 	end_trainer
 
@@ -2308,11 +2308,11 @@ YoungsterGroup:
 
 	def_trainer WARREN, "Warren"
 	tr_mon 56, FEAROW
-	tr_mon 60, RATICATE
+	tr_mon 60, TSUNOMON
 	end_trainer
 
 	def_trainer JIMMY, "Jimmy"
-	tr_mon 60, RATICATE
+	tr_mon 60, TSUNOMON
 	tr_mon 60, ARBOK
 	tr_mon 60, PARASECT
 	end_trainer
@@ -2328,9 +2328,9 @@ YoungsterGroup:
 	end_trainer
 
 	def_trainer YOUNGSTER_JOSH, "Josh"
-	tr_mon 60, RATICATE
+	tr_mon 60, TSUNOMON
 	tr_mon 62, GOLBAT
-	tr_mon 60, RATICATE
+	tr_mon 60, TSUNOMON
 	end_trainer
 
 	def_trainer REGIS, "Regis"
@@ -2345,12 +2345,12 @@ YoungsterGroup:
 
 	def_trainer OLIVER, "Oliver"
 	tr_mon 54, GOLBAT
-	tr_mon 54, RATICATE
+	tr_mon 54, TSUNOMON
 	end_trainer
 
 	def_trainer CHAZ, "Chaz"
 	tr_mon 54, SANDSHREW
-	tr_mon 55, RATICATE
+	tr_mon 55, TSUNOMON
 	end_trainer
 
 	def_trainer TYLER, "Tyler"
@@ -2370,10 +2370,10 @@ BugCatcherGroup:
 
 	def_trainer_class BUG_CATCHER
 	def_trainer WADE1, "Wade"
-	tr_mon 2, CATERPIE
-	tr_mon 2, CATERPIE
+	tr_mon 2, WORMMON
+	tr_mon 2, WORMMON
 	tr_mon 3, WEEDLE
-	tr_mon 2, CATERPIE
+	tr_mon 2, WORMMON
 	end_trainer
 
 	def_trainer WADE2, "Wade"
@@ -2436,8 +2436,8 @@ BugCatcherGroup:
 	end_trainer
 
 	def_trainer DON, "Don"
-	tr_mon 3, CATERPIE
-	tr_mon 3, CATERPIE
+	tr_mon 3, WORMMON
+	tr_mon 3, WORMMON
 	end_trainer
 
 	def_trainer BENNY, "Benny"
@@ -2447,7 +2447,7 @@ BugCatcherGroup:
 	end_trainer
 
 	def_trainer AL, "Al"
-	tr_mon 13, CATERPIE
+	tr_mon 13, WORMMON
 	tr_mon 13, WEEDLE
 	end_trainer
 
@@ -2586,7 +2586,7 @@ CamperGroup:
 	end_trainer
 
 	def_trainer CLARK, "Clark"
-	tr_mon 56, "Campfire", QUILAVA
+	tr_mon 56, "Campfire", AGUMON
 	end_trainer
 
 	def_trainer PEDRO, "Pedro"
@@ -2720,7 +2720,7 @@ endc
 	end_trainer
 
 	def_trainer HOPE, "Hope"
-	tr_mon 62, FLAAFFY
+	tr_mon 62, RAIDRAMON
 	end_trainer
 
 	def_trainer SHARON, "Sharon"
@@ -2791,12 +2791,12 @@ TwinsGroup:
 	def_trainer ANNANDANNE1, "Tori & Til"
 	tr_mon 16, MARILL
 		tr_moves DEFENSE_CURL, ROLLOUT, BUBBLE_BEAM, DIZZY_PUNCH
-	tr_mon 16, MAREEP
+	tr_mon 16, FLAMEDRMON
 		tr_moves GROWL, THUNDER_WAVE, THUNDERSHOCK, MUD_SLAP
 	end_trainer
 
 	def_trainer ANNANDANNE2, "Tori & Til"
-	tr_mon 16, MAREEP
+	tr_mon 16, FLAMEDRMON
 		tr_moves GROWL, THUNDER_WAVE, THUNDERSHOCK, MUD_SLAP
 	tr_mon 16, MARILL
 		tr_moves DEFENSE_CURL, ROLLOUT, BUBBLE_BEAM, DIZZY_PUNCH
@@ -3121,7 +3121,7 @@ BirdKeeperGroup:
 
 	def_trainer ROD, "Rod"
 	tr_mon 7, PIDGEY
-	tr_mon 8, HOOTHOOT
+	tr_mon 8, POROMON
 	end_trainer
 
 	def_trainer ABE, "Abe"
@@ -3130,9 +3130,9 @@ BirdKeeperGroup:
 
 	def_trainer THEO, "Theo"
 	tr_mon 17, PIDGEY
-	tr_mon 16, HOOTHOOT
+	tr_mon 16, POROMON
 	tr_mon 19, PIDGEOTTO
-	tr_mon 17, HOOTHOOT
+	tr_mon 17, POROMON
 	tr_mon 16, PIDGEY
 	end_trainer
 
@@ -3203,13 +3203,13 @@ BirdKeeperGroup:
 	end_trainer
 
 	def_trainer JULIAN, "Julian"
-	tr_mon LEVEL_FROM_BADGES + 0, HOOTHOOT
+	tr_mon LEVEL_FROM_BADGES + 0, POROMON
 	tr_mon LEVEL_FROM_BADGES + 4, PIDGEOTTO
 	tr_mon LEVEL_FROM_BADGES + 5, MURKROW
 	end_trainer
 
 	def_trainer BIRD_KEEPER_JUSTIN, "Justin"
-	tr_mon 57, XATU
+	tr_mon 57, EXVEEMON
 	tr_mon 50, NOCTOWL
 	end_trainer
 
@@ -3492,13 +3492,13 @@ GruntMGroup:
 	end_trainer
 
 	def_trainer 2, "Grunt"
-	tr_mon 8, RATTATA
+	tr_mon 8, PUNIMON
 	tr_mon 10, ZUBAT
-	tr_mon 10, GASTLY
+	tr_mon 10, TSUMEMON
 	end_trainer
 
 	def_trainer 3, "Grunt"
-	tr_mon 33, RATICATE, MALE | ALOLAN_FORM
+	tr_mon 33, TSUNOMON, MALE | ALOLAN_FORM
 		tr_extra GLUTTONY
 	tr_mon 33, SNEASEL, MALE
 	end_trainer
@@ -3510,10 +3510,10 @@ GruntMGroup:
 	end_trainer
 
 	def_trainer 5, "Grunt"
-	tr_mon 31, RATTATA, MALE
+	tr_mon 31, PUNIMON, MALE
 	tr_mon 33, HOUNDOUR, MALE
-	tr_mon 32, RATICATE, MALE
-	tr_mon 32, RATICATE, MALE | ALOLAN_FORM
+	tr_mon 32, TSUNOMON, MALE
+	tr_mon 32, TSUNOMON, MALE | ALOLAN_FORM
 	tr_mon 33, MEOWTH, MALE
 	end_trainer
 
@@ -3526,7 +3526,7 @@ GruntMGroup:
 	tr_mon 33, KOFFING
 	tr_mon 33, GRIMER
 	tr_mon 34, GOLBAT
-	tr_mon 34, RATICATE
+	tr_mon 34, TSUNOMON
 	end_trainer
 
 	def_trainer 8, "Grunt"
@@ -3534,7 +3534,7 @@ GruntMGroup:
 	end_trainer
 
 	def_trainer 9, "Grunt"
-	tr_mon 35, RATICATE
+	tr_mon 35, TSUNOMON
 	tr_mon 36, WEEZING
 	end_trainer
 
@@ -3546,21 +3546,21 @@ GruntMGroup:
 
 	def_trainer 11, "Grunt"
 	tr_mon 34, MUK
-	tr_mon 35, HAUNTER
-	tr_mon 36, RATICATE
+	tr_mon 35, KERAMON
+	tr_mon 36, TSUNOMON
 	end_trainer
 
 	def_trainer 12, "Grunt"
-	tr_mon 23, RATICATE, MALE
+	tr_mon 23, TSUNOMON, MALE
 	tr_mon 24, PERSIAN, MALE | ALOLAN_FORM
 	end_trainer
 
 	def_trainer 13, "Grunt"
-	tr_mon 37, RATICATE
+	tr_mon 37, TSUNOMON
 	end_trainer
 
 	def_trainer 14, "Grunt"
-	tr_mon 35, RATICATE
+	tr_mon 35, TSUNOMON
 	tr_mon 35, GOLBAT
 	end_trainer
 
@@ -3571,9 +3571,9 @@ GruntMGroup:
 
 	def_trainer 16, "Grunt"
 	tr_mon 26, MEOWTH, MALE | ALOLAN_FORM
-	tr_mon 26, GASTLY, MALE
-	tr_mon 27, RATICATE, MALE
-	tr_mon 26, RATTATA, MALE | ALOLAN_FORM
+	tr_mon 26, TSUMEMON, MALE
+	tr_mon 27, TSUNOMON, MALE
+	tr_mon 26, PUNIMON, MALE | ALOLAN_FORM
 	end_trainer
 
 	def_trainer 17, "Grunt"
@@ -3583,7 +3583,7 @@ GruntMGroup:
 	def_trainer 18, "Grunt"
 	tr_mon 27, HOUNDOUR
 	tr_mon 28, GOLBAT
-	tr_mon 28, RATICATE
+	tr_mon 28, TSUNOMON
 	end_trainer
 
 	def_trainer 19, "Grunt"
@@ -3600,12 +3600,12 @@ GruntMGroup:
 	def_trainer 21, "Grunt"
 	tr_mon 26, DROWZEE
 	tr_mon 27, ZUBAT
-	tr_mon 28, HAUNTER
+	tr_mon 28, KERAMON
 	end_trainer
 
 	def_trainer 22, "Grunt"
 	tr_mon 23, GOLBAT
-	tr_mon 23, HAUNTER
+	tr_mon 23, KERAMON
 	tr_mon 23, GOLBAT
 	end_trainer
 
@@ -3616,7 +3616,7 @@ GruntMGroup:
 	end_trainer
 
 	def_trainer 24, "Grunt"
-	tr_mon 37, HAUNTER
+	tr_mon 37, KERAMON
 	tr_mon 36, WEEZING
 	end_trainer
 
@@ -3627,7 +3627,7 @@ GruntMGroup:
 
 	def_trainer 26, "Grunt"
 	tr_mon 23, ZUBAT
-	tr_mon 24, RATICATE
+	tr_mon 24, TSUNOMON
 	tr_mon 25, MURKROW
 	end_trainer
 
@@ -3636,11 +3636,11 @@ GruntMGroup:
 	end_trainer
 
 	def_trainer 28, "Grunt"
-	tr_mon 33, RATICATE
+	tr_mon 33, TSUNOMON
 	end_trainer
 
 	def_trainer 29, "Grunt"
-	tr_mon 10, RATTATA
+	tr_mon 10, PUNIMON
 	tr_mon 10, MEOWTH
 	end_trainer
 
@@ -3743,7 +3743,7 @@ PokefanMGroup:
 
 	def_trainer BRANDON, "Brandon"
 	tr_mon 13, SNUBBULL @ ORAN_BERRY
-	tr_mon 13, MAREEP
+	tr_mon 13, FLAMEDRMON
 	end_trainer
 
 	def_trainer JEREMY, "Jeremy"
@@ -4102,14 +4102,14 @@ LassGroup:
 
 	def_trainer_class LASS
 	def_trainer DANA1, "Dana"
-	tr_mon 19, FLAAFFY
+	tr_mon 19, RAIDRAMON
 		tr_moves TACKLE, GROWL, THUNDERSHOCK, THUNDER_WAVE
 	tr_mon 19, PSYDUCK
 		tr_moves SCRATCH, LEER, DISABLE, CONFUSION
 	end_trainer
 
 	def_trainer DANA2, "Dana"
-	tr_mon 21, FLAAFFY
+	tr_mon 21, RAIDRAMON
 		tr_moves TACKLE, GROWL, THUNDERSHOCK, THUNDER_WAVE
 	tr_mon 21, PSYDUCK
 		tr_moves SCRATCH, LEER, DISABLE, CONFUSION
@@ -4118,7 +4118,7 @@ LassGroup:
 	def_trainer DANA3, "Dana"
 	tr_mon 29, PSYDUCK
 		tr_moves SCRATCH, DISABLE, CONFUSION, SCREECH
-	tr_mon 29, FLAAFFY
+	tr_mon 29, RAIDRAMON
 		tr_moves TACKLE, THUNDERSHOCK, THUNDER_WAVE, THUNDERBOLT
 	end_trainer
 
@@ -4126,7 +4126,7 @@ LassGroup:
 	tr_mon 32, PSYDUCK
 		tr_moves SCRATCH, DISABLE, CONFUSION, SCREECH
 if DEF(FAITHFUL)
-	tr_mon 32, FLAAFFY
+	tr_mon 32, RAIDRAMON
 		tr_moves TACKLE, THUNDERPUNCH, THUNDER_WAVE, THUNDERBOLT
 else
 	tr_mon 32, AMPHAROS
@@ -4207,19 +4207,19 @@ endc
 
 	def_trainer ABIGAIL, "Abigail"
 	tr_mon LEVEL_FROM_BADGES + 3, SKIPLOOM
-	tr_mon LEVEL_FROM_BADGES + 4, FLAAFFY
+	tr_mon LEVEL_FROM_BADGES + 4, RAIDRAMON
 	tr_mon LEVEL_FROM_BADGES + 5, GOLDUCK
 	end_trainer
 
 	def_trainer LAYLA, "Layla"
 	tr_mon LEVEL_FROM_BADGES + 5, CLEFAIRY
-	tr_mon LEVEL_FROM_BADGES + 5, TOGETIC
+	tr_mon LEVEL_FROM_BADGES + 5, VEEMON
 	end_trainer
 
 	def_trainer ROSE, "Rose"
 	tr_mon LEVEL_FROM_BADGES + 2, ESPEON, FEMALE
 		tr_extra SHINY
-	tr_mon LEVEL_FROM_BADGES + 2, TOGETIC, FEMALE
+	tr_mon LEVEL_FROM_BADGES + 2, VEEMON, FEMALE
 	end_trainer
 
 	def_trainer MEADOW, "Meadow"
@@ -4619,21 +4619,21 @@ SchoolboyGroup:
 	end_trainer
 
 	def_trainer ALAN3, "Alan"
-	tr_mon 20, NATU
+	tr_mon 20, VEEDRAMON
 	tr_mon 22, TANGELA
 	tr_mon 20, QUAGSIRE
 	tr_mon 25, YANMA
 	end_trainer
 
 	def_trainer ALAN4, "Alan"
-	tr_mon 27, NATU
+	tr_mon 27, VEEDRAMON
 	tr_mon 27, TANGELA
 	tr_mon 30, QUAGSIRE
 	tr_mon 30, YANMA
 	end_trainer
 
 	def_trainer ALAN5, "Alan"
-	tr_mon 35, XATU
+	tr_mon 35, EXVEEMON
 		tr_moves PECK, NIGHT_SHADE, SWIFT, FUTURE_SIGHT
 	tr_mon 38, TANGROWTH
 		tr_moves ANCIENTPOWER, POISONPOWDER, VINE_WHIP, MEGA_DRAIN
@@ -4679,7 +4679,7 @@ SchoolboyGroup:
 	def_trainer JOHNNY, "Johnny"
 	tr_mon 18, "Gold", BELLSPROUT @ GOLD_LEAF
 	tr_mon 16, "Spin", SPINARAK
-	tr_mon 17, "Rat", RATTATA @ ORAN_BERRY
+	tr_mon 17, "Rat", PUNIMON @ ORAN_BERRY
 	end_trainer
 
 	def_trainer DANNY, "Danny"
@@ -4689,7 +4689,7 @@ SchoolboyGroup:
 	end_trainer
 
 	def_trainer TOMMY, "Tommy"
-	tr_mon 56, XATU
+	tr_mon 56, EXVEEMON
 	tr_mon 57, ALAKAZAM
 	end_trainer
 
@@ -4797,7 +4797,7 @@ PsychicGroup:
 	end_trainer
 
 	def_trainer FIDEL, "Fidel"
-	tr_mon 57, XATU
+	tr_mon 57, EXVEEMON
 	end_trainer
 
 	def_trainer GREG, "Greg"
@@ -4823,7 +4823,7 @@ PsychicGroup:
 
 	def_trainer PHIL, "Phil"
 	tr_mon 36, KADABRA
-	tr_mon 35, XATU
+	tr_mon 35, EXVEEMON
 	end_trainer
 
 	def_trainer RICHARD, "Vernon" ; MISMATCH
@@ -4859,8 +4859,8 @@ PsychicGroup:
 	end_trainer
 
 	def_trainer VIRGIL, "Virgil"
-	tr_mon LEVEL_FROM_BADGES + 4, NATU
-	tr_mon LEVEL_FROM_BADGES + 6, XATU
+	tr_mon LEVEL_FROM_BADGES + 4, VEEDRAMON
+	tr_mon LEVEL_FROM_BADGES + 6, EXVEEMON
 	end_trainer
 
 
@@ -4869,19 +4869,19 @@ HexManiacGroup:
 
 	def_trainer_class HEX_MANIAC
 	def_trainer TAMARA, "Tamara"
-	tr_mon 16, GASTLY
+	tr_mon 16, TSUMEMON
 	tr_mon 18, MISDREAVUS
 	end_trainer
 
 	def_trainer ASHLEY, "Ashley"
-	tr_mon LEVEL_FROM_BADGES + 5, HAUNTER
+	tr_mon LEVEL_FROM_BADGES + 5, KERAMON
 	tr_mon LEVEL_FROM_BADGES + 6, MISMAGIUS
 	end_trainer
 
 	def_trainer AMY, "Amy"
 	tr_mon 53, MISDREAVUS
-	tr_mon 56, GENGAR
-	tr_mon 53, HAUNTER
+	tr_mon 56, INFERMON
+	tr_mon 53, KERAMON
 	tr_mon 56, MISMAGIUS
 	end_trainer
 
@@ -4899,9 +4899,9 @@ HexManiacGroup:
 	end_trainer
 
 	def_trainer VIVIAN, "Vivian"
-	tr_mon 54, HAUNTER
-	tr_mon 52, HAUNTER
-	tr_mon 54, HAUNTER
+	tr_mon 54, KERAMON
+	tr_mon 52, KERAMON
+	tr_mon 54, KERAMON
 	tr_mon 56, ALAKAZAM
 	end_trainer
 
@@ -4917,15 +4917,15 @@ HexManiacGroup:
 	end_trainer
 
 	def_trainer BETHANY, "Bethany"
-	tr_mon 53, HAUNTER
-	tr_mon 55, GENGAR
+	tr_mon 53, KERAMON
+	tr_mon 55, INFERMON
 	tr_mon 54, MISDREAVUS
 	end_trainer
 
 	def_trainer CORYN, "Coryn"
 	tr_mon 53, MISMAGIUS
 	tr_mon 52, ESPEON
-	tr_mon 55, GENGAR
+	tr_mon 55, INFERMON
 	end_trainer
 
 
@@ -4942,7 +4942,7 @@ SageGroup:
 	def_trainer NICO, "Nico"
 	tr_mon 3, BELLSPROUT
 	tr_mon 3, BELLSPROUT
-	tr_mon 3, HOOTHOOT
+	tr_mon 3, POROMON
 	end_trainer
 
 	def_trainer JIN, "Jin"
@@ -4951,30 +4951,30 @@ SageGroup:
 
 	def_trainer TROY, "Troy"
 	tr_mon 7, BELLSPROUT
-	tr_mon 7, GASTLY
+	tr_mon 7, TSUMEMON
 	end_trainer
 
 	def_trainer JEFFREY, "Jeffrey"
-	tr_mon 22, HAUNTER
+	tr_mon 22, KERAMON
 	tr_mon 21, VULPIX
 	end_trainer
 
 	def_trainer PING, "Ping"
-	tr_mon 17, GASTLY
-	tr_mon 17, HOOTHOOT
-	tr_mon 18, GASTLY
+	tr_mon 17, TSUMEMON
+	tr_mon 17, POROMON
+	tr_mon 18, TSUMEMON
 	tr_mon 18, NOCTOWL
 	end_trainer
 
 	def_trainer EDMOND, "Edmond"
 	tr_mon 3, BELLSPROUT
-	tr_mon 3, HOOTHOOT
+	tr_mon 3, POROMON
 	tr_mon 3, BELLSPROUT
 	end_trainer
 
 	def_trainer NEAL, "Neal"
 	tr_mon 6, BELLSPROUT
-	tr_mon 6, HOOTHOOT
+	tr_mon 6, POROMON
 	end_trainer
 
 
@@ -4983,13 +4983,13 @@ MediumGroup:
 
 	def_trainer_class MEDIUM
 	def_trainer MARTHA, "Martha"
-	tr_mon 18, GASTLY
-	tr_mon 20, HAUNTER
+	tr_mon 18, TSUMEMON
+	tr_mon 20, KERAMON
 	tr_mon 20, MISDREAVUS
 	end_trainer
 
 	def_trainer GRACE, "Grace"
-	tr_mon 20, HAUNTER
+	tr_mon 20, KERAMON
 	tr_mon 20, MISDREAVUS
 	end_trainer
 
@@ -5046,8 +5046,8 @@ ElderGroup:
 
 	def_trainer_class ELDER
 	def_trainer LI, "Li"
-	tr_mon 7, HOOTHOOT
-	tr_mon 7, GASTLY
+	tr_mon 7, POROMON
+	tr_mon 7, TSUMEMON
 	tr_mon 10, BELLSPROUT
 	end_trainer
 
@@ -5085,13 +5085,13 @@ SrAndJrGroup:
 	end_trainer
 
 	def_trainer IVYANDAMY1, "Ivy & Amy"
-	tr_mon 30, FLAAFFY
+	tr_mon 30, RAIDRAMON
 	tr_mon 28, GLOOM
 	end_trainer
 
 	def_trainer IVYANDAMY2, "Ivy & Amy"
 	tr_mon 28, GLOOM
-	tr_mon 30, FLAAFFY
+	tr_mon 30, RAIDRAMON
 	end_trainer
 
 	def_trainer BEAANDMAY1, "Bea & May"
@@ -5209,7 +5209,7 @@ GentlemanGroup:
 
 	def_trainer GREGORY, "Gregory"
 	tr_mon 56, PIKACHU
-	tr_mon 53, FLAAFFY
+	tr_mon 53, RAIDRAMON
 	tr_mon 53, CHINCHOU
 	end_trainer
 
@@ -5249,7 +5249,7 @@ RichBoyGroup:
 	end_trainer
 
 	def_trainer IRVING, "Irving"
-	tr_mon LEVEL_FROM_BADGES + 4, TOGETIC @ KINGS_ROCK , MALE
+	tr_mon LEVEL_FROM_BADGES + 4, VEEMON @ KINGS_ROCK , MALE
 		tr_extra SERENE_GRACE
 		tr_dvs 14 All
 		tr_moves HEADBUTT, METRONOME, SWEET_KISS, DISARM_VOICE
@@ -5291,7 +5291,7 @@ BreederGroup:
 	def_trainer JULIE, "Julie"
 	tr_mon 7, PICHU @ EVIOLITE
 	tr_mon 10, DITTO @ METAL_POWDER
-	tr_mon 8, TOGEPI @ EVIOLITE
+	tr_mon 8, DEMIVEEMON @ EVIOLITE
 	end_trainer
 
 	def_trainer THERESA, "Theresa"
@@ -5418,7 +5418,7 @@ SailorGroup:
 
 	def_trainer EUGENE, "Eugene"
 	tr_mon 17, POLIWHIRL
-	tr_mon 17, RATICATE
+	tr_mon 17, TSUNOMON
 	tr_mon 19, KRABBY
 	end_trainer
 
@@ -5440,8 +5440,8 @@ SailorGroup:
 	end_trainer
 
 	def_trainer JEFF, "Jeff"
-	tr_mon 46, RATICATE
-	tr_mon 46, RATICATE
+	tr_mon 46, TSUNOMON
+	tr_mon 46, TSUNOMON
 	end_trainer
 
 	def_trainer GARRETT, "Garrett"
@@ -6602,9 +6602,9 @@ AromaLadyGroup:
 	end_trainer
 
 	def_trainer HEATHER, "Heather"
-	tr_mon 35, CHIKORITA
-	tr_mon 45, BAYLEEF
-	tr_mon 55, MEGANIUM
+	tr_mon 35, TANEMON
+	tr_mon 45, PALMON
+	tr_mon 55, TOGEMON
 	end_trainer
 
 	def_trainer HOLLY, "Holly"
@@ -6834,7 +6834,7 @@ CooltrainerMGroup:
 
 	def_trainer CONNOR, "Connor"
 	tr_mon 63, SCYTHER
-	tr_mon 62, CROCONAW
+	tr_mon 62, GOMAMON
 	tr_mon 62, WARTORTLE
 	end_trainer
 
@@ -6850,7 +6850,7 @@ CooltrainerMGroup:
 		tr_dvs 13 All
 		tr_evs 12 HP
 		tr_moves TACKLE, DEFENSE_CURL, MUD_SLAP, ROLLOUT
-	tr_mon LEVEL_FROM_BADGES + 5, MAREEP @ AIR_BALLOON, MALE
+	tr_mon LEVEL_FROM_BADGES + 5, FLAMEDRMON @ AIR_BALLOON, MALE
 		tr_extra STATIC, SATK_UP_SDEF_DOWN
 		tr_dvs 13 All
 		tr_evs 12 HP
@@ -6934,7 +6934,7 @@ CooltrainerFGroup:
 	def_trainer BETH1, "Beth"
 	tr_mon 40, RAPIDASH
 		tr_moves STOMP, FIRE_SPIN, PLAY_ROUGH, AGILITY
-	tr_mon 39, FLAAFFY
+	tr_mon 39, RAIDRAMON
 		tr_moves SWIFT, THUNDERSHOCK, THUNDER_WAVE, LIGHT_SCREEN
 	end_trainer
 
@@ -7019,7 +7019,7 @@ endc
 	def_trainer KELLY, "Kelly"
 	tr_mon 37, MARILL
 	tr_mon 35, WARTORTLE
-	tr_mon 35, CROCONAW
+	tr_mon 35, GOMAMON
 	end_trainer
 
 	def_trainer JOYCE, "Joyce"
@@ -7078,7 +7078,7 @@ endc
 	def_trainer SERA, "Sera"
 	tr_mon 63, CHARMELEON @ EVIOLITE
 	tr_mon 61, AMPHAROS @ MAGNET
-	tr_mon 61, XATU @ TWISTEDSPOON
+	tr_mon 61, EXVEEMON @ TWISTEDSPOON
 	end_trainer
 
 	def_trainer NEESHA, "Neesha"
@@ -7307,7 +7307,7 @@ VeteranFGroup:
 		tr_extra ADAPTABILITY, SATK_UP_ATK_DOWN
 		tr_evs 252 SAt, 44 Spe
 		tr_moves TRI_ATTACK, DARK_PULSE, ICE_BEAM, HP_GROUND
-	tr_mon LEVEL_FROM_BADGES + 11, GENGAR @ CHOICE_SPECS, FEMALE
+	tr_mon LEVEL_FROM_BADGES + 11, INFERMON @ CHOICE_SPECS, FEMALE
 if DEF(FAITHFUL)
 		tr_extra CURSED_BODY, SATK_UP_ATK_DOWN
 else
@@ -7390,7 +7390,7 @@ PetrelGroup:
 		tr_extra LEVITATE
 		tr_evs 252 HP
 		tr_moves TACKLE, EXPLOSION, VENOSHOCK, SMOKESCREEN
-	tr_mon 39, RATICATE @ BLACKGLASSES, MALE | ALOLAN_FORM
+	tr_mon 39, TSUNOMON @ BLACKGLASSES, MALE | ALOLAN_FORM
 		tr_extra HUSTLE
 		tr_evs 252 Atk
 		tr_moves QUICK_ATTACK, SCREECH, CRUNCH, SUPER_FANG
@@ -7405,7 +7405,7 @@ PetrelGroup:
 		tr_extra POISON_TOUCH
 		tr_evs 108 Atk, 108 Spe
 		tr_moves MINIMIZE, CRUNCH, VENOSHOCK, KNOCK_OFF
-	tr_mon 35, RATICATE @ KINGS_ROCK, MALE | ALOLAN_FORM
+	tr_mon 35, TSUNOMON @ KINGS_ROCK, MALE | ALOLAN_FORM
 		tr_extra HUSTLE
 		tr_evs 108 Atk, 108 Spe
 		tr_moves SWORDS_DANCE, CRUNCH, SUPER_FANG, HYPER_FANG
@@ -7425,11 +7425,11 @@ ArcherGroup:
 		tr_extra FLASH_FIRE
 		tr_evs 252 HP
 		tr_moves SUPER_FANG, FIRE_SPIN, FEINT_ATTACK, WILL_O_WISP
-	tr_mon 43, RATICATE @ BLACKGLASSES, MALE | ALOLAN_FORM
+	tr_mon 43, TSUNOMON @ BLACKGLASSES, MALE | ALOLAN_FORM
 		tr_extra HUSTLE
 		tr_evs 124 Atk, 124 Spe
 		tr_moves CRUNCH, SUPER_FANG, HYPER_FANG, DOUBLE_EDGE
-	tr_mon 41, GENGAR @ SPELL_TAG, MALE
+	tr_mon 41, INFERMON @ SPELL_TAG, MALE
 		tr_extra CURSED_BODY
 		tr_evs 124 SAt, 124 Spe
 		tr_moves HYPNOSIS, CONFUSE_RAY, PAIN_SPLIT, SHADOW_BALL
@@ -7444,11 +7444,11 @@ ArcherGroup:
 	end_trainer
 
 	def_trainer ARCHER2, "Archer"
-	tr_mon 28, HAUNTER @ SPELL_TAG, MALE
+	tr_mon 28, KERAMON @ SPELL_TAG, MALE
 		tr_extra LEVITATE
 		tr_evs 88 SAt, 88 Spe
 		tr_moves DISABLE, NIGHT_SHADE, CONFUSE_RAY, SHADOW_BALL
-	tr_mon 30, RATICATE @ BLACKGLASSES, MALE | ALOLAN_FORM
+	tr_mon 30, TSUNOMON @ BLACKGLASSES, MALE | ALOLAN_FORM
 		tr_extra HUSTLE
 		tr_evs 88 Atk, 88 Spe
 		tr_moves PURSUIT, HYPER_FANG, SCARY_FACE, CRUNCH
@@ -7587,26 +7587,26 @@ ProfElmGroup:
 
 	def_trainer_class PROF_ELM
 	def_trainer 1, "Elm"
-	tr_mon LEVEL_FROM_BADGES + 3, HOOTHOOT
+	tr_mon LEVEL_FROM_BADGES + 3, POROMON
 	tr_mon LEVEL_FROM_BADGES + 4, JIGGLYPUFF
-	tr_mon LEVEL_FROM_BADGES + 5, CYNDAQUIL
-	tr_mon LEVEL_FROM_BADGES + 5, CHIKORITA
-	tr_mon LEVEL_FROM_BADGES + 5, TOTODILE
+	tr_mon LEVEL_FROM_BADGES + 5, KOROMON
+	tr_mon LEVEL_FROM_BADGES + 5, TANEMON
+	tr_mon LEVEL_FROM_BADGES + 5, BUKAMON
 	end_trainer
 
 	def_trainer 2, "Elm"
 	tr_mon LEVEL_FROM_BADGES + 3, AIPOM
 	tr_mon LEVEL_FROM_BADGES + 4, WIGGLYTUFF
-	tr_mon LEVEL_FROM_BADGES + 5, QUILAVA
-	tr_mon LEVEL_FROM_BADGES + 5, BAYLEEF
-	tr_mon LEVEL_FROM_BADGES + 5, CROCONAW
+	tr_mon LEVEL_FROM_BADGES + 5, AGUMON
+	tr_mon LEVEL_FROM_BADGES + 5, PALMON
+	tr_mon LEVEL_FROM_BADGES + 5, GOMAMON
 	end_trainer
 
 	def_trainer 3, "Elm"
 	tr_mon LEVEL_FROM_BADGES + 4, AMBIPOM
 	tr_mon LEVEL_FROM_BADGES + 5, WIGGLYTUFF
 	tr_mon LEVEL_FROM_BADGES + 6, TYPHLOSION
-	tr_mon LEVEL_FROM_BADGES + 6, MEGANIUM
+	tr_mon LEVEL_FROM_BADGES + 6, TOGEMON
 	tr_mon LEVEL_FROM_BADGES + 6, FERALIGATR
 	end_trainer
 
@@ -7615,7 +7615,7 @@ ProfElmGroup:
 	tr_mon LEVEL_FROM_BADGES + 8, WIGGLYTUFF
 	tr_mon LEVEL_FROM_BADGES + 8, HERACROSS
 	tr_mon LEVEL_FROM_BADGES + 9, TYPHLOSION
-	tr_mon LEVEL_FROM_BADGES + 9, MEGANIUM
+	tr_mon LEVEL_FROM_BADGES + 9, TOGEMON
 	tr_mon LEVEL_FROM_BADGES + 9, FERALIGATR
 	end_trainer
 
@@ -7661,7 +7661,7 @@ MysticalmanGroup:
 		tr_extra INSOMNIA
 		tr_evs 160 HP
 		tr_moves DREAM_EATER, HYPNOSIS, DISABLE, PSYBEAM
-	tr_mon 27, HAUNTER @ SPELL_TAG, MALE
+	tr_mon 27, KERAMON @ SPELL_TAG, MALE
 		tr_extra LEVITATE
 		tr_evs 80 SAt, 80 Spe
 		tr_moves SHADOW_BALL, HYPNOSIS, CONFUSE_RAY, CURSE
@@ -7863,7 +7863,7 @@ AgathaGroup:
 
 	def_trainer_class AGATHA
 	def_trainer 1, "Agatha"
-	tr_mon 62, GENGAR @ SPELL_TAG, FEMALE
+	tr_mon 62, INFERMON @ SPELL_TAG, FEMALE
 		tr_extra CURSED_BODY
 		tr_evs 108 SAt, 252 Spe
 		tr_moves SHADOW_BALL, WILL_O_WISP, CURSE, DESTINY_BOND
@@ -7890,14 +7890,14 @@ endc
 		tr_extra INTIMIDATE
 		tr_evs 108 SAt, 252 Spe
 		tr_moves SLUDGE_BOMB, GLARE, CRUNCH, BODY_SLAM
-	tr_mon 65, GENGAR @ QUICK_CLAW, FEMALE
+	tr_mon 65, INFERMON @ QUICK_CLAW, FEMALE
 		tr_extra CURSED_BODY
 		tr_evs 108 SAt, 252 Spe
 		tr_moves SHADOW_BALL, THUNDERBOLT, WILL_O_WISP, DESTINY_BOND
 	end_trainer
 
 	def_trainer 2, "Agatha"
-	tr_mon 73, GENGAR @ LEFTOVERS, FEMALE
+	tr_mon 73, INFERMON @ LEFTOVERS, FEMALE
 		tr_extra CURSED_BODY, SPE_UP_ATK_DOWN
 		tr_evs 252 SAt, 4 Def, 252 Spe
 		tr_moves HEX, WILL_O_WISP, FOCUS_BLAST, DESTINY_BOND
@@ -7916,7 +7916,7 @@ endc
 	tr_mon 74, ARBOK @ KINGS_ROCK, FEMALE | ARBOK_AGATHA_FORM
 		tr_extra INTIMIDATE
 		tr_moves SLUDGE_BOMB, GLARE, CRUNCH, BODY_SLAM
-	tr_mon 75, GENGAR @ CHOICE_SPECS, FEMALE
+	tr_mon 75, INFERMON @ CHOICE_SPECS, FEMALE
 		tr_extra SHADOW_TAG, SPE_UP_ATK_DOWN
 		tr_evs 252 SAt, 4 Def, 252 Spe
 		tr_moves SHADOW_BALL, FOCUS_BLAST, SLUDGE_BOMB, THUNDERBOLT
@@ -8363,7 +8363,7 @@ MiraGroup:
 		tr_extra MAGIC_GUARD, SPE_UP_ATK_DOWN
 		tr_evs 252 SAt, 252 Spe, 4 HP
 		tr_moves PSYCHIC_M, SHADOW_BALL, CALM_MIND, BATON_PASS
-	tr_mon 74, GENGAR @ FOCUS_SASH, FEMALE
+	tr_mon 74, INFERMON @ FOCUS_SASH, FEMALE
 		tr_extra SHADOW_TAG, SPE_UP_ATK_DOWN
 		tr_evs 252 SAt, 252 Spe, 4 HP
 		tr_moves SHADOW_BALL, SLUDGE_BOMB, DESTINY_BOND, NASTY_PLOT
@@ -8462,7 +8462,7 @@ CaitlinGroup:
 	def_trainer_class CAITLIN
 	def_trainer 1, "Caitlin"
 	tr_mon 58, ESPEON
-	tr_mon 56, XATU
+	tr_mon 56, EXVEEMON
 	tr_mon 57, STARMIE
 	tr_mon 56, JYNX
 	tr_mon 58, ALAKAZAM
@@ -8829,7 +8829,7 @@ ValerieGroup:
 		tr_extra HUGE_POWER
 		tr_evs 224 Atk
 		tr_moves PLAY_ROUGH, AQUA_TAIL, DIZZY_PUNCH, ROLLOUT
-	tr_mon 38, TOGETIC, FEMALE
+	tr_mon 38, VEEMON, FEMALE
 		tr_extra SERENE_GRACE
 		tr_evs 224 SAt
 		tr_moves ANCIENTPOWER, FRESH_SNACK, DAZZLINGLEAM, ENCORE
@@ -8919,7 +8919,7 @@ endc
 		tr_extra THICK_FAT
 		tr_evs 236 Def, 252 SDf
 		tr_moves BODY_SLAM, CRUNCH, REST, SLEEP_TALK
-	tr_mon 65, RATICATE, MALE | ALOLAN_FORM
+	tr_mon 65, TSUNOMON, MALE | ALOLAN_FORM
 		tr_extra HUSTLE
 		tr_evs 236 Atk, 252 Spe
 		tr_moves DOUBLE_EDGE, FEINT_ATTACK, SUCKER_PUNCH, HYPER_FANG
@@ -8974,7 +8974,7 @@ PiersGroup:
 		tr_extra POISON_TOUCH
 		tr_evs 96 HP
 		tr_moves VENOSHOCK, BITE, ACID, DEFENSE_CURL
-	tr_mon 19, RATICATE @ ORAN_BERRY, MALE | ALOLAN_FORM
+	tr_mon 19, TSUNOMON @ ORAN_BERRY, MALE | ALOLAN_FORM
 		tr_extra GLUTTONY
 		tr_evs 96 Atk
 		tr_moves HYPER_FANG, SUCKER_PUNCH, PURSUIT, FOCUS_ENERGY
@@ -9008,7 +9008,7 @@ else
 		tr_evs 252 SAt, 4 Def, 252 Spe
 		tr_moves DARK_PULSE, PSYCHIC, DAZZLINGLEAM, NASTY_PLOT
 endc
-	tr_mon LEVEL_FROM_BADGES + 19, RATICATE @ FIGY_BERRY, MALE | ALOLAN_FORM
+	tr_mon LEVEL_FROM_BADGES + 19, TSUNOMON @ FIGY_BERRY, MALE | ALOLAN_FORM
 		tr_extra GLUTTONY, SPE_UP_SATK_DOWN
 		tr_evs 252 Atk, 4 Def, 252 Spe
 		tr_moves SWORDS_DANCE, CRUNCH, DOUBLE_EDGE, SUCKER_PUNCH
@@ -9039,7 +9039,7 @@ else
 		tr_evs 252 Atk, 4 Def, 252 Spe
 		tr_moves EXTREMESPEED, FLARE_BLITZ, WILD_CHARGE, CLOSE_COMBAT
 endc
-	tr_mon 56, RATICATE @ LUM_BERRY, MALE | ALOLAN_FORM
+	tr_mon 56, TSUNOMON @ LUM_BERRY, MALE | ALOLAN_FORM
 		tr_extra GLUTTONY
 		tr_evs 4 HP, 252 Atk, 252 Spe
 		tr_moves FACADE, SUCKER_PUNCH, U_TURN, SWORDS_DANCE
@@ -9081,7 +9081,7 @@ else
 		tr_evs 252 Atk, 4 Def, 252 Spe
 		tr_moves EXTREMESPEED, FLARE_BLITZ, WILD_CHARGE, CLOSE_COMBAT
 endc
-	tr_mon 74, RATICATE @ LUM_BERRY, MALE | ALOLAN_FORM
+	tr_mon 74, TSUNOMON @ LUM_BERRY, MALE | ALOLAN_FORM
 		tr_extra GLUTTONY, ATK_UP_SATK_DOWN
 		tr_evs 4 HP, 252 Atk, 252 Spe
 		tr_moves FACADE, SUCKER_PUNCH, U_TURN, SWORDS_DANCE
@@ -9153,7 +9153,7 @@ YellowGroup:
 
 	def_trainer_class YELLOW
 	def_trainer 1, "Yellow"
-	tr_mon LEVEL_FROM_BADGES + 5, "Ratty", RATTATA @ SITRUS_BERRY, FEMALE
+	tr_mon LEVEL_FROM_BADGES + 5, "Ratty", PUNIMON @ SITRUS_BERRY, FEMALE
 		tr_extra GUTS, ATK_UP_SATK_DOWN
 		tr_evs 240 Atk
 		tr_moves SUCKER_PUNCH, QUICK_ATTACK, HYPER_FANG, SWORDS_DANCE
@@ -9184,7 +9184,7 @@ YellowGroup:
 		tr_extra SHELL_ARMOR, SPE_UP_ATK_DOWN
 		tr_evs 252 SAt, 4 Def, 252 Spe
 		tr_moves SCALD, ANCIENTPOWER, SPIKES, ICE_BEAM
-	tr_mon 73, "Ratty", RATICATE @ FLAME_ORB, FEMALE
+	tr_mon 73, "Ratty", TSUNOMON @ FLAME_ORB, FEMALE
 		tr_extra GUTS, ATK_UP_SATK_DOWN
 		tr_evs 252 Atk, 4 Def, 252 Spe
 		tr_moves SWORDS_DANCE, QUICK_ATTACK, BODY_SLAM, CRUNCH
@@ -9255,7 +9255,7 @@ if DEF(FAITHFUL)
 else
 		tr_moves SWORDS_DANCE, FLARE_BLITZ, ROCK_SLIDE, DRAGON_CLAW
 endc
-	tr_mon 72, XATU @ ROCKY_HELMET, MALE
+	tr_mon 72, EXVEEMON @ ROCKY_HELMET, MALE
 		tr_extra DEF_UP_ATK_DOWN
 		tr_evs 252 HP, 4 SDf, 252 Def
 		tr_moves CALM_MIND, ROOST, AIR_SLASH, PSYCHIC_M

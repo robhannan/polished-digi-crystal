@@ -1437,7 +1437,7 @@ BlueSkyMailDesc:
 	done
 
 MusicMailDesc:
-	text "Natu-print Mail."
+	text "Veedramon Mail."
 	next "(Hold)"
 	done
 

@@ -181,7 +181,7 @@ EcruteakShrineInsideSageText:
 	text "Most of us here at"
 	line "the shrine train"
 
-	para "Hoothoot and"
+	para "Poromon and"
 	line "Sentret to battle"
 	cont "ghosts."
 

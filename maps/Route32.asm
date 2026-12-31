@@ -84,7 +84,7 @@ Route32CooltrainermPetrieScript:
 Route32CooltrainerMTrigger:
 	checkflag ENGINE_ZEPHYRBADGE
 	iffalse_jumptext Route32CooltrainerMText_VioletGym
-	checkevent EVENT_GOT_TOGEPI_EGG_FROM_ELMS_AIDE
+	checkevent EVENT_GOT_DEMIVEEMON_EGG_FROM_ELMS_AIDE
 	iffalse_jumptext Route32CooltrainerMText_AideIsWaiting
 	checkevent EVENT_GOT_MIRACLE_SEED_FROM_ROUTE_32_LEADER
 	iftrue_jumptext .AfterText2
@@ -283,7 +283,7 @@ Route32LyraIntroducesHiddenGrottoesMainScript:
 	opentext
 	writetext .GreetingText
 	promptbutton
-	checkevent EVENT_TOGEPI_HATCHED
+	checkevent EVENT_DEMIVEEMON_HATCHED
 	iftruefwd .HatchedEgg
 	checkegg
 	iftruefwd .HaveEgg
@@ -338,7 +338,7 @@ Route32LyraIntroducesHiddenGrottoesMainScript:
 	line "hatched it?"
 
 	para "Oh my gosh! So it"
-	line "was a Togepi!"
+	line "was a Demiveemon!"
 	cont "They're so rare!"
 
 	para "You should show"

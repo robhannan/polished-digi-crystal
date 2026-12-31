@@ -536,8 +536,8 @@ SlowpoketailSpriteGFX:: INCBIN "gfx/sprites/slowpoketail.2bpp.lzp"
 SECTION "PidgeottoSideSpriteGFX", ROMX
 PidgeottoSideSpriteGFX:: INCBIN "gfx/sprites/pidgeotto_side.2bpp.lzp"
 
-SECTION "RattataBackSpriteGFX", ROMX
-RattataBackSpriteGFX:: INCBIN "gfx/sprites/rattata_back.2bpp.lzp"
+SECTION "PunimonBackSpriteGFX", ROMX
+PunimonBackSpriteGFX:: INCBIN "gfx/sprites/punimon_back.2bpp.lzp"
 
 SECTION "WeirdTreeSpriteGFX", ROMX
 WeirdTreeSpriteGFX:: INCBIN "gfx/sprites/weird_tree.2bpp.lzp"

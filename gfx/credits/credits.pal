@@ -47,7 +47,7 @@ if !DEF(MONOCHROME)
 	RGB 31, 31, 31
 	RGB 31, 31, 31
 
-; Togepi
+; Demiveemon
 	RGB 31, 31, 31
 	RGB 30, 26, 11
 	RGB 31, 11, 27

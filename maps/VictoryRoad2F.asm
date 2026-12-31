@@ -39,10 +39,10 @@ VictoryRoadRivalLeft:
 	playmusic MUSIC_RIVAL_ENCOUNTER
 	showtext VictoryRoadRivalBeforeText
 	setevent EVENT_RIVAL_VICTORY_ROAD
-	checkevent EVENT_GOT_TOTODILE_FROM_ELM
-	iftruefwd .GotTotodile
-	checkevent EVENT_GOT_CHIKORITA_FROM_ELM
-	iftruefwd .GotChikorita
+	checkevent EVENT_GOT_BUKAMON_FROM_ELM
+	iftruefwd .GotBukamon
+	checkevent EVENT_GOT_TANEMON_FROM_ELM
+	iftruefwd .GotTanemon
 	winlosstext VictoryRoadRivalDefeatText, VictoryRoadRivalVictoryText
 	setlasttalked VICTORYROAD2F_RIVAL
 	loadtrainer RIVAL1, RIVAL1_15
@@ -51,7 +51,7 @@ VictoryRoadRivalLeft:
 	reloadmapafterbattle
 	sjumpfwd .AfterBattle
 
-.GotTotodile:
+.GotBukamon:
 	winlosstext VictoryRoadRivalDefeatText, VictoryRoadRivalVictoryText
 	setlasttalked VICTORYROAD2F_RIVAL
 	loadtrainer RIVAL1, RIVAL1_13
@@ -60,7 +60,7 @@ VictoryRoadRivalLeft:
 	reloadmapafterbattle
 	sjumpfwd .AfterBattle
 
-.GotChikorita:
+.GotTanemon:
 	winlosstext VictoryRoadRivalDefeatText, VictoryRoadRivalVictoryText
 	setlasttalked VICTORYROAD2F_RIVAL
 	loadtrainer RIVAL1, RIVAL1_14

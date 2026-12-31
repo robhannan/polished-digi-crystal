@@ -242,16 +242,16 @@ LyraPhoneScript2:
 	end
 
 .LyrasEgg:
-	checkevent EVENT_GOT_TOTODILE_FROM_ELM
-	iftruefwd .lyrasegg_totodile
-	checkevent EVENT_GOT_CHIKORITA_FROM_ELM
-	iftruefwd .lyrasegg_chikorita
+	checkevent EVENT_GOT_BUKAMON_FROM_ELM
+	iftruefwd .lyrasegg_bukamon
+	checkevent EVENT_GOT_TANEMON_FROM_ELM
+	iftruefwd .lyrasegg_tanemon
 	getstring .Chicory, STRING_BUFFER_4
 	sjumpfwd .lyrasegg_end
-.lyrasegg_totodile
+.lyrasegg_bukamon
 	getstring .Cinder, STRING_BUFFER_4
 	sjumpfwd .lyrasegg_end
-.lyrasegg_chikorita:
+.lyrasegg_tanemon:
 	getstring .Toto, STRING_BUFFER_4
 .lyrasegg_end
 	farwritetext LyraPhoneSpecialText_LyrasEgg

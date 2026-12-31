@@ -9,7 +9,7 @@ BitmasksPointers:
 	dw SquirtleBitmasks
 	dw WartortleBitmasks
 	dw BlastoiseBitmasks
-	dw CaterpieBitmasks
+	dw WormmonBitmasks
 	dw MetapodBitmasks
 	dw ButterfreeBitmasks
 	dw WeedleBitmasks
@@ -18,8 +18,8 @@ BitmasksPointers:
 	dw PidgeyBitmasks
 	dw PidgeottoBitmasks
 	dw PidgeotBitmasks
-	dw RattataPlainBitmasks
-	dw RaticatePlainBitmasks
+	dw PunimonPlainBitmasks
+	dw TsunomonPlainBitmasks
 	dw SpearowBitmasks
 	dw FearowBitmasks
 	dw EkansBitmasks
@@ -91,9 +91,9 @@ BitmasksPointers:
 	dw MukPlainBitmasks
 	dw ShellderBitmasks
 	dw CloysterBitmasks
-	dw GastlyBitmasks
-	dw HaunterBitmasks
-	dw GengarBitmasks
+	dw TsumemonBitmasks
+	dw KeramonBitmasks
+	dw InfermonBitmasks
 	dw OnixBitmasks
 	dw DrowzeeBitmasks
 	dw HypnoBitmasks
@@ -151,18 +151,18 @@ BitmasksPointers:
 	dw DragoniteBitmasks
 	dw MewtwoPlainBitmasks
 	dw MewBitmasks
-	dw ChikoritaBitmasks
-	dw BayleefBitmasks
-	dw MeganiumBitmasks
-	dw CyndaquilBitmasks
-	dw QuilavaBitmasks
+	dw TanemonBitmasks
+	dw PalmonBitmasks
+	dw TogemonBitmasks
+	dw KoromonBitmasks
+	dw AgumonBitmasks
 	dw TyphlosionPlainBitmasks
-	dw TotodileBitmasks
-	dw CroconawBitmasks
+	dw BukamonBitmasks
+	dw GomamonBitmasks
 	dw FeraligatrBitmasks
 	dw SentretBitmasks
 	dw FurretBitmasks
-	dw HoothootBitmasks
+	dw PoromonBitmasks
 	dw NoctowlBitmasks
 	dw LedybaBitmasks
 	dw LedianBitmasks
@@ -174,12 +174,12 @@ BitmasksPointers:
 	dw PichuPlainBitmasks
 	dw CleffaBitmasks
 	dw IgglybuffBitmasks
-	dw TogepiBitmasks
-	dw TogeticBitmasks
-	dw NatuBitmasks
-	dw XatuBitmasks
-	dw MareepBitmasks
-	dw FlaaffyBitmasks
+	dw DemiveemonBitmasks
+	dw VeemonBitmasks
+	dw VeedramonBitmasks
+	dw ExveemonBitmasks
+	dw FlamedrmonBitmasks
+	dw RaidramonBitmasks
 	dw AmpharosBitmasks
 	dw BellossomBitmasks
 	dw MarillBitmasks
@@ -363,8 +363,8 @@ BitmasksPointers:
 
 	dw DudunsparceThreeSegmentBitmasks
 
-	dw RattataAlolanBitmasks
-	dw RaticateAlolanBitmasks
+	dw PunimonAlolanBitmasks
+	dw TsunomonAlolanBitmasks
 	dw RaichuAlolanBitmasks
 	dw SandshrewAlolanBitmasks
 	dw SandslashAlolanBitmasks

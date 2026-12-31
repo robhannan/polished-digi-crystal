@@ -35,8 +35,8 @@ SquirtleEggSpeciesMoves:
 	db AQUA_JET
 	db $ff
 
-CaterpieEggSpeciesMoves:
-	dp CATERPIE, PLAIN_FORM
+WormmonEggSpeciesMoves:
+	dp WORMMON, PLAIN_FORM
 	db $ff
 
 WeedleEggSpeciesMoves:
@@ -56,8 +56,8 @@ PidgeyEggSpeciesMoves:
 	db BRAVE_BIRD
 	db $ff
 
-RattataPlainEggSpeciesMoves:
-	dp RATTATA, PLAIN_FORM
+PunimonPlainEggSpeciesMoves:
+	dp PUNIMON, PLAIN_FORM
 	db FURY_STRIKES
 	db REVERSAL
 	db SCREECH
@@ -65,8 +65,8 @@ RattataPlainEggSpeciesMoves:
 	db COUNTER
 	db $ff
 
-RattataAlolanEggSpeciesMoves:
-	dp RATTATA, ALOLAN_FORM
+PunimonAlolanEggSpeciesMoves:
+	dp PUNIMON, ALOLAN_FORM
 	db FURY_STRIKES
 	db REVERSAL
 	db SCREECH
@@ -476,8 +476,8 @@ ShellderEggSpeciesMoves:
 	db ROCK_BLAST
 	db $ff
 
-GastlyEggSpeciesMoves:
-	dp GASTLY, PLAIN_FORM
+TsumemonEggSpeciesMoves:
+	dp TSUMEMON, PLAIN_FORM
 	db ASTONISH
 	db DISABLE
 	db HAZE
@@ -687,8 +687,8 @@ DratiniEggSpeciesMoves:
 	db AQUA_JET
 	db $ff
 
-ChikoritaEggSpeciesMoves:
-	dp CHIKORITA, PLAIN_FORM
+TanemonEggSpeciesMoves:
+	dp TANEMON, PLAIN_FORM
 	db LEECH_SEED
 	db VINE_WHIP
 	db ANCIENTPOWER
@@ -698,8 +698,8 @@ ChikoritaEggSpeciesMoves:
 	db HEAL_BELL
 	db $ff
 
-CyndaquilEggSpeciesMoves:
-	dp CYNDAQUIL, PLAIN_FORM
+KoromonEggSpeciesMoves:
+	dp KOROMON, PLAIN_FORM
 	db DOUBLE_KICK
 	db EXTRASENSORY
 	db FLARE_BLITZ
@@ -711,8 +711,8 @@ CyndaquilEggSpeciesMoves:
 	db QUICK_ATTACK
 	db $ff
 
-TotodileEggSpeciesMoves:
-	dp TOTODILE, PLAIN_FORM
+BukamonEggSpeciesMoves:
+	dp BUKAMON, PLAIN_FORM
 	db DRAGON_DANCE
 	db METAL_CLAW
 	db CRUNCH
@@ -735,8 +735,8 @@ SentretEggSpeciesMoves:
 	db TRICK
 	db $ff
 
-HoothootEggSpeciesMoves:
-	dp HOOTHOOT, PLAIN_FORM
+PoromonEggSpeciesMoves:
+	dp POROMON, PLAIN_FORM
 	db AGILITY
 	db FEINT_ATTACK
 	db NIGHT_SHADE
@@ -804,8 +804,8 @@ IgglybuffEggSpeciesMoves:
 	db MOONBLAST
 	db $ff
 
-TogepiEggSpeciesMoves:
-	dp TOGEPI, PLAIN_FORM
+DemiveemonEggSpeciesMoves:
+	dp DEMIVEEMON, PLAIN_FORM
 	db EXTRASENSORY
 	db FORESIGHT
 	db FUTURE_SIGHT
@@ -814,19 +814,8 @@ TogepiEggSpeciesMoves:
 	db PECK
 	db $ff
 
-NatuEggSpeciesMoves:
-	dp NATU, PLAIN_FORM
-	db DRILL_PECK
-	db FEINT_ATTACK
-	db HAZE
-	db QUICK_ATTACK
-	db STEEL_WING
-	db ZEN_HEADBUTT
-	db ROOST
-	db $ff
-
-MareepEggSpeciesMoves:
-	dp MAREEP, PLAIN_FORM
+AmpharosEggSpeciesMoves:
+	dp AMPHAROS, PLAIN_FORM
 	db AGILITY
 	db REFLECT
 	db MUD_SLAP

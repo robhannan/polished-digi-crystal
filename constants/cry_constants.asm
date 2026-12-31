@@ -24,7 +24,7 @@
 	const CRY_BLASTOISE
 	const CRY_PIDGEOTTO
 	const CRY_WEEDLE
-	const CRY_CATERPIE
+	const CRY_WORMMON
 	const CRY_EKANS
 	const CRY_SHELLDER
 	const CRY_CLEFAIRY
@@ -36,7 +36,7 @@
 	const CRY_GROWLITHE
 	const CRY_KRABBY
 	const CRY_PSYDUCK
-	const CRY_RATTATA
+	const CRY_PUNIMON
 	const CRY_VILEPLUME
 	const CRY_VULPIX
 	const CRY_WEEPINBELL
@@ -44,17 +44,17 @@
 ; gen 2
 	const CRY_MARILL
 	const CRY_SPINARAK
-	const CRY_TOGEPI
+	const CRY_DEMIVEEMON
 	const CRY_GIRAFARIG
 	const CRY_RAIKOU
-	const CRY_MAREEP
-	const CRY_TOGETIC
-	const CRY_HOOTHOOT
+	const CRY_FLAMEDRMON
+	const CRY_VEEMON
+	const CRY_POROMON
 	const CRY_SENTRET
 	const CRY_SLOWKING
-	const CRY_CYNDAQUIL
-	const CRY_CHIKORITA
-	const CRY_TOTODILE
+	const CRY_KOROMON
+	const CRY_TANEMON
+	const CRY_BUKAMON
 	const CRY_GLIGAR
 	const CRY_BELLOSSOM
 	const CRY_SLUGMA
@@ -63,7 +63,7 @@
 	const CRY_WOOPER
 	const CRY_MANTINE
 	const CRY_TYPHLOSION
-	const CRY_NATU
+	const CRY_VEEDRAMON
 	const CRY_TEDDIURSA
 	const CRY_REMORAID
 	const CRY_AMPHAROS
