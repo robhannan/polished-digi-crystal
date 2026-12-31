@@ -367,7 +367,7 @@ CeladonGameCornerGrampsText:
 	text "Hmmm… The odds are"
 	line "surely better for"
 
-	para "Pikachu's line,"
+	para "Gatomon's line,"
 	line "but… What to do?"
 	done
 

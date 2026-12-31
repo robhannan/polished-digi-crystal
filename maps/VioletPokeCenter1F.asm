@@ -183,11 +183,11 @@ VioletPokeCenter1FGentlemanText:
 	done
 
 VioletPokeCenter1FSageText:
-	text "Some Bellsprout"
+	text "Some Lalamon"
 	line "are found with"
 	cont "Gold Leaves."
 
-	para "And some Oddish"
+	para "And some Goblimon"
 	line "are found with"
 	cont "Silver Leaves."
 

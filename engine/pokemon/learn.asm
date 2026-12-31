@@ -106,9 +106,9 @@ LearnMove:
 ;   -- Pikachu can't learn Fly or Surf during a battle
 	ld a, MON_SPECIES
 	call GetPartyParamLocationAndValue
-	cp LOW(PIKACHU)
+	cp LOW(GATOMON)
 	jr nz, .done_pikachu
-	assert !HIGH(PIKACHU)
+	assert !HIGH(GATOMON)
 	ld bc, MON_FORM - MON_SPECIES
 	add hl, bc
 	ld a, [hl]
@@ -128,7 +128,7 @@ LearnMove:
 	or b
 	ld [hl], a
 
-	ld c, PIKACHU
+	ld c, GATOMON
 	push de
 	call SetSeenAndCaughtMon
 	pop de

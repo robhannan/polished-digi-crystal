@@ -53,8 +53,8 @@ GenericTrainerHikerDaniel:
 	generictrainer HIKER, DANIEL, EVENT_BEAT_HIKER_DANIEL, HikerDanielSeenText, HikerDanielBeatenText
 
 	text "I was conned into"
-	line "buying a Slowpoke-"
-	cont "Tail."
+	line "buying an"
+	cont "OtamamonTail."
 
 	para "I feel sorry for"
 	line "the poor #mon."
@@ -130,9 +130,10 @@ HikerDanielBeatenText:
 	done
 
 FirebreatherBillSeenText:
-	text "Zubat's Supersonic"
-	line "keeps confusing"
-	cont "my #mon."
+	text "Pagumon's"
+	line "Supersonic keeps"
+	cont "confusing my"
+	cont "#mon."
 
 	para "I'm seriously"
 	line "upset about that!"

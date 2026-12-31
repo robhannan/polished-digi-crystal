@@ -352,7 +352,7 @@ MagnetTunnelInsideEngineerText2:
 
 MagnetTunnelInsideScientistText:
 	text "Every day, more"
-	line "Magnemite arrive"
+	line "Hagurumon arrive"
 	cont "and cause issues."
 
 	para "The foreman thinks"

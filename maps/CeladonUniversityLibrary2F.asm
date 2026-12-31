@@ -182,9 +182,9 @@ CeladonUniversityLibrary2FBookshelf6Text:
 	line "erences."
 
 	para "There's a picture"
-	line "of a Raichu that"
-	cont "looks a little"
-	cont "strange…"
+	line "of an Angewomon"
+	cont "that looks a"
+	cont "little strange…"
 	done
 
 CeladonUniversityLibrary2FBookshelf7Text:
@@ -206,7 +206,7 @@ CeladonUniversityLibrary2FBookshelf8Text:
 	line "of this book."
 
 	para "“How to Train Your"
-	line "Dragonite” is"
+	line "Kimeramon” is"
 	cont "written in bold."
 	done
 
@@ -217,7 +217,7 @@ CeladonUniversityLibrary2FBookshelf9Text:
 	para "inhabited entirely"
 	line "by #mon!"
 
-	para "“Pikachu's Adven-"
+	para "“Gatomon's Adven-"
 	line "tures in #Park”"
 
 	para "is written on the"
@@ -297,7 +297,7 @@ CeladonUniversityLibrary2FBookshelf17Text:
 	line "“Typecasting: The"
 
 	para "Mystery of"
-	line "Sudowoodo”."
+	line "Stingmon”."
 	done
 
 CeladonUniversityLibrary2FBookshelf18Text:
@@ -338,7 +338,7 @@ CeladonUniversityLibrary2FComputer1:
 	line "screen with a"
 
 	para "background image"
-	line "of a Magikarp."
+	line "of a Swimmon."
 	done
 
 CeladonUniversityLibrary2FComputer2:

@@ -1,17 +1,17 @@
-	bst 195,  45,  30,  35,  20,  20,  45
+	bst 205,  50,  20,  55,  25,  25,  30
 	;   bst   hp  atk  def  sat  sdf  spe
 
 	db BUG, BUG ; type
-	db 255 ; catch rate
-	db 53 ; base exp
+	db 120 ; catch rate
+	db 72 ; base exp
 	db NO_ITEM, NO_ITEM ; held items
 	dn GENDER_F50, HATCH_FAST ; gender ratio, step cycles to hatch
 
-	abilities_for WORMMON, SHIELD_DUST, SHIELD_DUST, RUN_AWAY
+	abilities_for WORMMON, SHED_SKIN, SHED_SKIN, SHED_SKIN
 	db GROWTH_MEDIUM_FAST ; growth rate
 	dn EGG_BUG, EGG_BUG ; egg groups
 
-	ev_yield 1 HP
+	ev_yield 2 Def
 
 	; tm/hm learnset
 	tmhm

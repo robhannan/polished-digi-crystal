@@ -142,9 +142,9 @@ CheckForSurfingPikachu:
 	jr c, .no
 	ld a, MON_SPECIES
 	call GetPartyParamLocationAndValue
-	cp LOW(PIKACHU)
+	cp LOW(GATOMON)
 	jr nz, .no
-	assert !HIGH(PIKACHU)
+	assert !HIGH(GATOMON)
 	ld de, MON_EXTSPECIES - MON_SPECIES
 	add hl, de
 	ld a, [hl]
@@ -562,9 +562,9 @@ GetSurfType:
 
 	ld a, MON_SPECIES
 	call GetPartyParamLocationAndValue
-	cp LOW(PIKACHU)
+	cp LOW(GATOMON)
 	jr nz, .not_pikachu
-	assert !HIGH(PIKACHU)
+	assert !HIGH(GATOMON)
 	ld de, MON_EXTSPECIES - MON_SPECIES
 	add hl, de
 	ld a, [hl]

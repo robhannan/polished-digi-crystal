@@ -428,7 +428,7 @@ GenericTrainerCooltrainermAllen:
 
 FisherWilton1SeenText:
 	text "Aack! You made me"
-	line "lose a Poliwag!"
+	line "lose a Betamon!"
 
 	para "What are you going"
 	line "to do about it?"
@@ -440,7 +440,7 @@ FisherWilton1BeatenText:
 	done
 
 FisherWiltonHugePoliwagText_Imperial:
-	text "That Poliwag that"
+	text "That Betamon that"
 	line "got away…"
 	cont "It was huge."
 
@@ -449,7 +449,7 @@ FisherWiltonHugePoliwagText_Imperial:
 	done
 
 FisherWiltonHugePoliwagText_Metric:
-	text "That Poliwag that"
+	text "That Betamon that"
 	line "got away…"
 	cont "It was huge."
 
@@ -487,8 +487,9 @@ Bird_keeperVance1BeatenText:
 	done
 
 BirdKeeperVanceLegendaryBirdsText:
-	text "Articuno, Zapdos"
-	line "and Moltres are"
+	text "Mileniumon,"
+	line "MMileniumn and"
+	cont "ZMileniumn are"
 
 	para "the three legend-"
 	line "ary bird #mon."

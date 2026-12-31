@@ -110,7 +110,7 @@ Binoculars3:
 	jumpthistext
 
 	text "A Fisher caught a"
-	line "lot of Magikarp…"
+	line "lot of Swimmon…"
 
 	para "They're Splashing"
 	line "at the same time!"
@@ -196,9 +196,9 @@ PokeDollVendingMachine:
 .MenuData2:
 	db $80 ; flags
 	db 4 ; items
-	db "Jigglypuff  ¥2400@"
+	db "Candlemon   ¥2400@"
 	db "Ditto       ¥2400@"
-	db "Meowth      ¥2400@"
+	db "Gabumon     ¥2400@"
 	db "Cancel@"
 
 GoldenrodDeptStoreRoofPokefanFText:
@@ -231,11 +231,11 @@ GoldenrodDeptStoreRoofFisherDuplicateText:
 
 GotVoltorbDollText:
 	text "<PLAYER> received"
-	line "Voltorb Doll."
+	line "Keramon Doll."
 	done
 
 VoltorbDollSentText:
-	text "Voltorb Doll"
+	text "Keramon Doll"
 	line "was sent home."
 	done
 
@@ -311,11 +311,11 @@ PokeDollVendingMachineAlreadyBoughtText:
 
 BoughtJigglypuffDollText:
 	text "<PLAYER> bought"
-	line "Jigglypuff Doll."
+	line "Candlemon Doll."
 	done
 
 JigglypuffDollSentText:
-	text "Jigglypuff Doll"
+	text "Candlemon Doll"
 	line "was sent home."
 	done
 
@@ -331,10 +331,10 @@ DittoDollSentText:
 
 BoughtMeowthDollText:
 	text "<PLAYER> bought"
-	line "Meowth Doll."
+	line "Gabumon Doll."
 	done
 
 MeowthDollSentText:
-	text "Meowth Doll"
+	text "Gabumon Doll"
 	line "was sent home."
 	done

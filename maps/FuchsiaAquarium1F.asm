@@ -22,13 +22,13 @@ FuchsiaAquarium1F_MapScriptHeader:
 	bg_event  6,  2, BGEVENT_JUMPTEXT, FuchsiaAquarium1FPoster2Text
 
 	def_object_events
-	object_event  1,  4, SPRITE_AQUARIUM_MON, SPRITEMOVEDATA_AQUARIUM_TOP, 0, GOLDEEN, -1, PAL_NPC_AQUA_RED, OBJECTTYPE_DONOTHING, NO_FORM, DoNothingScript, EVENT_TEMPORARY_UNTIL_MAP_RELOAD_1
-	object_event  1,  4, SPRITE_AQUARIUM_MON, SPRITEMOVEDATA_AQUARIUM_TOP, 0, QWILFISH, -1, PAL_NPC_AQUA_PURPLE, OBJECTTYPE_DONOTHING, HISUIAN_FORM, DoNothingScript, EVENT_TEMPORARY_UNTIL_MAP_RELOAD_2
-	object_event  2,  4, SPRITE_AQUARIUM_MON, SPRITEMOVEDATA_ADMIN_MEOWTH, 0, MAGIKARP, -1, PAL_NPC_AQUA_RED, OBJECTTYPE_DONOTHING, NO_FORM, DoNothingScript, -1
+	object_event  1,  4, SPRITE_AQUARIUM_MON, SPRITEMOVEDATA_AQUARIUM_TOP, 0, GIZAMON, -1, PAL_NPC_AQUA_RED, OBJECTTYPE_DONOTHING, NO_FORM, DoNothingScript, EVENT_TEMPORARY_UNTIL_MAP_RELOAD_1
+	object_event  1,  4, SPRITE_AQUARIUM_MON, SPRITEMOVEDATA_AQUARIUM_TOP, 0, SUBMARIMON, -1, PAL_NPC_AQUA_PURPLE, OBJECTTYPE_DONOTHING, HISUIAN_FORM, DoNothingScript, EVENT_TEMPORARY_UNTIL_MAP_RELOAD_2
+	object_event  2,  4, SPRITE_AQUARIUM_MON, SPRITEMOVEDATA_ADMIN_MEOWTH, 0, SWIMMON, -1, PAL_NPC_AQUA_RED, OBJECTTYPE_DONOTHING, NO_FORM, DoNothingScript, -1
 	object_event 13,  4, SPRITE_AQUARIUM_MON, SPRITEMOVEDATA_AQUARIUM_BOTTOM, 0, CORSOLA, -1, PAL_NPC_AQUA_RED, OBJECTTYPE_DONOTHING, NO_FORM, DoNothingScript, -1
-	object_event 15,  4, SPRITE_AQUARIUM_MON, SPRITEMOVEDATA_AQUARIUM_TOP, 0, TENTACOOL, -1, PAL_NPC_AQUA_BLUE, OBJECTTYPE_DONOTHING, NO_FORM, DoNothingScript, EVENT_TEMPORARY_UNTIL_MAP_RELOAD_1
+	object_event 15,  4, SPRITE_AQUARIUM_MON, SPRITEMOVEDATA_AQUARIUM_TOP, 0, LALAMON, -1, PAL_NPC_AQUA_BLUE, OBJECTTYPE_DONOTHING, NO_FORM, DoNothingScript, EVENT_TEMPORARY_UNTIL_MAP_RELOAD_1
 	object_event 15,  4, SPRITE_AQUARIUM_MON, SPRITEMOVEDATA_AQUARIUM_TOP, 0, HORSEA, -1, PAL_NPC_AQUA_BLUE, OBJECTTYPE_DONOTHING, NO_FORM, DoNothingScript, EVENT_TEMPORARY_UNTIL_MAP_RELOAD_2
-	object_event 16,  4, SPRITE_AQUARIUM_MON, SPRITEMOVEDATA_AQUARIUM_BOTTOM, 0, CHINCHOU, -1, PAL_NPC_AQUA_BLUE, OBJECTTYPE_DONOTHING, NO_FORM, DoNothingScript, -1
+	object_event 16,  4, SPRITE_AQUARIUM_MON, SPRITEMOVEDATA_AQUARIUM_BOTTOM, 0, ENDIGOMON, -1, PAL_NPC_AQUA_BLUE, OBJECTTYPE_DONOTHING, NO_FORM, DoNothingScript, -1
 	object_event  3, 9, SPRITE_RECEPTIONIST, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, PAL_NPC_BLUE, OBJECTTYPE_COMMAND, jumptextfaceplayer, FuchsiaAquarium1FReceptionistText, -1
 	object_event  1, 9, SPRITE_OFFICER, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, PAL_NPC_GREEN, OBJECTTYPE_COMMAND, jumptextfaceplayer, FuchsiaAquarium1FOfficerText, -1
 	object_event  9,  6, SPRITE_CUTE_GIRL, SPRITEMOVEDATA_WANDER, 1, 1, -1, PAL_NPC_RED, OBJECTTYPE_COMMAND, jumptextfaceplayer, FuchsiaAquarium1FCuteGirlText, -1
@@ -52,27 +52,27 @@ FuchsiaAquarium1FGoldeenOrQwilfishSign:
 	iftruefwd .weekend
 	showtext .GoldeenText
 	reanchormap
-	pokepic GOLDEEN
-	cry GOLDEEN
+	pokepic GIZAMON
+	cry GIZAMON
 	waitbutton
 	closepokepic
-	setmonval GOLDEEN
+	setmonval GIZAMON
 	special SpecialSeenMon
 	end
 
 .weekend:
 	showtext .QwilfishText
 	reanchormap
-	pokepic QWILFISH, HISUIAN_FORM
-	cry QWILFISH, HISUIAN_FORM
+	pokepic SUBMARIMON, HISUIAN_FORM
+	cry SUBMARIMON, HISUIAN_FORM
 	waitbutton
 	closepokepic
-	setmonval QWILFISH, HISUIAN_FORM
+	setmonval SUBMARIMON, HISUIAN_FORM
 	special SpecialSeenMon
 	end
 
 .GoldeenText:
-	text "Name: Goldeen"
+	text "Name: Gizamon"
 
 	para "Known as the"
 	line "“Water Queen” for"
@@ -83,7 +83,7 @@ FuchsiaAquarium1FGoldeenOrQwilfishSign:
 	done
 
 .QwilfishText:
-	text "Name: Qwilfish"
+	text "Name: Submarimon"
 
 	para "It eats toxic min-"
 	line "erals to build up"
@@ -95,19 +95,19 @@ FuchsiaAquarium1FGoldeenOrQwilfishSign:
 FuchsiaAquarium1FMagikarpSign:
 	showtext .MagikarpText
 	reanchormap
-	pokepic MAGIKARP
-	cry MAGIKARP
+	pokepic SWIMMON
+	cry SWIMMON
 	waitbutton
 	closepokepic
-	setmonval MAGIKARP
+	setmonval SWIMMON
 	special SpecialSeenMon
 	end
 
 .MagikarpText:
-	text "Name: Magikarp"
+	text "Name: Swimmon"
 
 	para "Legend has it that"
-	line "a Magikarp which"
+	line "a Swimmon which"
 	cont "climbs a waterfall"
 
 	para "will evolve into a"
@@ -143,11 +143,11 @@ FuchsiaAquarium1FTentacoolOrHorseaSign:
 	iftruefwd .weekend
 	showtext .TentacoolText
 	reanchormap
-	pokepic TENTACOOL
-	cry TENTACOOL
+	pokepic LALAMON
+	cry LALAMON
 	waitbutton
 	closepokepic
-	setmonval TENTACOOL
+	setmonval LALAMON
 	special SpecialSeenMon
 	end
 
@@ -163,7 +163,7 @@ FuchsiaAquarium1FTentacoolOrHorseaSign:
 	end
 
 .TentacoolText:
-	text "Name: Tentacool"
+	text "Name: Lalamon"
 
 	para "Its body is almost"
 	line "entirely water."
@@ -184,28 +184,29 @@ FuchsiaAquarium1FTentacoolOrHorseaSign:
 FuchsiaAquarium1FChinchouSign:
 	showtext .ChinchouText
 	reanchormap
-	pokepic CHINCHOU
-	cry CHINCHOU
+	pokepic ENDIGOMON
+	cry ENDIGOMON
 	waitbutton
 	closepokepic
-	setmonval CHINCHOU
+	setmonval ENDIGOMON
 	special SpecialSeenMon
 	end
 
 .ChinchouText:
-	text "Name: Chinchou"
+	text "Name: Endigomon"
 
 	para "It flashes lights"
 	line "on its antennae to"
 
 	para "communicate with"
-	line "other Chinchou."
+	line "other Endigomon."
 	done
 
 FuchsiaAquarium1FLaprasStatueSignText:
-	text "Lapras were once"
-	line "near extinction"
-	cont "due to poaching."
+	text "Seadramon were"
+	line "once near"
+	cont "extinction due to"
+	cont "poaching."
 
 	para "Thanks to captive"
 	line "breeding efforts"

@@ -51,7 +51,7 @@ Route19BeachHouseVictorScript:
 
 	para "Go out there and"
 	line "find a Surfing"
-	cont "Pikachu!"
+	cont "Gatomon!"
 
 	para "Show me that you"
 	line "love Surfing too!"
@@ -66,13 +66,13 @@ Route19BeachHouseVictorScript:
 
 	para "I love to Surf,"
 	line "and so does Puka."
-	cont "That's my Pikachu!"
+	cont "That's my Gatomon!"
 	done
 
 .ChallengeText:
 	text "Whoa!"
 
-	para "Your Pikachu knows"
+	para "Your Gatomon knows"
 	line "how to Surf! So,"
 	cont "I'm not alone…"
 
@@ -97,8 +97,8 @@ Route19BeachHouseVictorScript:
 	done
 
 .AfterText:
-	text "I hear some Pika-"
-	line "chu in Johto"
+	text "I hear some"
+	line "Gatomon in Johto"
 
 	para "taught themselves"
 	line "to Surf."
@@ -122,7 +122,7 @@ Route19BeachHouseVictorScript:
 
 Route19BeachHouseSurfingPikachuScript:
 	faceplayer
-	showcrytext .Text, PIKACHU
+	showcrytext .Text, GATOMON
 	end
 
 .Text:

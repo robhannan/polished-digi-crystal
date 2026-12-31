@@ -307,7 +307,7 @@ endc
 	li "Star Piece"
 	li "Brick Piece"
 	li "Rare Bone"
-	li "SlowpokeTail"
+	li "OtamamonTail"
 
 	li "Helix Fossil"
 	li "Dome Fossil"

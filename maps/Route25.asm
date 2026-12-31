@@ -22,7 +22,7 @@ Route25_MapScriptHeader:
 	itemball_event 25,  2, PROTEIN, 1, EVENT_ROUTE_25_PROTEIN
 	cuttree_event 28,  4, EVENT_ROUTE_25_CUT_TREE
 	object_event 20,  2, SPRITE_YOUNGSTER, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, 0, OBJECTTYPE_COMMAND, jumptextfaceplayer, Route25MewYoungsterText, -1
-	object_event 21,  2, SPRITE_MON_ICON, SPRITEMOVEDATA_POKEMON, 0, SLOWPOKE, -1, PAL_MON_WHITE_PINK, OBJECTTYPE_SCRIPT, PLAIN_FORM, Route25SlowpokeScript, -1
+	object_event 21,  2, SPRITE_MON_ICON, SPRITEMOVEDATA_POKEMON, 0, OTAMAMON, -1, PAL_MON_WHITE_PINK, OBJECTTYPE_SCRIPT, PLAIN_FORM, Route25SlowpokeScript, -1
 	object_event 35, 19, SPRITE_BEAUTY, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, 0, OBJECTTYPE_SCRIPT, 0, ObjectEvent, -1
 
 	object_const_def
@@ -83,7 +83,7 @@ Route25SlowpokeScript:
 	writetext Route25SlowpokeText1
 	pause 60
 	writetext Route25SlowpokeText2
-	cry SLOWPOKE
+	cry OTAMAMON
 	waitendtext
 
 TrainerCooltrainermKevin:
@@ -202,12 +202,12 @@ Route25MewYoungsterText:
 	line "Mew around here!"
 
 	para "You don't believe"
-	line "me? Slowpoke saw"
+	line "me? Otamamon saw"
 	cont "it too!"
 	done
 
 Route25SlowpokeText1:
-	text "Slowpoke: …"
+	text "Otamamon: …"
 
 	para "…… …… ……"
 	done

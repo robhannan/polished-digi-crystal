@@ -1,5 +1,5 @@
-SECTION "BulbasaurPokedexEntry", ROMX
-BulbasaurPokedexEntry::
+SECTION "NyokomonPokedexEntry", ROMX
+NyokomonPokedexEntry::
 	db "Seed@"
 	text "While it is young,"
 	next "it uses the"
@@ -8,8 +8,8 @@ BulbasaurPokedexEntry::
 	next "seeds on its back"
 	next "in order to grow.@"
 
-SECTION "IvysaurPokedexEntry", ROMX
-IvysaurPokedexEntry::
+SECTION "PunimonPokedexEntry", ROMX
+PunimonPokedexEntry::
 	db "Seed@"
 	text "The bulb on its"
 	next "back grows as it"
@@ -18,8 +18,8 @@ IvysaurPokedexEntry::
 	next "a pleasant aroma"
 	next "when it blooms.@"
 
-SECTION "VenusaurPokedexEntry", ROMX
-VenusaurPokedexEntry::
+SECTION "BotamonPokedexEntry", ROMX
+BotamonPokedexEntry::
 	db "Seed@"
 	text "As it warms it-"
 	next "self and absorbs"
@@ -28,8 +28,8 @@ VenusaurPokedexEntry::
 	next "release a pleasant"
 	next "fragrance.@"
 
-SECTION "CharmanderPokedexEntry", ROMX
-CharmanderPokedexEntry::
+SECTION "GuilmonPokedexEntry", ROMX
+GuilmonPokedexEntry::
 	db "Lizard@"
 	text "If it's healthy,"
 	next "the flame on the"
@@ -38,8 +38,8 @@ CharmanderPokedexEntry::
 	next "ously, even if it"
 	next "gets a bit wet.@"
 
-SECTION "CharmeleonPokedexEntry", ROMX
-CharmeleonPokedexEntry::
+SECTION "GrowlmonPokedexEntry", ROMX
+GrowlmonPokedexEntry::
 	db "Flame@"
 	text "If it becomes"
 	next "agitated during"
@@ -48,8 +48,8 @@ CharmeleonPokedexEntry::
 	next "incinerating its"
 	next "surroundings.@"
 
-SECTION "CharizardPokedexEntry", ROMX
-CharizardPokedexEntry::
+SECTION "TyrannomonPokedexEntry", ROMX
+TyrannomonPokedexEntry::
 	db "Flame@"
 	text "It uses its wings"
 	next "to fly high. The"
@@ -58,8 +58,8 @@ CharizardPokedexEntry::
 	next "it gains exper-"
 	next "ience in battle.@"
 
-SECTION "SquirtlePokedexEntry", ROMX
-SquirtlePokedexEntry::
+SECTION "GarurumonPokedexEntry", ROMX
+GarurumonPokedexEntry::
 	db "Tiny Turtle@"
 	text "When it feels"
 	next "threatened, it"
@@ -68,8 +68,8 @@ SquirtlePokedexEntry::
 	next "and sprays water"
 	next "from its mouth.@"
 
-SECTION "WartortlePokedexEntry", ROMX
-WartortlePokedexEntry::
+SECTION "WrgarurmonPokedexEntry", ROMX
+WrgarurmonPokedexEntry::
 	db "Turtle@"
 	text "Its long, furry"
 	next "tail is a symbol"
@@ -78,8 +78,8 @@ WartortlePokedexEntry::
 	next "popular among"
 	next "older people.@"
 
-SECTION "BlastoisePokedexEntry", ROMX
-BlastoisePokedexEntry::
+SECTION "ShellmonPokedexEntry", ROMX
+ShellmonPokedexEntry::
 if DEF(FAITHFUL)
 	db "Shellfish@"
 else
@@ -92,8 +92,8 @@ endc
 	next "from the jets on"
 	next "its back.@"
 
-SECTION "WormmonPokedexEntry", ROMX
-WormmonPokedexEntry::
+SECTION "MinomonPokedexEntry", ROMX
+MinomonPokedexEntry::
 	db "Worm@"
 	text "It crawls into"
 	next "foliage where it"
@@ -102,8 +102,8 @@ WormmonPokedexEntry::
 	next "are the same color"
 	next "as its body.@"
 
-SECTION "MetapodPokedexEntry", ROMX
-MetapodPokedexEntry::
+SECTION "WormmonPokedexEntry", ROMX
+WormmonPokedexEntry::
 	db "Cocoon@"
 	text "This is its pre-"
 	next "evolved form. At"
@@ -112,8 +112,8 @@ MetapodPokedexEntry::
 	next "remains motionless"
 	next "to avoid attack.@"
 
-SECTION "ButterfreePokedexEntry", ROMX
-ButterfreePokedexEntry::
+SECTION "StingmonPokedexEntry", ROMX
+StingmonPokedexEntry::
 	db "Butterfly@"
 	text "It flits from"
 	next "flower to flower,"
@@ -122,8 +122,8 @@ ButterfreePokedexEntry::
 	next "identify distant"
 	next "flowers in bloom.@"
 
-SECTION "WeedlePokedexEntry", ROMX
-WeedlePokedexEntry::
+SECTION "NyaromonPokedexEntry", ROMX
+NyaromonPokedexEntry::
 	db "Hairy Bug@"
 	text "The barb on top of"
 	next "its head secretes"
@@ -132,8 +132,8 @@ WeedlePokedexEntry::
 	next "barb to protect"
 	next "itself.@"
 
-SECTION "KakunaPokedexEntry", ROMX
-KakunaPokedexEntry::
+SECTION "TentomonPokedexEntry", ROMX
+TentomonPokedexEntry::
 	db "Cocoon@"
 	text "Nearly incapable"
 	next "of movement, it"
@@ -142,8 +142,8 @@ KakunaPokedexEntry::
 	next "waiting for its"
 	next "evolution.@"
 
-SECTION "BeedrillPokedexEntry", ROMX
-BeedrillPokedexEntry::
+SECTION "KabutrimonPokedexEntry", ROMX
+KabutrimonPokedexEntry::
 	db "Poison Bee@"
 	text "It uses sharp,"
 	next "poisonous stings"
@@ -152,8 +152,8 @@ BeedrillPokedexEntry::
 	next "victim back to its"
 	next "nest for food.@"
 
-SECTION "PidgeyPokedexEntry", ROMX
-PidgeyPokedexEntry::
+SECTION "MkabutrmonPokedexEntry", ROMX
+MkabutrmonPokedexEntry::
 	db "Tiny Bird@"
 	text "It rapidly flaps"
 	next "its wings in the"
@@ -162,8 +162,8 @@ PidgeyPokedexEntry::
 	next "drives insect prey"
 	next "out into the open.@"
 
-SECTION "PidgeottoPokedexEntry", ROMX
-PidgeottoPokedexEntry::
+SECTION "AngemonPokedexEntry", ROMX
+AngemonPokedexEntry::
 	db "Bird@"
 	text "It slowly flies in"
 	next "a circular pat-"
@@ -172,8 +172,8 @@ PidgeottoPokedexEntry::
 	next "sharp lookout for"
 	next "prey.@"
 
-SECTION "PidgeotPokedexEntry", ROMX
-PidgeotPokedexEntry::
+SECTION "PegasusmonPokedexEntry", ROMX
+PegasusmonPokedexEntry::
 	db "Bird@"
 	text "This #mon flies"
 	next "at Mach 2 speed,"
@@ -182,8 +182,8 @@ PidgeotPokedexEntry::
 	next "are feared as"
 	next "wicked weapons.@"
 
-SECTION "PunimonPlainPokedexEntry", ROMX
-PunimonPlainPokedexEntry::
+SECTION "MotimonPlainPokedexEntry", ROMX
+MotimonPlainPokedexEntry::
 	db "Rat@"
 	text "This #mon's"
 	next "impressive vital-"
@@ -192,8 +192,8 @@ PunimonPlainPokedexEntry::
 	next "also multiplies"
 	next "very quickly.@"
 
-SECTION "TsunomonPlainPokedexEntry", ROMX
-TsunomonPlainPokedexEntry::
+SECTION "GabumonPlainPokedexEntry", ROMX
+GabumonPlainPokedexEntry::
 	db "Rat@"
 	text "The webs on its"
 	next "hind legs enable"
@@ -202,8 +202,8 @@ TsunomonPlainPokedexEntry::
 	next "es wide areas for"
 	next "food.@"
 
-SECTION "SpearowPokedexEntry", ROMX
-SpearowPokedexEntry::
+SECTION "TokomonPokedexEntry", ROMX
+TokomonPokedexEntry::
 	db "Tiny Bird@"
 	text "To protect its"
 	next "territory, it"
@@ -212,8 +212,8 @@ SpearowPokedexEntry::
 	next "making high-"
 	next "pitched cries.@"
 
-SECTION "FearowPokedexEntry", ROMX
-FearowPokedexEntry::
+SECTION "PatamonPokedexEntry", ROMX
+PatamonPokedexEntry::
 	db "Beak@"
 	text "It uses its long"
 	next "beak to attack. It"
@@ -222,8 +222,8 @@ FearowPokedexEntry::
 	next "must be treated"
 	next "with caution.@"
 
-SECTION "EkansPokedexEntry", ROMX
-EkansPokedexEntry::
+SECTION "GazimonPokedexEntry", ROMX
+GazimonPokedexEntry::
 	db "Snake@"
 	text "It flutters the"
 	next "tip of its tongue"
@@ -232,8 +232,8 @@ EkansPokedexEntry::
 	next "then swallows the"
 	next "prey whole.@"
 
-SECTION "ArbokPokedexEntry", ROMX
-ArbokPokedexEntry::
+SECTION "EtemonPokedexEntry", ROMX
+EtemonPokedexEntry::
 	db "Cobra@"
 	text "To intimidate"
 	next "foes, it spreads"
@@ -242,8 +242,8 @@ ArbokPokedexEntry::
 	next "by expelling air"
 	next "from its mouth.@"
 
-SECTION "PikachuPokedexEntry", ROMX
-PikachuPokedexEntry::
+SECTION "GatomonPokedexEntry", ROMX
+GatomonPokedexEntry::
 	db "Mouse@"
 	text "When it is anger-"
 	next "ed, it immediately"
@@ -252,8 +252,8 @@ PikachuPokedexEntry::
 	next "the pouches in its"
 	next "cheeks.@"
 
-SECTION "RaichuPlainPokedexEntry", ROMX
-RaichuPlainPokedexEntry::
+SECTION "AngewomonPlainPokedexEntry", ROMX
+AngewomonPlainPokedexEntry::
 	db "Mouse@"
 	text "If its electric"
 	next "pouches run empty,"
@@ -262,8 +262,8 @@ RaichuPlainPokedexEntry::
 	next "city from the"
 	next "atmosphere.@"
 
-SECTION "SandshrewPlainPokedexEntry", ROMX
-SandshrewPlainPokedexEntry::
+SECTION "NefertimonPlainPokedexEntry", ROMX
+NefertimonPlainPokedexEntry::
 	db "Mouse@"
 	text "It prefers dry,"
 	next "sandy places"
@@ -272,8 +272,8 @@ SandshrewPlainPokedexEntry::
 	next "protect itself"
 	next "when threatened.@"
 
-SECTION "SandslashPlainPokedexEntry", ROMX
-SandslashPlainPokedexEntry::
+SECTION "MammothmonPlainPokedexEntry", ROMX
+MammothmonPlainPokedexEntry::
 	db "Mouse@"
 	text "Adept at climbing"
 	next "trees, it rolls"
@@ -282,8 +282,8 @@ SandslashPlainPokedexEntry::
 	next "enemies from"
 	next "above.@"
 
-SECTION "NidoranFPokedexEntry", ROMX
-NidoranFPokedexEntry::
+SECTION "MegadramonPokedexEntry", ROMX
+MegadramonPokedexEntry::
 	db "Poison Pin@"
 	text "Small and very"
 	next "docile, it pro-"
@@ -292,8 +292,8 @@ NidoranFPokedexEntry::
 	next "ous horn when"
 	next "attacked.@"
 
-SECTION "NidorinaPokedexEntry", ROMX
-NidorinaPokedexEntry::
+SECTION "RapidmonPokedexEntry", ROMX
+RapidmonPokedexEntry::
 	db "Poison Pin@"
 	text "It has a docile"
 	next "nature. If it is"
@@ -302,8 +302,8 @@ NidorinaPokedexEntry::
 	next "the barbs that are"
 	next "all over its body.@"
 
-SECTION "NidoqueenPokedexEntry", ROMX
-NidoqueenPokedexEntry::
+SECTION "AntylamonPokedexEntry", ROMX
+AntylamonPokedexEntry::
 	db "Drill@"
 	text "The hard scales"
 	next "that cover its"
@@ -312,8 +312,8 @@ NidoqueenPokedexEntry::
 	next "protection from"
 	next "any attack.@"
 
-SECTION "NidoranMPokedexEntry", ROMX
-NidoranMPokedexEntry::
+SECTION "MgnangemonPokedexEntry", ROMX
+MgnangemonPokedexEntry::
 	db "Poison Pin@"
 	text "It constantly"
 	next "moves its large"
@@ -322,8 +322,8 @@ NidoranMPokedexEntry::
 	next "order to detect"
 	next "danger right away.@"
 
-SECTION "NidorinoPokedexEntry", ROMX
-NidorinoPokedexEntry::
+SECTION "OkuwamonPokedexEntry", ROMX
+OkuwamonPokedexEntry::
 	db "Poison Pin@"
 	text "It is easily"
 	next "agitated and uses"
@@ -332,8 +332,8 @@ NidorinoPokedexEntry::
 	next "it notices an"
 	next "attacker.@"
 
-SECTION "NidokingPokedexEntry", ROMX
-NidokingPokedexEntry::
+SECTION "WrgrowlmonPokedexEntry", ROMX
+WrgrowlmonPokedexEntry::
 	db "Drill@"
 	text "It uses its thick"
 	next "arms, legs and"
@@ -342,8 +342,8 @@ NidokingPokedexEntry::
 	next "combat is its"
 	next "specialty.@"
 
-SECTION "ClefairyPokedexEntry", ROMX
-ClefairyPokedexEntry::
+SECTION "MchndramonPokedexEntry", ROMX
+MchndramonPokedexEntry::
 	db "Fairy@"
 	text "Though rarely"
 	next "seen, it becomes"
@@ -352,8 +352,8 @@ ClefairyPokedexEntry::
 	next "on the night of a"
 	next "full moon.@"
 
-SECTION "ClefablePokedexEntry", ROMX
-ClefablePokedexEntry::
+SECTION "MtltyrnmonPokedexEntry", ROMX
+MtltyrnmonPokedexEntry::
 	db "Fairy@"
 	text "Said to live in"
 	next "quiet, remote"
@@ -362,8 +362,8 @@ ClefablePokedexEntry::
 	next "a strong aversion"
 	next "to being seen.@"
 
-SECTION "VulpixPlainPokedexEntry", ROMX
-VulpixPlainPokedexEntry::
+SECTION "GkuwagamonPlainPokedexEntry", ROMX
+GkuwagamonPlainPokedexEntry::
 	db "Fox@"
 	text "As its body grows"
 	next "larger, its six"
@@ -372,8 +372,8 @@ VulpixPlainPokedexEntry::
 	next "with a more luxur-"
 	next "ious coat of fur.@"
 
-SECTION "NinetalesPlainPokedexEntry", ROMX
-NinetalesPlainPokedexEntry::
+SECTION "ValkyrimonPlainPokedexEntry", ROMX
+ValkyrimonPlainPokedexEntry::
 	db "Fox@"
 	text "It is said to live"
 	next "a thousand years,"
@@ -382,8 +382,8 @@ NinetalesPlainPokedexEntry::
 	next "with supernatural"
 	next "powers.@"
 
-SECTION "JigglypuffPokedexEntry", ROMX
-JigglypuffPokedexEntry::
+SECTION "CandlemonPokedexEntry", ROMX
+CandlemonPokedexEntry::
 	db "Balloon@"
 	text "It rolls its cute"
 	next "eyes as it sings a"
@@ -392,8 +392,8 @@ JigglypuffPokedexEntry::
 	next "puts anyone who"
 	next "hears it to sleep.@"
 
-SECTION "WigglytuffPokedexEntry", ROMX
-WigglytuffPokedexEntry::
+SECTION "MeramonPokedexEntry", ROMX
+MeramonPokedexEntry::
 	db "Balloon@"
 	text "The rich, fluffy"
 	next "fur that covers"
@@ -402,8 +402,8 @@ WigglytuffPokedexEntry::
 	next "who feels it can't"
 	next "stop touching it.@"
 
-SECTION "ZubatPokedexEntry", ROMX
-ZubatPokedexEntry::
+SECTION "PagumonPokedexEntry", ROMX
+PagumonPokedexEntry::
 	db "Bat@"
 	text "During the day, it"
 	next "gathers with"
@@ -412,8 +412,8 @@ ZubatPokedexEntry::
 	next "of old buildings"
 	next "and caves.@"
 
-SECTION "GolbatPokedexEntry", ROMX
-GolbatPokedexEntry::
+SECTION "DmidevimonPokedexEntry", ROMX
+DmidevimonPokedexEntry::
 	db "Bat@"
 	text "However hard its"
 	next "victim's hide may"
@@ -422,8 +422,8 @@ GolbatPokedexEntry::
 	next "and gorges itself"
 	next "with blood.@"
 
-SECTION "OddishPokedexEntry", ROMX
-OddishPokedexEntry::
+SECTION "GoblimonPokedexEntry", ROMX
+GoblimonPokedexEntry::
 	db "Weed@"
 	text "During the day, it"
 	next "stays in the cold"
@@ -432,8 +432,8 @@ OddishPokedexEntry::
 	next "It grows by bath-"
 	next "ing in moonlight.@"
 
-SECTION "GloomPokedexEntry", ROMX
-GloomPokedexEntry::
+SECTION "OgremonPokedexEntry", ROMX
+OgremonPokedexEntry::
 	db "Weed@"
 	text "The smell from its"
 	next "drool-like syrup"
@@ -442,8 +442,8 @@ GloomPokedexEntry::
 	next "bad, it may make"
 	next "opponents faint.@"
 
-SECTION "VileplumePokedexEntry", ROMX
-VileplumePokedexEntry::
+SECTION "HkabutrmonPokedexEntry", ROMX
+HkabutrmonPokedexEntry::
 	db "Flower@"
 	text "By shaking its big"
 	next "petals, it scat-"
@@ -452,8 +452,8 @@ VileplumePokedexEntry::
 	next "turning the air"
 	next "yellow.@"
 
-SECTION "ParasPokedexEntry", ROMX
-ParasPokedexEntry::
+SECTION "MushroomonPokedexEntry", ROMX
+MushroomonPokedexEntry::
 	db "Mushroom@"
 	text "The tochukaso"
 	next "growing on this"
@@ -462,8 +462,8 @@ ParasPokedexEntry::
 	next "extract juice from"
 	next "tree trunks.@"
 
-SECTION "ParasectPokedexEntry", ROMX
-ParasectPokedexEntry::
+SECTION "PhoenixmonPokedexEntry", ROMX
+PhoenixmonPokedexEntry::
 	db "Mushroom@"
 	text "When nothing's"
 	next "left to extract"
@@ -472,8 +472,8 @@ ParasectPokedexEntry::
 	next "back leave spores"
 	next "on the bug's egg.@"
 
-SECTION "VenonatPokedexEntry", ROMX
-VenonatPokedexEntry::
+SECTION "KunemonPokedexEntry", ROMX
+KunemonPokedexEntry::
 	db "Insect@"
 	text "The small bugs it"
 	next "eats appear only"
@@ -482,8 +482,8 @@ VenonatPokedexEntry::
 	next "in a tree until"
 	next "night falls.@"
 
-SECTION "VenomothPokedexEntry", ROMX
-VenomothPokedexEntry::
+SECTION "VikemonPokedexEntry", ROMX
+VikemonPokedexEntry::
 	db "Poison Moth@"
 	text "The scales it"
 	next "scatters will"
@@ -492,8 +492,8 @@ VenomothPokedexEntry::
 	next "making that person"
 	next "unable to stand.@"
 
-SECTION "DiglettPlainPokedexEntry", ROMX
-DiglettPlainPokedexEntry::
+SECTION "RosemonPlainPokedexEntry", ROMX
+RosemonPlainPokedexEntry::
 	db "Mole@"
 	text "It digs under-"
 	next "ground and chews"
@@ -502,8 +502,8 @@ DiglettPlainPokedexEntry::
 	next "out only when the"
 	next "sun isn't bright.@"
 
-SECTION "DugtrioPlainPokedexEntry", ROMX
-DugtrioPlainPokedexEntry::
+SECTION "WargreymonPlainPokedexEntry", ROMX
+WargreymonPlainPokedexEntry::
 	db "Mole@"
 	text "Its three heads"
 	next "bob separately up"
@@ -512,8 +512,8 @@ DugtrioPlainPokedexEntry::
 	next "making it easier"
 	next "for it to burrow.@"
 
-SECTION "MeowthPlainPokedexEntry", ROMX
-MeowthPlainPokedexEntry::
+SECTION "MtlgarurmnPlainPokedexEntry", ROMX
+MtlgarurmnPlainPokedexEntry::
 	db "Scratch Cat@"
 	text "It loves things"
 	next "that sparkle. When"
@@ -522,8 +522,8 @@ MeowthPlainPokedexEntry::
 	next "coin on its head"
 	next "shines too.@"
 
-SECTION "PersianPlainPokedexEntry", ROMX
-PersianPlainPokedexEntry::
+SECTION "OmnimonPlainPokedexEntry", ROMX
+OmnimonPlainPokedexEntry::
 	db "Classy Cat@"
 	text "Behind its lithe,"
 	next "elegant appearance"
@@ -532,8 +532,8 @@ PersianPlainPokedexEntry::
 	next "apart its prey on"
 	next "a mere whim.@"
 
-SECTION "PsyduckPokedexEntry", ROMX
-PsyduckPokedexEntry::
+SECTION "SeraphimonPokedexEntry", ROMX
+SeraphimonPokedexEntry::
 	db "Duck@"
 	text "The only time it"
 	next "can use its psy-"
@@ -542,8 +542,8 @@ PsyduckPokedexEntry::
 	next "cells happen to"
 	next "wake.@"
 
-SECTION "GolduckPokedexEntry", ROMX
-GolduckPokedexEntry::
+SECTION "HolydramonPokedexEntry", ROMX
+HolydramonPokedexEntry::
 	db "Duck@"
 	text "It swims grace-"
 	next "fully along on the"
@@ -552,8 +552,8 @@ GolduckPokedexEntry::
 	next "of which it is so"
 	next "fond.@"
 
-SECTION "MankeyPokedexEntry", ROMX
-MankeyPokedexEntry::
+SECTION "OphanimonPokedexEntry", ROMX
+OphanimonPokedexEntry::
 	db "Pig Monkey@"
 	text "It lives in groups"
 	next "in the treetops."
@@ -562,8 +562,8 @@ MankeyPokedexEntry::
 	next "becomes infuriated"
 	next "by its loneliness.@"
 
-SECTION "PrimeapePokedexEntry", ROMX
-PrimeapePokedexEntry::
+SECTION "GallantmonPokedexEntry", ROMX
+GallantmonPokedexEntry::
 	db "Pig Monkey@"
 	text "It will beat up"
 	next "anyone who makes"
@@ -572,8 +572,8 @@ PrimeapePokedexEntry::
 	next "until the end of"
 	next "the world.@"
 
-SECTION "GrowlithePokedexEntry", ROMX
-GrowlithePokedexEntry::
+SECTION "RenamonPokedexEntry", ROMX
+RenamonPokedexEntry::
 	db "Puppy@"
 	text "It controls a big"
 	next "territory. If it"
@@ -582,8 +582,8 @@ GrowlithePokedexEntry::
 	next "loudly to force"
 	next "out the intruder.@"
 
-SECTION "ArcaninePokedexEntry", ROMX
-ArcaninePokedexEntry::
+SECTION "KyubimonPokedexEntry", ROMX
+KyubimonPokedexEntry::
 	db "Legendary@"
 	text "An ancient picture"
 	next "scroll shows that"
@@ -592,8 +592,8 @@ ArcaninePokedexEntry::
 	next "movement as it ran"
 	next "through prairies.@"
 
-SECTION "PoliwagPokedexEntry", ROMX
-PoliwagPokedexEntry::
+SECTION "BetamonPokedexEntry", ROMX
+BetamonPokedexEntry::
 	db "Tadpole@"
 	text "The swirl on its"
 	next "belly is its"
@@ -602,8 +602,8 @@ PoliwagPokedexEntry::
 	next "It looks clearer"
 	next "after it eats.@"
 
-SECTION "PoliwhirlPokedexEntry", ROMX
-PoliwhirlPokedexEntry::
+SECTION "TaomonPokedexEntry", ROMX
+TaomonPokedexEntry::
 	db "Tadpole@"
 	text "Though it is"
 	next "skilled at walk-"
@@ -612,8 +612,8 @@ PoliwhirlPokedexEntry::
 	next "where there is"
 	next "less danger.@"
 
-SECTION "PoliwrathPokedexEntry", ROMX
-PoliwrathPokedexEntry::
+SECTION "SakuyamonPokedexEntry", ROMX
+SakuyamonPokedexEntry::
 	db "Tadpole@"
 	text "It can use its"
 	next "well-developed"
@@ -622,8 +622,8 @@ PoliwrathPokedexEntry::
 	next "of the water for a"
 	next "split second.@"
 
-SECTION "AbraPokedexEntry", ROMX
-AbraPokedexEntry::
+SECTION "WizardmonPokedexEntry", ROMX
+WizardmonPokedexEntry::
 	db "Psi@"
 	text "It hypnotizes"
 	next "itself so that it"
@@ -632,8 +632,8 @@ AbraPokedexEntry::
 	next "danger, even"
 	next "if it is asleep.@"
 
-SECTION "KadabraPokedexEntry", ROMX
-KadabraPokedexEntry::
+SECTION "PhantomonPokedexEntry", ROMX
+PhantomonPokedexEntry::
 	db "Psi@"
 	text "When it closes its"
 	next "eyes, twice as"
@@ -642,8 +642,8 @@ KadabraPokedexEntry::
 	next "the surface of its"
 	next "body.@"
 
-SECTION "AlakazamPokedexEntry", ROMX
-AlakazamPokedexEntry::
+SECTION "MgargomonPokedexEntry", ROMX
+MgargomonPokedexEntry::
 	db "Psi@"
 	text "It has an IQ of"
 	next "5000. It calcu-"
@@ -652,18 +652,18 @@ AlakazamPokedexEntry::
 	next "the edge in every"
 	next "battle.@"
 
-SECTION "MachopPokedexEntry", ROMX
-MachopPokedexEntry::
+SECTION "MegidramonPokedexEntry", ROMX
+MegidramonPokedexEntry::
 	db "Superpower@"
 	text "It trains by"
 	next "lifting rocks in"
 	next "the mountains. It"
 	page "can even pick up a"
-	next "Graveler with"
+	next "Monocromon with"
 	next "ease.@"
 
-SECTION "MachokePokedexEntry", ROMX
-MachokePokedexEntry::
+SECTION "StrkdramonPokedexEntry", ROMX
+StrkdramonPokedexEntry::
 	db "Superpower@"
 	text "This tough #mon"
 	next "always stays in"
@@ -672,8 +672,8 @@ MachokePokedexEntry::
 	next "thicker after"
 	next "every battle.@"
 
-SECTION "MachampPokedexEntry", ROMX
-MachampPokedexEntry::
+SECTION "CybrdramonPokedexEntry", ROMX
+CybrdramonPokedexEntry::
 	db "Superpower@"
 	text "With four arms"
 	next "that react more"
@@ -682,8 +682,8 @@ MachampPokedexEntry::
 	next "execute many"
 	next "punches at once.@"
 
-SECTION "BellsproutPokedexEntry", ROMX
-BellsproutPokedexEntry::
+SECTION "LalamonPokedexEntry", ROMX
+LalamonPokedexEntry::
 	db "Flower@"
 	text "If it notices"
 	next "anything that"
@@ -692,8 +692,8 @@ BellsproutPokedexEntry::
 	next "its vine at the"
 	next "object.@"
 
-SECTION "WeepinbellPokedexEntry", ROMX
-WeepinbellPokedexEntry::
+SECTION "WoodmonPokedexEntry", ROMX
+WoodmonPokedexEntry::
 	db "Flycatcher@"
 	text "When it's hungry,"
 	next "it swings its"
@@ -702,8 +702,8 @@ WeepinbellPokedexEntry::
 	next "any unlucky object"
 	next "nearby for food.@"
 
-SECTION "VictreebelPokedexEntry", ROMX
-VictreebelPokedexEntry::
+SECTION "CherrymonPokedexEntry", ROMX
+CherrymonPokedexEntry::
 	db "Flycatcher@"
 	text "Once ingested into"
 	next "this #mon's"
@@ -712,8 +712,8 @@ VictreebelPokedexEntry::
 	next "will melt into"
 	next "nothing.@"
 
-SECTION "TentacoolPokedexEntry", ROMX
-TentacoolPokedexEntry::
+SECTION "UveedramonPokedexEntry", ROMX
+UveedramonPokedexEntry::
 	db "Jellyfish@"
 	text "As it floats along"
 	next "on the waves, it"
@@ -722,8 +722,8 @@ TentacoolPokedexEntry::
 	next "anything it"
 	next "touches.@"
 
-SECTION "TentacruelPokedexEntry", ROMX
-TentacruelPokedexEntry::
+SECTION "PlesiomonPokedexEntry", ROMX
+PlesiomonPokedexEntry::
 	db "Jellyfish@"
 	text "When its 80 feel-"
 	next "ers absorb water,"
@@ -732,8 +732,8 @@ TentacruelPokedexEntry::
 	next "to entangle its"
 	next "prey.@"
 
-SECTION "GeodudePlainPokedexEntry", ROMX
-GeodudePlainPokedexEntry::
+SECTION "GotsumonPlainPokedexEntry", ROMX
+GotsumonPlainPokedexEntry::
 	db "Rock@"
 	text "Proud of their"
 	next "sturdy bodies,"
@@ -742,8 +742,8 @@ GeodudePlainPokedexEntry::
 	next "contest to prove"
 	next "whose is harder.@"
 
-SECTION "GravelerPlainPokedexEntry", ROMX
-GravelerPlainPokedexEntry::
+SECTION "MonocromonPlainPokedexEntry", ROMX
+MonocromonPlainPokedexEntry::
 	db "Rock@"
 	text "It travels by rol-"
 	next "ling on mountain"
@@ -752,8 +752,8 @@ GravelerPlainPokedexEntry::
 	next "stops by running"
 	next "into huge rocks.@"
 
-SECTION "GolemPlainPokedexEntry", ROMX
-GolemPlainPokedexEntry::
+SECTION "GolemonPlainPokedexEntry", ROMX
+GolemonPlainPokedexEntry::
 	db "Megaton@"
 	text "Its rock-like body"
 	next "is so durable,"
@@ -762,8 +762,8 @@ GolemPlainPokedexEntry::
 	next "fail to scratch"
 	next "its rugged hide.@"
 
-SECTION "PonytaPlainPokedexEntry", ROMX
-PonytaPlainPokedexEntry::
+SECTION "TriceramonPlainPokedexEntry", ROMX
+TriceramonPlainPokedexEntry::
 	db "Fire Horse@"
 	text "Training by"
 	next "jumping over grass"
@@ -772,8 +772,8 @@ PonytaPlainPokedexEntry::
 	next "it a world-class"
 	next "jumper.@"
 
-SECTION "RapidashPlainPokedexEntry", ROMX
-RapidashPlainPokedexEntry::
+SECTION "SklgreymonPlainPokedexEntry", ROMX
+SklgreymonPlainPokedexEntry::
 	db "Fire Horse@"
 	text "It just loves to"
 	next "gallop. The faster"
@@ -782,8 +782,8 @@ RapidashPlainPokedexEntry::
 	next "flames of its mane"
 	next "will become.@"
 
-SECTION "SlowpokePlainPokedexEntry", ROMX
-SlowpokePlainPokedexEntry::
+SECTION "OtamamonPlainPokedexEntry", ROMX
+OtamamonPlainPokedexEntry::
 	db "Dopey@"
 	text "It is always so"
 	next "absent-minded that"
@@ -792,22 +792,22 @@ SlowpokePlainPokedexEntry::
 	next "flavorful tail is"
 	next "bitten.@"
 
-SECTION "SlowbroPlainPokedexEntry", ROMX
-SlowbroPlainPokedexEntry::
+SECTION "GekomonPlainPokedexEntry", ROMX
+GekomonPlainPokedexEntry::
 if DEF(FAITHFUL)
 	db "Hermit Crab@"
 else
 	db "Squatter@"
 endc
 	text "An attached"
-	next "Shellder won't let"
+	next "Datamon won't let"
 	next "go because of the"
 	page "tasty flavor that"
 	next "oozes out of its"
 	next "tail.@"
 
-SECTION "MagnemitePokedexEntry", ROMX
-MagnemitePokedexEntry::
+SECTION "HagurumonPokedexEntry", ROMX
+HagurumonPokedexEntry::
 	db "Magnet@"
 	text "The electricity"
 	next "emitted by the"
@@ -816,18 +816,18 @@ MagnemitePokedexEntry::
 	next "it to become a"
 	next "strong magnet.@"
 
-SECTION "MagnetonPokedexEntry", ROMX
-MagnetonPokedexEntry::
+SECTION "GuardromonPokedexEntry", ROMX
+GuardromonPokedexEntry::
 	db "Magnet@"
 	text "When many"
-	next "Magneton gather"
+	next "Guardromon gather"
 	next "together, the"
 	page "resulting magnetic"
 	next "storm disrupts"
 	next "radio waves.@"
 
-SECTION "FarfetchDPlainPokedexEntry", ROMX
-FarfetchDPlainPokedexEntry::
+SECTION "AndromonPlainPokedexEntry", ROMX
+AndromonPlainPokedexEntry::
 	db "Wild Duck@"
 	text "In order to"
 	next "prevent their"
@@ -836,8 +836,8 @@ FarfetchDPlainPokedexEntry::
 	next "an effort to breed"
 	next "these #mon.@"
 
-SECTION "DoduoPokedexEntry", ROMX
-DoduoPokedexEntry::
+SECTION "ShgngkomonPokedexEntry", ROMX
+ShgngkomonPokedexEntry::
 	db "Twin Bird@"
 	text "By alternately"
 	next "raising and lower-"
@@ -846,8 +846,8 @@ DoduoPokedexEntry::
 	next "to be more stable"
 	next "while running.@"
 
-SECTION "DodrioPokedexEntry", ROMX
-DodrioPokedexEntry::
+SECTION "CherubimonPokedexEntry", ROMX
+CherubimonPokedexEntry::
 	db "Triple Bird@"
 	text "An enemy that"
 	next "takes its eyes off"
@@ -856,8 +856,8 @@ DodrioPokedexEntry::
 	next "second--will get"
 	next "pecked severely.@"
 
-SECTION "SeelPokedexEntry", ROMX
-SeelPokedexEntry::
+SECTION "AlgomonPokedexEntry", ROMX
+AlgomonPokedexEntry::
 	db "Sea Lion@"
 	text "The light blue fur"
 	next "that covers it"
@@ -866,8 +866,8 @@ SeelPokedexEntry::
 	next "It loves iceberg-"
 	next "filled oceans.@"
 
-SECTION "DewgongPokedexEntry", ROMX
-DewgongPokedexEntry::
+SECTION "WhamonPokedexEntry", ROMX
+WhamonPokedexEntry::
 	db "Sea Lion@"
 	text "It sleeps under"
 	next "shallow ocean"
@@ -876,8 +876,8 @@ DewgongPokedexEntry::
 	next "for food at night"
 	next "when it's cold.@"
 
-SECTION "GrimerPlainPokedexEntry", ROMX
-GrimerPlainPokedexEntry::
+SECTION "NumemonPlainPokedexEntry", ROMX
+NumemonPlainPokedexEntry::
 	db "Sludge@"
 	text "When two of these"
 	next "#mon's bodies"
@@ -886,8 +886,8 @@ GrimerPlainPokedexEntry::
 	next "poisons are"
 	next "created.@"
 
-SECTION "MukPlainPokedexEntry", ROMX
-MukPlainPokedexEntry::
+SECTION "RaremonPlainPokedexEntry", ROMX
+RaremonPlainPokedexEntry::
 	db "Sludge@"
 	text "As it moves, a"
 	next "very strong poison"
@@ -896,8 +896,8 @@ MukPlainPokedexEntry::
 	next "there barren for"
 	next "three years.@"
 
-SECTION "ShellderPokedexEntry", ROMX
-ShellderPokedexEntry::
+SECTION "DatamonPokedexEntry", ROMX
+DatamonPokedexEntry::
 	db "Bivalve@"
 	text "Clamping on to an"
 	next "opponent reveals"
@@ -906,8 +906,8 @@ ShellderPokedexEntry::
 	next "this move only as"
 	next "a last resort.@"
 
-SECTION "CloysterPokedexEntry", ROMX
-CloysterPokedexEntry::
+SECTION "MtletemonPokedexEntry", ROMX
+MtletemonPokedexEntry::
 	db "Bivalve@"
 	text "Even a missile"
 	next "can't break the"
@@ -936,8 +936,8 @@ KeramonPokedexEntry::
 	next "thing that wanders"
 	next "close by.@"
 
-SECTION "InfermonPokedexEntry", ROMX
-InfermonPokedexEntry::
+SECTION "KrysalimonPokedexEntry", ROMX
+KrysalimonPokedexEntry::
 	db "Shadow@"
 	text "Hiding in people's"
 	next "shadows at night,"
@@ -946,8 +946,8 @@ InfermonPokedexEntry::
 	next "causes makes the"
 	next "victims shake.@"
 
-SECTION "OnixPokedexEntry", ROMX
-OnixPokedexEntry::
+SECTION "ArmdilomonPokedexEntry", ROMX
+ArmdilomonPokedexEntry::
 	db "Rock Snake@"
 	text "As it digs through"
 	next "the ground, it"
@@ -956,8 +956,8 @@ OnixPokedexEntry::
 	next "what makes its"
 	next "body so solid.@"
 
-SECTION "DrowzeePokedexEntry", ROMX
-DrowzeePokedexEntry::
+SECTION "TapirmonPokedexEntry", ROMX
+TapirmonPokedexEntry::
 	db "Hypnosis@"
 	text "When it twitches"
 	next "its nose, it can"
@@ -966,8 +966,8 @@ DrowzeePokedexEntry::
 	next "what that person"
 	next "is dreaming about.@"
 
-SECTION "HypnoPokedexEntry", ROMX
-HypnoPokedexEntry::
+SECTION "BoarmonPokedexEntry", ROMX
+BoarmonPokedexEntry::
 	db "Hypnosis@"
 	text "The longer it"
 	next "swings its"
@@ -976,8 +976,8 @@ HypnoPokedexEntry::
 	next "of its hypnosis"
 	next "last.@"
 
-SECTION "KrabbyPokedexEntry", ROMX
-KrabbyPokedexEntry::
+SECTION "CrabmonPokedexEntry", ROMX
+CrabmonPokedexEntry::
 	db "River Crab@"
 	text "If it is unable"
 	next "to find food, it"
@@ -986,8 +986,8 @@ KrabbyPokedexEntry::
 	next "swallowing a"
 	next "mouthful of sand.@"
 
-SECTION "KinglerPokedexEntry", ROMX
-KinglerPokedexEntry::
+SECTION "CoelamonPokedexEntry", ROMX
+CoelamonPokedexEntry::
 	db "Pincer@"
 	text "Its oversized claw"
 	next "is very powerful,"
@@ -996,8 +996,8 @@ KinglerPokedexEntry::
 	next "claw just gets in"
 	next "the way.@"
 
-SECTION "VoltorbPokedexEntry", ROMX
-VoltorbPokedexEntry::
+SECTION "InfermonPokedexEntry", ROMX
+InfermonPokedexEntry::
 	db "Ball@"
 	text "During the study"
 	next "of this #mon,"
@@ -1006,8 +1006,8 @@ VoltorbPokedexEntry::
 	next "nents are not"
 	next "found in nature.@"
 
-SECTION "ElectrodePokedexEntry", ROMX
-ElectrodePokedexEntry::
+SECTION "DiaboromonPokedexEntry", ROMX
+DiaboromonPokedexEntry::
 	db "Ball@"
 	text "The more energy it"
 	next "charges up, the"
@@ -1016,8 +1016,8 @@ ElectrodePokedexEntry::
 	next "makes it more"
 	next "likely to explode.@"
 
-SECTION "ExeggcutePokedexEntry", ROMX
-ExeggcutePokedexEntry::
+SECTION "ChuumonPokedexEntry", ROMX
+ChuumonPokedexEntry::
 	db "Egg@"
 	text "If even one is"
 	next "separated from the"
@@ -1026,18 +1026,18 @@ ExeggcutePokedexEntry::
 	next "six will make them"
 	next "rejoin instantly.@"
 
-SECTION "ExeggutorPlainPokedexEntry", ROMX
-ExeggutorPlainPokedexEntry::
+SECTION "DigmonPlainPokedexEntry", ROMX
+DigmonPlainPokedexEntry::
 	db "Coconut@"
 	text "Living in a good"
 	next "environment makes"
 	next "it grow lots of"
 	page "heads. A head that"
 	next "drops off becomes"
-	next "an Exeggcute.@"
+	next "a Chuumon.@"
 
-SECTION "CubonePokedexEntry", ROMX
-CubonePokedexEntry::
+SECTION "SabrleomonPokedexEntry", ROMX
+SabrleomonPokedexEntry::
 	db "Lonely@"
 	text "It lost its mother"
 	next "after its birth."
@@ -1046,18 +1046,18 @@ CubonePokedexEntry::
 	next "never revealing"
 	next "its true face.@"
 
-SECTION "MarowakPlainPokedexEntry", ROMX
-MarowakPlainPokedexEntry::
+SECTION "MtlseadrmnPlainPokedexEntry", ROMX
+MtlseadrmnPlainPokedexEntry::
 	db "Bone Keeper@"
 	text "Somewhere in the"
-	next "world is a ceme-"
-	next "tery just for"
-	page "Marowak. It gets"
-	next "its bones from"
-	next "those graves.@"
+	next "world is a"
+	next "cemetery just for"
+	page "MtlSeadrmn. It"
+	next "gets its bones"
+	next "from those graves.@"
 
-SECTION "HitmonleePokedexEntry", ROMX
-HitmonleePokedexEntry::
+SECTION "SukemonPokedexEntry", ROMX
+SukemonPokedexEntry::
 	db "Kicking@"
 	text "It is also called"
 	next "the Kick Master."
@@ -1066,8 +1066,8 @@ HitmonleePokedexEntry::
 	next "execute every"
 	next "known kick.@"
 
-SECTION "HitmonchanPokedexEntry", ROMX
-HitmonchanPokedexEntry::
+SECTION "CoralmonPokedexEntry", ROMX
+CoralmonPokedexEntry::
 	db "Punching@"
 	text "To increase the"
 	next "strength of all"
@@ -1076,8 +1076,8 @@ HitmonchanPokedexEntry::
 	next "just before making"
 	next "contact.@"
 
-SECTION "LickitungPokedexEntry", ROMX
-LickitungPokedexEntry::
+SECTION "GesomonPokedexEntry", ROMX
+GesomonPokedexEntry::
 	db "Licking@"
 	text "Its tongue has"
 	next "well-developed"
@@ -1086,8 +1086,8 @@ LickitungPokedexEntry::
 	next "it can be deftly"
 	next "manipulated.@"
 
-SECTION "KoffingPokedexEntry", ROMX
-KoffingPokedexEntry::
+SECTION "LadydvimonPokedexEntry", ROMX
+LadydvimonPokedexEntry::
 	db "Poison Gas@"
 	text "If one gets close"
 	next "enough to it when"
@@ -1096,8 +1096,8 @@ KoffingPokedexEntry::
 	next "swirling inside it"
 	next "can be seen.@"
 
-SECTION "WeezingPlainPokedexEntry", ROMX
-WeezingPlainPokedexEntry::
+SECTION "MyotismonPlainPokedexEntry", ROMX
+MyotismonPlainPokedexEntry::
 	db "Poison Gas@"
 	text "When it inhales"
 	next "poisonous gases"
@@ -1106,8 +1106,8 @@ WeezingPlainPokedexEntry::
 	next "its insides smell"
 	next "much worse.@"
 
-SECTION "RhyhornPokedexEntry", ROMX
-RhyhornPokedexEntry::
+SECTION "MrnkimeramPokedexEntry", ROMX
+MrnkimeramPokedexEntry::
 	db "Spikes@"
 	text "It can remember"
 	next "only one thing at"
@@ -1116,8 +1116,8 @@ RhyhornPokedexEntry::
 	next "forgets why it"
 	next "started.@"
 
-SECTION "RhydonPokedexEntry", ROMX
-RhydonPokedexEntry::
+SECTION "ApocalymonPokedexEntry", ROMX
+ApocalymonPokedexEntry::
 	db "Drill@"
 	text "By lightly spin-"
 	next "ning its drill-"
@@ -1126,8 +1126,8 @@ RhydonPokedexEntry::
 	next "even a diamond in"
 	next "the rough.@"
 
-SECTION "ChanseyPokedexEntry", ROMX
-ChanseyPokedexEntry::
+SECTION "EaterPokedexEntry", ROMX
+EaterPokedexEntry::
 	db "Egg@"
 	text "People try to"
 	next "catch it for its"
@@ -1136,8 +1136,8 @@ ChanseyPokedexEntry::
 	next "but it rarely can"
 	next "be found.@"
 
-SECTION "TangelaPokedexEntry", ROMX
-TangelaPokedexEntry::
+SECTION "ShurimonPokedexEntry", ROMX
+ShurimonPokedexEntry::
 	db "Vine@"
 	text "During battle, it"
 	next "constantly moves"
@@ -1176,8 +1176,8 @@ SeadraPokedexEntry::
 	next "spikes to fend off"
 	next "the intruder.@"
 
-SECTION "GoldeenPokedexEntry", ROMX
-GoldeenPokedexEntry::
+SECTION "GizamonPokedexEntry", ROMX
+GizamonPokedexEntry::
 	db "Goldfish@"
 	text "During spawning"
 	next "season, they swim"
@@ -1226,8 +1226,8 @@ MrMimePlainPokedexEntry::
 	next "solidify air into"
 	next "an invisible wall.@"
 
-SECTION "ScytherPokedexEntry", ROMX
-ScytherPokedexEntry::
+SECTION "KuwagamonPokedexEntry", ROMX
+KuwagamonPokedexEntry::
 	db "Mantis@"
 	text "It's very proud of"
 	next "its speed. It"
@@ -1286,8 +1286,8 @@ TaurosPlainPokedexEntry::
 	next "order to prove"
 	next "their strength.@"
 
-SECTION "MagikarpPokedexEntry", ROMX
-MagikarpPokedexEntry::
+SECTION "SwimmonPokedexEntry", ROMX
+SwimmonPokedexEntry::
 	db "Fish@"
 	text "This weak and"
 	next "pathetic #mon"
@@ -1306,8 +1306,8 @@ GyaradosPlainPokedexEntry::
 	next "place it travels"
 	next "through.@"
 
-SECTION "LaprasPokedexEntry", ROMX
-LaprasPokedexEntry::
+SECTION "SeadramonPokedexEntry", ROMX
+SeadramonPokedexEntry::
 	db "Transport@"
 	text "This gentle"
 	next "#mon loves to"
@@ -1366,8 +1366,8 @@ FlareonPokedexEntry::
 	next "can reach up to"
 	next "1700 degrees.@"
 
-SECTION "PorygonPokedexEntry", ROMX
-PorygonPokedexEntry::
+SECTION "PorymonPokedexEntry", ROMX
+PorymonPokedexEntry::
 	db "Virtual@"
 	text "An artificial"
 	next "#mon created"
@@ -1436,8 +1436,8 @@ SnorlaxPokedexEntry::
 	next "rotten food will"
 	next "not affect it.@"
 
-SECTION "ArticunoPlainPokedexEntry", ROMX
-ArticunoPlainPokedexEntry::
+SECTION "MileniumonPlainPokedexEntry", ROMX
+MileniumonPlainPokedexEntry::
 	db "Freeze@"
 	text "Legendary bird"
 	next "#mon. As it"
@@ -1446,8 +1446,8 @@ ArticunoPlainPokedexEntry::
 	next "air, causing snow"
 	next "to fall.@"
 
-SECTION "ZapdosPlainPokedexEntry", ROMX
-ZapdosPlainPokedexEntry::
+SECTION "MmileniumnPlainPokedexEntry", ROMX
+MmileniumnPlainPokedexEntry::
 	db "Electric@"
 	text "Legendary bird"
 	next "#mon. They say"
@@ -1456,8 +1456,8 @@ ZapdosPlainPokedexEntry::
 	next "its wings causes"
 	next "summer storms.@"
 
-SECTION "MoltresPlainPokedexEntry", ROMX
-MoltresPlainPokedexEntry::
+SECTION "ZmileniumnPlainPokedexEntry", ROMX
+ZmileniumnPlainPokedexEntry::
 	db "Flame@"
 	text "Legendary bird"
 	next "#mon. It is"
@@ -1486,8 +1486,8 @@ DragonairPokedexEntry::
 	next "slightly, the"
 	next "weather changes.@"
 
-SECTION "DragonitePokedexEntry", ROMX
-DragonitePokedexEntry::
+SECTION "KimeramonPokedexEntry", ROMX
+KimeramonPokedexEntry::
 	db "Dragon@"
 	text "It is said that"
 	next "somewhere in the"
@@ -1566,8 +1566,8 @@ AgumonPokedexEntry::
 	next "ferociously its"
 	next "fire blazes.@"
 
-SECTION "TyphlosionPlainPokedexEntry", ROMX
-TyphlosionPlainPokedexEntry::
+SECTION "GreymonPlainPokedexEntry", ROMX
+GreymonPlainPokedexEntry::
 	db "Volcano@"
 	text "When heat from its"
 	next "body causes the"
@@ -1596,8 +1596,8 @@ GomamonPokedexEntry::
 	next "down, the prey has"
 	next "no hope of escape.@"
 
-SECTION "FeraligatrPokedexEntry", ROMX
-FeraligatrPokedexEntry::
+SECTION "IkkakumonPokedexEntry", ROMX
+IkkakumonPokedexEntry::
 	db "Big Jaw@"
 	text "Although it has a"
 	next "massive body, its"
@@ -1606,8 +1606,8 @@ FeraligatrPokedexEntry::
 	next "quickly, even on"
 	next "the ground.@"
 
-SECTION "SentretPokedexEntry", ROMX
-SentretPokedexEntry::
+SECTION "TsunomonPokedexEntry", ROMX
+TsunomonPokedexEntry::
 	db "Scout@"
 	text "When acting as a"
 	next "lookout, it warns"
@@ -1616,8 +1616,8 @@ SentretPokedexEntry::
 	next "hitting the ground"
 	next "with its tail.@"
 
-SECTION "FurretPokedexEntry", ROMX
-FurretPokedexEntry::
+SECTION "SalamonPokedexEntry", ROMX
+SalamonPokedexEntry::
 	db "Long Body@"
 	text "It lives in narrow"
 	next "burrows that fit"
@@ -1636,8 +1636,8 @@ PoromonPokedexEntry::
 	next "in place of"
 	next "clocks.@"
 
-SECTION "NoctowlPokedexEntry", ROMX
-NoctowlPokedexEntry::
+SECTION "HawkmonPokedexEntry", ROMX
+HawkmonPokedexEntry::
 	db "Owl@"
 	text "Its extremely soft"
 	next "feathers make no"
@@ -1646,8 +1646,8 @@ NoctowlPokedexEntry::
 	next "up on prey without"
 	next "being detected.@"
 
-SECTION "LedybaPokedexEntry", ROMX
-LedybaPokedexEntry::
+SECTION "GummymonPokedexEntry", ROMX
+GummymonPokedexEntry::
 	db "Five Star@"
 	text "It is timid and"
 	next "clusters together"
@@ -1656,8 +1656,8 @@ LedybaPokedexEntry::
 	next "its feet indicates"
 	next "its location.@"
 
-SECTION "LedianPokedexEntry", ROMX
-LedianPokedexEntry::
+SECTION "TerriermonPokedexEntry", ROMX
+TerriermonPokedexEntry::
 	db "Five Star@"
 	text "In the daytime"
 	next "when it gets warm,"
@@ -1666,8 +1666,8 @@ LedianPokedexEntry::
 	next "drifts off into"
 	next "a deep slumber.@"
 
-SECTION "SpinarakPokedexEntry", ROMX
-SpinarakPokedexEntry::
+SECTION "KokomonPokedexEntry", ROMX
+KokomonPokedexEntry::
 	db "String Spit@"
 	text "If prey becomes"
 	next "ensnared in its"
@@ -1676,8 +1676,8 @@ SpinarakPokedexEntry::
 	next "motionlessly until"
 	next "it becomes dark.@"
 
-SECTION "AriadosPokedexEntry", ROMX
-AriadosPokedexEntry::
+SECTION "LopmonPokedexEntry", ROMX
+LopmonPokedexEntry::
 	db "Long Leg@"
 	text "Rather than making"
 	next "a nest in one"
@@ -1686,8 +1686,8 @@ AriadosPokedexEntry::
 	next "of food after"
 	next "darkness falls.@"
 
-SECTION "CrobatPokedexEntry", ROMX
-CrobatPokedexEntry::
+SECTION "DevimonPokedexEntry", ROMX
+DevimonPokedexEntry::
 	db "Bat@"
 	text "As a result of its"
 	next "pursuit of faster,"
@@ -1696,8 +1696,8 @@ CrobatPokedexEntry::
 	next "of wings grew on"
 	next "its hind legs.@"
 
-SECTION "ChinchouPokedexEntry", ROMX
-ChinchouPokedexEntry::
+SECTION "EndigomonPokedexEntry", ROMX
+EndigomonPokedexEntry::
 	db "Angler@"
 	text "Its antennae, whi-"
 	next "ch evolved from a"
@@ -1706,8 +1706,8 @@ ChinchouPokedexEntry::
 	next "ative charges flo-"
 	next "wing through them.@"
 
-SECTION "LanturnPokedexEntry", ROMX
-LanturnPokedexEntry::
+SECTION "ZudomonPokedexEntry", ROMX
+ZudomonPokedexEntry::
 	db "Light@"
 	text "This #mon uses"
 	next "the bright part of"
@@ -1716,8 +1716,8 @@ LanturnPokedexEntry::
 	next "dorsal fin, to"
 	next "lure prey.@"
 
-SECTION "PichuPokedexEntry", ROMX
-PichuPokedexEntry::
+SECTION "MtlgreymonPokedexEntry", ROMX
+MtlgreymonPokedexEntry::
 	db "Tiny Mouse@"
 	text "It is unskilled at"
 	next "storing electric"
@@ -1726,8 +1726,8 @@ PichuPokedexEntry::
 	next "discharge energy"
 	next "spontaneously.@"
 
-SECTION "CleffaPokedexEntry", ROMX
-CleffaPokedexEntry::
+SECTION "GargomonPokedexEntry", ROMX
+GargomonPokedexEntry::
 	db "Star Shape@"
 	text "If the impact site"
 	next "of a meteorite is"
@@ -1736,8 +1736,8 @@ CleffaPokedexEntry::
 	next "to be within the"
 	next "immediate area.@"
 
-SECTION "IgglybuffPokedexEntry", ROMX
-IgglybuffPokedexEntry::
+SECTION "LilymonPokedexEntry", ROMX
+LilymonPokedexEntry::
 	db "Balloon@"
 	text "Instead of walking"
 	next "with its short"
@@ -1806,8 +1806,8 @@ RaidramonPokedexEntry::
 	next "lots of electric-"
 	next "ity in its fur.@"
 
-SECTION "AmpharosPokedexEntry", ROMX
-AmpharosPokedexEntry::
+SECTION "PaildramonPokedexEntry", ROMX
+PaildramonPokedexEntry::
 	db "Light@"
 	text "When it gets dark,"
 	next "the light from its"
@@ -1816,8 +1816,8 @@ AmpharosPokedexEntry::
 	next "far away on the"
 	next "ocean's surface.@"
 
-SECTION "BellossomPokedexEntry", ROMX
-BellossomPokedexEntry::
+SECTION "DinobeemonPokedexEntry", ROMX
+DinobeemonPokedexEntry::
 	db "Flower@"
 	text "When these dance"
 	next "together, their"
@@ -1826,8 +1826,8 @@ BellossomPokedexEntry::
 	next "making pretty,"
 	next "relaxing sounds.@"
 
-SECTION "MarillPokedexEntry", ROMX
-MarillPokedexEntry::
+SECTION "ImpdrmondmPokedexEntry", ROMX
+ImpdrmondmPokedexEntry::
 	db "Aqua Mouse@"
 	text "The fur on its"
 	next "body naturally"
@@ -1836,8 +1836,8 @@ MarillPokedexEntry::
 	next "when it plays in"
 	next "the water.@"
 
-SECTION "AzumarillPokedexEntry", ROMX
-AzumarillPokedexEntry::
+SECTION "ImpdrmonfmPokedexEntry", ROMX
+ImpdrmonfmPokedexEntry::
 	db "Aqua Rabbit@"
 	text "The bubble-like"
 	next "pattern on its"
@@ -1846,28 +1846,28 @@ AzumarillPokedexEntry::
 	next "when it's in the"
 	next "water.@"
 
-SECTION "SudowoodoPokedexEntry", ROMX
-SudowoodoPokedexEntry::
+SECTION "MagnamonPokedexEntry", ROMX
+MagnamonPokedexEntry::
 	db "Imitation@"
 	text "If a tree branch"
 	next "shakes when there"
 	next "is no wind, it's a"
-	page "Sudowoodo, not a"
+	page "Magnamon, not a"
 	next "tree. It hides"
 	next "from the rain.@"
 
-SECTION "PolitoedPokedexEntry", ROMX
-PolitoedPokedexEntry::
+SECTION "AerovdrmonPokedexEntry", ROMX
+AerovdrmonPokedexEntry::
 	db "Frog@"
 	text "When it expands"
 	next "its throat to"
 	next "croak out a tune,"
-	page "nearby Poliwag and"
-	next "Poliwhirl gather"
+	page "nearby Betamon and"
+	next "Taomon gather"
 	next "immediately.@"
 
-SECTION "HoppipPokedexEntry", ROMX
-HoppipPokedexEntry::
+SECTION "YokomonPokedexEntry", ROMX
+YokomonPokedexEntry::
 	db "Cottonweed@"
 	text "It can be carried"
 	next "away on even the"
@@ -1876,8 +1876,8 @@ HoppipPokedexEntry::
 	next "all the way to the"
 	next "next town.@"
 
-SECTION "SkiploomPokedexEntry", ROMX
-SkiploomPokedexEntry::
+SECTION "BiyomonPokedexEntry", ROMX
+BiyomonPokedexEntry::
 	db "Cottonweed@"
 	text "As soon as it"
 	next "rains, it closes"
@@ -1886,8 +1886,8 @@ SkiploomPokedexEntry::
 	next "of a tree to avoid"
 	next "getting wet.@"
 
-SECTION "JumpluffPokedexEntry", ROMX
-JumpluffPokedexEntry::
+SECTION "BirdramonPokedexEntry", ROMX
+BirdramonPokedexEntry::
 	db "Cottonweed@"
 	text "Even in the fierc-"
 	next "est wind, it can"
@@ -1896,8 +1896,8 @@ JumpluffPokedexEntry::
 	next "any place in the"
 	next "world it wants.@"
 
-SECTION "AipomPokedexEntry", ROMX
-AipomPokedexEntry::
+SECTION "GarudamonPokedexEntry", ROMX
+GarudamonPokedexEntry::
 	db "Long Tail@"
 	text "It uses its tail"
 	next "to hang on to tree"
@@ -1983,14 +1983,14 @@ MurkrowPokedexEntry::
 	next "object it finds in"
 	next "a secret location."
 	page "Murkrow and"
-	next "Meowth loot one"
-	next "another's stashes.@"
+	next "MtlGarurmn loot"
+	next "each other.@"
 
 SECTION "SlowkingPlainPokedexEntry", ROMX
 SlowkingPlainPokedexEntry::
 	db "Royal@"
 	text "Every time it ya-"
-	next "wns, Shellder"
+	next "wns, Datamon"
 	next "injects more poi-"
 	page "son into it. The"
 	next "poison makes it"
@@ -2036,8 +2036,8 @@ GirafarigPokedexEntry::
 	next "to drive away the"
 	next "enemy.@"
 
-SECTION "PinecoPokedexEntry", ROMX
-PinecoPokedexEntry::
+SECTION "FanbeemonPokedexEntry", ROMX
+FanbeemonPokedexEntry::
 	db "Bagworm@"
 	text "It spits out a"
 	next "fluid that it uses"
@@ -2046,8 +2046,8 @@ PinecoPokedexEntry::
 	next "fluid hardens when"
 	next "it touches air.@"
 
-SECTION "ForretressPokedexEntry", ROMX
-ForretressPokedexEntry::
+SECTION "WaspmonPokedexEntry", ROMX
+WaspmonPokedexEntry::
 	db "Bagworm@"
 	text "Usually found"
 	next "hanging on to a"
@@ -2056,8 +2056,8 @@ ForretressPokedexEntry::
 	next "its shell when it"
 	next "sees action.@"
 
-SECTION "DunsparcePokedexEntry", ROMX
-DunsparcePokedexEntry::
+SECTION "KudamonPokedexEntry", ROMX
+KudamonPokedexEntry::
 	db "Land Snake@"
 	text "It hides deep"
 	next "inside caves where"
@@ -2076,8 +2076,8 @@ GligarPokedexEntry::
 	next "along the ground"
 	next "back to its nest.@"
 
-SECTION "SteelixPokedexEntry", ROMX
-SteelixPokedexEntry::
+SECTION "AnkylomonPokedexEntry", ROMX
+AnkylomonPokedexEntry::
 	db "Iron Snake@"
 	text "The many small"
 	next "metal particles"
@@ -2086,8 +2086,8 @@ SteelixPokedexEntry::
 	next "reflect bright"
 	next "light well.@"
 
-SECTION "SnubbullPokedexEntry", ROMX
-SnubbullPokedexEntry::
+SECTION "ElecmonPokedexEntry", ROMX
+ElecmonPokedexEntry::
 	db "Fairy@"
 	text "In truth, it is a"
 	next "cowardly #mon."
@@ -2096,8 +2096,8 @@ SnubbullPokedexEntry::
 	next "its fear from its"
 	next "opponent.@"
 
-SECTION "GranbullPokedexEntry", ROMX
-GranbullPokedexEntry::
+SECTION "LeomonPokedexEntry", ROMX
+LeomonPokedexEntry::
 	db "Fairy@"
 	text "It can make most"
 	next "any #mon run"
@@ -2106,8 +2106,8 @@ GranbullPokedexEntry::
 	next "wide to reveal its"
 	next "big fangs.@"
 
-SECTION "QwilfishPokedexEntry", ROMX
-QwilfishPokedexEntry::
+SECTION "SubmarimonPokedexEntry", ROMX
+SubmarimonPokedexEntry::
 	db "Balloon@"
 	text "When faced with a"
 	next "larger opponent,"
@@ -2116,8 +2116,8 @@ QwilfishPokedexEntry::
 	next "can to match the"
 	next "opponent's size.@"
 
-SECTION "ScizorPokedexEntry", ROMX
-ScizorPokedexEntry::
+SECTION "HunybeemonPokedexEntry", ROMX
+HunybeemonPokedexEntry::
 	db "Scissors@"
 	text "This #mon's"
 	next "pincers, which"
@@ -2126,8 +2126,8 @@ ScizorPokedexEntry::
 	next "object it gets a"
 	next "hold of into bits.@"
 
-SECTION "ShucklePokedexEntry", ROMX
-ShucklePokedexEntry::
+SECTION "ShakkoumonPokedexEntry", ROMX
+ShakkoumonPokedexEntry::
 	db "Mold@"
 	text "The fluid secreted"
 	next "by its toes carves"
@@ -2136,8 +2136,8 @@ ShucklePokedexEntry::
 	next "mixed with Berries"
 	next "to make a drink.@"
 
-SECTION "HeracrossPokedexEntry", ROMX
-HeracrossPokedexEntry::
+SECTION "ShadramonPokedexEntry", ROMX
+ShadramonPokedexEntry::
 	db "Single Horn@"
 	text "With its Herculean"
 	next "powers, it can"
@@ -2146,8 +2146,8 @@ HeracrossPokedexEntry::
 	next "is 100 times its"
 	next "own weight.@"
 
-SECTION "SneaselPokedexEntry", ROMX
-SneaselPokedexEntry::
+SECTION "SilphymonPokedexEntry", ROMX
+SilphymonPokedexEntry::
 	db "Sharp Claw@"
 	text "This cunning"
 	next "#mon hides"
@@ -2156,8 +2156,8 @@ SneaselPokedexEntry::
 	next "waiting to attack"
 	next "its prey.@"
 
-SECTION "TeddiursaPokedexEntry", ROMX
-TeddiursaPokedexEntry::
+SECTION "ImpmonPokedexEntry", ROMX
+ImpmonPokedexEntry::
 	db "Little Bear@"
 	text "It always licks"
 	next "honey. Its palm"
@@ -2166,8 +2166,8 @@ TeddiursaPokedexEntry::
 	next "honey it has"
 	next "absorbed.@"
 
-SECTION "UrsaringPokedexEntry", ROMX
-UrsaringPokedexEntry::
+SECTION "MonzaemonPokedexEntry", ROMX
+MonzaemonPokedexEntry::
 	db "Hibernator@"
 	text "Although it has a"
 	next "large body, it is"
@@ -2176,8 +2176,8 @@ UrsaringPokedexEntry::
 	next "eats and sleeps in"
 	next "the treetops.@"
 
-SECTION "SlugmaPokedexEntry", ROMX
-SlugmaPokedexEntry::
+SECTION "MseadramonPokedexEntry", ROMX
+MseadramonPokedexEntry::
 	db "Lava@"
 	text "These group"
 	next "together in areas"
@@ -2196,8 +2196,8 @@ MagcargoPokedexEntry::
 	next "occasionally burst"
 	next "from its shell.@"
 
-SECTION "SwinubPokedexEntry", ROMX
-SwinubPokedexEntry::
+SECTION "FrigimonPokedexEntry", ROMX
+FrigimonPokedexEntry::
 	db "Pig@"
 	text "It uses the tip of"
 	next "its nose to dig"
@@ -2266,8 +2266,8 @@ MantinePokedexEntry::
 	next "Its whole body is"
 	next "very coarse.@"
 
-SECTION "SkarmoryPokedexEntry", ROMX
-SkarmoryPokedexEntry::
+SECTION "HalsemonPokedexEntry", ROMX
+HalsemonPokedexEntry::
 	db "Armor Bird@"
 	text "The feathers that"
 	next "it sheds are very"
@@ -2326,8 +2326,8 @@ DonphanPokedexEntry::
 	next "leave a scratch on"
 	next "it.@"
 
-SECTION "Porygon2PokedexEntry", ROMX
-Porygon2PokedexEntry::
+SECTION "WarporymonPokedexEntry", ROMX
+WarporymonPokedexEntry::
 	db "Virtual@"
 	text "This man-made"
 	next "#mon evolved"
@@ -2356,8 +2356,8 @@ SmearglePokedexEntry::
 	next "mined for each"
 	next "Smeargle.@"
 
-SECTION "TyroguePokedexEntry", ROMX
-TyroguePokedexEntry::
+SECTION "KuramonPokedexEntry", ROMX
+KuramonPokedexEntry::
 	db "Scuffle@"
 	text "To brush up on its"
 	next "fighting skills,"
@@ -2376,8 +2376,8 @@ HitmontopPokedexEntry::
 	next "it presents its"
 	next "fancy kick moves.@"
 
-SECTION "SmoochumPokedexEntry", ROMX
-SmoochumPokedexEntry::
+SECTION "FloramonPokedexEntry", ROMX
+FloramonPokedexEntry::
 	db "Kiss@"
 	text "The sensitivity of"
 	next "its lips develops"
@@ -2386,8 +2386,8 @@ SmoochumPokedexEntry::
 	next "try to identify"
 	next "unknown objects.@"
 
-SECTION "ElekidPokedexEntry", ROMX
-ElekidPokedexEntry::
+SECTION "KiwimonPokedexEntry", ROMX
+KiwimonPokedexEntry::
 	db "Electric@"
 	text "It loves violent"
 	next "thunder. The space"
@@ -2396,8 +2396,8 @@ ElekidPokedexEntry::
 	next "white when it is"
 	next "charging energy.@"
 
-SECTION "MagbyPokedexEntry", ROMX
-MagbyPokedexEntry::
+SECTION "ParrotmonPokedexEntry", ROMX
+ParrotmonPokedexEntry::
 	db "Live Coal@"
 	text "It naturally spits"
 	next "an 1100-degree"
@@ -2446,8 +2446,8 @@ EnteiPokedexEntry::
 	next "hotter than a"
 	next "volcano's magma.@"
 
-SECTION "SuicunePokedexEntry", ROMX
-SuicunePokedexEntry::
+SECTION "BaihumonPokedexEntry", ROMX
+BaihumonPokedexEntry::
 	db "Aurora@"
 	text "This divine"
 	next "#mon blows"
@@ -2476,8 +2476,8 @@ PupitarPokedexEntry::
 	next "and legs under its"
 	next "solid shell.@"
 
-SECTION "TyranitarPokedexEntry", ROMX
-TyranitarPokedexEntry::
+SECTION "EbonwumonPokedexEntry", ROMX
+EbonwumonPokedexEntry::
 	db "Armor@"
 	text "In just one of its"
 	next "mighty hands, it"
@@ -2486,18 +2486,18 @@ TyranitarPokedexEntry::
 	next "shake and moun-"
 	next "tains crumble.@"
 
-SECTION "LugiaPokedexEntry", ROMX
-LugiaPokedexEntry::
+SECTION "AzulongmonPokedexEntry", ROMX
+AzulongmonPokedexEntry::
 	db "Diving@"
-	text "It has an incred-"
-	next "ible ability to"
-	next "calm raging sto-"
-	page "rms. It is said"
-	next "that Lugia appears"
+	text "It has an"
+	next "incredible ability"
+	next "to calm raging"
+	page "storms. They say"
+	next "Azulongmon appears"
 	next "when storms start.@"
 
-SECTION "HoOhPokedexEntry", ROMX
-HoOhPokedexEntry::
+SECTION "ZhuqiaomonPokedexEntry", ROMX
+ZhuqiaomonPokedexEntry::
 	db "Rainbow@"
 	text "It will reveal"
 	next "itself before a"
@@ -2506,12 +2506,12 @@ HoOhPokedexEntry::
 	next "its bright rain-"
 	next "bow-colored wings.@"
 
-SECTION "CelebiPokedexEntry", ROMX
-CelebiPokedexEntry::
+SECTION "HanglngmonPokedexEntry", ROMX
+HanglngmonPokedexEntry::
 	db "Time Travel@"
 	text "Revered as a"
 	next "guardian of the"
-	next "forest, Celebi"
+	next "forest, Hanglngmon"
 	page "appears wherever"
 	next "beautiful forests"
 	next "exist.@"
@@ -2651,7 +2651,7 @@ RhyperiorPokedexEntry::
 	db "Drill@"
 	text "From holes in its"
 	next "palms, it fires"
-	next "out Geodude. Its"
+	next "out Gotsumon. Its"
 	page "carapace can with-"
 	next "stand volcanic"
 	next "eruptions.@"
@@ -2903,7 +2903,7 @@ GyaradosRedPokedexEntry::
 	next "undergo evolution,"
 	page "this Gyarados re-"
 	next "tained its red"
-	next "Magikarp scales.@"
+	next "Swimmon scales.@"
 
 SECTION "MewtwoArmoredPokedexEntry", ROMX
 MewtwoArmoredPokedexEntry::
@@ -2915,8 +2915,8 @@ MewtwoArmoredPokedexEntry::
 	next "armor, Mewtwo's pow-"
 	next "er is unstoppable.@"
 
-SECTION "PunimonAlolanPokedexEntry", ROMX
-PunimonAlolanPokedexEntry::
+SECTION "MotimonAlolanPokedexEntry", ROMX
+MotimonAlolanPokedexEntry::
 	db "Mouse@"
 	text "It has no interest"
 	next "in anything that's"
@@ -2925,8 +2925,8 @@ PunimonAlolanPokedexEntry::
 	next "with you, it'll help"
 	next "pick ingredients.@"
 
-SECTION "TsunomonAlolanPokedexEntry", ROMX
-TsunomonAlolanPokedexEntry::
+SECTION "GabumonAlolanPokedexEntry", ROMX
+GabumonAlolanPokedexEntry::
 	db "Mouse@"
 	text "It makes its Rat-"
 	next "tata underlings"
@@ -2935,8 +2935,8 @@ TsunomonAlolanPokedexEntry::
 	next "most nutritious"
 	next "and delicious fare.@"
 
-SECTION "RaichuAlolanPokedexEntry", ROMX
-RaichuAlolanPokedexEntry::
+SECTION "AngewomonAlolanPokedexEntry", ROMX
+AngewomonAlolanPokedexEntry::
 	db "Mouse@"
 	text "When you rub its"
 	next "cheeks, a sweet"
@@ -2945,8 +2945,8 @@ RaichuAlolanPokedexEntry::
 	next "ever, you'll also"
 	next "get a light shock!@"
 
-SECTION "SandshrewAlolanPokedexEntry", ROMX
-SandshrewAlolanPokedexEntry::
+SECTION "NefertimonAlolanPokedexEntry", ROMX
+NefertimonAlolanPokedexEntry::
 	db "Mouse@"
 	text "It lives on snowy"
 	next "mountains. Its"
@@ -2955,8 +2955,8 @@ SandshrewAlolanPokedexEntry::
 	next "roll its body up"
 	next "into a ball.@"
 
-SECTION "SandslashAlolanPokedexEntry", ROMX
-SandslashAlolanPokedexEntry::
+SECTION "MammothmonAlolanPokedexEntry", ROMX
+MammothmonAlolanPokedexEntry::
 	db "Mouse@"
 	text "Many people climb"
 	next "snowy mountains,"
@@ -2965,8 +2965,8 @@ SandslashAlolanPokedexEntry::
 	next "#mon glisten in"
 	next "the light of dawn.@"
 
-SECTION "VulpixAlolanPokedexEntry", ROMX
-VulpixAlolanPokedexEntry::
+SECTION "GkuwagamonAlolanPokedexEntry", ROMX
+GkuwagamonAlolanPokedexEntry::
 	db "Fox@"
 	text "If you observe its"
 	next "curly hairs thr-"
@@ -2975,8 +2975,8 @@ VulpixAlolanPokedexEntry::
 	next "ice particles"
 	next "springing up.@"
 
-SECTION "NinetalesAlolanPokedexEntry", ROMX
-NinetalesAlolanPokedexEntry::
+SECTION "ValkyrimonAlolanPokedexEntry", ROMX
+ValkyrimonAlolanPokedexEntry::
 	db "Fox@"
 	text "The reason it"
 	next "guides people all"
@@ -2985,8 +2985,8 @@ NinetalesAlolanPokedexEntry::
 	next "so that they hurry"
 	next "up and leave.@"
 
-SECTION "DiglettAlolanPokedexEntry", ROMX
-DiglettAlolanPokedexEntry::
+SECTION "RosemonAlolanPokedexEntry", ROMX
+RosemonAlolanPokedexEntry::
 	db "Mole@"
 	text "The metal-rich"
 	next "geology of this"
@@ -2995,8 +2995,8 @@ DiglettAlolanPokedexEntry::
 	next "velop steel whis-"
 	next "kers on its head.@"
 
-SECTION "DugtrioAlolanPokedexEntry", ROMX
-DugtrioAlolanPokedexEntry::
+SECTION "WargreymonAlolanPokedexEntry", ROMX
+WargreymonAlolanPokedexEntry::
 	db "Mole@"
 	text "Its metallic whis-"
 	next "kers are heavy, so"
@@ -3005,8 +3005,8 @@ DugtrioAlolanPokedexEntry::
 	next "power to dig"
 	next "through bedrock.@"
 
-SECTION "MeowthAlolanPokedexEntry", ROMX
-MeowthAlolanPokedexEntry::
+SECTION "MtlgarurmnAlolanPokedexEntry", ROMX
+MtlgarurmnAlolanPokedexEntry::
 	db "Scratch Cat@"
 	text "Highly intelligent"
 	next "and prideful, it's"
@@ -3015,38 +3015,38 @@ MeowthAlolanPokedexEntry::
 	next "also a reason for"
 	next "its popularity.@"
 
-SECTION "GrimerAlolanPokedexEntry", ROMX
-GrimerAlolanPokedexEntry::
+SECTION "NumemonAlolanPokedexEntry", ROMX
+NumemonAlolanPokedexEntry::
 	db "Sludge@"
-	text "A Grimer which had"
-	next "been brought in to"
-	next "solve a problem"
-	page "with garbage"
-	next "developed into"
-	next "this form.@"
+	text "A Numemon which"
+	next "had been brought"
+	next "in to solve a"
+	page "problem with"
+	next "garbage developed"
+	next "into this form.@"
 
-SECTION "MukAlolanPokedexEntry", ROMX
-MukAlolanPokedexEntry::
+SECTION "RaremonAlolanPokedexEntry", ROMX
+RaremonAlolanPokedexEntry::
 	db "Sludge@"
-	text "Muk's coloration"
-	next "becomes increas-"
-	next "ingly vivid the"
-	page "more it feasts on"
-	next "its favorite"
+	text "Raremon's"
+	next "coloration becomes"
+	next "increasingly vivid"
+	page "the more it feasts"
+	next "on its favorite"
 	next "dish--trash.@"
 
-SECTION "ExeggutorAlolanPokedexEntry", ROMX
-ExeggutorAlolanPokedexEntry::
+SECTION "DigmonAlolanPokedexEntry", ROMX
+DigmonAlolanPokedexEntry::
 	db "Coconut@"
 	text "It swings its long"
 	next "neck like a whip"
 	next "and smacks its"
 	page "opponents. This"
-	next "makes Exeggutor"
+	next "makes Digmon"
 	next "itself dizzy, too.@"
 
-SECTION "MarowakAlolanPokedexEntry", ROMX
-MarowakAlolanPokedexEntry::
+SECTION "MtlseadrmnAlolanPokedexEntry", ROMX
+MtlseadrmnAlolanPokedexEntry::
 	db "Bone Keeper@"
 	text "It sets the bone"
 	next "it holds on fire"
@@ -3055,18 +3055,18 @@ MarowakAlolanPokedexEntry::
 	next "as a way to mourn"
 	next "its fallen allies.@"
 
-SECTION "MeowthGalarianPokedexEntry", ROMX
-MeowthGalarianPokedexEntry::
+SECTION "MtlgarurmnGalarianPokedexEntry", ROMX
+MtlgarurmnGalarianPokedexEntry::
 	db "Scratch Cat@"
 	text "These daring #-"
 	next "mon have coins on"
 	next "their foreheads."
 	page "Harder coins gar-"
 	next "ner more respect"
-	next "among Meowth.@"
+	next "among MtlGarurmn.@"
 
-SECTION "PersianAlolanPokedexEntry", ROMX
-PersianAlolanPokedexEntry::
+SECTION "OmnimonAlolanPokedexEntry", ROMX
+OmnimonAlolanPokedexEntry::
 	db "Classy Cat@"
 	text "It has the classi-"
 	next "est coat. The"
@@ -3075,8 +3075,8 @@ PersianAlolanPokedexEntry::
 	next "battle has a bea-"
 	next "uty all its own.@"
 
-SECTION "GeodudeAlolanPokedexEntry", ROMX
-GeodudeAlolanPokedexEntry::
+SECTION "GotsumonAlolanPokedexEntry", ROMX
+GotsumonAlolanPokedexEntry::
 	db "Rock@"
 	text "Its body is a mag-"
 	next "netic stone. Iron"
@@ -3085,8 +3085,8 @@ GeodudeAlolanPokedexEntry::
 	next "its body that are"
 	next "the most magnetic.@"
 
-SECTION "GravelerAlolanPokedexEntry", ROMX
-GravelerAlolanPokedexEntry::
+SECTION "MonocromonAlolanPokedexEntry", ROMX
+MonocromonAlolanPokedexEntry::
 	db "Rock@"
 	text "Its entire body is"
 	next "tinged with elec-"
@@ -3095,8 +3095,8 @@ GravelerAlolanPokedexEntry::
 	next "eat. It's very"
 	next "quick-tempered.@"
 
-SECTION "GolemAlolanPokedexEntry", ROMX
-GolemAlolanPokedexEntry::
+SECTION "GolemonAlolanPokedexEntry", ROMX
+GolemonAlolanPokedexEntry::
 	db "Megaton@"
 	text "It fires rocks"
 	next "charged with elec-"
@@ -3105,8 +3105,8 @@ GolemAlolanPokedexEntry::
 	next "nent causes numb-"
 	next "ness and fainting.@"
 
-SECTION "PonytaGalarianPokedexEntry", ROMX
-PonytaGalarianPokedexEntry::
+SECTION "TriceramonGalarianPokedexEntry", ROMX
+TriceramonGalarianPokedexEntry::
 	db "Unique Horn@"
 	text "It will look into"
 	next "your eyes and read"
@@ -3115,18 +3115,18 @@ PonytaGalarianPokedexEntry::
 	next "finds evil there,"
 	next "it hides away.@"
 
-SECTION "RapidashGalarianPokedexEntry", ROMX
-RapidashGalarianPokedexEntry::
+SECTION "SklgreymonGalarianPokedexEntry", ROMX
+SklgreymonGalarianPokedexEntry::
 	db "Unique Horn@"
 	text "A psychic attack"
 	next "unleashed from"
-	next "Rapidash's horn can"
-	page "punch a hole right"
-	next "through a thick"
-	next "metal sheet.@"
+	next "SklGreymon's horn"
+	page "can punch a hole"
+	next "right through a"
+	next "thick metal sheet.@"
 
-SECTION "SlowpokeGalarianPokedexEntry", ROMX
-SlowpokeGalarianPokedexEntry::
+SECTION "OtamamonGalarianPokedexEntry", ROMX
+OtamamonGalarianPokedexEntry::
 	db "Dopey@"
 	text "Although normally"
 	next "zoned out, its ex-"
@@ -3135,22 +3135,22 @@ SlowpokeGalarianPokedexEntry::
 	next "sion. This may be"
 	next "due to its diet.@"
 
-SECTION "SlowbroGalarianPokedexEntry", ROMX
-SlowbroGalarianPokedexEntry::
+SECTION "GekomonGalarianPokedexEntry", ROMX
+GekomonGalarianPokedexEntry::
 if DEF(FAITHFUL)
 	db "Hermit Crab@"
 else
 	db "Squatter@"
 endc
-	text "A Shellder bite"
+	text "A Datamon bite"
 	next "set off a chemical"
 	next "reaction with"
-	page "Slowbro's body,"
-	next "making Slowbro a"
+	page "Gekomon's body,"
+	next "making Gekomon a"
 	next "Poison-type.@"
 
-SECTION "FarfetchDGalarianPokedexEntry", ROMX
-FarfetchDGalarianPokedexEntry::
+SECTION "AndromonGalarianPokedexEntry", ROMX
+AndromonGalarianPokedexEntry::
 	db "Wild Duck@"
 	text "These unique Far-"
 	next "fetch'd are brave"
@@ -3158,8 +3158,8 @@ FarfetchDGalarianPokedexEntry::
 	page "wield thick, tough"
 	next "leeks in battle.@"
 
-SECTION "WeezingGalarianPokedexEntry", ROMX
-WeezingGalarianPokedexEntry::
+SECTION "MyotismonGalarianPokedexEntry", ROMX
+MyotismonGalarianPokedexEntry::
 	db "Poison Gas@"
 	text "It consumes par-"
 	next "ticles that con-"
@@ -3178,18 +3178,18 @@ MrMimeGalarianPokedexEntry::
 	next "dance all day on"
 	next "a frozen floor.@"
 
-SECTION "ArticunoGalarianPokedexEntry", ROMX
-ArticunoGalarianPokedexEntry::
+SECTION "MileniumonGalarianPokedexEntry", ROMX
+MileniumonGalarianPokedexEntry::
 	db "Cruel@"
-	text "Known as Articuno,"
-	next "this #mon fires"
-	next "beams that can im-"
-	page "mobilize opponents"
-	next "as if they had"
-	next "been frozen solid.@"
+	text "Known as"
+	next "Mileniumon, this"
+	next "#mon fires"
+	page "beams that can"
+	next "immobilize foes as"
+	next "if frozen solid.@"
 
-SECTION "ZapdosGalarianPokedexEntry", ROMX
-ZapdosGalarianPokedexEntry::
+SECTION "MmileniumnGalarianPokedexEntry", ROMX
+MmileniumnGalarianPokedexEntry::
 	db "Strong Legs@"
 	text "When its feathers"
 	next "rub together,"
@@ -3198,15 +3198,15 @@ ZapdosGalarianPokedexEntry::
 	next "like the zapping"
 	next "of electricity.@"
 
-SECTION "MoltresGalarianPokedexEntry", ROMX
-MoltresGalarianPokedexEntry::
+SECTION "ZmileniumnGalarianPokedexEntry", ROMX
+ZmileniumnGalarianPokedexEntry::
 	db "Malevolent@"
 	text "The sinister aura"
 	next "that blazes like"
 	next "molten fire around"
 	page "this #mon is"
 	next "what inspired the"
-	next "name Moltres.@"
+	next "name ZMileniumn.@"
 
 SECTION "SlowkingGalarianPokedexEntry", ROMX
 SlowkingGalarianPokedexEntry::
@@ -3214,9 +3214,9 @@ SlowkingGalarianPokedexEntry::
 	text "A combination of"
 	next "toxins and the"
 	next "shock of evolving"
-	page "has caused Shell-"
-	next "der to take con-"
-	next "trol of Slowking.@"
+	page "has caused Datamon"
+	next "to take control of"
+	next "Slowking.@"
 
 SECTION "CorsolaGalarianPokedexEntry", ROMX
 CorsolaGalarianPokedexEntry::
@@ -3228,8 +3228,8 @@ CorsolaGalarianPokedexEntry::
 	next "life-force through"
 	next "its branches.@"
 
-SECTION "GrowlitheHisuianPokedexEntry", ROMX
-GrowlitheHisuianPokedexEntry::
+SECTION "RenamonHisuianPokedexEntry", ROMX
+RenamonHisuianPokedexEntry::
 	db "Scout@"
 	text "They patrol their"
 	next "territory in"
@@ -3238,8 +3238,8 @@ GrowlitheHisuianPokedexEntry::
 	next "components from"
 	next "volcanic activity.@"
 
-SECTION "ArcanineHisuianPokedexEntry", ROMX
-ArcanineHisuianPokedexEntry::
+SECTION "KyubimonHisuianPokedexEntry", ROMX
+KyubimonHisuianPokedexEntry::
 	db "Legendary@"
 	text "Despite its bulk,"
 	next "it deftly feints"
@@ -3248,8 +3248,8 @@ ArcanineHisuianPokedexEntry::
 	next "on a chase as it"
 	next "dances past them.@"
 
-SECTION "VoltorbHisuianPokedexEntry", ROMX
-VoltorbHisuianPokedexEntry::
+SECTION "InfermonHisuianPokedexEntry", ROMX
+InfermonHisuianPokedexEntry::
 	db "Sphere@"
 	text "When excited, it"
 	next "discharges the"
@@ -3258,8 +3258,8 @@ VoltorbHisuianPokedexEntry::
 	next "belly, then lets"
 	next "out a laugh.@"
 
-SECTION "ElectrodeHisuianPokedexEntry", ROMX
-ElectrodeHisuianPokedexEntry::
+SECTION "DiaboromonHisuianPokedexEntry", ROMX
+DiaboromonHisuianPokedexEntry::
 	db "Sphere@"
 	text "The tissue on the"
 	next "surface of its"
@@ -3268,8 +3268,8 @@ ElectrodeHisuianPokedexEntry::
 	next "composition to an"
 	next "Apricorn.@"
 
-SECTION "TyphlosionHisuianPokedexEntry", ROMX
-TyphlosionHisuianPokedexEntry::
+SECTION "GreymonHisuianPokedexEntry", ROMX
+GreymonHisuianPokedexEntry::
 	db "Ghost Flame@"
 	text "Said to purify"
 	next "lost, forsaken"
@@ -3278,8 +3278,8 @@ TyphlosionHisuianPokedexEntry::
 	next "them to the"
 	next "afterlife.@"
 
-SECTION "QwilfishHisuianPokedexEntry", ROMX
-QwilfishHisuianPokedexEntry::
+SECTION "SubmarimonHisuianPokedexEntry", ROMX
+SubmarimonHisuianPokedexEntry::
 	db "Balloon@"
 	text "Fishers detest it"
 	next "because it sprays"
@@ -3287,8 +3287,8 @@ QwilfishHisuianPokedexEntry::
 	page "spines, getting it"
 	next "everywhere.@"
 
-SECTION "SneaselHisuianPokedexEntry", ROMX
-SneaselHisuianPokedexEntry::
+SECTION "SilphymonHisuianPokedexEntry", ROMX
+SilphymonHisuianPokedexEntry::
 	db "Sharp Claw@"
 	text "Its sturdy claws"
 	next "are ideal for tra-"

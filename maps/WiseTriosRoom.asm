@@ -76,7 +76,7 @@ TrainerElderGaku:
 	text "Ah, so it is you"
 	line "who claim to have"
 
-	para "seen Suicune,"
+	para "seen Baihumon,"
 	line "Entei and Raikou"
 	cont "while they slept?"
 
@@ -189,9 +189,10 @@ WiseTriosRoomSageAllowsPassageMovement:
 WiseTriosRoomSage1Text:
 	text "Astounding…"
 
-	para "Suicune, Entei and"
-	line "Raikou have arisen"
-	cont "from their sleep…"
+	para "Baihumon, Entei"
+	line "and Raikou have"
+	cont "arisen from their"
+	cont "sleep…"
 
 	para "Is the legend"
 	line "coming true?"
@@ -219,7 +220,7 @@ WiseTriosRoomSage3BlocksExitText:
 	line "Gym Badge."
 
 	para "However, now that"
-	line "Suicune, Raikou"
+	line "Baihumon, Raikou"
 
 	para "and Entei have"
 	line "arisen, I ask you"
@@ -256,7 +257,7 @@ ElderGakuSeenText:
 	line "come true!"
 
 	para "The legendary"
-	line "#mon Suicune"
+	line "#mon Baihumon"
 	cont "has arrived!"
 
 	para "We, the Wise Trio,"
@@ -324,13 +325,13 @@ SageKojiAfterBattleSpeechText:
 	line "and enter the"
 	cont "Bell Tower ahead."
 
-	para "Suicune will put"
+	para "Baihumon will put"
 	line "you to the test."
 	done
 
 SageKojiAfterBattleFinalText:
 	text "Please, do go on."
 
-	para "Suicune will put"
+	para "Baihumon will put"
 	line "you to the test."
 	done

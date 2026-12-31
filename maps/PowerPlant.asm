@@ -341,7 +341,7 @@ Text_PowerPlantTutorZapCannon:
 	done
 
 PowerPlantForestText:
-	text "Magneton behaves"
+	text "Guardromon behaves"
 	line "strangely in Rock"
 	cont "Tunnel."
 

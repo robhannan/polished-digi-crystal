@@ -137,7 +137,7 @@ IlexForestCharcoalApprenticeScript:
 	line "is going to be"
 	cont "steaming…"
 
-	para "The Farfetch'd"
+	para "The Hagurumon"
 	line "that Cuts trees"
 
 	para "for charcoal took"
@@ -155,7 +155,7 @@ IlexForestFarfetchdScript:
 	faceplayer
 	readmem wFarfetchdPosition
 	ifequalfwd  0, .Position1
-	showcrytext Text_Kwaaaa, FARFETCH_D
+	showcrytext Text_Kwaaaa, HAGURUMON
 	readmem wFarfetchdPosition
 	ifequalfwd  2, .Position2
 	ifequalfwd  3, .Position3
@@ -173,7 +173,7 @@ IlexForestFarfetchdScript:
 	writetext Text_ItsTheMissingPokemon
 	promptbutton
 	writetext Text_Kwaaaa
-	cry FARFETCH_D
+	cry HAGURUMON
 	waitbutton
 	closetext
 	applymovement ILEXFOREST_FARFETCHD, MovementData_Farfetchd_Pos1_Pos2
@@ -425,7 +425,7 @@ IlexForestTutorHeadbuttScript:
 	para "Sometimes you can"
 	line "find them on wild"
 
-	para "Oddish, or lying"
+	para "Goblimon, or lying"
 	line "on the ground."
 	done
 
@@ -462,7 +462,7 @@ IlexForestShrineScript:
 .DontDoCelebiEvent:
 	checkevent EVENT_TIME_TRAVEL_FINISHED
 	iftruefwd .DontDoGiovanniEvent
-	checkpoke CELEBI
+	checkpoke HANGLNGMON
 	iftruefwd .StartGiovanniEvent
 .DontDoGiovanniEvent
 	jumptext Text_IlexForestShrine
@@ -492,7 +492,7 @@ IlexForestShrineScript:
 	pause 20
 	clearflag ENGINE_HAVE_EXAMINED_GS_BALL
 	special Special_CelebiShrineEvent
-	loadwildmon CELEBI, 30
+	loadwildmon HANGLNGMON, 30
 	startbattle
 	reloadmapafterbattle
 	pause 20
@@ -514,7 +514,7 @@ IlexForestShrineScript:
 	turnobject PLAYER, DOWN
 	waitsfx
 	pause 15
-	cry CELEBI
+	cry HANGLNGMON
 	waitsfx
 	pause 15
 	applymovement ILEXFOREST_CELEBI, MovementData_CelebiDance
@@ -549,7 +549,7 @@ IlexForestShrineScript:
 	turnobject ILEXFOREST_LYRA, RIGHT
 	turnobject PLAYER, LEFT
 	showtext Text_IlexForestLyraWhatWasThat
-	cry CELEBI
+	cry HANGLNGMON
 	showemote EMOTE_SHOCK, PLAYER, 15
 	applymovement PLAYER, MovementData_PlayerStepBack
 	waitsfx
@@ -870,11 +870,11 @@ Text_ItsTheMissingPokemon:
 	done
 
 Text_Kwaaaa:
-	text "Farfetch'd: Kwaa!"
+	text "Hagurumon: Kwaa!"
 	done
 
 Text_CharcoalMasterIntro:
-	text "Ah! My Farfetch'd!"
+	text "Ah! My Hagurumon!"
 
 	para "You found it for"
 	line "us, kid?"
@@ -1091,7 +1091,7 @@ Text_KurtCaughtCelebi:
 	done
 
 Text_CelebiDancedBeautifully:
-	text "Celebi danced"
+	text "Hanglngmon danced"
 	line "beautifully!"
 	done
 
@@ -1119,7 +1119,8 @@ Text_IlexForestLyraWorried:
 	line "You're really back?"
 
 	para "I missed you so"
-	line "much! Celebi sent"
+	line "much! Hanglngmon"
+	cont "sent"
 
 	para "me here and you"
 	line "were missing…"
@@ -1141,8 +1142,9 @@ Text_IlexForestLyraArmorSuit:
 	cont "have by yourself?"
 
 	para "You dropped this…"
-	line "thing when Celebi"
-	cont "brought you back…"
+	line "thing when"
+	cont "Hanglngmon brought"
+	cont "you back…"
 	done
 
 Text_IlexForestLyraGoodbye:

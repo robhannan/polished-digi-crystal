@@ -36,14 +36,14 @@ PokemonJournalBillScript:
 	para "Apparently, the"
 	line "first one he"
 
-	para "caught was an"
-	line "Abra."
+	para "caught was a"
+	line "Wizardmon."
 	done
 
 BillsHousePCText:
 	text "There's a spinning"
 	line "3D model of a"
-	cont "Porygon."
+	cont "Porymon."
 	done
 
 BillsHouseBillScript:

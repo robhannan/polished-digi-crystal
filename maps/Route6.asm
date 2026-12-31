@@ -57,7 +57,7 @@ GenericTrainerPokefanmAllan:
 	generictrainer POKEFANM, ALLAN, EVENT_BEAT_POKEFANM_ALLAN, PokefanmAllanSeenText, PokefanmAllanBeatenText
 
 	text "Look how adorable"
-	line "my Teddiursa acts!"
+	line "my Impmon acts!"
 
 	para "Isn't it cute"
 	line "enough to make"
@@ -65,13 +65,13 @@ GenericTrainerPokefanmAllan:
 	done
 
 PokefanmAllanSeenText:
-	text "My Teddiursa is"
+	text "My Impmon is"
 	line "the cutest in the"
 	cont "world."
 	done
 
 PokefanmAllanBeatenText:
-	text "My Teddiursa!"
+	text "My Impmon!"
 	done
 
 GenericTrainerTwinsDayanddani1:
@@ -169,12 +169,12 @@ OfficerfJennyScript:
 	text "You don't look"
 	line "familiar."
 
-	para "Squirtle Squad,"
+	para "Garurumon Squad,"
 	line "attack!"
 	done
 
 .BeatenText:
-	text "Squirtle Squad,"
+	text "Garurumon Squad,"
 	line "retreat…"
 	done
 

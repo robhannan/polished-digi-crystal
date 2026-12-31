@@ -74,7 +74,7 @@ Route22PastSilverGiovanniScene:
 	special RestartMapMusic
 	applymovement ROUTE22PAST_LYRA, Route22Past_LyraMeetsPlayerMovementData
 	showtext Route22PastLyraConclusionText
-	cry CELEBI
+	cry HANGLNGMON
 	applymovement ROUTE22PAST_CELEBI, Route22Past_CelebiHopsMovementData
 	waitsfx
 	playsound SFX_GAME_FREAK_LOGO_GS
@@ -238,11 +238,12 @@ Route22PastLyraPokeGearText:
 Route22PastLyraExplainsTimeTravelText:
 	text "Is that… am I"
 	line "looking at…"
-	cont "Celebi?"
+	cont "Hanglngmon?"
 
 	para "That explains it!"
-	line "Celebi must have"
-	cont "used its power to"
+	line "Hanglngmon must"
+	cont "have used its"
+	cont "power to"
 
 	para "take us back in"
 	line "time!"
@@ -399,6 +400,6 @@ Route22PastLyraOhNoText:
 	line "It's happening"
 	cont "again…!"
 
-	para "It's Celebi's"
+	para "It's Hanglngmon's"
 	line "Time Travel!"
 	done

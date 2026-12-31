@@ -15,12 +15,12 @@ PokemonFanClub_MapScriptHeader:
 	bg_event  0,  1, BGEVENT_READ, PokemonJournalGreenScript
 
 	def_object_events
-	object_event  2,  3, SPRITE_MON_ICON, SPRITEMOVEDATA_STILL, 0, CLEFAIRY, -1, PAL_MON_TAN_PINK, OBJECTTYPE_SCRIPT, NO_FORM, ClefairyDollScript, EVENT_VERMILION_FAN_CLUB_DOLL
+	object_event  2,  3, SPRITE_MON_ICON, SPRITEMOVEDATA_STILL, 0, VEEMON, -1, PAL_MON_TAN_PINK, OBJECTTYPE_SCRIPT, NO_FORM, ClefairyDollScript, EVENT_VERMILION_FAN_CLUB_DOLL
 	object_event  4,  1, SPRITE_GENTLEMAN, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, 0, OBJECTTYPE_SCRIPT, 0, PokemonFanClubChairmanScript, -1
 	object_event  6,  1, SPRITE_RECEPTIONIST, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, PAL_NPC_GREEN, OBJECTTYPE_COMMAND, jumptextfaceplayer, PokemonFanClubReceptionistText, -1
 	object_event  2,  4, SPRITE_FAT_GUY, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, 0, OBJECTTYPE_SCRIPT, 0, PokemonFanClubClefairyGuyScript, -1
 	object_event  7,  2, SPRITE_POKEFAN_F, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, 0, OBJECTTYPE_COMMAND, jumptextfaceplayer, PokemonFanClubTeacherText, -1
-	pokemon_event  7,  3, ODDISH, SPRITEMOVEDATA_POKEMON, -1, PAL_MON_WHITE_GREEN, FanClubOddishText, -1
+	pokemon_event  7,  3, GOBLIMON, SPRITEMOVEDATA_POKEMON, -1, PAL_MON_WHITE_GREEN, FanClubOddishText, -1
 
 	object_const_def
 	const POKEMONFANCLUB_CLEFAIRY_DOLL
@@ -97,11 +97,11 @@ PokemonJournalGreenScript:
 ClefairyDollScript:
 	jumpthistext
 
-	text "It's a Clefairy!"
+	text "It's a Veemon!"
 	line "Huh?"
 
 	para "Oh, right. It's a"
-	line "Clefairy #"
+	line "Veemon #"
 	cont "Doll."
 	done
 
@@ -127,7 +127,7 @@ PokemonFanClubChairmanRapidashText:
 	line "Then listen up!"
 
 	para "So… my favorite"
-	line "Rapidash…"
+	line "SklGreymon…"
 
 	para "It… cute… lovely…"
 	line "smart… unbearably…"
@@ -181,7 +181,7 @@ PokemonFanClubReceptionistText:
 
 PokemonFanClubClefairyGuyClefairyIsSoAdorableText:
 	text "I love the way"
-	line "Clefairy waggles"
+	line "Veemon waggles"
 
 	para "its finger when"
 	line "it's trying to use"
@@ -191,7 +191,7 @@ PokemonFanClubClefairyGuyClefairyIsSoAdorableText:
 	done
 
 PokemonFanClubClefairyGuyMakingDoWithADollIFoundText:
-	text "I love Clefairy,"
+	text "I love Veemon,"
 	line "but I could never"
 
 	para "catch one. So I'm"
@@ -214,7 +214,7 @@ PokemonFanClubClefairyGuyTakeThisDollBackToGirlText:
 	line "little girl?"
 
 	para "I'll befriend a"
-	line "real Clefairy on"
+	line "real Veemon on"
 
 	para "my own one day."
 	line "No worries!"
@@ -224,20 +224,20 @@ PokemonFanClubClefairyGuyGoingToGetARealClefairyText:
 	text "You watch. I'm"
 	line "going to get a"
 
-	para "real Clefairy as"
+	para "real Veemon as"
 	line "my friend."
 	done
 
 PokemonFanClubTeacherText:
 	text "Look at my darling"
-	line "Oddish!"
+	line "Goblimon!"
 
 	para "The leaves on its"
 	line "head are so cute!"
 	done
 
 FanClubOddishText:
-	text "Oddish: Diish!"
+	text "Goblimon: Diish!"
 	done
 
 PokemonFanClubListenSignText:

@@ -32,7 +32,7 @@ YellowForest_MapScriptHeader:
 
 	def_object_events
 	object_event  7, 24, SPRITE_WALKER, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, 0, OBJECTTYPE_SCRIPT, 1, YellowForestWalkerScript, EVENT_YELLOW_FOREST_WALKER
-	pokemon_event  8, 24, SKARMORY, SPRITEMOVEDATA_POKEMON, -1, PAL_MON_RED_LITEGRAY, ClearText, EVENT_YELLOW_FOREST_SKARMORY
+	pokemon_event  8, 24, HALSEMON, SPRITEMOVEDATA_POKEMON, -1, PAL_MON_RED_LITEGRAY, ClearText, EVENT_YELLOW_FOREST_SKARMORY
 	object_event 47,  6, SPRITE_YELLOW, SPRITEMOVEDATA_WANDER, 1, 2, -1, 0, OBJECTTYPE_SCRIPT, 0, YellowForestYellowScript, -1
 	object_event 49, 26, SPRITE_BALL_CUT_TREE, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, PAL_NPC_ENV_BLUE, OBJECTTYPE_SCRIPT, 0, YellowForestSurfPikachuDoll, EVENT_DECO_SURFING_PIKACHU_DOLL
 	object_event 31,  8, SPRITE_SUPER_NERD, SPRITEMOVEDATA_WALK_LEFT_RIGHT, 0, 1, -1, 0, OBJECTTYPE_COMMAND, jumptextfaceplayer, YellowForestSuperNerdText, -1
@@ -129,7 +129,7 @@ GenericTrainerTeacherKathryn:
 GenericTrainerBreederSophie:
 	generictrainer BREEDER, SOPHIE, EVENT_BEAT_BREEDER_SOPHIE, BreederSophieSeenText, BreederSophieBeatenText
 
-	text "Sometimes Pikachu"
+	text "Sometimes Gatomon"
 	line "use their electric"
 
 	para "shocks to revive"
@@ -160,7 +160,7 @@ YellowForestWalkerScript:
 	turnobject YELLOWFOREST_WALKER, RIGHT
 	waitsfx
 	pause 15
-	cry SKARMORY
+	cry HALSEMON
 	waitsfx
 	turnobject YELLOWFOREST_WALKER, DOWN
 	showtext YellowForestWalkerFlyText
@@ -268,7 +268,7 @@ YellowForestSurfPikachuDoll:
 	waitbutton
 	jumpthisopenedtext
 
-	text "Surf Pikachu Doll"
+	text "Surf Gatomon Doll"
 	line "was sent home."
 	done
 
@@ -309,7 +309,7 @@ TeacherKathrynBeatenText:
 
 BreederSophieSeenText:
 	text "Did you know that"
-	line "Pikachu is an"
+	line "Gatomon is an"
 	cont "evolved #mon?"
 	done
 
@@ -395,7 +395,7 @@ YellowForestWalkerFinalText:
 	done
 
 YellowForestWalkerFlyText:
-	text "Skarmory,"
+	text "Halsemon,"
 	line "let's Fly!"
 	done
 
@@ -404,7 +404,7 @@ YellowForestYellowGreetingText:
 	line "I'm Yellow!"
 
 	para "This forest full"
-	line "of Pikachu…"
+	line "of Gatomon…"
 
 	para "It reminds me of"
 	line "home in Kanto."
@@ -453,7 +453,7 @@ YellowForestYellowGoodbyeText:
 	text "Yellow: Give that"
 	line "Light Ball to a"
 
-	para "Pikachu to raise"
+	para "Gatomon to raise"
 	line "its power."
 	done
 
@@ -497,11 +497,11 @@ YellowForestSuperNerdText:
 	para "What inspired that"
 	line "name?"
 
-	para "Pikachu, of"
+	para "Gatomon, of"
 	line "course!"
 	done
 
 YellowForestSurfPikachuDollText:
 	text "<PLAYER> found"
-	line "Surf Pikachu Doll."
+	line "Surf Gatomon Doll."
 	done

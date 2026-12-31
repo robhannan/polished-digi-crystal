@@ -40,8 +40,8 @@ UnionCaveB2FLapras:
 
 UnionCaveLapras:
 	faceplayer
-	cry LAPRAS
-	loadwildmon LAPRAS, 25
+	cry SEADRAMON
+	loadwildmon SEADRAMON, 25
 	startbattle
 	disappear UNIONCAVEB2F_LAPRAS
 	setflag ENGINE_UNION_CAVE_LAPRAS

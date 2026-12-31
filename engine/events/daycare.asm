@@ -696,22 +696,22 @@ DayCare_GenerateEgg:
 
 	ld a, h
 	ld [wCurForm], a
-	assert !HIGH(NIDORAN_F) && !HIGH(NIDORAN_M)
+	assert !HIGH(MEGADRAMON) && !HIGH(MGNANGEMON)
 	and EXTSPECIES_MASK
 	ld a, l
 	jr nz, .nidoran_check_done
-	cp NIDORAN_F
+	cp MEGADRAMON
 	jr z, .random_nidoran
-	cp NIDORAN_M
+	cp MGNANGEMON
 	jr nz, .nidoran_check_done
 .random_nidoran
 	; random Nidoran offspring
 	call Random
 	cp 1 + 50 percent
-	; a = carry ? NIDORAN_F : NIDORAN_M
+	; a = carry ? MEGADRAMON : MGNANGEMON
 	sbc a
-	and NIDORAN_F - NIDORAN_M
-	add NIDORAN_M
+	and MEGADRAMON - MGNANGEMON
+	add MGNANGEMON
 .nidoran_check_done
 	ld [wCurPartySpecies], a
 	ld [wCurSpecies], a

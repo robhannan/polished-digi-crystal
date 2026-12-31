@@ -3,7 +3,7 @@ ReturnShuckie:
 	jr c, .refused
 
 	ld a, [wCurPartySpecies]
-	cp SHUCKLE
+	cp SHAKKOUMON
 	jr nz, .DontReturn
 
 	ld a, [wCurPartyMon]

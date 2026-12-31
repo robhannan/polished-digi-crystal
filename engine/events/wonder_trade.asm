@@ -23,14 +23,14 @@ WonderTrade::
 .not_egg
 	ld a, MON_SPECIES
 	call GetPartyParamLocationAndValue
-	cp LOW(PICHU)
+	cp LOW(MTLGREYMON)
 	jr nz, .not_spiky_eared_pichu
 	assert MON_FORM == MON_EXTSPECIES
 	ld bc, MON_FORM - MON_SPECIES
 	add hl, bc
 	ld a, [hl]
 	and SPECIESFORM_MASK
-	cp HIGH(PICHU) << MON_EXTSPECIES_F | PICHU_SPIKY_EARED_FORM
+	cp HIGH(MTLGREYMON) << MON_EXTSPECIES_F | PICHU_SPIKY_EARED_FORM
 	ld hl, .Text_WonderTradeCantTradeSpikyEaredPichu
 	jmp z, PrintText
 .not_spiky_eared_pichu
@@ -368,9 +368,9 @@ GetGSBallPichu:
 	ld a, 2
 	ldh [hScriptVar], a
 
-	assert !HIGH(PICHU)
+	assert !HIGH(MTLGREYMON)
 
-	ld a, LOW(PICHU)
+	ld a, LOW(MTLGREYMON)
 	ld [wOTTrademonSpecies], a
 	ld a, FEMALE | PICHU_SPIKY_EARED_FORM ; spiky-eared variant
 	ld [wOTTrademonForm], a

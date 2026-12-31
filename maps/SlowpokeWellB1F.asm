@@ -35,7 +35,7 @@ GenericTrainerGruntM29:
 	text "Sure, we've been"
 	line "hacking the tails"
 
-	para "off Slowpoke and"
+	para "off Otamamon and"
 	line "selling them."
 
 	para "Everything we do"
@@ -88,8 +88,8 @@ GenericTrainerGruntM2:
 	generictrainer GRUNTM, 2, EVENT_BEAT_ROCKET_GRUNTM_2, GruntM2SeenText, GruntM2BeatenText
 
 	text "We need the money,"
-	line "but selling Slow-"
-	cont "pokeTails?"
+	line "but selling"
+	cont "OtamamonTails?"
 
 	para "It's tough being a"
 	line "Rocket Grunt!"
@@ -98,7 +98,7 @@ GenericTrainerGruntM2:
 GenericTrainerGruntF1:
 	generictrainer GRUNTF, 1, EVENT_BEAT_ROCKET_GRUNTF_1, GruntF1SeenText, GruntF1BeatenText
 
-	text "SlowpokeTails"
+	text "OtamamonTails"
 	line "grow back fast!"
 
 	para "What's wrong with"
@@ -108,14 +108,14 @@ GenericTrainerGruntF1:
 SlowpokeWellB1FSlowpokeWithMailScript:
 	faceplayer
 	opentext
-	cry SLOWPOKE
+	cry OTAMAMON
 	writetext SlowpokeWellB1FSlowpokeWithMailText
 	yesorno
 	iftrue_jumpopenedtext SlowpokeWellB1FSlowpokeMailText
 	endtext
 
 SlowpokeWellB1FTaillessSlowpokeScript:
-	showcrytext SlowpokeWellB1FTaillessSlowpokeText, SLOWPOKE
+	showcrytext SlowpokeWellB1FTaillessSlowpokeText, OTAMAMON
 	end
 
 KurtSlowpokeWellVictoryMovementData:
@@ -204,8 +204,8 @@ TrainerProton2WhenTalkText:
 	done
 
 GruntM2SeenText:
-	text "Quit taking Slow-"
-	line "pokeTails?"
+	text "Quit taking"
+	line "OtamamonTails?"
 
 	para "If we obeyed you,"
 	line "Team Rocket's rep"
@@ -229,7 +229,7 @@ GruntF1BeatenText:
 	done
 
 SlowpokeWellB1FSlowpokeWithMailText:
-	text "A Slowpoke with"
+	text "An Otamamon with"
 	line "its tail cut off…"
 
 	para "Huh? It has Mail."
@@ -244,12 +244,12 @@ SlowpokeWellB1FSlowpokeMailText:
 	line "after the house"
 
 	para "with Grandpa and"
-	line "Slowpoke."
+	line "Otamamon."
 
 	para "Love, Dad"
 	done
 
 SlowpokeWellB1FTaillessSlowpokeText:
-	text "A Slowpoke with"
+	text "An Otamamon with"
 	line "its tail cut off…"
 	done

@@ -25,7 +25,7 @@ IndigoPlateauPokecenter1F_MapScriptHeader:
 	pc_nurse_event  9, 7
 	mart_clerk_event  1,  9, MARTTYPE_STANDARD, MART_INDIGO_PLATEAU
 	object_event  6,  9, SPRITE_GRAMPS, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, IndigoPlateauTeleportGuyScript, EVENT_TELEPORT_GUY
-	pokemon_event  5,  9, ABRA, SPRITEMOVEDATA_POKEMON, -1, PAL_MON_TAN_BROWN, IndigoPlateauAbraText, EVENT_TELEPORT_GUY
+	pokemon_event  5,  9, WIZARDMON, SPRITEMOVEDATA_POKEMON, -1, PAL_MON_TAN_BROWN, IndigoPlateauAbraText, EVENT_TELEPORT_GUY
 	object_event  5, 12, SPRITE_ACE_TRAINER_M, SPRITEMOVEDATA_WANDER, 1, 1, -1, PAL_NPC_BLUE, OBJECTTYPE_COMMAND, jumptextfaceplayer, IndigoPlateauCooltrainermText, -1
 
 	object_const_def
@@ -363,21 +363,21 @@ IndigoPlateauYellowScript:
 	iftruefwd .Squirtle
 	checkevent EVENT_GOT_CHARMANDER_FROM_IVY
 	iftruefwd .Bulbasaur
-	givepoke CHARMANDER, PLAIN_FORM, 10, SITRUS_BERRY
+	givepoke GUILMON, PLAIN_FORM, 10, SITRUS_BERRY
 	iffalse_jumpopenedtext .PartyAndBoxFullText
-	getmonname CHARMANDER, STRING_BUFFER_3
+	getmonname GUILMON, STRING_BUFFER_3
 	sjumpfwd .Finish
 
 .Bulbasaur:
-	givepoke BULBASAUR, PLAIN_FORM, 10, SITRUS_BERRY
+	givepoke NYOKOMON, PLAIN_FORM, 10, SITRUS_BERRY
 	iffalse_jumpopenedtext .PartyAndBoxFullText
-	getmonname BULBASAUR, STRING_BUFFER_3
+	getmonname NYOKOMON, STRING_BUFFER_3
 	sjumpfwd .Finish
 
 .Squirtle:
-	givepoke SQUIRTLE, PLAIN_FORM, 10, SITRUS_BERRY
+	givepoke GARURUMON, PLAIN_FORM, 10, SITRUS_BERRY
 	iffalse_jumpopenedtext .PartyAndBoxFullText
-	getmonname SQUIRTLE, STRING_BUFFER_3
+	getmonname GARURUMON, STRING_BUFFER_3
 .Finish:
 	writetext .GoodbyeText
 	waitbutton
@@ -497,8 +497,8 @@ IndigoPlateauTeleportGuyScript:
 	para "If you need to"
 	line "train some more,"
 
-	para "my Abra can help"
-	line "you."
+	para "my Wizardmon can"
+	line "help you."
 
 	para "It can Teleport"
 	line "you home."
@@ -519,7 +519,7 @@ IndigoPlateauTeleportGuyScript:
 	done
 
 IndigoPlateauAbraText:
-	text "Abra: Aabra…"
+	text "Wizardmon: Aabra…"
 	done
 
 IndigoPlateauCooltrainermText:

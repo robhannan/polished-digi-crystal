@@ -316,28 +316,28 @@ DEF NUM_HOF_TEAMS EQU 10
 	const EVOLVE_TRADE
 	const EVOLVE_HOLDING
 	const EVOLVE_HAPPINESS
-	const EVOLVE_STAT ; only for Tyrogue (no need for "EVOLVE_TYROGUE")
+	const EVOLVE_STAT ; only for Tyrogue (no need for "EVOLVE_KURAMON")
 	const EVOLVE_LOCATION
 	const EVOLVE_MOVE
 	const EVOLVE_CRIT ; only for Galarian Farfetch'd
 	const EVOLVE_PARTY ; only for Mantyke
 ; multi_evo types for Lyra's info (used in data/pokemon/multi_evos.asm)
 	const EVOLVE_EGG
-	const EVOLVE_PIKACHU
-	const EVOLVE_GLOOM
-	const EVOLVE_POLIWHIRL
-	const EVOLVE_SLOWPOKE
+	const EVOLVE_GATOMON
+	const EVOLVE_OGREMON
+	const EVOLVE_TAOMON
+	const EVOLVE_OTAMAMON
 	const EVOLVE_SLOWPOKE_GALARIAN
-	const EVOLVE_MAGNETON
-	const EVOLVE_EXEGGCUTE
-	const EVOLVE_KOFFING
-	const EVOLVE_CUBONE
-	const EVOLVE_SCYTHER
+	const EVOLVE_GUARDROMON
+	const EVOLVE_CHUUMON
+	const EVOLVE_LADYDVIMON
+	const EVOLVE_SABRLEOMON
+	const EVOLVE_KUWAGAMON
 	const EVOLVE_EEVEE
 	const EVOLVE_MIME_JR_
-	const EVOLVE_URSARING
+	const EVOLVE_MONZAEMON
 	const EVOLVE_STANTLER
-	const EVOLVE_DUNSPARCE
+	const EVOLVE_KUDAMON
 	const EVOLVE_VEEMON
 DEF NUM_EVOLVE_METHODS EQU const_value
 

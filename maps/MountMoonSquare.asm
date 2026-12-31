@@ -48,19 +48,19 @@ ClefairyDance:
 	pause 15
 	appear MOUNTMOONSQUARE_ROCK
 	turnobject MOUNTMOONSQUARE_CLEFAIRY1, RIGHT
-	cry CLEFAIRY
+	cry VEEMON
 	waitsfx
 	pause 30
 	follow MOUNTMOONSQUARE_CLEFAIRY1, MOUNTMOONSQUARE_CLEFAIRY2
-	cry CLEFAIRY
+	cry VEEMON
 	applymovement MOUNTMOONSQUARE_CLEFAIRY1, ClefairyDanceStep1
-	cry CLEFAIRY
+	cry VEEMON
 	applyonemovement MOUNTMOONSQUARE_CLEFAIRY1, slow_jump_step_right
-	cry CLEFAIRY
+	cry VEEMON
 	applymovement MOUNTMOONSQUARE_CLEFAIRY1, ClefairyDanceStep3
-	cry CLEFAIRY
+	cry VEEMON
 	applyonemovement MOUNTMOONSQUARE_CLEFAIRY1, slow_jump_step_left
-	cry CLEFAIRY
+	cry VEEMON
 	applymovement MOUNTMOONSQUARE_CLEFAIRY1, ClefairyDanceStep1
 	stopfollow
 	applyonemovement MOUNTMOONSQUARE_CLEFAIRY2, slow_step_down
@@ -71,7 +71,7 @@ ClefairyDance:
 	pause 10
 	showemote EMOTE_SHOCK, MOUNTMOONSQUARE_CLEFAIRY1, 15
 	turnobject MOUNTMOONSQUARE_CLEFAIRY1, DOWN
-	cry CLEFAIRY
+	cry VEEMON
 	pause 15
 	follow MOUNTMOONSQUARE_CLEFAIRY2, MOUNTMOONSQUARE_CLEFAIRY1
 	applymovement MOUNTMOONSQUARE_CLEFAIRY2, ClefairyFleeMovement

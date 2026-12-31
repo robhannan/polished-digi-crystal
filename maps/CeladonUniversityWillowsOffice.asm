@@ -55,9 +55,9 @@ CeladonUniversityWillowsOfficeScientistText:
 	cont "of Route 7."
 
 	para "Today I saw 42"
-	line "Tsunomon and"
-	cont "37 Pidgeotto…"
-	cont "and one Vulpix!"
+	line "Gabumon and"
+	cont "37 Angemon…"
+	cont "and one Fanbeemon!"
 	done
 
 CeladonUniversityWillowsOfficeBlackboardText:

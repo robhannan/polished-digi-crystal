@@ -16,30 +16,30 @@ CeladonHomeDecorStore1F_MapScriptHeader:
 	def_object_events
 	object_event  4,  1, SPRITE_RECEPTIONIST, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, PAL_NPC_RED, OBJECTTYPE_COMMAND, jumptextfaceplayer, CeladonHomeDecorStore1FReceptionistText, -1
 	object_event  5,  1, SPRITE_CLERK, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, CeladonHomeDecorStore1FClerkScript, -1
-	object_event  7,  5, SPRITE_MON_ICON, SPRITEMOVEDATA_STILL, 0, BULBASAUR, -1, PAL_MON_TEAL_GREEN, OBJECTTYPE_SCRIPT, NO_FORM, CeladonHomeDecorStore1FBulbasaurDollScript, -1
-	object_event  8,  5, SPRITE_MON_ICON, SPRITEMOVEDATA_STILL, 0, CHARMANDER, -1, PAL_MON_TAN_ORANGE, OBJECTTYPE_SCRIPT, NO_FORM, CeladonHomeDecorStore1FCharmanderDollScript, -1
-	object_event  9,  5, SPRITE_MON_ICON, SPRITEMOVEDATA_STILL, 0, SQUIRTLE, -1, PAL_MON_TAN_AZURE, OBJECTTYPE_SCRIPT, NO_FORM, CeladonHomeDecorStore1FSquirtleDollScript, -1
+	object_event  7,  5, SPRITE_MON_ICON, SPRITEMOVEDATA_STILL, 0, NYOKOMON, -1, PAL_MON_TEAL_GREEN, OBJECTTYPE_SCRIPT, NO_FORM, CeladonHomeDecorStore1FBulbasaurDollScript, -1
+	object_event  8,  5, SPRITE_MON_ICON, SPRITEMOVEDATA_STILL, 0, GUILMON, -1, PAL_MON_TAN_ORANGE, OBJECTTYPE_SCRIPT, NO_FORM, CeladonHomeDecorStore1FCharmanderDollScript, -1
+	object_event  9,  5, SPRITE_MON_ICON, SPRITEMOVEDATA_STILL, 0, GARURUMON, -1, PAL_MON_TAN_AZURE, OBJECTTYPE_SCRIPT, NO_FORM, CeladonHomeDecorStore1FSquirtleDollScript, -1
 	object_event  0,  4, SPRITE_BATTLE_GIRL, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, PAL_NPC_RED, OBJECTTYPE_COMMAND, jumptextfaceplayer, CeladonHomeDecorStore1FCooltrainerfText, -1
 
 CeladonHomeDecorStore1FBulbasaurDollScript:
 	jumpthistext
 
 	text "It's a cute"
-	line "Bulbasaur doll!"
+	line "Nyokomon doll!"
 	done
 
 CeladonHomeDecorStore1FCharmanderDollScript:
 	jumpthistext
 
 	text "It's a tough"
-	line "Charmander doll!"
+	line "Guilmon doll!"
 	done
 
 CeladonHomeDecorStore1FSquirtleDollScript:
 	jumpthistext
 
 	text "It's a cool"
-	line "Squirtle doll!"
+	line "Garurumon doll!"
 	done
 
 CeladonHomeDecorStore1FClerkScript:
@@ -120,9 +120,9 @@ CeladonHomeDecorStore1FClerkScript:
 .MenuData2:
 	db $80 ; flags
 	db 4 ; items
-	db "Bulbasaur  ¥16000@"
-	db "Charmander ¥16000@"
-	db "Squirtle   ¥16000@"
+	db "Nyokomon   ¥16000@"
+	db "Guilmon    ¥16000@"
+	db "Garurumon  ¥16000@"
 	db "Cancel@"
 
 CeladonHomeDecorStore1FReceptionistText:
@@ -142,31 +142,31 @@ CeladonHomeDecorStore1FClerkText:
 
 BoughtBulbasaurDollText:
 	text "<PLAYER> bought"
-	line "Bulbasaur Doll."
+	line "Nyokomon Doll."
 	done
 
 BulbasaurDollSentText:
-	text "Bulbasaur Doll"
+	text "Nyokomon Doll"
 	line "was sent home."
 	done
 
 BoughtCharmanderDollText:
 	text "<PLAYER> bought"
-	line "Charmander Doll."
+	line "Guilmon Doll."
 	done
 
 CharmanderDollSentText:
-	text "Charmander Doll"
+	text "Guilmon Doll"
 	line "was sent home."
 	done
 
 BoughtSquirtleDollText:
 	text "<PLAYER> bought"
-	line "Squirtle Doll."
+	line "Garurumon Doll."
 	done
 
 SquirtleDollSentText:
-	text "Squirtle Doll"
+	text "Garurumon Doll"
 	line "was sent home."
 	done
 

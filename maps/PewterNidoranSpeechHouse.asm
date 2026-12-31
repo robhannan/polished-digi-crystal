@@ -13,12 +13,12 @@ PewterNidoranSpeechHouse_MapScriptHeader:
 
 	def_object_events
 	object_event  3,  5, SPRITE_POKEMANIAC, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, PAL_NPC_GREEN, OBJECTTYPE_COMMAND, jumptextfaceplayer, PewterNidoranSpeechHouseSuperNerdText, -1
-	pokemon_event  4,  5, NIDORAN_M, SPRITEMOVEDATA_POKEMON, -1, PAL_MON_WHITE_PURPLE, PewterNidoranText, -1
+	pokemon_event  4,  5, BIYOMON, SPRITEMOVEDATA_POKEMON, -1, PAL_MON_WHITE_PURPLE, PewterNidoranText, -1
 
 PewterNidoranSpeechHouseSuperNerdText:
-	text "Nidoran, shake!"
+	text "Biyomon, shake!"
 	done
 
 PewterNidoranText:
-	text "Nidoran: Gau gau!"
+	text "Biyomon: Gau gau!"
 	done

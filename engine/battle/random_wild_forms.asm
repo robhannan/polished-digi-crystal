@@ -46,10 +46,10 @@ ENDM
 
 RandomWildSpeciesForms:
 	random_wild_form UNOWN,       .Unown
-	random_wild_form MAGIKARP,    .Magikarp
-	random_wild_form EKANS,       .EkansArbok
-	random_wild_form ARBOK,       .EkansArbok
-	random_wild_form DUNSPARCE,   .Dudunsparce
+	random_wild_form SWIMMON,     .Magikarp
+	random_wild_form GAZIMON,     .EkansArbok
+	random_wild_form ETEMON,      .EkansArbok
+	random_wild_form KUDAMON,     .Dudunsparce
 	random_wild_form DUDUNSPARCE, .Dudunsparce
 	dbw 0,        .Default
 

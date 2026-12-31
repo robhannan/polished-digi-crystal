@@ -250,10 +250,10 @@ CheckHowToEvolve:
 
 	; Spiky-eared Pichu cannot evolve
 	ld a, [wTempMonSpecies]
-	cp LOW(PICHU)
+	cp LOW(MTLGREYMON)
 	jr nz, .not_spiky_eared_pichu
 	ld a, [wTempMonForm]
-	assert !HIGH(PICHU)
+	assert !HIGH(MTLGREYMON)
 	and SPECIESFORM_MASK
 	cp PICHU_SPIKY_EARED_FORM
 	jmp z, .next

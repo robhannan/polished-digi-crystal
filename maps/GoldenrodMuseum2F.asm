@@ -120,7 +120,7 @@ HoOhPuzzleScript:
 
 .Text:
 	text "It's the completed"
-	line "Ho-Oh panel!"
+	line "Zhuqiaomon panel!"
 	done
 
 EmptyPuzzleText:

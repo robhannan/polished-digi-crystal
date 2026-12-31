@@ -61,7 +61,7 @@ TrainerPokefanmDerek1:
 	iftruefwd .HasNugget
 	checkcellnum PHONE_POKEFANM_DEREK
 	iftruefwd .NumberAccepted
-	checkpoke PIKACHU
+	checkpoke GATOMON
 	iffalsefwd .WantsPikachu
 	checkevent EVENT_DEREK_ASKED_FOR_PHONE_NUMBER
 	iftruefwd .AskedAlready
@@ -93,7 +93,7 @@ TrainerPokefanmDerek1:
 .WantsPikachu:
 	jumpthisopenedtext
 
-	text "Pikachu is it!"
+	text "Gatomon is it!"
 	line "Don't you agree?"
 	done
 
@@ -298,9 +298,9 @@ TrainerPokefanfJaime:
 .Beaten:
 	jumpthisopenedtext
 
-	text "I met my Meowth at"
-	line "night, right here"
-	cont "on Route 39."
+	text "I met my Gabumon"
+	line "at night, right"
+	cont "here on Route 39."
 
 	para "I'm not sure why,"
 	line "but it seems to"
@@ -341,12 +341,12 @@ SailorEugeneBeatenText:
 PokefanmDerek1SeenText:
 	text "This is a good"
 	line "time to brag about"
-	cont "my Pikachu!"
+	cont "my Gatomon!"
 	done
 
 PokefanmDerek1BeatenText:
 	text "I had no time to"
-	line "show off Pikachu…"
+	line "show off Gatomon…"
 	done
 
 PokefanMDerekText_NotBragging:

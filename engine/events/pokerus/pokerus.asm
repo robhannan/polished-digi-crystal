@@ -105,10 +105,10 @@ GivePokerusAndConvertBerries:
 .berries_loop
 	assert MON_SPECIES + 1 == MON_ITEM
 	ld a, [hli]
-	cp LOW(SHUCKLE)
+	cp LOW(SHAKKOUMON)
 	jr nz, .no_berry_juice
 	push hl
-	assert !HIGH(SHUCKLE)
+	assert !HIGH(SHAKKOUMON)
 	ld de, MON_FORM - MON_ITEM
 	add hl, de
 	ld a, [hl]

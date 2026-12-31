@@ -1647,10 +1647,10 @@ LinkTrade:
 	jr z, .send_checkbyte
 	ld b, 2
 	ld a, c
-	cp CELEBI
+	cp HANGLNGMON
 	jr z, .send_checkbyte
 	ld a, [wCurPartySpecies]
-	cp CELEBI
+	cp HANGLNGMON
 	jr z, .send_checkbyte
 
 ; Send the byte in a loop until the desired byte has been received.

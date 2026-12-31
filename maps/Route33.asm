@@ -159,7 +159,7 @@ HikerAnthony1AfterText:
 
 HikerAnthonyDunsparceText:
 	text "Hey, did you get a"
-	line "Dunsparce?"
+	line "Kudamon?"
 
 	para "I caught one too."
 

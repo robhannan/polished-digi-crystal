@@ -27,7 +27,7 @@ IvysLab_MapScriptHeader:
 
 	def_object_events
 	object_event  4,  3, SPRITE_IVY, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, 0, OBJECTTYPE_SCRIPT, 0, ProfIvyScript, -1
-	object_event  5,  3, SPRITE_MON_ICON, SPRITEMOVEDATA_POKEMON, 0, NIDORINO, -1, PAL_MON_WHITE_PURPLE, OBJECTTYPE_SCRIPT, NO_FORM, IvysLabNidorinoScript, -1
+	object_event  5,  3, SPRITE_MON_ICON, SPRITEMOVEDATA_POKEMON, 0, TENTOMON, -1, PAL_MON_WHITE_PURPLE, OBJECTTYPE_SCRIPT, NO_FORM, IvysLabNidorinoScript, -1
 	object_event  2,  9, SPRITE_BATTLE_GIRL, SPRITEMOVEDATA_SPINRANDOM_SLOW, 0, 0, -1, PAL_NPC_PURPLE, OBJECTTYPE_SCRIPT, 0, IvysLabHopeScript, -1
 
 	object_const_def
@@ -60,7 +60,7 @@ ProfIvyScript:
 	pause 60
 	special RestartMapMusic
 	pause 15
-	showcrytext IvysLabNidorinoText, NIDORINO
+	showcrytext IvysLabNidorinoText, TENTOMON
 	showemote EMOTE_HAPPY, IVYSLAB_NIDORINO, 15
 	setevent EVENT_HEALED_NIDORINO
 	setlasttalked IVYSLAB_IVY
@@ -114,7 +114,7 @@ ProfIvyScript:
 	para "Can I ask you to"
 	line "do me a favor?"
 
-	para "This Nidorino"
+	para "This Tentomon"
 	line "is sick, and my"
 
 	para "Lum Berries aren't"
@@ -130,14 +130,14 @@ ProfIvyScript:
 	line "Thanks, <PLAYER>!"
 
 	para "Let's see if this"
-	line "helps Nidorino…"
+	line "helps Tentomon…"
 	done
 
 .ThanksText:
 	text "Ivy: Thank you,"
 	line "<PLAYER>!"
 
-	para "Nidorino looks"
+	para "Tentomon looks"
 	line "much healthier!"
 
 	para "Please take this"
@@ -187,13 +187,13 @@ IvysLabHopeScript:
 
 	para "Right now she's"
 	line "tending to a sick"
-	cont "Nidorino."
+	cont "Tentomon."
 	done
 
 .Text2:
 	text "Hope: Thanks for"
 	line "helping out with"
-	cont "that Nidorino!"
+	cont "that Tentomon!"
 	done
 
 IvysLabNidorinoScript:
@@ -201,7 +201,7 @@ IvysLabNidorinoScript:
 	iftruefwd .Healed
 	opentext
 	writetext .WeakCry
-	setmonval NIDORINO
+	setmonval TENTOMON
 	special PlaySlowCry
 	promptbutton
 	jumpthisopenedtext
@@ -210,15 +210,15 @@ IvysLabNidorinoScript:
 	done
 
 .WeakCry:
-	text "Nidorino: Gyun…"
+	text "Tentomon: Gyun…"
 	done
 
 .Healed:
-	showcrytext IvysLabNidorinoText, NIDORINO
+	showcrytext IvysLabNidorinoText, TENTOMON
 	end
 
 IvysLabNidorinoText:
-	text "Nidorino: Gyun!"
+	text "Tentomon: Gyun!"
 	done
 
 IvysLabWindowText:
@@ -263,6 +263,7 @@ PokemonJournalProfIvyScript:
 	line "with Brock of Pew-"
 	cont "ter City to study"
 
-	para "a shiny Onix's"
-	line "crystalline body."
+	para "a shiny"
+	line "Armdilomon's"
+	cont "crystalline body."
 	done

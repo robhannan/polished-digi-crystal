@@ -226,16 +226,16 @@ GoldenrodGameCornerPrizeMonVendorScript:
 .abra
 	checkcoins GOLDENRODGAMECORNER_ABRA_COINS
 	ifequal HAVE_LESS, GoldenrodGameCornerPrizeVendor_NotEnoughCoinsScript
-	getmonname ABRA, STRING_BUFFER_3
+	getmonname WIZARDMON, STRING_BUFFER_3
 	scall GoldenrodGameCornerPrizeVendor_ConfirmPurchaseScript
 	iffalse_jumpopenedtext GoldenrodGameCornerPrizeVendorQuitText
 	waitsfx
 	playsound SFX_TRANSACTION
 	writetext GoldenrodGameCornerPrizeVendorHereYouGoText
 	waitbutton
-	givepoke ABRA, 5
+	givepoke WIZARDMON, 5
 	iffalse_jumpopenedtext GoldenrodGameCornerPrizeVendorNoMoreRoomText
-	setmonval ABRA
+	setmonval WIZARDMON
 	special Special_GameCornerPrizeMonCheckDex
 	takecoins GOLDENRODGAMECORNER_ABRA_COINS
 	sjump .loop
@@ -243,16 +243,16 @@ GoldenrodGameCornerPrizeMonVendorScript:
 .cubone
 	checkcoins GOLDENRODGAMECORNER_CUBONE_COINS
 	ifequal HAVE_LESS, GoldenrodGameCornerPrizeVendor_NotEnoughCoinsScript
-	getmonname CUBONE, STRING_BUFFER_3
+	getmonname HAWKMON, STRING_BUFFER_3
 	scall GoldenrodGameCornerPrizeVendor_ConfirmPurchaseScript
 	iffalse_jumpopenedtext GoldenrodGameCornerPrizeVendorQuitText
 	waitsfx
 	playsound SFX_TRANSACTION
 	writetext GoldenrodGameCornerPrizeVendorHereYouGoText
 	waitbutton
-	givepoke CUBONE, 10
+	givepoke HAWKMON, 10
 	iffalse_jumpopenedtext GoldenrodGameCornerPrizeVendorNoMoreRoomText
-	setmonval CUBONE
+	setmonval HAWKMON
 	special Special_GameCornerPrizeMonCheckDex
 	takecoins GOLDENRODGAMECORNER_CUBONE_COINS
 	sjump .loop
@@ -260,16 +260,16 @@ GoldenrodGameCornerPrizeMonVendorScript:
 .clefairy
 	checkcoins GOLDENRODGAMECORNER_CLEFAIRY_COINS
 	ifequal HAVE_LESS, GoldenrodGameCornerPrizeVendor_NotEnoughCoinsScript
-	getmonname CLEFAIRY, STRING_BUFFER_3
+	getmonname VEEMON, STRING_BUFFER_3
 	scall GoldenrodGameCornerPrizeVendor_ConfirmPurchaseScript
 	iffalse_jumpopenedtext GoldenrodGameCornerPrizeVendorQuitText
 	waitsfx
 	playsound SFX_TRANSACTION
 	writetext GoldenrodGameCornerPrizeVendorHereYouGoText
 	waitbutton
-	givepoke CLEFAIRY, 15
+	givepoke VEEMON, 15
 	iffalse_jumpopenedtext GoldenrodGameCornerPrizeVendorNoMoreRoomText
-	setmonval CLEFAIRY
+	setmonval VEEMON
 	special Special_GameCornerPrizeMonCheckDex
 	takecoins GOLDENRODGAMECORNER_CLEFAIRY_COINS
 	sjump .loop
@@ -283,9 +283,9 @@ GoldenrodGameCornerPrizeMonVendorScript:
 .MenuData2:
 	db $80 ; flags
 	db 4 ; items
-	db "Abra        {d:GOLDENRODGAMECORNER_ABRA_COINS}@"
-	db "Cubone      {d:GOLDENRODGAMECORNER_CUBONE_COINS}@"
-	db "Clefairy   {d:GOLDENRODGAMECORNER_CLEFAIRY_COINS}@"
+	db "Wizardmon   {d:GOLDENRODGAMECORNER_ABRA_COINS}@"
+	db "Hawkmon     {d:GOLDENRODGAMECORNER_CUBONE_COINS}@"
+	db "Veemon     {d:GOLDENRODGAMECORNER_CLEFAIRY_COINS}@"
 	db "Cancel@"
 
 GoldenrodGameCornerPharmacistScript:

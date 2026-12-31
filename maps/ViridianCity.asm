@@ -157,7 +157,7 @@ ViridianCityDreamEaterFisherText:
 	line "off in the sun."
 
 	para "…I had this dream"
-	line "about a Drowzee"
+	line "about a Tapirmon"
 
 	para "eating my dream."
 	line "And…"

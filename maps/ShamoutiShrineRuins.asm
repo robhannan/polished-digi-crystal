@@ -74,8 +74,9 @@ ShamoutiShrineRuinsLawrenceScript:
 	line "across many"
 
 	para "regions to catch"
-	line "Articuno, Zapdos,"
-	cont "and Moltres."
+	line "Mileniumon,"
+	cont "MMileniumn, and"
+	cont "ZMileniumn."
 
 	para "Without the"
 	line "complete set, I"

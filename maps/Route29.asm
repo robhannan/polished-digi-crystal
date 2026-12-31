@@ -81,7 +81,7 @@ Route29Tutorial2:
 	applymovement ROUTE29_LYRA, LyraMovementData2b
 Route29TutorialScript:
 	stopfollow
-	loadwildmon PIDGEY, 5
+	loadwildmon WORMMON, 5
 	catchtutorial BATTLETYPE_TUTORIAL
 	special DeleteSavedMusic
 	playmusic MUSIC_LYRA_DEPARTURE_HGSS

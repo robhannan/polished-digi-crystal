@@ -487,11 +487,11 @@ RespawnRoamingEntei:
 	ret
 
 RespawnRoamingSuicune:
-	ld a, SUICUNE
+	ld a, BAIHUMON
 	ld [wRoamMon3Species], a
 	ld a, 50
 	ld [wRoamMon3Level], a
-	assert HIGH(SUICUNE) == 0
+	assert HIGH(BAIHUMON) == 0
 	ld a, PLAIN_FORM
 	ld [wRoamMon3Form], a
 	ld a, GROUP_ROUTE_38

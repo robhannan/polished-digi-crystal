@@ -23,155 +23,155 @@
 ; - AnimationIdlePointers (see gfx/pokemon/extra_pointers.asm)
 ; - BitmasksPointers (see gfx/pokemon/bitmask_pointers.asm)
 	const_def 1
-	const BULBASAUR  ; 01
-	const IVYSAUR    ; 02
-	const VENUSAUR   ; 03
-	const CHARMANDER ; 04
-	const CHARMELEON ; 05
-	const CHARIZARD  ; 06
-	const SQUIRTLE   ; 07
-	const WARTORTLE  ; 08
-	const BLASTOISE  ; 09
-	const WORMMON    ; 0a
-	const METAPOD    ; 0b
-	const BUTTERFREE ; 0c
-	const WEEDLE     ; 0d
-	const KAKUNA     ; 0e
-	const BEEDRILL   ; 0f
-	const PIDGEY     ; 10
-	const PIDGEOTTO  ; 11
-	const PIDGEOT    ; 12
-	const PUNIMON    ; 13
-	const TSUNOMON   ; 14
-	const SPEAROW    ; 15
-	const FEAROW     ; 16
-	const EKANS      ; 17
-	const ARBOK      ; 18
-	const PIKACHU    ; 19
-	const RAICHU     ; 1a
-	const SANDSHREW  ; 1b
-	const SANDSLASH  ; 1c
-	const NIDORAN_F  ; 1d
-	const NIDORINA   ; 1e
-	const NIDOQUEEN  ; 1f
-	const NIDORAN_M  ; 20
-	const NIDORINO   ; 21
-	const NIDOKING   ; 22
-	const CLEFAIRY   ; 23
-	const CLEFABLE   ; 24
-	const VULPIX     ; 25
-	const NINETALES  ; 26
-	const JIGGLYPUFF ; 27
-	const WIGGLYTUFF ; 28
-	const ZUBAT      ; 29
-	const GOLBAT     ; 2a
-	const ODDISH     ; 2b
-	const GLOOM      ; 2c
-	const VILEPLUME  ; 2d
-	const PARAS      ; 2e
-	const PARASECT   ; 2f
-	const VENONAT    ; 30
-	const VENOMOTH   ; 31
-	const DIGLETT    ; 32
-	const DUGTRIO    ; 33
-	const MEOWTH     ; 34
-	const PERSIAN    ; 35
-	const PSYDUCK    ; 36
-	const GOLDUCK    ; 37
-	const MANKEY     ; 38
-	const PRIMEAPE   ; 39
-	const GROWLITHE  ; 3a
-	const ARCANINE   ; 3b
-	const POLIWAG    ; 3c
-	const POLIWHIRL  ; 3d
-	const POLIWRATH  ; 3e
-	const ABRA       ; 3f
-	const KADABRA    ; 40
-	const ALAKAZAM   ; 41
-	const MACHOP     ; 42
-	const MACHOKE    ; 43
-	const MACHAMP    ; 44
-	const BELLSPROUT ; 45
-	const WEEPINBELL ; 46
-	const VICTREEBEL ; 47
-	const TENTACOOL  ; 48
-	const TENTACRUEL ; 49
-	const GEODUDE    ; 4a
-	const GRAVELER   ; 4b
-	const GOLEM      ; 4c
-	const PONYTA     ; 4d
-	const RAPIDASH   ; 4e
-	const SLOWPOKE   ; 4f
-	const SLOWBRO    ; 50
-	const MAGNEMITE  ; 51
-	const MAGNETON   ; 52
-	const FARFETCH_D ; 53
-	const DODUO      ; 54
-	const DODRIO     ; 55
-	const SEEL       ; 56
-	const DEWGONG    ; 57
-	const GRIMER     ; 58
-	const MUK        ; 59
-	const SHELLDER   ; 5a
-	const CLOYSTER   ; 5b
+	const NYOKOMON   ; 01
+	const PUNIMON    ; 02
+	const BOTAMON    ; 03
+	const GUILMON    ; 04
+	const GROWLMON   ; 05
+	const TYRANNOMON ; 06
+	const GARURUMON  ; 07
+	const WRGARURMON ; 08
+	const SHELLMON   ; 09
+	const MINOMON    ; 0a
+	const WORMMON    ; 0b
+	const STINGMON   ; 0c
+	const NYAROMON   ; 0d
+	const TENTOMON   ; 0e
+	const KABUTRIMON ; 0f
+	const MKABUTRMON ; 10
+	const ANGEMON    ; 11
+	const PEGASUSMON ; 12
+	const MOTIMON    ; 13
+	const GABUMON    ; 14
+	const TOKOMON    ; 15
+	const PATAMON    ; 16
+	const GAZIMON    ; 17
+	const ETEMON     ; 18
+	const GATOMON    ; 19
+	const ANGEWOMON  ; 1a
+	const NEFERTIMON ; 1b
+	const MAMMOTHMON ; 1c
+	const MEGADRAMON ; 1d
+	const RAPIDMON   ; 1e
+	const ANTYLAMON  ; 1f
+	const MGNANGEMON ; 20
+	const OKUWAMON   ; 21
+	const WRGROWLMON ; 22
+	const MCHNDRAMON ; 23
+	const MTLTYRNMON ; 24
+	const GKUWAGAMON ; 25
+	const VALKYRIMON ; 26
+	const CANDLEMON  ; 27
+	const MERAMON    ; 28
+	const PAGUMON    ; 29
+	const DMIDEVIMON ; 2a
+	const GOBLIMON   ; 2b
+	const OGREMON    ; 2c
+	const HKABUTRMON ; 2d
+	const MUSHROOMON ; 2e
+	const PHOENIXMON ; 2f
+	const KUNEMON    ; 30
+	const VIKEMON    ; 31
+	const ROSEMON    ; 32
+	const WARGREYMON ; 33
+	const MTLGARURMN ; 34
+	const OMNIMON    ; 35
+	const SERAPHIMON ; 36
+	const HOLYDRAMON ; 37
+	const OPHANIMON  ; 38
+	const GALLANTMON ; 39
+	const RENAMON    ; 3a
+	const KYUBIMON   ; 3b
+	const BETAMON    ; 3c
+	const TAOMON     ; 3d
+	const SAKUYAMON  ; 3e
+	const WIZARDMON  ; 3f
+	const PHANTOMON  ; 40
+	const MGARGOMON  ; 41
+	const MEGIDRAMON ; 42
+	const STRKDRAMON ; 43
+	const CYBRDRAMON ; 44
+	const LALAMON    ; 45
+	const WOODMON    ; 46
+	const CHERRYMON  ; 47
+	const UVEEDRAMON ; 48
+	const PLESIOMON  ; 49
+	const GOTSUMON   ; 4a
+	const MONOCROMON ; 4b
+	const GOLEMON    ; 4c
+	const TRICERAMON ; 4d
+	const SKLGREYMON ; 4e
+	const OTAMAMON   ; 4f
+	const GEKOMON    ; 50
+	const HAGURUMON  ; 51
+	const GUARDROMON ; 52
+	const ANDROMON   ; 53
+	const SHGNGKOMON ; 54
+	const CHERUBIMON ; 55
+	const ALGOMON    ; 56
+	const WHAMON     ; 57
+	const NUMEMON    ; 58
+	const RAREMON    ; 59
+	const DATAMON    ; 5a
+	const MTLETEMON  ; 5b
 	const TSUMEMON   ; 5c
 	const KERAMON    ; 5d
-	const INFERMON   ; 5e
-	const ONIX       ; 5f
-	const DROWZEE    ; 60
-	const HYPNO      ; 61
-	const KRABBY     ; 62
-	const KINGLER    ; 63
-	const VOLTORB    ; 64
-	const ELECTRODE  ; 65
-	const EXEGGCUTE  ; 66
-	const EXEGGUTOR  ; 67
-	const CUBONE     ; 68
-	const MAROWAK    ; 69
-	const HITMONLEE  ; 6a
-	const HITMONCHAN ; 6b
-	const LICKITUNG  ; 6c
-	const KOFFING    ; 6d
-	const WEEZING    ; 6e
-	const RHYHORN    ; 6f
-	const RHYDON     ; 70
-	const CHANSEY    ; 71
-	const TANGELA    ; 72
+	const KRYSALIMON ; 5e
+	const ARMDILOMON ; 5f
+	const TAPIRMON   ; 60
+	const BOARMON    ; 61
+	const CRABMON    ; 62
+	const COELAMON   ; 63
+	const INFERMON   ; 64
+	const DIABOROMON ; 65
+	const CHUUMON    ; 66
+	const DIGMON     ; 67
+	const SABRLEOMON ; 68
+	const MTLSEADRMN ; 69
+	const SUKEMON    ; 6a
+	const CORALMON   ; 6b
+	const GESOMON    ; 6c
+	const LADYDVIMON ; 6d
+	const MYOTISMON  ; 6e
+	const MRNKIMERAM ; 6f
+	const APOCALYMON ; 70
+	const EATER      ; 71
+	const SHURIMON   ; 72
 	const KANGASKHAN ; 73
 	const HORSEA     ; 74
 	const SEADRA     ; 75
-	const GOLDEEN    ; 76
+	const GIZAMON    ; 76
 	const SEAKING    ; 77
 	const STARYU     ; 78
 	const STARMIE    ; 79
 	const MR__MIME   ; 7a
-	const SCYTHER    ; 7b
+	const KUWAGAMON  ; 7b
 	const JYNX       ; 7c
 	const ELECTABUZZ ; 7d
 	const MAGMAR     ; 7e
 	const PINSIR     ; 7f
 	const TAUROS     ; 80
-	const MAGIKARP   ; 81
+	const SWIMMON    ; 81
 	const GYARADOS   ; 82
-	const LAPRAS     ; 83
+	const SEADRAMON  ; 83
 	const DITTO      ; 84
 	const EEVEE      ; 85
 	const VAPOREON   ; 86
 	const JOLTEON    ; 87
 	const FLAREON    ; 88
-	const PORYGON    ; 89
+	const PORYMON    ; 89
 	const OMANYTE    ; 8a
 	const OMASTAR    ; 8b
 	const KABUTO     ; 8c
 	const KABUTOPS   ; 8d
 	const AERODACTYL ; 8e
 	const SNORLAX    ; 8f
-	const ARTICUNO   ; 90
-	const ZAPDOS     ; 91
-	const MOLTRES    ; 92
+	const MILENIUMON ; 90
+	const MMILENIUMN ; 91
+	const ZMILENIUMN ; 92
 	const DRATINI    ; 93
 	const DRAGONAIR  ; 94
-	const DRAGONITE  ; 95
+	const KIMERAMON  ; 95
 	const MEWTWO     ; 96
 	const MEW        ; 97
 	const TANEMON    ; 98
@@ -179,40 +179,40 @@
 	const TOGEMON    ; 9a
 	const KOROMON    ; 9b
 	const AGUMON     ; 9c
-	const TYPHLOSION ; 9d
+	const GREYMON    ; 9d
 	const BUKAMON    ; 9e
 	const GOMAMON    ; 9f
-	const FERALIGATR ; a0
-	const SENTRET    ; a1
-	const FURRET     ; a2
+	const IKKAKUMON  ; a0
+	const TSUNOMON   ; a1
+	const SALAMON    ; a2
 	const POROMON    ; a3
-	const NOCTOWL    ; a4
-	const LEDYBA     ; a5
-	const LEDIAN     ; a6
-	const SPINARAK   ; a7
-	const ARIADOS    ; a8
-	const CROBAT     ; a9
-	const CHINCHOU   ; aa
-	const LANTURN    ; ab
-	const PICHU      ; ac
-	const CLEFFA     ; ad
-	const IGGLYBUFF  ; ae
+	const HAWKMON    ; a4
+	const GUMMYMON   ; a5
+	const TERRIERMON ; a6
+	const KOKOMON    ; a7
+	const LOPMON     ; a8
+	const DEVIMON    ; a9
+	const ENDIGOMON  ; aa
+	const ZUDOMON    ; ab
+	const MTLGREYMON ; ac
+	const GARGOMON   ; ad
+	const LILYMON    ; ae
 	const DEMIVEEMON ; af
 	const VEEMON     ; b0
 	const VEEDRAMON  ; b1
 	const EXVEEMON   ; b2
 	const FLAMEDRMON ; b3
 	const RAIDRAMON  ; b4
-	const AMPHAROS   ; b5
-	const BELLOSSOM  ; b6
-	const MARILL     ; b7
-	const AZUMARILL  ; b8
-	const SUDOWOODO  ; b9
-	const POLITOED   ; ba
-	const HOPPIP     ; bb
-	const SKIPLOOM   ; bc
-	const JUMPLUFF   ; bd
-	const AIPOM      ; be
+	const PAILDRAMON ; b5
+	const DINOBEEMON ; b6
+	const IMPDRMONDM ; b7
+	const IMPDRMONFM ; b8
+	const MAGNAMON   ; b9
+	const AEROVDRMON ; ba
+	const YOKOMON    ; bb
+	const BIYOMON    ; bc
+	const BIRDRAMON  ; bd
+	const GARUDAMON  ; be
 	const SUNKERN    ; bf
 	const SUNFLORA   ; c0
 	const YANMA      ; c1
@@ -226,54 +226,54 @@
 	const UNOWN      ; c9
 	const WOBBUFFET  ; ca
 	const GIRAFARIG  ; cb
-	const PINECO     ; cc
-	const FORRETRESS ; cd
-	const DUNSPARCE  ; ce
+	const FANBEEMON  ; cc
+	const WASPMON    ; cd
+	const KUDAMON    ; ce
 	const GLIGAR     ; cf
-	const STEELIX    ; d0
-	const SNUBBULL   ; d1
-	const GRANBULL   ; d2
-	const QWILFISH   ; d3
-	const SCIZOR     ; d4
-	const SHUCKLE    ; d5
-	const HERACROSS  ; d6
-	const SNEASEL    ; d7
-	const TEDDIURSA  ; d8
-	const URSARING   ; d9
-	const SLUGMA     ; da
+	const ANKYLOMON  ; d0
+	const ELECMON    ; d1
+	const LEOMON     ; d2
+	const SUBMARIMON ; d3
+	const HUNYBEEMON ; d4
+	const SHAKKOUMON ; d5
+	const SHADRAMON  ; d6
+	const SILPHYMON  ; d7
+	const IMPMON     ; d8
+	const MONZAEMON  ; d9
+	const MSEADRAMON ; da
 	const MAGCARGO   ; db
-	const SWINUB     ; dc
+	const FRIGIMON   ; dc
 	const PILOSWINE  ; dd
 	const CORSOLA    ; de
 	const REMORAID   ; df
 	const OCTILLERY  ; e0
 	const DELIBIRD   ; e1
 	const MANTINE    ; e2
-	const SKARMORY   ; e3
+	const HALSEMON   ; e3
 	const HOUNDOUR   ; e4
 	const HOUNDOOM   ; e5
 	const KINGDRA    ; e6
 	const PHANPY     ; e7
 	const DONPHAN    ; e8
-	const PORYGON2   ; e9
+	const WARPORYMON ; e9
 	const STANTLER   ; ea
 	const SMEARGLE   ; eb
-	const TYROGUE    ; ec
+	const KURAMON    ; ec
 	const HITMONTOP  ; ed
-	const SMOOCHUM   ; ee
-	const ELEKID     ; ef
-	const MAGBY      ; f0
+	const FLORAMON   ; ee
+	const KIWIMON    ; ef
+	const PARROTMON  ; f0
 	const MILTANK    ; f1
 	const BLISSEY    ; f2
 	const RAIKOU     ; f3
 	const ENTEI      ; f4
-	const SUICUNE    ; f5
+	const BAIHUMON   ; f5
 	const LARVITAR   ; f6
 	const PUPITAR    ; f7
-	const TYRANITAR  ; f8
-	const LUGIA      ; f9
-	const HO_OH      ; fa
-	const CELEBI     ; fb
+	const EBONWUMON  ; f8
+	const AZULONGMON ; f9
+	const ZHUQIAOMON ; fa
+	const HANGLNGMON ; fb
 	const AZURILL    ; fc
 	const WYNAUT     ; fd
 	const AMBIPOM    ; fe

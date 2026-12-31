@@ -38,7 +38,8 @@ GoldenrodNetBallHouseYoungsterScript:
 .Text1:
 	text "I stocked up on"
 	line "Net Balls to catch"
-	cont "a Pineco, but got"
+	cont "a Fanbeemon, but"
+	cont "got"
 
 	para "it with my very"
 	line "first one!"

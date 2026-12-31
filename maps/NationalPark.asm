@@ -25,7 +25,7 @@ NationalPark_MapScriptHeader:
 	object_event 13, 41, SPRITE_SCHOOLGIRL, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, 0, OBJECTTYPE_GENERICTRAINER, 0, GenericTrainerSchoolgirlEliza, -1
 	object_event 12, 41, SPRITE_SCHOOLBOY, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, 0, OBJECTTYPE_GENERICTRAINER, 0, GenericTrainerSchoolboyJohnny, -1
 	object_event 19, 41, SPRITE_POKEFAN_F, SPRITEMOVEDATA_WANDER, 2, 1, -1, PAL_NPC_RED, OBJECTTYPE_COMMAND, jumptextfaceplayer, NationalParkTeacher2Text, -1
-	pokemon_event 28, 40, PERSIAN, SPRITEMOVEDATA_POKEMON, -1, PAL_MON_YELLOW_BROWN, NationalParkPersianText, -1
+	pokemon_event 28, 40, FLAMEDRMON, SPRITEMOVEDATA_POKEMON, -1, PAL_MON_YELLOW_BROWN, NationalParkPersianText, -1
 	object_event 29, 23, SPRITE_SCHOOLBOY, SPRITEMOVEDATA_SPINRANDOM_FAST, 0, 0, -1, 0, OBJECTTYPE_TRAINER, 3, TrainerSchoolboyJack1, -1
 	object_event 20, 29, SPRITE_POKEFAN_F, SPRITEMOVEDATA_SPINRANDOM_FAST, 0, 0, -1, 0, OBJECTTYPE_TRAINER, 2, TrainerPokefanfBeverly1, -1
 	object_event 18,  9, SPRITE_POKEFAN_M, SPRITEMOVEDATA_SPINRANDOM_FAST, 0, 0, -1, 0, OBJECTTYPE_GENERICTRAINER, 2, GenericTrainerPokefanmWilliam, -1
@@ -84,7 +84,7 @@ GenericTrainerSchoolgirlEliza:
 
 	text "I don't care!"
 	line "I still love"
-	cont "Oddish."
+	cont "Goblimon."
 	done
 
 GenericTrainerSchoolboyJohnny:
@@ -92,7 +92,7 @@ GenericTrainerSchoolboyJohnny:
 
 	text "Yeah, well, I"
 	line "still prefer"
-	cont "Bellsprout."
+	cont "Lalamon."
 	done
 
 NationalParkGameboyKidScript:
@@ -229,7 +229,7 @@ PokefanfBeverly1Script:
 	iftruefwd .GiveNugget
 	checkcellnum PHONE_POKEFAN_BEVERLY
 	iftruefwd .NumberAccepted
-	checkpoke MARILL
+	checkpoke VEEMON
 	iffalsefwd .NoMarill
 	checkevent EVENT_BEVERLY_ASKED_FOR_PHONE_NUMBER
 	iftruefwd .AskAgain
@@ -262,13 +262,13 @@ PokefanfBeverly1Script:
 	jumpthisopenedtext
 
 	text "My friend keeps a"
-	line "Marill!"
+	line "Veemon!"
 
 	para "I find them very"
 	line "endearing."
 
 	para "Oh, I wish for a"
-	line "Marill of my own…"
+	line "Veemon of my own…"
 	done
 
 .AskNumber1:
@@ -347,25 +347,25 @@ NationalParkTeacher1Text_GotQuickClaw:
 	done
 
 SchoolgirlElizaSeenText:
-	text "Oddish is just"
+	text "Goblimon is just"
 	line "the cutest!"
 
 	para "Don't you agree?"
 	done
 
 SchoolgirlElizaBeatenText:
-	text "My poor Oddish…"
+	text "My poor Goblimon…"
 	done
 
 SchoolboyJohnnySeenText:
-	text "Bellsprout is just"
+	text "Lalamon is just"
 	line "the coolest!"
 
 	para "Aren't I right?"
 	done
 
 SchoolboyJohnnyBeatenText:
-	text "Bellsprout, no…"
+	text "Lalamon, no…"
 	done
 
 NationalParkTeacher2Text:
@@ -378,7 +378,8 @@ NationalParkTeacher2Text:
 	done
 
 NationalParkPersianText:
-	text "Persian: Fufushaa!"
+	text "Flamedrmon:"
+	line "Fufushaa!"
 	done
 
 NationalParkGameboyKidText:

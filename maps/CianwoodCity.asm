@@ -32,7 +32,7 @@ CianwoodCity_MapScriptHeader:
 
 	def_object_events
 	object_event 11, 21, SPRITE_EUSINE, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, 0, OBJECTTYPE_SCRIPT, 0, ObjectEvent, EVENT_CIANWOOD_CITY_EUSINE
-	pokemon_event 10, 14, SUICUNE, SPRITEMOVEDATA_POKEMON, -1, PAL_MON_WHITE_AZURE, ClearText, EVENT_SAW_SUICUNE_AT_CIANWOOD_CITY
+	pokemon_event 10, 14, BAIHUMON, SPRITEMOVEDATA_POKEMON, -1, PAL_MON_WHITE_AZURE, ClearText, EVENT_SAW_SUICUNE_AT_CIANWOOD_CITY
 	object_event 21, 37, SPRITE_CAMPER, SPRITEMOVEDATA_SPINRANDOM_SLOW, 0, 0, -1, 0, OBJECTTYPE_COMMAND, jumptextfaceplayer, CianwoodCityYoungsterText, -1
 	object_event 16, 33, SPRITE_POKEFAN_M, SPRITEMOVEDATA_WALK_LEFT_RIGHT, 0, 1, -1, PAL_NPC_BROWN, OBJECTTYPE_COMMAND, jumptextfaceplayer, CianwoodCityPokefanMText, -1
 	object_event 14, 42, SPRITE_CUTE_GIRL, SPRITEMOVEDATA_WALK_UP_DOWN, 2, 0, -1, PAL_NPC_RED, OBJECTTYPE_COMMAND, jumptextfaceplayer, CianwoodCityLassText, -1
@@ -236,16 +236,16 @@ EusineSuicuneText:
 	line "<PLAYER>."
 
 	para "Wasn't that"
-	line "Suicune just now?"
+	line "Baihumon just now?"
 
 	para "I only caught a"
 	line "quick glimpse, but"
 
 	para "I thought I saw"
-	line "Suicune running on"
-	cont "the waves."
+	line "Baihumon running"
+	cont "on the waves."
 
-	para "Suicune is beau-"
+	para "Baihumon is beau-"
 	line "tiful and grand."
 
 	para "And it races"
@@ -257,13 +257,13 @@ EusineSuicuneText:
 	para "It's wonderful…"
 
 	para "I want to see"
-	line "Suicune up close…"
+	line "Baihumon up close…"
 
 	para "I've decided."
 
 	para "I'll battle you as"
 	line "a trainer to earn"
-	cont "Suicune's respect!"
+	cont "Baihumon's respect!"
 
 	para "Come on, <PLAYER>."
 	line "Let's battle now!"
@@ -277,7 +277,7 @@ EusineBeatenText:
 EusineLossText:
 	text "Yes!"
 
-	para "Surely Suicune"
+	para "Surely Baihumon"
 	line "will recognize"
 	cont "my greatness now!"
 	done
@@ -293,7 +293,7 @@ EusineAfterText:
 
 	para "I'm going to keep"
 	line "searching for"
-	cont "Suicune."
+	cont "Baihumon."
 
 	para "I'm sure we'll see"
 	line "each other again."

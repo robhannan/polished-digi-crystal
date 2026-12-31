@@ -406,7 +406,7 @@ BugCatchingContestant4BStillCompetingText:
 
 BugCatchingContestant5BStillCompetingText:
 	text "Benny: I caught a"
-	line "Scyther before,"
+	line "Kuwagamon before,"
 	cont "but I didn't win."
 	done
 
@@ -433,7 +433,7 @@ BugCatchingContestant7BStillCompetingText:
 BugCatchingContestant8BStillCompetingText:
 	text "Josh: I heard that"
 	line "somebody won with"
-	cont "a Wormmon!"
+	cont "a Minomon!"
 	done
 
 

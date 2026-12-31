@@ -1219,7 +1219,7 @@ RandomEncounter::
 	jr nz, .nope
 .ok
 	ld a, [wTempWildMonSpecies]
-	cp SUICUNE
+	cp BAIHUMON
 	jr nz, .notroamingsuicune
 	ld a, BANK(RoamingSuicuneBattleScript)
 	ld hl, RoamingSuicuneBattleScript

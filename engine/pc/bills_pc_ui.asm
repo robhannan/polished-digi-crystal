@@ -2765,7 +2765,7 @@ RemoveStorageBoxMon_MaybeRespawn:
 	; All the beasts have 8-bit species, so a single extspecies check covers all.
 	assert HIGH(RAIKOU) == 0
 	assert HIGH(ENTEI) == 0
-	assert HIGH(SUICUNE) == 0
+	assert HIGH(BAIHUMON) == 0
 	ld a, [wTempMonForm]
 	and EXTSPECIES_MASK
 	jr nz, .done
@@ -2780,7 +2780,7 @@ RemoveStorageBoxMon_MaybeRespawn:
 	farcall RespawnRoamingEntei
 	jr .done
 .not_entei
-	cp SUICUNE
+	cp BAIHUMON
 	jr nz, .done
 	farcall RespawnRoamingSuicune
 .done

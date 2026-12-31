@@ -14,7 +14,7 @@ OlivineLighthouse6F_MapScriptHeader:
 
 	def_object_events
 	object_event  8,  8, SPRITE_JASMINE, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, 0, OBJECTTYPE_SCRIPT, 0, OlivineLighthouseJasmine, EVENT_OLIVINE_LIGHTHOUSE_JASMINE
-	object_event  9,  8, SPRITE_MON_ICON, SPRITEMOVEDATA_POKEMON, 0, AMPHAROS, -1, PAL_MON_YELLOW_BROWN, OBJECTTYPE_SCRIPT, NO_FORM, OlivineLighthouseAmphy, -1
+	object_event  9,  8, SPRITE_MON_ICON, SPRITEMOVEDATA_POKEMON, 0, PAILDRAMON, -1, PAL_MON_YELLOW_BROWN, OBJECTTYPE_SCRIPT, NO_FORM, OlivineLighthouseAmphy, -1
 	itemball_event  3,  4, WIDE_LENS, 1, EVENT_OLIVINE_LIGHTHOUSE_6F_WIDE_LENS
 
 	object_const_def
@@ -58,7 +58,7 @@ OlivineLighthouseJasmine:
 	promptbutton
 	closetext
 	special RestartMapMusic
-	cry AMPHAROS
+	cry PAILDRAMON
 	special FadeOutPalettes
 	special LoadMapPalettes
 	pause 10
@@ -103,7 +103,7 @@ OlivineLighthouseAmphy:
 	faceplayer
 	opentext
 	writetext AmphyPalPalooText
-	setmonval AMPHAROS
+	setmonval PAILDRAMON
 	special PlaySlowCry
 	promptbutton
 	jumpthisopenedtext
@@ -113,7 +113,7 @@ OlivineLighthouseAmphy:
 	done
 
 .HealthyNow:
-	showcrytext AmphyPaluPaluluText, AMPHAROS
+	showcrytext AmphyPaluPaluluText, PAILDRAMON
 	special FadeOutPalettes
 	special LoadMapPalettes
 	special FadeInPalettes_EnableDynNoApply

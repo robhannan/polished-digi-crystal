@@ -8,13 +8,13 @@ CheckMagikarpLength:
 	farcall SelectMonFromParty
 	jr c, .declined
 	ld a, [wCurPartySpecies]
-	cp LOW(MAGIKARP)
+	cp LOW(SWIMMON)
 	jr nz, .not_magikarp
 	ld a, [wCurForm]
 	assert MON_IS_EGG == MON_FORM
 	and IS_EGG_MASK | EXTSPECIES_MASK
-	assert !HIGH(MAGIKARP)
-	and a ; cp HIGH(MAGIKARP) << MON_EXTSPECIES_F | IS_EGG_MASK
+	assert !HIGH(SWIMMON)
+	and a ; cp HIGH(SWIMMON) << MON_EXTSPECIES_F | IS_EGG_MASK
 	jr nz, .not_magikarp
 
 	; Now let's compute its length based on its DVs and ID.
@@ -77,7 +77,7 @@ CheckMagikarpLength:
 	ret
 
 .MeasureItText:
-	; Let me measure that MAGIKARP. …Hm, it measures @ .
+	; Let me measure that SWIMMON. …Hm, it measures @ .
 	text_farend _MagikarpGuruMeasureText
 PrintMagikarpLength:
 	ld a, [wOptions2]

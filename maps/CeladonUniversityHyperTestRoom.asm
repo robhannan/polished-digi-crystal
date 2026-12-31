@@ -133,7 +133,7 @@ CeladonUniversityHyperTestRoomWestwoodScript:
 	writetext .CongratulationsText
 	waitbutton
 
-	givepoke MAGIKARP, MAGIKARP_MASK1_FORM, 10, EVIOLITE, ULTRA_BALL, DRAGON_RAGE
+	givepoke SWIMMON, MAGIKARP_MASK1_FORM, 10, EVIOLITE, ULTRA_BALL, DRAGON_RAGE
 	iffalse_jumpopenedtext .PartyAndBoxFullText
 	setevent EVENT_GOT_DRAGON_RAGE_MAGIKARP
 	jumpopenedtext .TestOverText
@@ -266,7 +266,7 @@ CeladonUniversityHyperTestRoomWestwoodScript:
 	para "Here's your prize--"
 	line "a uniquely bred"
 
-	para "Magikarp that"
+	para "Swimmon that"
 	line "knows Dragon Rage!"
 	done
 
@@ -274,7 +274,7 @@ CeladonUniversityHyperTestRoomWestwoodScript:
 	text "Our students have"
 	line "the tenacity of a"
 
-	para "Magikarp strugg-"
+	para "Swimmon strugg-"
 	line "ling to evolve."
 	cont "And so do you!"
 	done
@@ -310,7 +310,7 @@ CeladonUniversityHyperTestRoomWestwoodScript:
 	db 4 ; items
 	db "Umbreon@"
 	db "Glaceon@"
-	db "Persian@"
+	db "Flamedrmon@"
 	db "Girafarig@"
 
 .Question2MenuData:
@@ -323,9 +323,9 @@ CeladonUniversityHyperTestRoomWestwoodScript:
 	db $81 ; flags
 	db 4 ; items
 	db "Blissey@"
-	db "Qwilfish@"
+	db "Submarimon@"
 	db "Slowking@"
-	db "Venomoth@"
+	db "Vikemon@"
 
 .Question3MenuData:
 	db MENU_BACKUP_TILES
@@ -350,10 +350,10 @@ CeladonUniversityHyperTestRoomWestwoodScript:
 .Question4MenuData2:
 	db $81 ; flags
 	db 4 ; items
-	db "Parasect@"
+	db "Birdramon@"
 	db "Magmar@"
-	db "Sandslash@"
-	db "Victreebel@"
+	db "Mammothmon@"
+	db "Cherrymon@"
 
 .Question5MenuData:
 	db MENU_BACKUP_TILES
@@ -409,13 +409,13 @@ CeladonUniversityHyperTestRoomTwin2Text:
 
 CeladonUniversityHyperTestRoomMagikarpSign:
 	reanchormap
-	pokepic MAGIKARP, MAGIKARP_MASK1_FORM
-	cry MAGIKARP
+	pokepic SWIMMON, MAGIKARP_MASK1_FORM
+	cry SWIMMON
 	waitbutton
 	closepokepic
 	jumpthistext
 
-	text "A Magikarp is"
+	text "A Swimmon is"
 	line "swimming around."
 	done
 
@@ -431,7 +431,7 @@ CeladonUniversityHyperTestRoomBookshelf2Text:
 	text "It's a copy of"
 	line "Nintendo Power!"
 
-	para "A Pikachu picture"
+	para "A Gatomon picture"
 	line "fills the front"
 	cont "cover."
 	done

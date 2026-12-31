@@ -142,7 +142,7 @@ GenericTrainerBeautyVictoria:
 GenericTrainerBeautySamantha:
 	generictrainer BEAUTY, SAMANTHA, EVENT_BEAT_BEAUTY_SAMANTHA, BeautySamanthaSeenText, BeautySamanthaBeatenText
 
-	text "I taught Meowth"
+	text "I taught Gabumon"
 	line "moves for taking"
 	cont "on any type…"
 	done
@@ -326,7 +326,7 @@ BeautySamanthaSeenText:
 	done
 
 BeautySamanthaBeatenText:
-	text "No! Oh, Meowth,"
+	text "No! Oh, Gabumon,"
 	line "I'm so sorry!"
 	done
 

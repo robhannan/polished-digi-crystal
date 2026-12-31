@@ -36,7 +36,7 @@ TinTowerHoOh:
 	faceplayer
 	opentext
 	writetext HoOhText
-	cry HO_OH
+	cry ZHUQIAOMON
 	pause 15
 	closetext
 	setevent EVENT_FOUGHT_HO_OH
@@ -45,7 +45,7 @@ TinTowerHoOh:
 	setevent EVENT_EUSINE_HO_OH_ENCOUNTER
 	special UpdateEusineVisibility
 	loadvar VAR_BATTLETYPE, BATTLETYPE_LEGENDARY
-	loadwildmon HO_OH, 75
+	loadwildmon ZHUQIAOMON, 75
 	startbattle
 	disappear TINTOWERROOF_HO_OH
 	reloadmapafterbattle

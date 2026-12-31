@@ -111,7 +111,7 @@ GoldenrodMuseum1FRadioDishText:
 
 GoldenrodMuseum1FHarborText:
 	text "An aquarium filled"
-	line "with Magikarp!"
+	line "with Swimmon!"
 	done
 
 GoldenrodMuseum1FBigPearlText:

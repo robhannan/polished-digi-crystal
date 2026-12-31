@@ -93,7 +93,7 @@ MahoganyMart1FBlackBeltScript:
 	line "ment worked like a"
 	cont "charm."
 
-	para "Magikarp are just"
+	para "Swimmon are just"
 	line "worthless, but"
 
 	para "Gyarados are big"
@@ -202,7 +202,7 @@ MahoganyMart1FBlackBeltText_LanceEntered:
 	done
 
 MahoganyMart1FLanceDragoniteHyperBeamText:
-	text "Lance: Dragonite,"
+	text "Lance: Kimeramon,"
 	line "Hyper Beam."
 	done
 

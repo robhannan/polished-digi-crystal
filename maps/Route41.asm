@@ -158,7 +158,8 @@ GenericTrainerSwimmerfSusie:
 
 	text "Wasn't there a hit"
 	line "song about a boy"
-	cont "riding a Lapras?"
+	cont "riding a"
+	cont "Seadramon?"
 	done
 
 GenericTrainerSwimmerfDenise:

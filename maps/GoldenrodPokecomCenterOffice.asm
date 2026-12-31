@@ -26,7 +26,7 @@ GoldenrodPokecomCenterOffice_MapScriptHeader:
 	object_event  7,  6, SPRITE_PHARMACIST, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, PAL_NPC_BLUE, OBJECTTYPE_COMMAND, jumptextfaceplayer, AdminAizawaText, -1
 	object_event 10,  6, SPRITE_PI, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, PAL_NPC_AZURE, OBJECTTYPE_COMMAND, jumptextfaceplayer, AdminVulcanText, -1
 	object_event 13,  6, SPRITE_FAT_GUY, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, PAL_NPC_PURPLE, OBJECTTYPE_COMMAND, jumptextfaceplayer, AdminSourText, -1
-	object_event  4,  1, SPRITE_MON_ICON, SPRITEMOVEDATA_ADMIN_MEOWTH, 0, MEOWTH, -1, PAL_MON_TAN_BROWN, OBJECTTYPE_SCRIPT, NO_FORM, AdminEldredScript, -1
+	object_event  4,  1, SPRITE_MON_ICON, SPRITEMOVEDATA_ADMIN_MEOWTH, 0, GABUMON, -1, PAL_MON_TAN_BROWN, OBJECTTYPE_SCRIPT, NO_FORM, AdminEldredScript, -1
 
 AdminRangiText:
 	text "Rangi: I hope"
@@ -204,12 +204,12 @@ SourComputerScript:
 AdminEldredScript:
 	opentext
 	writetext AdminMeowthText
-	cry MEOWTH
+	cry GABUMON
 	promptbutton
 	jumpthisopenedtext
 
 	text "A mischievous"
-	line "Meowth is pawing"
+	line "Gabumon is pawing"
 	cont "at the keyboard."
 	done
 

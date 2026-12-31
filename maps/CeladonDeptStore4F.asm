@@ -97,9 +97,9 @@ PosterClerkScript:
 .MenuData2:
 	db $80 ; flags
 	db 4 ; items
-	db "Marill      ¥3200@"
-	db "Clefairy    ¥4800@"
-	db "Pikachu     ¥6400@"
+	db "Veemon      ¥3200@"
+	db "Veemon      ¥4800@"
+	db "Gatomon     ¥6400@"
 	db "Cancel@"
 
 PosterClerkText:
@@ -119,31 +119,31 @@ PosterClerkAlreadyBoughtText:
 
 BoughtMarillPosterText:
 	text "<PLAYER> bought"
-	line "Marill Poster."
+	line "Veemon Poster."
 	done
 
 MarillPosterSentText:
-	text "Marill Poster"
+	text "Veemon Poster"
 	line "was sent home."
 	done
 
 BoughtClefairyPosterText:
 	text "<PLAYER> bought"
-	line "Clefairy Poster."
+	line "Veemon Poster."
 	done
 
 ClefairyPosterSentText:
-	text "Clefairy Poster"
+	text "Veemon Poster"
 	line "was sent home."
 	done
 
 BoughtPikachuPosterText:
 	text "<PLAYER> bought"
-	line "Pikachu Poster."
+	line "Gatomon Poster."
 	done
 
 PikachuPosterSentText:
-	text "Pikachu Poster"
+	text "Gatomon Poster"
 	line "was sent home."
 	done
 

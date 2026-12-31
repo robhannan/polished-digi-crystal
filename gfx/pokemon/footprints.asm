@@ -1,9 +1,9 @@
-VenomothFootprint::
+VikemonFootprint::
 KabutoFootprint::
-SpinarakFootprint:: INCBIN "gfx/footprints/circle_small.1bpp.lzp"
+KokomonFootprint:: INCBIN "gfx/footprints/circle_small.1bpp.lzp"
 
-WormmonFootprint::
-WeedleFootprint::
+MinomonFootprint::
+NyaromonFootprint::
 StaryuFootprint::
 StarmieFootprint::
 PorygonZFootprint:: INCBIN "gfx/footprints/circle_large.1bpp.lzp"
@@ -12,160 +12,160 @@ UmbreonFootprint::
 LeafeonFootprint::
 GlaceonFootprint:: INCBIN "gfx/footprints/umbreon_leafeon_glaceon.1bpp.lzp"
 
-PidgeyFootprint::
-SpearowFootprint:: INCBIN "gfx/footprints/pidgey_spearow.1bpp.lzp"
+MkabutrmonFootprint::
+TokomonFootprint:: INCBIN "gfx/footprints/mkabutrmon_spearow.1bpp.lzp"
 
 CorsolaFootprint::
 CursolaFootprint:: INCBIN "gfx/footprints/corsola_cursola.1bpp.lzp"
 
 BlankFootprint::
-ArbokFootprint::
-BellossomFootprint::
-ChinchouFootprint::
-CloysterFootprint::
-CrobatFootprint::
-DewgongFootprint::
-DiglettFootprint::
+EtemonFootprint::
+DinobeemonFootprint::
+EndigomonFootprint::
+MtletemonFootprint::
+DevimonFootprint::
+WhamonFootprint::
+RosemonFootprint::
 DittoFootprint::
 DragonairFootprint::
 DratiniFootprint::
 DudunsparceFootprint::
-DugtrioFootprint::
-DunsparceFootprint::
-EkansFootprint::
-ElectrodeFootprint::
-ExeggcuteFootprint::
-ForretressFootprint::
+WargreymonFootprint::
+KudamonFootprint::
+GazimonFootprint::
+DiaboromonFootprint::
+ChuumonFootprint::
+WaspmonFootprint::
 TsumemonFootprint::
-GeodudeFootprint::
-GoldeenFootprint::
-GrimerFootprint::
+GotsumonFootprint::
+GizamonFootprint::
+NumemonFootprint::
 GyaradosFootprint::
 KeramonFootprint::
 HorseaFootprint::
 JynxFootprint::
-KakunaFootprint::
+TentomonFootprint::
 KingdraFootprint::
-KoffingFootprint::
-LanturnFootprint::
-LaprasFootprint::
+LadydvimonFootprint::
+ZudomonFootprint::
+SeadramonFootprint::
 MagcargoFootprint::
-MagikarpFootprint::
+SwimmonFootprint::
 MagnezoneFootprint::
 MantineFootprint::
 MantykeFootprint::
-MetapodFootprint::
+WormmonFootprint::
 MisdreavusFootprint::
 MismagiusFootprint::
-MukFootprint::
-OnixFootprint::
+RaremonFootprint::
+ArmdilomonFootprint::
 OverqwilFootprint::
-PinecoFootprint::
+FanbeemonFootprint::
 PupitarFootprint::
-QwilfishFootprint::
+SubmarimonFootprint::
 RemoraidFootprint::
 SeadraFootprint::
 SeakingFootprint::
-SeelFootprint::
-ShellderFootprint::
-SlugmaFootprint::
-SteelixFootprint::
+AlgomonFootprint::
+DatamonFootprint::
+MseadramonFootprint::
+AnkylomonFootprint::
 SunkernFootprint::
-TentacoolFootprint::
-TentacruelFootprint::
+UveedramonFootprint::
+PlesiomonFootprint::
 UnownFootprint::
-VictreebelFootprint::
-VoltorbFootprint::
-WeepinbellFootprint::
-WeezingFootprint::
-ZubatFootprint:: INCBIN "gfx/footprints/blank.1bpp.lzp"
+CherrymonFootprint::
+InfermonFootprint::
+WoodmonFootprint::
+MyotismonFootprint::
+PagumonFootprint:: INCBIN "gfx/footprints/blank.1bpp.lzp"
 
-BulbasaurFootprint:: INCBIN "gfx/footprints/bulbasaur.1bpp.lzp"
-IvysaurFootprint:: INCBIN "gfx/footprints/ivysaur.1bpp.lzp"
-VenusaurFootprint:: INCBIN "gfx/footprints/venusaur.1bpp.lzp"
-CharmanderFootprint:: INCBIN "gfx/footprints/charmander.1bpp.lzp"
-CharmeleonFootprint:: INCBIN "gfx/footprints/charmeleon.1bpp.lzp"
-CharizardFootprint:: INCBIN "gfx/footprints/charizard.1bpp.lzp"
-SquirtleFootprint:: INCBIN "gfx/footprints/squirtle.1bpp.lzp"
-WartortleFootprint:: INCBIN "gfx/footprints/wartortle.1bpp.lzp"
-BlastoiseFootprint:: INCBIN "gfx/footprints/blastoise.1bpp.lzp"
-ButterfreeFootprint:: INCBIN "gfx/footprints/butterfree.1bpp.lzp"
-BeedrillFootprint:: INCBIN "gfx/footprints/beedrill.1bpp.lzp"
-PidgeottoFootprint:: INCBIN "gfx/footprints/pidgeotto.1bpp.lzp"
-PidgeotFootprint:: INCBIN "gfx/footprints/pidgeot.1bpp.lzp"
+NyokomonFootprint:: INCBIN "gfx/footprints/nyokomon.1bpp.lzp"
 PunimonFootprint:: INCBIN "gfx/footprints/punimon.1bpp.lzp"
-TsunomonFootprint:: INCBIN "gfx/footprints/tsunomon.1bpp.lzp"
-FearowFootprint:: INCBIN "gfx/footprints/fearow.1bpp.lzp"
-PikachuFootprint:: INCBIN "gfx/footprints/pikachu.1bpp.lzp"
-RaichuFootprint:: INCBIN "gfx/footprints/raichu.1bpp.lzp"
-SandshrewFootprint:: INCBIN "gfx/footprints/sandshrew.1bpp.lzp"
-SandslashFootprint:: INCBIN "gfx/footprints/sandslash.1bpp.lzp"
-NidoranFFootprint:: INCBIN "gfx/footprints/nidoran_f.1bpp.lzp"
-NidorinaFootprint:: INCBIN "gfx/footprints/nidorina.1bpp.lzp"
-NidoqueenFootprint:: INCBIN "gfx/footprints/nidoqueen.1bpp.lzp"
-NidoranMFootprint:: INCBIN "gfx/footprints/nidoran_m.1bpp.lzp"
-NidorinoFootprint:: INCBIN "gfx/footprints/nidorino.1bpp.lzp"
-NidokingFootprint:: INCBIN "gfx/footprints/nidoking.1bpp.lzp"
-ClefairyFootprint:: INCBIN "gfx/footprints/clefairy.1bpp.lzp"
-ClefableFootprint:: INCBIN "gfx/footprints/clefable.1bpp.lzp"
-VulpixFootprint:: INCBIN "gfx/footprints/vulpix.1bpp.lzp"
-NinetalesFootprint:: INCBIN "gfx/footprints/ninetales.1bpp.lzp"
-JigglypuffFootprint:: INCBIN "gfx/footprints/jigglypuff.1bpp.lzp"
-WigglytuffFootprint:: INCBIN "gfx/footprints/wigglytuff.1bpp.lzp"
-GolbatFootprint:: INCBIN "gfx/footprints/golbat.1bpp.lzp"
-OddishFootprint:: INCBIN "gfx/footprints/oddish.1bpp.lzp"
-GloomFootprint:: INCBIN "gfx/footprints/gloom.1bpp.lzp"
-VileplumeFootprint:: INCBIN "gfx/footprints/vileplume.1bpp.lzp"
-ParasFootprint:: INCBIN "gfx/footprints/paras.1bpp.lzp"
-ParasectFootprint:: INCBIN "gfx/footprints/parasect.1bpp.lzp"
-VenonatFootprint:: INCBIN "gfx/footprints/venonat.1bpp.lzp"
-MeowthFootprint:: INCBIN "gfx/footprints/meowth.1bpp.lzp"
-PersianFootprint:: INCBIN "gfx/footprints/persian.1bpp.lzp"
-PsyduckFootprint:: INCBIN "gfx/footprints/psyduck.1bpp.lzp"
-GolduckFootprint:: INCBIN "gfx/footprints/golduck.1bpp.lzp"
-MankeyFootprint:: INCBIN "gfx/footprints/mankey.1bpp.lzp"
-PrimeapeFootprint:: INCBIN "gfx/footprints/primeape.1bpp.lzp"
-GrowlitheFootprint:: INCBIN "gfx/footprints/growlithe.1bpp.lzp"
-ArcanineFootprint:: INCBIN "gfx/footprints/arcanine.1bpp.lzp"
-PoliwagFootprint:: INCBIN "gfx/footprints/poliwag.1bpp.lzp"
-PoliwhirlFootprint:: INCBIN "gfx/footprints/poliwhirl.1bpp.lzp"
-PoliwrathFootprint:: INCBIN "gfx/footprints/poliwrath.1bpp.lzp"
-AbraFootprint:: INCBIN "gfx/footprints/abra.1bpp.lzp"
-KadabraFootprint:: INCBIN "gfx/footprints/kadabra.1bpp.lzp"
-AlakazamFootprint:: INCBIN "gfx/footprints/alakazam.1bpp.lzp"
-MachopFootprint:: INCBIN "gfx/footprints/machop.1bpp.lzp"
-MachokeFootprint:: INCBIN "gfx/footprints/machoke.1bpp.lzp"
-MachampFootprint:: INCBIN "gfx/footprints/machamp.1bpp.lzp"
-BellsproutFootprint:: INCBIN "gfx/footprints/bellsprout.1bpp.lzp"
-GravelerFootprint:: INCBIN "gfx/footprints/graveler.1bpp.lzp"
-GolemFootprint:: INCBIN "gfx/footprints/golem.1bpp.lzp"
-PonytaFootprint:: INCBIN "gfx/footprints/ponyta.1bpp.lzp"
-RapidashFootprint:: INCBIN "gfx/footprints/rapidash.1bpp.lzp"
-SlowpokeFootprint:: INCBIN "gfx/footprints/slowpoke.1bpp.lzp"
-SlowbroFootprint:: INCBIN "gfx/footprints/slowbro.1bpp.lzp"
-MagnemiteFootprint:: INCBIN "gfx/footprints/magnemite.1bpp.lzp"
-MagnetonFootprint:: INCBIN "gfx/footprints/magneton.1bpp.lzp"
-FarfetchDFootprint:: INCBIN "gfx/footprints/farfetch_d.1bpp.lzp"
-DoduoFootprint:: INCBIN "gfx/footprints/doduo.1bpp.lzp"
-DodrioFootprint:: INCBIN "gfx/footprints/dodrio.1bpp.lzp"
-InfermonFootprint:: INCBIN "gfx/footprints/infermon.1bpp.lzp"
-DrowzeeFootprint:: INCBIN "gfx/footprints/drowzee.1bpp.lzp"
-HypnoFootprint:: INCBIN "gfx/footprints/hypno.1bpp.lzp"
-KrabbyFootprint:: INCBIN "gfx/footprints/krabby.1bpp.lzp"
-KinglerFootprint:: INCBIN "gfx/footprints/kingler.1bpp.lzp"
-ExeggutorFootprint:: INCBIN "gfx/footprints/exeggutor.1bpp.lzp"
-CuboneFootprint:: INCBIN "gfx/footprints/cubone.1bpp.lzp"
-MarowakFootprint:: INCBIN "gfx/footprints/marowak.1bpp.lzp"
-HitmonleeFootprint:: INCBIN "gfx/footprints/hitmonlee.1bpp.lzp"
-HitmonchanFootprint:: INCBIN "gfx/footprints/hitmonchan.1bpp.lzp"
-LickitungFootprint:: INCBIN "gfx/footprints/lickitung.1bpp.lzp"
-RhyhornFootprint:: INCBIN "gfx/footprints/rhyhorn.1bpp.lzp"
-RhydonFootprint:: INCBIN "gfx/footprints/rhydon.1bpp.lzp"
-ChanseyFootprint:: INCBIN "gfx/footprints/chansey.1bpp.lzp"
-TangelaFootprint:: INCBIN "gfx/footprints/tangela.1bpp.lzp"
+BotamonFootprint:: INCBIN "gfx/footprints/botamon.1bpp.lzp"
+GuilmonFootprint:: INCBIN "gfx/footprints/guilmon.1bpp.lzp"
+GrowlmonFootprint:: INCBIN "gfx/footprints/growlmon.1bpp.lzp"
+TyrannomonFootprint:: INCBIN "gfx/footprints/tyrannomon.1bpp.lzp"
+GarurumonFootprint:: INCBIN "gfx/footprints/garurumon.1bpp.lzp"
+WrgarurmonFootprint:: INCBIN "gfx/footprints/wrgarurmon.1bpp.lzp"
+ShellmonFootprint:: INCBIN "gfx/footprints/shellmon.1bpp.lzp"
+StingmonFootprint:: INCBIN "gfx/footprints/stingmon.1bpp.lzp"
+KabutrimonFootprint:: INCBIN "gfx/footprints/kabutrimon.1bpp.lzp"
+AngemonFootprint:: INCBIN "gfx/footprints/angemon.1bpp.lzp"
+PegasusmonFootprint:: INCBIN "gfx/footprints/pegasusmon.1bpp.lzp"
+MotimonFootprint:: INCBIN "gfx/footprints/motimon.1bpp.lzp"
+GabumonFootprint:: INCBIN "gfx/footprints/gabumon.1bpp.lzp"
+PatamonFootprint:: INCBIN "gfx/footprints/patamon.1bpp.lzp"
+GatomonFootprint:: INCBIN "gfx/footprints/gatomon.1bpp.lzp"
+AngewomonFootprint:: INCBIN "gfx/footprints/angewomon.1bpp.lzp"
+NefertimonFootprint:: INCBIN "gfx/footprints/nefertimon.1bpp.lzp"
+MammothmonFootprint:: INCBIN "gfx/footprints/mammothmon.1bpp.lzp"
+MegadramonFootprint:: INCBIN "gfx/footprints/megadramon.1bpp.lzp"
+RapidmonFootprint:: INCBIN "gfx/footprints/rapidmon.1bpp.lzp"
+AntylamonFootprint:: INCBIN "gfx/footprints/antylamon.1bpp.lzp"
+MgnangemonFootprint:: INCBIN "gfx/footprints/mgnangemon.1bpp.lzp"
+OkuwamonFootprint:: INCBIN "gfx/footprints/okuwamon.1bpp.lzp"
+WrgrowlmonFootprint:: INCBIN "gfx/footprints/wrgrowlmon.1bpp.lzp"
+MchndramonFootprint:: INCBIN "gfx/footprints/mchndramon.1bpp.lzp"
+MtltyrnmonFootprint:: INCBIN "gfx/footprints/mtltyrnmon.1bpp.lzp"
+GkuwagamonFootprint:: INCBIN "gfx/footprints/gkuwagamon.1bpp.lzp"
+ValkyrimonFootprint:: INCBIN "gfx/footprints/valkyrimon.1bpp.lzp"
+CandlemonFootprint:: INCBIN "gfx/footprints/candlemon.1bpp.lzp"
+MeramonFootprint:: INCBIN "gfx/footprints/meramon.1bpp.lzp"
+DmidevimonFootprint:: INCBIN "gfx/footprints/dmidevimon.1bpp.lzp"
+GoblimonFootprint:: INCBIN "gfx/footprints/goblimon.1bpp.lzp"
+OgremonFootprint:: INCBIN "gfx/footprints/ogremon.1bpp.lzp"
+HkabutrmonFootprint:: INCBIN "gfx/footprints/hkabutrmon.1bpp.lzp"
+MushroomonFootprint:: INCBIN "gfx/footprints/mushroomon.1bpp.lzp"
+PhoenixmonFootprint:: INCBIN "gfx/footprints/phoenixmon.1bpp.lzp"
+KunemonFootprint:: INCBIN "gfx/footprints/kunemon.1bpp.lzp"
+MtlgarurmnFootprint:: INCBIN "gfx/footprints/mtlgarurmn.1bpp.lzp"
+OmnimonFootprint:: INCBIN "gfx/footprints/omnimon.1bpp.lzp"
+SeraphimonFootprint:: INCBIN "gfx/footprints/seraphimon.1bpp.lzp"
+HolydramonFootprint:: INCBIN "gfx/footprints/holydramon.1bpp.lzp"
+OphanimonFootprint:: INCBIN "gfx/footprints/ophanimon.1bpp.lzp"
+GallantmonFootprint:: INCBIN "gfx/footprints/gallantmon.1bpp.lzp"
+RenamonFootprint:: INCBIN "gfx/footprints/renamon.1bpp.lzp"
+KyubimonFootprint:: INCBIN "gfx/footprints/kyubimon.1bpp.lzp"
+BetamonFootprint:: INCBIN "gfx/footprints/betamon.1bpp.lzp"
+TaomonFootprint:: INCBIN "gfx/footprints/taomon.1bpp.lzp"
+SakuyamonFootprint:: INCBIN "gfx/footprints/sakuyamon.1bpp.lzp"
+WizardmonFootprint:: INCBIN "gfx/footprints/wizardmon.1bpp.lzp"
+PhantomonFootprint:: INCBIN "gfx/footprints/phantomon.1bpp.lzp"
+MgargomonFootprint:: INCBIN "gfx/footprints/mgargomon.1bpp.lzp"
+MegidramonFootprint:: INCBIN "gfx/footprints/megidramon.1bpp.lzp"
+StrkdramonFootprint:: INCBIN "gfx/footprints/strkdramon.1bpp.lzp"
+CybrdramonFootprint:: INCBIN "gfx/footprints/cybrdramon.1bpp.lzp"
+LalamonFootprint:: INCBIN "gfx/footprints/lalamon.1bpp.lzp"
+MonocromonFootprint:: INCBIN "gfx/footprints/monocromon.1bpp.lzp"
+GolemonFootprint:: INCBIN "gfx/footprints/golemon.1bpp.lzp"
+TriceramonFootprint:: INCBIN "gfx/footprints/triceramon.1bpp.lzp"
+SklgreymonFootprint:: INCBIN "gfx/footprints/sklgreymon.1bpp.lzp"
+OtamamonFootprint:: INCBIN "gfx/footprints/otamamon.1bpp.lzp"
+GekomonFootprint:: INCBIN "gfx/footprints/gekomon.1bpp.lzp"
+HagurumonFootprint:: INCBIN "gfx/footprints/hagurumon.1bpp.lzp"
+GuardromonFootprint:: INCBIN "gfx/footprints/guardromon.1bpp.lzp"
+AndromonFootprint:: INCBIN "gfx/footprints/andromon.1bpp.lzp"
+ShgngkomonFootprint:: INCBIN "gfx/footprints/shgngkomon.1bpp.lzp"
+CherubimonFootprint:: INCBIN "gfx/footprints/cherubimon.1bpp.lzp"
+KrysalimonFootprint:: INCBIN "gfx/footprints/krysalimon.1bpp.lzp"
+TapirmonFootprint:: INCBIN "gfx/footprints/tapirmon.1bpp.lzp"
+BoarmonFootprint:: INCBIN "gfx/footprints/boarmon.1bpp.lzp"
+CrabmonFootprint:: INCBIN "gfx/footprints/crabmon.1bpp.lzp"
+CoelamonFootprint:: INCBIN "gfx/footprints/coelamon.1bpp.lzp"
+DigmonFootprint:: INCBIN "gfx/footprints/digmon.1bpp.lzp"
+SabrleomonFootprint:: INCBIN "gfx/footprints/sabrleomon.1bpp.lzp"
+MtlseadrmnFootprint:: INCBIN "gfx/footprints/mtlseadrmn.1bpp.lzp"
+SukemonFootprint:: INCBIN "gfx/footprints/sukemon.1bpp.lzp"
+CoralmonFootprint:: INCBIN "gfx/footprints/coralmon.1bpp.lzp"
+GesomonFootprint:: INCBIN "gfx/footprints/gesomon.1bpp.lzp"
+MrnkimeramFootprint:: INCBIN "gfx/footprints/mrnkimeram.1bpp.lzp"
+ApocalymonFootprint:: INCBIN "gfx/footprints/apocalymon.1bpp.lzp"
+EaterFootprint:: INCBIN "gfx/footprints/eater.1bpp.lzp"
+ShurimonFootprint:: INCBIN "gfx/footprints/shurimon.1bpp.lzp"
 KangaskhanFootprint:: INCBIN "gfx/footprints/kangaskhan.1bpp.lzp"
 MrMimeFootprint:: INCBIN "gfx/footprints/mr__mime.1bpp.lzp"
-ScytherFootprint:: INCBIN "gfx/footprints/scyther.1bpp.lzp"
+KuwagamonFootprint:: INCBIN "gfx/footprints/kuwagamon.1bpp.lzp"
 ElectabuzzFootprint:: INCBIN "gfx/footprints/electabuzz.1bpp.lzp"
 MagmarFootprint:: INCBIN "gfx/footprints/magmar.1bpp.lzp"
 PinsirFootprint:: INCBIN "gfx/footprints/pinsir.1bpp.lzp"
@@ -174,16 +174,16 @@ EeveeFootprint:: INCBIN "gfx/footprints/eevee.1bpp.lzp"
 VaporeonFootprint:: INCBIN "gfx/footprints/vaporeon.1bpp.lzp"
 JolteonFootprint:: INCBIN "gfx/footprints/jolteon.1bpp.lzp"
 FlareonFootprint:: INCBIN "gfx/footprints/flareon.1bpp.lzp"
-PorygonFootprint:: INCBIN "gfx/footprints/porygon.1bpp.lzp"
+PorymonFootprint:: INCBIN "gfx/footprints/porymon.1bpp.lzp"
 OmanyteFootprint:: INCBIN "gfx/footprints/omanyte.1bpp.lzp"
 OmastarFootprint:: INCBIN "gfx/footprints/omastar.1bpp.lzp"
 KabutopsFootprint:: INCBIN "gfx/footprints/kabutops.1bpp.lzp"
 AerodactylFootprint:: INCBIN "gfx/footprints/aerodactyl.1bpp.lzp"
 SnorlaxFootprint:: INCBIN "gfx/footprints/snorlax.1bpp.lzp"
-ArticunoFootprint:: INCBIN "gfx/footprints/articuno.1bpp.lzp"
-ZapdosFootprint:: INCBIN "gfx/footprints/zapdos.1bpp.lzp"
-MoltresFootprint:: INCBIN "gfx/footprints/moltres.1bpp.lzp"
-DragoniteFootprint:: INCBIN "gfx/footprints/dragonite.1bpp.lzp"
+MileniumonFootprint:: INCBIN "gfx/footprints/mileniumon.1bpp.lzp"
+MmileniumnFootprint:: INCBIN "gfx/footprints/mmileniumn.1bpp.lzp"
+ZmileniumnFootprint:: INCBIN "gfx/footprints/zmileniumn.1bpp.lzp"
+KimeramonFootprint:: INCBIN "gfx/footprints/kimeramon.1bpp.lzp"
 MewtwoFootprint:: INCBIN "gfx/footprints/mewtwo.1bpp.lzp"
 MewFootprint:: INCBIN "gfx/footprints/mew.1bpp.lzp"
 TanemonFootprint:: INCBIN "gfx/footprints/tanemon.1bpp.lzp"
@@ -191,35 +191,35 @@ PalmonFootprint:: INCBIN "gfx/footprints/palmon.1bpp.lzp"
 TogemonFootprint:: INCBIN "gfx/footprints/togemon.1bpp.lzp"
 KoromonFootprint:: INCBIN "gfx/footprints/koromon.1bpp.lzp"
 AgumonFootprint:: INCBIN "gfx/footprints/agumon.1bpp.lzp"
-TyphlosionFootprint:: INCBIN "gfx/footprints/typhlosion.1bpp.lzp"
+GreymonFootprint:: INCBIN "gfx/footprints/greymon.1bpp.lzp"
 BukamonFootprint:: INCBIN "gfx/footprints/bukamon.1bpp.lzp"
 GomamonFootprint:: INCBIN "gfx/footprints/gomamon.1bpp.lzp"
-FeraligatrFootprint:: INCBIN "gfx/footprints/feraligatr.1bpp.lzp"
-SentretFootprint:: INCBIN "gfx/footprints/sentret.1bpp.lzp"
-FurretFootprint:: INCBIN "gfx/footprints/furret.1bpp.lzp"
+IkkakumonFootprint:: INCBIN "gfx/footprints/ikkakumon.1bpp.lzp"
+TsunomonFootprint:: INCBIN "gfx/footprints/tsunomon.1bpp.lzp"
+SalamonFootprint:: INCBIN "gfx/footprints/salamon.1bpp.lzp"
 PoromonFootprint:: INCBIN "gfx/footprints/poromon.1bpp.lzp"
-NoctowlFootprint:: INCBIN "gfx/footprints/noctowl.1bpp.lzp"
-LedybaFootprint:: INCBIN "gfx/footprints/ledyba.1bpp.lzp"
-LedianFootprint:: INCBIN "gfx/footprints/ledian.1bpp.lzp"
-AriadosFootprint:: INCBIN "gfx/footprints/ariados.1bpp.lzp"
-PichuFootprint:: INCBIN "gfx/footprints/pichu.1bpp.lzp"
-CleffaFootprint:: INCBIN "gfx/footprints/cleffa.1bpp.lzp"
-IgglybuffFootprint:: INCBIN "gfx/footprints/igglybuff.1bpp.lzp"
+HawkmonFootprint:: INCBIN "gfx/footprints/hawkmon.1bpp.lzp"
+GummymonFootprint:: INCBIN "gfx/footprints/gummymon.1bpp.lzp"
+TerriermonFootprint:: INCBIN "gfx/footprints/terriermon.1bpp.lzp"
+LopmonFootprint:: INCBIN "gfx/footprints/lopmon.1bpp.lzp"
+MtlgreymonFootprint:: INCBIN "gfx/footprints/mtlgreymon.1bpp.lzp"
+GargomonFootprint:: INCBIN "gfx/footprints/gargomon.1bpp.lzp"
+LilymonFootprint:: INCBIN "gfx/footprints/lilymon.1bpp.lzp"
 DemiveemonFootprint:: INCBIN "gfx/footprints/demiveemon.1bpp.lzp"
 VeemonFootprint:: INCBIN "gfx/footprints/veemon.1bpp.lzp"
 VeedramonFootprint:: INCBIN "gfx/footprints/veedramon.1bpp.lzp"
 ExveemonFootprint:: INCBIN "gfx/footprints/exveemon.1bpp.lzp"
 FlamedrmonFootprint:: INCBIN "gfx/footprints/flamedrmon.1bpp.lzp"
 RaidramonFootprint:: INCBIN "gfx/footprints/raidramon.1bpp.lzp"
-AmpharosFootprint:: INCBIN "gfx/footprints/ampharos.1bpp.lzp"
-MarillFootprint:: INCBIN "gfx/footprints/marill.1bpp.lzp"
-AzumarillFootprint:: INCBIN "gfx/footprints/azumarill.1bpp.lzp"
-SudowoodoFootprint:: INCBIN "gfx/footprints/sudowoodo.1bpp.lzp"
-PolitoedFootprint:: INCBIN "gfx/footprints/politoed.1bpp.lzp"
-HoppipFootprint:: INCBIN "gfx/footprints/hoppip.1bpp.lzp"
-SkiploomFootprint:: INCBIN "gfx/footprints/skiploom.1bpp.lzp"
-JumpluffFootprint:: INCBIN "gfx/footprints/jumpluff.1bpp.lzp"
-AipomFootprint:: INCBIN "gfx/footprints/aipom.1bpp.lzp"
+PaildramonFootprint:: INCBIN "gfx/footprints/paildramon.1bpp.lzp"
+ImpdrmondmFootprint:: INCBIN "gfx/footprints/impdrmondm.1bpp.lzp"
+ImpdrmonfmFootprint:: INCBIN "gfx/footprints/impdrmonfm.1bpp.lzp"
+MagnamonFootprint:: INCBIN "gfx/footprints/magnamon.1bpp.lzp"
+AerovdrmonFootprint:: INCBIN "gfx/footprints/aerovdrmon.1bpp.lzp"
+YokomonFootprint:: INCBIN "gfx/footprints/yokomon.1bpp.lzp"
+BiyomonFootprint:: INCBIN "gfx/footprints/biyomon.1bpp.lzp"
+BirdramonFootprint:: INCBIN "gfx/footprints/birdramon.1bpp.lzp"
+GarudamonFootprint:: INCBIN "gfx/footprints/garudamon.1bpp.lzp"
 SunfloraFootprint:: INCBIN "gfx/footprints/sunflora.1bpp.lzp"
 YanmaFootprint:: INCBIN "gfx/footprints/yanma.1bpp.lzp"
 WooperFootprint:: INCBIN "gfx/footprints/wooper.1bpp.lzp"
@@ -230,41 +230,41 @@ SlowkingFootprint:: INCBIN "gfx/footprints/slowking.1bpp.lzp"
 WobbuffetFootprint:: INCBIN "gfx/footprints/wobbuffet.1bpp.lzp"
 GirafarigFootprint:: INCBIN "gfx/footprints/girafarig.1bpp.lzp"
 GligarFootprint:: INCBIN "gfx/footprints/gligar.1bpp.lzp"
-SnubbullFootprint:: INCBIN "gfx/footprints/snubbull.1bpp.lzp"
-GranbullFootprint:: INCBIN "gfx/footprints/granbull.1bpp.lzp"
-ScizorFootprint:: INCBIN "gfx/footprints/scizor.1bpp.lzp"
-ShuckleFootprint:: INCBIN "gfx/footprints/shuckle.1bpp.lzp"
-HeracrossFootprint:: INCBIN "gfx/footprints/heracross.1bpp.lzp"
-SneaselFootprint:: INCBIN "gfx/footprints/sneasel.1bpp.lzp"
-TeddiursaFootprint:: INCBIN "gfx/footprints/teddiursa.1bpp.lzp"
-UrsaringFootprint:: INCBIN "gfx/footprints/ursaring.1bpp.lzp"
-SwinubFootprint:: INCBIN "gfx/footprints/swinub.1bpp.lzp"
+ElecmonFootprint:: INCBIN "gfx/footprints/elecmon.1bpp.lzp"
+LeomonFootprint:: INCBIN "gfx/footprints/leomon.1bpp.lzp"
+HunybeemonFootprint:: INCBIN "gfx/footprints/hunybeemon.1bpp.lzp"
+ShakkoumonFootprint:: INCBIN "gfx/footprints/shakkoumon.1bpp.lzp"
+ShadramonFootprint:: INCBIN "gfx/footprints/shadramon.1bpp.lzp"
+SilphymonFootprint:: INCBIN "gfx/footprints/silphymon.1bpp.lzp"
+ImpmonFootprint:: INCBIN "gfx/footprints/impmon.1bpp.lzp"
+MonzaemonFootprint:: INCBIN "gfx/footprints/monzaemon.1bpp.lzp"
+FrigimonFootprint:: INCBIN "gfx/footprints/frigimon.1bpp.lzp"
 PiloswineFootprint:: INCBIN "gfx/footprints/piloswine.1bpp.lzp"
 OctilleryFootprint:: INCBIN "gfx/footprints/octillery.1bpp.lzp"
 DelibirdFootprint:: INCBIN "gfx/footprints/delibird.1bpp.lzp"
-SkarmoryFootprint:: INCBIN "gfx/footprints/skarmory.1bpp.lzp"
+HalsemonFootprint:: INCBIN "gfx/footprints/halsemon.1bpp.lzp"
 HoundourFootprint:: INCBIN "gfx/footprints/houndour.1bpp.lzp"
 HoundoomFootprint:: INCBIN "gfx/footprints/houndoom.1bpp.lzp"
 PhanpyFootprint:: INCBIN "gfx/footprints/phanpy.1bpp.lzp"
 DonphanFootprint:: INCBIN "gfx/footprints/donphan.1bpp.lzp"
-Porygon2Footprint:: INCBIN "gfx/footprints/porygon2.1bpp.lzp"
+WarporymonFootprint:: INCBIN "gfx/footprints/warporymon.1bpp.lzp"
 StantlerFootprint:: INCBIN "gfx/footprints/stantler.1bpp.lzp"
 SmeargleFootprint:: INCBIN "gfx/footprints/smeargle.1bpp.lzp"
-TyrogueFootprint:: INCBIN "gfx/footprints/tyrogue.1bpp.lzp"
+KuramonFootprint:: INCBIN "gfx/footprints/kuramon.1bpp.lzp"
 HitmontopFootprint:: INCBIN "gfx/footprints/hitmontop.1bpp.lzp"
-SmoochumFootprint:: INCBIN "gfx/footprints/smoochum.1bpp.lzp"
-ElekidFootprint:: INCBIN "gfx/footprints/elekid.1bpp.lzp"
-MagbyFootprint:: INCBIN "gfx/footprints/magby.1bpp.lzp"
+FloramonFootprint:: INCBIN "gfx/footprints/floramon.1bpp.lzp"
+KiwimonFootprint:: INCBIN "gfx/footprints/kiwimon.1bpp.lzp"
+ParrotmonFootprint:: INCBIN "gfx/footprints/parrotmon.1bpp.lzp"
 MiltankFootprint:: INCBIN "gfx/footprints/miltank.1bpp.lzp"
 BlisseyFootprint:: INCBIN "gfx/footprints/blissey.1bpp.lzp"
 RaikouFootprint:: INCBIN "gfx/footprints/raikou.1bpp.lzp"
 EnteiFootprint:: INCBIN "gfx/footprints/entei.1bpp.lzp"
-SuicuneFootprint:: INCBIN "gfx/footprints/suicune.1bpp.lzp"
+BaihumonFootprint:: INCBIN "gfx/footprints/baihumon.1bpp.lzp"
 LarvitarFootprint:: INCBIN "gfx/footprints/larvitar.1bpp.lzp"
-TyranitarFootprint:: INCBIN "gfx/footprints/tyranitar.1bpp.lzp"
-LugiaFootprint:: INCBIN "gfx/footprints/lugia.1bpp.lzp"
-HoOhFootprint:: INCBIN "gfx/footprints/ho_oh.1bpp.lzp"
-CelebiFootprint:: INCBIN "gfx/footprints/celebi.1bpp.lzp"
+EbonwumonFootprint:: INCBIN "gfx/footprints/ebonwumon.1bpp.lzp"
+AzulongmonFootprint:: INCBIN "gfx/footprints/azulongmon.1bpp.lzp"
+ZhuqiaomonFootprint:: INCBIN "gfx/footprints/zhuqiaomon.1bpp.lzp"
+HanglngmonFootprint:: INCBIN "gfx/footprints/hanglngmon.1bpp.lzp"
 AzurillFootprint:: INCBIN "gfx/footprints/azurill.1bpp.lzp"
 WynautFootprint:: INCBIN "gfx/footprints/wynaut.1bpp.lzp"
 AmbipomFootprint:: INCBIN "gfx/footprints/ambipom.1bpp.lzp"
