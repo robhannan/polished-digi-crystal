@@ -1507,6 +1507,8 @@ SECTION "Narrow Text", WRAM0
 wNarrowTextEnabled:: db ; whether PlaceString is printing to a message box
 wNarrowTextCells:: db ; whether any line tiles are on screen
 wNarrowTextCellMap:: ds TEXTBOX_INNERW * 2 ; which cells of the text lines have them
+wNarrowTextHidden:: db ; whether instant text is waiting to be shown
+wNarrowTextMapMode:: db ; [hBGMapMode] to go back to after showing it
 wNarrowTextSerial:: db ; changes whenever the line tiles are given to new text
 
 ; The line being printed

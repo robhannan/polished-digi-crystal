@@ -51,6 +51,16 @@ _StartNarrowText::
 	xor a
 	assert NO_BG_MAP_TRANSFER == 0
 	ldh [hBGMapMode], a
+	; Take any old line tiles off the screen, if they are about to be hidden.
+	call IsTextInstant
+	jr nz, .cleared
+	ld a, [wNarrowTextCells]
+	and a
+	jr z, .cleared
+	push bc
+	farcall CopyTextboxRowsAtOnce
+	pop bc
+.cleared
 	ld a, b
 	push af
 	ld c, TEXTBOX_INNERW * 2
@@ -60,9 +70,8 @@ _StartNarrowText::
 	call PlaceNarrowTileRow
 	hlcoord TEXTBOX_INNERX, TEXTBOX_INNERY + 2
 	call PlaceNarrowTileRow
-	call ShowNarrowTextRows
 	pop af
-	ldh [hBGMapMode], a
+	call ShowNarrowTextLines
 .done
 	jmp PopBCDEHL
 
@@ -92,9 +101,8 @@ _NextNarrowTextLine::
 	pop af
 	hlcoord TEXTBOX_INNERX, TEXTBOX_INNERY + 2
 	call PlaceNarrowTileRow
-	call ShowNarrowTextRows
 	pop af
-	ldh [hBGMapMode], a
+	call ShowNarrowTextLines
 	jmp PopBCDEHL
 
 PlaceNarrowTileRow:
@@ -114,6 +122,56 @@ PlaceNarrowTileRow:
 	ld hl, wNarrowTextSerial
 	inc [hl]
 	ret
+
+IsTextInstant:
+; Return z if PrintLetterDelay will not wait.
+	ld a, [wTextboxFlags]
+	cpl
+	bit FAST_TEXT_DELAY_F, a
+	ret nz
+	ld a, [wOptions1]
+	cpl
+	bit NO_TEXT_SCROLL, a
+	ret z
+	and TEXT_DELAY_MASK
+	assert INST_TEXT == TEXT_DELAY_MASK
+	ret
+
+ShowNarrowTextLines:
+; Show empty lines, and go back to a for [hBGMapMode]. Instant text takes more
+; than a frame to draw, so its lines stay hidden until ShowInstantText.
+	push af
+	call IsTextInstant
+	jr z, .hide
+	call ShowNarrowTextRows
+	pop af
+	ldh [hBGMapMode], a
+	ret
+
+.hide
+	pop af
+	ld [wNarrowTextMapMode], a
+	ld a, TRUE
+	ld [wNarrowTextHidden], a
+	ld [wNarrowTextCells], a
+	xor a
+	ld [wNarrowTextPos], a
+	ld [wNarrowTextPos + 1], a
+	ret
+
+_ShowInstantText::
+	push hl
+	push de
+	push bc
+	xor a
+	ld [wNarrowTextHidden], a
+	assert NO_BG_MAP_TRANSFER == 0
+	ldh [hBGMapMode], a
+	call UpdateNarrowTextCells
+	farcall CopyTextboxRowsAtOnce
+	ld a, [wNarrowTextMapMode]
+	ldh [hBGMapMode], a
+	jmp PopBCDEHL
 
 ShowNarrowTextRows:
 	xor a
@@ -189,7 +247,7 @@ _PlaceNarrowChar::
 .is_line_tile
 	; get the column within the text box
 	push hl
-	ld bc, -(wTilemap + TEXTBOX_INNERY * SCREEN_WIDTH + TEXTBOX_INNERX)
+	ld bc, $10000 - (wTilemap + TEXTBOX_INNERY * SCREEN_WIDTH + TEXTBOX_INNERX)
 	add hl, bc
 	ld a, l
 	sub SCREEN_WIDTH * 2
@@ -368,7 +426,7 @@ _RewindNarrowText::
 ; Return the coordinates to continue from in hl.
 	push bc
 	push de
-	ld bc, -(wNarrowTextLine + 1)
+	ld bc, $10000 - (wNarrowTextLine + 1)
 	add hl, bc
 	ld c, l ; characters to keep
 	ld a, [wNarrowTextX]

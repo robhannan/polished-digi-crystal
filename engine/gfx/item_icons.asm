@@ -174,6 +174,12 @@ ShowTMHMIcon::
 	; fallthrough
 PrintOverworldItemIcon:
 	call SetDefaultBGPAndOBP
+	; The icon may cover line tiles, whose attributes have to change with it.
+	ldh a, [hBGMapMode]
+	push af
+	xor a
+	assert NO_BG_MAP_TRANSFER == 0
+	ldh [hBGMapMode], a
 	ld a, '▲'
 	hlcoord 16, 13
 	ld [hli], a
@@ -195,6 +201,9 @@ PrintOverworldItemIcon:
 	ld [hli], a
 	inc a
 	ld [hl], a
+	farcall UpdateNarrowTextCells
+	pop af
+	ldh [hBGMapMode], a
 	ret
 
 INCLUDE "data/items/icon_pointers.asm"

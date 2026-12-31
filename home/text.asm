@@ -171,7 +171,13 @@ PlaceNarrowStringInBox::
 	call PlaceWholeStringInBoxAtOnce
 	pop af
 	ld [wNarrowTextEnabled], a
-	ret
+	; fallthrough
+ShowInstantText:
+; Show instant text that has been printed so far, before anything that waits.
+	ld a, [wNarrowTextHidden]
+	and a
+	ret z
+	farjp _ShowInstantText
 
 PlaceNarrowString::
 ; PlaceString over a message box that has narrow text.
@@ -362,11 +368,6 @@ Paragraph::
 	call ButtonSound
 	call ClearSpeechBox
 	call UnloadBlinkingCursor
-	ld a, [wNarrowTextEnabled]
-	and a
-	jr z, .cleared
-	farcall _StartNarrowText
-.cleared
 	ld a, [wOptions1]
 	and AUTOSCROLL_MASK
 	cp AUTOSCROLL_AORB
@@ -384,6 +385,11 @@ Paragraph::
 	jr .loop
 .got_delay
 	call DelayFrames
+	ld a, [wNarrowTextEnabled]
+	and a
+	jr z, .not_narrow
+	farcall _StartNarrowText
+.not_narrow
 	hlcoord TEXTBOX_INNERX, TEXTBOX_INNERY
 	pop de
 	jmp NextChar
@@ -571,6 +577,7 @@ TextScroll::
 	farjp _TextScroll
 
 Text_WaitBGMap::
+	call ShowInstantText
 	push bc
 	ldh a, [hOAMUpdate]
 	push af
@@ -716,6 +723,7 @@ TextCommand_FAR::
 
 TextCommand_PROMPT_BUTTON::
 ; wait for button press; show arrow
+	call ShowInstantText
 	push hl
 	ld a, [wLinkMode]
 	cp LINK_COLOSSEUM
@@ -732,6 +740,7 @@ TextCommand_PROMPT_BUTTON::
 TextCommand_ASM::
 	bit 7, h
 	jr nz, .not_rom
+	call ShowInstantText
 	; The function might use PlaceString for something else.
 	ld a, [wNarrowTextEnabled]
 	push af
@@ -777,6 +786,7 @@ TextCommand_DECIMAL::
 
 TextCommand_PAUSE::
 ; wait for button press or 30 frames
+	call ShowInstantText
 	push hl
 	push bc
 	call GetJoypad
@@ -792,6 +802,7 @@ TextCommand_PAUSE::
 
 TextCommand_SOUND::
 ; play a sound effect
+	call ShowInstantText
 	ld a, [hli]
 	push hl
 	push de
