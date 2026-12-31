@@ -1,7 +1,7 @@
 EggSpeciesMovesPointers::
 	table_width 2
 	dw NyokomonEggSpeciesMoves          ; Nyokomon
-	dw NyokomonEggSpeciesMoves          ; Punimon
+	dw PunimonEggSpeciesMoves           ; Punimon
 	dw NyokomonEggSpeciesMoves          ; Botamon
 	dw GuilmonEggSpeciesMoves           ; Guilmon
 	dw GuilmonEggSpeciesMoves           ; Growlmon
@@ -160,8 +160,8 @@ EggSpeciesMovesPointers::
 	dw BukamonEggSpeciesMoves           ; Bukamon
 	dw BukamonEggSpeciesMoves           ; Gomamon
 	dw BukamonEggSpeciesMoves           ; Ikkakumon
-	dw TsunomonEggSpeciesMoves          ; Tsunomon
-	dw TsunomonEggSpeciesMoves          ; Salamon
+	dw PunimonEggSpeciesMoves           ; Tsunomon
+	dw PunimonEggSpeciesMoves           ; Salamon
 	dw PoromonEggSpeciesMoves           ; Poromon
 	dw PoromonEggSpeciesMoves           ; Hawkmon
 	dw GummymonEggSpeciesMoves          ; Gummymon

@@ -78,7 +78,6 @@ INCLUDE "data/pokemon/evos_attacks_pointers.asm"
 EvosAttacks::
 
 	evos_attacks Nyokomon
-	evo_data EVOLVE_LEVEL, 16, PUNIMON
 	learnset 1, TACKLE
 	learnset 3, GROWL
 	learnset 7, LEECH_SEED
@@ -96,7 +95,7 @@ EvosAttacks::
 	learnset 43, SLUDGE_BOMB ; TM move
 
 	evos_attacks Punimon
-	evo_data EVOLVE_LEVEL, 32, BOTAMON
+	evo_data EVOLVE_LEVEL, 20, TSUNOMON
 	learnset 1, TACKLE
 	learnset 3, GROWL
 	learnset 7, LEECH_SEED
@@ -134,7 +133,6 @@ EvosAttacks::
 	learnset 60, SOLAR_BEAM
 
 	evos_attacks Guilmon
-	evo_data EVOLVE_LEVEL, 16, GROWLMON
 	learnset 1, SCRATCH
 	learnset 1, GROWL
 	learnset 7, EMBER
@@ -150,7 +148,6 @@ EvosAttacks::
 	learnset 52, FLARE_BLITZ ; Sw/Sh move
 
 	evos_attacks Growlmon
-	evo_data EVOLVE_LEVEL, 36, TYRANNOMON
 	learnset 1, SCRATCH
 	learnset 1, GROWL
 	learnset 7, EMBER
@@ -189,7 +186,6 @@ EvosAttacks::
 	learnset 77, HURRICANE ; Sw/Sh move
 
 	evos_attacks Garurumon
-	evo_data EVOLVE_LEVEL, 16, WRGARURMON
 	learnset 1, TACKLE
 	learnset 4, LEER ; Tail Whip → similar move
 	learnset 7, WATER_GUN
@@ -207,7 +203,6 @@ EvosAttacks::
 	learnset 43, SHELL_SMASH ; Sw/Sw move
 
 	evos_attacks Wrgarurmon
-	evo_data EVOLVE_LEVEL, 36, SHELLMON
 	learnset 1, TACKLE
 	learnset 4, LEER ; Tail Whip → similar move
 	learnset 7, WATER_GUN
@@ -280,13 +275,11 @@ endc
 	learnset 47, PSYCHIC_M ; Quiver Dance → TM move
 
 	evos_attacks Nyaromon
-	evo_data EVOLVE_LEVEL, 7, TENTOMON
 	learnset 1, POISON_STING
 	learnset 1, STRING_SHOT
 	learnset 9, BUG_BITE
 
 	evos_attacks Tentomon
-	evo_data EVOLVE_LEVEL, 10, KABUTRIMON
 	learnset 1, POISON_STING ; Nyaromon move
 	learnset 1, STRING_SHOT ; Nyaromon move
 	learnset 1, DEFENSE_CURL ; Harden → similar move
@@ -309,7 +302,6 @@ endc
 	learnset 44, OUTRAGE ; Fell Stinger → LGPE move
 
 	evos_attacks Mkabutrmon
-	evo_data EVOLVE_LEVEL, 18, ANGEMON
 	learnset 1, TACKLE
 	learnset 5, GUST ; Sand Attack → Gust
 	learnset 9, MUD_SLAP ; Gust → GSC TM move
@@ -326,7 +318,6 @@ endc
 	learnset 53, HURRICANE
 
 	evos_attacks Angemon
-	evo_data EVOLVE_LEVEL, 36, PEGASUSMON
 	learnset 1, TACKLE
 	learnset 5, GUST ; Sand Attack → Gust
 	learnset 9, MUD_SLAP ; Gust → GSC TM move
@@ -359,7 +350,6 @@ endc
 	learnset 68, HURRICANE
 
 	evos_attacks MotimonPlain
-	evo_data EVOLVE_LEVEL, 20, GABUMON
 	learnset 1, TACKLE
 	learnset 1, LEER ; Tail Whip → similar move
 	learnset 4, QUICK_ATTACK
@@ -375,7 +365,6 @@ endc
 	learnset 34, COUNTER ; Endeavor → egg move
 
 	evos_attacks MotimonAlolan
-	evo_data EVOLVE_LEVEL, 20, GABUMON, ALOLAN_FORM
 	learnset 1, TACKLE
 	learnset 1, LEER ; Tail Whip → similar move
 	learnset 4, QUICK_ATTACK
@@ -408,7 +397,6 @@ endc
 	learnset 44, COUNTER ; Endeavor → egg move
 
 	evos_attacks Tokomon
-	evo_data EVOLVE_LEVEL, 20, PATAMON
 	learnset 1, PECK
 	learnset 1, GROWL
 	learnset 4, LEER
@@ -439,7 +427,6 @@ endc
 	learnset 45, DOUBLE_EDGE ; Drill Run → tutor move
 
 	evos_attacks Gazimon
-	evo_data EVOLVE_LEVEL, 22, ETEMON, NO_FORM ; preserve pre-evo form
 	learnset 1, WRAP
 	learnset 1, LEER
 	learnset 4, POISON_STING
@@ -475,8 +462,6 @@ endc
 	learnset 63, GUNK_SHOT
 
 	evos_attacks Gatomon
-	evo_data EVOLVE_ITEM, THUNDERSTONE, ANGEWOMON, PLAIN_FORM
-	evo_data EVOLVE_ITEM, ODD_SOUVENIR, ANGEWOMON, ALOLAN_FORM
 	learnset 1, THUNDERSHOCK
 	learnset 1, LEER ; Tail Whip → similar move
 	learnset 5, GROWL
@@ -512,7 +497,6 @@ endc
 	learnset 1, REVERSAL ; Sw/Sh move
 
 	evos_attacks NefertimonPlain
-	evo_data EVOLVE_LEVEL, 22, MAMMOTHMON, PLAIN_FORM
 	learnset 1, SCRATCH
 	learnset 1, DEFENSE_CURL
 	learnset 3, MUD_SLAP ; Sand Attack → similar move
@@ -532,7 +516,6 @@ endc
 	learnset 46, EARTHQUAKE
 
 	evos_attacks NefertimonAlolan
-	evo_data EVOLVE_ITEM, ICE_STONE, MAMMOTHMON, ALOLAN_FORM
 	learnset 1, SCRATCH
 	learnset 1, DEFENSE_CURL
 	learnset 3, FOCUS_ENERGY ; Bide → new move
@@ -584,7 +567,6 @@ endc
 	learnset 53, BLIZZARD
 
 	evos_attacks Megadramon
-	evo_data EVOLVE_LEVEL, 16, RAPIDMON
 	learnset 1, GROWL
 	learnset 1, SCRATCH
 	learnset 7, LEER ; Tail Whip → similar move
@@ -600,7 +582,6 @@ endc
 	learnset 45, POISON_JAB
 
 	evos_attacks Rapidmon
-	evo_data EVOLVE_ITEM, MOON_STONE, ANTYLAMON
 	learnset 1, GROWL
 	learnset 1, SCRATCH
 	learnset 7, LEER ; Tail Whip → similar move
@@ -627,7 +608,6 @@ endc
 	learnset 58, CLOSE_COMBAT ; Superpower → similar move
 
 	evos_attacks Mgnangemon
-	evo_data EVOLVE_LEVEL, 16, OKUWAMON
 	learnset 1, LEER
 	learnset 1, PECK
 	learnset 7, FOCUS_ENERGY
@@ -643,7 +623,6 @@ endc
 	learnset 45, MEGAHORN ; Horn Drill → Wrgrowlmon move
 
 	evos_attacks Okuwamon
-	evo_data EVOLVE_ITEM, MOON_STONE, WRGROWLMON
 	learnset 1, LEER
 	learnset 1, PECK
 	learnset 7, FOCUS_ENERGY
@@ -670,7 +649,6 @@ endc
 	learnset 58, MEGAHORN
 
 	evos_attacks Mchndramon
-	evo_data EVOLVE_ITEM, MOON_STONE, MTLTYRNMON
 	learnset 1, DISARM_VOICE
 	learnset 1, TACKLE ; Pound → similar move
 	learnset 1, GROWL
@@ -703,7 +681,6 @@ endc
 	learnset 1, DOUBLE_SLAP
 
 	evos_attacks GkuwagamonPlain
-	evo_data EVOLVE_ITEM, FIRE_STONE, VALKYRIMON, PLAIN_FORM
 	learnset 1, EMBER
 	learnset 4, GROWL ; Tail Whip → new move
 	learnset 7, ASTONISH ; Roar → new move
@@ -727,7 +704,6 @@ endc
 	learnset 53, HEALINGLIGHT ; new move
 
 	evos_attacks GkuwagamonAlolan
-	evo_data EVOLVE_ITEM, ICE_STONE, VALKYRIMON, ALOLAN_FORM
 	learnset 1, ICY_WIND ; Powder Snow → similar move
 	learnset 4, GROWL ; Tail Whip → new move
 	learnset 7, ROAR
@@ -766,7 +742,6 @@ endc
 	learnset 1, SAFEGUARD
 
 	evos_attacks Candlemon
-	evo_data EVOLVE_ITEM, MOON_STONE, MERAMON
 	learnset 1, SING
 	learnset 1, SWEET_KISS ; Lilymon move
 	learnset 3, DEFENSE_CURL
@@ -796,7 +771,6 @@ endc
 	learnset 1, DOUBLE_SLAP
 
 	evos_attacks Pagumon
-	evo_data EVOLVE_LEVEL, 22, DMIDEVIMON
 	learnset 1, ABSORB
 	learnset 5, SUPERSONIC
 	learnset 7, ASTONISH
@@ -814,7 +788,6 @@ endc
 	learnset 43, PURSUIT ; Quick Guard → egg move
 
 	evos_attacks Dmidevimon
-	evo_data EVOLVE_HAPPINESS, TR_ANYTIME, DEVIMON
 	learnset 1, SCREECH
 	learnset 1, ABSORB
 	learnset 1, CRUNCH ; LGPE move
@@ -834,7 +807,6 @@ endc
 	learnset 51, PURSUIT ; Quick Guard → egg move
 
 	evos_attacks Goblimon
-	evo_data EVOLVE_LEVEL, 21, OGREMON
 	learnset 1, ABSORB
 	learnset 1, GROWTH
 	learnset 5, LEECH_SEED ; Sweet Scent → event move
@@ -853,8 +825,6 @@ endc
 	learnset 51, PETAL_DANCE
 
 	evos_attacks Ogremon
-	evo_data EVOLVE_ITEM, LEAF_STONE, HKABUTRMON
-	evo_data EVOLVE_ITEM, SUN_STONE, DINOBEEMON
 	learnset 1, ABSORB
 	learnset 5, LEECH_SEED ; Sweet Scent → event move
 	learnset 9, ACID
@@ -882,7 +852,6 @@ endc
 	learnset 69, SOLAR_BEAM
 
 	evos_attacks Mushroomon
-	evo_data EVOLVE_LEVEL, 24, PHOENIXMON
 	learnset 1, SCRATCH
 	learnset 2, SLEEP_POWDER ; LGPE move
 	learnset 4, STUN_SPORE
@@ -914,7 +883,6 @@ endc
 	learnset 66, X_SCISSOR
 
 	evos_attacks Kunemon
-	evo_data EVOLVE_LEVEL, 31, VIKEMON
 	learnset 1, TACKLE
 	learnset 1, DISABLE
 	learnset 1, FORESIGHT
@@ -950,7 +918,6 @@ endc
 	learnset 59, BUG_BUZZ
 
 	evos_attacks RosemonPlain
-	evo_data EVOLVE_LEVEL, 26, WARGREYMON, PLAIN_FORM
 	learnset 1, MUD_SLAP ; Sand Attack → Mud-Slap
 	learnset 1, SCRATCH
 	learnset 1, CHARM ; XD move
@@ -968,7 +935,6 @@ endc
 	learnset 43, NIGHT_SLASH ; Fissure → Wargreymon move
 
 	evos_attacks RosemonAlolan
-	evo_data EVOLVE_LEVEL, 26, WARGREYMON, ALOLAN_FORM
 	learnset 1, MUD_SLAP ; Sand Attack → Mud-Slap
 	learnset 1, METAL_CLAW
 	learnset 1, CHARM ; XD move
@@ -1024,7 +990,6 @@ endc
 	learnset 53, NIGHT_SLASH ; Fissure → Night Slash
 
 	evos_attacks MtlgarurmnPlain
-	evo_data EVOLVE_LEVEL, 28, OMNIMON, PLAIN_FORM
 	learnset 1, SCRATCH
 	learnset 1, GROWL
 	learnset 6, BITE
@@ -1041,7 +1006,6 @@ endc
 	learnset 49, NIGHT_SLASH
 
 	evos_attacks MtlgarurmnAlolan
-	evo_data EVOLVE_LEVEL, 28, OMNIMON, ALOLAN_FORM
 	learnset 1, SCRATCH
 	learnset 1, GROWL
 	learnset 6, BITE
@@ -1059,7 +1023,6 @@ endc
 	learnset 55, DARK_PULSE
 
 	evos_attacks MtlgarurmnGalarian
-	evo_data EVOLVE_LEVEL, 28, PERRSERKER, PLAIN_FORM
 	learnset 1, ASTONISH ; Fake Out → new move
 	learnset 1, GROWL
 	learnset 4, HONE_CLAWS
@@ -1114,7 +1077,6 @@ endc
 	learnset 65, DARK_PULSE
 
 	evos_attacks Seraphimon
-	evo_data EVOLVE_LEVEL, 33, HOLYDRAMON
 	learnset 1, SCRATCH
 	learnset 4, LEER ; Tail Whip → similar move
 	learnset 7, WATER_GUN
@@ -1152,7 +1114,6 @@ endc
 	learnset 56, PSYCHIC_M ; TM move
 
 	evos_attacks Ophanimon
-	evo_data EVOLVE_LEVEL, 28, GALLANTMON
 	learnset 1, SCRATCH
 	learnset 1, LOW_KICK
 	learnset 1, LEER
@@ -1172,7 +1133,6 @@ endc
 	learnset 47, OUTRAGE
 
 	evos_attacks Gallantmon
-	evo_data EVOLVE_MOVE, OUTRAGE, ANNIHILAPE
 	learnset 1, OUTRAGE
 	learnset 1, RAGE ; evolution move
 	learnset 1, SCRATCH
@@ -1194,7 +1154,6 @@ endc
 	learnset 53, OUTRAGE
 
 	evos_attacks RenamonPlain
-	evo_data EVOLVE_ITEM, FIRE_STONE, KYUBIMON
 	learnset 1, GROWL
 	learnset 1, BITE
 	learnset 1, ROAR
@@ -1226,7 +1185,6 @@ endc
 	learnset 1, EXTREMESPEED ; evolution move
 
 	evos_attacks RenamonHisuian
-	evo_data EVOLVE_ITEM, FIRE_STONE, KYUBIMON, HISUIAN_FORM
 	learnset 1, GROWL
 	learnset 1, BITE
 	learnset 1, ROAR
@@ -1258,7 +1216,6 @@ endc
 	learnset 1, EXTREMESPEED ; evolution move
 
 	evos_attacks Betamon
-	evo_data EVOLVE_LEVEL, 25, TAOMON
 	learnset 1, SWEET_KISS ; event move
 	learnset 1, WATER_GUN ; Water Sport → Water Gun
 	learnset 5, HYPNOSIS ; Water Gun → Hypnosis
@@ -1275,8 +1232,6 @@ endc
 	learnset 41, EARTH_POWER ; Mud Bomb → similar move
 
 	evos_attacks Taomon
-	evo_data EVOLVE_TRADE, KINGS_ROCK, AEROVDRMON
-	evo_data EVOLVE_ITEM, WATER_STONE, SAKUYAMON
 	learnset 1, SWEET_KISS ; event move
 	learnset 1, WATER_GUN ; Water Sport → Water Gun
 	learnset 5, HYPNOSIS ; Water Gun → Hypnosis
@@ -1302,11 +1257,9 @@ endc
 	learnset 53, CROSS_CHOP ; Circle Throw → similar move
 
 	evos_attacks Wizardmon
-	evo_data EVOLVE_LEVEL, 16, PHANTOMON
 	learnset 1, TELEPORT
 
 	evos_attacks Phantomon
-	evo_data EVOLVE_TRADE, LINKING_CORD, MGARGOMON
 	learnset 1, TELEPORT
 	learnset 1, FORESIGHT ; evolution move
 	learnset 16, CONFUSION
@@ -1342,7 +1295,6 @@ endc
 	learnset 46, FUTURE_SIGHT
 
 	evos_attacks Megidramon
-	evo_data EVOLVE_LEVEL, 28, STRKDRAMON
 	learnset 1, LOW_KICK
 	learnset 1, LEER
 	learnset 3, FOCUS_ENERGY
@@ -1362,7 +1314,6 @@ endc
 	learnset 45, DYNAMICPUNCH
 
 	evos_attacks Strkdramon
-	evo_data EVOLVE_TRADE, LINKING_CORD, CYBRDRAMON
 	learnset 1, LOW_KICK
 	learnset 1, LEER
 	learnset 3, FOCUS_ENERGY
@@ -1403,7 +1354,6 @@ endc
 	learnset 57, DYNAMICPUNCH
 
 	evos_attacks Lalamon
-	evo_data EVOLVE_LEVEL, 21, WOODMON
 	learnset 1, VINE_WHIP
 	learnset 7, GROWTH
 	learnset 11, WRAP
@@ -1420,7 +1370,6 @@ endc
 	learnset 50, SWORDS_DANCE ; Wring Out → egg move
 
 	evos_attacks Woodmon
-	evo_data EVOLVE_ITEM, LEAF_STONE, CHERRYMON
 	learnset 1, VINE_WHIP
 	learnset 7, GROWTH
 	learnset 11, WRAP
@@ -1445,7 +1394,6 @@ endc
 	learnset 44, SWORDS_DANCE ; Leaf Blade → prior move
 
 	evos_attacks Uveedramon
-	evo_data EVOLVE_LEVEL, 30, PLESIOMON
 	learnset 1, POISON_STING
 	learnset 4, SUPERSONIC
 	learnset 7, WATER_GUN ; Constrict → new move
@@ -1483,7 +1431,6 @@ endc
 	learnset 52, HYDRO_PUMP
 
 	evos_attacks GotsumonPlain
-	evo_data EVOLVE_LEVEL, 25, MONOCROMON, PLAIN_FORM
 	learnset 1, TACKLE
 	learnset 1, DEFENSE_CURL
 	learnset 4, MUD_SLAP ; Mud Sport → TM move
@@ -1502,7 +1449,6 @@ endc
 	learnset 42, STONE_EDGE
 
 	evos_attacks MonocromonPlain
-	evo_data EVOLVE_TRADE, LINKING_CORD, GOLEMON, PLAIN_FORM
 	learnset 1, TACKLE
 	learnset 1, DEFENSE_CURL
 	learnset 4, MUD_SLAP ; Mud Sport → TM move
@@ -1540,7 +1486,6 @@ endc
 	learnset 60, GYRO_BALL ; Heavy Slam → similar move
 
 	evos_attacks GotsumonAlolan
-	evo_data EVOLVE_LEVEL, 25, MONOCROMON, ALOLAN_FORM
 	learnset 1, TACKLE
 	learnset 1, DEFENSE_CURL
 	learnset 4, THUNDERSHOCK ; Charge → new move
@@ -1559,7 +1504,6 @@ endc
 	learnset 42, STONE_EDGE
 
 	evos_attacks MonocromonAlolan
-	evo_data EVOLVE_TRADE, LINKING_CORD, GOLEMON, ALOLAN_FORM
 	learnset 1, TACKLE
 	learnset 1, DEFENSE_CURL
 	learnset 4, THUNDERSHOCK ; Charge → new move
@@ -1597,7 +1541,6 @@ endc
 	learnset 60, GYRO_BALL ; Heavy Slam → similar move
 
 	evos_attacks TriceramonPlain
-	evo_data EVOLVE_LEVEL, 40, SKLGREYMON, PLAIN_FORM
 	learnset 1, GROWL
 	learnset 1, TACKLE
 	learnset 4, LEER ; Tail Whip → similar move
@@ -1614,7 +1557,6 @@ endc
 	learnset 49, FLARE_BLITZ
 
 	evos_attacks TriceramonGalarian
-	evo_data EVOLVE_LEVEL, 40, SKLGREYMON, GALARIAN_FORM
 	learnset 1, GROWL
 	learnset 1, TACKLE
 	learnset 4, LEER ; Tail Whip → similar move
@@ -1668,8 +1610,6 @@ endc
 	learnset 49, MOONBLAST ; Healing Wish → new move
 
 	evos_attacks OtamamonPlain
-	evo_data EVOLVE_TRADE, KINGS_ROCK, SLOWKING, PLAIN_FORM
-	evo_data EVOLVE_LEVEL, 37, GEKOMON, PLAIN_FORM
 	learnset 1, CURSE
 	learnset 1, TACKLE
 	learnset 5, GROWL
@@ -1687,8 +1627,6 @@ endc
 	learnset 58, RECOVER ; Heal Pulse → similar move
 
 	evos_attacks OtamamonGalarian
-	evo_data EVOLVE_TRADE, KINGS_ROCK, SLOWKING, GALARIAN_FORM
-	evo_data EVOLVE_LEVEL, 37, GEKOMON, GALARIAN_FORM
 	learnset 1, CURSE
 	learnset 1, TACKLE
 	learnset 5, GROWL
@@ -1742,7 +1680,6 @@ endc
 	learnset 68, RECOVER ; Heal Pulse → similar move
 
 	evos_attacks Hagurumon
-	evo_data EVOLVE_LEVEL, 30, GUARDROMON
 	learnset 1, SUPERSONIC
 	learnset 1, TACKLE
 	learnset 5, THUNDERSHOCK
@@ -1763,9 +1700,6 @@ endc
 	learnset 49, ZAP_CANNON
 
 	evos_attacks Guardromon
-	evo_data EVOLVE_ITEM, THUNDERSTONE, MAGNEZONE
-	evo_data EVOLVE_LOCATION, MAGNET_TUNNEL, MAGNEZONE
-	evo_data EVOLVE_LOCATION, DIM_CAVE, MAGNEZONE
 	learnset 1, TRI_ATTACK ; evolution move
 	learnset 1, SUPERSONIC
 	learnset 1, TACKLE
@@ -1808,7 +1742,6 @@ endc
 	learnset 55, BRAVE_BIRD
 
 	evos_attacks AndromonGalarian
-	evo_data EVOLVE_CRIT, 3, SIRFETCH_D, PLAIN_FORM
 	learnset 1, PECK
 	learnset 1, MUD_SLAP ; Sand Attack → similar move
 	learnset 5, LEER
@@ -1834,7 +1767,6 @@ endc
 	learnset 65, BRAVE_BIRD
 
 	evos_attacks Shgngkomon
-	evo_data EVOLVE_LEVEL, 31, CHERUBIMON
 	learnset 1, PECK
 	learnset 1, GROWL
 	learnset 5, QUICK_ATTACK
@@ -1872,7 +1804,6 @@ endc
 	learnset 56, THRASH
 
 	evos_attacks Algomon
-	evo_data EVOLVE_LEVEL, 34, WHAMON
 	learnset 1, HEADBUTT
 	learnset 3, GROWL
 	learnset 7, WATER_GUN ; Water Sport → RBY TM move
@@ -1913,7 +1844,6 @@ endc
 	learnset 69, MEGAHORN ; LGPE move
 
 	evos_attacks NumemonPlain
-	evo_data EVOLVE_LEVEL, 38, RAREMON, PLAIN_FORM
 	learnset 1, TACKLE ; Pound → similar move
 	learnset 1, ACID ; Poison Gas → new move
 	learnset 4, DEFENSE_CURL ; Harden → similar move
@@ -1931,7 +1861,6 @@ endc
 	learnset 46, TOXIC_SPIKES ; Belch → SV TM move
 
 	evos_attacks NumemonAlolan
-	evo_data EVOLVE_LEVEL, 38, RAREMON, ALOLAN_FORM
 	learnset 1, TACKLE ; Pound → similar move
 	learnset 1, ACID ; Poison Gas → new move
 	learnset 4, DEFENSE_CURL ; Harden → similar move
@@ -1985,7 +1914,6 @@ endc
 	learnset 52, TOXIC_SPIKES ; Belch → SV TM move
 
 	evos_attacks Datamon
-	evo_data EVOLVE_ITEM, WATER_STONE, MTLETEMON
 	learnset 1, TACKLE
 	learnset 4, DEFENSE_CURL ; Withdraw → similar move
 	learnset 8, SUPERSONIC
@@ -2074,7 +2002,6 @@ endc
 	learnset 61, PERISH_SONG ; Nightmare → new move
 
 	evos_attacks Armdilomon
-	evo_data EVOLVE_TRADE, METAL_COAT, ANKYLOMON
 	learnset 1, TACKLE
 	learnset 1, DEFENSE_CURL ; Harden → similar move
 	learnset 1, WRAP ; Bind → similar move
@@ -2097,7 +2024,6 @@ endc
 	learnset 52, EARTHQUAKE ; Sandstorm → TM move
 
 	evos_attacks Tapirmon
-	evo_data EVOLVE_LEVEL, 26, BOARMON
 	learnset 1, TACKLE ; Pound → similar move
 	learnset 1, HYPNOSIS
 	learnset 5, DISABLE
@@ -2136,7 +2062,6 @@ endc
 	learnset 61, FUTURE_SIGHT
 
 	evos_attacks Crabmon
-	evo_data EVOLVE_LEVEL, 28, COELAMON
 	learnset 1, AQUA_JET ; Bubble → new move
 	learnset 5, SCRATCH ; Vice Grip → new move
 	learnset 9, LEER
@@ -2169,7 +2094,6 @@ endc
 	learnset 63, REVERSAL ; Flail → new move
 
 	evos_attacks InfermonPlain
-	evo_data EVOLVE_LEVEL, 30, DIABOROMON
 	learnset 1, TACKLE
 	learnset 1, THUNDERSHOCK ; LGPE move
 	learnset 4, SONIC_BOOM
@@ -2208,7 +2132,6 @@ endc
 	learnset 58, MIRROR_COAT
 
 	evos_attacks InfermonHisuian
-	evo_data EVOLVE_ITEM, LEAF_STONE, DIABOROMON, HISUIAN_FORM
 	learnset 1, TACKLE
 	learnset 1, THUNDERSHOCK ; LGPE move
 	learnset 1, ABSORB ; new move
@@ -2249,8 +2172,6 @@ endc
 	learnset 58, MIRROR_COAT
 
 	evos_attacks Chuumon
-	evo_data EVOLVE_ITEM, LEAF_STONE, DIGMON, PLAIN_FORM
-	evo_data EVOLVE_ITEM, ODD_SOUVENIR, DIGMON, ALOLAN_FORM
 	learnset 1, TACKLE ; Barrage → new move
 	learnset 1, HYPNOSIS
 	learnset 7, REFLECT
@@ -2288,8 +2209,6 @@ endc
 	learnset 47, OUTRAGE ; Leaf Storm → S/M TM move
 
 	evos_attacks Sabrleomon
-	evo_data EVOLVE_LEVEL, 28, MTLSEADRMN, PLAIN_FORM
-	evo_data EVOLVE_ITEM, ODD_SOUVENIR, MTLSEADRMN, ALOLAN_FORM
 	learnset 1, GROWL
 	learnset 3, TACKLE ; Tail Whip → new move
 	learnset 7, MUD_SLAP ; Bone Club → TM move
@@ -2389,7 +2308,6 @@ endc
 	learnset 66, CLOSE_COMBAT
 
 	evos_attacks Gesomon
-	evo_data EVOLVE_MOVE, ROLLOUT, LICKILICKY
 	learnset 1, LICK
 	learnset 5, SUPERSONIC
 	learnset 9, DEFENSE_CURL
@@ -2407,8 +2325,6 @@ endc
 	learnset 57, BELLY_DRUM ; Wring Out → egg move
 
 	evos_attacks Ladydvimon
-	evo_data EVOLVE_TRADE, CHARCOAL, MYOTISMON, GALARIAN_FORM
-	evo_data EVOLVE_LEVEL, 35, MYOTISMON, PLAIN_FORM
 	learnset 1, TACKLE
 	learnset 4, ACID ; Smog → new move
 	learnset 7, SMOKESCREEN
@@ -2458,7 +2374,6 @@ endc
 	learnset 57, MOONBLAST ; Memento → new move
 
 	evos_attacks Mrnkimeram
-	evo_data EVOLVE_LEVEL, 42, APOCALYMON
 	learnset 1, TACKLE
 	learnset 1, MUD_SLAP ; Sand-Attack → similar move
 	learnset 1, LEER ; Tail Whip → similar move
@@ -2478,7 +2393,6 @@ endc
 	learnset 53, MEGAHORN ; Horn Drill → Megahorn
 
 	evos_attacks Apocalymon
-	evo_data EVOLVE_TRADE, PROTECTOR, RHYPERIOR
 	learnset 1, OUTRAGE ; Hammer Arm → HGSS tutor move ; evolution move
 	learnset 1, TACKLE
 	learnset 1, MUD_SLAP ; Sand-Attack → similar move
@@ -2499,7 +2413,6 @@ endc
 	learnset 62, MEGAHORN ; Horn Drill → Megahorn
 
 	evos_attacks Eater
-	evo_data EVOLVE_HAPPINESS, TR_ANYTIME, BLISSEY
 	learnset 1, DEFENSE_CURL
 	learnset 1, TACKLE ; Pound → similar move
 	learnset 1, GROWL
@@ -2519,7 +2432,6 @@ endc
 	learnset 65, DOUBLE_EDGE
 
 	evos_attacks Shurimon
-	evo_data EVOLVE_MOVE, ANCIENTPOWER, TANGROWTH
 	learnset 1, WRAP ; Constrict → similar move
 	learnset 4, SLEEP_POWDER
 	learnset 7, VINE_WHIP
@@ -2587,7 +2499,6 @@ endc
 	learnset 60, HYDRO_PUMP
 
 	evos_attacks Gizamon
-	evo_data EVOLVE_LEVEL, 33, SEAKING
 	learnset 1, PECK
 	learnset 1, LEER ; Tail Whip → similar move
 	learnset 1, WATER_GUN ; Water Sport → RBY TM move
@@ -2671,8 +2582,6 @@ endc
 	learnset 50, SAFEGUARD
 
 	evos_attacks Kuwagamon
-	evo_data EVOLVE_TRADE, METAL_COAT, HUNYBEEMON
-	evo_data EVOLVE_HOLDING, HARD_STONE, TR_ANYTIME, KLEAVOR
 	learnset 1, QUICK_ATTACK
 	learnset 1, LEER
 	learnset 5, FOCUS_ENERGY
@@ -2835,7 +2744,6 @@ endc
 	learnset 80, OUTRAGE ; HGSS tutor move
 
 	evos_attacks Swimmon
-	evo_data EVOLVE_LEVEL, 20, GYARADOS, NO_FORM ; preserve pre-evo form
 	learnset 1, SPLASH
 	learnset 15, TACKLE
 	learnset 30, REVERSAL ; Flail → event move
@@ -2966,7 +2874,6 @@ endc
 	learnset 45, FLARE_BLITZ
 
 	evos_attacks Porymon
-	evo_data EVOLVE_TRADE, UPGRADE, WARPORYMON
 	learnset 1, TACKLE
 	learnset 1, CONVERSION
 	learnset 1, TELEPORT ; Sharpen → RBY TM move
@@ -3498,7 +3405,6 @@ endc
 	learnset 84, HYDRO_PUMP
 
 	evos_attacks Tsunomon
-	evo_data EVOLVE_LEVEL, 15, SALAMON
 	learnset 1, TACKLE
 	learnset 1, FORESIGHT
 	learnset 4, DEFENSE_CURL
@@ -3574,7 +3480,6 @@ endc
 	learnset 55, DREAM_EATER
 
 	evos_attacks Gummymon
-	evo_data EVOLVE_LEVEL, 18, TERRIERMON
 	learnset 1, TACKLE
 	learnset 5, SUPERSONIC
 	learnset 8, SWIFT
@@ -3608,7 +3513,6 @@ endc
 	learnset 47, DOUBLE_EDGE
 
 	evos_attacks Kokomon
-	evo_data EVOLVE_LEVEL, 22, LOPMON
 	learnset 1, POISON_STING
 	learnset 1, STRING_SHOT
 	learnset 1, WRAP ; Constrict → similar move
@@ -3669,7 +3573,6 @@ endc
 	learnset 51, CRUNCH ; Quick Guard → new move
 
 	evos_attacks Endigomon
-	evo_data EVOLVE_LEVEL, 27, ZUDOMON
 	learnset 1, WATER_GUN ; Bubble → Water Gun
 	learnset 1, SUPERSONIC
 	learnset 6, THUNDER_WAVE
@@ -3706,7 +3609,6 @@ endc
 	learnset 58, LIGHT_SCREEN ; Charge → event move
 
 	evos_attacks Mtlgreymon
-	evo_data EVOLVE_HAPPINESS, TR_ANYTIME, GATOMON
 	learnset 1, THUNDERSHOCK
 	learnset 1, CHARM
 	learnset 5, LEER ; Tail Whip → similar move
@@ -3718,7 +3620,6 @@ endc
 	learnset 38, PETAL_DANCE ; event move
 
 	evos_attacks Gargomon
-	evo_data EVOLVE_HAPPINESS, TR_ANYTIME, MCHNDRAMON
 	learnset 1, SPLASH
 	learnset 1, TACKLE ; Pound → similar move
 	learnset 1, METRONOME ; Copycat → egg move
@@ -3729,7 +3630,6 @@ endc
 	learnset 20, CHARM
 
 	evos_attacks Lilymon
-	evo_data EVOLVE_HAPPINESS, TR_ANYTIME, CANDLEMON
 	learnset 1, SING
 	learnset 1, TACKLE ; Pound → similar move
 	learnset 1, DEFENSE_CURL ; Copycat → Defense Curl
@@ -3883,7 +3783,6 @@ endc
 	learnset 69, PLAY_ROUGH ; Leaf Storm → Sw/Sh move
 
 	evos_attacks Impdrmondm
-	evo_data EVOLVE_LEVEL, 18, IMPDRMONFM
 	learnset 1, TACKLE
 	learnset 2, GROWL ; Tail Whip → new move
 	learnset 5, FORESIGHT ; Water Sport → egg move
@@ -3944,7 +3843,6 @@ endc
 	learnset 48, HYPER_VOICE
 
 	evos_attacks Yokomon
-	evo_data EVOLVE_LEVEL, 18, BIYOMON
 	learnset 1, ABSORB
 	learnset 1, SPLASH
 	learnset 4, HEALINGLIGHT ; Synthesis → similar move
@@ -3967,7 +3865,6 @@ endc
 	learnset 49, ENERGY_BALL ; Memento → TM move
 
 	evos_attacks Biyomon
-	evo_data EVOLVE_LEVEL, 27, BIRDRAMON
 	learnset 1, ABSORB
 	learnset 1, SPLASH
 	learnset 4, HEALINGLIGHT ; Synthesis → similar move
@@ -4012,7 +3909,6 @@ endc
 	learnset 69, ENERGY_BALL ; nice, Memento → TM move
 
 	evos_attacks Garudamon
-	evo_data EVOLVE_MOVE, DOUBLE_SLAP, AMBIPOM
 	learnset 1, SCRATCH
 	learnset 1, LEER ; Tail Whip → similar move
 	learnset 4, MUD_SLAP ; Sand Attack → similar move
@@ -4293,7 +4189,6 @@ if !DEF(FAITHFUL)
 endc
 
 	evos_attacks Fanbeemon
-	evo_data EVOLVE_LEVEL, 31, WASPMON
 	learnset 1, TACKLE
 	learnset 1, PROTECT
 	learnset 6, FOCUS_ENERGY ; Self-Destruct → TCG move
@@ -4331,7 +4226,6 @@ endc
 	learnset 60, IRON_HEAD ; Heavy Slam → new move
 
 	evos_attacks Kudamon
-	evo_data EVOLVE_LEVEL, 32, DUDUNSPARCE, NO_FORM ; preserve pre-evo form
 	learnset 1, RAGE
 	learnset 1, DEFENSE_CURL
 	learnset 3, ROLLOUT
@@ -4415,7 +4309,6 @@ endc
 	learnset 52, EARTHQUAKE ; Sandstorm → TM move
 
 	evos_attacks Elecmon
-	evo_data EVOLVE_LEVEL, 23, LEOMON
 	learnset 1, TACKLE
 	learnset 1, SCARY_FACE
 	learnset 1, LEER ; Tail Whip → similar move
@@ -4466,7 +4359,6 @@ endc
 	learnset 60, DOUBLE_EDGE ; Fell Stinger → event move
 
 	evos_attacks SubmarimonHisuian
-	evo_data EVOLVE_LEVEL, 33, OVERQWIL
 	learnset 1, AQUA_JET ; Water Gun → SV TM move
 	learnset 1, SPIKES
 	learnset 1, TACKLE
@@ -4545,7 +4437,6 @@ endc
 	learnset 46, REVERSAL
 
 	evos_attacks SilphymonPlain
-	evo_data EVOLVE_HOLDING, RAZOR_CLAW, TR_EVENITE, WEAVILE
 	learnset 1, SCRATCH
 	learnset 1, LEER
 	learnset 1, BITE ; Taunt → egg move
@@ -4564,7 +4455,6 @@ endc
 	learnset 47, CRUNCH ; Ice Shard → new move
 
 	evos_attacks SilphymonHisuian
-	evo_data EVOLVE_HOLDING, RAZOR_CLAW, TR_MORNDAY, SNEASLER
 	learnset 1, SCRATCH
 	learnset 1, LEER
 	learnset 1, BITE ; Taunt → egg move
@@ -4584,7 +4474,6 @@ endc
 	learnset 50, GUNK_SHOT ; SV TM move
 
 	evos_attacks Impmon
-	evo_data EVOLVE_LEVEL, 30, MONZAEMON
 	learnset 1, THIEF ; Covet → TM move
 	learnset 1, SCRATCH
 	learnset 1, GROWL ; Baby-Doll Eyes → similar move
@@ -4603,9 +4492,6 @@ endc
 	learnset 64, DOUBLE_EDGE ; new move
 
 	evos_attacks Monzaemon
-	evo_data EVOLVE_ITEM, MOON_STONE, URSALUNA
-	evo_data EVOLVE_LOCATION, SINJOH_RUINS, URSALUNA
-	evo_data EVOLVE_LOCATION, MYSTRI_STAGE, URSALUNA
 	learnset 1, GUNK_SHOT ; HGSS tutor move
 	learnset 1, THIEF ; Covet → TM move
 	learnset 1, SCRATCH
@@ -4625,7 +4511,6 @@ endc
 	learnset 76, DOUBLE_EDGE ; new move
 
 	evos_attacks Mseadramon
-	evo_data EVOLVE_LEVEL, 38, MAGCARGO
 	learnset 1, MUD_SLAP ; Smog → TM move
 	learnset 6, EMBER
 	learnset 8, ROCK_THROW
@@ -4661,7 +4546,6 @@ endc
 	learnset 58, EARTH_POWER
 
 	evos_attacks Frigimon
-	evo_data EVOLVE_LEVEL, 33, PILOSWINE
 	learnset 1, TACKLE
 	learnset 1, FORESIGHT ; Odor Sleuth → similar move
 	learnset 5, BITE ; Mud Sport → egg move
@@ -4915,7 +4799,6 @@ endc
 	learnset 50, GIGA_IMPACT
 
 	evos_attacks Warporymon
-	evo_data EVOLVE_TRADE, DUBIOUS_DISC, PORYGON_Z
 	learnset 1, TACKLE
 	learnset 1, CONVERSION
 	learnset 1, DEFENSE_CURL
@@ -4967,9 +4850,6 @@ endc
 	learnset 91, SKETCH
 
 	evos_attacks Kuramon
-	evo_data EVOLVE_STAT, 20, ATK_LT_DEF, CORALMON
-	evo_data EVOLVE_STAT, 20, ATK_GT_DEF, SUKEMON
-	evo_data EVOLVE_STAT, 20, ATK_EQ_DEF, HITMONTOP
 	learnset 1, TACKLE
 	learnset 1, RAGE ; Fake Out → event move
 	learnset 1, FORESIGHT
@@ -4992,7 +4872,6 @@ endc
 	learnset 60, REVERSAL ; Endeavor → new move
 
 	evos_attacks Floramon
-	evo_data EVOLVE_LEVEL, 30, JYNX
 	learnset 1, LICK
 	learnset 1, TACKLE ; Pound → similar move
 	learnset 4, ICY_WIND ; Powder Snow → TM move
@@ -5009,7 +4888,6 @@ endc
 	learnset 48, BLIZZARD
 
 	evos_attacks Kiwimon
-	evo_data EVOLVE_LEVEL, 30, ELECTABUZZ
 	learnset 1, QUICK_ATTACK
 	learnset 1, LEER
 	learnset 5, THUNDERSHOCK
@@ -5026,7 +4904,6 @@ endc
 	learnset 43, THUNDER
 
 	evos_attacks Parrotmon
-	evo_data EVOLVE_LEVEL, 30, MAGMAR
 	learnset 1, HAZE ; Smog → new move
 	learnset 1, LEER
 	learnset 5, EMBER
@@ -5245,7 +5122,6 @@ endc
 	learnset 100, AURA_SPHERE ; Sw/Sh move
 
 	evos_attacks Azurill
-	evo_data EVOLVE_HAPPINESS, TR_ANYTIME, IMPDRMONDM
 	learnset 1, SPLASH
 	learnset 1, WATER_GUN
 	learnset 2, GROWL ; Tail Whip → new move
@@ -5310,7 +5186,6 @@ endc
 	learnset 75, DARK_PULSE
 
 	evos_attacks Bonsly
-	evo_data EVOLVE_MOVE, ROCK_THROW, MAGNAMON
 	learnset 1, CHARM ; Fake Tears → new move
 	learnset 1, SUBSTITUTE ; Copycat → Magnamon event move
 	learnset 5, REVERSAL ; Flail → similar move
