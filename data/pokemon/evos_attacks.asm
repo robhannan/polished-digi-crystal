@@ -95,6 +95,7 @@ EvosAttacks::
 	evos_attacks Punimon
 	evo_data EVOLVE_LEVEL_IF, 7, EVO_NEGLECTED, PAGUMON
 	evo_data EVOLVE_LEVEL_IF, 7, EVO_FRIENDLY, MOTIMON
+	evo_data EVOLVE_LEVEL_IF, 7, EVO_TEN_WINS * 1, NYAROMON
 	evo_data EVOLVE_LEVEL_IF, 7, EVO_NIGHT, BUKAMON
 	evo_data EVOLVE_LEVEL, 7, TSUNOMON
 	learnset 1, TACKLE
@@ -110,6 +111,7 @@ EvosAttacks::
 	evos_attacks Botamon
 	evo_data EVOLVE_LEVEL_IF, 7, EVO_FRIENDLY | EVO_DAY, GUMMYMON
 	evo_data EVOLVE_LEVEL_IF, 7, EVO_FRIENDLY | EVO_NIGHT, KOKOMON
+	evo_data EVOLVE_LEVEL_IF, 7, EVO_TEN_WINS * 1, DEMIVEEMON
 	evo_data EVOLVE_LEVEL_IF, 7, EVO_NIGHT, TOKOMON
 	evo_data EVOLVE_LEVEL, 7, KOROMON
 	learnset 1, TACKLE
@@ -124,6 +126,7 @@ EvosAttacks::
 
 	evos_attacks Guilmon
 	evo_data EVOLVE_LEVEL_IF, 28, EVO_NEGLECTED, TYRANNOMON
+	evo_data EVOLVE_LEVEL_IF, 28, EVO_TEN_WINS * 4, STRKDRAMON
 	evo_data EVOLVE_LEVEL, 28, GROWLMON
 	learnset 1, SCRATCH
 	learnset 1, LEER
@@ -140,6 +143,7 @@ EvosAttacks::
 
 	evos_attacks Growlmon
 	evo_data EVOLVE_LEVEL_IF, 40, EVO_NEGLECTED, SKLGREYMON
+	evo_data EVOLVE_LEVEL_IF, 40, EVO_TEN_WINS * 6, MEGADRAMON
 	evo_data EVOLVE_LEVEL, 40, WRGROWLMON
 	learnset 1, SCRATCH
 	learnset 1, LEER
@@ -156,6 +160,7 @@ EvosAttacks::
 
 	evos_attacks Tyrannomon
 	evo_data EVOLVE_LEVEL_IF, 40, EVO_NEGLECTED, SKLGREYMON
+	evo_data EVOLVE_LEVEL_IF, 40, EVO_TEN_WINS * 6, MEGADRAMON
 	evo_data EVOLVE_LEVEL, 40, MTLTYRNMON
 	learnset 1, SCRATCH
 	learnset 1, LEER
@@ -203,6 +208,7 @@ EvosAttacks::
 	learnset 57, ICICLE_CRASH
 
 	evos_attacks Shellmon
+	evo_data EVOLVE_LEVEL_IF, 40, EVO_TEN_WINS * 6, ZUDOMON
 	evo_data EVOLVE_LEVEL, 40, WHAMON
 	learnset 1, WATER_GUN
 	learnset 1, DEFENSE_CURL
@@ -359,6 +365,7 @@ EvosAttacks::
 
 	evos_attacks MotimonPlain
 	evo_data EVOLVE_LEVEL_IF, 14, EVO_FRIENDLY, FANBEEMON
+	evo_data EVOLVE_LEVEL_IF, 14, EVO_TEN_WINS * 2, GOTSUMON
 	evo_data EVOLVE_LEVEL_IF, 14, EVO_NIGHT, HAGURUMON
 	evo_data EVOLVE_LEVEL, 14, TENTOMON
 	learnset 1, TACKLE
@@ -793,6 +800,7 @@ EvosAttacks::
 	evos_attacks Pagumon
 	evo_data EVOLVE_LEVEL_IF, 14, EVO_NEGLECTED, GOBLIMON
 	evo_data EVOLVE_LEVEL_IF, 14, EVO_FRIENDLY, IMPMON
+	evo_data EVOLVE_LEVEL_IF, 14, EVO_TEN_WINS * 2, GIZAMON
 	evo_data EVOLVE_LEVEL_IF, 14, EVO_NIGHT, DMIDEVIMON
 	evo_data EVOLVE_LEVEL, 14, GAZIMON
 	learnset 1, TACKLE
@@ -1425,6 +1433,7 @@ EvosAttacks::
 	learnset 43, STONE_EDGE
 
 	evos_attacks MonocromonPlain
+	evo_data EVOLVE_LEVEL_IF, 40, EVO_TEN_WINS * 6, MEGADRAMON
 	evo_data EVOLVE_STAT, 40, ATK_GT_DEF, MAMMOTHMON
 	evo_data EVOLVE_STAT, 40, ATK_LT_DEF, TRICERAMON
 	evo_data EVOLVE_STAT, 40, ATK_EQ_DEF, TRICERAMON
@@ -1513,6 +1522,7 @@ EvosAttacks::
 	learnset 60, GYRO_BALL ; Heavy Slam → similar move
 
 	evos_attacks TriceramonPlain
+	evo_data EVOLVE_LEVEL_IF, 54, EVO_TEN_WINS * 10, WARGREYMON
 	evo_data EVOLVE_LEVEL, 54, VIKEMON
 	learnset 1, TACKLE
 	learnset 1, LEER
@@ -1663,6 +1673,7 @@ EvosAttacks::
 
 	evos_attacks Guardromon
 	evo_data EVOLVE_LEVEL_IF, 40, EVO_FRIENDLY, DATAMON
+	evo_data EVOLVE_LEVEL_IF, 40, EVO_TEN_WINS * 6, MEGADRAMON
 	evo_data EVOLVE_LEVEL, 40, ANDROMON
 	learnset 1, THUNDERSHOCK
 	learnset 1, DEFENSE_CURL
@@ -1908,6 +1919,7 @@ endc
 
 	evos_attacks Krysalimon
 	evo_data EVOLVE_LEVEL_IF, 42, EVO_FRIENDLY, TAOMON
+	evo_data EVOLVE_LEVEL_IF, 42, EVO_TEN_WINS * 6, CYBRDRAMON
 	evo_data EVOLVE_LEVEL, 42, INFERMON
 	learnset 1, ASTONISH
 	learnset 1, DEFENSE_CURL
@@ -1955,6 +1967,7 @@ endc
 	learnset 43, FUTURE_SIGHT
 
 	evos_attacks Boarmon
+	evo_data EVOLVE_LEVEL_IF, 40, EVO_TEN_WINS * 6, TRICERAMON
 	evo_data EVOLVE_LEVEL, 40, MAMMOTHMON
 	learnset 1, TACKLE
 	learnset 1, LEER
@@ -2195,6 +2208,7 @@ endc
 	learnset 43, STONE_EDGE
 
 	evos_attacks Gesomon
+	evo_data EVOLVE_LEVEL_IF, 40, EVO_TEN_WINS * 6, MSEADRAMON
 	evo_data EVOLVE_LEVEL, 40, MRNKIMERAM
 	learnset 1, WATER_GUN
 	learnset 1, LEER
@@ -2262,6 +2276,7 @@ endc
 
 	evos_attacks Mrnkimeram
 	evo_data EVOLVE_LEVEL_IF, 54, EVO_FRIENDLY, PLESIOMON
+	evo_data EVOLVE_LEVEL_IF, 54, EVO_TEN_WINS * 10, MCHNDRAMON
 	evo_data EVOLVE_LEVEL, 54, MTLSEADRMN
 	learnset 1, WATER_GUN
 	learnset 1, LEER
@@ -2369,6 +2384,7 @@ endc
 
 	evos_attacks Gizamon
 	evo_data EVOLVE_LEVEL_IF, 26, EVO_NEGLECTED, RAREMON
+	evo_data EVOLVE_LEVEL_IF, 26, EVO_TEN_WINS * 4, SEADRAMON
 	evo_data EVOLVE_LEVEL, 26, GESOMON
 	learnset 1, WATER_GUN
 	learnset 1, LEER
@@ -2747,6 +2763,7 @@ endc
 	learnset 45, FLARE_BLITZ
 
 	evos_attacks Porymon
+	evo_data EVOLVE_LEVEL_IF, 40, EVO_TEN_WINS * 6, DATAMON
 	evo_data EVOLVE_LEVEL, 40, WARPORYMON
 	learnset 1, TACKLE
 	learnset 1, CONVERSION
@@ -3102,6 +3119,7 @@ endc
 	evos_attacks Koromon
 	evo_data EVOLVE_LEVEL_IF, 14, EVO_NEGLECTED, CHUUMON
 	evo_data EVOLVE_LEVEL_IF, 14, EVO_FRIENDLY, GUILMON
+	evo_data EVOLVE_LEVEL_IF, 14, EVO_TEN_WINS * 2, BETAMON
 	evo_data EVOLVE_LEVEL_IF, 14, EVO_NIGHT, CANDLEMON
 	evo_data EVOLVE_LEVEL, 14, AGUMON
 	learnset 1, TACKLE
@@ -3117,6 +3135,7 @@ endc
 	evos_attacks Agumon
 	evo_data EVOLVE_LEVEL_IF, 28, EVO_NEGLECTED, NUMEMON
 	evo_data EVOLVE_LEVEL_IF, 28, EVO_FRIENDLY, MERAMON
+	evo_data EVOLVE_LEVEL_IF, 28, EVO_TEN_WINS * 4, TYRANNOMON
 	evo_data EVOLVE_LEVEL, 28, GREYMON
 	learnset 1, SCRATCH
 	learnset 1, GROWL
@@ -3133,6 +3152,7 @@ endc
 
 	evos_attacks GreymonPlain
 	evo_data EVOLVE_LEVEL_IF, 40, EVO_NEGLECTED, SKLGREYMON
+	evo_data EVOLVE_LEVEL_IF, 40, EVO_TEN_WINS * 6, MEGADRAMON
 	evo_data EVOLVE_LEVEL, 40, MTLGREYMON
 	learnset 1, SCRATCH
 	learnset 1, LEER
@@ -3170,6 +3190,7 @@ endc
 	evos_attacks Bukamon
 	evo_data EVOLVE_LEVEL_IF, 18, EVO_NEGLECTED, GIZAMON
 	evo_data EVOLVE_LEVEL_IF, 18, EVO_FRIENDLY, BETAMON
+	evo_data EVOLVE_LEVEL_IF, 18, EVO_TEN_WINS * 2, CRABMON
 	evo_data EVOLVE_LEVEL_IF, 18, EVO_NIGHT, OTAMAMON
 	evo_data EVOLVE_LEVEL, 18, GOMAMON
 	learnset 1, WATER_GUN
@@ -3433,6 +3454,7 @@ endc
 
 	evos_attacks Demiveemon
 	evo_data EVOLVE_LEVEL_IF, 12, EVO_FRIENDLY, ARMDILOMON
+	evo_data EVOLVE_LEVEL_IF, 12, EVO_TEN_WINS * 2, GUILMON
 	evo_data EVOLVE_LEVEL, 12, VEEMON
 	learnset 1, DRAGON_RAGE
 	learnset 1, CHARM
@@ -3463,6 +3485,7 @@ endc
 	learnset 43, OUTRAGE
 
 	evos_attacks Veedramon
+	evo_data EVOLVE_LEVEL_IF, 40, EVO_TEN_WINS * 6, CYBRDRAMON
 	evo_data EVOLVE_LEVEL, 40, AEROVDRMON
 	learnset 1, SCRATCH
 	learnset 1, LEER
@@ -3650,6 +3673,7 @@ endc
 
 	evos_attacks Birdramon
 	evo_data EVOLVE_LEVEL_IF, 40, EVO_FRIENDLY, PARROTMON
+	evo_data EVOLVE_LEVEL_IF, 40, EVO_TEN_WINS * 6, AEROVDRMON
 	evo_data EVOLVE_LEVEL, 40, GARUDAMON
 	learnset 1, PECK
 	learnset 1, GROWL
@@ -3946,6 +3970,7 @@ endc
 
 	evos_attacks Fanbeemon
 	evo_data EVOLVE_LEVEL_IF, 26, EVO_FRIENDLY, HUNYBEEMON
+	evo_data EVOLVE_LEVEL_IF, 26, EVO_TEN_WINS * 4, STINGMON
 	evo_data EVOLVE_LEVEL, 26, WASPMON
 	learnset 1, POISON_STING
 	learnset 1, BUG_BITE
@@ -4059,6 +4084,7 @@ endc
 	learnset 43, THUNDER
 
 	evos_attacks Leomon
+	evo_data EVOLVE_LEVEL_IF, 40, EVO_TEN_WINS * 6, MTLGREYMON
 	evo_data EVOLVE_LEVEL_IF, 40, EVO_NIGHT, WRGARURMON
 	evo_data EVOLVE_LEVEL, 40, SABRLEOMON
 	learnset 1, SCRATCH
@@ -4075,6 +4101,7 @@ endc
 	learnset 57, CLOSE_COMBAT
 
 	evos_attacks SubmarimonPlain
+	evo_data EVOLVE_LEVEL_IF, 40, EVO_TEN_WINS * 6, MSEADRAMON
 	evo_data EVOLVE_LEVEL, 40, WHAMON
 	learnset 1, WATER_GUN
 	learnset 1, LEER
@@ -4195,6 +4222,7 @@ endc
 	learnset 50, GUNK_SHOT ; SV TM move
 
 	evos_attacks Impmon
+	evo_data EVOLVE_LEVEL_IF, 26, EVO_TEN_WINS * 4, MERAMON
 	evo_data EVOLVE_LEVEL_IF, 26, EVO_NIGHT, DEVIMON
 	evo_data EVOLVE_LEVEL, 26, WIZARDMON
 	learnset 1, SCRATCH
@@ -4510,6 +4538,7 @@ endc
 	learnset 50, GIGA_IMPACT
 
 	evos_attacks Warporymon
+	evo_data EVOLVE_LEVEL_IF, 54, EVO_TEN_WINS * 10, MCHNDRAMON
 	evo_data EVOLVE_LEVEL, 54, ALGOMON
 	learnset 1, TACKLE
 	learnset 1, CONVERSION

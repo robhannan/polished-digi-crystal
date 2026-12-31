@@ -20,7 +20,7 @@ LEVEL = re.compile(r'L(\d+)((?: (?:day|night|atk|def|friend|neglect|faint|wins\d
 CONDITIONS = {'day': 'EVO_DAY', 'night': 'EVO_NIGHT', 'friend': 'EVO_FRIENDLY', 'neglect': 'EVO_NEGLECTED'}
 STATS = {'atk': ['ATK_GT_DEF'], 'def': ['ATK_LT_DEF', 'ATK_EQ_DEF']}
 # Routes the game does not have yet.
-PENDING = re.compile(r'wins\d+|faint')
+PENDING = re.compile(r'faint')
 
 EVOS = 'data/pokemon/evos_attacks.asm'
 EGG_POINTERS = 'data/pokemon/egg_move_pointers.asm'
@@ -64,6 +64,8 @@ def find_problems(links, stages):
 				problems.append(f'{name}: unknown Digimental {method}')
 		elif not LEVEL.fullmatch(method):
 			problems.append(f'{name}: unknown method {method}')
+		elif (wins := re.search(r'wins(\d+)', method)) and int(wins[1]) not in range(10, 151, 10):
+			problems.append(f'{name}: {wins[0]} is not a multiple of 10 up to 150')
 	for name, found in routes.items():
 		if len({b for _, b in found}) < len({m for m, _ in found if not m.startswith('dna')}):
 			problems.append(f'{name} reaches the same Digimon twice')
@@ -90,7 +92,7 @@ def evo_lines(links, constants):
 		elif rest[0] in STATS:
 			lines[name] += [f'EVOLVE_STAT, {kind[1:]}, {stat}, {result}' for stat in STATS[rest[0]]]
 		else:
-			condition = ' | '.join(CONDITIONS[word] for word in rest)
+			condition = ' | '.join(f'EVO_TEN_WINS * {int(word[4:]) // 10}' if word.startswith('wins') else CONDITIONS[word] for word in rest)
 			lines[name].append(f'EVOLVE_LEVEL_IF, {kind[1:]}, {condition}, {result}')
 	return {name: ''.join(f'\tevo_data {line}\n' for line in found) for name, found in lines.items()}
 
