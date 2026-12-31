@@ -1,7 +1,7 @@
 	bst 250,  50,  50,  40,  30,  30,  50
 	;   bst   hp  atk  def  sat  sdf  spe
 
-	db ICE, GROUND ; type
+	db ICE, ICE ; type
 	db 225 ; catch rate
 	db 78 ; base exp
 	db NO_ITEM, RAWST_BERRY ; held items

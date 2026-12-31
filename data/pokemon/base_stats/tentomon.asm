@@ -1,7 +1,7 @@
 	bst 205,  45,  25,  50,  25,  25,  35
 	;   bst   hp  atk  def  sat  sdf  spe
 
-	db BUG, POISON ; type
+	db BUG, BUG ; type
 	db 120 ; catch rate
 	db 71 ; base exp
 	db NO_ITEM, NO_ITEM ; held items

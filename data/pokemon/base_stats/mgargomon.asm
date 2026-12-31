@@ -6,7 +6,7 @@ else
 	;   bst   hp  atk  def  sat  sdf  spe
 endc
 
-	db PSYCHIC, PSYCHIC ; type
+	db STEEL, STEEL ; type
 	db 50 ; catch rate
 	db 186 ; base exp
 	db NO_ITEM, TWISTEDSPOON ; held items

@@ -6,11 +6,7 @@ else
 	;   bst   hp  atk  def  sat  sdf  spe
 endc
 
-if DEF(FAITHFUL)
-	db GRASS, GRASS ; type
-else
-	db GRASS, FAIRY ; type
-endc
+	db BUG, DRAGON ; type
 	db 45 ; catch rate
 if DEF(FAITHFUL)
 	db 184 ; base exp

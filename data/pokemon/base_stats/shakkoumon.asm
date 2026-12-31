@@ -1,7 +1,7 @@
 	bst 505,  20,  10, 230,  10, 230,  05
 	;   bst   hp  atk  def  sat  sdf  spe
 
-	db BUG, ROCK ; type
+	db PSYCHIC, GROUND ; type
 	db 190 ; catch rate
 	db 80 ; base exp
 	db ALWAYS_ITEM_2, BERRY_JUICE ; held items

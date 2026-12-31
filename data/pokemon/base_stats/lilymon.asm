@@ -1,7 +1,7 @@
 	bst 210,  90,  30,  15,  40,  20,  15
 	;   bst   hp  atk  def  sat  sdf  spe
 
-	db NORMAL, FAIRY ; type
+	db GRASS, GRASS ; type
 	db 150 ; catch rate
 	db 39 ; base exp
 	db NO_ITEM, NO_ITEM ; held items

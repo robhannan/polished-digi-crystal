@@ -1,7 +1,7 @@
 	bst 500, 105, 105,  75,  65, 100,  50
 	;   bst   hp  atk  def  sat  sdf  spe
 
-	db POISON, POISON ; type
+	db POISON, STEEL ; type
 	db 75 ; catch rate
 	db 157 ; base exp
 	db BLACK_SLUDGE, NUGGET ; held items

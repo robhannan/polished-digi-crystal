@@ -1,7 +1,7 @@
 	bst 330,  75,  38,  38,  56,  56,  67
 	;   bst   hp  atk  def  sat  sdf  spe
 
-	db WATER, ELECTRIC ; type
+	db DARK, DARK ; type
 	db 190 ; catch rate
 	db 90 ; base exp
 	db NO_ITEM, BRIGHTPOWDER ; held items

@@ -1,7 +1,7 @@
 	bst 323,  70,  45,  48,  60,  65,  35
 	;   bst   hp  atk  def  sat  sdf  spe
 
-	db FAIRY, FAIRY ; type
+	db STEEL, DRAGON ; type
 	db 150 ; catch rate
 	db 68 ; base exp
 	db LEPPA_BERRY, MOON_STONE ; held items

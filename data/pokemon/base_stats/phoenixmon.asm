@@ -6,7 +6,7 @@ else
 	;   bst   hp  atk  def  sat  sdf  spe
 endc
 
-	db BUG, GRASS ; type
+	db FIRE, FLYING ; type
 	db 75 ; catch rate
 	db 128 ; base exp
 	db TINYMUSHROOM, BIG_MUSHROOM ; held items

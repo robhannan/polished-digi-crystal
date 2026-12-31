@@ -6,11 +6,7 @@ else
 	;   bst   hp  atk  def  sat  sdf  spe
 endc
 
-if DEF(FAITHFUL)
-	db BUG, FLYING ; type
-else
-	db BUG, FIGHTING ; type
-endc
+	db NORMAL, NORMAL ; type
 	db 90 ; catch rate
 	db 134 ; base exp
 	db NO_ITEM, NO_ITEM ; held items

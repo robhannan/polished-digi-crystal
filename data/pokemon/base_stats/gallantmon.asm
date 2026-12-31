@@ -1,7 +1,7 @@
 	bst 455,  65, 105,  60,  60,  70,  95
 	;   bst   hp  atk  def  sat  sdf  spe
 
-	db FIGHTING, FIGHTING ; type
+	db FIRE, STEEL ; type
 	db 75 ; catch rate
 	db 149 ; base exp
 	db NO_ITEM, KEE_BERRY ; held items

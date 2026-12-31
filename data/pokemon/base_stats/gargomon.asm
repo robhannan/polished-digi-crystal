@@ -1,7 +1,7 @@
 	bst 218,  50,  25,  28,  45,  55,  15
 	;   bst   hp  atk  def  sat  sdf  spe
 
-	db FAIRY, FAIRY ; type
+	db NORMAL, NORMAL ; type
 	db 150 ; catch rate
 	db 37 ; base exp
 	db NO_ITEM, MOON_STONE ; held items

@@ -6,7 +6,7 @@ else
 	;   bst   hp  atk  def  sat  sdf  spe
 endc
 
-	db GROUND, ROCK ; type
+	db DARK, GHOST ; type
 	db 60 ; catch rate
 	db 204 ; base exp
 	db NO_ITEM, PROTECTOR ; held items

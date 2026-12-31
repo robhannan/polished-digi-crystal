@@ -1,7 +1,7 @@
 	bst 314,  44,  48,  65,  50,  64,  43
 	;   bst   hp  atk  def  sat  sdf  spe
 
-	db WATER, WATER ; type
+	db ICE, ICE ; type
 	db 45 ; catch rate
 	db 66 ; base exp
 	db NO_ITEM, NO_ITEM ; held items

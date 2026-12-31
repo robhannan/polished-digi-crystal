@@ -1,7 +1,7 @@
 	bst 450,  75, 100, 110,  45,  55,  65
 	;   bst   hp  atk  def  sat  sdf  spe
 
-	db GROUND, GROUND ; type
+	db ICE, PSYCHIC ; type
 	db 90 ; catch rate
 	db 163 ; base exp
 	db NO_ITEM, QUICK_CLAW ; held items

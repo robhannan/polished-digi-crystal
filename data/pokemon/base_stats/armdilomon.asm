@@ -6,7 +6,7 @@ else
 	;   bst   hp  atk  def  sat  sdf  spe
 endc
 
-	db ROCK, GROUND ; type
+	db GROUND, GROUND ; type
 	db 45 ; catch rate
 if DEF(FAITHFUL)
 	db 108 ; base exp

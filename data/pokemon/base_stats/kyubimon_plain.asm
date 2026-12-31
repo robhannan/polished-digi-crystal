@@ -1,11 +1,7 @@
 	bst 555,  90, 110,  80, 100,  80,  95
 	;   bst   hp  atk  def  sat  sdf  spe
 
-if DEF(FAITHFUL)
-	db FIRE, FIRE ; type
-else
-	db FIRE, NORMAL ; type
-endc
+	db PSYCHIC, GRASS ; type
 	db 75 ; catch rate
 	db 213 ; base exp
 	db NO_ITEM, ASPEAR_BERRY ; held items

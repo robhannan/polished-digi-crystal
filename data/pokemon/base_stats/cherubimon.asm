@@ -1,7 +1,7 @@
 	bst 470,  60, 110,  70,  60,  60, 110
 	;   bst   hp  atk  def  sat  sdf  spe
 
-	db NORMAL, FLYING ; type
+	db PSYCHIC, DARK ; type
 	db 45 ; catch rate
 	db 158 ; base exp
 	db NO_ITEM, SHARP_BEAK ; held items

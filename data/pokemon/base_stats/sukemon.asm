@@ -1,7 +1,7 @@
 	bst 455,  50, 120,  53,  35, 110,  87
 	;   bst   hp  atk  def  sat  sdf  spe
 
-	db FIGHTING, FIGHTING ; type
+	db POISON, POISON ; type
 	db 45 ; catch rate
 	db 139 ; base exp
 	db NO_ITEM, NO_ITEM ; held items

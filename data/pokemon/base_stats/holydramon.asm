@@ -1,11 +1,7 @@
 	bst 500,  80,  82,  78,  95,  80,  85
 	;   bst   hp  atk  def  sat  sdf  spe
 
-if DEF(FAITHFUL)
-	db WATER, WATER ; type
-else
-	db WATER, PSYCHIC ; type
-endc
+	db PSYCHIC, DRAGON ; type
 	db 75 ; catch rate
 	db 174 ; base exp
 	db NO_ITEM, NO_ITEM ; held items

@@ -6,7 +6,7 @@ else
 	;   bst   hp  atk  def  sat  sdf  spe
 endc
 
-	db POISON, GROUND ; type
+	db STEEL, FIRE ; type
 	db 45 ; catch rate
 	db 195 ; base exp
 	db NO_ITEM, NO_ITEM ; held items

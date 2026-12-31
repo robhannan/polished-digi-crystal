@@ -1,7 +1,7 @@
 	bst 299,  38,  41,  40,  50,  65,  65
 	;   bst   hp  atk  def  sat  sdf  spe
 
-	db FIRE, FIRE ; type
+	db BUG, DRAGON ; type
 	db 190 ; catch rate
 	db 63 ; base exp
 	db ALWAYS_ITEM_2, ASPEAR_BERRY ; held items

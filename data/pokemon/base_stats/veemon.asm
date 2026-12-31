@@ -1,7 +1,7 @@
 	bst 405,  55,  61,  64,  80, 105,  40
 	;   bst   hp  atk  def  sat  sdf  spe
 
-	db FAIRY, FLYING ; type
+	db DRAGON, DRAGON ; type
 	db 75 ; catch rate
 	db 114 ; base exp
 	db NO_ITEM, NO_ITEM ; held items

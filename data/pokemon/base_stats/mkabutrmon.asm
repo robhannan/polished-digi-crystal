@@ -6,7 +6,7 @@ else
 	;   bst   hp  atk  def  sat  sdf  spe
 endc
 
-	db NORMAL, FLYING ; type
+	db BUG, ELECTRIC ; type
 	db 255 ; catch rate
 	db 55 ; base exp
 	db NO_ITEM, NO_ITEM ; held items

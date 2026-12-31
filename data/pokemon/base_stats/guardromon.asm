@@ -1,7 +1,7 @@
 	bst 465,  50,  60,  95, 120,  70,  70
 	;   bst   hp  atk  def  sat  sdf  spe
 
-	db ELECTRIC, STEEL ; type
+	db STEEL, ELECTRIC ; type
 	db 60 ; catch rate
 	db 161 ; base exp
 	db NO_ITEM, METAL_COAT ; held items

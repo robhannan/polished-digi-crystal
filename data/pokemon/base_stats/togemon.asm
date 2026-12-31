@@ -6,11 +6,7 @@ else
 	;   bst   hp  atk  def  sat  sdf  spe
 endc
 
-if DEF(FAITHFUL)
-	db GRASS, GRASS ; type
-else
-	db GRASS, FAIRY ; type
-endc
+	db GRASS, FIGHTING ; type
 	db 45 ; catch rate
 	db 208 ; base exp
 	db NO_ITEM, NO_ITEM ; held items

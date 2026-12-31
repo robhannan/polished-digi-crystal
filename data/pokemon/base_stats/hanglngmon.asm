@@ -1,11 +1,7 @@
 	bst 600, 100, 100, 100, 100, 100, 100
 	;   bst   hp  atk  def  sat  sdf  spe
 
-if DEF(FAITHFUL)
-	db PSYCHIC, GRASS ; type
-else
-	db GRASS, FAIRY ; type
-endc
+	db DRAGON, PSYCHIC ; type
 	db 45 ; catch rate
 	db 64 ; base exp
 	db ALWAYS_ITEM_2, LUM_BERRY ; held items

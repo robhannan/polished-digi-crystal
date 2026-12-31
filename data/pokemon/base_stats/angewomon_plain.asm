@@ -6,7 +6,7 @@ else
 	;   bst   hp  atk  def  sat  sdf  spe
 endc
 
-	db ELECTRIC, ELECTRIC ; type
+	db PSYCHIC, FLYING ; type
 	db 75 ; catch rate
 if DEF(FAITHFUL)
 	db 122 ; base exp

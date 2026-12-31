@@ -6,7 +6,7 @@ else
 	;   bst   hp  atk  def  sat  sdf  spe
 endc
 
-	db WATER, ICE ; type
+	db WATER, WATER ; type
 	db 75 ; catch rate
 	db 176 ; base exp
 	db RAWST_BERRY, NEVERMELTICE ; held items

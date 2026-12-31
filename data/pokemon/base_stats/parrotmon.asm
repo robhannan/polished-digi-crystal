@@ -6,7 +6,7 @@ else
 	;   bst   hp  atk  def  sat  sdf  spe
 endc
 
-	db FIRE, FIRE ; type
+	db FLYING, ELECTRIC ; type
 	db 45 ; catch rate
 	db 117 ; base exp
 	db ASPEAR_BERRY, MAGMARIZER ; held items

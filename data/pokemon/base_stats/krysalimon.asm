@@ -6,7 +6,7 @@ else
 	;   bst   hp  atk  def  sat  sdf  spe
 endc
 
-	db GHOST, POISON ; type
+	db GHOST, DARK ; type
 	db 45 ; catch rate
 	db 190 ; base exp
 	db NO_ITEM, SPELL_TAG ; held items

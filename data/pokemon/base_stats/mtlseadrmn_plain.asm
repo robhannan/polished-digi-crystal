@@ -6,7 +6,7 @@ else
 	;   bst   hp  atk  def  sat  sdf  spe
 endc
 
-	db GROUND, GROUND ; type
+	db WATER, STEEL ; type
 	db 75 ; catch rate
 if DEF(FAITHFUL)
 	db 124 ; base exp

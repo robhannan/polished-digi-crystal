@@ -6,11 +6,7 @@ else
 	;   bst   hp  atk  def  sat  sdf  spe
 endc
 
-if DEF(FAITHFUL)
-	db FIRE, FLYING ; type
-else
-	db FIRE, DRAGON ; type
-endc
+	db DRAGON, DRAGON ; type
 	db 45 ; catch rate
 	db 209 ; base exp
 	db NO_ITEM, NO_ITEM ; held items

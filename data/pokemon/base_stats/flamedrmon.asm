@@ -6,7 +6,7 @@ else
 	;   bst   hp  atk  def  sat  sdf  spe
 endc
 
-	db ELECTRIC, ELECTRIC ; type
+	db DRAGON, FIRE ; type
 	db 235 ; catch rate
 	db 59 ; base exp
 	db NO_ITEM, NO_ITEM ; held items

@@ -1,11 +1,7 @@
 	bst 680, 106,  90, 130,  90, 154, 110
 	;   bst   hp  atk  def  sat  sdf  spe
 
-if DEF(FAITHFUL)
-	db PSYCHIC, FLYING ; type
-else
-	db WATER, FLYING ; type
-endc
+	db ELECTRIC, FLYING ; type
 	db 3 ; catch rate
 	db 220 ; base exp
 	db ALWAYS_ITEM_2, LUM_BERRY ; held items

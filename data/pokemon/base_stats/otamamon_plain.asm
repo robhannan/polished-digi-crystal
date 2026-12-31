@@ -1,7 +1,7 @@
 	bst 315,  90,  65,  65,  40,  40,  15
 	;   bst   hp  atk  def  sat  sdf  spe
 
-	db WATER, PSYCHIC ; type
+	db WATER, WATER ; type
 	db 190 ; catch rate
 	db 99 ; base exp
 	db NO_ITEM, KINGS_ROCK ; held items

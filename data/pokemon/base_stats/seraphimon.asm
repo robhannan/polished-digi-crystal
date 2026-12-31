@@ -1,7 +1,7 @@
 	bst 320,  50,  52,  48,  65,  50,  55
 	;   bst   hp  atk  def  sat  sdf  spe
 
-	db WATER, WATER ; type
+	db PSYCHIC, FLYING ; type
 	db 190 ; catch rate
 	db 80 ; base exp
 	db NO_ITEM, NO_ITEM ; held items

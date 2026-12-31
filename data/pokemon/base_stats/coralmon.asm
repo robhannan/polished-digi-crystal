@@ -1,7 +1,7 @@
 	bst 455,  50, 105,  79,  35, 110,  76
 	;   bst   hp  atk  def  sat  sdf  spe
 
-	db FIGHTING, FIGHTING ; type
+	db WATER, ROCK ; type
 	db 45 ; catch rate
 	db 140 ; base exp
 	db NO_ITEM, NO_ITEM ; held items

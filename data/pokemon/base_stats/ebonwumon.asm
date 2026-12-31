@@ -1,7 +1,7 @@
 	bst 600, 100, 134, 110,  95, 100,  61
 	;   bst   hp  atk  def  sat  sdf  spe
 
-	db ROCK, DARK ; type
+	db GROUND, GRASS ; type
 	db 45 ; catch rate
 	db 218 ; base exp
 	db NO_ITEM, NO_ITEM ; held items

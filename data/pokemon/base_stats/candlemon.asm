@@ -6,7 +6,7 @@ else
 	;   bst   hp  atk  def  sat  sdf  spe
 endc
 
-	db NORMAL, FAIRY ; type
+	db FIRE, FIRE ; type
 	db 170 ; catch rate
 	db 76 ; base exp
 	db ORAN_BERRY, ORAN_BERRY ; held items

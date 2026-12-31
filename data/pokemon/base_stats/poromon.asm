@@ -1,7 +1,7 @@
 	bst 262,  60,  30,  30,  36,  56,  50
 	;   bst   hp  atk  def  sat  sdf  spe
 
-	db NORMAL, FLYING ; type
+	db FLYING, FLYING ; type
 	db 255 ; catch rate
 	db 58 ; base exp
 	db NO_ITEM, NO_ITEM ; held items

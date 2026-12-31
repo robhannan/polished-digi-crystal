@@ -1,7 +1,7 @@
 	bst 535,  85,  90,  80,  70,  80, 130
 	;   bst   hp  atk  def  sat  sdf  spe
 
-	db POISON, FLYING ; type
+	db DARK, DARK ; type
 	db 90 ; catch rate
 	db 204 ; base exp
 	db NO_ITEM, NO_ITEM ; held items

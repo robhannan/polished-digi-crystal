@@ -1,7 +1,7 @@
 	bst 490,  60,  50,  70,  80,  80, 150
 	;   bst   hp  atk  def  sat  sdf  spe
 
-	db ELECTRIC, ELECTRIC ; type
+	db GHOST, DARK ; type
 	db 60 ; catch rate
 	db 150 ; base exp
 	db NO_ITEM, NO_ITEM ; held items

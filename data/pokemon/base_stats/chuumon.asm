@@ -1,7 +1,7 @@
 	bst 325,  60,  40,  80,  60,  45,  40
 	;   bst   hp  atk  def  sat  sdf  spe
 
-	db GRASS, PSYCHIC ; type
+	db NORMAL, NORMAL ; type
 	db 90 ; catch rate
 	db 98 ; base exp
 	db NO_ITEM, MARANGABERRY ; held items

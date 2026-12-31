@@ -1,7 +1,7 @@
 	bst 355,  55,  70,  55,  40,  55,  80
 	;   bst   hp  atk  def  sat  sdf  spe
 
-	db NORMAL, NORMAL ; type
+	db FIGHTING, FLYING ; type
 	db 45 ; catch rate
 	db 94 ; base exp
 	db NO_ITEM, NO_ITEM ; held items

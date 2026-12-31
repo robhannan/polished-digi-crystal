@@ -1,7 +1,7 @@
 	bst 320,  45,  50,  55,  75,  65,  30
 	;   bst   hp  atk  def  sat  sdf  spe
 
-	db GRASS, POISON ; type
+	db GRASS, DARK ; type
 	db 255 ; catch rate
 	db 78 ; base exp
 	db SILVER_LEAF, NO_ITEM ; held items

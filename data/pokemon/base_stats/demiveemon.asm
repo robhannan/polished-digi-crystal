@@ -1,7 +1,7 @@
 	bst 245,  35,  20,  65,  40,  65,  20
 	;   bst   hp  atk  def  sat  sdf  spe
 
-	db NORMAL, DRAGON ; type
+	db DRAGON, DRAGON ; type
 	db 190 ; catch rate
 	db 74 ; base exp
 	db NO_ITEM, NO_ITEM ; held items

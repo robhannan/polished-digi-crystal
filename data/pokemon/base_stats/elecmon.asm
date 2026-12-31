@@ -1,7 +1,7 @@
 	bst 300,  60,  80,  50,  40,  40,  30
 	;   bst   hp  atk  def  sat  sdf  spe
 
-	db FAIRY, FAIRY ; type
+	db ELECTRIC, ELECTRIC ; type
 	db 190 ; catch rate
 	db 63 ; base exp
 	db NO_ITEM, NO_ITEM ; held items

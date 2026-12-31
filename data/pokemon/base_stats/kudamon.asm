@@ -1,11 +1,7 @@
 	bst 415, 100,  70,  70,  65,  65,  45
 	;   bst   hp  atk  def  sat  sdf  spe
 
-if DEF(FAITHFUL)
-	db NORMAL, NORMAL ; type
-else
-	db NORMAL, GROUND ; type
-endc
+	db PSYCHIC, PSYCHIC ; type
 	db 190 ; catch rate
 	db 75 ; base exp
 	db NO_ITEM, NO_ITEM ; held items
