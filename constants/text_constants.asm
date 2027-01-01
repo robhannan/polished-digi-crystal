@@ -64,6 +64,8 @@ DEF NARROW_MAP_TILE_2  EQU $f7 ; to $ff
 ; The maps that have a PC leave these free too. The names of who sent mail go there.
 DEF NARROW_MAIL_TILE   EQU $80 ; to $a2
 DEF NARROW_MAIL_CELLS  EQU 7
+; So does Kurt's house, where the same tiles have the names of Apricorns.
+DEF KURT_APRICORN_TILE EQU NARROW_MAIL_TILE + NARROW_MAIL_CELLS * 5 ; to $a9
 
 ; Screens of their own have all of bank 1 below $80 for labels, except that the main
 ; menu comes back after the clock has been reset.
@@ -73,6 +75,9 @@ DEF MAIN_MENU_LABEL_TILE  EQU $00 ; to $2d
 DEF RESET_CLOCK_DAY_TILE  EQU $30 ; to $3b
 DEF MAIN_MENU_LABEL_CELLS EQU 7
 
+; For lists on top of the party.
+DEF PARTY_LIST_LABEL_TILE EQU $80 ; to $b0
+
 ; Kinds of names in wNarrowListNames
 	const_def
 	const NARROW_LIST_ITEM
@@ -81,6 +86,7 @@ DEF MAIN_MENU_LABEL_CELLS EQU 7
 	const NARROW_LIST_TMHM
 	const NARROW_LIST_MOVE
 	const NARROW_LIST_MAIL
+	const NARROW_LIST_APRICORN
 DEF NUM_NARROW_LIST_KINDS EQU const_value
 
 DEF NARROW_LINE_LENGTH      EQU TEXTBOX_INNERW * 8 / 3 ; most letters are at least 3 pixels wide

@@ -1611,11 +1611,7 @@ WingCase_MonSelected:
 	call LoadStandardMenuHeader
 	ld hl, .WingMenu
 	call CopyMenuHeader
-	call InitScrollingMenu
-	call ScrollingMenu
-	push af
-	call ExitMenu
-	pop af
+	call RunPartyList
 	pop af
 	ld [wMenuScrollPosition], a
 	pop af
@@ -1637,14 +1633,8 @@ WingCase_MonSelected:
 	add hl, bc
 	ld a, [hld]
 	or [hl]
-	jr nz, .have_wings
-	hlcoord 1, 16
-	ld de, .YouDontHaveAny
-	rst PlaceString
-	xor a
-	ret
+	jmp z, PrintNoneToUse
 
-.have_wings
 	; Check how many we can use. Cap at 252, since that's the highest
 	; useful amount.
 	ld a, [hli]
@@ -1659,10 +1649,8 @@ WingCase_MonSelected:
 	ld [wItemQuantityBuffer], a
 
 	push bc
-	; This doubles as a "blank previous text".
-	hlcoord 1, 16
-	ld de, .UseHowManyText
-	rst PlaceString
+	ld de, UseHowManyString
+	call PlaceItemPrompt
 	farcall SelectWingQuantity
 	pop bc
 	jr c, .done
@@ -1738,7 +1726,7 @@ WingCase_MonSelected:
 	db 1 ; default option
 
 .MenuData:
-	db $20
+	db $21
 	db 7, 7
 	db SCROLLINGMENU_ITEMS_NORMAL
 	dba .MenuItems
@@ -1761,14 +1749,37 @@ WingCase_MonSelected:
 	db -1
 
 .DisplayWingName:
+	lb bc, PARTY_LIST_LABEL_TILE, 7
 	ld hl, WingNames
 	; fallthrough
 .DisplayNthString:
+; Print string [wMenuSelection] from hl, or "Cancel", in c cells at de.
+	push de
+	push hl
 	ld a, [wMenuSelection]
+	inc a
+	ld l, b
+	jr z, .got_tile
+.tile_loop
+	add hl, bc ; h and b don't matter
+	dec a
+	jr nz, .tile_loop
+.got_tile
+	ld b, l
+	pop hl
+	ld de, .Cancel
+	ld a, [wMenuSelection]
+	cp -1
+	jr z, .got_string
 	call GetNthString
-	call SwapHLDE
-	rst PlaceString
-	ret
+	ld d, h
+	ld e, l
+.got_string
+	pop hl
+	jmp PlaceMenuLabel
+
+.Cancel:
+	db "Cancel@"
 
 .DisplayWingAmount:
 	ld hl, wWingAmounts
@@ -1784,23 +1795,17 @@ WingCase_MonSelected:
 	jmp PrintNum
 
 .DisplayWingDesc:
-	; This doubles as a "blank previous text".
-	hlcoord 1, 16
-	ld de, .CancelStr
-	rst PlaceString
-
 	; Check if we're hovering over cancel
 	ld a, [wMenuSelection]
 	inc a
-	ret z
+	jr z, PlaceDontUse
 	dec a
 	ld c, a
 	ld b, 0
 	call _GetStatString
 
 	ld hl, .RaisesStat
-	bccoord 1, 16
-	jmp PlaceWholeStringInBoxAtOnce
+	jmp PlaceItemPromptText
 
 .RaisesStat:
 	text "Raises "
@@ -1808,15 +1813,61 @@ WingCase_MonSelected:
 	text "."
 	done
 
-.CancelStr:
-	db "Don't use.         @"
+RunPartyList:
+; Run a scrolling menu on top of the party. Its names have tiles in bank 1, and only
+; CopyTilemapAtOnce shows those without waiting for their attributes.
+	xor a
+	assert NO_BG_MAP_TRANSFER == 0
+	ldh [hBGMapMode], a
+	call InitScrollingMenu
+	call CopyMenuData2
+	farcall _InitScrollingMenuNoBGMapUpdate
+	call CopyTilemapAtOnce
+	farcall _ScrollingMenu
+	call ExitMenu
+	jmp CopyTilemapAtOnce
 
-.YouDontHaveAny:
-	db "You don't have any."
-	prompt
+PrintNoneToUse:
+	ld de, .String
+	call PlaceItemPrompt
+	call WaitPressAorB_BlinkCursor
+	xor a
+	ret
 
-.UseHowManyText:
-	db "Use how many?     @"
+.String:
+	db "You don't have any.@"
+
+PlaceDontUse:
+	ld de, .String
+	jr PlaceItemPrompt
+
+.String:
+	db "Don't use.@"
+
+UseHowManyString:
+	db "Use how many?@"
+
+PlaceItemPrompt:
+; Print string de in the box below the party.
+	farcall PlaceNarrowPrompt
+	jmp PlaceMenuString
+
+PlaceItemPromptText:
+; Print text hl there.
+	push hl
+	farcall PlaceNarrowPrompt
+	farcall StartMenuString
+	ld d, h
+	ld e, l
+	pop hl
+	push de
+	push bc
+	ld b, d
+	ld c, e
+	call PlaceWholeStringInBoxAtOnce
+	pop bc
+	pop hl
+	farjp FinishMenuString
 
 OnlyXWillBeAppliedText:
 	db "Only "
@@ -1847,11 +1898,7 @@ CandyJar_MonSelected:
 	call LoadStandardMenuHeader
 	ld hl, .CandyMenu
 	call CopyMenuHeader
-	call InitScrollingMenu
-	call ScrollingMenu
-	push af
-	call ExitMenu
-	pop af
+	call RunPartyList
 	pop af
 	ld [wMenuScrollPosition], a
 	pop af
@@ -1872,14 +1919,8 @@ CandyJar_MonSelected:
 	add hl, bc
 	ld a, [hl]
 	and a
-	jr nz, .have_candy
-	hlcoord 1, 16
-	ld de, .YouDontHaveAny
-	rst PlaceString
-	xor a
-	ret
+	jmp z, PrintNoneToUse
 
-.have_candy
 	; Check how many we can use. Cap at 99, since that's the highest
 	; useful amount. TODO: Cap based on the total exp gain.
 	cp 99 + 1
@@ -1890,10 +1931,8 @@ CandyJar_MonSelected:
 	ld [wItemQuantityBuffer], a
 
 	push bc
-	; This doubles as a "blank previous text".
-	hlcoord 1, 16
-	ld de, .UseHowManyText
-	rst PlaceString
+	ld de, UseHowManyString
+	call PlaceItemPrompt
 	farcall SelectCandyQuantity
 	pop bc
 	jmp c, .done
@@ -2092,7 +2131,7 @@ CandyJar_MonSelected:
 	db 1 ; default option
 
 .MenuData:
-	db $20
+	db $21
 	db 6, 6
 	db SCROLLINGMENU_ITEMS_NORMAL
 	dba .MenuItems
@@ -2112,6 +2151,7 @@ CandyJar_MonSelected:
 	db -1
 
 .DisplayCandyName:
+	lb bc, PARTY_LIST_LABEL_TILE, 4
 	ld hl, .CandyNames
 	jmp WingCase_MonSelected.DisplayNthString
 
@@ -2138,17 +2178,12 @@ CandyJar_MonSelected:
 	jmp PrintNum
 
 .DisplayCandyDesc:
-	; This doubles as a "blank previous text".
-	hlcoord 1, 16
-	ld de, .CancelStr
-	rst PlaceString
-
 	; Check if we're hovering over cancel
 	ld a, [wMenuSelection]
 	ld c, a
 	ld b, 0
 	inc a
-	ret z
+	jmp z, PlaceDontUse
 	ld hl, .CandyExpAmounts
 	add hl, bc
 	add hl, bc
@@ -2158,8 +2193,7 @@ CandyJar_MonSelected:
 	ld [wStringBuffer2+1], a
 
 	ld hl, .GivesExp
-	bccoord 1, 16
-	jmp PlaceWholeStringInBoxAtOnce
+	jmp PlaceItemPromptText
 
 .CandyExpAmounts:
 	table_width 2
@@ -2175,16 +2209,6 @@ CandyJar_MonSelected:
 	text_decimal wStringBuffer2, 2, 5
 	text " Exp."
 	done
-
-.CancelStr:
-	db "Don't use.         @"
-
-.YouDontHaveAny:
-	db "You don't have any."
-	prompt
-
-.UseHowManyText:
-	db "Use how many?     @"
 
 CalcCandies:
 ; input:
@@ -2297,14 +2321,19 @@ ApricornBox:
 	lb bc, 9, 13
 	call Textbox
 	call UpdateSprites
-	call ApplyTilemap
-	hlcoord 6, 3
-	lb bc, 8, 13
-	call ClearBox
-	ld hl, .Text
-	bccoord 6, 3
+	ld hl, .Crosses
+	bccoord 6, 4
 	call PlaceWholeStringInBoxAtOnce
+	hlcoord 7, 3
+	ld de, .Left
+	ld b, NARROW_MAP_TILE
+	call PlaceMenuLabels
+	hlcoord 13, 3
+	ld de, .Right
+	ld b, NARROW_MAP_TILE_2
+	call PlaceMenuLabels
 	call PrintAprValues
+	call CopyTilemapAtOnce
 	call WaitButton
 	jmp ExitMenu
 
@@ -2314,16 +2343,24 @@ ApricornBox:
 	dw vTiles0
 	db 0 ; default option
 
-.Text
-	text  " Red   Blu"
-	next1 "   ×     ×"
-	next1 " Ylw   Grn"
-	next1 "   ×     ×"
-	next1 " Wht   Blk"
-	next1 "   ×     ×"
-	next1 " Pnk"
-	next1 "   ×"
+.Crosses:
+	text "   ×     ×"
+	next "   ×     ×"
+	next "   ×     ×"
+	next "   ×"
 	done
+
+.Left:
+	db 2, "Red@"
+	db 4, "Yellow@"
+	db 3, "White@"
+	db 3, "Pink@"
+	db 0
+.Right:
+	db 3, "Blue@"
+	db 3, "Green@"
+	db 3, "Black@"
+	db 0
 
 PrintAprValues:
 	lb bc, 1, 2

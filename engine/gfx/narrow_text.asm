@@ -1494,6 +1494,7 @@ PlaceNarrowListName::
 	dw GetTMHMName
 	dw GetMoveName
 	dw .GetMailAuthor
+	dw GetApricornName
 	assert_table_length NUM_NARROW_LIST_KINDS
 
 .GetMailAuthor:

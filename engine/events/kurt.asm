@@ -14,6 +14,9 @@ Kurt_PrintTextHowMany:
 	text_farend _HowManyShouldIMakeText
 Special_SelectApricornForKurt:
 	call LoadStandardMenuHeader
+	lb bc, NARROW_MAIL_TILE, 5
+	ld e, NARROW_MAIL_CELLS
+	farcall InitNarrowListNamesInBank1
 	ld c, $1
 	xor a
 	ld [wMenuScrollPosition], a
@@ -80,7 +83,7 @@ Kurt_SelectApricorn:
 	db 0
 
 .MenuData2:
-	db $10 ; flags
+	db $11 ; flags
 	db 4, 7
 	db 1
 	dbw 0, wKurtApricornCount
@@ -92,12 +95,11 @@ Kurt_SelectApricorn:
 	ld a, [wMenuSelection]
 	and a
 	ret z
-	push de
-	ld [wNamedObjectIndex], a
-	call GetApricornName
-	pop hl
-	rst PlaceString
-	ret
+	ld h, d
+	ld l, e
+	ld d, NARROW_LIST_APRICORN
+	ld e, a
+	farjp PlaceNarrowListName
 
 .Quantity:
 	ld a, [wMenuSelection]
@@ -120,12 +122,12 @@ Kurt_SelectQuantity:
 	ld hl, .MenuDataHeader
 	call LoadMenuHeader
 	call MenuBox
-	call ApplyTilemap
+	call .PlaceApricornName
+	call .PlaceApricornQuantity
+	call CopyTilemapAtOnce
 .loop
 	ld a, TRANSFER_TILEMAP
 	ldh [hBGMapMode], a
-	call MenuBox
-	call .PlaceApricornName
 	call .PlaceApricornQuantity
 	call UpdateSprites
 	farcall BuySellToss_InterpretJoypad
@@ -154,8 +156,8 @@ Kurt_SelectQuantity:
 	ld a, [wCurItem]
 	ld [wNamedObjectIndex], a
 	call GetApricornName
-	rst PlaceString
-	ret
+	lb bc, KURT_APRICORN_TILE, NARROW_MAIL_CELLS
+	jmp PlaceMenuLabel
 
 .PlaceApricornQuantity:
 	call MenuBoxCoord2Tile
