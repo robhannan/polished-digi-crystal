@@ -4600,11 +4600,8 @@ BattleMenuPKMN_Loop:
 
 .set_carry
 	scf
-	jmp CloseNarrowMenu
-
 .clear_carry
-	and a
-	jmp CloseNarrowMenu
+	farjp ClosePartyNarrowMenu
 
 .MenuHeader:
 	db MENU_BACKUP_TILES

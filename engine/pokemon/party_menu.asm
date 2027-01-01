@@ -225,14 +225,17 @@ BT_PartySelect:
 	call GetPartyParamLocationAndValue
 	bit MON_IS_EGG_F, a
 	ld hl, .BannedMenuHeader
-	jmp nz, BT_DisplayMenu
+	jr nz, .DisplayMenu
 
 	; Check if mon is banned
 	ld a, [wCurPartyMon]
 	call BT_CheckEnterState
 	ld hl, .MenuHeader
-	jmp nc, BT_DisplayMenu
+	jr nc, .DisplayMenu
 	ld hl, .BannedMenuHeader
+.DisplayMenu:
+	ld a, MENU_TILES_SCREEN
+	ld [wMenuTileSet], a
 	jmp BT_DisplayMenu
 
 .Enter:
@@ -286,7 +289,7 @@ BT_PartySelect:
 	jmp .loop
 
 .MenuHeader:
-	db $00 ; flags
+	db MENU_BACKUP_TILES
 	menu_coords 10, 11, 19, 17
 	dw .MenuData
 	db 1 ; default option
@@ -299,7 +302,7 @@ BT_PartySelect:
 	db "Cancel@"
 
 .BannedMenuHeader:
-	db $00 ; flags
+	db MENU_BACKUP_TILES
 	menu_coords 10, 13, 19, 17
 	dw .BannedMenuData
 	db 1 ; default option
@@ -337,7 +340,7 @@ BT_ConfirmPartySelection:
 
 .YesNoMenuHeader:
 ; the regular yes/no prompt position is unsuitable, so make our own here
-	db $00 ; flags
+	db MENU_BACKUP_TILES
 	menu_coords 14, 13, 19, 17
 	dw .YesNoMenuData
 	db 1 ; default option
@@ -349,19 +352,19 @@ BT_ConfirmPartySelection:
 	db NO_TILE, NO_TILE + 1, "@"
 
 BT_DisplayMenu:
-	call CopyMenuHeader
 	xor a
 	assert NO_BG_MAP_TRANSFER == 0
 	ldh [hBGMapMode], a
+	call LoadMenuHeader
 	call MenuBox
 	call UpdateSprites
 	call PlaceVerticalMenuItems
-	call ApplyTilemapInVBlank
+	call ShowNarrowMenu
 	call CopyMenuData2
 	ld a, [wMenuDataFlags]
 	bit 7, a
 	scf
-	ret z
+	jr z, ClosePartyNarrowMenu
 	call InitVerticalMenuCursor
 	ld hl, w2DMenuFlags1
 	set 6, [hl]
@@ -371,8 +374,20 @@ BT_DisplayMenu:
 	ldh a, [hJoyPressed]
 	and a ; clear carry
 	bit B_PAD_B, a
-	ret z
+	jr z, ClosePartyNarrowMenu
 	scf
+	; fallthrough
+
+ClosePartyNarrowMenu:
+; Like CloseNarrowMenu, but the prompt is printed again after this, so don't show the old
+; one for a moment. Preserves af.
+	push af
+	call ExitMenu
+	hlcoord 1, 15
+	lb bc, 2, 18
+	call ClearBox
+	call ShowNarrowMenu
+	pop af
 	ret
 
 BT_CheckEnterState:
