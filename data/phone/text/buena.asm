@@ -1,35 +1,33 @@
 BuenaPhoneMorningAnswerText:
-	text "Hi, this is Buena…"
+	text "Good morning, <PLAYER>!"
 
-	para "Oh! Good morning, <PLAYER>!"
+	para "It's Buena. Sorry for any typos."
 
 	para "I'm kind of foggy in the"
 	line "morning…"
 	done
 
 BuenaPhoneDayAnswerText:
-	text "Hi, this is Buena… Oh!"
-	line "Hi, <PLAYER>!"
+	text "Hi, <PLAYER>! It's Buena!"
 
-	para "Do you tune into Buena's show?"
+	para "Thanks for writing! Do you tune"
+	line "into Buena's show?"
 	done
 
 BuenaPhoneMidnightAnswerText:
-	text "This is Buena."
+	text "This is Buena's automatic reply."
 
-	para "I can't come to the phone"
-	line "right now."
+	para "I can't answer my mail right now."
 
-	para "If you want to chat, tune into"
-	line "Buena's Password on the radio"
+	para "If you want to hear me, tune"
+	line "into Buena's Password"
 
-	para "and give me a call after"
-	line "midnight!"
+	para "on the radio and write to me"
+	line "again after midnight!"
 	done
 
 BuenaPhoneNiteAnswerText:
-	text "Hi, this is Buena… Oh!"
-	line "Hi, <PLAYER>!"
+	text "Hi, <PLAYER>! It's Buena!"
 
 	para "I just got off work."
 
@@ -40,8 +38,8 @@ BuenaPhoneMorningText:
 	text "<PLAYER>!"
 	line "Hi, it's Buena!"
 
-	para "I got up early, so I decided"
-	line "to call!"
+	para "I got up early, so I decided to"
+	line "write to you!"
 	done
 
 BuenaPhoneDayText:
@@ -62,7 +60,8 @@ BuenaPhoneNiteText:
 	text "<PLAYER>!"
 	line "Hi, it's Buena!"
 
-	para "I couldn't sleep, so I called you."
+	para "I couldn't sleep, so I'm writing"
+	line "to you."
 	done
 
 BuenaPhoneRocketText:
@@ -73,7 +72,7 @@ BuenaPhoneRocketText:
 	para "Aiyee!"
 
 	para "This isn't the time for me to be"
-	line "cracking silly gag greetings!"
+	line "typing silly gag greetings!"
 
 	para "The Radio Tower is in"
 	line "deep trouble!"
@@ -93,7 +92,7 @@ BuenaPhoneWentOutWithBenText:
 	line "I do?"
 
 	para "…Oops, I have to get ready for"
-	line "my show! I'll catch you later!"
+	line "my show! I'll write again later!"
 	done
 
 BuenaPhoneReceptionistText:
@@ -109,7 +108,7 @@ BuenaPhoneReceptionistText:
 
 	para "Isn't that fun to know?"
 
-	para "Catch you later!"
+	para "Write back soon!"
 	done
 
 BuenaPhoneLuckyNumberShowText:
@@ -123,7 +122,7 @@ BuenaPhoneLuckyNumberShowText:
 	para "so he vows to keep the show on"
 	line "the air till he does."
 
-	para "Let's chat again!"
+	para "Write back soon!"
 	done
 
 BuenaPhoneStressedFromWorkText:
@@ -137,16 +136,17 @@ BuenaPhoneStressedFromWorkText:
 
 	para "This won't do…"
 
-	para "Huh? What's the weight?"
+	para "You want to know the weight?"
 
 	para "This has to be a total secret!"
 
 	para "Mary weighs…"
 
-	para "Aiyee! M-Mary!"
+	para "Aiyee! Mary's reading over"
+	line "my shoulder!"
 
-	para "Uh… Um… I… Sorry, wrong"
-	line "number!"
+	para "Uh… Um… Please forget this!"
+	line "This mail wasn't for you!"
 	done
 
 BuenaPhoneProfessorOakText:
@@ -163,29 +163,30 @@ BuenaPhoneProfessorOakText:
 
 	para "I'm going to chat him up again!"
 
-	para "Catch you later!"
+	para "I'll write you later!"
 	done
 
 BuenaPhoneGotAColdText:
-	text "…Cough, cough!"
+	text "…Achoo! Sniffle…"
 
-	para "Uhm sorry uh got uh code"
-	line "dite now."
+	para "I've got a cold, and my voice is"
+	line "all but gone!"
 
-	para "Buh uma pro so uh hav to cover"
-	line "id ub so no un notice"
+	para "But I'm a pro,"
 
-	para "while uhm on air."
+	para "so I have to cover it up so no"
+	line "one notices while I'm on air."
 
-	para "Uh fidz muh voice now."
+	para "It's a good thing I can"
+	line "still type!"
 
 	para "I'll catch you on the fly. This"
 	line "has been Buena!"
 	done
 
 BuenaPhoneRadioCardQuestionsText:
-	text "Hey, <PLAYER>."
-	line "You won that Radio Card"
+	text "Hey, <PLAYER>. You won that"
+	line "Radio Card"
 
 	para "by beating the quiz at the"
 	line "reception desk, didn't you?"
@@ -195,7 +196,7 @@ BuenaPhoneRadioCardQuestionsText:
 
 	para "…Were they too easy for you?"
 
-	para "Well, let's chat again!"
+	para "Well, write back soon!"
 	done
 
 BuenaPhonePikachuFanClubText:
@@ -222,7 +223,7 @@ BuenaPhonePikachuFanClubText:
 
 	para "Anyway, back to work for me!"
 
-	para "Let's chat again!"
+	para "Write back soon!"
 	done
 
 BuenaPhoneRadioTowerDirectorText:
@@ -266,12 +267,12 @@ BuenaPhoneWhenDoYouRelaxText:
 
 	para "…… …… ……"
 
-	para "…… …… ……Zzz"
+	para "…… zzzzzzzzzzz"
 
-	para "Oops,"
+	para "Oops, I drifted off on the keys"
+	line "just thinking about it!"
 
-	para "I drifted off just thinking about"
-	line "it! How, uh… embarrassing!"
+	para "How, uh… embarrassing!"
 
 	para "Please forget this happened!"
 	line "Later!"
@@ -281,7 +282,7 @@ BuenaPhoneStarterPokemonText:
 	text "<PLAYER>, what was the first"
 	line "#mon you ever caught?"
 
-	para "…Oh, really?"
+	para "Tell me when you write back!"
 
 	para "I've seen lots of #mon"
 	line "around,"
@@ -303,7 +304,7 @@ BuenaPhoneStarterPokemonText:
 	para "so she traded with a fan for"
 	line "a Gabumon."
 
-	para "Let's chat about #mon again!"
+	para "Let's write about #mon again!"
 
 	para "Bye-bye!"
 	done
@@ -331,11 +332,11 @@ BuenaPhoneCompanyVacationText:
 BuenaPhoneBenAndFernText:
 	text "Did you know…?"
 
-	para "Ben and Fern talk on the phone"
-	line "for hours about what #mon"
+	para "Ben and Fern mail each other"
+	line "for hours about"
 
-	para "music they should play on"
-	line "different days of the week."
+	para "what #mon music to play on"
+	line "each day of the week."
 
 	para "One time,"
 
@@ -345,25 +346,25 @@ BuenaPhoneBenAndFernText:
 	para "So we ended up enduring Ben's"
 	line "silly, chilly,"
 
-	para "a willy-nilly jive-talking shtick"
-	line "for a while."
+	para "willy-nilly jive-talking shtick for"
+	line "a while."
 
-	para "Let's chat again!"
+	para "Write back soon!"
 	done
 
 BuenaPhoneGoingShoppingText:
 	text "I'm going shopping with Mary"
 	line "and Lily soon."
 
-	para "It'll be great if Goldenrod Dept."
+	para "It'll be great if Goldenrod"
+	line "Dept.Store has a sale"
 
-	para "Store has a sale on when"
-	line "we go…"
+	para "on when we go…"
 
 	para "<PLAYER>, maybe we can hook"
 	line "up too!"
 
-	para "Catch you later!"
+	para "I'll write you later!"
 	done
 
 BuenaPhoneFavoriteSlotMachineAnswerText:
@@ -377,11 +378,12 @@ BuenaPhoneFavoriteSlotMachineAnswerText:
 
 	para "It pays out a lot, I kid you not!"
 
-	para "Huh? Nuh-uh, it's my secret!"
+	para "Which one? Nuh-uh, it's"
+	line "my secret!"
 
 	para "You have to find it yourself!"
 
-	para "Catch you later!"
+	para "I'll write you later!"
 	done
 
 BuenaPhonePokegearAnswerText:
@@ -390,17 +392,15 @@ BuenaPhonePokegearAnswerText:
 	para "You use your D-Terminal to"
 	line "listen to the radio, right?"
 
-	para "I heard that you can even"
-	line "display town maps"
+	para "I only ever use mine for mail,"
 
-	para "with a D-Terminal."
+	para "but I heard that it can even"
+	line "display town maps."
 
 	para "I have a bad sense of direction,"
+	line "so that would be handy…"
 
-	para "so a D-Terminal would"
-	line "be handy…"
-
-	para "Anyway, thanks for calling!"
+	para "Anyway, thanks for writing!"
 	line "Later!"
 	done
 
@@ -413,5 +413,5 @@ BuenaPhoneCoopedUpInRadioTowerAnswerText:
 	para "you lose touch with the outside."
 	line "It can be boring."
 
-	para "Please call again!"
+	para "Please write again!"
 	done

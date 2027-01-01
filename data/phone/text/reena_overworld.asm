@@ -4,13 +4,14 @@ ReenaAskNumber1Text:
 	para "It's something to beat me, even"
 	line "by an unlikely fluke…"
 
-	para "I like you! Give me your number!"
+	para "I like you! Give me your"
+	line "mail address!"
 
 	para "You can be my practice partner!"
 	done
 
 ReenaAskNumber2Text:
-	text "Give me your phone number!"
+	text "Give me your mail address!"
 
 	para "You are going to be my"
 	line "practice partner!"
@@ -29,7 +30,7 @@ ReenaNumberDeclinedText:
 	done
 
 ReenaPhoneFullText:
-	text "What? Your phone list has"
+	text "What? Your address book has"
 	line "no room!"
 	done
 

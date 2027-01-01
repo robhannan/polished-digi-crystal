@@ -110,7 +110,7 @@ BrentSorryImTooBusyText:
 
 	para "Sorry, but I'm too busy for you."
 
-	para "I'll call when I have time."
+	para "I'll write when I have time."
 	done
 
 BrentReminderText:

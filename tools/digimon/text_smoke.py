@@ -1085,48 +1085,70 @@ def items(game):
 def phone(game):
 	game.set('wSpecialPhoneCallID', PHONE['SPECIALCALL_WORRIED'])
 	game.hit('left', 20)
-	game.wait(lambda: game.box, 900, 'the call')
+	game.wait(lambda: game.box, 900, 'the mail')
 	game.mash(lambda: game.cursor_at('Yes'), what='the question')
 	game.snap('question')
 	game.press('a')
-	game.mash(game.on_map, what='the call to end')
+	game.mash(game.on_map, what='the mail to close')
 	game.hit('right', 20)
 	game.tick(60)
-	return 'Hello?', 'Should I save it?'
+	return "it's Mom.", 'Should I save it?'
 
 
 def pokegear(game):
-	"""The clock, phone and radio, where the text palette belongs to the town map."""
+	"""The clock, mail and radio, where the text palette belongs to the town map."""
+	def back():
+		return game.record.now[14][0].startswith('Read or')
+
 	game.set('wStatusFlags', game.get('wStatusFlags') | 1)  # has the Pokédex, so the Pokégear is third
 	game.poke('wPokegearFlags', 0xff)
+	# Jack writes as soon as he can. It doesn't stop the player.
+	game.poke('wPhoneList', 1 << PHONE['PHONE_MOM'] - 1 | 1 << PHONE['PHONE_SCHOOLBOY_JACK'] - 1)
+	for _ in range(40):
+		if game.get('wUnreadMail'):
+			break
+		game.set('wReceiveCallDelay_MinsRemaining', 0)
+		game.tick(2)
+	if game.get('wUnreadMail') != 1 << PHONE['PHONE_SCHOOLBOY_JACK'] - 1:
+		raise Failure('no mail from Jack')
+	game.tick(40)
+	game.snap('mail arrives')
+	game.tick(120)
 	game.press('start', after=60)
 	game.press('down', 'down', 'a')
 	game.wait(lambda: 'exit.' in game.screen_text()[16], what='the clock')
 	game.tick(30)
 	game.snap('clock')
 	game.check_rows([r'(Sun|Mon|Tues|Wednes|Thurs|Fri|Satur)day.*(Morning|Day|Evening|Night)', r'Press any button to exit\.'])
-	# Jack can only be added now, or he might call first.
-	game.poke('wPhoneList', 1 << PHONE['PHONE_MOM'] - 1 | 1 << PHONE['PHONE_SCHOOLBOY_JACK'] - 1)
 	game.press('right', after=120)
 	game.snap('map')
 	game.check_rows([r'New Bark Town'])
 	game.press('right')
-	game.wait('to call?')
+	game.wait('to whom?')
 	game.tick(30)
-	game.snap('phone')
-	game.check_rows([r'Contacts', r'Jack.*Schoolboy'])
+	game.snap('mail')
+	game.check_rows([r'Mail.*1 new', r'Jack.*Schoolboy'])
 	game.press('down')
 	game.press('a', after=60)
-	game.snap('phone menu')
+	game.snap('unread mail')
+	game.choose('Read')
+	game.tick(60)
+	game.mash(back, what='the mail')
+	game.tick(30)
+	game.snap('read mail')
+	if game.get('wUnreadMail') or any('new' in row for row in game.screen_text()):
+		raise Failure('the mail is still unread')
+	game.press('a', after=60)
+	game.snap('mail menu')
 	game.choose('Delete')
 	game.mash(lambda: game.cursor_at('Yes'), what='the question')
 	game.snap('delete')
 	game.press('a', after=60)
 	game.press('up')
 	game.press('a', after=60)
-	game.choose('Call')
-	game.mash(lambda: 'Click!' in game.record.text(), what='the call')
-	game.wait(lambda: game.record.now[14][0].startswith('Whom'), what='the phone card')
+	game.choose('Write')
+	game.wait('reply!')
+	game.mash(back, what='the reply')
 	game.press('right', after=120)
 	game.snap('radio')
 	for _ in range(40):
@@ -1137,7 +1159,7 @@ def pokegear(game):
 	game.snap('station')
 	game.check_rows([r'Station.*Tune', r"On air.*Oak's Digimon Talk"])
 	game.leave()
-	return 'Whom do you want to call?', 'Click!',
+	return 'Read or write to whom?', 'Sending the mail……', "You've got a reply!", 'Mail already?'
 
 
 def pc(game):

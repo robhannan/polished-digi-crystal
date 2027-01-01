@@ -11,8 +11,8 @@ JoseAskNumber1Text:
 	para "I could share if it gets"
 	line "some more."
 
-	para "What's your phone number?"
-	line "I'll call."
+	para "What's your mail address? I'll"
+	line "write you."
 
 	para "Don't expect a whole lot, OK?"
 	done
@@ -23,12 +23,12 @@ JoseAskNumber2Text:
 	para "I could share if Hagurumon goes"
 	line "and gets more."
 
-	para "What's your phone number?"
-	line "I'll call."
+	para "What's your mail address? I'll"
+	line "write you."
 	done
 
 JoseNumberAcceptedText:
-	text "I'll call you as soon as I get"
+	text "I'll write you as soon as I get"
 	line "something pretty."
 	done
 
@@ -38,7 +38,7 @@ JoseNumberDeclinedText:
 	done
 
 JosePhoneFullText:
-	text "Huh? Your phone list is full."
+	text "Huh? Your address book is full."
 	done
 
 JoseRematchText:

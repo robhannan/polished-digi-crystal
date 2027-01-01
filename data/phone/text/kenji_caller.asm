@@ -1,5 +1,5 @@
 KenjiHangUpText:
-	text "Anyway, we'll chat again!"
+	text "Anyway, I'll write again!"
 	done
 
 KenjiRemainDedicatedText:
@@ -13,7 +13,7 @@ KenjiRemainDedicatedText:
 
 KenjiCallMeBackAnotherTimeText:
 	text "I'm in training now. I apologize,"
-	line "but call me back another time."
+	line "but write again another time."
 
 	para "Oooooaaarrrgh!"
 	done
@@ -21,10 +21,10 @@ KenjiCallMeBackAnotherTimeText:
 KenjiIllHaveTimeToChatTomorrowText:
 	text "I apologize,"
 
-	para "but I don't have time to chat"
+	para "but I don't have time to write"
 	line "while I am in training!"
 
-	para "I'll have time to chat tomorrow!"
+	para "I'll have time to write tomorrow!"
 
 	para "Yiiihah!"
 	done

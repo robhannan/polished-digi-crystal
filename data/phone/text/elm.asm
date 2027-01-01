@@ -1,5 +1,5 @@
 ElmPhoneStartText:
-	text "Hello, <PLAYER>?"
+	text "Hello, <PLAYER>!"
 
 	para "Try not to overdo it."
 
@@ -8,14 +8,14 @@ ElmPhoneStartText:
 	done
 
 ElmPhoneSawMrPokemonText:
-	text "Hello, <PLAYER>?"
+	text "Hello, <PLAYER>!"
 
-	para "Did you meet Mr. #mon?"
-	line "Great! Come back safely!"
+	para "So you met Mr. #mon? Great!"
+	line "Come back safely!"
 	done
 
 ElmPhonePokemonStolenText:
-	text "<PLAYER>? I'm very upset now."
+	text "<PLAYER>, I'm very upset now."
 
 	para "We had a #mon stolen"
 	line "from here."
@@ -24,7 +24,7 @@ ElmPhonePokemonStolenText:
 	prompt
 
 ElmPhoneCheckingEggText:
-	text "Hello, <PLAYER>?"
+	text "Hello, <PLAYER>!"
 
 	para "We're checking the Egg now."
 
@@ -33,7 +33,7 @@ ElmPhoneCheckingEggText:
 	prompt
 
 ElmPhoneAssistantText:
-	text "Hello, <PLAYER>?"
+	text "Hello, <PLAYER>!"
 
 	para "Did you see my assistant?"
 
@@ -42,26 +42,26 @@ ElmPhoneAssistantText:
 	done
 
 ElmPhoneEggUnhatchedText:
-	text "Hello, <PLAYER>?"
+	text "Hello, <PLAYER>!"
 
 	para "How's the Egg? Has anything"
 	line "changed?"
 
-	para "If anything happens, please call."
+	para "If anything happens, please"
+	line "write to me."
 	prompt
 
 ElmPhoneEggHatchedText:
-	text "Hello, <PLAYER>? How is"
-	line "the Egg?"
+	text "Hello, <PLAYER>!"
 
-	para "What? It hatched? Wow! What"
-	line "kind of #mon is it?"
+	para "What? The Egg hatched? Wow!"
+	line "What kind of #mon is it?"
 
 	para "Please come show me now!"
 	prompt
 
 ElmPhoneDiscovery1Text:
-	text "Hello, <PLAYER>?"
+	text "Hello, <PLAYER>!"
 
 	para "I just made a new discovery."
 
@@ -70,7 +70,7 @@ ElmPhoneDiscovery1Text:
 	prompt
 
 ElmPhoneDiscovery2Text:
-	text "Hello, <PLAYER>?"
+	text "Hello, <PLAYER>!"
 
 	para "It's still a mystery what kinds"
 	line "of moves hatched #mon have."
@@ -79,7 +79,7 @@ ElmPhoneDiscovery2Text:
 	prompt
 
 ElmPhonePokerusText:
-	text "Hello, <PLAYER>?"
+	text "Hello, <PLAYER>!"
 
 	para "I discovered an odd thing."
 
@@ -104,8 +104,8 @@ ElmPhonePokerusText:
 	done
 
 ElmPhoneDisasterText:
-	text "H-hello? <PLAYER>? It's"
-	line "a disaster!"
+	text "<PLAYER>! Please read this"
+	line "right away! It's a disaster!"
 
 	para "Uh, um, it's just terrible!"
 
@@ -115,7 +115,7 @@ ElmPhoneDisasterText:
 	done
 
 ElmPhoneEggAssistantText:
-	text "Hello, <PLAYER>? We discovered"
+	text "Hello, <PLAYER>! We discovered"
 	line "something about the Egg!"
 
 	para "My assistant is at the #mon"
@@ -128,7 +128,7 @@ ElmPhoneRocketText:
 	text "<PLAYER>, how are things"
 	line "going?"
 
-	para "I called because something"
+	para "I'm writing because something"
 	line "weird is happening"
 
 	para "with the radio broadcasts."
@@ -148,7 +148,7 @@ ElmPhoneRocketText:
 	done
 
 ElmPhoneGiftText:
-	text "Hello, <PLAYER>?"
+	text "Hello, <PLAYER>!"
 
 	para "I have something here for you."
 

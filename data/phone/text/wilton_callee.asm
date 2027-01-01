@@ -1,28 +1,25 @@
 WiltonAnswerPhoneText:
-	text "Hello, you have reached"
-	line ""
+	text "Ah, <PLAYER>."
+
+	para "Your mail has reached "
 	text_ram wStringBuffer3
 	text "…"
-
-	para "Ah, <PLAYER>."
 	done
 
 WiltonAnswerPhoneDayText:
-	text "Hello, you have reached"
-	line ""
+	text "Ah, <PLAYER>, is it?"
+
+	para "Your mail has reached "
 	text_ram wStringBuffer3
 	text "…"
-
-	para "Ah, <PLAYER>, is it?"
 	done
 
 WiltonAnswerPhoneNiteText:
-	text "Hello, you have reached"
-	line ""
+	text "Ah, if it isn't <PLAYER>."
+
+	para "Your mail has reached "
 	text_ram wStringBuffer3
 	text "…"
-
-	para "Ah, if it isn't <PLAYER>."
 	done
 
 WiltonGreetText:
@@ -38,7 +35,7 @@ WiltonGreetDayText:
 	text_ram wStringBuffer3
 	text "…"
 
-	para "Can you talk now?"
+	para "Can you spare a minute?"
 	done
 
 WiltonGreetNiteText:
@@ -46,7 +43,7 @@ WiltonGreetNiteText:
 	text_ram wStringBuffer3
 	text "…"
 
-	para "Sorry for calling so late."
+	para "Sorry for writing so late."
 	done
 
 WiltonGenericText:

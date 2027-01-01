@@ -997,11 +997,6 @@ MACRO askforphonenumber
 	db \1 ; number
 ENDM
 
-	const hangup_command
-MACRO hangup
-	db hangup_command
-ENDM
-
 	const describedecoration_command
 MACRO describedecoration
 	db describedecoration_command

@@ -1,28 +1,25 @@
 HueyAnswerPhoneText:
-	text "Yeah, this is"
-	line ""
+	text "Yeah, this is "
 	text_ram wStringBuffer3
 	text "."
 
-	para "Huh? What's up, <PLAYER>?"
+	para "Nice mail! What's up, <PLAYER>?"
 	done
 
 HueyAnswerPhoneDayText:
-	text "Yeah, this is"
-	line ""
+	text "Yeah, this is "
 	text_ram wStringBuffer3
 	text "."
 
-	para "Huh? What's up <PLAYER>?"
+	para "Nice mail! What's up, <PLAYER>?"
 	done
 
 HueyAnswerPhoneNiteText:
-	text "Yeah, this is"
-	line ""
+	text "Yeah, this is "
 	text_ram wStringBuffer3
 	text "."
 
-	para "Huh? What's up <PLAYER>?"
+	para "Nice mail! What's up, <PLAYER>?"
 	done
 
 HueyGreetText:
@@ -31,8 +28,7 @@ HueyGreetText:
 
 	para "It's me, "
 	text_ram wStringBuffer3
-	text "!"
-	line "How's it going?"
+	text "! How's it going?"
 	done
 
 HueyGreetDayText:
@@ -41,16 +37,13 @@ HueyGreetDayText:
 
 	para "It's me, "
 	text_ram wStringBuffer3
-	text "!"
-	line "How's it going?"
+	text "! How's it going?"
 	done
 
 HueyGreetNiteText:
-	text "Yo, <PLAYER>!"
-	line "Were you asleep?"
+	text "Yo, <PLAYER>! Are you asleep?"
 
 	para "It's me, "
 	text_ram wStringBuffer3
-	text "!"
-	line "How's it going?"
+	text "! How's it going?"
 	done

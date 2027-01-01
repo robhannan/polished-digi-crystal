@@ -67,7 +67,8 @@ ViridianSchoolHouseGameBoyKidScript:
 	end
 
 ViridianSchoolHouseGameBoyKidText:
-	text "I'm taking notes on my phone!"
+	text "I'm taking notes on my"
+	line "D-Terminal!"
 
 	para "I'm not goofing off! Really!"
 	done

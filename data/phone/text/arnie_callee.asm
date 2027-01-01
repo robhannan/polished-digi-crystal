@@ -1,55 +1,49 @@
 ArnieAnswerPhoneText:
-	text "Yeah, hello."
-	line "This is "
-	text_ram wStringBuffer3
-	text "."
+	text "Yo, <PLAYER>! Good morning!"
 
-	para "…Huh, <PLAYER>? Yo!"
+	para ""
+	text_ram wStringBuffer3
+	text " here. I got your mail!"
 	done
 
 ArnieAnswerPhoneDayText:
-	text "Yeah, hello, you got"
-	line ""
-	text_ram wStringBuffer3
-	text "."
+	text "Yo, <PLAYER>!"
 
-	para "…Huh, <PLAYER>? Yo!"
+	para ""
+	text_ram wStringBuffer3
+	text " here. I got your mail!"
 	done
 
 ArnieAnswerPhoneNiteText:
-	text "Yeah, hello, you got"
-	line ""
-	text_ram wStringBuffer3
-	text "."
+	text "Yo, <PLAYER>!"
 
-	para "…Huh, <PLAYER>? Yo!"
+	para ""
+	text_ram wStringBuffer3
+	text " here. I got your mail!"
 	done
 
 ArnieGreetText:
-	text "Yeah, hello?"
-	line ""
+	text "Yo, it's "
 	text_ram wStringBuffer3
-	text " calling."
+	text "!"
 
 	para "What are you up to, <PLAYER>?"
 	done
 
 ArnieGreetDayText:
-	text "Yeah, hello?"
-	line ""
+	text "Yo, it's "
 	text_ram wStringBuffer3
-	text " calling."
+	text "!"
 
 	para "Where are you now, <PLAYER>?"
 	done
 
 ArnieGreetNiteText:
-	text "Yeah, hello?"
-	line ""
+	text "Yo, it's "
 	text_ram wStringBuffer3
-	text " calling."
+	text "!"
 
-	para "Are you awake now, <PLAYER>?"
+	para "Are you awake, <PLAYER>?"
 	done
 
 ArnieGenericText:

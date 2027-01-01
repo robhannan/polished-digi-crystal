@@ -10,13 +10,13 @@ DanaAskNumber1Text:
 	para "Next time, I can share some if"
 	line "you want."
 
-	para "Let me get your phone number."
+	para "Let me get your mail address."
 	done
 
 DanaAskNumber2Text:
 	text "I'll share my gifts with you."
 
-	para "Let me get your phone number."
+	para "Let me get your mail address."
 	done
 
 DanaNumberAcceptedText:
@@ -35,7 +35,8 @@ DanaNumberDeclinedText:
 	done
 
 DanaPhoneFullText:
-	text "But your phone's out of memory!"
+	text "But your D-Terminal's out"
+	line "of memory!"
 	done
 
 DanaRematchText:

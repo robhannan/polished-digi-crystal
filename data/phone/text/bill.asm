@@ -20,10 +20,8 @@ BillPhoneNiteGreetingText:
 	done
 
 BillPhoneGenericText:
-	text "Who's calling?"
-
-	para "<PLAYER>, is it? Hang on"
-	line "a sec…"
+	text "I got your mail, <PLAYER>! Let"
+	line "me check on your Boxes…"
 
 	para "……"
 	line "……"
@@ -56,7 +54,7 @@ BillPhoneFullText:
 	prompt
 
 BillPhoneNewlyFullText:
-	text "Hi, <PLAYER>?"
+	text "Hi, <PLAYER>!"
 	line "It's me, Bill!"
 
 	para "Thanks for using my Storage"
@@ -96,10 +94,10 @@ BillCallMeToSwitch:
 	prompt
 
 BillPhoneSecondBadgeText:
-	text "Hey there, trainers!"
-	line "It's me, Bill!"
+	text "Hey there, trainers! It's"
+	line "me, Bill!"
 
-	para "I'm just calling to warn y'all"
+	para "I'm just writing to warn y'all"
 	line "about Wonder Trading."
 
 	para "The machine has been"

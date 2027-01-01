@@ -3,7 +3,8 @@ JoeyAnswerPhoneText:
 	text_ram wStringBuffer3
 	text " here!"
 
-	para "Oh, <PLAYER>? You doing well?"
+	para "Cool, mail from <PLAYER>! You"
+	line "doing well?"
 	done
 
 JoeyAnswerPhoneDayText:
@@ -11,7 +12,8 @@ JoeyAnswerPhoneDayText:
 	text_ram wStringBuffer3
 	text " here!"
 
-	para "Oh, <PLAYER>? You doing well?"
+	para "Cool, mail from <PLAYER>! You"
+	line "doing well?"
 	done
 
 JoeyAnswerPhoneNiteText:
@@ -19,7 +21,8 @@ JoeyAnswerPhoneNiteText:
 	text_ram wStringBuffer3
 	text " here!"
 
-	para "Oh, <PLAYER>? You doing well?"
+	para "Cool, mail from <PLAYER>! You"
+	line "doing well?"
 	done
 
 JoeyGreetText:
@@ -28,8 +31,7 @@ JoeyGreetText:
 
 	para "This is "
 	text_ram wStringBuffer3
-	text ","
-	line "got a minute?"
+	text ", got a minute?"
 	done
 
 JoeyGreetDayText:
@@ -37,8 +39,7 @@ JoeyGreetDayText:
 
 	para "This is "
 	text_ram wStringBuffer3
-	text "."
-	line "Got a minute?"
+	text ". Got a minute?"
 	done
 
 JoeyGreetNiteText:
@@ -47,8 +48,7 @@ JoeyGreetNiteText:
 
 	para "This is "
 	text_ram wStringBuffer3
-	text ","
-	line "got a minute?"
+	text ", got a minute?"
 	done
 
 JoeyGenericText:

@@ -1,15 +1,15 @@
 JoeyAskNumber1Text:
 	text "Listen, can I get your"
-	line "phone number?"
+	line "mail address?"
 
-	para "I'll ring you for some battles."
+	para "I'll write you for some battles."
 
 	para "I'm a rookie too, so I think it'd"
 	line "be a good motivator."
 	done
 
 JoeyAskNumber2Text:
-	text "Can I get your phone number?"
+	text "Can I get your mail address?"
 
 	para "I don't want to lose against"
 	line "you!"
@@ -18,8 +18,8 @@ JoeyAskNumber2Text:
 	done
 
 JoeyNumberAcceptedText:
-	text "I'll ring you whenever I get the"
-	line "urge to battle!"
+	text "I'll write you whenever I get"
+	line "the urge to battle!"
 	done
 
 JoeyNumberDeclinedText:
@@ -29,7 +29,8 @@ JoeyNumberDeclinedText:
 	done
 
 JoeyPhoneFullText:
-	text "Huh, what? Your phone's full."
+	text "Huh, what? Your D-Terminal's"
+	line "full."
 	done
 
 JoeyTopPercentageText: ; TODO: use this text from HGSS

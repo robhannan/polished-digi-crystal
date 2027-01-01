@@ -1,30 +1,28 @@
 BethAnswerPhoneText:
-	text "Hello, this is"
-	line ""
+	text "Good morning, <PLAYER>."
+
+	para "This is "
 	text_ram wStringBuffer3
-	text "."
-	para "Oh, <PLAYER>."
-	line "Good morning."
-	para ""
+	text ". Thanks"
+	line "for writing!"
 	done
 
 BethAnswerPhoneDayText:
-	text "Hello, this is"
-	line ""
-	text_ram wStringBuffer3
-	text "."
+	text "Hi, <PLAYER>."
 
-	para "Oh. Hi, <PLAYER>."
+	para "This is "
+	text_ram wStringBuffer3
+	text ". Thanks"
+	line "for writing!"
 	done
 
 BethAnswerPhoneNiteText:
-	text "Hello, this is"
-	line ""
-	text_ram wStringBuffer3
-	text "."
+	text "Good evening, <PLAYER>."
 
-	para "Oh, <PLAYER>."
-	line "Good evening."
+	para "This is "
+	text_ram wStringBuffer3
+	text ". Thanks"
+	line "for writing!"
 	done
 
 BethGreetText:
@@ -32,13 +30,12 @@ BethGreetText:
 
 	para "This is "
 	text_ram wStringBuffer3
-	text "."
-	line "Were you sleeping?"
+	text ". I hope this"
+	line "didn't wake you."
 	done
 
 BethGreetDayText:
-	text "<PLAYER>, hi!"
-	line "This is "
+	text "<PLAYER>, hi! This is "
 	text_ram wStringBuffer3
 	text "."
 
@@ -46,14 +43,14 @@ BethGreetDayText:
 	done
 
 BethGreetNiteText:
-	text "Hi, <PLAYER>."
-	line "Good evening."
+	text "Hi, <PLAYER>. Good evening."
 
 	para "This is "
 	text_ram wStringBuffer3
 	text "."
 
-	para "I hope you were awake."
+	para "I hope you're awake to"
+	line "read this."
 	done
 
 BethGenericText:

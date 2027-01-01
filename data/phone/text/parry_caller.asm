@@ -41,7 +41,7 @@ ParryBattleRematchText:
 	done
 
 ParryHangUpText:
-	text "OK, give me a call again!"
+	text "OK, write me again!"
 	done
 
 ParryBattleWithMeText:

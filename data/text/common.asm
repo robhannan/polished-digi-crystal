@@ -1078,7 +1078,7 @@ _JustSawSomeRareMonText::
 	text_ram wStringBuffer2
 	text "."
 
-	para "I'll call you if I see another"
+	para "I'll write you if I see another"
 	line "rare #mon, OK?"
 	prompt
 
@@ -3506,29 +3506,15 @@ _SlotsDarnText::
 	text "Darn!"
 	done
 
-SECTION "_PhoneWrongNumberText", ROMX
-_PhoneWrongNumberText::
-	text "Huh? Sorry, wrong number!"
-	done
-
-SECTION "_PhoneClickText", ROMX
-_PhoneClickText::
-	text "Click!"
-	done
-
-SECTION "_PhoneEllipseText", ROMX
-_PhoneEllipseText::
-	text "……"
-	done
-
 SECTION "_PhoneOutOfAreaText", ROMX
 _PhoneOutOfAreaText::
-	text "That number is out of the area."
+	text "The mail wasn't delivered…"
 	done
 
 SECTION "_PhoneJustTalkToThemText", ROMX
 _PhoneJustTalkToThemText::
-	text "Just go talk to that person!"
+	text "No need to write! Just go talk"
+	line "to that person!"
 	done
 
 SECTION "_PasswordAskResetText", ROMX
@@ -3669,25 +3655,30 @@ _CardFlipDarnText::
 	text "Darn…"
 	done
 
-SECTION "_GearEllipseText", ROMX
-_GearEllipseText::
-	text "……"
+SECTION "_GearSendingMailText", ROMX
+_GearSendingMailText::
+	text "Sending the mail……"
+	done
+
+SECTION "_GearReplyText", ROMX
+_GearReplyText::
+	text "You've got a reply!"
 	done
 
 SECTION "_GearOutOfServiceText", ROMX
 _GearOutOfServiceText::
-	text "You're out of the service area."
+	text "There's no signal here, so the"
+	line "mail can't be sent."
 	prompt
 
-SECTION "_PokegearAskWhoCallText", ROMX
-_PokegearAskWhoCallText::
-	text "Whom do you want to call?"
+SECTION "_PokegearAskWhoWriteText", ROMX
+_PokegearAskWhoWriteText::
+	text "Read or write to whom?"
 	done
 
 SECTION "_PokegearAskDeleteText", ROMX
 _PokegearAskDeleteText::
-	text "Delete this stored phone"
-	line "number?"
+	text "Delete this mail address?"
 	done
 
 SECTION "_BuenaAskWhichPrizeText", ROMX

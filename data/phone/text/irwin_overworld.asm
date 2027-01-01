@@ -9,35 +9,35 @@ IrwinAskNumber1Text:
 	line "beat you!"
 
 	para "Would it be OK to get your"
-	line "number?"
+	line "mail address?"
 
 	para "I don't want to miss anything"
 	line "you do from now on!"
 	done
 
 IrwinAskNumber2Text:
-	text "You will tell me your phone"
-	line "number?"
+	text "You will tell me your mail"
+	line "address?"
 	done
 
 IrwinNumberAcceptedText:
-	text "Wow! Gee, thanks! Now I can call"
-	line "you anytime,"
+	text "Wow! Gee, thanks! Now I can"
+	line "write you anytime,"
 
 	para "whether anything's up or not."
 	line "You know, just to chat!"
 	done
 
 IrwinNumberDeclinedText:
-	text "Oh, but…"
-	line "I'm not dangerous!"
+	text "Oh, but… I'm not dangerous!"
 
-	para "I just want to call and chat"
-	line "about everything and nothing!"
+	para "I just want to write about"
+	line "everything and nothing!"
 	done
 
 IrwinPhoneFullText:
-	text "Your phone list is already full…"
+	text "Your address book is already"
+	line "full…"
 
 	para "You must be really popular…"
 	done

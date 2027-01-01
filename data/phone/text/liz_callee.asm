@@ -1,28 +1,25 @@
 LizAnswerPhoneText:
-	text "Hello, "
-	text_ram wStringBuffer3
-	line "speaking."
+	text "Good morning, <PLAYER>."
 
-	para "Oh, <PLAYER>."
-	line "Good morning."
+	para "It's "
+	text_ram wStringBuffer3
+	text ". I love getting mail!"
 	done
 
 LizAnswerPhoneDayText:
-	text "Hello, "
-	text_ram wStringBuffer3
-	line "speaking."
+	text "Oh, <PLAYER>. How are you?"
 
-	para "Oh, <PLAYER>."
-	line "How are you?"
+	para "It's "
+	text_ram wStringBuffer3
+	text ". I love getting mail!"
 	done
 
 LizAnswerPhoneNiteText:
-	text "Hello, "
-	text_ram wStringBuffer3
-	line "speaking."
+	text "Good evening, <PLAYER>."
 
-	para "Oh, <PLAYER>."
-	line "Good evening."
+	para "It's "
+	text_ram wStringBuffer3
+	text ". I love getting mail!"
 	done
 
 LizGreetText:
@@ -30,8 +27,8 @@ LizGreetText:
 
 	para "This is "
 	text_ram wStringBuffer3
-	text "."
-	line "Were you sleeping?"
+	text ". Did I"
+	line "wake you?"
 	done
 
 LizGreetDayText:
@@ -48,13 +45,12 @@ LizGreetNiteText:
 
 	para "This is "
 	text_ram wStringBuffer3
-	text "."
-	line "Are you awake?"
+	text ". Are you awake?"
 	done
 
 LizGenericText:
-	text "I had some time, so I called"
-	line "you."
+	text "I had some time, so I thought"
+	line "I'd write."
 
 	para "So anyway, how are your"
 	line "#mon?"

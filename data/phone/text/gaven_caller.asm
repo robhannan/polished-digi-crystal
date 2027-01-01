@@ -56,12 +56,12 @@ GavenBattleRematchText:
 	text_ram wStringBuffer5
 	text "."
 
-	para "Give me a shout when"
-	line "you're close."
+	para "Drop me a line when you're"
+	line "close."
 	done
 
 GavenHangUpText:
-	text "OK, I'll talk to you soon!"
+	text "OK, I'll write you soon!"
 	done
 
 GavenHangUpNotThursdayText:

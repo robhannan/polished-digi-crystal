@@ -10,30 +10,30 @@ AlanAskNumber1Text:
 	para "Next time I find something, I'll"
 	line "give it to you."
 
-	para "May I have your phone number?"
+	para "May I have your mail address?"
 	done
 
 AlanAskNumber2Text:
 	text "If I find something, it's yours."
 
-	para "So may I have your phone"
-	line "number?"
+	para "So may I have your mail"
+	line "address?"
 	done
 
 AlanNumberAcceptedText:
-	text "I'll call you as soon as I find"
+	text "I'll write you as soon as I find"
 	line "something. You can count on it!"
 	done
 
 AlanNumberDeclinedText:
 	text "Oh… I thought it would be a"
-	line "good break"
+	line "good break to write"
 
-	para "to call you when I'm studying…"
+	para "to you when I'm studying…"
 	done
 
 AlanPhoneFullText:
-	text "There's no room for my number."
+	text "There's no room for my address."
 	done
 
 AlanRematchText:

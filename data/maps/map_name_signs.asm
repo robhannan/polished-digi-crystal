@@ -8,6 +8,7 @@ Signs:
 	fardw RouteSignGFX
 	fardw WaterSignGFX
 	fardw BuildingSignGFX
+	fardw MailSignGFX
 	assert_table_length NUM_SIGNS
 
 SignPals:

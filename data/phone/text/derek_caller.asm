@@ -1,5 +1,5 @@
 DerekCheekPinchingText:
-	text "Listen to this."
+	text "Get this."
 
 	para "My "
 	text_ram wStringBuffer4
@@ -47,7 +47,7 @@ DerekLostAMonText:
 	done
 
 DerekHangUpText:
-	text "Well, let's talk again!"
+	text "Well, write back soon!"
 	done
 
 DerekBugCatchingContestText:

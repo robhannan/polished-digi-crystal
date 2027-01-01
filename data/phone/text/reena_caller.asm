@@ -55,7 +55,7 @@ ReenaBattleRematchText:
 	done
 
 ReenaHangUpText:
-	text "Fine, you may go."
+	text "Fine, that is all."
 	done
 
 ReenaForwardText:

@@ -8,20 +8,19 @@ RalphAskNumber1Text:
 	para "You young people like"
 	line "that, right?"
 
-	para "Want to trade phone numbers?"
+	para "Want to trade mail addresses?"
 
 	para "I'll let you know if I see"
 	line "anything."
 	done
 
 RalphAskNumber2Text:
-	text "Hm? So you do want me to"
-	line "phone if I see rare #mon?"
+	text "Hm? So you do want me to write"
+	line "if I see rare #mon?"
 	done
 
 RalphNumberAcceptedText:
-	text "Yep, phone if I see rare"
-	line "#mon."
+	text "Yep, write if I see rare #mon."
 
 	para "Don't worry, I won't forget!"
 	done
@@ -30,17 +29,17 @@ RalphNumberDeclinedText:
 	text "Oh…"
 
 	para "My own kids won't even give me"
-	line "their phone numbers…"
+	line "their mail addresses…"
 
 	para "Is that how young people"
 	line "are today?"
 	done
 
 RalphPhoneFullText:
-	text "Your phone's memory is full."
+	text "Your D-Terminal's memory is full."
 
 	para "It seems that young people all"
-	line "have D-Terminals."
+	line "have those."
 	done
 
 RalphRematchText:

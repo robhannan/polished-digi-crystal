@@ -45,7 +45,7 @@ JoeyBattleRematchText:
 	text "'s where"
 	line "I'll be."
 
-	para "Give me a shout when you come."
+	para "Come and find me!"
 	done
 
 JoeyHangUpText:

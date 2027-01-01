@@ -659,14 +659,11 @@ Sfx_Call:
 	channel 5, .Ch5
 
 .Ch5:
-	pitch_sweep 6, 7
-	square_note 4, 15, 7, 1952
-	square_note 4, 15, 7, 1952
-	square_note 4, 15, 7, 1952
-	square_note 4, 15, 7, 1952
-	square_note 4, 15, 7, 1952
-	pitch_sweep 0, 8
-	square_note 4, 0, 0, 0
+	duty_cycle 2
+	square_note 3, 13, 1, 1923
+	square_note 3, 13, 1, 1949
+	square_note 3, 13, 1, 1964
+	square_note 12, 14, 2, 1985
 	sound_ret
 
 

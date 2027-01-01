@@ -1,55 +1,50 @@
 JoseAnswerPhoneText:
-	text "Hello, this is"
-	line ""
-	text_ram wStringBuffer3
-	text "…"
+	text "Oh, <PLAYER>! Good morning!"
 
-	para "Oh, <PLAYER>?"
-	line "Good morning!"
+	para "It's "
+	text_ram wStringBuffer3
+	text ". Tweet! You've got"
+	line "a reply!"
 	done
 
 JoseAnswerPhoneDayText:
-	text "Hello, this is"
-	line ""
-	text_ram wStringBuffer3
-	text "…"
+	text "Oh, <PLAYER>! Hi!"
 
-	para "Oh, <PLAYER>? Hi!"
+	para "It's "
+	text_ram wStringBuffer3
+	text ". Tweet! You've got"
+	line "a reply!"
 	done
 
 JoseAnswerPhoneNiteText:
-	text "Hello, this is"
-	line ""
-	text_ram wStringBuffer3
-	text "…"
+	text "Oh, <PLAYER>! Good evening!"
 
-	para "Oh, <PLAYER>?"
-	line "Good evening!"
+	para "It's "
+	text_ram wStringBuffer3
+	text ". Tweet! You've got"
+	line "a reply!"
 	done
 
 JoseGreetText:
-	text "Oh, <PLAYER>?"
+	text "Hi, <PLAYER>!"
 
-	para "Tweet! Yeah, it's me,"
-	line ""
+	para "Tweet! Yeah, it's me, "
 	text_ram wStringBuffer3
 	text "."
 	done
 
 JoseGreetDayText:
-	text "Oh, <PLAYER>?"
+	text "Hi, <PLAYER>!"
 
-	para "Tweet! Yeah, it's me,"
-	line ""
+	para "Tweet! Yeah, it's me, "
 	text_ram wStringBuffer3
 	text "."
 	done
 
 JoseGreetNiteText:
-	text "Oh, <PLAYER>?"
+	text "Hi, <PLAYER>!"
 
-	para "Tweet! Yeah, it's me,"
-	line ""
+	para "Tweet! Yeah, it's me, "
 	text_ram wStringBuffer3
 	text "."
 	done

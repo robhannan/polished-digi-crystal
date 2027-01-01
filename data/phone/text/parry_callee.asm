@@ -1,33 +1,32 @@
 ParryAnswerPhoneText:
-	text "Yup, yup!"
-	line "It's "
+	text "Yup, yup! It's "
 	text_ram wStringBuffer3
 	text "!"
 
-	para "Hah, and here's <PLAYER>!"
+	para "Hah, and here's mail from"
+	line "<PLAYER>!"
 	done
 
 ParryAnswerPhoneDayText:
-	text "Yup, yup!"
-	line "It's "
+	text "Yup, yup! It's "
 	text_ram wStringBuffer3
 	text "!"
 
-	para "Hah, and here's <PLAYER>!"
+	para "Hah, and here's mail from"
+	line "<PLAYER>!"
 	done
 
 ParryAnswerPhoneNiteText:
-	text "Yup, yup!"
-	line "It's "
+	text "Yup, yup! It's "
 	text_ram wStringBuffer3
 	text "!"
 
-	para "Hah, and here's <PLAYER>!"
+	para "Hah, and here's mail from"
+	line "<PLAYER>!"
 	done
 
 ParryGreetText:
-	text "<PLAYER>, it's"
-	line ""
+	text "<PLAYER>, it's "
 	text_ram wStringBuffer3
 	text "!"
 
@@ -36,8 +35,7 @@ ParryGreetText:
 	done
 
 ParryGreetDayText:
-	text "<PLAYER>, it's"
-	line ""
+	text "<PLAYER>, it's "
 	text_ram wStringBuffer3
 	text "!"
 
@@ -45,8 +43,7 @@ ParryGreetDayText:
 	done
 
 ParryGreetNiteText:
-	text "<PLAYER>, it's"
-	line ""
+	text "<PLAYER>, it's "
 	text_ram wStringBuffer3
 	text "!"
 

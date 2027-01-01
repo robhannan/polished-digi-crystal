@@ -507,17 +507,17 @@ RadioTower2FBuenaOfferPhoneNumberText:
 	para "I'll make you a special deal!"
 
 	para "How would you like my"
-	line "phone number?"
+	line "mail address?"
 	done
 
 RadioTower2FBuenaOfferNumberAgainText:
 	text "Buena: <PLAYER>, do you want"
-	line "to register my phone number?"
+	line "to register my mail address?"
 	done
 
 RadioTower2FRegisteredBuenasNumberText:
 	text "<PLAYER> registered Buena's"
-	line "number."
+	line "address."
 	done
 
 RadioTower2FBuenaCallMeText:
@@ -531,8 +531,8 @@ RadioTower2FBuenaSadRejectedText:
 	done
 
 RadioTower2FBuenaYourPhoneIsFullText:
-	text "Buena: <PLAYER>, your phone"
-	line "list has no room left for me…"
+	text "Buena: <PLAYER>, your address"
+	line "book has no room left for me…"
 	done
 
 RadioTower2FBuenaReceptionistNoCardText:

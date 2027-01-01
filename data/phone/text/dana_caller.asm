@@ -79,7 +79,7 @@ DanaReminderText:
 	done
 
 DanaComePickUpText:
-	text "Hello?"
+	text "Hey, <PLAYER>!"
 
 	para "If you don't come get your"
 	line "present soon,"

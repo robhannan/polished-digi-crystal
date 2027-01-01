@@ -701,11 +701,11 @@ ExitPokegearRadio_HandleMusic:
 	ld [wPokegearRadioMusicPlaying], a
 	ret
 
-PokegearText_WhomToCall:
-	; Whom do you want to call?
-	text_farend _PokegearAskWhoCallText
+PokegearText_WhomToWrite:
+	; Read or write to whom?
+	text_farend _PokegearAskWhoWriteText
 PokegearText_DeleteStoredNumber:
-	; Delete this stored phone number?
+	; Delete this mail address?
 	text_farend _PokegearAskDeleteText
 PokegearSpritesGFX:
 if DEF(MONOCHROME)

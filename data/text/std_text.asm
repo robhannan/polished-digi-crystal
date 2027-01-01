@@ -354,14 +354,14 @@ RegisteredNumber1Text:
 	text "<PLAYER> registered"
 	line ""
 	text_ram wStringBuffer3
-	text "'s number."
+	text "'s address."
 	done
 
 RegisteredNumber2Text:
 	text "<PLAYER> registered"
 	line ""
 	text_ram wStringBuffer3
-	text "'s number."
+	text "'s address."
 	done
 
 VendingMachineText:

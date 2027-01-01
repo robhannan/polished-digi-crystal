@@ -50,8 +50,7 @@ GenericTrainerSchoolboyKipp:
 	text "My mom worries so much"
 	line "about me,"
 
-	para "I have to phone her all"
-	line "the time."
+	para "I have to write her all the time."
 	done
 
 GenericTrainerSchoolboyTommy:
@@ -125,7 +124,7 @@ TeacherHillaryBeatenText:
 	done
 
 SchoolboyKippSeenText:
-	text "Hang on. I have to phone"
+	text "Hang on. I have to write to"
 	line "my mom."
 	done
 

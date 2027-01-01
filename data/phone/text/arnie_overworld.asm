@@ -12,21 +12,21 @@ ArnieAskNumber1Text:
 	para "I want to share the good news"
 	line "with everyone I know."
 
-	para "I know! Give me your phone"
-	line "number."
+	para "I know! Give me your mail"
+	line "address."
 	done
 
 ArnieAskNumber2Text:
 	text "I want to let people know if I"
 	line "see rare #mon."
 
-	para "Please give me your phone"
-	line "number!"
+	para "Please give me your mail"
+	line "address!"
 	done
 
 ArnieNumberAcceptedText:
 	text "If I spot any awesome #mon,"
-	line "I'll be sure to give you a call!"
+	line "I'll be sure to send you a mail!"
 	done
 
 ArnieNumberDeclinedText:
@@ -35,7 +35,8 @@ ArnieNumberDeclinedText:
 	done
 
 ArniePhoneFullText:
-	text "There's no space for my number."
+	text "There's no space for my"
+	line "address."
 
 	para "If you make room, register me!"
 	done

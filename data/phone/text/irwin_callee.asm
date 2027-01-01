@@ -1,50 +1,47 @@
 IrwinAnswerPhoneText:
-	text "Hello? "
-	text_ram wStringBuffer3
-	line "here…"
+	text "Hey, <PLAYER>!"
 
-	para "Hey, <PLAYER>!"
+	para "It's "
+	text_ram wStringBuffer3
+	text "! You wrote to me!"
 	done
 
 IrwinAnswerPhoneDayText:
-	text "Hello? "
-	text_ram wStringBuffer3
-	line "here…"
+	text "Wow, <PLAYER>!"
 
-	para "Wow, <PLAYER>!"
+	para "It's "
+	text_ram wStringBuffer3
+	text "! You wrote to me!"
 	done
 
 IrwinAnswerPhoneNiteText:
-	text "Hello? "
-	text_ram wStringBuffer3
-	line "here…"
+	text "Yippee, <PLAYER>!"
 
-	para "Yippee, <PLAYER>!"
+	para "It's "
+	text_ram wStringBuffer3
+	text "! You wrote to me!"
 	done
 
 IrwinGreetText:
-	text "Uh, hello. <PLAYER>?"
+	text "Uh, hello, <PLAYER>!"
 
-	para "It's your pal,"
-	line ""
+	para "It's your pal, "
 	text_ram wStringBuffer3
 	text "!"
 	done
 
 IrwinGreetDayText:
-	text "Uh, hello, <PLAYER>?"
+	text "Uh, hello, <PLAYER>!"
 
-	para "It's your buddy"
-	line ""
+	para "It's your buddy "
 	text_ram wStringBuffer3
 	text "!"
 	done
 
 IrwinGreetNiteText:
-	text "Uh, hello, <PLAYER>?"
+	text "Uh, hello, <PLAYER>!"
 
-	para "It's your sidekick"
-	line ""
+	para "It's your sidekick "
 	text_ram wStringBuffer3
 	text "!"
 	done

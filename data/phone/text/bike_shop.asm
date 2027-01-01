@@ -1,5 +1,6 @@
 BikeShopPhoneCallerText:
-	text "Hi, <PLAYER>!"
+	text "Hi, <PLAYER>! Greetings from"
+	line "the Miracle Cycle shop!"
 
 	para "Our Bicycle sales have gone"
 	line "through the roof!"

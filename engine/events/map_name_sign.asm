@@ -10,6 +10,12 @@ DEF MAPSIGNSTAGE_3_SLIDEIN  EQU $65
 DEF MAPSIGNSTAGE_4_VISIBLE  EQU $59
 DEF MAPSIGNSTAGE_5_SLIDEOUT EQU $0c
 
+ShowMailSign::
+; Tell the player that contact c sent a mail. This doesn't stop them from walking.
+	ld a, c
+	ld [wMailSignSender], a
+	jr InitMapNameSign.start_sign
+
 InitMapNameSign::
 	ld a, [wMapGroup]
 	ld b, a
@@ -58,6 +64,9 @@ InitMapNameSign::
 	jr z, .dont_do_map_sign
 .not_vermilion_city
 
+	xor a
+	ld [wMailSignSender], a
+.start_sign
 ; Landmark sign timer: descends $74-$00
 ; $73-$68: Sliding out (old sign)
 ; $67-$65: Loading new graphics
@@ -219,7 +228,7 @@ LoadMapNameSignGFX:
 	ld hl, vTiles0 tile POPUP_MAP_FRAME_SPACE
 	call GetOpaque1bppSpaceTile
 	; load sign frame
-	ld a, [wSign]
+	call .GetSign
 	add a
 	add LOW(Signs)
 	ld l, a
@@ -245,10 +254,8 @@ LoadMapNameSignGFX:
 	add hl, bc
 	dec e
 	jr nz, .clear_loop
-	; wStringBuffer1 = current landmark name
-	ld a, [wCurLandmark]
-	ld e, a
-	farcall GetLandmarkName
+	; wStringBuffer1 = what the sign says
+	call .GetSignText
 	; c = length of landmark name
 	ld c, 0
 	push hl
@@ -285,7 +292,7 @@ LoadMapNameSignGFX:
 	; copy sign palette for PAL_BG_TEXT
 	ld hl, SignPals
 	ld bc, 1 palettes
-	ld a, [wSign]
+	call .GetSign
 	rst AddNTimes ; preserves bc
 	ld de, wBGPals1 palette PAL_BG_TEXT
 	call FarCopyColorWRAM
@@ -342,6 +349,43 @@ LoadMapNameSignGFX:
 	; restore hl = position in landmark name
 	pop hl
 	jr .loop
+
+.GetSign:
+	ld a, [wMailSignSender]
+	and a
+	ld a, SIGN_MAIL
+	ret nz
+	ld a, [wSign]
+	ret
+
+.GetSignText:
+	ld a, [wMailSignSender]
+	and a
+	jr nz, .mail
+	ld a, [wCurLandmark]
+	ld e, a
+	farjp GetLandmarkName
+
+.mail
+	ld c, a
+	farcall CopyCallerName
+	ld hl, .MailFrom
+	ld de, wStringBuffer1
+	call .CopyString
+	ld hl, wStringBuffer2
+	call .CopyString
+	ld hl, .MailEnd
+.CopyString:
+	ld a, [hli]
+	ld [de], a
+	cp '@'
+	ret z
+	inc de
+	jr .CopyString
+
+; These fit with a name of seven letters.
+.MailFrom: db "Mail from @"
+.MailEnd:  db "!@"
 
 INCLUDE "data/maps/map_name_signs.asm"
 

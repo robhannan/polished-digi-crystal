@@ -4,7 +4,7 @@ GavenAskNumber1Text:
 	para "I haven't battled that seriously"
 	line "in a long time."
 
-	para "Could I get your phone number?"
+	para "Could I get your mail address?"
 
 	para "I'd like to battle again when I"
 	line "heal "
@@ -14,7 +14,7 @@ GavenAskNumber1Text:
 	done
 
 GavenAskNumber2Text:
-	text "Could I get your phone number?"
+	text "Could I get your mail address?"
 
 	para "I'd like to battle again when I"
 	line "heal "
@@ -38,9 +38,9 @@ GavenNumberDeclinedText:
 	done
 
 GavenPhoneFullText:
-	text "Your phone's memory is full."
+	text "Your D-Terminal's memory is full."
 
-	para "You can't register my number."
+	para "You can't register my address."
 	done
 
 GavenRematchText:

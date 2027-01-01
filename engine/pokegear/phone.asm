@@ -18,7 +18,7 @@ PokegearPhone_Init:
 
 	call InitPokegearTilemap
 	call ExitPokegearRadio_HandleMusic
-	ld hl, PokegearText_WhomToCall
+	ld hl, PokegearText_WhomToWrite
 	jmp PrintText
 
 PokegearPhone_Joypad:
@@ -80,26 +80,40 @@ PokegearPhone_Joypad:
 	ret
 
 PokegearPhone_MakePhoneCall:
+; Open the mail of the selected contact, or write to them.
+	ld a, [wPokegearPhoneReadMail]
+	and a
+	jr nz, .got_service
 	call GetMapPhoneService
 	and a
 	jr nz, .no_service
+.got_service
 	ld hl, wOptions1
 	res NO_TEXT_SCROLL, [hl]
 	xor a
 	ldh [hInMenu], a
-	ld de, SFX_CALL
-	call PlaySFX
-	ld hl, .dotdotdot
+	ld a, [wPokegearPhoneReadMail]
+	and a
+	jr nz, .read
+	ld hl, .Sending
 	call PrintText
-	call WaitSFX
+	ld c, 40
+	call DelayFrames
 	ld de, SFX_CALL
 	call PlaySFX
-	ld hl, .dotdotdot
+	ld hl, .Reply
 	call PrintText
 	call WaitSFX
 	ld a, [wPokegearPhoneSelectedPerson]
 	ld b, a
 	call MakePhoneCallFromPokegear
+	jr .done
+
+.read
+	ld a, [wPokegearPhoneSelectedPerson]
+	ld b, a
+	call ReadMailFromPokegear
+.done
 	ld c, 10
 	call DelayFrames
 	ld hl, wOptions1
@@ -111,28 +125,36 @@ PokegearPhone_MakePhoneCall:
 	ret
 
 .no_service
-	call Phone_NoSignal
+	ld de, SFX_NO_SIGNAL
+	call PlaySFX
 	ld hl, .OutOfServiceArea
 	call PrintText
-	ld a, POKEGEARSTATE_PHONEJOYPAD
-	ld [wJumptableIndex], a
-	ld hl, PokegearText_WhomToCall
-	jmp PrintText
+	jr PokegearPhone_ReturnToList
 
-.dotdotdot
-	;
-	text_farend _GearEllipseText
+.Sending:
+	text_farend _GearSendingMailText
+.Reply:
+	text_farend _GearReplyText
 .OutOfServiceArea:
-	; You're out of the service area.
 	text_farend _GearOutOfServiceText
+
 PokegearPhone_FinishPhoneCall:
 	ldh a, [hJoyPressed]
 	and PAD_A | PAD_B
 	ret z
-	call HangUp
+	xor a
+	assert NO_BG_MAP_TRANSFER == 0
+	ldh [hBGMapMode], a
+	call PokegearPhone_PlaceUnreadCount
+	ld a, PHONE_DRAW_NOTHING
+	call PokegearPhone_UpdateDisplayList
+	call ShowPokegearChanges
+	; fallthrough
+
+PokegearPhone_ReturnToList:
 	ld a, POKEGEARSTATE_PHONEJOYPAD
 	ld [wJumptableIndex], a
-	ld hl, PokegearText_WhomToCall
+	ld hl, PokegearText_WhomToWrite
 	jmp PrintText
 
 PokegearPhone_GetDPad:
@@ -206,12 +228,40 @@ PokegearPhone_GetDPad:
 PokegearPhone_PlaceLabels:
 	hlcoord PHONE_NAME_X, 2
 	lb bc, PHONE_HEADING_TILE, PHONE_HEADING_CELLS
-	ld de, .Contacts
+	ld de, .Mail
 	call PlaceMenuLabel
+	call PokegearPhone_PlaceUnreadCount
 	ld a, PHONE_DRAW_EVERYTHING
 	jr PokegearPhone_UpdateDisplayList
 
-.Contacts: db "Contacts@"
+.Mail: db "Mail@"
+
+PokegearPhone_PlaceUnreadCount:
+; Show how many mails are unread. This changes wNumSetBits.
+	ld hl, wUnreadMail
+	ld b, wUnreadMailEnd - wUnreadMail
+	call CountSetBits
+	ld hl, wStringBuffer2
+	ld [hl], '@'
+	and a
+	jr z, .got_string
+	ld de, wNumSetBits
+	lb bc, PRINTNUM_LEFTALIGN | 1, 2
+	call PrintNum
+	ld de, .New
+.copy
+	ld a, [de]
+	inc de
+	ld [hli], a
+	cp '@'
+	jr nz, .copy
+.got_string
+	hlcoord PHONE_COUNT_X, 2
+	lb bc, PHONE_COUNT_TILE, PHONE_COUNT_CELLS
+	ld de, wStringBuffer2
+	jmp PlaceMenuLabel
+
+.New: db " new@"
 
 PokegearPhone_UpdateDisplayList:
 ; Place the page again. Only the contact on row a is drawn, as the others already have been,
@@ -220,6 +270,9 @@ PokegearPhone_UpdateDisplayList:
 	call PlacePhonePage
 	hlcoord PHONE_NAME_X, 2
 	lb bc, PHONE_HEADING_TILE, PHONE_HEADING_CELLS
+	farcall PlaceNarrowCellsInBank1
+	hlcoord PHONE_COUNT_X, 2
+	lb bc, PHONE_COUNT_TILE, PHONE_COUNT_CELLS
 	farcall PlaceNarrowCellsInBank1
 	xor a
 .loop
@@ -248,7 +301,7 @@ PokegearPhone_UpdateDisplayList:
 
 PokegearPhone_UpdateCursor:
 ; Highlight the selected row.
-	hlcoord PHONE_NAME_X, PHONE_LIST_Y, wAttrmap
+	hlcoord 1, PHONE_LIST_Y, wAttrmap
 	ld a, [wPokegearPhoneCursorPosition]
 	ld e, a
 	ld d, PHONE_LIST_ROWS
@@ -286,12 +339,18 @@ PokegearPhone_UpdateDisplayList.PlaceContact:
 	and a
 	ret z
 
-	hlcoord PHONE_NAME_X, PHONE_LIST_Y
+	hlcoord PHONE_UNREAD_X, PHONE_LIST_Y
 	ld a, [wPokegearPhoneLoadNameBuffer]
 	push bc
 	ld bc, SCREEN_WIDTH
 	rst AddNTimes
 	pop bc
+	call CheckUnreadMail
+	jr z, .read
+	ld [hl], GEAR_UNREAD_TILE
+.read
+	assert PHONE_NAME_X == PHONE_UNREAD_X + 1
+	inc hl
 
 	; b = first tile of the slot
 	ld a, e
@@ -385,14 +444,18 @@ PokegearPhoneContactSubmenu:
 	call CheckCanDeletePhoneNumber
 	ld a, c
 	and a
-	jr z, .cant_delete
-	ld hl, .CallDeleteCancelJumptable
-	ld de, .CallDeleteCancelStrings
-	jr .got_menu_data
-
-.cant_delete
-	ld hl, .CallCancelJumptable
-	ld de, .CallCancelStrings
+	ld hl, .WriteCancelJumptable
+	ld de, .WriteCancelStrings
+	jr z, .got_menu_data
+	; Only contacts that can be deleted send mail that can wait.
+	ld a, [wPokegearPhoneSelectedPerson]
+	ld c, a
+	call CheckUnreadMail
+	ld hl, .WriteDeleteCancelJumptable
+	ld de, .WriteDeleteCancelStrings
+	jr z, .got_menu_data
+	ld hl, .ReadWriteDeleteCancelJumptable
+	ld de, .ReadWriteDeleteCancelStrings
 .got_menu_data
 	xor a
 	assert NO_BG_MAP_TRANSFER == 0
@@ -483,7 +546,7 @@ PokegearPhoneContactSubmenu:
 	jmp JumpTable
 
 .Cancel:
-	ld hl, PokegearText_WhomToCall
+	ld hl, PokegearText_WhomToWrite
 	call PrintText
 	scf
 	ret
@@ -495,18 +558,26 @@ PokegearPhoneContactSubmenu:
 	call ExitMenu
 	jr c, .Cancel
 	call PokegearPhone_DeletePhoneNumber
+	call PokegearPhone_PlaceUnreadCount
 	xor a
 	assert NO_BG_MAP_TRANSFER == 0
 	ldh [hBGMapMode], a
 	ld a, PHONE_DRAW_EVERYTHING
 	call PokegearPhone_UpdateDisplayList
 	call ShowPokegearChanges
-	ld hl, PokegearText_WhomToCall
+	ld hl, PokegearText_WhomToWrite
 	call PrintText
 	scf
 	ret
 
-.Call:
+.Read:
+	ld a, TRUE
+	jr .got_action
+
+.Write:
+	xor a
+.got_action
+	ld [wPokegearPhoneReadMail], a
 	and a
 	ret
 
@@ -536,26 +607,41 @@ PokegearPhoneContactSubmenu:
 	pop de
 	ret
 
-.CallDeleteCancelStrings:
-	dwcoord 10, 6
-	db 3
-	db 3, "Call@"
+.ReadWriteDeleteCancelStrings:
+	dwcoord 10, 4
+	db 4
+	db 3, "Read@"
+	db 3, "Write@"
 	db 4, "Delete@"
 	db 4, "Cancel@"
 	db 0
 
-.CallDeleteCancelJumptable:
-	dw .Call
+.ReadWriteDeleteCancelJumptable:
+	dw .Read
+	dw .Write
 	dw .Delete
 	dw .Cancel
 
-.CallCancelStrings:
-	dwcoord 10, 8
-	db 2
-	db 3, "Call@"
+.WriteDeleteCancelStrings:
+	dwcoord 10, 6
+	db 3
+	db 3, "Write@"
+	db 4, "Delete@"
 	db 4, "Cancel@"
 	db 0
 
-.CallCancelJumptable:
-	dw .Call
+.WriteDeleteCancelJumptable:
+	dw .Write
+	dw .Delete
+	dw .Cancel
+
+.WriteCancelStrings:
+	dwcoord 10, 8
+	db 2
+	db 3, "Write@"
+	db 4, "Cancel@"
+	db 0
+
+.WriteCancelJumptable:
+	dw .Write
 	dw .Cancel

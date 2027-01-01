@@ -1,28 +1,28 @@
 WadeAnswerPhoneText:
-	text "Hello? This is"
-	line ""
-	text_ram wStringBuffer3
-	text " speaking."
+	text "Hi, <PLAYER>! Good morning!"
 
-	para "Oh. Hi, <PLAYER>! Good morning!"
+	para "This is "
+	text_ram wStringBuffer3
+	text ". Thanks for"
+	line "the mail!"
 	done
 
 WadeAnswerPhoneDayText:
-	text "Hello? This is"
-	line ""
-	text_ram wStringBuffer3
-	text " speaking."
+	text "Oh, hi, <PLAYER>!"
 
-	para "Oh, hi, <PLAYER>!"
+	para "This is "
+	text_ram wStringBuffer3
+	text ". Thanks for"
+	line "the mail!"
 	done
 
 WadeAnswerPhoneNiteText:
-	text "Hello? This is"
-	line ""
-	text_ram wStringBuffer3
-	text " speaking."
+	text "Hi, <PLAYER>! Good evening!"
 
-	para "Oh, hi, <PLAYER>! Good evening!"
+	para "This is "
+	text_ram wStringBuffer3
+	text ". Thanks for"
+	line "the mail!"
 	done
 
 WadeGreetText:
@@ -30,8 +30,8 @@ WadeGreetText:
 
 	para "It's me, "
 	text_ram wStringBuffer3
-	text "."
-	line "Isn't it nice out?"
+	text ". Isn't it"
+	line "nice out?"
 	done
 
 WadeGreetDayText:
@@ -39,8 +39,8 @@ WadeGreetDayText:
 
 	para "It's me, "
 	text_ram wStringBuffer3
-	text "."
-	line "Isn't it nice out?"
+	text ". Isn't it"
+	line "nice out?"
 	done
 
 WadeGreetNiteText:
@@ -48,8 +48,8 @@ WadeGreetNiteText:
 
 	para "It's me, "
 	text_ram wStringBuffer3
-	text "."
-	line "Were you awake?"
+	text ". Are you"
+	line "awake?"
 	done
 
 WadeGenericText:

@@ -124,8 +124,8 @@ VioletPokeCenter1FElmsAideScript:
 	para "<PLAYER>, you're the only"
 	line "person we can rely on."
 
-	para "Please call Prof. Elm when that"
-	line "Egg hatches!"
+	para "Please write to Prof. Elm when"
+	line "that Egg hatches!"
 	done
 
 .WalkAroundMovement:

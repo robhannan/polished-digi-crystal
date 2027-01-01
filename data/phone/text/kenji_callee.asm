@@ -1,6 +1,6 @@
 KenjiAnswerPhoneText:
 	text_ram wStringBuffer3
-	text " here…"
+	text " here. I read your mail!"
 
 	para "<PLAYER>! Beautiful morning,"
 	line "hey?"
@@ -8,7 +8,7 @@ KenjiAnswerPhoneText:
 
 KenjiAnswerPhoneDayText:
 	text_ram wStringBuffer3
-	text " here…"
+	text " here. I read your mail!"
 
 	para "<PLAYER>! Beautiful weather,"
 	line "hey?"
@@ -16,7 +16,7 @@ KenjiAnswerPhoneDayText:
 
 KenjiAnswerPhoneNiteText:
 	text_ram wStringBuffer3
-	text " here…"
+	text " here. I read your mail!"
 
 	para "<PLAYER>! Beautiful moonlight,"
 	line "hey?"

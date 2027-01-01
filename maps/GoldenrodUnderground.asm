@@ -165,7 +165,7 @@ GenericTrainerPokemaniacDonald:
 	para "The Hiker on Route 33, Anthony,"
 	line "is a good guy."
 
-	para "He'll phone you if he sees any"
+	para "He'll write you if he sees any"
 	line "rare #mon."
 	done
 

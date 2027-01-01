@@ -5,20 +5,20 @@ DerekAskNumber1Text:
 	para "Let's be friends! Gatomon-lovers"
 	line "are never bad people!"
 
-	para "Let's chat about Gatomon!"
+	para "Let's write about Gatomon!"
 
-	para "Can I get your phone number?"
+	para "Can I get your mail address?"
 	done
 
 DerekAskNumber2Text:
-	text "Let's chat about Gatomon!"
+	text "Let's write about Gatomon!"
 
-	para "Can I get your phone number?"
+	para "Can I get your mail address?"
 	done
 
 DerekNumberAcceptedText:
 	text "Gatomon is the one! If anything"
-	line "comes up, I'll give you a jingle."
+	line "comes up, I'll drop you a line."
 	done
 
 DerekNumberDeclinedText:
@@ -29,8 +29,8 @@ DerekNumberDeclinedText:
 	done
 
 DerekPhoneFullText:
-	text "Wait a sec! Your phone"
-	line "list's full!"
+	text "Wait a sec! Your address"
+	line "book's full!"
 	done
 
 DerekGiftText:

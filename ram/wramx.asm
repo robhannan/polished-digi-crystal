@@ -1071,7 +1071,7 @@ wMap{d:n}Object:: map_object wMap{d:n}
 endr
 wMapObjectsEnd::
 
-	ds 21 ; unused
+	ds 16 ; unused
 
 wObjectMasks:: ds NUM_OBJECTS
 
@@ -1461,6 +1461,9 @@ wPoisonStepCount:: db
 
 wPhoneList:: flag_array NUM_PHONE_CONTACTS
 wPhoneListEnd::
+
+wUnreadMail:: flag_array NUM_PHONE_CONTACTS ; who sent mail that hasn't been read
+wUnreadMailEnd::
 
 	ds 1 ; unused
 

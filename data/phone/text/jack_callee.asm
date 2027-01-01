@@ -1,28 +1,28 @@
 JackAnswerPhoneText:
-	text "Hello. This is"
-	line ""
-	text_ram wStringBuffer3
-	text "…"
+	text "Good morning, <PLAYER>!"
 
-	para "Good morning, <PLAYER>!"
+	para ""
+	text_ram wStringBuffer3
+	text " here. I was hoping"
+	line "you'd write!"
 	done
 
 JackAnswerPhoneDayText:
-	text "Hello. This is"
-	line ""
-	text_ram wStringBuffer3
-	text "…"
+	text "How's it going, <PLAYER>?"
 
-	para "How's it going, <PLAYER>?"
+	para ""
+	text_ram wStringBuffer3
+	text " here. I was hoping"
+	line "you'd write!"
 	done
 
 JackAnswerPhoneNiteText:
-	text "Hello. This is"
-	line ""
-	text_ram wStringBuffer3
-	text "…"
+	text "Good evening, <PLAYER>!"
 
-	para "Good evening, <PLAYER>!"
+	para ""
+	text_ram wStringBuffer3
+	text " here. I was hoping"
+	line "you'd write!"
 	done
 
 JackGreetText:
@@ -30,8 +30,8 @@ JackGreetText:
 
 	para "It's me, "
 	text_ram wStringBuffer3
-	text "."
-	line "How are you doing?"
+	text ". How are"
+	line "you doing?"
 	done
 
 JackGreetDayText:
@@ -39,8 +39,8 @@ JackGreetDayText:
 
 	para "It's me, "
 	text_ram wStringBuffer3
-	text "."
-	line "Isn't it nice out?"
+	text ". Isn't it"
+	line "nice out?"
 	done
 
 JackGreetNiteText:
@@ -48,8 +48,7 @@ JackGreetNiteText:
 
 	para "It's me, "
 	text_ram wStringBuffer3
-	text "."
-	line "Got a minute?"
+	text ". Got a minute?"
 	done
 
 JackGenericText:

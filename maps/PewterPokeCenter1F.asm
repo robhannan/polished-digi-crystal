@@ -40,12 +40,10 @@ PewterJigglypuffText:
 	done
 
 PewterPokeCenter1FTeacherText:
-	text "…Yeah, and the Gym in"
-	line "Cinnabar's gone."
+	text "“…And the Gym in Cinnabar's"
+	line "gone. I was really amazed.”"
 
-	para "I was really amazed."
-
-	para "…Yes? I'm on the phone."
+	para "…Yes? I'm writing a mail."
 	line "Go away!"
 	done
 

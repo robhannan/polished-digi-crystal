@@ -1,28 +1,28 @@
 BeverlyAnswerPhoneText:
-	text "Hello, this is"
-	line ""
-	text_ram wStringBuffer3
-	text "."
+	text "Good morning, <PLAYER>."
 
-	para "Oh! Good morning, <PLAYER>."
+	para "This is "
+	text_ram wStringBuffer3
+	text ". How lovely to"
+	line "get your mail!"
 	done
 
 BeverlyAnswerPhoneDayText:
-	text "Hello, this is"
-	line ""
-	text_ram wStringBuffer3
-	text "."
+	text "Good day, <PLAYER>."
 
-	para "Oh! Good day, <PLAYER>."
+	para "This is "
+	text_ram wStringBuffer3
+	text ". How lovely to"
+	line "get your mail!"
 	done
 
 BeverlyAnswerPhoneNiteText:
-	text "Hello, this is"
-	line ""
-	text_ram wStringBuffer3
-	text "."
+	text "Good evening, <PLAYER>."
 
-	para "Oh! Good evening, <PLAYER>."
+	para "This is "
+	text_ram wStringBuffer3
+	text ". How lovely to"
+	line "get your mail!"
 	done
 
 BeverlyGreetText:
@@ -30,8 +30,8 @@ BeverlyGreetText:
 
 	para "This is "
 	text_ram wStringBuffer3
-	text "."
-	line "Were you asleep?"
+	text ". Did you"
+	line "sleep well?"
 	done
 
 BeverlyGreetDayText:
@@ -44,12 +44,11 @@ BeverlyGreetDayText:
 	done
 
 BeverlyGreetNiteText:
-	text "Hi, <PLAYER>."
-	line "This is "
+	text "Hi, <PLAYER>. This is "
 	text_ram wStringBuffer3
 	text "."
 
-	para "Were you awake?"
+	para "Are you still awake?"
 	done
 
 BeverlyGenericText:

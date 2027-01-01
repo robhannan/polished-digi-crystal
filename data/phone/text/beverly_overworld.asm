@@ -4,18 +4,20 @@ BeverlyAskNumber1Text:
 
 	para "You love #mon just like I do!"
 
-	para "Want to trade phone numbers?"
+	para "Want to trade mail addresses?"
 
-	para "Let's chat! It'll be so much fun!"
+	para "Let's write to each other! It'll"
+	line "be so much fun!"
 	done
 
 BeverlyAskNumber2Text:
 	text "Your Veemon is so cute"
 	line "and adorable!"
 
-	para "We should chat, it will be fun."
+	para "We should be pen pals, it will"
+	line "be fun."
 
-	para "Can I have your phone number?"
+	para "Can I have your mail address?"
 	done
 
 BeverlyNumberAcceptedText:
@@ -32,7 +34,8 @@ BeverlyNumberDeclinedText:
 	done
 
 BeverlyPhoneFullText:
-	text "Oh? Your phone's memory is full."
+	text "Oh? Your D-Terminal's memory"
+	line "is full."
 	done
 
 BeverlyGiftText:

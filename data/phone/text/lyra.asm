@@ -1,32 +1,32 @@
 LyraPhoneGreetingText_Morn:
-	text "Oh, <PLAYER>!"
-	line "Good morning!"
+	text "Oh, <PLAYER>! Good morning!"
+	line "It's so nice to get your mail!"
 	prompt
 
 LyraPhoneGreetingText_Day:
-	text "Oh, <PLAYER>!"
-	line "How are you?"
+	text "Oh, <PLAYER>! It's so nice to"
+	line "get your mail!"
 	prompt
 
 LyraPhoneGreetingText_Eve:
-	text "Oh, <PLAYER>!"
-	line "Good evening!"
+	text "Oh, <PLAYER>! Good evening!"
+	line "It's so nice to get your mail!"
 	prompt
 
 LyraPhoneGreetingText_Nite:
-	text "…<PLAYER>!"
-	line "Good evening! You're up late."
+	text "<PLAYER>! You're still up? So"
+	line "am I!"
 	prompt
 
 LyraPhoneLandmarkText:
-	text "Where are you now?"
+	text "So you're writing from"
 	line ""
 	text_ram wStringBuffer4
 	text "?"
 	prompt
 
 LyraPhoneKantoText:
-	text "So you're all the way over"
+	text "You're all the way over"
 	line "in Kanto!"
 	prompt
 
@@ -82,12 +82,12 @@ LyraPhoneEndText:
 	text "Anyway… So nice to catch up"
 	line "with you, <PLAYER>."
 
-	para "Call me again sometime!"
+	para "Write to me again sometime!"
 	done
 
 LyraPhoneSpecialText_YellowForest:
-	text "Hi, <PLAYER>!"
-	line "How are you?"
+	text "Hi, <PLAYER>! It's Lyra. How"
+	line "are you?"
 
 	para "Have you been to see"
 	line "Yellow Forest?"
@@ -110,18 +110,18 @@ LyraPhoneSpecialText_YellowForest:
 	done
 
 LyraPhoneSpecialText_FirstBadge:
-	text "<PLAYER>! Hi!"
+	text "<PLAYER>! Hi! It's Lyra!"
 
 	para "I just got my first Gym Badge!"
 
-	para "Yolei's Hawkmon is strong,"
-	line "but mine beat him!"
+	para "Yolei's Hawkmon is strong, but"
+	line "mine beat him!"
 
 	para "I just had to tell you,"
 	line "<PLAYER>."
 
-	para "Oh, you got your first Badge in"
-	line "Kanto? Good going!"
+	para "And I heard that you got your"
+	line "first Badge in Kanto!"
 
 	para "Let's both keep on winning"
 	line "Badges."
@@ -130,14 +130,14 @@ LyraPhoneSpecialText_FirstBadge:
 	done
 
 LyraPhoneSpecialText_LyrasEgg:
-	text "<PLAYER>! Hi!"
+	text "<PLAYER>! Hi! It's Lyra!"
 
 	para "Are you doing well against"
 	line "Kanto's Gym Leaders?"
 
 	para "I'm sure you are!"
 
-	para "Listen, listen!"
+	para "Guess what!"
 
 	para "I left my "
 	text_ram wStringBuffer4

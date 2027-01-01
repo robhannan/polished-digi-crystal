@@ -6,17 +6,17 @@ TiffanyAskNumber1Text:
 
 	para "I think we can be good friends!"
 
-	para "I want to know your phone"
-	line "number!"
+	para "I want to know your mail"
+	line "address!"
 
-	para "Let's talk about Veemon!"
+	para "Let's write about Veemon!"
 	done
 
 TiffanyAskNumber2Text:
-	text "I want to know your phone"
-	line "number!"
+	text "I want to know your mail"
+	line "address!"
 
-	para "Let's talk about Veemon!"
+	para "Let's write about Veemon!"
 	done
 
 TiffanyNumberAcceptedText:
@@ -32,7 +32,7 @@ TiffanyNumberDeclinedText:
 	done
 
 TiffanyPhoneFullText:
-	text "Oh? Your phone registry is full."
+	text "Oh? Your address book is full."
 	done
 
 TiffanyRematchText:

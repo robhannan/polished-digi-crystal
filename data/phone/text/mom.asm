@@ -1,11 +1,10 @@
 MomPhoneGreetingText:
-	text "Hello?"
-
-	para "Oh, hi, <PLAYER>! Working hard?"
+	text "Hi, <PLAYER>! How sweet of you"
+	line "to write! Working hard?"
 	done
 
 MomPhoneLandmarkText:
-	text "Oh, so you're in"
+	text "Oh, so you're writing from"
 	line ""
 	text_ram wStringBuffer3
 	text "…"
@@ -19,7 +18,7 @@ MomPhoneLandmarkText:
 	done
 
 MomPhoneGenericAreaText:
-	text "Really, you're in"
+	text "So you're writing from"
 	line ""
 	text_ram wStringBuffer3
 	text "?"
@@ -34,7 +33,8 @@ MomPhoneNewBarkText:
 	text_ram wStringBuffer3
 	text "?"
 
-	para "Come see your Mom sometime!"
+	para "Don't just write! Come see"
+	line "your Mom!"
 	done
 
 MomPhoneCherrygroveText:
@@ -110,34 +110,27 @@ MomPhoneHangUpText:
 	done
 
 MomPhoneNoPokemonText:
-	text "Hello?"
+	text "Hi, <PLAYER>! Mail already?"
 
-	para "Oh, hi, <PLAYER>! Wasn't"
-	line "Prof.Elm waiting for you?"
+	para "Wasn't Prof.Elm waiting for you?"
 	done
 
 MomPhoneNoPokedexText:
-	text "Hello?"
-
-	para "Oh, hi, <PLAYER>!"
+	text "Hi, <PLAYER>!"
 
 	para "You're on a big mission for Prof."
 	line "Elm? Be good!"
 	done
 
 MomPhoneNoGymQuestText:
-	text "Hello?"
-
-	para "Hi, <PLAYER>!"
+	text "Hi, <PLAYER>!"
 
 	para "If you're done with your errand"
 	line "come on home, dear."
 	done
 
 MomPhoneLectureText:
-	text "Hello?"
-
-	para "……<PLAYER>?"
+	text "<PLAYER>, it's Mom."
 
 	para "I heard from Prof. Elm that you"
 	line "went on a long trip."

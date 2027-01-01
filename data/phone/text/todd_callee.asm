@@ -1,42 +1,40 @@
 ToddAnswerPhoneText:
-	text "Yes? This is"
-	line ""
-	text_ram wStringBuffer3
-	text " speaking."
+	text "Hey, <PLAYER>!"
 
-	para "Hey, <PLAYER>!"
+	para "This is "
+	text_ram wStringBuffer3
+	text ". Thanks for"
+	line "your mail!"
 	done
 
 ToddAnswerPhoneDayText:
-	text "Yes? This is"
-	line ""
-	text_ram wStringBuffer3
-	text " speaking."
+	text "Well, if it isn't <PLAYER>!"
 
-	para "This must be <PLAYER>."
+	para "This is "
+	text_ram wStringBuffer3
+	text ". Thanks for"
+	line "your mail!"
 	done
 
 ToddAnswerPhoneNiteText:
-	text "Yes? This is"
-	line ""
-	text_ram wStringBuffer3
-	text " speaking."
+	text "Ah, <PLAYER>!"
 
-	para "Ah, <PLAYER>!"
+	para "This is "
+	text_ram wStringBuffer3
+	text ". Thanks for"
+	line "your mail!"
 	done
 
 ToddGreetText:
-	text "Hello, this is"
-	line ""
+	text "Hello, <PLAYER>!"
+
+	para "This is "
 	text_ram wStringBuffer3
 	text "."
-
-	para "<PLAYER>, right?"
 	done
 
 ToddGreetDayText:
-	text "Hello, this is"
-	line ""
+	text "Hello, this is "
 	text_ram wStringBuffer3
 	text "."
 
@@ -44,12 +42,11 @@ ToddGreetDayText:
 	done
 
 ToddGreetNiteText:
-	text "Hello, this is"
-	line ""
+	text "Hello, this is "
 	text_ram wStringBuffer3
 	text "."
 
-	para "<PLAYER>, sorry to call you"
+	para "<PLAYER>, sorry to write you"
 	line "so late."
 	done
 

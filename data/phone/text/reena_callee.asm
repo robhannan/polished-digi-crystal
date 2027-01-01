@@ -1,33 +1,33 @@
 ReenaAnswerPhoneText:
-	text "Hello, this is"
-	line ""
-	text_ram wStringBuffer3
-	text "…"
+	text "Hi, <PLAYER>."
 
-	para "Oh. Hi, <PLAYER>. What's up?"
+	para "This is "
+	text_ram wStringBuffer3
+	text ". So you wrote"
+	line "to me. What's up?"
 	done
 
 ReenaAnswerPhoneDayText:
-	text "Hello, this is"
-	line ""
-	text_ram wStringBuffer3
-	text "…"
+	text "Oh, hi, <PLAYER>."
 
-	para "Oh, hi, <PLAYER>, what's up?"
+	para "This is "
+	text_ram wStringBuffer3
+	text ". So you wrote"
+	line "to me. What's up?"
 	done
 
 ReenaAnswerPhoneNiteText:
-	text "Hello, this is"
-	line ""
-	text_ram wStringBuffer3
-	text "…"
+	text "Oh, hi, <PLAYER>."
 
-	para "Oh, hi, <PLAYER>, what's up?"
+	para "This is "
+	text_ram wStringBuffer3
+	text ". So you wrote"
+	line "to me. What's up?"
 	done
 
 ReenaGreetText:
-	text "You're slow! Hurry up and"
-	line "answer!"
+	text "Have you read this yet?"
+	line "You're slow!"
 
 	para "It's me, "
 	text_ram wStringBuffer3
@@ -35,8 +35,8 @@ ReenaGreetText:
 	done
 
 ReenaGreetDayText:
-	text "You're slow! Hurry up and"
-	line "answer!"
+	text "Have you read this yet?"
+	line "You're slow!"
 
 	para "It's me, "
 	text_ram wStringBuffer3
@@ -44,8 +44,8 @@ ReenaGreetDayText:
 	done
 
 ReenaGreetNiteText:
-	text "You're slow! Hurry up and"
-	line "answer!"
+	text "Have you read this yet?"
+	line "You're slow!"
 
 	para "It's me, "
 	text_ram wStringBuffer3
@@ -56,10 +56,9 @@ ReenaGenericText:
 	text "Hey, how are your #mon"
 	line "doing?"
 
-	para "What? Great?"
-	line "I see…"
+	para "Great, I suppose? I see…"
 
-	para "What? My #mon?"
+	para "What about my #mon?"
 
 	para "Of course they're doing great!"
 
