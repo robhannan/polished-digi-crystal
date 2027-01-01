@@ -38,7 +38,7 @@ GenericTrainerHexManiacVivian:
 	done
 
 FirebreatherCydSeenText:
-	text "I'm using fire to to see my"
+	text "I'm using fire to see my"
 	line "way out!"
 	done
 
