@@ -130,7 +130,7 @@ TrainerCard_Page2_LoadGFX:
 
 	ld hl, BadgeGFX
 	ld de, vTiles0 tile $00
-	lb bc, BANK(BadgeGFX), $2c
+	lb bc, BANK(BadgeGFX), $80
 	call DecompressRequest2bpp
 
 	ld hl, TrainerCard_JohtoBadgesOAM
@@ -646,6 +646,7 @@ TrainerCard_JohtoBadgesOAM:
 	; y, x, palette1, palette2, palette3, palette4
 	; cycle 1: face tile, in1 tile, in2 tile, in3 tile
 	; cycle 2: face tile, in1 tile, in2 tile, in3 tile
+; Each Digimental has its own side, back and other side for in1 to in3.
 
 	dw wJohtoBadges
 
@@ -656,38 +657,38 @@ TrainerCard_JohtoBadgesOAM:
 
 	; Hive Badge: Digimental of Knowledge
 	db $68, $38, 1, 1, 1, 1
-	db $04, $20, $24, $28
-	db $04, $20, $24, $28
+	db $04, $2c, $30, $34
+	db $04, $2c, $30, $34
 
 	; Plain Badge: Digimental of Sincerity
 	db $68, $58, 2, 2, 2, 2
-	db $08, $20, $24, $28
-	db $08, $20, $24, $28
+	db $08, $38, $3c, $40
+	db $08, $38, $3c, $40
 
 	; Fog Badge: Digimental of Courage
 	db $68, $78, 3, 3, 3, 3
-	db $0c, $20, $24, $28
-	db $0c, $20, $24, $28
+	db $0c, $44, $48, $4c
+	db $0c, $44, $48, $4c
 
 	; Mineral Badge: Digimental of Friendship
 	db $80, $38, 4, 4, 4, 4
-	db $10, $20, $24, $28
-	db $10, $20, $24, $28
+	db $10, $50, $54, $58
+	db $10, $50, $54, $58
 
 	; Storm Badge: Digimental of Reliability
 	db $80, $18, 5, 5, 5, 5
-	db $14, $20, $24, $28
-	db $14, $20, $24, $28
+	db $14, $5c, $60, $64
+	db $14, $5c, $60, $64
 
 	; Glacier Badge: Digimental of Fate
 	db $80, $58, 6, 6, 6, 6
-	db $18, $20, $24, $28
-	db $18, $20, $24, $28
+	db $18, $68, $6c, $70
+	db $18, $68, $6c, $70
 
 	; Rising Badge: Digimental of Miracles
 	db $80, $78, 7, 7, 7, 7
-	db $1c, $20, $24, $28
-	db $1c, $20, $24, $28
+	db $1c, $74, $78, $7c
+	db $1c, $74, $78, $7c
 
 TrainerCard_KantoBadgesOAM:
 ; Template OAM data for each badge on the trainer card.
