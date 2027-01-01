@@ -27,17 +27,15 @@ Route2North_MapScriptHeader:
 GenericTrainerBug_maniacEd:
 	generictrainer BUG_MANIAC, ED, EVENT_BEAT_BUG_MANIAC_ED, Bug_maniacEdSeenText, Bug_maniacEdBeatenText
 
-	text "They'll really"
-	line "sting when you"
-	cont "take a bath."
+	text "They'll really sting when you"
+	line "take a bath."
 	done
 
 Bug_maniacEdSeenText:
-	text "If you walk in"
-	line "tall grass wearing"
+	text "If you walk in tall grass"
+	line "wearing shorts,"
 
-	para "shorts, do you get"
-	line "nicks and cuts?"
+	para "do you get nicks and cuts?"
 	done
 
 Bug_maniacEdBeatenText:
@@ -45,14 +43,11 @@ Bug_maniacEdBeatenText:
 	done
 
 Route2NorthCooltrainermText:
-	text "Diglett's Cave is"
-	line "just a dead end."
+	text "Diglett's Cave is just a"
+	line "dead end."
 
-	para "The Vermilion City"
-	line "exit is blocked"
-
-	para "by a sleeping"
-	line "Snorlax."
+	para "The Vermilion City exit is"
+	line "blocked by a sleeping Snorlax."
 	done
 
 Route2DiglettsCaveSignText:

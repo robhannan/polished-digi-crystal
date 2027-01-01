@@ -45,29 +45,22 @@ ValenciaPortSailorScript:
 	jumpopenedtext .RefuseText
 
 .QuestionText:
-	text "Going back to"
-	line "Shamouti Island?"
+	text "Going back to Shamouti Island?"
 	done
 
 .DepartText:
 	text "All right!"
 
-	para "All aboard the"
-	line "Seagallop Ferry!"
+	para "All aboard the Seagallop Ferry!"
 	done
 
 .RefuseText:
-	text "I'll be waiting"
-	line "right here."
+	text "I'll be waiting right here."
 	done
 
 ValenciaPortFisherText:
-	text "Have you noticed"
-	line "the sea?"
+	text "Have you noticed the sea?"
 
-	para "These waters are"
-	line "different from"
-
-	para "those found in"
-	line "Kanto and Johto."
+	para "These waters are different from"
+	line "those found in Kanto and Johto."
 	done

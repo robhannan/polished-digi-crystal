@@ -45,11 +45,10 @@ ViridianCityCoffeeGramps:
 	iffalse_jumpopenedtext ViridianCityCoffeeGrampsDoubtedText
 	jumpthisopenedtext
 
-	text "Good, good. Yes, I"
-	line "was something out"
+	text "Good, good."
 
-	para "of the ordinary,"
-	line "let me tell you!"
+	para "Yes, I was something out of the"
+	line "ordinary, let me tell you!"
 	done
 
 ViridianCityGrampsNearGym:
@@ -57,15 +56,11 @@ ViridianCityGrampsNearGym:
 	iftrue_jumptextfaceplayer ViridianCityGrampsNearGymBlueReturnedText
 	jumpthistextfaceplayer
 
-	text "This Gym didn't"
-	line "have a Leader"
-	cont "until recently."
+	text "This Gym didn't have a Leader"
+	line "until recently."
 
-	para "A young man from"
-	line "Pallet became the"
-
-	para "Leader, but he's"
-	line "often away."
+	para "A young man from Pallet became"
+	line "the Leader, but he's often away."
 	done
 
 ViridianCityDreamEaterFisher:
@@ -94,36 +89,32 @@ ViridianCityTutorDreamEaterScript:
 .NoSilverLeaf
 	jumpthisopenedtext
 
-	text "You don't have any"
-	line "Silver Leaves…"
+	text "You don't have any Silver"
+	line "Leaves…"
 	done
 
 .TeachMove
 	takeitem SILVER_LEAF
 	jumpthisopenedtext
 
-	text "Now your #mon"
-	line "knows how to use"
-	cont "Dream Eater…"
+	text "Now your #mon knows how to"
+	line "use Dream Eater…"
 
 	para "…Zzzzz…"
 	done
 
 ViridianCityCoffeeGrampsQuestionText:
-	text "Hey, kid! I just"
-	line "had a double shot"
+	text "Hey, kid!"
 
-	para "of espresso, and"
-	line "I am wired!"
+	para "I just had a double shot of"
+	line "espresso, and I am wired!"
 
-	para "I need to talk to"
-	line "someone, so you'll"
-	cont "have to do!"
+	para "I need to talk to someone, so"
+	line "you'll have to do!"
 
-	para "I might not look"
-	line "like much now, but"
+	para "I might not look like much now,"
 
-	para "I was an expert at"
+	para "but I was an expert at"
 	line "catching #mon."
 
 	para "Do you believe me?"
@@ -131,60 +122,47 @@ ViridianCityCoffeeGrampsQuestionText:
 
 
 ViridianCityCoffeeGrampsDoubtedText:
-	text "What? You little"
-	line "whelp!"
+	text "What? You little whelp!"
 
-	para "If I were just a"
-	line "bit younger, I'd"
-
-	para "show you a thing"
-	line "or two. Humph!"
+	para "If I were just a bit younger, I'd"
+	line "show you a thing or two. Humph!"
 	done
 
 
 ViridianCityGrampsNearGymBlueReturnedText:
-	text "Are you going to"
-	line "battle the Leader?"
+	text "Are you going to battle"
+	line "the Leader?"
 
-	para "Good luck to you."
-	line "You'll need it."
+	para "Good luck to you. You'll need it."
 	done
 
 ViridianCityDreamEaterFisherText:
 	text "Yawn!"
 
-	para "I must have dozed"
-	line "off in the sun."
+	para "I must have dozed off in"
+	line "the sun."
 
-	para "…I had this dream"
-	line "about a Tapirmon"
+	para "…I had this dream about a"
+	line "Tapirmon eating my dream. And…"
 
-	para "eating my dream."
-	line "And…"
+	para "I learned how to eat dreams…"
 
-	para "I learned how to"
-	line "eat dreams…"
-
-	para "Ooh, this is too"
-	line "spooky!"
-	cont "But now…"
+	para "Ooh, this is too spooky!"
+	line "But now…"
 	done
 
 Text_ViridianCityTutorDreamEater:
-	text "I can teach your"
-	line "#mon to eat"
-	cont "dreams."
+	text "I can teach your #mon to"
+	line "eat dreams."
 
-	para "I just want a"
-	line "Silver Leaf in"
-	cont "exchange."
+	para "I just want a Silver Leaf"
+	line "in exchange."
 	done
 
 
 Text_ViridianCityTutorQuestion:
-	text "Should I teach"
-	line "your #mon"
-	cont "Dream Eater?"
+	text "Should I teach your #mon"
+	line "Dream Eater?"
 	done
 
 Text_ViridianCityTutorRefused: ; text > text
@@ -193,67 +171,58 @@ Text_ViridianCityTutorRefused: ; text > text
 
 
 ViridianCityYoungsterText:
-	text "I heard that there"
-	line "are many items on"
+	text "I heard that there are"
+	line "many items"
 
-	para "the ground in"
-	line "Viridian Forest."
+	para "on the ground in Viridian"
+	line "Forest."
 	done
 
 ViridianCityYoungster2Text:
-	text "The leader of Team"
-	line "Rocket was the Gym"
+	text "The leader of Team Rocket was"
+	line "the Gym Leader here for a time,"
 
-	para "Leader here for a"
-	line "time, but one day"
-
-	para "three years ago"
+	para "but one day three years ago"
 	line "he vanished."
 
-	para "He wasn't usually"
-	line "at the Gym anyway…"
+	para "He wasn't usually at the"
+	line "Gym anyway…"
 	done
 
 ViridianCitySignText:
 	text "Viridian City"
 
-	para "The Eternally"
-	line "Green Paradise"
+	para "The Eternally Green Paradise"
 	done
 
 ViridianGymSignText:
-	text "Viridian City"
-	line "#mon Gym"
-	cont "Leader: …"
+	text "Viridian City #mon Gym"
+	line "Leader: …"
 
-	para "The rest of the"
-	line "text is illegible…"
+	para "The rest of the text is"
+	line "illegible…"
 	done
 
 ViridianCityTrainerTips1Text:
 	text "Trainer Tips"
 
-	para "Catch #mon"
-	line "and expand your"
-	cont "collection!"
+	para "Catch #mon and expand"
+	line "your collection!"
 
-	para "The more you have,"
-	line "the easier it is"
-	cont "to fight!"
+	para "The more you have, the easier"
+	line "it is to fight!"
 	done
 
 ViridianCityTrainerTips2Text:
 	text "Trainer Tips"
 
-	para "The world is a"
-	line "big place!"
+	para "The world is a big place!"
 
-	para "Don't just run or"
-	line "Fly everywhere--"
-	cont "look around you!"
+	para "Don't just run or Fly"
+	line "everywhere--look around you!"
 
-	para "You'll find new and"
-	line "exciting things!"
+	para "You'll find new and exciting"
+	line "things!"
 	done
 
 TrainerHouseSignText:

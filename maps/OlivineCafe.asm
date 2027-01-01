@@ -45,11 +45,10 @@ OlivineCafeStrengthSailorScript:
 	jumpthisopenedtext
 
 BakerChelsieAfterText:
-	text "I always add vita-"
-	line "mins to my bread."
+	text "I always add vitamins to"
+	line "my bread."
 
-	para "They make my #-"
-	line "mon stronger."
+	para "They make my #mon stronger."
 	done
 
 OlivineCafeLyraScript:
@@ -79,117 +78,94 @@ OlivineCafeMovementData_LyraLeaves:
 	step_end
 
 OlivineCafeFishingGuruText:
-	text "Olivine Café's"
-	line "menu is chock full"
+	text "Olivine Café's menu is chock full"
+	line "of hearty fare"
 
-	para "of hearty fare for"
-	line "beefy sailors!"
+	para "for beefy sailors!"
 	done
 
 OlivineCafeSailorText:
-	text "Whenever I roll"
-	line "into this town, I"
+	text "Whenever I roll into this town, I"
+	line "always visit the Olivine Café."
 
-	para "always visit the"
-	line "Olivine Café."
+	para "Everything on the menu makes"
+	line "me feel stronger."
 
-	para "Everything on the"
-	line "menu makes me feel"
-
-	para "stronger. I can't"
-	line "stop eating!"
+	para "I can't stop eating!"
 	done
 
 BakerChelsieGreetingText:
-	text "My #mon are on"
-	line "the rise!"
+	text "My #mon are on the rise!"
 
-	para "I raised them with"
-	line "my special yeast"
-	cont "bread!"
+	para "I raised them with my special"
+	line "yeast bread!"
 
-	para "Want to battle"
-	line "them?"
+	para "Want to battle them?"
 	done
 
 BakerChelsieSeenText:
-	text "You'll see what my"
-	line "bread can do!"
+	text "You'll see what my bread"
+	line "can do!"
 	done
 
 BakerChelsieBeatenText:
-	text "You are strong."
-	line "Are you eating my"
-	cont "special bread?"
+	text "You are strong. Are you eating"
+	line "my special bread?"
 	done
 
 BakerChelsieNoBattleText:
-	text "My bread-raised"
-	line "#mon are un-"
-	cont "beatable!"
+	text "My bread-raised #mon"
+	line "are unbeatable!"
 	done
 
 OlivineCafeLyraText1:
 	text "Lyra: Hi, <PLAYER>!"
-	line "You should try the"
 
-	para "food here. It's"
-	line "really good!"
+	para "You should try the food here."
+	line "It's really good!"
 
-	para "Although I don't"
-	line "want to eat too"
-	cont "much…"
+	para "Although I don't want to eat"
+	line "too much…"
 
 	para "Oh, that's right!"
-	line "I found an item"
 
-	para "that you might"
+	para "I found an item that you might"
 	line "like. Here!"
 	done
 
 OlivineCafeLyraText2:
-	text "Isn't it pretty?"
-	line "And useful, too."
+	text "Isn't it pretty? And useful, too."
 
-	para "Well, I should"
-	line "get going."
+	para "Well, I should get going."
 
-	para "I want to see the"
-	line "Yellow Forest in"
+	para "I want to see the Yellow Forest"
+	line "in Cianwood before"
 
-	para "Cianwood before I"
-	line "go back home."
+	para "I go back home."
 
-	para "See you,"
-	line "<PLAYER>!"
+	para "See you, <PLAYER>!"
 	done
 
 OlivineCafeOfficerText:
-	text "I know it's cli-"
-	line "ché, but I always"
+	text "I know it's cliché,"
 
-	para "come to this place"
+	para "but I always come to this place"
 	line "for doughnuts."
 
 	para "I can't get enough!"
 	done
 
 OlivineCafeYoungsterText:
-	text "These doughnuts"
-	line "are great."
+	text "These doughnuts are great."
 
-	para "Jelly-filled ones"
-	line "are my favorite!"
+	para "Jelly-filled ones are my"
+	line "favorite!"
 
-	para "Nothing beats a"
-	line "jelly-filled"
-	cont "doughnut."
+	para "Nothing beats a jelly-filled"
+	line "doughnut."
 	done
 
 OlivineCafeFisherText:
-	text "I'd go for a run,"
-	line "but I wouldn't"
-
-	para "want to ruin my"
-	line "physique."
+	text "I'd go for a run, but I wouldn't"
+	line "want to ruin my physique."
 	done

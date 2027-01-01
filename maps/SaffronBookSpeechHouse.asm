@@ -18,24 +18,19 @@ SaffronBookSpeechHouse_MapScriptHeader:
 	object_event  3,  3, SPRITE_BOOK_PAPER_POKEDEX, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, 0, OBJECTTYPE_COMMAND, jumptext, SaffronBookSpeechHouseBookText, -1
 
 SaffronBookSpeechHouseLassText:
-	text "I absolutely love"
-	line "to read!"
+	text "I absolutely love to read!"
 
-	para "I borrowed a bunch"
-	line "of books from the"
+	para "I borrowed a bunch of books"
 
-	para "university library"
+	para "from the university library"
 	line "in Celadon."
 	done
 
 SaffronBookSpeechHouseBookText:
-	text "It's a stack of"
-	line "story books."
+	text "It's a stack of story books."
 
-	para "The Princess and"
-	line "the #mon,"
+	para "The Princess and the #mon,"
 
-	para "Edward Scizor-"
-	line "hands, Dr.Jekyll"
-	cont "& Mr.Mime…"
+	para "Edward Scizor-hands, Dr.Jekyll"
+	line "& Mr.Mime…"
 	done

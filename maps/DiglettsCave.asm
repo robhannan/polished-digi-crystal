@@ -52,115 +52,94 @@ DiglettsCaveFossilManiacScript:
 
 	text "Hey, thanks!"
 
-	para "I bet I can sell"
-	line "this for way more"
-	cont "than I just gave"
-	cont "you. Ha!"
+	para "I bet I can sell this for way"
+	line "more than I just gave you. Ha!"
 
-	para "That's business"
-	line "for ya!"
+	para "That's business for ya!"
 	done
 
 .GreetingText:
-	text "Hey, check it out."
-	line "I've got a sweet"
-	cont "deal for ya!"
+	text "Hey, check it out. I've got a"
+	line "sweet deal for ya!"
 
-	para "You know how #-"
-	line "mon fossils turn"
-	cont "up in rocks?"
+	para "You know how #mon fossils"
+	line "turn up in rocks?"
 
-	para "If you find one,"
-	line "bring it to me."
+	para "If you find one, bring it to me."
 
-	para "I'll make it worth"
-	line "your while."
+	para "I'll make it worth your while."
 	done
 
 .OfferText:
-	text "Hey, nice! Let me"
-	line "check that out."
+	text "Hey, nice! Let me check"
+	line "that out."
 
-	para "I'll give you"
-	line "¥"
+	para "I'll give you ¥"
 	text_decimal hMoneyTemp, 3, 7
 	text " for it."
-	cont "Whaddaya say?"
+	line "Whaddaya say?"
 	done
 
 .WrongItemText:
-	text "Nope, this is no"
-	line "good. Not worth"
-	cont "my while."
+	text "Nope, this is no good. Not worth"
+	line "my while."
 	done
 
 .NoItemText:
-	text "…Nope, nothing"
-	line "cool in your Bag."
+	text "…Nope, nothing cool in your Bag."
 
-	para "Oh well. Maybe"
-	line "next time!"
+	para "Oh well. Maybe next time!"
 	done
 
 GenericTrainerHikerGerard:
 	generictrainer HIKER, GERARD, EVENT_BEAT_HIKER_GERARD, .SeenText, .BeatenText
 
-	text "This place makes"
-	line "me so nervous."
+	text "This place makes me so nervous."
 
-	para "What if a Floramon"
-	line "attacks me out of"
-	cont "nowhere?"
+	para "What if a Floramon attacks me"
+	line "out of nowhere?"
 	done
 
 .SeenText:
-	text "Aah! I think that"
-	line "rock just moved!"
+	text "Aah! I think that rock"
+	line "just moved!"
 	done
 
 .BeatenText:
-	text "Must have been"
-	line "my imagination."
+	text "Must have been my imagination."
 	done
 
 GenericTrainerHikerDent:
 	generictrainer HIKER, DENT, EVENT_BEAT_HIKER_DENT, .SeenText, .BeatenText
 
-	text "I'll fit right in"
-	line "with Pewter Gym's"
-	cont "buff crew. Hohoh!"
+	text "I'll fit right in with Pewter"
+	line "Gym's buff crew. Hohoh!"
 	done
 
 .SeenText:
-	text "I'm headed to"
-	line "Pewter."
+	text "I'm headed to Pewter."
 
-	para "Its Rock-type Gym"
-	line "is perfect for a"
-	cont "buff guy like me!"
+	para "Its Rock-type Gym is perfect for"
+	line "a buff guy like me!"
 	done
 
 .BeatenText:
 	text "Hohoh!"
-	line "Someone more buff"
-	cont "than me!"
+	line "Someone more buff than me!"
 	done
 
 GenericTrainerBlackbeltInigo:
 	generictrainer BLACKBELT_T, INIGO, EVENT_BEAT_BLACKBELT_INIGO, .SeenText, .BeatenText
 
-	text "Making noises won't"
-	line "make you a better"
-	cont "fighter, but it"
+	text "Making noises won't make you a"
+	line "better fighter,"
 
-	para "can intimidate"
-	line "your foes."
+	para "but it can intimidate your foes."
 	done
 
 .SeenText:
-	text "Prepare for"
-	line "battle!"
-	cont "HOO-HAH!"
+	text "Prepare for battle!"
+	line "HOO-HAH!"
 	done
 
 .BeatenText:
@@ -170,15 +149,13 @@ GenericTrainerBlackbeltInigo:
 GenericTrainerEngineerSmith:
 	generictrainer ENGINEER, SMITH, EVENT_BEAT_ENGINEER_SMITH, .SeenText, .BeatenText
 
-	text "Those Floramon are"
-	line "just natural"
-	cont "engineers."
+	text "Those Floramon are just"
+	line "natural engineers."
 	done
 
 .SeenText:
-	text "How did Floramon"
-	line "create such a long"
-	cont "tunnel?"
+	text "How did Floramon create such a"
+	line "long tunnel?"
 	done
 
 .BeatenText:
@@ -186,22 +163,18 @@ GenericTrainerEngineerSmith:
 	done
 
 DiglettsCaveCooltrainerfText:
-	text "Look at all these"
-	line "cute Floramon!"
+	text "Look at all these cute Floramon!"
 
-	para "I swear I saw one"
-	line "with a blue nose!"
+	para "I swear I saw one with a"
+	line "blue nose!"
 	done
 
 DiglettsCavePokefanMText:
-	text "A bunch of"
-	line "Floramon popped"
-	cont "out of the"
+	text "A bunch of Floramon popped out"
+	line "of the ground!"
 
-	para "ground! That was"
-	line "shocking."
+	para "That was shocking."
 
-	para "I heard Floramon"
-	line "on Cinnabar Island"
-	cont "look different."
+	para "I heard Floramon on Cinnabar"
+	line "Island look different."
 	done

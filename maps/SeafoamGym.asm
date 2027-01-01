@@ -26,25 +26,21 @@ SeafoamGym_MapScriptHeader:
 GenericTrainerScientistLowell:
 	generictrainer SCIENTIST, LOWELL, EVENT_BEAT_SCIENTIST_LOWELL, ScientistLowellSeenText, ScientistLowellBeatenText
 
-	text "We may be in a"
-	line "cave, but we"
-	cont "always do the"
-	cont "laundry."
+	text "We may be in a cave, but we"
+	line "always do the laundry."
 	done
 
 GenericTrainerScientistDennett:
 	generictrainer SCIENTIST, DENNETT, EVENT_BEAT_SCIENTIST_DENNETT, ScientistDennettSeenText, ScientistDennettBeatenText
 
-	text "Together with"
-	line "Blaine, we will"
-	cont "rebuild our Gym!"
+	text "Together with Blaine, we will"
+	line "rebuild our Gym!"
 	done
 
 GenericTrainerSupernerdCary:
 	generictrainer SUPER_NERD, CARY, EVENT_BEAT_SUPER_NERD_CARY, SupernerdCarySeenText, SupernerdCaryBeatenText
 
-	text "Bitterness leads"
-	line "to improvement."
+	text "Bitterness leads to improvement."
 	done
 
 TrainerScientistLinden:
@@ -54,23 +50,21 @@ TrainerScientistLinden:
 	endifjustbattled
 	jumpthistextfaceplayer
 
-	text "Not all scientists"
-	line "help the bad guys."
+	text "Not all scientists help the"
+	line "bad guys."
 	done
 
 GenericTrainerSupernerdWaldo:
 	generictrainer SUPER_NERD, WALDO, EVENT_BEAT_SUPER_NERD_WALDO, SupernerdWaldoSeenText, SupernerdWaldoBeatenText
 
-	text "Who in the world"
-	line "are you?"
+	text "Who in the world are you?"
 	done
 
 GenericTrainerSupernerdMerle:
 	generictrainer SUPER_NERD, MERLE, EVENT_BEAT_SUPER_NERD_MERLE, SupernerdMerleSeenText, SupernerdMerleBeatenText
 
-	text "I failed to"
-	line "sense how strong"
-	cont "you are."
+	text "I failed to sense how strong"
+	line "you are."
 	done
 
 SeafoamGymBlaineScript:
@@ -107,22 +101,16 @@ SeafoamGymBlaineScript:
 	setevent EVENT_GOT_TM61_WILL_O_WISP
 	jumpthisopenedtext
 
-	text "It's called Will-"
-	line "O-Wisp!"
+	text "It's called Will-O-Wisp!"
 
-	para "It weakens your"
-	line "foe by inflicting"
-	cont "a burn."
+	para "It weakens your foe by"
+	line "inflicting a burn."
 
-	para "I did lose this"
-	line "time, but I'm going"
-	cont "to win next time."
+	para "I did lose this time, but I'm"
+	line "going to win next time."
 
-	para "When I rebuild my"
-	line "Cinnabar Gym,"
-
-	para "we'll have to have"
-	line "a rematch."
+	para "When I rebuild my Cinnabar Gym,"
+	line "we'll have to have a rematch."
 	done
 
 SeafoamGymGuyScript:
@@ -133,88 +121,72 @@ SeafoamGymGuyScript:
 
 	text "Yo!"
 
-	para "…Huh? It's over"
-	line "already?"
+	para "…Huh? It's over already?"
 
 	para "Sorry, sorry!"
 
-	para "Cinnabar Gym was"
-	line "gone, so I didn't"
+	para "Cinnabar Gym was gone, so I"
+	line "didn't know where to find you."
 
-	para "know where to find"
-	line "you."
+	para "But, hey, you're plenty strong"
+	line "even without my advice."
 
-	para "But, hey, you're"
-	line "plenty strong even"
-
-	para "without my advice."
-	line "I knew you'd win!"
+	para "I knew you'd win!"
 	done
 
 ScientistLowellSeenText:
-	text "This lab coat"
-	line "makes me feel"
-	cont "smarter for some"
-	cont "reason."
+	text "This lab coat makes me feel"
+	line "smarter for some reason."
 	done
 
 ScientistLowellBeatenText:
-	text "A white lab coat"
-	line "is a researcher's"
-	cont "life."
+	text "A white lab coat is a"
+	line "researcher's life."
 	done
 
 ScientistDennettSeenText:
-	text "Blaine may have"
-	line "lost his Gym, but"
-	cont "he never gives up!"
+	text "Blaine may have lost his Gym,"
+	line "but he never gives up!"
 	done
 
 ScientistDennettBeatenText:
-	text "Blaine's persever-"
-	line "ance motivates me!"
+	text "Blaine's perseverance motivates"
+	line "me!"
 	done
 
 SupernerdCarySeenText:
-	text "Wow, a Gym in a"
-	line "cave like this?"
+	text "Wow, a Gym in a cave like this?"
 
-	para "I'd love to"
-	line "explore it."
+	para "I'd love to explore it."
 	done
 
 SupernerdCaryBeatenText:
-	text "A bitter"
-	line "defeat…"
+	text "A bitter defeat…"
 	done
 
 ScientistLindenSeenText:
-	text "We lost the Gym on"
-	line "Cinnabar Island,"
-	cont "but we came here."
+	text "We lost the Gym on Cinnabar"
+	line "Island, but we came here."
 	done
 
 ScientistLindenBeatenText:
-	text "We accept defeat"
-	line "gracefully…"
+	text "We accept defeat gracefully…"
 	done
 
 SupernerdWaldoSeenText:
-	text "I am collecting"
-	line "battle records."
+	text "I am collecting battle records."
 
 	para "Can you help me?"
 	done
 
 SupernerdWaldoBeatenText:
-	text "I didn't expect"
-	line "you to be so good!"
+	text "I didn't expect you to be"
+	line "so good!"
 	done
 
 SupernerdMerleSeenText:
 	text "Ooh!"
-	line "You look easily"
-	cont "defeated!"
+	line "You look easily defeated!"
 	done
 
 SupernerdMerleBeatenText:
@@ -224,59 +196,47 @@ SupernerdMerleBeatenText:
 BlaineIntroText:
 	text "Blaine: Waaah!"
 
-	para "My Gym in Cinnabar"
-	line "burned down."
+	para "My Gym in Cinnabar burned"
+	line "down."
 
-	para "My fire-breathing"
-	line "#mon and I are"
+	para "My fire-breathing #mon and I"
+	line "are homeless"
 
-	para "homeless because"
-	line "of the volcano."
+	para "because of the volcano."
 
 	para "Waaah!"
 
-	para "But I'm back in"
-	line "business as a Gym"
+	para "But I'm back in business as a"
+	line "Gym Leader here in this cave."
 
-	para "Leader here in"
-	line "this cave."
+	para "If you can beat me, I'll give you"
+	line "a Badge."
 
-	para "If you can beat"
-	line "me, I'll give you"
-	cont "a Badge."
-
-	para "Ha! You'd better"
-	line "have Burn Heal!"
+	para "Ha! You'd better have Burn Heal!"
 	done
 
 BlaineWinLossText:
-	text "Blaine: Awesome."
-	line "I've burned out…"
+	text "Blaine: Awesome. I've burned"
+	line "out…"
 
-	para "You've earned the"
-	line "Volcano Badge!"
+	para "You've earned the Volcano"
+	line "Badge!"
 	done
 
 BlaineAfterBattleText:
-	text "Here, I'll give you"
-	line "this, too."
+	text "Here, I'll give you this, too."
 	done
 
 BlaineFightDoneText:
-	text "Blaine: My fire"
-	line "#mon will be"
-
-	para "even stronger."
-	line "Just you watch!"
+	text "Blaine: My fire #mon will be"
+	line "even stronger. Just you watch!"
 	done
 
 SeafoamGymGuyWinText2:
-	text "A #mon Gym can"
-	line "be anywhere as"
+	text "A #mon Gym can be anywhere"
+	line "as long"
 
-	para "long as the Gym"
-	line "Leader is there."
+	para "as the Gym Leader is there."
 
-	para "There's no need"
-	line "for a building."
+	para "There's no need for a building."
 	done

@@ -45,8 +45,7 @@ DimCave5FSetUpStoneTable:
 	earthquake 80
 	jumpthistext
 
-	text "The boulder fell"
-	line "through."
+	text "The boulder fell through."
 	done
 
 DimCave5FRileyScript:
@@ -85,124 +84,98 @@ DimCave5FRileyScript:
 .ChallengeText:
 	text "…You are?"
 
-	para "OK, you're"
-	line "<PLAYER>."
+	para "OK, you're <PLAYER>."
 
-	para "I'm Riley. I'm a"
-	line "trainer, yes."
+	para "I'm Riley. I'm a trainer, yes."
 
-	para "I own a mine like"
-	line "this one, so it's"
-	cont "a good training"
-	cont "spot for me."
+	para "I own a mine like this one, so"
+	line "it's a good training spot for me."
 
-	para "If you'd like, we"
-	line "could have a"
-	cont "battle."
+	para "If you'd like, we could have"
+	line "a battle."
 	done
 
 .YesText:
-	text "We're pulling out"
-	line "all the stops to"
-
-	para "put your #mon"
-	line "down."
+	text "We're pulling out all the stops"
+	line "to put your #mon down."
 	done
 
 .NoText:
-	text "Oh, all right."
-	line "Then we'll continue"
-	cont "training here."
+	text "Oh, all right. Then we'll continue"
+	line "training here."
 	done
 
 .BeatenText:
-	text "At times we bat-"
-	line "tle, and sometimes"
-	cont "we team up."
+	text "At times we battle, and"
+	line "sometimes we team up."
 
-	para "It's great how"
-	line "trainers can"
-	cont "interact."
+	para "It's great how trainers"
+	line "can interact."
 	done
 
 .ItemText:
 	text "Know your enemy."
 
-	para "If you know your"
-	line "opponent's #mon"
-	cont "and moves, your"
+	para "If you know your opponent's"
+	line "#mon and moves,"
 
-	para "chances of winning"
-	line "are much improved."
+	para "your chances of winning are"
+	line "much improved."
 
-	para "But strengthening"
-	line "your own team is"
-	cont "also important."
+	para "But strengthening your own"
+	line "team is also important."
 
-	para "This will help you"
-	line "to do so."
+	para "This will help you to do so."
 	done
 
 .GoodbyeText:
-	text "Battling with you"
-	line "was very enjoy-"
-	cont "able."
+	text "Battling with you was very"
+	line "enjoyable."
 
-	para "I intend to test"
-	line "my skills in the"
-	cont "Battle Tower now."
+	para "I intend to test my skills in the"
+	line "Battle Tower now."
 
 	para "Let's meet again!"
 
-	para "Take care on the"
-	line "way out."
+	para "Take care on the way out."
 	done
 
 GenericTrainerSuper_nerdFoote:
 	generictrainer SUPER_NERD, FOOTE, EVENT_BEAT_SUPER_NERD_FOOTE, .SeenText, .BeatenText
 
-	text "Save one life or"
-	line "save five?"
+	text "Save one life or save five?"
 
-	para "As a #mon"
-	line "trainer, you may"
-
-	para "have the power to"
-	line "save all six!"
+	para "As a #mon trainer, you may"
+	line "have the power to save all six!"
 	done
 
 .SeenText:
-	text "I have a conundrum"
-	line "for you!"
+	text "I have a conundrum for you!"
 
-	para "Would you push one"
-	line "#mon in front"
+	para "Would you push one #mon in"
+	line "front of a mine cart"
 
-	para "of a mine cart to"
-	line "save five?"
+	para "to save five?"
 	done
 
 .BeatenText:
-	text "You answered"
-	line "without words…"
-	cont "How Zen!"
+	text "You answered without words…"
+	line "How Zen!"
 	done
 
 GenericTrainerEngineerHoward:
 	generictrainer ENGINEER, HOWARD, EVENT_BEAT_ENGINEER_HOWARD, .SeenText, .BeatenText
 
-	text "Water flows south"
-	line "from Cerulean Cape"
+	text "Water flows south from"
+	line "Cerulean Cape"
 
-	para "and follows a"
-	line "steady course to"
-	cont "the Power Plant."
+	para "and follows a steady course to"
+	line "the Power Plant."
 	done
 
 .SeenText:
-	text "This waterfall"
-	line "provides energy"
-	cont "throughout Kanto!"
+	text "This waterfall provides energy"
+	line "throughout Kanto!"
 	done
 
 .BeatenText:
@@ -212,22 +185,19 @@ GenericTrainerEngineerHoward:
 GenericTrainerSuper_nerdDave:
 	generictrainer SUPER_NERD, DAVE, EVENT_BEAT_SUPER_NERD_DAVE, .SeenText, .BeatenText
 
-	text "You need a mining"
-	line "pick to mine."
+	text "You need a mining pick to mine."
 
-	para "But you can't get"
-	line "them around here."
+	para "But you can't get them"
+	line "around here."
 	done
 
 .SeenText:
-	text "I've maxed out my"
-	line "mining, jeweling,"
+	text "I've maxed out my mining,"
+	line "jeweling,"
 
-	para "smelting, and"
-	line "crafting skills!"
+	para "smelting, and crafting skills!"
 	done
 
 .BeatenText:
-	text "But not"
-	line "battling…"
+	text "But not battling…"
 	done

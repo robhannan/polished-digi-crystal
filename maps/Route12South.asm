@@ -33,14 +33,12 @@ Route12South_MapScriptHeader:
 GenericTrainerFisherMartin:
 	generictrainer FISHER, MARTIN, EVENT_BEAT_FISHER_MARTIN, FisherMartinSeenText, FisherMartinBeatenText
 
-	text "I'm too impatient"
-	line "for fishing…"
+	text "I'm too impatient for fishing…"
 	done
 
 FisherMartinSeenText:
-	text "Patience is the"
-	line "key to both fish-"
-	cont "ing and #mon."
+	text "Patience is the key to both"
+	line "fishing and #mon."
 	done
 
 FisherMartinBeatenText:
@@ -50,87 +48,73 @@ FisherMartinBeatenText:
 GenericTrainerFisherStephen:
 	generictrainer FISHER, STEPHEN, EVENT_BEAT_FISHER_STEPHEN, FisherStephenSeenText, FisherStephenBeatenText
 
-	text "Have you checked"
-	line "out Kanto's radio"
+	text "Have you checked out Kanto's"
+	line "radio programs?"
 
-	para "programs? We get a"
-	line "good variety here."
+	para "We get a good variety here."
 	done
 
 FisherStephenSeenText:
-	text "I feel so content,"
-	line "fishing while lis-"
-	cont "tening to some"
-	cont "tunes on my radio."
+	text "I feel so content, fishing while"
+	line "listening to some tunes on"
+	cont "my radio."
 	done
 
 FisherStephenBeatenText:
-	text "My stupid radio"
-	line "distracted me!"
+	text "My stupid radio distracted me!"
 	done
 
 GenericTrainerFisherBarney:
 	generictrainer FISHER, BARNEY, EVENT_BEAT_FISHER_BARNEY, FisherBarneySeenText, FisherBarneyBeatenText
 
-	text "I think electric-"
-	line "ity is the most"
+	text "I think electricity is the most"
+	line "important thing"
 
-	para "important thing in"
-	line "our daily lives."
+	para "in our daily lives."
 
-	para "If it weren't,"
-	line "people wouldn't"
+	para "If it weren't, people wouldn't"
+	line "have made such a fuss"
 
-	para "have made such a"
-	line "fuss when the"
-
-	para "Power Plant went"
-	line "out of commission."
+	para "when the Power Plant went out"
+	line "of commission."
 	done
 
 FisherBarneySeenText:
-	text "What's most impor-"
-	line "tant in our every-"
-	cont "day lives?"
+	text "What's most important in our"
+	line "everyday lives?"
 	done
 
 FisherBarneyBeatenText:
-	text "The answer is"
-	line "coming up next!"
+	text "The answer is coming up next!"
 	done
 
 GenericTrainerFisherKyler:
 	generictrainer FISHER, KYLER, EVENT_BEAT_FISHER_KYLER, .SeenText, .BeatenText
 
-	text "Really? Rather"
-	line "than always catch-"
-	cont "ing new #mon,"
+	text "Really?"
 
-	para "it's good to train"
-	line "them?"
+	para "Rather than always catching new"
+	line "#mon, it's good to train them?"
 	done
 
 .SeenText:
-	text "#mon battles"
-	line "lure people in!"
+	text "#mon battles lure people in!"
 	done
 
 .BeatenText:
-	text "My #mon bucket"
-	line "is empty!"
+	text "My #mon bucket is empty!"
 	done
 
 GenericTrainerBird_keeperJustin:
 	generictrainer BIRD_KEEPER, BIRD_KEEPER_JUSTIN, EVENT_BEAT_BIRD_KEEPER_JUSTIN, .SeenText, .BeatenText
 
-	text "Since the wind has"
-	line "changed, I'll lay"
-	cont "low…"
+	text "Since the wind has changed, I'll"
+	line "lay low…"
 	done
 
 .SeenText:
-	text "Huh? The wind has"
-	line "changed direction!"
+	text "Huh? The wind has changed"
+	line "direction!"
 	done
 
 .BeatenText:
@@ -140,13 +124,11 @@ GenericTrainerBird_keeperJustin:
 GenericTrainerBird_keeperGail:
 	generictrainer BIRD_KEEPER, GAIL, EVENT_BEAT_BIRD_KEEPER_GAIL, .SeenText, .BeatenText
 
-	text "Chuun-Chuun?"
-	line "Chunchun!"
+	text "Chuun-Chuun? Chunchun!"
 	done
 
 .SeenText:
-	text "BASABASABASA-"
-	line "BASABASA!"
+	text "BASABASABASA-BASABASA!"
 	done
 
 .BeatenText:
@@ -156,45 +138,38 @@ GenericTrainerBird_keeperGail:
 GenericTrainerCoupleVicandtara1:
 	generictrainer COUPLE, VICANDTARA1, EVENT_BEAT_COUPLE_VIC_AND_TARA, .SeenText, .BeatenText
 
-	text "Vic: Tara already"
-	line "saw me humiliated…"
+	text "Vic: Tara already saw me"
+	line "humiliated…"
 	done
 
 .SeenText:
-	text "Vic: All right!"
-	line "I'll be able to"
-	cont "show off for Tara!"
+	text "Vic: All right! I'll be able to"
+	line "show off for Tara!"
 	done
 
 .BeatenText:
-	text "Vic: Oh no, my"
-	line "plans!"
+	text "Vic: Oh no, my plans!"
 	done
 
 GenericTrainerCoupleVicandtara2:
 	generictrainer COUPLE, VICANDTARA2, EVENT_BEAT_COUPLE_VIC_AND_TARA, .SeenText, .BeatenText
 
-	text "Tara: Even though"
-	line "my boyfriend lost,"
-	cont "he's still wonder-"
-	cont "ful."
+	text "Tara: Even though my boyfriend"
+	line "lost, he's still wonderful."
 	done
 
 .SeenText:
-	text "Tara: I love to"
-	line "look at my boy-"
-	cont "friend's face while"
-	cont "he's battling!"
+	text "Tara: I love to look at my"
+	line "boyfriend's face while he's"
+	cont "battling!"
 	done
 
 .BeatenText:
-	text "Tara: Oh no,"
-	line "oh no…"
+	text "Tara: Oh no, oh no…"
 	done
 
 Route12SignText:
 	text "Route 12"
 
-	para "North to Lavender"
-	line "Town"
+	para "North to Lavender Town"
 	done

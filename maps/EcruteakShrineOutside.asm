@@ -28,9 +28,8 @@ EcruteakShrineOutside_MapScriptHeader:
 	object_event  6,  2, SPRITE_PAGODA, SPRITEMOVEDATA_ARCH_TREE_LEFT, 0, 0, -1, PAL_NPC_COPY_BG_ROOF, OBJECTTYPE_COMMAND, end, NULL, -1
 
 EcruteakShrineOutsideTwinText:
-	text "My Poromon's"
-	line "Foresight helps"
-	cont "shoo away ghosts."
+	text "My Poromon's Foresight helps"
+	line "shoo away ghosts."
 	done
 
 EcruteakShrineOutsidePoromonText:
@@ -39,16 +38,13 @@ EcruteakShrineOutsidePoromonText:
 
 EcruteakShrineOutsideSageText:
 	text "On New Year's Eve,"
-	line "people visit this"
 
-	para "shrine and make"
-	line "wishes for their"
-	cont "future."
+	para "people visit this shrine and"
+	line "make wishes for their future."
 	done
 
 EcruteakShrineOutsideStatueText:
 	text "A #mon statue…"
 
-	para "It looks very"
-	line "serene."
+	para "It looks very serene."
 	done

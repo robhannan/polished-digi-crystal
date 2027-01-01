@@ -83,15 +83,11 @@ RuinsOfAlphResearchCenterScientist3Script:
 .Conclusion:
 	jumpthisopenedtext
 
-	text "We're going to"
-	line "gradually study"
+	text "We're going to gradually study"
+	line "the chamber that opened up."
 
-	para "the chamber that"
-	line "opened up."
-
-	para "We have to take"
-	line "care not to"
-	cont "disturb the site."
+	para "We have to take care not to"
+	line "disturb the site."
 	done
 
 .PrinterAvailable:
@@ -171,34 +167,28 @@ RuinsOfAlphResearchCenterScientist1Script:
 	iftruefwd .UnownAppeared
 	jumpthisopenedtext
 
-	text "The ruins are"
-	line "about 1,500 years"
-	cont "old."
+	text "The ruins are about 1,500"
+	line "years old."
 
-	para "But it's not known"
-	line "why they were"
-	cont "built--or by whom."
+	para "But it's not known why they"
+	line "were built--or by whom."
 	done
 
 .UnownAppeared:
 	jumpthisopenedtext
 
-	text "#mon appeared"
-	line "in the ruins?"
+	text "#mon appeared in the ruins?"
 
-	para "That's incredible"
-	line "news!"
+	para "That's incredible news!"
 
-	para "We'll need to"
-	line "investigate this."
+	para "We'll need to investigate this."
 	done
 
 .GotUnownDex:
 	jumpthisopenedtext
 
-	text "I wonder how many"
-	line "kinds of #mon"
-	cont "are in the ruins?"
+	text "I wonder how many kinds of"
+	line "#mon are in the ruins?"
 	done
 
 .GotAllUnown:
@@ -217,36 +207,29 @@ RuinsOfAlphResearchCenterScientist2Script:
 	iftruefwd .UnownAppeared
 	jumpthisopenedtext
 
-	text "There are odd pat-"
-	line "terns drawn on the"
+	text "There are odd patterns drawn"
+	line "on the walls of the ruins."
 
-	para "walls of the"
-	line "ruins."
-
-	para "They must be the"
-	line "keys for unravel-"
-	cont "ing the mystery"
-	cont "of the ruins."
+	para "They must be the keys for"
+	line "unraveling the mystery of"
+	cont "the ruins."
 	done
 
 .UnownAppeared:
 	jumpthisopenedtext
 
-	text "The strange #-"
-	line "mon you saw in the"
-	cont "ruins?"
+	text "The strange #mon you saw in"
+	line "the ruins?"
 
-	para "They appear to be"
-	line "very much like the"
+	para "They appear to be very much"
+	line "like the drawings"
 
-	para "drawings on the"
-	line "walls there."
+	para "on the walls there."
 
 	para "Hmm…"
 
-	para "That must mean"
-	line "there are many"
-	cont "kinds of them…"
+	para "That must mean there are many"
+	line "kinds of them…"
 	done
 
 .GotAllUnown:
@@ -256,14 +239,10 @@ RuinsOfAlphResearchCenterScientist2Script:
 	ifgreater 10, .ResearchOngoing
 	jumpthisopenedtext
 
-	text "Why did those"
-	line "ancient patterns"
+	text "Why did those ancient patterns"
+	line "appear on the wall now?"
 
-	para "appear on the wall"
-	line "now?"
-
-	para "The mystery"
-	line "deepens…"
+	para "The mystery deepens…"
 	done
 
 .ResearchComplete:
@@ -276,14 +255,13 @@ RuinsOfAlphResearchCenterScientist2Script:
 .ResearchOngoing:
 	jumpthisopenedtext
 
-	text "We think something"
-	line "caused the cryptic"
+	text "We think something caused the"
+	line "cryptic patterns"
 
-	para "patterns to appear"
-	line "in the ruins."
+	para "to appear in the ruins."
 
-	para "We've focused our"
-	line "studies on that."
+	para "We've focused our studies"
+	line "on that."
 	done
 
 RuinsOfAlphResearchCenterScientist4Script:
@@ -293,17 +271,14 @@ RuinsOfAlphResearchCenterScientist4Script:
 	iffalse_jumptextfaceplayer .TooBusyText
 	jumpthistextfaceplayer
 
-	text "You're investigat-"
-	line "ing the Unown too?"
+	text "You're investigating the"
+	line "Unown too?"
 
-	para "Maybe with your"
-	line "help, I'll have"
+	para "Maybe with your help, I'll"
+	line "have time"
 
-	para "time to finish my"
-	line "research on the"
-
-	para "#mon fossils"
-	line "around here."
+	para "to finish my research on the"
+	line "#mon fossils around here."
 	done
 
 .CanResurrectFossils
@@ -327,43 +302,32 @@ RuinsOfAlphResearchCenterScientist4Script:
 	end
 
 .TooBusyText:
-	text "We sometimes find"
-	line "fossils in the"
+	text "We sometimes find fossils in the"
+	line "rocks that we excavate here."
 
-	para "rocks that we"
-	line "excavate here."
+	para "I'm eager to study them…"
 
-	para "I'm eager to study"
-	line "them… but so far,"
-
-	para "understanding the"
-	line "ruins has kept me"
-	cont "too busy."
+	para "but so far, understanding the"
+	line "ruins has kept me too busy."
 	done
 
 .IntroText:
-	text "You're the kid who"
-	line "figured out the"
-	cont "Unown's secrets!"
+	text "You're the kid who figured out"
+	line "the Unown's secrets!"
 
-	para "Thanks to you,"
-	line "I've had time to"
+	para "Thanks to you, I've had time to"
+	line "study my passion of fossils."
 
-	para "study my passion"
-	line "of fossils."
-
-	para "I found a way to"
-	line "extract living"
-	cont "#mon from them!"
+	para "I found a way to extract living"
+	line "#mon from them!"
 	done
 
 .QuestionText:
-	text "If you find a"
-	line "fossil in some"
-	cont "rock, bring it"
+	text "If you find a fossil in"
+	line "some rock,"
 
-	para "here and I'll re-"
-	line "vive it for you."
+	para "bring it here and I'll revive it"
+	line "for you."
 	done
 
 MapRuinsofAlphResearchCenterSignpost1Script:
@@ -394,69 +358,55 @@ RuinsOfAlphResearchCenterApproachesComputerMovement:
 RuinsOfAlphResearchCenterModifiedDexText:
 	text "Done!"
 
-	para "I modified your"
-	line "Digivice."
+	para "I modified your Digivice."
 
-	para "I added an"
-	line "optional mode"
+	para "I added an optional mode to"
+	line "store Unown data."
 
-	para "to store Unown"
-	line "data."
-
-	para "It records them"
-	line "in alphabetical"
-	cont "order."
+	para "It records them in alphabetical"
+	line "order."
 	done
 
 RuinsOfAlphResearchCenterDexUpgradedText:
-	text "<PLAYER>'s Digivice"
-	line "was upgraded."
+	text "<PLAYER>'s Digivice was"
+	line "upgraded."
 	done
 
 RuinsOfAlphResearchCenterScientist3Text:
-	text "The Unown you"
-	line "catch will all be"
-	cont "recorded."
+	text "The Unown you catch will all"
+	line "be recorded."
 
-	para "Check to see how"
-	line "many kinds exist."
+	para "Check to see how many"
+	line "kinds exist."
 
-	para "You're doing a"
-	line "favor for us, so"
+	para "You're doing a favor for us,"
 
-	para "I'll give you some-"
-	line "thing nice if you"
-	cont "find all of them."
+	para "so I'll give you something nice"
+	line "if you find all of them."
 	done
 
 RuinsOfAlphResearchCenterScientist3_PrinterAvailable:
-	text "You caught all the"
-	line "Unown variations?"
+	text "You caught all the Unown"
+	line "variations?"
 
-	para "That's a great"
-	line "achievement!"
+	para "That's a great achievement!"
 
-	para "You've been very"
-	line "helpful to our"
-	cont "research."
+	para "You've been very helpful to"
+	line "our research."
 
-	para "Let me give you"
-	line "this."
+	para "Let me give you this."
 	done
 
 GotUnownDollText:
-	text "<PLAYER> received"
-	line "Unown Doll."
+	text "<PLAYER> received Unown Doll."
 	done
 
 UnownDollSentText:
-	text "Unown Doll"
-	line "was sent home."
+	text "Unown Doll was sent home."
 	done
 
 RuinsofAlphResearchCenterScientistRewardText:
-	text "I designed that"
-	line "doll myself!"
+	text "I designed that doll myself!"
 	done
 
 RuinsofAlphResearchCenterScientistInterruptedText:
@@ -468,34 +418,27 @@ RuinsofAlphResearchCenterScientistShockedText:
 	done
 
 RuinsOfAlphResearchCenterScientist1Text_GotAllUnown:
-	text "Our investigation,"
-	line "with your help, is"
+	text "Our investigation, with"
+	line "your help,"
 
-	para "giving us insight"
-	line "into the ruins."
+	para "is giving us insight into"
+	line "the ruins."
 
-	para "The ruins appear"
-	line "to have been built"
-
-	para "as a habitat for"
-	line "#mon."
+	para "The ruins appear to have been"
+	line "built as a habitat for #mon."
 	done
 
 RuinsOfAlphResearchCenterScientist2Text_RadioWaves:
-	text "According to my"
-	line "research…"
+	text "According to my research…"
 
-	para "Those mysterious"
-	line "patterns appeared"
+	para "Those mysterious patterns"
+	line "appeared"
 
-	para "when the #Com"
-	line "Center was built."
+	para "when the #Com Center"
+	line "was built."
 
-	para "It must mean that"
-	line "radio waves have"
-
-	para "some sort of a"
-	line "link…"
+	para "It must mean that radio waves"
+	line "have some sort of a link…"
 	done
 
 RuinsOfAlphResearchCenterComputerText_GotAllUnown:
@@ -504,39 +447,31 @@ RuinsOfAlphResearchCenterComputerText_GotAllUnown:
 
 	para "A total of "
 	text_decimal hScriptVar, 1, 2
-	line "kinds found."
+	text " kinds found."
 	done
 
 RuinsOfAlphResearchCenterPrinterText_DoesntWork:
 	text "It's a printer."
-	line "The display says"
-	cont "“PC LOAD LETTER”."
+	line "The display says “PC LOAD"
+	cont "LETTER”."
 
-	para "…What does that"
-	line "mean?"
+	para "…What does that mean?"
 	done
 
 RuinsOfAlphResearchCenterProfSilktreePhotoText:
-	text "It's a photo of"
-	line "the Research"
-
-	para "Center's founder,"
-	line "Prof.Silktree."
+	text "It's a photo of the Research"
+	line "Center's founder, Prof.Silktree."
 	done
 
 RuinsOfAlphResearchCenterFossilComputerText:
-	text "“Resurrecting"
-	line "the Past”…"
+	text "“Resurrecting the Past”…"
 
-	para "It's a paper on"
-	line "#mon fossils."
+	para "It's a paper on #mon fossils."
 	done
 
 RuinsOfAlphResearchCenterAcademicBooksText:
-	text "There are many"
-	line "academic books."
+	text "There are many academic books."
 
-	para "Ancient Ruins…"
-	line "Mysteries of the"
-	cont "Ancients…"
+	para "Ancient Ruins… Mysteries of"
+	line "the Ancients…"
 	done

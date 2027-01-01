@@ -72,74 +72,59 @@ MurkySwampCherylScript:
 	end
 
 .ChallengeText:
-	text "Hello, my name's"
-	line "Cheryl."
-	cont "And you are…?"
+	text "Hello, my name's Cheryl."
+	line "And you are…?"
 
-	para "OK, so your name"
-	line "is <PLAYER>."
+	para "OK, so your name is <PLAYER>."
 
-	para "I'm sincerely glad"
-	line "to meet you."
+	para "I'm sincerely glad to meet you."
 
-	para "I'm afraid of the"
-	line "ghosts in this"
-	cont "swamp, so how"
+	para "I'm afraid of the ghosts in"
+	line "this swamp,"
 
-	para "about a battle to"
-	line "ward them off?"
+	para "so how about a battle to ward"
+	line "them off?"
 	done
 
 .YesText:
-	text "I should warn you,"
-	line "my #mon can be"
-	cont "quite rambunc-"
-	cont "tious."
+	text "I should warn you, my #mon"
+	line "can be quite rambunctious."
 	done
 
 .NoText:
-	text "Oh, but my #mon"
-	line "were itching for"
-	cont "a battle…"
+	text "Oh, but my #mon were itching"
+	line "for a battle…"
 	done
 
 .BeatenText:
-	text "Striking the right"
-	line "balance of offense"
-	cont "and defense…"
+	text "Striking the right balance of"
+	line "offense and defense…"
 
-	para "It's not easy"
-	line "to do."
+	para "It's not easy to do."
 	done
 
 .ItemText:
-	text "Thank you,"
-	line "<PLAYER>!"
+	text "Thank you, <PLAYER>!"
 
-	para "Now I can confi-"
-	line "dently get through"
-	cont "this swamp."
+	para "Now I can confidently get"
+	line "through this swamp."
 
-	para "It reminds me of a"
-	line "forest far away…"
+	para "It reminds me of a forest"
+	line "far away…"
 
-	para "Oh, this is my"
-	line "token of appreci-"
-	cont "ation."
+	para "Oh, this is my token of"
+	line "appreciation."
 
 	para "Please accept it!"
 	done
 
 .GoodbyeText:
-	text "I'm heading to the"
-	line "Battle Tower near"
-	cont "Olivine City."
+	text "I'm heading to the Battle Tower"
+	line "near Olivine City."
 
-	para "Have you heard of"
-	line "it?"
+	para "Have you heard of it?"
 
-	para "Perhaps we'll meet"
-	line "again there!"
+	para "Perhaps we'll meet again there!"
 
 	para "Bye for now!"
 	done
@@ -177,17 +162,13 @@ MurkySwampNurseBeatriceScript:
 	done
 
 .BeatenText:
-	text "But first I need"
-	line "to heal my own"
-	cont "#mon…"
+	text "But first I need to heal my"
+	line "own #mon…"
 	done
 
 .AfterText:
-	text "Making #mon"
-	line "feel better--"
-
-	para "that's why I"
-	line "came here!"
+	text "Making #mon feel better--"
+	line "that's why I came here!"
 	done
 
 MurkySwampBloodmoonUrsaluna:
@@ -220,11 +201,9 @@ BloodmoonUrsalunaText:
 GenericTrainerBug_catcherOscar:
 	generictrainer BUG_CATCHER, OSCAR, EVENT_BEAT_BUG_CATCHER_OSCAR, .SeenText, .BeatenText
 
-	text "I came here to"
-	line "find bugs!"
+	text "I came here to find bugs!"
 
-	para "Nobody warned me"
-	line "about ghosts!"
+	para "Nobody warned me about ghosts!"
 	done
 
 .SeenText:
@@ -238,18 +217,15 @@ GenericTrainerBug_catcherOscar:
 GenericTrainerHex_maniacMatilda:
 	generictrainer HEX_MANIAC, MATILDA, EVENT_BEAT_HEX_MANIAC_MATILDA, .SeenText, .BeatenText
 
-	text "So off into the"
-	line "trees I stroll,"
+	text "So off into the trees I stroll,"
 
-	para "to lose my mind"
-	line "and find my soul."
+	para "to lose my mind and find"
+	line "my soul."
 	done
 
 .SeenText:
-	text "Within the dark-"
-	line "ness, vast and"
-	cont "deep, I offer you"
-	cont "eternal sleep."
+	text "Within the darkness, vast and"
+	line "deep, I offer you eternal sleep."
 	done
 
 .BeatenText:
@@ -259,15 +235,14 @@ GenericTrainerHex_maniacMatilda:
 GenericTrainerFirebreatherOleg:
 	generictrainer FIREBREATHER, OLEG, EVENT_BEAT_FIREBREATHER_OLEG, .SeenText, .BeatenText
 
-	text "It's cold and dark"
-	line "without a fire…"
+	text "It's cold and dark without"
+	line "a fire…"
 	done
 
 .SeenText:
-	text "I want to light a"
-	line "fire… but would it"
+	text "I want to light a fire…"
 
-	para "ignite the swamp"
+	para "but would it ignite the swamp"
 	line "gas and blow up?"
 
 	para "It's too risky!"
@@ -280,20 +255,17 @@ GenericTrainerFirebreatherOleg:
 GenericTrainerLassAbigail:
 	generictrainer LASS, ABIGAIL, EVENT_BEAT_LASS_ABIGAIL, .SeenText, .BeatenText
 
-	text "The rumor is that"
-	line "a strange red orb"
-	cont "can be seen,"
+	text "The rumor is that a strange red"
+	line "orb can be seen,"
 
-	para "glowing like a"
-	line "blood moon."
+	para "glowing like a blood moon."
 
 	para "That sounds scary."
 	done
 
 .SeenText:
-	text "People are scared"
-	line "to go deep into"
-	cont "the swamp."
+	text "People are scared to go deep"
+	line "into the swamp."
 	done
 
 .BeatenText:
@@ -303,38 +275,28 @@ GenericTrainerLassAbigail:
 GenericTrainerPokemaniacEnzo:
 	generictrainer POKEMANIAC, ENZO, EVENT_BEAT_POKEMANIAC_ENZO, .SeenText, .BeatenText
 
-	text "I don't think"
-	line "Tsumemon can make"
-
-	para "a red light like"
-	line "what I saw."
+	text "I don't think Tsumemon can make"
+	line "a red light like what I saw."
 
 	para "What could it be?"
 	done
 
 .SeenText
-	text "I saw a weird red"
-	line "light in the trees"
+	text "I saw a weird red light in"
+	line "the trees"
 
-	para "while looking for"
-	line "rare #mon!"
+	para "while looking for rare #mon!"
 	done
 
 .BeatenText
-	text "You have nothing"
-	line "to be afraid of."
+	text "You have nothing to be"
+	line "afraid of."
 	done
 
 MurkySwampPokemaniacText:
-	text "This close to the"
-	line "coast, the land"
+	text "This close to the coast, the"
+	line "land becomes soaked with water."
 
-	para "becomes soaked"
-	line "with water."
-
-	para "But the rare #-"
-	line "mon here make it"
-
-	para "worth exploring"
-	line "anyway!"
+	para "But the rare #mon here make"
+	line "it worth exploring anyway!"
 	done

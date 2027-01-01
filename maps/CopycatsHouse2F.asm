@@ -179,8 +179,7 @@ CopycatRetortScript:
 	text "Copycat: Hmm?"
 	line "Quit mimicking?"
 
-	para "But that's my"
-	line "favorite hobby!"
+	para "But that's my favorite hobby!"
 	done
 
 CopycatWorriedScript:
@@ -193,13 +192,11 @@ CopycatWorriedScript:
 
 	text "Copycat: Pardon?"
 
-	para "I shouldn't decide"
-	line "what you should"
-	cont "do?"
+	para "I shouldn't decide what you"
+	line "should do?"
 
-	para "But I'm really"
-	line "worried… What if"
-	cont "someone finds it?"
+	para "But I'm really worried… What if"
+	line "someone finds it?"
 	done
 
 CopycatFoundLostItemScript:
@@ -212,15 +209,11 @@ CopycatFoundLostItemScript:
 	sjumpfwd CopycatGivePassScript
 
 .FoundDollText:
-	text "Copycat: Yay!"
-	line "That's my Veemon"
-	cont "# Doll!"
+	text "Copycat: Yay! That's my Veemon"
+	line "# Doll!"
 
-	para "See the tear where"
-	line "the right leg is"
-
-	para "sewn on? That's"
-	line "proof!"
+	para "See the tear where the right leg"
+	line "is sewn on? That's proof!"
 	done
 
 CopycatReturnedLostItemScript:
@@ -233,22 +226,18 @@ CopycatGivePassScript:
 	setevent EVENT_GOT_PASS_FROM_COPYCAT
 	jumpthisopenedtext
 
-	text "Copycat: That's"
-	line "the pass for the"
-	cont "Magnet Train."
+	text "Copycat: That's the pass for the"
+	line "Magnet Train."
 
-	para "The rail company"
-	line "man gave me that"
+	para "The rail company man gave me"
 
-	para "when they tore"
-	line "down our old house"
-	cont "for the station."
+	para "that when they tore down our"
+	line "old house for the station."
 	done
 
 .GivePassText:
-	text "OK. Here's the"
-	line "Magnet Train Pass"
-	cont "like I promised!"
+	text "OK. Here's the Magnet Train"
+	line "Pass like I promised!"
 	done
 
 CopycatFinalScript:
@@ -258,93 +247,75 @@ CopycatFinalScript:
 	special RefreshSprites
 	jumpthistext
 
-	text "Copycat: You bet!"
-	line "It's a scream!"
+	text "Copycat: You bet! It's a scream!"
 	done
 
 CopycatGreeting1Text:
-	text "<PLAYER>: Hi! Do"
-	line "you like #mon?"
+	text "<PLAYER>: Hi! Do you like"
+	line "#mon?"
 
-	para "<PLAYER>: Uh, no, I"
-	line "just asked you."
+	para "<PLAYER>: Uh, no, I just"
+	line "asked you."
 
-	para "<PLAYER>: Huh?"
-	line "You're strange!"
+	para "<PLAYER>: Huh? You're strange!"
 	done
 
 CopycatLostDoll1Text:
 	text "<PLAYER>: Hi!"
-	line "I heard that you"
 
-	para "lost your favorite"
-	line "# Doll."
+	para "I heard that you lost your"
+	line "favorite # Doll."
 
-	para "<PLAYER>: If I find"
-	line "it, you'll give me"
-	cont "a rail pass?"
+	para "<PLAYER>: If I find it, you'll"
+	line "give me a rail pass?"
 
-	para "<PLAYER>: I'll go"
-	line "find it for you."
+	para "<PLAYER>: I'll go find it for you."
 
-	para "You think you lost"
-	line "it when you went"
-	cont "to Vermilion City?"
+	para "You think you lost it when you"
+	line "went to Vermilion City?"
 	done
 
 CopycatThanks1Text:
-	text "<PLAYER>: Hi!"
-	line "Thanks a lot for"
-	cont "the rail pass!"
+	text "<PLAYER>: Hi! Thanks a lot for"
+	line "the rail pass!"
 
 	para "<PLAYER>: Pardon?"
 
-	para "<PLAYER>: Is it"
-	line "that fun to mimic"
-	cont "my every move?"
+	para "<PLAYER>: Is it that fun to"
+	line "mimic my every move?"
 	done
 
 CopycatGreeting2Text:
-	text "<PLAYER>: Hi. You"
-	line "must like #mon."
+	text "<PLAYER>: Hi. You must"
+	line "like #mon."
 
-	para "<PLAYER>: No, not"
-	line "me. I asked you."
+	para "<PLAYER>: No, not me. I"
+	line "asked you."
 
-	para "<PLAYER>: Pardon?"
-	line "You're weird!"
+	para "<PLAYER>: Pardon? You're weird!"
 	done
 
 CopycatLostDoll2Text:
-	text "<PLAYER>: Hi. Did"
-	line "you really lose"
-	cont "your # Doll?"
+	text "<PLAYER>: Hi. Did you really"
+	line "lose your # Doll?"
 
-	para "<PLAYER>: You'll"
-	line "really give me a"
+	para "<PLAYER>: You'll really give me"
+	line "a rail pass if I find it for you?"
 
-	para "rail pass if I"
-	line "find it for you?"
+	para "<PLAYER>: Sure, I'll look for it!"
 
-	para "<PLAYER>: Sure,"
-	line "I'll look for it!"
-
-	para "You think you lost"
-	line "it when you were"
-	cont "in Vermilion?"
+	para "You think you lost it when you"
+	line "were in Vermilion?"
 	done
 
 CopycatThanks2Text:
-	text "<PLAYER>: Thank you"
-	line "for the rail pass!"
+	text "<PLAYER>: Thank you for the"
+	line "rail pass!"
 
 	para "<PLAYER>: …Pardon?"
 
-	para "<PLAYER>: Is it"
-	line "really that fun to"
-
-	para "copy what I say"
-	line "and do?"
+	para "<PLAYER>: Is it really that fun"
+	line "to copy what I say and do?"
 	done
 
 CopycatSpinMovement:
@@ -364,23 +335,18 @@ CopycatsDodrioScript:
 	promptbutton
 	jumpthisopenedtext
 
-	text "Mirror, mirror on"
-	line "the wall, who's"
-
-	para "the fairest one of"
-	line "all?"
+	text "Mirror, mirror on the wall, who's"
+	line "the fairest one of all?"
 	done
 
 .Text1:
-	text "Cherubimon: Gii"
-	line "giii!"
+	text "Cherubimon: Gii giii!"
 	done
 
 CopycatsHouse2FDollScript:
 	jumpthistext
 
-	text "This is a rare"
-	line "#mon! Huh?"
+	text "This is a rare #mon! Huh?"
 
 	para "It's only a doll…"
 	done

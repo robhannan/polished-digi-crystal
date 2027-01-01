@@ -57,65 +57,47 @@ SinjohRuinsHouseCynthiaScript:
 	jumpthistext
 
 SinjohRuinsHouseCynthiaAfterText:
-	text "Cynthia: What an"
-	line "incredible battle!"
+	text "Cynthia: What an incredible"
+	line "battle!"
 
-	para "You're a great"
-	line "trainer, and it"
+	para "You're a great trainer,"
 
-	para "would make me"
-	line "happy to see you"
-	cont "again sometime."
+	para "and it would make me happy to"
+	line "see you again sometime."
 	done
 
 SinjohRuinsHousePokefanmText:
-	text "A long time ago,"
-	line "people used to"
+	text "A long time ago, people used to"
+	line "have closer bonds with #mon."
 
-	para "have closer bonds"
-	line "with #mon."
+	para "Myths and legends formed about"
+	line "powerful #mon,"
 
-	para "Myths and legends"
-	line "formed about"
-	cont "powerful #mon,"
+	para "and those legends were carried"
+	line "to different regions."
 
-	para "and those legends"
-	line "were carried to"
-	cont "different regions."
+	para "The ruins here have been"
+	line "influenced by the ancient"
 
-	para "The ruins here"
-	line "have been influ-"
-	cont "enced by the"
-
-	para "ancient peoples of"
-	line "Alph in Johto and"
-
-	para "Spear Pillar in"
-	line "Sinnoh."
+	para "peoples of Alph in Johto and"
+	line "Spear Pillar in Sinnoh."
 	done
 
 SinjohRuinsHouseGrampsText:
-	text "You seem so out"
-	line "of place, not even"
+	text "You seem so out of place, not"
+	line "even knowing why you are here."
 
-	para "knowing why you"
-	line "are here."
-
-	para "Do you want my"
-	line "Wizardmon to"
-	cont "Teleport you back"
-	cont "home?"
+	para "Do you want my Wizardmon to"
+	line "Teleport you back home?"
 	done
 
 SinjohRuinsHouseGrampsYesText:
-	text "OK, OK. Picture"
-	line "your house in your"
-	cont "mind…"
+	text "OK, OK. Picture your house in"
+	line "your mind…"
 	done
 
 SinjohRuinsHouseGrampsNoText:
-	text "OK, OK. The best"
-	line "of luck to you!"
+	text "OK, OK. The best of luck to you!"
 	done
 
 SinjohRuinsHouseAbraText:
@@ -123,43 +105,33 @@ SinjohRuinsHouseAbraText:
 	done
 
 SinjohRuinsHouseCynthiaChallengeText:
-	text "Cynthia: Hello,"
-	line "<PLAYER>."
+	text "Cynthia: Hello, <PLAYER>."
 
-	para "Have you been"
-	line "keeping well?"
+	para "Have you been keeping well?"
 
-	para "You won a rematch"
-	line "against the Elite"
-	cont "Four! Well done!"
+	para "You won a rematch against the"
+	line "Elite Four! Well done!"
 
-	para "I'm curious about"
-	line "what you learned"
-	cont "since we last met."
+	para "I'm curious about what you"
+	line "learned since we last met."
 
-	para "Shall we battle"
-	line "again, <PLAYER>?"
+	para "Shall we battle again,"
+	line "<PLAYER>?"
 	done
 
 SinjohRuinsHouseCynthiaNoText:
-	text "Cynthia: Come back"
-	line "any time if you"
-	cont "change your mind."
+	text "Cynthia: Come back any time if"
+	line "you change your mind."
 	done
 
 SinjohRuinsHouseCynthiaYesText:
-	text "Cynthia: Before"
-	line "I send out my"
-	cont "#mon,"
+	text "Cynthia: Before I send out"
+	line "my #mon,"
 
-	para "my heart always"
-	line "begins to race…"
+	para "my heart always begins to race…"
 	done
 
 SinjohRuinsHouseCynthiaWinText:
-	text "I can't remember"
-	line "the last time I"
-
-	para "was outclassed"
-	line "like this!"
+	text "I can't remember the last time I"
+	line "was outclassed like this!"
 	done

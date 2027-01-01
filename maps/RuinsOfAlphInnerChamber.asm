@@ -67,50 +67,39 @@ RuinsOfAlphInnerChamberStrangePresenceScene:
 	end
 
 RuinsOfAlphStrangePresenceText:
-	text "There is a strange"
-	line "presence here…"
+	text "There is a strange presence"
+	line "here…"
 	done
 
 RuinsOfAlphInnerChamberFisherText:
-	text "This is a big"
-	line "room, but there's"
-	cont "nothing here."
+	text "This is a big room, but there's"
+	line "nothing here."
 	done
 
 RuinsOfAlphInnerChamberTeacherText:
-	text "This place has a"
-	line "mystical quality"
-	cont "to it."
+	text "This place has a mystical"
+	line "quality to it."
 
-	para "It feels sort of"
-	line "ethereal even."
+	para "It feels sort of ethereal even."
 	done
 
 RuinsOfAlphInnerChamberGrampsText:
-	text "The ruins have not"
-	line "been robbed or"
-	cont "tampered with."
+	text "The ruins have not been robbed"
+	line "or tampered with."
 
-	para "Something here"
-	line "must make people"
-	cont "want to preserve"
-	cont "it."
+	para "Something here must make"
+	line "people want to preserve it."
 	done
 
 RuinsOfAlphInnerChamberScientistText:
-	text "The patterns on"
-	line "the wall appear to"
-	cont "be words!"
+	text "The patterns on the wall appear"
+	line "to be words!"
 
-	para "And those sliding"
-	line "stone panels seem"
+	para "And those sliding stone"
+	line "panels seem"
 
-	para "to be signals of"
-	line "some kind."
+	para "to be signals of some kind."
 
-	para "I think they make"
-	line "#mon appear,"
-
-	para "but it's not clear"
-	line "yet…"
+	para "I think they make #mon"
+	line "appear, but it's not clear yet…"
 	done

@@ -17,8 +17,7 @@ Route12Gate2F_MapScriptHeader:
 Route12Gate2FBinoculars1:
 	jumpthistext
 
-	text "Looked into the"
-	line "binoculars."
+	text "Looked into the binoculars."
 
 	para "A man fishing!"
 	done
@@ -26,9 +25,7 @@ Route12Gate2FBinoculars1:
 Route12Gate2FBinoculars2:
 	jumpthistext
 
-	text "Looked into the"
-	line "binoculars."
+	text "Looked into the binoculars."
 
-	para "It's the Radio"
-	line "Tower!"
+	para "It's the Radio Tower!"
 	done

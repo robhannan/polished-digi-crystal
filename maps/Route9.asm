@@ -27,63 +27,53 @@ Route9_MapScriptHeader:
 GenericTrainerCamperDean:
 	generictrainer CAMPER, DEAN, EVENT_BEAT_CAMPER_DEAN, CamperDeanSeenText, CamperDeanBeatenText
 
-	text "My #mon were"
-	line "hurt before even"
+	text "My #mon were hurt before"
+	line "even entering Rock Tunnel."
 
-	para "entering Rock"
-	line "Tunnel."
-
-	para "I'd better take"
-	line "them to a #mon"
-	cont "Center right away."
+	para "I'd better take them to a"
+	line "#mon Center right away."
 	done
 
 GenericTrainerPicnickerHeidi:
 	generictrainer PICNICKER, HEIDI, EVENT_BEAT_PICNICKER_HEIDI, PicnickerHeidiSeenText, PicnickerHeidiBeatenText
 
-	text "We bake lots of"
-	line "goodies and share"
+	text "We bake lots of goodies and"
+	line "share them all around."
 
-	para "them all around."
-	line "They're delicious!"
+	para "They're delicious!"
 	done
 
 GenericTrainerCamperSid:
 	generictrainer CAMPER, SID, EVENT_BEAT_CAMPER_SID, CamperSidSeenText, CamperSidBeatenText
 
-	text "Sorry. You weren't"
-	line "littering. It was"
-	cont "my mistake."
+	text "Sorry. You weren't littering. It"
+	line "was my mistake."
 	done
 
 GenericTrainerPicnickerEdna:
 	generictrainer PICNICKER, EDNA, EVENT_BEAT_PICNICKER_EDNA, PicnickerEdnaSeenText, PicnickerEdnaBeatenText
 
-	text "Conserving energy"
-	line "is important, but"
+	text "Conserving energy is important,"
 
-	para "the environment is"
-	line "even more vital."
+	para "but the environment is even"
+	line "more vital."
 	done
 
 GenericTrainerHikerTim:
 	generictrainer HIKER, TIM, EVENT_BEAT_HIKER_TIM, HikerTimSeenText, HikerTimBeatenText
 
-	text "Battles are about"
-	line "concentration."
+	text "Battles are about concentration."
 	done
 
 GenericTrainerHikerSidney:
 	generictrainer HIKER, SIDNEY, EVENT_BEAT_HIKER_SIDNEY, HikerSidneySeenText, HikerSidneyBeatenText
 
-	text "The Power Plant is"
-	line "across a small"
-	cont "river."
+	text "The Power Plant is across a"
+	line "small river."
 	done
 
 CamperDeanSeenText:
-	text "I came to explore"
-	line "Rock Tunnel."
+	text "I came to explore Rock Tunnel."
 	done
 
 CamperDeanBeatenText:
@@ -91,11 +81,9 @@ CamperDeanBeatenText:
 	done
 
 PicnickerHeidiSeenText:
-	text "Have you ever been"
-	line "to a picnic?"
+	text "Have you ever been to a picnic?"
 
-	para "They're so much"
-	line "fun!"
+	para "They're so much fun!"
 	done
 
 PicnickerHeidiBeatenText:
@@ -108,14 +96,12 @@ CamperSidSeenText:
 	done
 
 CamperSidBeatenText:
-	text "I was just point-"
-	line "ing out…"
+	text "I was just pointing out…"
 	done
 
 PicnickerEdnaSeenText:
-	text "People shouldn't"
-	line "leave any litter"
-	cont "behind."
+	text "People shouldn't leave any"
+	line "litter behind."
 	done
 
 PicnickerEdnaBeatenText:
@@ -123,25 +109,20 @@ PicnickerEdnaBeatenText:
 	done
 
 HikerTimSeenText:
-	text "♪ She'll be coming"
-	line "'round Mt.Silver"
-	cont "when she comes… ♪"
+	text "♪ She'll be coming 'round"
+	line "Mt.Silver when she comes… ♪"
 
-	para "Mt.Silver is in"
-	line "Johto, right?"
+	para "Mt.Silver is in Johto, right?"
 	done
 
 HikerTimBeatenText:
-	text "I was too busy"
-	line "singing…"
+	text "I was too busy singing…"
 	done
 
 HikerSidneySeenText:
-	text "I'll tell you a"
-	line "secret."
+	text "I'll tell you a secret."
 
-	para "But first, we"
-	line "battle!"
+	para "But first, we battle!"
 	done
 
 HikerSidneyBeatenText:
@@ -152,24 +133,20 @@ HikerSidneyBeatenText:
 Route9SignText:
 	text "Route 9"
 
-	para "Cerulean City -"
-	line "Rock Tunnel"
+	para "Cerulean City - Rock Tunnel"
 	done
 
 Route9AdvancedTipsSignText:
 	text "Advanced Tips!"
 
-	para "A #mon holding"
-	line "a Toxic Orb will"
-	cont "be poisoned, and"
+	para "A #mon holding a Toxic Orb"
+	line "will be poisoned,"
 
-	para "one holding a"
-	line "Flame Orb will"
-	cont "be burned."
+	para "and one holding a Flame Orb will"
+	line "be burned."
 
-	para "But the Ability"
-	line "Guts makes this"
+	para "But the Ability Guts makes this"
+	line "an advantage"
 
-	para "an advantage by"
-	line "boosting Attack!"
+	para "by boosting Attack!"
 	done

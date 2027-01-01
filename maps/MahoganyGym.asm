@@ -61,65 +61,56 @@ MahoganyGymPryceScript:
 	setevent EVENT_GOT_TM67_AVALANCHE
 	jumpthisopenedtext
 
-	text "That TM contains"
-	line "Avalanche."
+	text "That TM contains Avalanche."
 
-	para "It deals more"
-	line "damage if the user"
-	cont "was hurt first."
+	para "It deals more damage if the"
+	line "user was hurt first."
 
-	para "It demonstrates"
-	line "the harshness of"
-	cont "winter."
+	para "It demonstrates the harshness"
+	line "of winter."
 	done
 
 GenericTrainerSkierRoxanne:
 	generictrainer SKIER, ROXANNE, EVENT_BEAT_SKIER_ROXANNE, SkierRoxanneSeenText, SkierRoxanneBeatenText
 
-	text "If you don't skate"
-	line "with precision,"
+	text "If you don't skate with"
+	line "precision,"
 
-	para "you won't get far"
-	line "in this Gym."
+	para "you won't get far in this Gym."
 	done
 
 GenericTrainerSkierClarissa:
 	generictrainer SKIER, CLARISSA, EVENT_BEAT_SKIER_CLARISSA, SkierClarissaSeenText, SkierClarissaBeatenText
 
-	text "I shouldn't have"
-	line "been bragging"
-	cont "about my skiing…"
+	text "I shouldn't have been bragging"
+	line "about my skiing…"
 	done
 
 GenericTrainerBoarderRonald:
 	generictrainer BOARDER, RONALD, EVENT_BEAT_BOARDER_RONALD, BoarderRonaldSeenText, BoarderRonaldBeatenText
 
-	text "I think there's a"
-	line "move a #mon"
-
-	para "can use while it's"
-	line "frozen."
+	text "I think there's a move a #mon"
+	line "can use while it's frozen."
 	done
 
 GenericTrainerBoarderBrad:
 	generictrainer BOARDER, BRAD, EVENT_BEAT_BOARDER_BRAD, BoarderBradSeenText, BoarderBradBeatenText
 
-	text "This Gym is great."
-	line "I love boarding"
-	cont "with my #mon!"
+	text "This Gym is great. I love"
+	line "boarding with my #mon!"
 	done
 
 GenericTrainerBoarderDouglas:
 	generictrainer BOARDER, DOUGLAS, EVENT_BEAT_BOARDER_DOUGLAS, BoarderDouglasSeenText, BoarderDouglasBeatenText
 
-	text "The secret behind"
-	line "Pryce's power…"
+	text "The secret behind Pryce's"
+	line "power…"
 
-	para "He meditates under"
-	line "a waterfall daily"
+	para "He meditates under a waterfall"
+	line "daily"
 
-	para "to strengthen his"
-	line "mind and body."
+	para "to strengthen his mind"
+	line "and body."
 	done
 
 MahoganyGymGuyScript:
@@ -127,23 +118,16 @@ MahoganyGymGuyScript:
 	iftrue_jumptextfaceplayer MahoganyGymGuyWinText
 	jumpthistextfaceplayer
 
-	text "Pryce is a veteran"
-	line "who has trained"
+	text "Pryce is a veteran who has"
+	line "trained #mon"
 
-	para "#mon for some"
-	line "50 years."
+	para "for some 50 years."
 
-	para "He's said to be"
-	line "good at freezing"
+	para "He's said to be good at freezing"
+	line "opponents with ice-type moves."
 
-	para "opponents with"
-	line "ice-type moves."
-
-	para "That means you"
-	line "should melt him"
-
-	para "with your burning"
-	line "ambition!"
+	para "That means you should melt him"
+	line "with your burning ambition!"
 	done
 
 MahoganyGymStatue:
@@ -159,146 +143,113 @@ MahoganyGymStatue:
 	jumpstd gymstatue3
 
 PryceText_Intro:
-	text "#mon have many"
-	line "experiences in"
+	text "#mon have many experiences"
+	line "in their lives, just like we do."
 
-	para "their lives, just"
-	line "like we do."
+	para "I, too, have seen and suffered"
+	line "much in my life."
 
-	para "I, too, have seen"
-	line "and suffered much"
-	cont "in my life."
+	para "Since I am your elder, let me"
+	line "show you what I mean."
 
-	para "Since I am your"
-	line "elder, let me show"
-	cont "you what I mean."
+	para "I have been with #mon since"
+	line "before you were born."
 
-	para "I have been with"
-	line "#mon since"
+	para "I do not lose easily."
 
-	para "before you were"
-	line "born."
-
-	para "I do not lose"
-	line "easily."
-
-	para "I, Pryce--the"
-	line "winter trainer--"
-
-	para "shall demonstrate"
-	line "my power!"
+	para "I, Pryce--the winter trainer--"
+	line "shall demonstrate my power!"
 	done
 
 PryceText_Impressed:
-	text "Ah, I am impressed"
-	line "by your prowess."
+	text "Ah, I am impressed by"
+	line "your prowess."
 
-	para "With your strong"
-	line "will, I know you"
+	para "With your strong will,"
 
-	para "will overcome all"
+	para "I know you will overcome all"
 	line "life's obstacles."
 
-	para "You are worthy of"
-	line "this Badge!"
+	para "You are worthy of this Badge!"
 	done
 
 PryceText_GlacierBadgeSpeech:
-	text "That Badge will"
-	line "let your #mon"
+	text "That Badge will let your #mon"
+	line "use Whirlpool"
 
-	para "use Whirlpool to"
-	line "cross whirlpools."
+	para "to cross whirlpools."
 
-	para "And this… This is"
-	line "a gift from me!"
+	para "And this… This is a gift"
+	line "from me!"
 	done
 
 PryceText_CherishYourPokemon:
-	text "When the ice and"
-	line "snow melt, spring"
-	cont "arrives."
+	text "When the ice and snow melt,"
+	line "spring arrives."
 
-	para "You and your #-"
-	line "mon will be to-"
+	para "You and your #mon will"
+	line "be together"
 
-	para "gether for many"
-	line "years to come."
+	para "for many years to come."
 
-	para "Cherish your time"
-	line "together!"
+	para "Cherish your time together!"
 	done
 
 BoarderRonaldSeenText:
-	text "I'll freeze your"
-	line "#mon, so you"
-	cont "can't do a thing!"
+	text "I'll freeze your #mon, so you"
+	line "can't do a thing!"
 	done
 
 BoarderRonaldBeatenText:
-	text "Darn. I couldn't"
-	line "do a thing."
+	text "Darn. I couldn't do a thing."
 	done
 
 BoarderBradSeenText:
-	text "This Gym has a"
-	line "slippery floor."
+	text "This Gym has a slippery floor."
 
-	para "It's fun, isn't"
-	line "it?"
+	para "It's fun, isn't it?"
 
-	para "But hey--we're"
-	line "not playing games"
-	cont "here!"
+	para "But hey--we're not playing"
+	line "games here!"
 	done
 
 BoarderBradBeatenText:
-	text "Do you see how"
-	line "serious we are?"
+	text "Do you see how serious we are?"
 	done
 
 BoarderDouglasSeenText:
-	text "I know Pryce's"
-	line "secret."
+	text "I know Pryce's secret."
 	done
 
 BoarderDouglasBeatenText:
-	text "OK. I'll tell you"
-	line "Pryce's secret."
+	text "OK. I'll tell you Pryce's secret."
 	done
 
 SkierRoxanneSeenText:
-	text "To get to Pryce,"
-	line "our Gym Leader,"
+	text "To get to Pryce, our Gym"
+	line "Leader,"
 
-	para "you need to think"
-	line "before you skate."
+	para "you need to think before"
+	line "you skate."
 	done
 
 SkierRoxanneBeatenText:
-	text "I wouldn't lose to"
-	line "you in skiing!"
+	text "I wouldn't lose to you in skiing!"
 	done
 
 SkierClarissaSeenText:
-	text "Check out my"
-	line "parallel turn!"
+	text "Check out my parallel turn!"
 	done
 
 SkierClarissaBeatenText:
-	text "No! You made me"
-	line "wipe out!"
+	text "No! You made me wipe out!"
 	done
 
 
 MahoganyGymGuyWinText:
-	text "Pryce is some-"
-	line "thing, but you're"
-	cont "something else!"
+	text "Pryce is something, but you're"
+	line "something else!"
 
-	para "That was a hot"
-	line "battle that"
-
-	para "bridged the gen-"
-	line "eration gap!"
+	para "That was a hot battle that"
+	line "bridged the generation gap!"
 	done

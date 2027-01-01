@@ -22,33 +22,26 @@ PokemonJournalProfOakScript:
 
 	text "#mon Journal"
 
-	para "Special Feature:"
-	line "#mon Prof.Oak!"
+	para "Special Feature: #mon"
+	line "Prof.Oak!"
 
-	para "Samuel Oak's grand-"
-	line "children, Blue and"
+	para "Samuel Oak's grandchildren, Blue"
+	line "and Daisy,"
 
-	para "Daisy, live near"
-	line "his lab in Pallet"
-	cont "Town."
+	para "live near his lab in Pallet Town."
 
-	para "His cousin Samson"
-	line "is rumored to live"
-
-	para "in the far-off"
-	line "Alola region."
+	para "His cousin Samson is rumored to"
+	line "live in the far-off Alola region."
 	done
 
 RedsHouse2FPCText:
-	text "It looks like it"
-	line "hasn't been used"
-	cont "in a long time…"
+	text "It looks like it hasn't been used"
+	line "in a long time…"
 	done
 
 RedsHouse2FSNESText:
-	text "<PLAYER> played the"
-	line "SNES."
+	text "<PLAYER> played the SNES."
 
-	para "Better get going--"
-	line "no time to lose!"
+	para "Better get going--no time"
+	line "to lose!"
 	done

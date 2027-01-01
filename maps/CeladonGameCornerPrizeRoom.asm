@@ -103,8 +103,7 @@ CeladonPrizeRoom_alreadyhavetm:
 CeladonPrizeRoom_notenoughcoins:
 	jumpthisopenedtext
 
-	text "You don't have"
-	line "enough coins."
+	text "You don't have enough coins."
 	done
 
 CeladonPrizeRoom_TMMenuDataHeader:
@@ -205,38 +204,33 @@ CeladonGameCornerPokemonVendor:
 	db "Cancel@"
 
 CeladonGameCornerPrizeRoomGentlemanText:
-	text "I wanted Porymon,"
-	line "but I was short by"
-	cont "100 coins…"
+	text "I wanted Porymon, but I was"
+	line "short by 100 coins…"
 	done
 
 CeladonGameCornerPrizeRoomPharmacistText:
 	text "Whew…"
 
-	para "I've got to stay"
-	line "calm and cool…"
+	para "I've got to stay calm and cool…"
 
-	para "I can't lose my"
-	line "cool, or I'll lose"
-	cont "all my money…"
+	para "I can't lose my cool, or I'll lose"
+	line "all my money…"
 	done
 
 CeladonPrizeRoom_PrizeVendorIntroText:
 	text "Welcome!"
 
-	para "We exchange your"
-	line "coins for fabulous"
-	cont "prizes!"
+	para "We exchange your coins for"
+	line "fabulous prizes!"
 	done
 
 CeladonPrizeRoom_AskWhichPrizeText:
-	text "Which prize would"
-	line "you like?"
+	text "Which prize would you like?"
 	done
 
 CeladonPrizeRoom_ConfirmPurchaseText:
-	text "OK, so you wanted"
-	line "a "
+	text "OK, so you wanted a"
+	line ""
 	text_ram wStringBuffer3
 	text "?"
 	done
@@ -253,25 +247,22 @@ CeladonPrizeRoom_HereYouGoText:
 	done
 
 CeladonPrizeRoom_AlreadyHaveTMText:
-	text "You already have"
-	line "that TM."
+	text "You already have that TM."
 	done
 
 
 CeladonPrizeRoom_NotEnoughRoomText:
-	text "Wait, no, you have"
-	line "no room for it."
+	text "Wait, no, you have no room"
+	line "for it."
 
-	para "I'll return your"
-	line "coins back to you."
+	para "I'll return your coins back"
+	line "to you."
 	done
 
 CeladonPrizeRoom_ComeAgainText:
-	text "Oh. Please come"
-	line "back with coins!"
+	text "Oh. Please come back with coins!"
 	done
 
 CeladonPrizeRoom_NoCoinCaseText:
-	text "Oh? You don't have"
-	line "a Coin Case."
+	text "Oh? You don't have a Coin Case."
 	done

@@ -2,19 +2,18 @@ ErinMonIsMuchStrongerText:
 	text_ram wStringBuffer3
 	text "'s "
 	text_ram wStringBuffer4
-	line "is much stronger"
-	cont "than before!"
+	text " is"
+	line "much stronger than before!"
 	done
 
 ErinDefeatedMonText:
 	text "And, and…"
-	line "I just battled and"
-	cont "beat "
+	line "I just battled and beat"
+	cont ""
 	text_ram wStringBuffer4
 	text "!"
 
-	para "I've raised my"
-	line "#mon properly!"
+	para "I've raised my #mon properly!"
 	done
 
 ErinLostAMonText:
@@ -22,18 +21,17 @@ ErinLostAMonText:
 
 	para "A wild "
 	text_ram wStringBuffer4
-	line "got away from me"
+	text " got"
+	line "away from me again."
 
-	para "again. It's just"
-	line "not fair!"
+	para "It's just not fair!"
 	done
 
 ErinBattleRematchText:
-	text "I'm Erin. Want to"
-	line "battle me again?"
+	text "I'm Erin. Want to battle"
+	line "me again?"
 
-	para "I won't lose this"
-	line "time!"
+	para "I won't lose this time!"
 
 	para "I'll be waiting on"
 	line ""
@@ -46,12 +44,10 @@ ErinHangUpText:
 	done
 
 ErinWorkingHardText:
-	text "I'm working hard"
-	line "to raise my"
-	cont "#mon!"
+	text "I'm working hard to raise"
+	line "my #mon!"
 
-	para "Come back for"
-	line "another battle!"
+	para "Come back for another battle!"
 	done
 
 ErinComeBattleText:

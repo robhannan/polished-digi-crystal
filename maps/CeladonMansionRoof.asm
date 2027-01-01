@@ -19,20 +19,14 @@ CeladonMansionRoof_MapScriptHeader:
 MapCeladonMansionRoofSignpost0Script:
 	jumpthistext
 
-	text "There's graffiti"
-	line "on the wall…"
+	text "There's graffiti on the wall…"
 
-	para "<PLAYER> added a"
-	line "moustache!"
+	para "<PLAYER> added a moustache!"
 	done
 
 CeladonMansionRoofFisherText:
-	text "High places--I do"
-	line "love them so!"
+	text "High places--I do love them so!"
 
-	para "I'd say the only"
-	line "thing that loves"
-
-	para "heights as much as"
-	line "me is smoke!"
+	para "I'd say the only thing that loves"
+	line "heights as much as me is smoke!"
 	done

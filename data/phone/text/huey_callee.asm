@@ -4,8 +4,7 @@ HueyAnswerPhoneText:
 	text_ram wStringBuffer3
 	text "."
 
-	para "Huh? What's up,"
-	line "<PLAYER>?"
+	para "Huh? What's up, <PLAYER>?"
 	done
 
 HueyAnswerPhoneDayText:
@@ -14,8 +13,7 @@ HueyAnswerPhoneDayText:
 	text_ram wStringBuffer3
 	text "."
 
-	para "Huh? What's up"
-	line "<PLAYER>?"
+	para "Huh? What's up <PLAYER>?"
 	done
 
 HueyAnswerPhoneNiteText:
@@ -24,8 +22,7 @@ HueyAnswerPhoneNiteText:
 	text_ram wStringBuffer3
 	text "."
 
-	para "Huh? What's up"
-	line "<PLAYER>?"
+	para "Huh? What's up <PLAYER>?"
 	done
 
 HueyGreetText:
@@ -39,8 +36,8 @@ HueyGreetText:
 	done
 
 HueyGreetDayText:
-	text "Yo, <PLAYER>! You"
-	line "free right now?"
+	text "Yo, <PLAYER>! You free"
+	line "right now?"
 
 	para "It's me, "
 	text_ram wStringBuffer3

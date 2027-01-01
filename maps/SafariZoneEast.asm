@@ -26,18 +26,14 @@ SafariZoneEast_MapScriptHeader:
 GenericTrainerCowgirlApril:
 	generictrainer COWGIRL, APRIL, EVENT_BEAT_COWGIRL_APRIL, CowgirlAprilSeenText, CowgirlAprilBeatenText
 
-	text "Sometimes you'll"
-	line "see 10 of the same"
-
-	para "#mon, all in a"
-	line "row!"
+	text "Sometimes you'll see 10 of the"
+	line "same #mon, all in a row!"
 	done
 
 CowgirlAprilSeenText:
 	text "Yeehaw!"
-	line "I just caught a"
-	cont "whole herd of"
-	cont "#mon!"
+	line "I just caught a whole herd"
+	cont "of #mon!"
 	done
 
 CowgirlAprilBeatenText:
@@ -56,7 +52,6 @@ SafariZoneEastRestHouseSignText:
 SafariZoneEastTrainerTipsSignText:
 	text "Trainer Tips"
 
-	para "Search for rare"
-	line "#mon at night"
-	cont "or in the morning!"
+	para "Search for rare #mon at night"
+	line "or in the morning!"
 	done

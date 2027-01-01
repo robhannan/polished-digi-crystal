@@ -40,8 +40,8 @@ BattleTower2F_MapScriptHeader:
 BattleTower2FTVScript:
 	jumpthistext
 
-	text "There's an intense"
-	line "battle on the TV."
+	text "There's an intense battle on"
+	line "the TV."
 	done
 
 BattleTower2FCherylScript:
@@ -50,24 +50,19 @@ BattleTower2FCherylScript:
 	faceplayer
 	opentext
 	writethistext
-		text "Oh, hello,"
-		line "<PLAYER>."
+		text "Oh, hello, <PLAYER>."
 
-		para "It's been a long"
-		line "time… Hasn't it?"
+		para "It's been a long time… Hasn't it?"
 
-		para "Would you care"
-		line "to have a battle"
-		cont "with me?"
+		para "Would you care to have a battle"
+		line "with me?"
 		done
 	yesorno
 	iffalse_jumpopenedtext .RefuseText
 	setflag ENGINE_CHERYL_DONE_TODAY
 	writethistext
-		text "I should warn you,"
-		line "my #mon can be"
-		cont "quite rambunc-"
-		cont "tious."
+		text "I should warn you, my #mon"
+		line "can be quite rambunctious."
 		done
 	waitbutton
 	closetext
@@ -90,36 +85,29 @@ BattleTower2FCherylScript:
 	jumpthistext
 
 .AfterText:
-	text "Being a trainer"
-	line "isn't easy."
+	text "Being a trainer isn't easy."
 
-	para "The more you"
-	line "battle, the more"
-	cont "you discover."
+	para "The more you battle, the more"
+	line "you discover."
 
 	para "But, you know?"
-	line "I love #mon"
-	cont "for that, too!"
+	line "I love #mon for that, too!"
 	done
 
 .BeatenText:
-	text "Striking the right"
-	line "balance of offense"
-	cont "and defense…"
+	text "Striking the right balance of"
+	line "offense and defense…"
 
-	para "It's not easy"
-	line "to do."
+	para "It's not easy to do."
 	done
 
 .RefuseText:
 	text "Giggle…"
 
-	para "#mon would get"
-	line "all worn out if we"
+	para "#mon would get all worn out"
+	line "if we battled all the time,"
 
-	para "battled all the"
-	line "time, wouldn't"
-	cont "they?"
+	para "wouldn't they?"
 	done
 
 BattleTower2FRileyScript:
@@ -128,21 +116,16 @@ BattleTower2FRileyScript:
 	faceplayer
 	opentext
 	writethistext
-		text "Hi. Long time,"
-		line "no see."
+		text "Hi. Long time, no see."
 
-		para "That look you"
-		line "have… I take it"
-
-		para "you're ready for"
-		line "battle?"
+		para "That look you have… I take it"
+		line "you're ready for battle?"
 		done
 	yesorno
 	iffalse_jumpopenedtext .RefuseText
 	setflag ENGINE_RILEY_DONE_TODAY
 	writethistext
-		text "Battling is our"
-		line "way of greeting!"
+		text "Battling is our way of greeting!"
 		done
 	waitbutton
 	closetext
@@ -160,33 +143,29 @@ BattleTower2FRileyScript:
 	jumpthistext
 
 .AfterText:
-	text "If I weren't in"
-	line "Dim Cave then…"
+	text "If I weren't in Dim Cave then…"
 
-	para "If you hadn't been"
-	line "in Dim Cave then…"
+	para "If you hadn't been in Dim"
+	line "Cave then…"
 
-	para "Perhaps we would"
-	line "have never met."
+	para "Perhaps we would have"
+	line "never met."
 
-	para "Or, would we have"
-	line "met elsewhere?"
+	para "Or, would we have met"
+	line "elsewhere?"
 	done
 
 .BeatenText:
-	text "At times we bat-"
-	line "tle, and sometimes"
-	cont "we team up."
+	text "At times we battle, and"
+	line "sometimes we team up."
 
-	para "It's great how"
-	line "trainers can"
-	cont "interact."
+	para "It's great how trainers"
+	line "can interact."
 	done
 
 .RefuseText:
-	text "Oh, all right."
-	line "Then we'll wait"
-	cont "till you're ready."
+	text "Oh, all right. Then we'll wait till"
+	line "you're ready."
 	done
 
 BattleTower2FBuckScript:
@@ -195,22 +174,18 @@ BattleTower2FBuckScript:
 	faceplayer
 	opentext
 	writethistext
-		text "Ehehehe! You're"
-		line "here at last!"
+		text "Ehehehe! You're here at last!"
 
-		para "So we are going"
-		line "to battle?"
+		para "So we are going to battle?"
 		done
 	yesorno
 	iffalse_jumpopenedtext .RefuseText
 	setflag ENGINE_BUCK_DONE_TODAY
 	writethistext
-		text "I can feel my"
-		line "#mon shivering"
+		text "I can feel my #mon shivering"
+		line "inside their # Balls"
 
-		para "inside their #"
-		line "Balls with antici-"
-		cont "pation!"
+		para "with anticipation!"
 		done
 	waitbutton
 	closetext
@@ -230,8 +205,8 @@ BattleTower2FBuckScript:
 .AfterText:
 	text "Fweh! Too much!"
 
-	para "I guess I'll keep"
-	line "improving my team."
+	para "I guess I'll keep improving"
+	line "my team."
 	done
 
 .BeatenText:
@@ -240,9 +215,8 @@ BattleTower2FBuckScript:
 	done
 
 .RefuseText:
-	text "Huh, what? That"
-	line "takes the wind out"
-	cont "of my sails."
+	text "Huh, what? That takes the wind"
+	line "out of my sails."
 	done
 
 BattleTower2FMarleyScript:
@@ -251,15 +225,13 @@ BattleTower2FMarleyScript:
 	faceplayer
 	opentext
 	writethistext
-		text "…Oh? A battle?"
-		line "With me?"
+		text "…Oh? A battle? With me?"
 		done
 	yesorno
 	iffalse_jumpopenedtext .RefuseText
 	setflag ENGINE_MARLEY_DONE_TODAY
 	writethistext
-		text "…OK. I… won't"
-		line "lose…!"
+		text "…OK. I… won't lose…!"
 		done
 	waitbutton
 	closetext
@@ -282,11 +254,9 @@ BattleTower2FMarleyScript:
 	jumpthistext
 
 .AfterText:
-	text "…I might like"
-	line "battling with you."
+	text "…I might like battling with you."
 
-	para "…Just a little."
-	line "Only a tiny bit."
+	para "…Just a little. Only a tiny bit."
 	done
 
 .BeatenText:
@@ -294,9 +264,8 @@ BattleTower2FMarleyScript:
 	done
 
 .RefuseText:
-	text "…Oh, you. I'm get-"
-	line "ting to dislike"
-	cont "you a little."
+	text "…Oh, you. I'm getting to dislike"
+	line "you a little."
 	done
 
 BattleTower2FMiraScript:
@@ -305,21 +274,18 @@ BattleTower2FMiraScript:
 	faceplayer
 	opentext
 	writethistext
-		text "<PLAYER>! Mira is"
-		line "stronger now!"
+		text "<PLAYER>! Mira is stronger now!"
 
-		para "Please! Battle"
-		line "with Mira!"
+		para "Please! Battle with Mira!"
 		done
 	yesorno
 	iffalse_jumpopenedtext .RefuseText
 	setflag ENGINE_MIRA_DONE_TODAY
 	writethistext
-		text "Mira will show you"
-		line "that Mira doesn't"
+		text "Mira will show you that"
+		line "Mira doesn't"
 
-		para "get lost anymore,"
-		line "<PLAYER>!"
+		para "get lost anymore, <PLAYER>!"
 		done
 	waitbutton
 	closetext
@@ -337,28 +303,22 @@ BattleTower2FMiraScript:
 	jumpthistext
 
 .AfterText:
-	text "<PLAYER>, you are"
-	line "always with your"
-	cont "#mon."
+	text "<PLAYER>, you are always with"
+	line "your #mon."
 
-	para "That's how you got"
-	line "to be so strong."
+	para "That's how you got to be"
+	line "so strong."
 
-	para "Mira is beginning"
-	line "to understand!"
+	para "Mira is beginning to understand!"
 	done
 
 .BeatenText:
-	text "Mira wonders if"
-	line "she can get very"
-
-	para "far in the Battle"
-	line "Tower."
+	text "Mira wonders if she can get"
+	line "very far in the Battle Tower."
 	done
 
 .RefuseText:
-	text "Mira is a little"
-	line "sad…"
+	text "Mira is a little sad…"
 	done
 
 BattleTower2FAnabelScript:
@@ -367,12 +327,10 @@ BattleTower2FAnabelScript:
 	faceplayer
 	opentext
 	writethistext
-		text "You really did"
-		line "come to see me…"
+		text "You really did come to see me…"
 
-		para "I won't have to"
-		line "hold back against"
-		cont "you…"
+		para "I won't have to hold back"
+		line "against you…"
 
 		para "Are you ready?"
 		done
@@ -380,8 +338,7 @@ BattleTower2FAnabelScript:
 	iffalse_jumpopenedtext .RefuseText
 	setflag ENGINE_ANABEL_DONE_TODAY
 	writethistext
-		text "Let's begin,"
-		line "shall we?"
+		text "Let's begin, shall we?"
 		done
 	waitbutton
 	closetext
@@ -395,11 +352,8 @@ BattleTower2FAnabelScript:
 .AfterText:
 	text "That was fun…"
 
-	para "I have never had"
-	line "a #mon battle"
-
-	para "so enjoyable"
-	line "before…"
+	para "I have never had a #mon"
+	line "battle so enjoyable before…"
 	done
 
 .BeatenText:
@@ -407,55 +361,41 @@ BattleTower2FAnabelScript:
 	done
 
 .RefuseText:
-	text "It's very dis-"
-	line "appointing…"
+	text "It's very disappointing…"
 	done
 
 BattleTower2FCooltrainermText:
-	text "I need to go, but"
-	line "I just can't stop"
-
-	para "watching this"
-	line "battle!"
+	text "I need to go, but I just can't"
+	line "stop watching this battle!"
 	done
 
 BattleTower2FLadyText:
-	text "What makes me most"
-	line "happy being a"
-	cont "trainer?"
+	text "What makes me most happy"
+	line "being a trainer?"
 
-	para "The fact that"
-	line "#mon will bring"
-
-	para "me lots of"
-	line "friends!"
+	para "The fact that #mon will bring"
+	line "me lots of friends!"
 	done
 
 BattleTower2FTwinText:
-	text "Some people are"
-	line "surprised to see"
+	text "Some people are surprised"
 
-	para "a small girl like"
-	line "me at the Battle"
-	cont "Tower."
+	para "to see a small girl like me at"
+	line "the Battle Tower."
 
-	para "It's not like I"
-	line "have to battle"
-	cont "myself, you know?"
+	para "It's not like I have to battle"
+	line "myself, you know?"
 	done
 
 BattleTower2FSuperNerdText:
-	text "Hehe! All the"
-	line "trainers around us"
-	cont "look so pathetic!"
+	text "Hehe! All the trainers around us"
+	line "look so pathetic!"
 
-	para "…Actually, that"
-	line "mindset makes you"
-	cont "lose with one hit!"
+	para "…Actually, that mindset makes"
+	line "you lose with one hit!"
 
-	para "Don't let your"
-	line "guard down,"
-	cont "Gatomon!"
+	para "Don't let your guard down,"
+	line "Gatomon!"
 	done
 
 BattleTower2FPikachuText:
@@ -463,28 +403,20 @@ BattleTower2FPikachuText:
 	done
 
 BattleTower2FYoungsterText:
-	text "To be strong is to"
-	line "be weak."
+	text "To be strong is to be weak."
 
-	para "To be weak is to"
-	line "be strong."
+	para "To be weak is to be strong."
 
-	para "Somebody told me"
-	line "that before."
+	para "Somebody told me that before."
 
-	para "I don't understand"
-	line "it, but it sounds"
-	cont "deep."
+	para "I don't understand it, but it"
+	line "sounds deep."
 	done
 
 BattleTower2FBlackbeltText:
-	text "The karate gi is"
-	line "the uniform of"
-	cont "fighters!"
+	text "The karate gi is the uniform"
+	line "of fighters!"
 
-	para "There is nothing"
-	line "better suited for"
-
-	para "the Battle Tower"
-	line "than this!"
+	para "There is nothing better suited"
+	line "for the Battle Tower than this!"
 	done

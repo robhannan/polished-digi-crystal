@@ -1,72 +1,63 @@
 JoseAskNumber1Text:
 	text "If my "
 	text_ram wStringBuffer4
-	line "sees anything"
+	text " sees"
+	line "anything pretty,"
 
-	para "pretty, it goes"
-	line "and gets it."
+	para "it goes and gets it."
 
-	para "Do you like pretty"
-	line "things?"
+	para "Do you like pretty things?"
 
-	para "I could share if"
-	line "it gets some more."
+	para "I could share if it gets"
+	line "some more."
 
-	para "What's your phone"
-	line "number? I'll call."
+	para "What's your phone number?"
+	line "I'll call."
 
-	para "Don't expect a"
-	line "whole lot, OK?"
+	para "Don't expect a whole lot, OK?"
 	done
 
 JoseAskNumber2Text:
-	text "Do you like pretty"
-	line "things?"
+	text "Do you like pretty things?"
 
-	para "I could share if"
-	line "Hagurumon goes"
-	cont "and gets more."
+	para "I could share if Hagurumon goes"
+	line "and gets more."
 
-	para "What's your phone"
-	line "number? I'll call."
+	para "What's your phone number?"
+	line "I'll call."
 	done
 
 JoseNumberAcceptedText:
-	text "I'll call you as"
-	line "soon as I get"
-	cont "something pretty."
+	text "I'll call you as soon as I get"
+	line "something pretty."
 	done
 
 JoseNumberDeclinedText:
-	text "You sure? Well,"
-	line "tell me if you"
-	cont "change your mind."
+	text "You sure? Well, tell me if you"
+	line "change your mind."
 	done
 
 JosePhoneFullText:
-	text "Huh? Your phone"
-	line "list is full."
+	text "Huh? Your phone list is full."
 	done
 
 JoseRematchText:
 	text "Tweet! Tweeeet!"
 
-	para "Kept me waiting!"
-	line "Go, Hagurumon!"
+	para "Kept me waiting! Go, Hagurumon!"
 	done
 
 JoseGiftText:
-	text "Kept me waiting!"
-	line "Look, this is it!"
+	text "Kept me waiting! Look, this"
+	line "is it!"
 
-	para "See? Isn't it some"
-	line "kind of pretty?"
+	para "See? Isn't it some kind"
+	line "of pretty?"
 	done
 
 JosePackFullText:
-	text "Huh? You don't"
-	line "have anywhere to"
+	text "Huh? You don't have anywhere"
+	line "to put this."
 
-	para "put this. Better"
-	line "come back for it."
+	para "Better come back for it."
 	done

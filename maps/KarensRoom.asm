@@ -79,32 +79,27 @@ KarenScript:
 	end
 
 .SeenText:
-	text "I am Karen of the"
-	line "Elite Four."
+	text "I am Karen of the Elite Four."
 
 	para "You're <PLAYER>?"
 	line "How amusing."
 
-	para "I love Dark-type"
-	line "#mon."
+	para "I love Dark-type #mon."
 
-	para "I find their wild,"
-	line "tough image to be"
+	para "I find their wild, tough image to"
+	line "be so appealing."
 
-	para "so appealing. And"
-	line "they're so strong."
+	para "And they're so strong."
 
-	para "Think you can take"
-	line "them? Just try to"
-	cont "entertain me."
+	para "Think you can take them? Just"
+	line "try to entertain me."
 
 	para "Let's go."
 	done
 
 .BeatenText:
-	text "Well, aren't you"
-	line "good. I like that"
-	cont "in a trainer."
+	text "Well, aren't you good. I like that"
+	line "in a trainer."
 	done
 
 .AfterText:
@@ -112,44 +107,35 @@ KarenScript:
 
 	para "Weak #mon."
 
-	para "That is only the"
-	line "selfish perception"
-	cont "of people."
+	para "That is only the selfish"
+	line "perception of people."
 
-	para "Truly skilled"
-	line "trainers should"
+	para "Truly skilled trainers should try"
+	line "to win with their favorites."
 
-	para "try to win with"
-	line "their favorites."
+	para "I like your style. You"
+	line "understand what's important."
 
-	para "I like your style."
-	line "You understand"
-	cont "what's important."
-
-	para "Go on--the Cham-"
-	line "pion is waiting."
+	para "Go on--the Champion is waiting."
 	done
 
 .SeenRematchText:
-	text "You fought through"
-	line "the ranks to reach"
-	cont "me. I'm impressed."
+	text "You fought through the ranks to"
+	line "reach me. I'm impressed."
 
-	para "You've assembled a"
-	line "charming team."
+	para "You've assembled a charming"
+	line "team."
 
-	para "Our battle should"
-	line "be a good one."
+	para "Our battle should be a"
+	line "good one."
 
 	para "Let's begin!"
 	done
 
 .AfterRematchText:
-	text "I will not stray"
-	line "from my chosen"
-	cont "path."
+	text "I will not stray from my"
+	line "chosen path."
 
-	para "Lance is looking"
-	line "forward to meeting"
-	cont "you again."
+	para "Lance is looking forward to"
+	line "meeting you again."
 	done

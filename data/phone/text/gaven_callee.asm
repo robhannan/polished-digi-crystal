@@ -28,8 +28,7 @@ GavenAnswerPhoneNiteText:
 	done
 
 GavenGreetText:
-	text "<PLAYER>, good"
-	line "morning!"
+	text "<PLAYER>, good morning!"
 
 	para "It's me, "
 	text_ram wStringBuffer3
@@ -47,8 +46,7 @@ GavenGreetDayText:
 	done
 
 GavenGreetNiteText:
-	text "<PLAYER>, good"
-	line "evening!"
+	text "<PLAYER>, good evening!"
 
 	para "It's me, "
 	text_ram wStringBuffer3
@@ -57,16 +55,13 @@ GavenGreetNiteText:
 	done
 
 GavenGenericText:
-	text "How are your"
-	line "#mon doing?"
+	text "How are your #mon doing?"
 
 	para "My "
 	text_ram wStringBuffer4
-	text "'s"
-	line "doing as great as"
-	cont "ever."
+	text "'s doing"
+	line "as great as ever."
 
-	para "Let's keep at it"
-	line "and become #mon"
-	cont "Champs!"
+	para "Let's keep at it and become"
+	line "#mon Champs!"
 	done

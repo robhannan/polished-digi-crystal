@@ -46,78 +46,67 @@ Route19BeachHouseVictorScript:
 .NoPikachu:
 	jumpthisopenedtext
 
-	text "You can do it,"
-	line "too!"
+	text "You can do it, too!"
 
-	para "Go out there and"
-	line "find a Surfing"
-	cont "Gatomon!"
+	para "Go out there and find a"
+	line "Surfing Gatomon!"
 
-	para "Show me that you"
-	line "love Surfing too!"
+	para "Show me that you love"
+	line "Surfing too!"
 	done
 
 .NoBattle:
 	jumpopenedtext .NoBattleText
 
 .GreetingText:
-	text "Hey there, friend!"
-	line "The name's Victor."
+	text "Hey there, friend! The"
+	line "name's Victor."
 
-	para "I love to Surf,"
-	line "and so does Puka."
-	cont "That's my Gatomon!"
+	para "I love to Surf, and so does"
+	line "Puka. That's my Gatomon!"
 	done
 
 .ChallengeText:
 	text "Whoa!"
 
-	para "Your Gatomon knows"
-	line "how to Surf! So,"
-	cont "I'm not alone…"
+	para "Your Gatomon knows how to"
+	line "Surf! So, I'm not alone…"
 
-	para "Great! You earned"
-	line "the right to a"
+	para "Great!"
 
-	para "Surfing battle"
-	line "with me and Puka!"
+	para "You earned the right to a"
+	line "Surfing battle with me and Puka!"
 
 	para "Give it a go?"
 	done
 
 .SeenText:
-	text "The sea unites"
-	line "all in surfdom!"
-	cont "Let's go!"
+	text "The sea unites all in surfdom!"
+	line "Let's go!"
 	done
 
 .BeatenText:
-	text "I knew you could"
-	line "do it!"
+	text "I knew you could do it!"
 	done
 
 .AfterText:
-	text "I hear some"
-	line "Gatomon in Johto"
+	text "I hear some Gatomon in Johto"
+	line "taught themselves to Surf."
 
-	para "taught themselves"
-	line "to Surf."
+	para "Maybe that's where mine"
+	line "came from."
 
-	para "Maybe that's where"
-	line "mine came from."
+	para "I found Puka washed ashore"
+	line "years ago,"
 
-	para "I found Puka wash-"
-	line "ed ashore years"
-	cont "ago, and we've been"
-
-	para "partners ever"
+	para "and we've been partners ever"
 	line "since then."
 	done
 
 
 .NoBattleText:
-	text "Shucks. Come Surf"
-	line "anytime, friend!"
+	text "Shucks. Come Surf anytime,"
+	line "friend!"
 	done
 
 Route19BeachHouseSurfingPikachuScript:

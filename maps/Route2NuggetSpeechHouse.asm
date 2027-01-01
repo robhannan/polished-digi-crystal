@@ -28,22 +28,16 @@ Route2NuggetSpeechHouseFisherScript:
 .Text2:
 	text "That's a Nugget."
 
-	para "I can't give you"
-	line "any nuggets of"
-
-	para "wisdom, so that'll"
-	line "have to do!"
+	para "I can't give you any nuggets of"
+	line "wisdom, so that'll have to do!"
 	done
 
 .Text1:
-	text "Hi! Wow, I'm glad"
-	line "to see you."
+	text "Hi! Wow, I'm glad to see you."
 
-	para "You're the first"
-	line "visitor I've had"
-	cont "in a long time."
+	para "You're the first visitor I've had"
+	line "in a long time."
 
-	para "I'm super happy!"
-	line "Let me give you a"
-	cont "little present."
+	para "I'm super happy! Let me give"
+	line "you a little present."
 	done

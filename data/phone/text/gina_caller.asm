@@ -1,103 +1,88 @@
 GinaGettingInSyncWithMonText:
 	text "My "
 	text_ram wStringBuffer4
-	text " and"
-	line "I are getting more"
 
-	para "in sync with each"
-	line "other."
+	para "and I are getting more in sync"
+	line "with each other."
 	done
 
 GinaDefeatedMonText:
 	text "We battled a wild"
 	line ""
 	text_ram wStringBuffer4
-	text " and"
 
-	para "managed to drop it"
-	line "in a close match."
+	para "and managed to drop it in a"
+	line "close match."
 
-	para "We're getting into"
-	line "the groove!"
+	para "We're getting into the groove!"
 	done
 
 GinaLostAMonText:
 	text "But, you know?"
 
-	para "I still haven't"
-	line "caught "
+	para "I still haven't caught"
+	line ""
 	text_ram wStringBuffer4
 	text "."
 
-	para "It's getting past"
-	line "frustrating…"
+	para "It's getting past frustrating…"
 	done
 
 GinaBattleRematchText:
-	text "Would you be my"
-	line "practice partner"
-	cont "again sometime?"
+	text "Would you be my practice"
+	line "partner again sometime?"
 
 	para "I'll be waiting on"
 	line ""
 	text_ram wStringBuffer5
 	text "."
 
-	para "…Could you take it"
-	line "a little easier on"
-	cont "me next time?"
+	para "…Could you take it a little"
+	line "easier on me next time?"
 	done
 
 GinaHangUpText:
-	text "Bye! Let's chat"
-	line "again!"
+	text "Bye! Let's chat again!"
 	done
 
 GinaRocketTakeoverRumorText:
-	text "Have you heard"
-	line "about Team Rocket?"
+	text "Have you heard about"
+	line "Team Rocket?"
 
-	para "They've taken over"
-	line "the Radio Tower in"
-	cont "Goldenrod."
+	para "They've taken over the Radio"
+	line "Tower in Goldenrod."
 
-	para "Are the people"
-	line "inside safe?"
+	para "Are the people inside safe?"
 	done
 
 GinaFoundItemText:
-	text "I picked up some-"
-	line "thing nice today."
+	text "I picked up something"
+	line "nice today."
 
-	para "I want you to have"
-	line "it, so I called!"
+	para "I want you to have it, so"
+	line "I called!"
 
-	para "You will come for"
-	line "it, won't you?"
+	para "You will come for it, won't you?"
 
 	para ""
 	text_ram wStringBuffer5
-	text " is"
-	line "where I am."
+	text " is where"
+	line "I am."
 	done
 
 GinaHaventFoundAnythingYetText:
-	text "Sorry, I haven't"
-	line "found anything"
+	text "Sorry, I haven't found anything"
+	line "useful yet…"
 
-	para "useful yet…"
-	line "I promise, if I"
-
-	para "find anything, you"
-	line "can have it!"
+	para "I promise, if I find anything,"
+	line "you can have it!"
 	done
 
 GinaReminderText:
 	text "Oh, <PLAYER>!"
-	line "How soon can I"
 
-	para "expect to see you"
-	line "for our battle?"
+	para "How soon can I expect to see"
+	line "you for our battle?"
 
 	para "Don't forget,"
 	line ""
@@ -106,11 +91,8 @@ GinaReminderText:
 	done
 
 GinaComePickUpText:
-	text "I'm getting really"
-	line "impatient, waiting"
-
-	para "to give you my"
-	line "present!"
+	text "I'm getting really impatient,"
+	line "waiting to give you my present!"
 
 	para "Hurry over to"
 	line ""

@@ -37,57 +37,48 @@ GenericTrainerBug_maniacDane:
 
 	text "Pretty impressive!"
 
-	para "I'm sure you can"
-	line "go anywhere with"
-	cont "that skill!"
+	para "I'm sure you can go anywhere"
+	line "with that skill!"
 	done
 
 GenericTrainerBug_maniacDion:
 	generictrainer BUG_MANIAC, DION, EVENT_BEAT_BUG_MANIAC_DION, BugManiacDionSeenText, BugManiacDionBeatenText
 
-	text "Bug-type #mon"
-	line "make all kinds of"
-	cont "sounds."
+	text "Bug-type #mon make all kinds"
+	line "of sounds."
 
-	para "For bug #mon"
-	line "fans, knowing how"
-	cont "to distinguish"
-	cont "them is key!"
+	para "For bug #mon fans, knowing"
+	line "how to distinguish them is key!"
 	done
 
 GenericTrainerBug_maniacStacey:
 	generictrainer BUG_MANIAC, STACEY, EVENT_BEAT_BUG_MANIAC_STACEY, BugManiacStaceySeenText, BugManiacStaceyBeatenText
 
-	text "Has anyone ever"
-	line "told you that from"
-	cont "behind you look"
-	cont "like a Kunemon?"
+	text "Has anyone ever told you that"
+	line "from behind you look like"
+	cont "a Kunemon?"
 	done
 
 GenericTrainerBug_maniacEllis:
 	generictrainer BUG_MANIAC, ELLIS, EVENT_BEAT_BUG_MANIAC_ELLIS, BugManiacEllisSeenText, BugManiacEllisBeatenText
 
-	text "If this is it,"
-	line "then I don't mind"
-	cont "losing!"
+	text "If this is it, then I don't"
+	line "mind losing!"
 	done
 
 GenericTrainerBug_maniacAbner:
 	generictrainer BUG_MANIAC, ABNER, EVENT_BEAT_BUG_MANIAC_ABNER, BugManiacAbnerSeenText, BugManiacAbnerBeatenText
 
-	text "Doesn't matter what"
-	line "kind of #mon--"
+	text "Doesn't matter what kind of"
+	line "#mon--as long"
 
-	para "as long as you"
-	line "like them, they"
-	cont "all look cute."
+	para "as you like them, they all"
+	line "look cute."
 	done
 
 BugManiacDaneSeenText:
-	text "Welcome to"
-	line "Viridian Forest."
-	cont "Enjoy my Bug-type"
-	cont "#mon."
+	text "Welcome to Viridian Forest."
+	line "Enjoy my Bug-type #mon."
 	done
 
 BugManiacDaneBeatenText:
@@ -95,9 +86,8 @@ BugManiacDaneBeatenText:
 	done
 
 BugManiacDionSeenText:
-	text "Shh! Be quiet! The"
-	line "bug #mon will"
-	cont "run away!"
+	text "Shh! Be quiet! The bug #mon"
+	line "will run away!"
 	done
 
 BugManiacDionBeatenText:
@@ -105,42 +95,35 @@ BugManiacDionBeatenText:
 	done
 
 BugManiacStaceySeenText:
-	text "Wow, that's a HUGE"
-	line "#mon!"
+	text "Wow, that's a HUGE #mon!"
 
 	para "…"
-	line "…What kind of"
-	cont "trainer?!"
+	line "…What kind of trainer?!"
 	done
 
 BugManiacStaceyBeatenText:
-	text "I couldn't catch"
-	line "it!"
+	text "I couldn't catch it!"
 	done
 
 BugManiacEllisSeenText:
-	text "There's nothing"
-	line "more efficient and"
-	cont "beautiful than a"
-	cont "Bug-type #mon."
+	text "There's nothing more efficient"
+	line "and beautiful than a Bug-type"
+	cont "#mon."
 	done
 
 BugManiacEllisBeatenText:
-	text "I lost"
-	line "beautifully!"
+	text "I lost beautifully!"
 	done
 
 BugManiacAbnerSeenText:
-	text "Many people prefer"
-	line "solid bug #mon"
-	cont "over squishy bug"
+	text "Many people prefer solid bug"
+	line "#mon over squishy bug"
 	cont "#mon."
 	done
 
 BugManiacAbnerBeatenText:
-	text "Thanks for your"
-	line "hard work, my"
-	cont "lovely #mon…"
+	text "Thanks for your hard work, my"
+	line "lovely #mon…"
 	done
 
 ViridianForestSignText1:
@@ -152,45 +135,38 @@ ViridianForestSignText1:
 ViridianForestSignText2:
 	text "Trainer Tips"
 
-	para "Hold on to that"
-	line "Big Mushroom!"
+	para "Hold on to that Big Mushroom!"
 
-	para "Some maniacs will"
-	line "pay lots of money"
-	cont "for useless items!"
+	para "Some maniacs will pay lots of"
+	line "money for useless items!"
 	done
 
 ViridianForestSignText3:
 	text "Trainer Tips"
 
-	para "Grass-type #mon"
-	line "are unaffected by"
+	para "Grass-type #mon are"
+	line "unaffected"
 
-	para "powder and spore"
-	line "moves!"
+	para "by powder and spore moves!"
 	done
 
 ViridianForestSignText4:
-	text "For poison, use"
-	line "Antidote! Get it"
-	cont "at #mon Marts!"
+	text "For poison, use Antidote! Get it"
+	line "at #mon Marts!"
 	done
 
 ViridianForestSignText5:
 	text "Trainer Tips"
 
-	para "Poison-type #-"
-	line "mon can't be poi-"
-	cont "soned themselves!"
+	para "Poison-type #mon can't be"
+	line "poisoned themselves!"
 	done
 
 ViridianForestSignText6:
 	text "Trainer Tips"
 
-	para "Weaken #mon"
-	line "before attempting"
-	cont "capture!"
+	para "Weaken #mon before"
+	line "attempting capture!"
 
-	para "When healthy,"
-	line "they may escape!"
+	para "When healthy, they may escape!"
 	done

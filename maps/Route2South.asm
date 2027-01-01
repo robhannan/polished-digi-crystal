@@ -25,28 +25,24 @@ Route2South_MapScriptHeader:
 GenericTrainerBug_maniacRob:
 	generictrainer BUG_MANIAC, ROB, EVENT_BEAT_BUG_MANIAC_ROB, Bug_maniacRobSeenText, Bug_maniacRobBeatenText
 
-	text "I'm going to look"
-	line "for stronger bug"
-	cont "#mon."
+	text "I'm going to look for stronger"
+	line "bug #mon."
 	done
 
 GenericTrainerBug_maniacDoug:
 	generictrainer BUG_MANIAC, DOUG, EVENT_BEAT_BUG_MANIAC_DOUG, Bug_maniacDougSeenText, Bug_maniacDougBeatenText
 
-	text "Bug #mon squish"
-	line "like plush toys"
+	text "Bug #mon squish like"
+	line "plush toys"
 
-	para "when you squeeze"
-	line "their bellies."
+	para "when you squeeze their bellies."
 
-	para "I love how they"
-	line "feel!"
+	para "I love how they feel!"
 	done
 
 Bug_maniacRobSeenText:
-	text "My bug #mon are"
-	line "tough. Prepare to"
-	cont "lose!"
+	text "My bug #mon are tough."
+	line "Prepare to lose!"
 	done
 
 Bug_maniacRobBeatenText:
@@ -54,8 +50,8 @@ Bug_maniacRobBeatenText:
 	done
 
 Bug_maniacDougSeenText:
-	text "Why don't girls"
-	line "like bug #mon?"
+	text "Why don't girls like bug"
+	line "#mon?"
 	done
 
 Bug_maniacDougBeatenText:
@@ -65,6 +61,5 @@ Bug_maniacDougBeatenText:
 Route2SignText:
 	text "Route 2"
 
-	para "Viridian City -"
-	line "Pewter City"
+	para "Viridian City - Pewter City"
 	done

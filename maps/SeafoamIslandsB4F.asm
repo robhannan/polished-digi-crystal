@@ -127,53 +127,40 @@ ArticunoText:
 	done
 
 SeafoamIslandsB4FLawrenceSpeechText:
-	text "Lawrence: Hello"
-	line "again, <PLAYER>."
+	text "Lawrence: Hello again,"
+	line "<PLAYER>."
 
-	para "So you are collec-"
-	line "ting legends too."
-	cont "Did I inspire you?"
+	para "So you are collecting legends"
+	line "too. Did I inspire you?"
 
-	para "…What?! You caught"
-	line "all three birds?"
-	cont "Impossible."
+	para "…What?! You caught all three"
+	line "birds? Impossible."
 
-	para "Even I, with my"
-	line "knowledge and"
+	para "Even I, with my knowledge"
+	line "and resources,"
 
-	para "resources, have"
-	line "not found"
-	cont "Phoenixmon…"
+	para "have not found Phoenixmon…"
 
-	para "Why have you"
-	line "succeeded where I"
-	cont "failed?"
+	para "Why have you succeeded where"
+	line "I failed?"
 
-	para "Can you appreciate"
-	line "the majesty of the"
-	cont "winged mirages?"
+	para "Can you appreciate the majesty"
+	line "of the winged mirages?"
 
-	para "Have you even"
-	line "heard of the"
+	para "Have you even heard of the"
+	line "guardian of the sea before?"
 
-	para "guardian of the"
-	line "sea before?"
+	para "This is unacceptable."
 
-	para "This is unaccept-"
-	line "able."
+	para "Meet me at the ruined shrine on"
+	line "Shamouti Island."
 
-	para "Meet me at the"
-	line "ruined shrine on"
-	cont "Shamouti Island."
-
-	para "I'll show you that"
-	line "I deserve to own"
-	cont "those #mon."
+	para "I'll show you that I deserve to"
+	line "own those #mon."
 	done
 
 SeafoamIslandsB4FLawrenceEscapeRopeText:
-	text "Lawrence used an"
-	line "Escape Rope!"
+	text "Lawrence used an Escape Rope!"
 	done
 
 SeafoamIslandsB4FMovementData_LawrenceSurfApproach1:

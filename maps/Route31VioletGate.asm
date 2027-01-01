@@ -19,12 +19,10 @@ Route31VioletGate_MapScriptHeader:
 
 Route31VioletGateOfficerText:
 	text "Hi there!"
-	line "Did you visit"
-	cont "Sprout Tower?"
+	line "Did you visit Sprout Tower?"
 	done
 
 Route31VioletGateCooltrainerFText:
-	text "I came too far"
-	line "out. I'd better"
-	cont "phone home!"
+	text "I came too far out. I'd better"
+	line "phone home!"
 	done

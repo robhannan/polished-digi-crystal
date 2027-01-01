@@ -28,29 +28,21 @@ DarkCaveBlackthornEntrancePharmacistScript:
 	jumpthisopenedtext
 
 .PharmacistText2:
-	text "BlackGlasses ups"
-	line "the power of Dark-"
-	cont "type moves."
+	text "BlackGlasses ups the power of"
+	line "Dark-type moves."
 	done
 
 .PharmacistText1:
-	text "Whoa! You startled"
-	line "me there!"
+	text "Whoa! You startled me there!"
 
-	para "I had my Black-"
-	line "Glasses on, so I"
+	para "I had my BlackGlasses on, so I"
+	line "didn't notice you at all."
 
-	para "didn't notice you"
-	line "at all."
+	para "What am I doing here?"
 
-	para "What am I doing"
-	line "here?"
+	para "Hey, don't you worry about it."
 
-	para "Hey, don't you"
-	line "worry about it."
-
-	para "I'll give you a"
-	line "pair of Black-"
-	cont "Glasses, so forget"
-	cont "you saw me, OK?"
+	para "I'll give you a pair of"
+	line "BlackGlasses, so forget you saw"
+	cont "me, OK?"
 	done

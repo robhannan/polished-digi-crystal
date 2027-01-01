@@ -70,15 +70,13 @@ GenericTrainerAriana1:
 
 	text "<PLAYER>, isn't it?"
 
-	para "A brat like you"
-	line "won't appreciate"
+	para "A brat like you won't appreciate"
 
-	para "the magnificence"
-	line "of Team Rocket."
+	para "the magnificence of Team"
+	line "Rocket."
 
 	para "That's too bad."
-	line "I really admire"
-	cont "your power."
+	line "I really admire your power."
 	done
 
 RadioTower5FRocketBossTrigger:
@@ -191,215 +189,172 @@ RadioTower5FPlayerTwoStepsLeftMovement:
 	step_end
 
 FakeDirectorTextBefore1:
-	text "Y-you! You came to"
-	line "rescue me?"
+	text "Y-you! You came to rescue me?"
 	done
 
 FakeDirectorTextBefore2:
-	text "Is that what you"
-	line "were expecting?"
+	text "Is that what you were"
+	line "expecting?"
 
 	para "Wrong!"
 	line "I'm an imposter!"
 	done
 
 FakeDirectorTextBefore3:
-	text "I pretended to be"
-	line "the real thing to"
+	text "I pretended to be the real thing"
+	line "to prepare for our takeover."
 
-	para "prepare for our"
-	line "takeover."
+	para "Do you want to know where we"
+	line "hid the real Director?"
 
-	para "Do you want to"
-	line "know where we hid"
-	cont "the real Director?"
-
-	para "Sure, I'll tell"
-	line "you. But only if"
-	cont "you can beat me!"
+	para "Sure, I'll tell you. But only if"
+	line "you can beat me!"
 	done
 
 FakeDirectorWinText:
-	text "OK, OK. I'll tell"
-	line "you where he is."
+	text "OK, OK. I'll tell you where he is."
 	done
 
 FakeDirectorTextAfter:
-	text "We stashed the"
-	line "real Director in"
+	text "We stashed the real Director in"
+	line "the Underground Warehouse."
 
-	para "the Underground"
-	line "Warehouse."
+	para "It's at the far end of the"
+	line "Underground."
 
-	para "It's at the far"
-	line "end of the Under-"
-	cont "ground."
-
-	para "But I doubt you'll"
-	line "get that far."
+	para "But I doubt you'll get that far."
 	done
 
 Ariana1SeenText:
-	text "Remember me from"
-	line "the hideout in"
-	cont "Mahogany Town?"
+	text "Remember me from the hideout"
+	line "in Mahogany Town?"
 
-	para "I lost then, but I"
-	line "won't this time."
+	para "I lost then, but I won't"
+	line "this time."
 	done
 
 Ariana1BeatenText:
-	text "This can't be"
-	line "happening!"
+	text "This can't be happening!"
 
-	para "I fought hard, but"
-	line "I still lost…"
+	para "I fought hard, but I still lost…"
 	done
 
 RadioTower5FRocketBossBeforeText:
-	text "Oh? You managed to"
-	line "get this far?"
+	text "Oh? You managed to get"
+	line "this far?"
 
-	para "You must be quite"
-	line "the trainer."
+	para "You must be quite the trainer."
 
-	para "We intend to take"
-	line "over this Radio"
+	para "We intend to take over this"
+	line "Radio Station"
 
-	para "Station and an-"
-	line "nounce our come-"
-	cont "back."
+	para "and announce our comeback."
 
-	para "That should bring"
-	line "our boss Giovanni"
+	para "That should bring our boss"
+	line "Giovanni back"
 
-	para "back from his solo"
-	line "training."
+	para "from his solo training."
 
-	para "We are going to"
-	line "regain our former"
-	cont "glory."
+	para "We are going to regain our"
+	line "former glory."
 
-	para "I won't allow you"
-	line "to interfere with"
-	cont "our plans."
+	para "I won't allow you to interfere"
+	line "with our plans."
 	done
 
 RadioTower5FRocketBossWinText:
-	text "No! Forgive me,"
-	line "Giovanni!"
+	text "No! Forgive me, Giovanni!"
 	done
 
 RadioTower5FRocketBossAfterText:
 	text "How could this be?"
 
-	para "Our dreams have"
-	line "come to naught."
+	para "Our dreams have come"
+	line "to naught."
 
-	para "I wasn't up to the"
-	line "task after all."
+	para "I wasn't up to the task"
+	line "after all."
 
-	para "Like Giovanni did"
-	line "before me, I will"
+	para "Like Giovanni did before me,"
 
-	para "disband Team"
-	line "Rocket here today."
+	para "I will disband Team Rocket"
+	line "here today."
 
 	para "Farewell."
 	done
 
 RadioTower5FDirectorThankYouText:
-	text "Director: <PLAYER>,"
-	line "thank you!"
+	text "Director: <PLAYER>, thank you!"
 
-	para "Your courageous"
-	line "actions have saved"
+	para "Your courageous actions have"
+	line "saved #mon nationwide."
 
-	para "#mon nation-"
-	line "wide."
-
-	para "I know it's not"
-	line "much, but please"
-	cont "take this."
+	para "I know it's not much, but please"
+	line "take this."
 	done
 
 RadioTower5FDirectorDescribeClearBellText:
-	text "There used to be a"
-	line "tower right here"
-	cont "in Goldenrod City."
+	text "There used to be a tower right"
+	line "here in Goldenrod City."
 
-	para "But it was old and"
-	line "creaky."
+	para "But it was old and creaky."
 
-	para "So we replaced it"
-	line "with our Radio"
-	cont "Tower."
+	para "So we replaced it with our"
+	line "Radio Tower."
 
-	para "We dug up that"
-	line "bell during"
-	cont "construction."
+	para "We dug up that bell during"
+	line "construction."
 
-	para "I heard that all"
-	line "sorts of #mon"
+	para "I heard that all sorts of"
+	line "#mon lived"
 
-	para "lived in Goldenrod"
-	line "in the past."
+	para "in Goldenrod in the past."
 
 	para "Perhaps…"
 
-	para "That bell has some"
-	line "connection to the"
+	para "That bell has some connection"
 
-	para "Bell Tower in"
-	line "Ecruteak City…"
+	para "to the Bell Tower in Ecruteak"
+	line "City…"
 
 	para "Ah!"
 
 	para "That reminds me…"
 
-	para "I overheard Team"
-	line "Rocket whispering."
+	para "I overheard Team Rocket"
+	line "whispering."
 
-	para "Apparently, some-"
-	line "thing is going on"
-	cont "at the Bell Tower."
+	para "Apparently, something is going"
+	line "on at the Bell Tower."
 
-	para "I have no idea"
-	line "what is happening,"
+	para "I have no idea what is"
+	line "happening,"
 
-	para "but you might look"
-	line "into it."
+	para "but you might look into it."
 
-	para "OK, I better go to"
-	line "my office."
+	para "OK, I better go to my office."
 	done
 
 RadioTower5FDirectorText:
-	text "Director: Hello,"
-	line "<PLAYER>!"
+	text "Director: Hello, <PLAYER>!"
 
-	para "You know, I love"
-	line "#mon."
+	para "You know, I love #mon."
 
-	para "I built this Radio"
-	line "Tower so I could"
+	para "I built this Radio Tower"
 
-	para "express my love"
+	para "so I could express my love"
 	line "of #mon."
 
-	para "It would be nice"
-	line "if people enjoyed"
-	cont "our programs."
+	para "It would be nice if people"
+	line "enjoyed our programs."
 	done
 
 BenText:
-	text "Ben: Do you listen"
-	line "to our music?"
+	text "Ben: Do you listen to our music?"
 	done
 
 SignpostRadioTower5FOffice:
-	text "5F Director's"
-	line "   Office"
+	text "5F Director's Office"
 	done
 
 SignpostRadioTower5FStudio:

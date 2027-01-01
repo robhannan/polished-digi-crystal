@@ -16,22 +16,16 @@ FuchsiaBillSpeechHouse_MapScriptHeader:
 	object_event  6,  4, SPRITE_SCHOOLBOY, SPRITEMOVEDATA_WALK_UP_DOWN, 1, 0, -1, 0, OBJECTTYPE_COMMAND, jumptextfaceplayer, BillsBrothersHouseYoungsterText, -1
 
 BillsBrotherText:
-	text "My grandpa is at"
-	line "my brother Bill's"
-	cont "in Goldenrod City."
+	text "My grandpa is at my brother"
+	line "Bill's in Goldenrod City."
 	done
 
 BillsBrothersHouseYoungsterText:
-	text "I saw these weird,"
-	line "slow #mon on"
-	cont "Cycling Road."
+	text "I saw these weird, slow #mon"
+	line "on Cycling Road."
 
-	para "They look like"
-	line "living lava."
+	para "They look like living lava."
 
-	para "They must have"
-	line "come from the"
-
-	para "volcano eruption"
-	line "on Cinnabar."
+	para "They must have come from the"
+	line "volcano eruption on Cinnabar."
 	done

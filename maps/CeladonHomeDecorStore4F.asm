@@ -30,8 +30,7 @@ CeladonHomeDecorStore4F_MapScriptHeader:
 BigDollClerkNoMoneyScript:
 	jumpthisopenedtext
 
-	text "Clerk: You can't"
-	line "afford it!"
+	text "Clerk: You can't afford it!"
 	done
 
 BigLaprasDollScript:
@@ -52,8 +51,8 @@ BigLaprasDollScript:
 	waitbutton
 	jumpthisopenedtext
 
-	text "Big Seadramon Doll"
-	line "was sent home."
+	text "Big Seadramon Doll was"
+	line "sent home."
 	done
 
 BigSnorlaxDollScript:
@@ -74,8 +73,7 @@ BigSnorlaxDollScript:
 	waitbutton
 	jumpthisopenedtext
 
-	text "Big Snorlax Doll"
-	line "was sent home."
+	text "Big Snorlax Doll was sent home."
 	done
 
 BigOnixDollScript:
@@ -96,88 +94,78 @@ BigOnixDollScript:
 	waitbutton
 	jumpthisopenedtext
 
-	text "Big Armdilomon"
-	line "Doll was sent"
-	cont "home."
+	text "Big Armdilomon Doll was"
+	line "sent home."
 	done
 
 BigDollClerkText:
-	text "Aren't our jumbo"
-	line "dolls impressive?"
+	text "Aren't our jumbo dolls"
+	line "impressive?"
 
-	para "They're so big,"
-	line "we can barely fit"
-	cont "them in the room."
+	para "They're so big, we can barely fit"
+	line "them in the room."
 	done
 
 BigDollClerkNoSaleText:
-	text "Clerk: Well, if"
-	line "you say so."
+	text "Clerk: Well, if you say so."
 	done
 
 
 BigDollClerkSellLaprasText:
-	text "Clerk: You like"
-	line "the Seadramon"
-	cont "doll?"
+	text "Clerk: You like the Seadramon"
+	line "doll?"
 
-	para "It'll cost you"
-	line "¥300,000."
+	para "It'll cost you ¥300,000."
 	done
 
 BigDollClerkSellSnorlaxText:
-	text "Clerk: You like"
-	line "the Snorlax doll?"
+	text "Clerk: You like the Snorlax"
+	line "doll?"
 
-	para "It'll cost you"
-	line "¥200,000."
+	para "It'll cost you ¥200,000."
 	done
 
 BigDollClerkSellOnixText:
-	text "Clerk: You like"
-	line "the Armdilomon"
-	cont "doll?"
+	text "Clerk: You like the Armdilomon"
+	line "doll?"
 
-	para "It'll cost you"
-	line "¥250,000."
+	para "It'll cost you ¥250,000."
 	done
 
 BoughtBigLaprasDollText:
-	text "<PLAYER> bought Big"
-	line "Seadramon Doll."
+	text "<PLAYER> bought Big Seadramon"
+	line "Doll."
 	done
 
 
 BoughtBigSnorlaxDollText:
-	text "<PLAYER> bought"
-	line "Big Snorlax Doll."
+	text "<PLAYER> bought Big Snorlax"
+	line "Doll."
 	done
 
 
 BoughtBigOnixDollText:
-	text "<PLAYER> bought Big"
-	line "Armdilomon Doll."
+	text "<PLAYER> bought Big Armdilomon"
+	line "Doll."
 	done
 
 
 BigLaprasDollText:
-	text "It's a jumbo-size"
-	line "Seadramon Doll!"
+	text "It's a jumbo-size Seadramon"
+	line "Doll!"
 	done
 
 BigSnorlaxDollText:
-	text "It's a jumbo-size"
-	line "Snorlax Doll!"
+	text "It's a jumbo-size Snorlax Doll!"
 	done
 
 BigOnixDollText:
-	text "It's a jumbo-size"
-	line "Armdilomon Doll!"
+	text "It's a jumbo-size Armdilomon"
+	line "Doll!"
 	done
 
 CeladonHomeDecorStore4FDirectoryText:
-	text "A Stuffed"
-	line "Companion!"
+	text "A Stuffed Companion!"
 
 	para "4F: Jumbo Dolls"
 	done

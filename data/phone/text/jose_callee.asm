@@ -30,8 +30,8 @@ JoseAnswerPhoneNiteText:
 JoseGreetText:
 	text "Oh, <PLAYER>?"
 
-	para "Tweet! Yeah, it's"
-	line "me, "
+	para "Tweet! Yeah, it's me,"
+	line ""
 	text_ram wStringBuffer3
 	text "."
 	done
@@ -39,8 +39,8 @@ JoseGreetText:
 JoseGreetDayText:
 	text "Oh, <PLAYER>?"
 
-	para "Tweet! Yeah, it's"
-	line "me, "
+	para "Tweet! Yeah, it's me,"
+	line ""
 	text_ram wStringBuffer3
 	text "."
 	done
@@ -48,22 +48,20 @@ JoseGreetDayText:
 JoseGreetNiteText:
 	text "Oh, <PLAYER>?"
 
-	para "Tweet! Yeah, it's"
-	line "me, "
+	para "Tweet! Yeah, it's me,"
+	line ""
 	text_ram wStringBuffer3
 	text "."
 	done
 
 JoseGenericText:
-	text "Are your #mon"
-	line "still cooking?"
+	text "Are your #mon still cooking?"
 
 	para "My "
 	text_ram wStringBuffer4
-	text " has"
-	line "too much energy."
+	text " has too"
+	line "much energy."
 
-	para "Once it takes off,"
-	line "it won't come back"
-	cont "for a while."
+	para "Once it takes off, it won't come"
+	line "back for a while."
 	done

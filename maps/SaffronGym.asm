@@ -88,72 +88,64 @@ SaffronGymSabrinaScript:
 
 	text "TM29 is Psychic."
 
-	para "It may lower the"
-	line "target's Sp.Def."
+	para "It may lower the target's Sp.Def."
 
-	para "You will become a"
-	line "celebrated and"
-	cont "beloved Champion!"
+	para "You will become a celebrated"
+	line "and beloved Champion!"
 	done
 
 GenericTrainerMediumDoris:
 	generictrainer MEDIUM, DORIS, EVENT_BEAT_MEDIUM_DORIS, MediumDorisSeenText, MediumDorisBeatenText
 
-	text "Darn! I forgot"
-	line "that I predicted I"
-	cont "would lose to you."
+	text "Darn! I forgot that I predicted I"
+	line "would lose to you."
 	done
 
 GenericTrainerPsychicLeon:
 	generictrainer PSYCHIC_T, LEON, EVENT_BEAT_PSYCHIC_LEON, PsychicLeonSeenText, PsychicLeonBeatenText
 
-	text "Sabrina's power is"
-	line "greater than mine!"
+	text "Sabrina's power is greater"
+	line "than mine!"
 	done
 
 GenericTrainerPsychicJared:
 	generictrainer PSYCHIC_T, JARED, EVENT_BEAT_PSYCHIC_JARED, PsychicJaredSeenText, PsychicJaredBeatenText
 
-	text "Karate King, the"
-	line "master of the"
+	text "Karate King, the master of the"
+	line "Fighting Dojo,"
 
-	para "Fighting Dojo, was"
-	line "just destroyed by"
-	cont "Sabrina."
+	para "was just destroyed by Sabrina."
 	done
 
 GenericTrainerHexManiacLuna:
 	generictrainer HEX_MANIAC, LUNA, EVENT_BEAT_HEX_MANIAC_LUNA, HexManiacLunaSeenText, HexManiacLunaBeatenText
 
-	text "MGargomon is a"
-	line "powerful #mon,"
+	text "MGargomon is a powerful"
+	line "#mon,"
 
-	para "so Hex Maniacs use"
-	line "its name for"
-	cont "powerful spells."
+	para "so Hex Maniacs use its name for"
+	line "powerful spells."
 	done
 
 GenericTrainerHexManiacNatalie:
 	generictrainer HEX_MANIAC, NATALIE, EVENT_BEAT_HEX_MANIAC_NATALIE, HexManiacNatalieSeenText, HexManiacNatalieBeatenText
 
-	text "Maybe I'm not cut"
-	line "out to be a Hex"
-	cont "Maniac…"
+	text "Maybe I'm not cut out to be a"
+	line "Hex Maniac…"
 	done
 
 GenericTrainerPsychicFranklin:
 	generictrainer PSYCHIC_T, FRANKLIN, EVENT_BEAT_PSYCHIC_FRANKLIN, PsychicFranklinSeenText, PsychicFranklinBeatenText
 
-	text "You made your soul"
-	line "stronger, not just"
-	cont "your abilities."
+	text "You made your soul stronger,"
+	line "not just your abilities."
 	done
 
 GenericTrainerMediumRebecca:
 	generictrainer MEDIUM, REBECCA, EVENT_BEAT_MEDIUM_REBECCA, MediumRebeccaSeenText, MediumRebeccaBeatenText
 
-	text "What is the source"
-	line "of your power?"
+	text "What is the source of your"
+	line "power?"
 	done
 
 SaffronGymGuyScript:
@@ -161,20 +153,15 @@ SaffronGymGuyScript:
 	iftrue_jumptextfaceplayer SaffronGymGuyWinText
 	jumpthistextfaceplayer
 
-	text "Yo, Champ in"
-	line "making!"
+	text "Yo, Champ in making!"
 
-	para "A trainer as"
-	line "skilled as you"
+	para "A trainer as skilled as you"
+	line "doesn't need to be told"
 
-	para "doesn't need to be"
-	line "told how to deal"
-
-	para "with Psychic-type"
+	para "how to deal with Psychic-type"
 	line "#mon, right?"
 
-	para "I expect great"
-	line "things from you!"
+	para "I expect great things from you!"
 
 	para "Good luck!"
 	done
@@ -188,43 +175,31 @@ SaffronGymStatue:
 	jumpstd gymstatue2
 
 SabrinaIntroText:
-	text "Sabrina: I knew"
-	line "you were coming…"
+	text "Sabrina: I knew you were"
+	line "coming…"
 
-	para "Three years ago I"
-	line "had a vision of"
-	cont "your arrival."
+	para "Three years ago I had a vision"
+	line "of your arrival."
 
-	para "You're after my"
-	line "Badge."
+	para "You're after my Badge."
 
-	para "I don't enjoy bat-"
-	line "tling, but it's my"
+	para "I don't enjoy battling, but it's"
+	line "my duty as a Leader"
 
-	para "duty as a Leader"
-	line "to confer Badges"
+	para "to confer Badges on anyone who"
+	line "has proven themselves worthy."
 
-	para "on anyone who has"
-	line "proven themselves"
-	cont "worthy."
-
-	para "Since you wish it,"
-	line "I will show you my"
-	cont "psychic powers!"
+	para "Since you wish it, I will show"
+	line "you my psychic powers!"
 	done
 
 SabrinaWinLossText:
-	text "Sabrina: Your"
-	line "power…"
+	text "Sabrina: Your power…"
 
-	para "It far exceeds"
-	line "what I foresaw…"
+	para "It far exceeds what I foresaw…"
 
-	para "Maybe it isn't"
-	line "possible to fully"
-
-	para "predict what the"
-	line "future holds…"
+	para "Maybe it isn't possible to fully"
+	line "predict what the future holds…"
 
 	para "OK, you win. You"
 	line "earned yourself"
@@ -236,60 +211,48 @@ endc
 	done
 
 SabrinaMarshBadgeText:
-	text "Sabrina: I failed"
-	line "to accurately pre-"
+	text "Sabrina: I failed to accurately"
+	line "predict your power."
 
-	para "dict your power."
-	line "That means your"
+	para "That means your power is"
+	line "beyond my psychic ability."
 
-	para "power is beyond my"
-	line "psychic ability."
-
-	para "You deserve this"
-	line "TM, too!"
+	para "You deserve this TM, too!"
 	done
 
 SabrinaFightDoneText:
-	text "Sabrina: Your love"
-	line "for your #mon"
+	text "Sabrina: Your love for"
+	line "your #mon"
 
-	para "overwhelmed my"
-	line "psychic power…"
+	para "overwhelmed my psychic power…"
 
-	para "The power of love,"
-	line "I think, is also a"
-
-	para "kind of psychic"
-	line "power…"
+	para "The power of love, I think, is"
+	line "also a kind of psychic power…"
 	done
 
 MediumDorisSeenText:
 	text "Fufufufu…"
 	line "I see it clearly."
 
-	para "I can see into"
-	line "your soul!"
+	para "I can see into your soul!"
 	done
 
 MediumDorisBeatenText:
-	text "Though I read you,"
-	line "I still lost…"
+	text "Though I read you, I still lost…"
 	done
 
 PsychicLeonSeenText:
-	text "You cannot resist"
-	line "my psychic power!"
+	text "You cannot resist my psychic"
+	line "power!"
 	done
 
 PsychicLeonBeatenText:
-	text "My prediction was"
-	line "inaccurate…"
+	text "My prediction was inaccurate…"
 	done
 
 PsychicJaredSeenText:
-	text "The Fighting Dojo"
-	line "next door was once"
-	cont "this city's Gym."
+	text "The Fighting Dojo next door was"
+	line "once this city's Gym."
 	done
 
 PsychicJaredBeatenText:
@@ -297,9 +260,8 @@ PsychicJaredBeatenText:
 	done
 
 HexManiacLunaSeenText:
-	text "Wizardmon,"
-	line "Krysalimon,"
-	cont "MGargomon!"
+	text "Wizardmon, Krysalimon,"
+	line "MGargomon!"
 	done
 
 HexManiacLunaBeatenText:
@@ -307,8 +269,7 @@ HexManiacLunaBeatenText:
 	done
 
 HexManiacNatalieSeenText:
-	text "Let us do battle!"
-	line "Mwahaha!"
+	text "Let us do battle! Mwahaha!"
 	done
 
 HexManiacNatalieBeatenText:
@@ -316,20 +277,18 @@ HexManiacNatalieBeatenText:
 	done
 
 PsychicFranklinSeenText:
-	text "Psychic power is"
-	line "the power of your"
-	cont "soul."
+	text "Psychic power is the power of"
+	line "your soul."
 	done
 
 PsychicFranklinBeatenText:
-	text "Your soul has more"
-	line "power than mine!"
+	text "Your soul has more power"
+	line "than mine!"
 	done
 
 MediumRebeccaSeenText:
-	text "The power of all"
-	line "those you defeated"
-	cont "comes to me!"
+	text "The power of all those you"
+	line "defeated comes to me!"
 	done
 
 MediumRebeccaBeatenText:
@@ -339,6 +298,6 @@ MediumRebeccaBeatenText:
 
 
 SaffronGymGuyWinText:
-	text "That was another"
-	line "fantastic battle!"
+	text "That was another fantastic"
+	line "battle!"
 	done

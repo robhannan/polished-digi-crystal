@@ -89,15 +89,11 @@ MahoganyMart1FBlackBeltScript:
 	iftrue_jumptextfaceplayer MahoganyMart1FBlackBeltText_LanceEntered
 	jumpthistextfaceplayer
 
-	text "Heheh! The experi-"
-	line "ment worked like a"
-	cont "charm."
+	text "Heheh! The experiment worked"
+	line "like a charm."
 
-	para "Swimmon are just"
-	line "worthless, but"
-
-	para "Gyarados are big"
-	line "moneymakers."
+	para "Swimmon are just worthless, but"
+	line "Gyarados are big moneymakers."
 	done
 
 MahoganyMart1FVeteranFScript:
@@ -123,26 +119,23 @@ MahoganyMart1FTutorAgilityScript:
 .TutorRefused
 	jumpthisopenedtext
 
-	text "So be it. Come"
-	line "back if you change"
-	cont "your mind."
+	text "So be it. Come back if you"
+	line "change your mind."
 	done
 
 .NoSilverLeaf
 	jumpthisopenedtext
 
-	text "Get me a Silver"
-	line "Leaf if you want"
-	cont "me to teach it."
+	text "Get me a Silver Leaf if you"
+	line "want me to teach it."
 	done
 
 .TeachMove
 	takeitem SILVER_LEAF
 	jumpthisopenedtext
 
-	text "Your foes will"
-	line "never know what"
-	cont "hit them."
+	text "Your foes will never know what"
+	line "hit them."
 	done
 
 MahoganyMart1FDragoniteTackleMovement:
@@ -188,73 +181,58 @@ MahoganyMart1FLanceApproachHiddenStairsMovement:
 	step_end
 
 MahoganyMart1FPharmacistText_LanceEntered:
-	text "Arrgh… You found"
-	line "the secret stair-"
-	cont "way…"
+	text "Arrgh… You found the secret"
+	line "stairway…"
 	done
 
 
 MahoganyMart1FBlackBeltText_LanceEntered:
 	text "Urrgh…"
 
-	para "That guy's dragon"
-	line "#mon are tough…"
+	para "That guy's dragon #mon"
+	line "are tough…"
 	done
 
 MahoganyMart1FLanceDragoniteHyperBeamText:
-	text "Lance: Kimeramon,"
-	line "Hyper Beam."
+	text "Lance: Kimeramon, Hyper Beam."
 	done
 
 MahoganyMart1FLanceRadioText:
-	text "What took you,"
-	line "<PLAYER>?"
+	text "What took you, <PLAYER>?"
 
-	para "Just as I thought,"
-	line "that strange radio"
-
-	para "signal is coming"
-	line "from here."
+	para "Just as I thought, that strange"
+	line "radio signal is coming from here."
 	done
 
 MahoganyMart1FLanceStairsText:
-	text "The stairs are"
-	line "right here."
+	text "The stairs are right here."
 	done
 
 MahoganyMart1FLanceSplitUpText:
-	text "Lance: <PLAYER>, we"
-	line "should split up to"
+	text "Lance: <PLAYER>,"
 
-	para "check this place."
-	line "I'll go first."
+	para "we should split up to check this"
+	line "place. I'll go first."
 	done
 
 MahoganyMart1FVeteranFText:
-	text "Our basement used"
-	line "to be a ninja"
-	cont "hideout."
+	text "Our basement used to be a"
+	line "ninja hideout."
 
-	para "Some of their arts"
-	line "have survived to"
-	cont "this very day."
+	para "Some of their arts have"
+	line "survived to this very day."
 
-	para "One such art would"
-	line "greatly increase"
-	cont "their footspeed."
+	para "One such art would greatly"
+	line "increase their footspeed."
 	done
 
 Text_MahoganyMart1FTutorAgility:
-	text "If you'd like, I"
-	line "can teach your"
-
-	para "#mon the move"
-	line "Agility."
+	text "If you'd like, I can teach your"
+	line "#mon the move Agility."
 	done
 
 Text_MahoganyMart1FTutorQuestion:
-	text "I just need a"
-	line "Silver Leaf first."
+	text "I just need a Silver Leaf first."
 	done
 
 PokemonJournalWillScript:
@@ -263,19 +241,16 @@ PokemonJournalWillScript:
 
 	text "#mon Journal"
 
-	para "Special Feature:"
-	line "Elite Four Will!"
+	para "Special Feature: Elite Four Will!"
 
-	para "Will does not talk"
-	line "about his past"
+	para "Will does not talk about his"
+	line "past before"
 
-	para "before joining the"
-	line "Elite Four."
+	para "joining the Elite Four."
 
-	para "Some say he worked"
-	line "for Team Rocket."
+	para "Some say he worked for"
+	line "Team Rocket."
 
-	para "#mon Journal"
-	line "refuses to specu-"
-	cont "late."
+	para "#mon Journal refuses"
+	line "to speculate."
 	done

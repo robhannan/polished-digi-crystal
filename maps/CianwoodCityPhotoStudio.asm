@@ -56,40 +56,36 @@ CianwoodPhotoStudioFishingGuruScript:
 .NoPicture:
 	jumpthisopenedtext
 
-	text "Oh, no picture?"
-	line "Come again, OK?"
+	text "Oh, no picture? Come again,"
+	line "OK?"
 	done
 
 .EggPicture:
 	jumpthisopenedtext
 
-	text "An Egg? My talent"
-	line "is worth more…"
+	text "An Egg? My talent is worth"
+	line "more…"
 	done
 
 PhotoStudioGreetingText:
-	text "I am Cameron"
-	line "the Photographer."
+	text "I am Cameron the Photographer."
 
-	para "You have magnifi-"
-	line "cent #mon with"
-	cont "you."
+	para "You have magnificent #mon"
+	line "with you."
 
-	para "How about a photo"
-	line "for a souvenir?"
+	para "How about a photo for"
+	line "a souvenir?"
 	done
 
 PhotoStudioWhichMonText:
 	text "OK! Big smile now!"
 
-	para "Which #mon"
-	line "should I photo-"
-	cont "graph?"
+	para "Which #mon should I"
+	line "photograph?"
 	done
 
 PhotoStudioHoldStillText:
-	text "All righty. Hold"
-	line "still for a bit."
+	text "All righty. Hold still for a bit."
 	done
 
 PhotoStudioPrestoText:
@@ -101,18 +97,13 @@ PhotoStudioPrestoText:
 	done
 
 PhotoStudioAlreadyDoneText:
-	text "I've already taken"
-	line "a photo for you"
-	cont "today."
+	text "I've already taken a photo for"
+	line "you today."
 
-	para "Come back again"
-	line "tomorrow."
+	para "Come back again tomorrow."
 	done
 
 PhotoStudioRefusedText:
-	text "Oh, that's too"
-	line "bad. I thought it"
-
-	para "would be a great"
-	line "memento…"
+	text "Oh, that's too bad. I thought it"
+	line "would be a great memento…"
 	done

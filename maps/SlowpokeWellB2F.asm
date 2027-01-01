@@ -26,30 +26,24 @@ SlowpokeWellB2FGymGuideScript:
 	endtext
 
 SlowpokeWellB2FGymGuideText:
-	text "I'm waiting to see"
-	line "Otamamon's moment"
-	cont "of evolution."
+	text "I'm waiting to see Otamamon's"
+	line "moment of evolution."
 
-	para "Through observa-"
-	line "tion, I made a new"
-	cont "discovery."
+	para "Through observation, I made a"
+	line "new discovery."
 
-	para "An Otamamon with a"
-	line "King's Rock often"
+	para "An Otamamon with a King's Rock"
+	line "often gets bitten"
 
-	para "gets bitten by a"
-	line "Hagurumon."
+	para "by a Hagurumon."
 
-	para "Here, I'll share a"
-	line "King's Rock with"
-	cont "you."
+	para "Here, I'll share a King's Rock"
+	line "with you."
 	done
 
 SlowpokeWellB2FGymGuideText_GotKingsRock:
-	text "I'm going to be"
-	line "like Otamamon."
+	text "I'm going to be like Otamamon."
 
-	para "I'll wait patient-"
-	line "ly, so I can see"
-	cont "one evolve."
+	para "I'll wait patiently, so I can see"
+	line "one evolve."
 	done

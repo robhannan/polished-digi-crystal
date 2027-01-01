@@ -26,53 +26,38 @@ CeladonUniversityClassroom2_MapScriptHeader:
 
 CeladonUniversityClassroom2BlancheText:
 	text "I am Blanche."
-	line "I teach History"
-	cont "here."
+	line "I teach History here."
 
-	para "We must learn from"
-	line "history, or we"
-
-	para "will be doomed to"
-	line "repeat it."
+	para "We must learn from history, or"
+	line "we will be doomed to repeat it."
 	done
 
 CeladonUniversityClassroom2TeacherText:
-	text "I'm afraid Blanche"
-	line "isn't available."
+	text "I'm afraid Blanche isn't available."
 
-	para "They only teach"
-	line "during the day."
+	para "They only teach during the day."
 	done
 
 CeladonUniversityClassroom2YoungsterText:
-	text "Flipping through"
-	line "my notes at the"
-	cont "speed of--YOW!"
-	cont "Paper cut…"
+	text "Flipping through my notes at"
+	line "the speed of--YOW! Paper cut…"
 	done
 
 CeladonUniversityClassroom2ChildText:
-	text "We just had a"
-	line "lecture on Prof."
+	text "We just had a lecture on Prof."
+	line "Westwood's contributions"
 
-	para "Westwood's contri-"
-	line "butions to the"
-	cont "Digivice."
+	para "to the Digivice."
 
-	para "I heard that"
-	line "towards the end"
+	para "I heard that towards the end he"
+	line "got lazy"
 
-	para "he got lazy and"
-	line "just made some of"
-	cont "it up!"
+	para "and just made some of it up!"
 	done
 
 CeladonUniversityClassroom2LadyText:
-	text "You're from Johto?"
-	line "That region has"
-
-	para "such fascinating"
-	line "history!"
+	text "You're from Johto? That region"
+	line "has such fascinating history!"
 	done
 
 CeladonUniversityClassroom2CooltrainermScript:
@@ -89,39 +74,33 @@ CeladonUniversityClassroom2CooltrainermScript:
 .Text2:
 	text "Ahem."
 
-	para "Sorry about that--"
-	line "you startled me."
+	para "Sorry about that--you"
+	line "startled me."
 
-	para "I stayed up late"
-	line "to finish an"
+	para "I stayed up late to finish"
+	line "an assignment,"
 
-	para "assignment, so now"
-	line "I'm exhausted."
+	para "so now I'm exhausted."
 	done
 
 CeladonUniversityClassroom2BlackboardText:
-	text "There's a timeline"
-	line "of recent history."
+	text "There's a timeline of recent"
+	line "history."
 
-	para "400 years ago:"
-	line "Toxic move invent-"
-	cont "ed."
+	para "400 years ago: Toxic move"
+	line "invented."
 
-	para "71 years ago:"
-	line "modern # Ball"
-	cont "developed."
+	para "71 years ago: modern #"
+	line "Ball developed."
 
-	para "27 years ago:"
-	line "first Moon land-"
-	cont "ing."
+	para "27 years ago: first Moon"
+	line "landing."
 
-	para "Three years ago:"
-	line "first virtual"
-	cont "#mon created."
+	para "Three years ago: first virtual"
+	line "#mon created."
 
-	para "“Hypothesis: tech-"
-	line "nology grows expo-"
-	cont "nentially.”"
+	para "“Hypothesis: technology"
+	line "grows exponentially.”"
 	done
 
 CeladonUniversityClassroom2Bookshelf1Text:
@@ -136,14 +115,12 @@ else
 	line "how the Gong Tower"
 	cont "in Ecruteak City"
 
-	para "burned down 150"
-	line "years ago."
+	para "burned down 150 years ago."
 endc
 	done
 
 CeladonUniversityClassroom2Bookshelf2Text:
-	text "It's a book of"
-	line "slang terms from"
-	cont "the 1980s."
+	text "It's a book of slang terms from"
+	line "the 1980s."
 	cont "Heavy!"
 	done

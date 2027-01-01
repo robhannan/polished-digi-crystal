@@ -152,13 +152,12 @@ MooMoo:
 Text_MoomooIsSick:
 	text "Moomoo is sick…"
 
-	para "She needs lots of"
-	line "healthy Berries."
+	para "She needs lots of healthy"
+	line "Berries."
 	done
 
 Text_WereFeedingMoomoo:
-	text "We're feeding"
-	line "Moomoo!"
+	text "We're feeding Moomoo!"
 	done
 
 Text_WeakMoo:
@@ -174,47 +173,40 @@ MoomooHappyMooText:
 	done
 
 Text_AskGiveBerry:
-	text "Give an Oran or"
-	line "Sitrus Berry to"
-	cont "Miltank?"
+	text "Give an Oran or Sitrus Berry"
+	line "to Miltank?"
 	done
 
 Text_GaveOranBerry:
-	text "<PLAYER> gave an"
-	line "Oran Berry to"
-	cont "Miltank."
+	text "<PLAYER> gave an Oran Berry"
+	line "to Miltank."
 	done
 
 Text_GaveSitrusBerry:
-	text "<PLAYER> gave a"
-	line "Sitrus Berry to"
-	cont "Miltank."
+	text "<PLAYER> gave a Sitrus Berry"
+	line "to Miltank."
 	done
 
 Text_LittleHealthier:
-	text "Miltank became a"
-	line "little healthier!"
+	text "Miltank became a little"
+	line "healthier!"
 	done
 
 Text_QuiteHealthy:
-	text "Miltank became"
-	line "quite healthy!"
+	text "Miltank became quite healthy!"
 	done
 
 Text_TotallyHealthy:
-	text "Miltank became"
-	line "totally healthy!"
+	text "Miltank became totally healthy!"
 	done
 
 Text_NoBerries:
-	text "<PLAYER> has no"
-	line "Oran or Sitrus"
-	cont "Berries…"
+	text "<PLAYER> has no Oran or"
+	line "Sitrus Berries…"
 	done
 
 Text_RefusedToGiveBerry:
-	text "<PLAYER> wouldn't"
-	line "give a Berry."
+	text "<PLAYER> wouldn't give a Berry."
 
 	para "Miltank looks sad."
 	done

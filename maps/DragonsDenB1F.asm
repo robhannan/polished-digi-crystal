@@ -95,20 +95,16 @@ DragonsDenB1FClairTrigger:
 	done
 
 .GiveTMText:
-	text "Clair: I'm sorry"
-	line "about this."
+	text "Clair: I'm sorry about this."
 
-	para "Here, take this as"
-	line "my apology."
+	para "Here, take this as my apology."
 	done
 
 .DescribeDragonPulseText:
-	text "That contains"
-	line "Dragon Pulse."
+	text "That contains Dragon Pulse."
 
-	para "If you don't want"
-	line "it, you don't have"
-	cont "to take it."
+	para "If you don't want it, you don't"
+	line "have to take it."
 	done
 
 .WalksToYouMovement:
@@ -128,11 +124,10 @@ DragonsDenB1FClairTrigger:
 DragonsDenShrineSignText:
 	text "Dragon Shrine"
 
-	para "A shrine honoring"
-	line "the dragon #mon"
+	para "A shrine honoring the dragon"
+	line "#mon said"
 
-	para "said to have lived"
-	line "in Dragon's Den."
+	para "to have lived in Dragon's Den."
 	done
 
 DragonsDenB1FRivalScript:
@@ -197,46 +192,39 @@ DragonsDenB1FRivalScript:
 	text "…"
 	line "Listen."
 
-	para "The #mon I…"
-	line "took from the Lab…"
+	para "The #mon I… took from"
+	line "the Lab…"
 
 	para "It had an Egg."
-	line "I don't need it."
-	cont "Here. Take it."
+	line "I don't need it. Here. Take it."
 	done
 
 .DescribeEggText:
-	text "Humph. Are you"
-	line "through here?"
+	text "Humph. Are you through here?"
 
-	para "Then stay out of"
-	line "my way."
+	para "Then stay out of my way."
 	done
 
 .PartyAndBoxFullText:
-	text "Humph. You don't"
-	line "have any room…"
-	cont "Even in your Box…"
+	text "Humph. You don't have any"
+	line "room… Even in your Box…"
 	done
 
 .Training1Text:
 	text "…"
 	line "What? <PLAYER>?"
 
-	para "…No, I won't"
-	line "battle you now…"
+	para "…No, I won't battle you now…"
 
-	para "My #mon aren't"
-	line "ready to beat you."
+	para "My #mon aren't ready to"
+	line "beat you."
 
-	para "I can't push them"
-	line "too hard now."
+	para "I can't push them too hard now."
 
-	para "I have to be dis-"
-	line "ciplined to become"
+	para "I have to be disciplined"
 
-	para "the greatest #-"
-	line "mon trainer…"
+	para "to become the greatest"
+	line "#mon trainer…"
 	done
 
 .Training2Text:
@@ -244,26 +232,21 @@ DragonsDenB1FRivalScript:
 
 	para "Whew…"
 
-	para "Learn to stay out"
-	line "of my way…"
+	para "Learn to stay out of my way…"
 	done
 
 GenericTrainerDragonTamerDarin:
 	generictrainer DRAGON_TAMER, DARIN, EVENT_BEAT_DRAGON_TAMER_DARIN, .SeenText, .BeatenText
 
-	text "The Shrine ahead"
-	line "is home to the"
+	text "The Shrine ahead is home to the"
+	line "Master of our dragon-user clan."
 
-	para "Master of our"
-	line "dragon-user clan."
-
-	para "You're not allowed"
-	line "to just go in!"
+	para "You're not allowed to just go in!"
 	done
 
 .SeenText:
-	text "You! How dare you"
-	line "enter uninvited!"
+	text "You! How dare you enter"
+	line "uninvited!"
 	done
 
 .BeatenText:
@@ -273,91 +256,69 @@ GenericTrainerDragonTamerDarin:
 GenericTrainerDragonTamerAdam:
 	generictrainer DRAGON_TAMER, ADAM, EVENT_BEAT_DRAGON_TAMER_ADAM, .SeenText, .BeatenText
 
-	text "Not even the power"
-	line "of dragons could"
-	cont "stop you."
+	text "Not even the power of dragons"
+	line "could stop you."
 
-	para "You may be the"
-	line "kind of trainer"
-
-	para "our Master is"
-	line "looking for."
+	para "You may be the kind of trainer"
+	line "our Master is looking for."
 	done
 
 .SeenText:
-	text "You shouldn't be"
-	line "in here!"
+	text "You shouldn't be in here!"
 	done
 
 .BeatenText:
-	text "No! I was"
-	line "defeated!"
+	text "No! I was defeated!"
 	done
 
 GenericTrainerAceDuoDanandcara1:
 	generictrainer ACE_DUO, DANANDCARA1, EVENT_BEAT_ACE_DUO_DAN_AND_CARA, .SeenText, .BeatenText
 
-	text "Dan: Soon I'll"
-	line "get permission"
+	text "Dan: Soon I'll get permission"
+	line "from our Master to use dragons."
 
-	para "from our Master to"
-	line "use dragons."
+	para "When I do, I'm going to become"
+	line "an admirable dragon trainer"
 
-	para "When I do, I'm"
-	line "going to become an"
-
-	para "admirable dragon"
-	line "trainer and gain"
-
-	para "our Master's"
-	line "approval."
+	para "and gain our Master's approval."
 	done
 
 .SeenText:
-	text "Dan: I may not"
-	line "use dragons, but"
-	cont "I'm still strong!"
+	text "Dan: I may not use dragons, but"
+	line "I'm still strong!"
 	done
 
 .BeatenText:
-	text "Dan: You were"
-	line "even stronger!"
+	text "Dan: You were even stronger!"
 	done
 
 GenericTrainerAceDuoDanandcara2:
 	generictrainer ACE_DUO, DANANDCARA2, EVENT_BEAT_ACE_DUO_DAN_AND_CARA, .SeenText, .BeatenText
 
-	text "Cara: Dragons are"
-	line "difficult to"
+	text "Cara: Dragons are difficult to"
+	line "raise, and very powerful."
 
-	para "raise, and very"
-	line "powerful."
-
-	para "They're not for"
-	line "everyone."
+	para "They're not for everyone."
 	done
 
 .SeenText:
-	text "Cara: Do you want"
-	line "to train dragons"
-	cont "too?"
+	text "Cara: Do you want to train"
+	line "dragons too?"
 	done
 
 .BeatenText:
-	text "Cara: Oh yikes,"
-	line "I lost!"
+	text "Cara: Oh yikes, I lost!"
 	done
 
 GenericTrainerTwinsLeaandpia1:
 	generictrainer TWINS, LEAANDPIA1, EVENT_BEAT_TWINS_LEA_AND_PIA, .SeenText, .BeatenText
 
-	text "It was like having"
-	line "to battle Lance."
+	text "It was like having to battle"
+	line "Lance."
 	done
 
 .SeenText:
-	text "It's a stranger we"
-	line "don't know."
+	text "It's a stranger we don't know."
 	done
 
 .BeatenText:
@@ -369,8 +330,7 @@ GenericTrainerTwinsLeaandpia2:
 
 	text "We'll tell on you."
 
-	para "Master will be"
-	line "angry with you."
+	para "Master will be angry with you."
 	done
 
 .SeenText:

@@ -39,80 +39,67 @@ ProfOaksAide1Script:
 .Explain
 	jumpthisopenedtext
 
-	text "That Exp.Share"
-	line "helps a #mon"
+	text "That Exp.Share helps a #mon"
+	line "gain experience"
 
-	para "gain experience"
-	line "without even"
-	cont "battling."
+	para "without even battling."
 
-	para "Use it to complete"
-	line "the Digivice!"
+	para "Use it to complete the Digivice!"
 	done
 
 .NoRoom
 	jumpthisopenedtext
 
-	text "Oh! I see you"
-	line "don't have any"
-	cont "room for this."
+	text "Oh! I see you don't have any"
+	line "room for this."
 	done
 
 IlexForestAzaleaGateOfficerText:
-	text "Ilex Forest is"
-	line "big. Be careful!"
-	cont "Don't get lost."
+	text "Ilex Forest is big. Be careful!"
+	line "Don't get lost."
 	done
 
 IlexForestAzaleaGateGrannyText:
-	text "The Forest is"
-	line "watched over by"
-	cont "its protector."
+	text "The Forest is watched over by"
+	line "its protector."
 
-	para "Stay out of"
-	line "mischief!"
+	para "Stay out of mischief!"
 	done
 
 ProfOaksAide1HiText:
-	text "Hello there! I'm"
-	line "Prof.Oak's aide."
+	text "Hello there! I'm Prof.Oak's aide."
 
-	para "If you caught 15"
-	line "kinds of #mon,"
+	para "If you caught 15 kinds"
+	line "of #mon,"
 
-	para "I'm supposed to"
-	line "give you an item."
+	para "I'm supposed to give you"
+	line "an item."
 
-	para "So, <PLAYER>,"
-	line "have you caught"
-
-	para "at least 15 kinds"
-	line "of #mon?"
+	para "So, <PLAYER>, have you caught"
+	line "at least 15 kinds of #mon?"
 	done
 
 ProfOaksAide1UhOhText:
 	text "Let's see…"
-	line "Uh-oh! You've only"
+	line "Uh-oh!"
 
-	para "caught "
+	para "You've only caught "
 	text_decimal wTempDexOwn, 2, 3
 	text " kinds"
 	line "of #mon."
 
-	para "Come back and see"
-	line "me when you catch"
-	cont "15 kinds."
+	para "Come back and see me when you"
+	line "catch 15 kinds."
 	done
 
 ProfOaksAide1HereYouGoText:
 	text "Let's see…"
-	line "Great job! You've"
+	line "Great job!"
 
-	para "caught "
+	para "You've caught "
 	text_decimal wTempDexOwn, 2, 3
 	text " kinds"
 	line "of #mon."
 
-	para "Congratulations!"
-	line "Here you go!"
+	para "Congratulations! Here you go!"
 	done

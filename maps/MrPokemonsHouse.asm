@@ -187,107 +187,88 @@ MrPokemonsHouse_OakExits:
 	step_end
 
 MrPokemonIntroText1:
-	text "Hello, hello! You"
-	line "must be <PLAYER>."
+	text "Hello, hello! You must"
+	line "be <PLAYER>."
 
-	para "Prof.Elm said that"
-	line "you would visit."
+	para "Prof.Elm said that you"
+	line "would visit."
 	done
 
 MrPokemonIntroText2:
-	text "This is what I"
-	line "want Prof.Elm to"
-	cont "examine."
+	text "This is what I want Prof.Elm"
+	line "to examine."
 	done
 
 MrPokemonIntroText3:
-	text "I know a couple"
-	line "who run a #mon"
-	cont "Day-Care service."
+	text "I know a couple who run a"
+	line "#mon Day-Care service."
 
-	para "They gave me that"
-	line "Egg."
+	para "They gave me that Egg."
 
-	para "I was intrigued,"
-	line "so I sent mail to"
-	cont "Prof.Elm."
+	para "I was intrigued, so I sent mail"
+	line "to Prof.Elm."
 
-	para "For #mon evolu-"
-	line "tion, Prof.Elm is"
-	cont "the authority."
+	para "For #mon evolution, Prof.Elm"
+	line "is the authority."
 	done
 
 MrPokemonIntroText4:
-	text "Even Prof.Oak here"
-	line "recognizes that."
+	text "Even Prof.Oak here recognizes"
+	line "that."
 	done
 
 MrPokemonIntroText5:
-	text "If my assumption"
-	line "is correct, Prof."
-	cont "Elm will know it."
+	text "If my assumption is correct,"
+	line "Prof. Elm will know it."
 	done
 
 MrPokemonsHouse_MrPokemonHealText:
-	text "You are returning"
-	line "to Prof.Elm?"
+	text "You are returning to Prof.Elm?"
 
-	para "Here. Your #mon"
-	line "should have some"
-	cont "rest."
+	para "Here. Your #mon should have"
+	line "some rest."
 	done
 
 MrPokemonText_OddSouvenir:
 	text "Oh! That souvenir!"
 
-	para "I got one of those"
-	line "on my trip to the"
-	cont "Orange Islands."
+	para "I got one of those on my trip to"
+	line "the Orange Islands."
 
-	para "I saw some oddly-"
-	line "formed #mon"
-	cont "there too!"
+	para "I saw some oddly-formed"
+	line "#mon there too!"
 
 	para "Hmm… I wonder…"
 
-	para "Is there a conn-"
-	line "ection between"
+	para "Is there a connection between"
+	line "that souvenir"
 
-	para "that souvenir and"
-	line "those unusual"
-	cont "forms of #mon?"
+	para "and those unusual forms"
+	line "of #mon?"
 	done
 
 MrPokemonText_ImDependingOnYou:
-	text "I'm depending on"
-	line "you!"
+	text "I'm depending on you!"
 	done
 
 MrPokemonText_AlwaysNewDiscoveries:
-	text "Life is delight-"
-	line "ful! Always, new"
-
-	para "discoveries to be"
-	line "made!"
+	text "Life is delightful! Always, new"
+	line "discoveries to be made!"
 	done
 
 MrPokemonsHouse_OakText1:
-	text "Oak: Aha! So"
-	line "you're <PLAYER>!"
+	text "Oak: Aha! So you're <PLAYER>!"
 
 if !DEF(DEBUG)
-	para "I'm Oak! A #mon"
-	line "researcher."
+	para "I'm Oak! A #mon researcher."
 
-	para "I was just visit-"
-	line "ing my old friend"
-	cont "Mr.#mon."
+	para "I was just visiting my old"
+	line "friend Mr.#mon."
 
-	para "I heard you were"
-	line "running an errand"
+	para "I heard you were running an"
+	line "errand for Prof.Elm,"
 
-	para "for Prof.Elm, so I"
-	line "waited here."
+	para "so I waited here."
 
 	para "Oh! What's this?"
 	line "A rare #mon!"
@@ -296,140 +277,108 @@ if !DEF(DEBUG)
 
 	para "Hm, I see!"
 
-	para "I understand why"
-	line "Prof.Elm gave you"
+	para "I understand why Prof.Elm gave"
+	line "you a #mon for this errand."
 
-	para "a #mon for this"
-	line "errand."
+	para "To researchers like Prof.Elm and"
+	line "I, #mon are our friends."
 
-	para "To researchers"
-	line "like Prof.Elm and"
-
-	para "I, #mon are our"
-	line "friends."
-
-	para "He saw that you"
-	line "would treat your"
-
-	para "#mon with love"
-	line "and care."
+	para "He saw that you would treat"
+	line "your #mon with love and care."
 
 	para "…Ah!"
 
-	para "You seem to be"
-	line "dependable."
+	para "You seem to be dependable."
 
-	para "How would you like"
-	line "to help me out?"
+	para "How would you like to help"
+	line "me out?"
 
-	para "See? This is the"
-	line "latest version of"
-	cont "the Digivice."
+	para "See? This is the latest version"
+	line "of the Digivice."
 
-	para "It automatically"
-	line "records data on"
+	para "It automatically records data on"
+	line "#mon you've seen or caught."
 
-	para "#mon you've"
-	line "seen or caught."
-
-	para "It's a hi-tech"
-	line "encyclopedia!"
+	para "It's a hi-tech encyclopedia!"
 endc
 	done
 
 MrPokemonsHouse_OakText2:
-	text "Go meet many kinds"
-	line "of #mon and"
-
-	para "complete that"
-	line "Digivice!"
+	text "Go meet many kinds of #mon"
+	line "and complete that Digivice!"
 
 if !DEF(DEBUG)
-	para "But I've stayed"
-	line "too long."
+	para "But I've stayed too long."
 
-	para "I have to get to"
-	line "Goldenrod for my"
-	cont "usual radio show."
+	para "I have to get to Goldenrod for"
+	line "my usual radio show."
 
-	para "<PLAYER>, I'm"
-	line "counting on you!"
+	para "<PLAYER>, I'm counting on you!"
 endc
 	done
 
 MrPokemonText_GimmeTheScale:
-	text "Hm? That Scale!"
-	line "What's that?"
-	cont "A red Gyarados?"
+	text "Hm? That Scale! What's that?"
+	line "A red Gyarados?"
 
-	para "It must have kept"
-	line "its coloration as"
-	cont "a Swimmon!"
+	para "It must have kept its coloration"
+	line "as a Swimmon!"
 
-	para "That could be"
-	line "one of a kind!"
-	cont "I, I want it…"
+	para "That could be one of a kind!"
+	line "I, I want it…"
 
-	para "<PLAYER>, would you"
-	line "care to trade it?"
+	para "<PLAYER>, would you care to"
+	line "trade it?"
 
-	para "I can offer you"
-	line "a rare #mon."
+	para "I can offer you a rare #mon."
 	done
 
 MrPokemonText_GotShinyDitto:
-	text "<PLAYER> received a"
-	line "#mon."
+	text "<PLAYER> received a #mon."
 	done
 
 MrPokemonText_SentToPC:
-	text "The #mon was"
-	line "sent to "
+	text "The #mon was sent to"
+	line ""
 	text_ram wStringBuffer1
 	text "."
 	done
 
 MrPokemonText_PartyAndBoxFull:
-	text "You don't have any"
-	line "room for this,"
-	cont "even in your Box!"
+	text "You don't have any room for"
+	line "this, even in your Box!"
 	done
 
 MrPokemonText_Disappointed:
-	text "That's disappoint-"
-	line "ing. That happens"
-	cont "to be very rare."
+	text "That's disappointing. That"
+	line "happens to be very rare."
 	done
 
 MrPokemonsHouse_ForeignMagazinesText:
-	text "It's packed with"
-	line "foreign magazines."
+	text "It's packed with foreign"
+	line "magazines."
 
-	para "Can't even read"
-	line "their titles…"
+	para "Can't even read their titles…"
 	done
 
 MrPokemonsHouse_BrokenComputerText:
-	text "It's a big com-"
-	line "puter. Hmm. It's"
-	cont "broken."
+	text "It's a big computer. Hmm."
+	line "It's broken."
 	done
 
 MrPokemonsHouse_StrangeCoinsText:
-	text "A whole pile of"
-	line "strange coins!"
+	text "A whole pile of strange coins!"
 
-	para "Maybe they're from"
-	line "another country…"
+	para "Maybe they're from another"
+	line "country…"
 	done
 
 MrPokemonsHouse_CabinetText:
-	text "A collection of"
-	line "rare curiosities"
-	cont "from all over!"
+	text "A collection of rare curiosities"
+	line "from all over!"
 	done
 
 MrPokemonsHouse_RedScaleCabinetText:
-	text "One of them is the"
-	line "shiny Red Scale!"
+	text "One of them is the shiny"
+	line "Red Scale!"
 	done

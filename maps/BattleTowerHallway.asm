@@ -67,8 +67,7 @@ BattleTowerHallwayEnterScene:
 	end
 
 .PleaseStepThisWayText:
-	text "Please step this"
-	line "way."
+	text "Please step this way."
 	done
 
 MovementData_BattleTowerHallwayWalkTo1020Room:

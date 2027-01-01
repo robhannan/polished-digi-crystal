@@ -20,14 +20,13 @@ VictoryRoad1F_MapScriptHeader:
 GenericTrainerVeteranmMatt:
 	generictrainer VETERANM, MATT, EVENT_BEAT_VETERANM_MATT, VeteranmMattSeenText, VeteranmMattBeatenText
 
-	text "I concede, you're"
-	line "better than me!"
+	text "I concede, you're better"
+	line "than me!"
 	done
 
 VeteranmMattSeenText:
-	text "I can see you're"
-	line "good! Let me see"
-	cont "exactly how good!"
+	text "I can see you're good! Let me"
+	line "see exactly how good!"
 	done
 
 VeteranmMattBeatenText:

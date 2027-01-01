@@ -41,50 +41,40 @@ MoveReminderScript:
 	jumpopenedtext MoveReminderCancelText
 
 MoveReminderIntroText::
-	text "Me? I'm the"
-	line "Move Maniac."
+	text "Me? I'm the Move Maniac."
 
-	para "I'll make your"
-	line "#mon remember"
+	para "I'll make your #mon remember"
+	line "a move"
 
-	para "a move if you'll"
-	line "trade me a"
-	cont "Gold Leaf!"
+	para "if you'll trade me a Gold Leaf!"
 	done
 
 MoveReminderPromptText::
-	text "Do you want me to"
-	line "teach one of your"
-	cont "#mon a move?"
+	text "Do you want me to teach one of"
+	line "your #mon a move?"
 	done
 
 MoveReminderWhichMonText::
-	text "Yay! Which #mon"
-	line "needs tutoring?"
+	text "Yay! Which #mon needs"
+	line "tutoring?"
 	done
 
 MoveReminderNoGoldLeafText::
-	text "Huh? You don't"
-	line "have any Gold"
-	cont "Leaves."
+	text "Huh? You don't have any"
+	line "Gold Leaves."
 
-	para "Sometimes you can"
-	line "find them on wild"
-	cont "Lalamon."
+	para "Sometimes you can find them on"
+	line "wild Lalamon."
 	done
 
 MoveReminderNoMovesText::
-	text "Sorry… There isn't"
-	line "any move I can"
-
-	para "make that #mon"
-	line "remember."
+	text "Sorry… There isn't any move I"
+	line "can make that #mon remember."
 	prompt
 
 MoveReminderCancelText::
-	text "If your #mon"
-	line "needs to learn a"
+	text "If your #mon needs to learn"
+	line "a move,"
 
-	para "move, come back"
-	line "with a Gold Leaf!"
+	para "come back with a Gold Leaf!"
 	done

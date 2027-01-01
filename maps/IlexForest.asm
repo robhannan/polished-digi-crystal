@@ -133,22 +133,17 @@ IlexForestCharcoalApprenticeScript:
 	setscene SCENE_ILEXFOREST_FARFETCHD_QUEST
 	jumpthistextfaceplayer
 
-	text "Oh, man… My boss"
-	line "is going to be"
-	cont "steaming…"
+	text "Oh, man… My boss is going to"
+	line "be steaming…"
 
-	para "The Hagurumon"
-	line "that Cuts trees"
+	para "The Hagurumon that Cuts trees"
+	line "for charcoal took off on me."
 
-	para "for charcoal took"
-	line "off on me."
+	para "I can't go looking for it here in"
+	line "the Ilex Forest."
 
-	para "I can't go looking"
-	line "for it here in the"
-	cont "Ilex Forest."
-
-	para "It's too big, dark"
-	line "and scary for me…"
+	para "It's too big, dark and scary"
+	line "for me…"
 	done
 
 IlexForestFarfetchdScript:
@@ -418,40 +413,34 @@ IlexForestTutorHeadbuttScript:
 .NoSilverLeaf
 	jumpthisopenedtext
 
-	text "Oh, but you don't"
-	line "have any Silver"
-	cont "Leaves."
+	text "Oh, but you don't have any"
+	line "Silver Leaves."
 
-	para "Sometimes you can"
-	line "find them on wild"
+	para "Sometimes you can find them on"
+	line "wild Goblimon,"
 
-	para "Goblimon, or lying"
-	line "on the ground."
+	para "or lying on the ground."
 	done
 
 .TeachMove
 	takeitem SILVER_LEAF
 	jumpthisopenedtext
 
-	text "Rattle trees with"
-	line "Headbutt. Some-"
-	cont "times, sleeping"
-	cont "#mon fall out."
+	text "Rattle trees with Headbutt."
+	line "Sometimes, sleeping #mon"
+	cont "fall out."
 	done
 
 GenericTrainerBugCatcherWayne:
 	generictrainer BUG_CATCHER, WAYNE, EVENT_BEAT_BUG_CATCHER_WAYNE, BugCatcherWayneSeenText, BugCatcherWayneBeatenText
 
-	text "A #mon I've"
-	line "never seen before"
+	text "A #mon I've never seen before"
+	line "fell out of the tree"
 
-	para "fell out of the"
-	line "tree when I used"
-	cont "Headbutt."
+	para "when I used Headbutt."
 
-	para "I ought to use"
-	line "Headbutt in other"
-	cont "places too."
+	para "I ought to use Headbutt in"
+	line "other places too."
 	done
 
 IlexForestShrineScript:
@@ -855,18 +844,14 @@ MovementData_IlexForestLyraLeaves:
 
 
 IlexForestApprenticeAfterText:
-	text "Wow! Thanks a"
-	line "whole bunch!"
+	text "Wow! Thanks a whole bunch!"
 
-	para "My boss's #mon"
-	line "won't obey me be-"
-	cont "cause I don't have"
-	cont "a Badge."
+	para "My boss's #mon won't obey me"
+	line "because I don't have a Badge."
 	done
 
 Text_ItsTheMissingPokemon:
-	text "It's the missing"
-	line "#mon!"
+	text "It's the missing #mon!"
 	done
 
 Text_Kwaaaa:
@@ -876,237 +861,184 @@ Text_Kwaaaa:
 Text_CharcoalMasterIntro:
 	text "Ah! My Hagurumon!"
 
-	para "You found it for"
-	line "us, kid?"
+	para "You found it for us, kid?"
 
-	para "Without it, we"
-	line "wouldn't be able"
-
-	para "to Cut trees for"
-	line "charcoal."
+	para "Without it, we wouldn't be able"
+	line "to Cut trees for charcoal."
 
 	para "Thanks, kid!"
 
-	para "Now, how can I"
-	line "thank you…"
+	para "Now, how can I thank you…"
 
-	para "I know! Here, take"
-	line "this."
+	para "I know! Here, take this."
 	done
 
 Text_CharcoalMasterOutro:
-	text "That's the Cut HM."
-	line "Any #mon you"
+	text "That's the Cut HM. Any #mon"
+	line "you have that's compatible"
 
-	para "have that's compat-"
-	line "ible with it can"
-
-	para "use Cut to clear"
+	para "with it can use Cut to clear"
 	line "small trees."
 
-	para "You don't have to"
-	line "teach it to them"
+	para "You don't have to teach it to"
+	line "them unless you want them"
 
-	para "unless you want"
-	line "them to use Cut"
-	cont "in a battle."
+	para "to use Cut in a battle."
 
-	para "Of course, you"
-	line "have to have the"
+	para "Of course, you have to have the"
+	line "Gym Badge from Azalea"
 
-	para "Gym Badge from"
-	line "Azalea to use it"
-	cont "outside of battle."
+	para "to use it outside of battle."
 	done
 
 Text_CharcoalMasterTalkAfter:
-	text "Do you want to"
-	line "apprentice as a"
+	text "Do you want to apprentice as a"
+	line "charcoal maker with me?"
 
-	para "charcoal maker"
-	line "with me?"
-
-	para "You'll be first-"
-	line "rate in ten years!"
+	para "You'll be first-rate in"
+	line "ten years!"
 	done
 
 Text_HeadbuttIntro:
 	text "What am I doing?"
 
-	para "I'm shaking trees"
-	line "using Headbutt."
+	para "I'm shaking trees using"
+	line "Headbutt."
 
-	para "Sometimes I flush"
-	line "out a #mon,"
+	para "Sometimes I flush out a #mon,"
+	line "sometimes just their feathers."
 
-	para "sometimes just"
-	line "their feathers."
+	para "But even those are useful!"
 
-	para "But even those"
-	line "are useful!"
+	para "They seem to make my own"
+	line "#mon a little stronger."
 
-	para "They seem to make"
-	line "my own #mon"
-	cont "a little stronger."
+	para "It's fun. Here, you try it too!"
 
-	para "It's fun. Here,"
-	line "you try it too!"
-
-	para "You'll just need a"
-	line "Case to hold any"
-	cont "delicate Wings…"
+	para "You'll just need a Case to hold"
+	line "any delicate Wings…"
 	done
 
 Text_HeadbuttIntro2:
-	text "Oh, and if none"
-	line "of your #mon"
-	cont "know Headbutt?"
+	text "Oh, and if none of your #mon"
+	line "know Headbutt?"
 
 	para "No problem!"
 	done
 
 Text_IlexForestTutorHeadbutt:
-	text "I can teach your"
-	line "#mon to use"
+	text "I can teach your #mon to use"
+	line "Headbutt in exchange"
 
-	para "Headbutt in ex-"
-	line "change for a"
-	cont "Silver Leaf."
+	para "for a Silver Leaf."
 	done
 
 
 Text_IlexForestTutorQuestion:
-	text "Should I teach"
-	line "your #mon"
-	cont "Headbutt?"
+	text "Should I teach your #mon"
+	line "Headbutt?"
 	done
 
 
 
 Text_IlexForestLass:
-	text "Did something"
-	line "happen to the"
-	cont "forest's guardian?"
+	text "Did something happen to the"
+	line "forest's guardian?"
 	done
 
 Text_IlexForestMossRock:
-	text "The rock is cover-"
-	line "ed in moss."
+	text "The rock is covered in moss."
 
-	para "It feels pleasant-"
-	line "ly cool."
+	para "It feels pleasantly cool."
 	done
 
 IlexForestSignpost:
-	text "Ilex Forest is"
-	line "so overgrown with"
+	text "Ilex Forest is so overgrown"
+	line "with trees"
 
-	para "trees that you"
-	line "can't see the sky."
+	para "that you can't see the sky."
 
-	para "Please watch out"
-	line "for items that may"
-	cont "have been dropped."
+	para "Please watch out for items that"
+	line "may have been dropped."
 	done
 
 IlexForestTrainerTips:
 	text "Trainer Tips"
 
-	para "As long as you"
-	line "have an HM in"
-	cont "your Bag,"
+	para "As long as you have an HM in"
+	line "your Bag,"
 
-	para "and a #mon in"
-	line "your party that's"
+	para "and a #mon in your party"
+	line "that's compatible with it,"
 
-	para "compatible with"
-	line "it, you can use"
-
-	para "the move outside"
+	para "you can use the move outside"
 	line "of battle."
 
-	para "You don't even"
-	line "have to teach it!"
+	para "You don't even have to teach it!"
 	done
 
 Text_IlexForestShrine:
-	text "Ilex Forest"
-	line "Shrine…"
+	text "Ilex Forest Shrine…"
 
-	para "It's in honor of"
-	line "the forest's"
-	cont "protector…"
+	para "It's in honor of the forest's"
+	line "protector…"
 	done
 
 Text_ShrineCelebiEvent:
-	text "Ilex Forest"
-	line "Shrine…"
+	text "Ilex Forest Shrine…"
 
-	para "It's in honor of"
-	line "the forest's"
-	cont "protector…"
+	para "It's in honor of the forest's"
+	line "protector…"
 
 	para "Oh? What is this?"
 
 	para "It's a hole."
-	line "It looks like the"
 
-	para "GS Ball would fit"
-	line "inside it."
+	para "It looks like the GS Ball would"
+	line "fit inside it."
 
-	para "Want to put the GS"
-	line "Ball here?"
+	para "Want to put the GS Ball here?"
 	done
 
 Text_InsertGSBall:
-	text "<PLAYER> put in the"
-	line "GS Ball."
+	text "<PLAYER> put in the GS Ball."
 	done
 
 Text_KurtCaughtCelebi:
-	text "Whew, wasn't that"
-	line "something!"
+	text "Whew, wasn't that something!"
 
-	para "<PLAYER>, that was"
-	line "fantastic. Thanks!"
+	para "<PLAYER>, that was fantastic."
+	line "Thanks!"
 
-	para "The legends about"
-	line "that Shrine were"
-	cont "real after all."
+	para "The legends about that Shrine"
+	line "were real after all."
 
-	para "Maybe the legend"
-	line "that people who"
-	cont "tamper with it"
+	para "Maybe the legend that people"
+	line "who tamper"
 
-	para "disappear is"
-	line "true, too…"
+	para "with it disappear is true, too…"
 
-	para "I feel inspired by"
-	line "what I just saw."
+	para "I feel inspired by what I"
+	line "just saw."
 
-	para "It motivates me to"
-	line "make better Balls!"
+	para "It motivates me to make"
+	line "better Balls!"
 
 	para "I'm going!"
 	done
 
 Text_CelebiDancedBeautifully:
-	text "Hanglngmon danced"
-	line "beautifully!"
+	text "Hanglngmon danced beautifully!"
 	done
 
 Text_IlexForestLyraHello:
 	text "Lyra: Hi, <PLAYER>."
-	line "Have you heard of"
 
-	para "the legend of the"
-	line "shrine?"
+	para "Have you heard of the legend of"
+	line "the shrine?"
 
-	para "They say that"
-	line "people disappear"
-
-	para "when they tamper"
-	line "with it."
+	para "They say that people disappear"
+	line "when they tamper with it."
 	done
 
 Text_IlexForestLyraWhatWasThat:
@@ -1115,63 +1047,52 @@ Text_IlexForestLyraWhatWasThat:
 	done
 
 Text_IlexForestLyraWorried:
-	text "Lyra: …<PLAYER>?"
-	line "You're really back?"
+	text "Lyra: …<PLAYER>? You're"
+	line "really back?"
 
-	para "I missed you so"
-	line "much! Hanglngmon"
-	cont "sent"
+	para "I missed you so much!"
 
-	para "me here and you"
-	line "were missing…"
+	para "Hanglngmon sent me here and"
+	line "you were missing…"
 
-	para "I thought you'd be"
-	line "stuck in the past"
-	cont "forever!"
+	para "I thought you'd be stuck in the"
+	line "past forever!"
 
 	para "…"
 
-	para "At least now we're"
-	line "both safely back"
-	cont "to our time."
+	para "At least now we're both safely"
+	line "back to our time."
 	done
 
 Text_IlexForestLyraArmorSuit:
-	text "Lyra: What strange"
-	line "adventure did you"
-	cont "have by yourself?"
+	text "Lyra: What strange adventure"
+	line "did you have by yourself?"
 
-	para "You dropped this…"
-	line "thing when"
-	cont "Hanglngmon brought"
-	cont "you back…"
+	para "You dropped this… thing when"
+	line "Hanglngmon brought you back…"
 	done
 
 Text_IlexForestLyraGoodbye:
-	text "Lyra: This sure"
-	line "was a bizarre day."
+	text "Lyra: This sure was a"
+	line "bizarre day."
 
-	para "I'm exhausted, I"
-	line "had better get"
-	cont "going."
+	para "I'm exhausted, I had better"
+	line "get going."
 
-	para "You should rest"
-	line "too, <PLAYER>."
+	para "You should rest too, <PLAYER>."
 
 	para "See you!"
 	done
 
 BugCatcherWayneSeenText:
-	text "Don't sneak up on"
-	line "me like that!"
+	text "Don't sneak up on me like that!"
 
-	para "You frightened a"
-	line "#mon away!"
+	para "You frightened a #mon away!"
 	done
 
 BugCatcherWayneBeatenText:
-	text "I hadn't seen that"
-	line "#mon before…"
+	text "I hadn't seen that #mon"
+	line "before…"
 	done
 
 IlexForestHoneyBoyText:
@@ -1184,13 +1105,10 @@ else
 	cont "on the ground."
 endc
 
-	para "My sister's #-"
-	line "mon collects it."
+	para "My sister's #mon collects it."
 
-	para "It helps attract"
-	line "#mon at the"
+	para "It helps attract #mon at the"
+	line "same level as my own,"
 
-	para "same level as my"
-	line "own, so they're"
-	cont "a fair fight."
+	para "so they're a fair fight."
 	done

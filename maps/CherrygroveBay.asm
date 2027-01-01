@@ -118,25 +118,23 @@ CherrygroveBayGalarianBirdsScript:
 	endtext
 
 .GreatTreeText
-	text "It's the Great"
-	line "Tree of Cherry-"
-	cont "grove!"
+	text "It's the Great Tree of"
+	line "Cherrygrove!"
 	done
 
 .LikeToUseItemText
-	text "Would you like to"
-	line "use a Lure on"
-	cont "the Great Tree?"
+	text "Would you like to use a Lure on"
+	line "the Great Tree?"
 	done
 
 .WhichLureText
-	text "Which Lure would"
-	line "you like to use?"
+	text "Which Lure would you like"
+	line "to use?"
 	done
 
 .YouSprayedTheLureText
-	text "You sprayed the"
-	line "Lure on the tree."
+	text "You sprayed the Lure on"
+	line "the tree."
 	done
 
 .NothingHappensText
@@ -172,31 +170,28 @@ CherrygroveBayTutorEarthPowerScript:
 .NoSilverLeaf
 	jumpthisopenedtext
 
-	text "You don't have any"
-	line "Silver Leaves…"
+	text "You don't have any Silver"
+	line "Leaves…"
 	done
 
 .TeachMove
 	takeitem SILVER_LEAF
 	jumpthisopenedtext
 
-	text "Now your #mon"
-	line "knows how to use"
-	cont "Earth Power."
+	text "Now your #mon knows how to"
+	line "use Earth Power."
 	done
 
 GenericTrainerSwimmermThomas:
 	generictrainer SWIMMERM, THOMAS, EVENT_BEAT_SWIMMERM_THOMAS, .SeenText, .BeatenText
 
-	text "My #mon knows"
-	line "how to Surf, but"
-	cont "I prefer swimming."
+	text "My #mon knows how to Surf,"
+	line "but I prefer swimming."
 	done
 
 .SeenText:
-	text "Do you know how to"
-	line "swim? I can teach"
-	cont "you, if you want."
+	text "Do you know how to swim? I can"
+	line "teach you, if you want."
 	done
 
 .BeatenText:
@@ -206,22 +201,19 @@ GenericTrainerSwimmermThomas:
 GenericTrainerSwimmerfSally:
 	generictrainer SWIMMERF, SALLY, EVENT_BEAT_SWIMMERF_SALLY, .SeenText, .BeatenText
 
-	text "I like drifting on"
-	line "the waves along-"
-	cont "side my #mon!"
+	text "I like drifting on the waves"
+	line "alongside my #mon!"
 	done
 
 .SeenText:
 	text "I like this bay."
-	line "Its waters are so"
 
-	para "much calmer than"
-	line "the open ocean."
+	para "Its waters are so much calmer"
+	line "than the open ocean."
 	done
 
 .BeatenText:
-	text "I don't like"
-	line "losing, however…"
+	text "I don't like losing, however…"
 	done
 
 TrainerSwimmerfTara:
@@ -231,48 +223,40 @@ TrainerSwimmerfTara:
 	endifjustbattled
 	jumpthistextfaceplayer
 
-	text "North of here is"
-	line "the Great Tree of"
-	cont "Cherrygrove."
+	text "North of here is the Great Tree"
+	line "of Cherrygrove."
 
-	para "Some say rare bird"
-	line "#mon come from"
-
-	para "far away to nest"
-	line "there."
+	para "Some say rare bird #mon come"
+	line "from far away to nest there."
 	done
 
 .SeenText:
-	text "Ah, swimming amid"
-	line "cherry blossoms is"
-	cont "so relaxing!"
+	text "Ah, swimming amid cherry"
+	line "blossoms is so relaxing!"
 	done
 
 .BeatenText:
-	text "I don't even mind"
-	line "losing…"
+	text "I don't even mind losing…"
 	done
 
 GenericTrainerHikerTony:
 	generictrainer HIKER, TONY, EVENT_BEAT_HIKER_TONY, .SeenText, .BeatenText
 
 	text "After a long hike,"
-	line "I saw what looked"
 
-	para "like a big bird"
-	line "flying this way!"
+	para "I saw what looked like a big"
+	line "bird flying this way!"
 
-	para "Where was it head-"
-	line "ing to and why?"
+	para "Where was it heading to"
+	line "and why?"
 	done
 
 .SeenText:
-	text "I hiked through"
-	line "miles of woods"
+	text "I hiked through miles of"
+	line "woods just"
 
-	para "just to see the"
-	line "legendary bird"
-	cont "#mon!"
+	para "to see the legendary bird"
+	line "#mon!"
 	done
 
 .BeatenText:
@@ -280,46 +264,35 @@ GenericTrainerHikerTony:
 	done
 
 CherrygroveBayFisherText:
-	text "I can watch"
-	line "Cherrygrove City"
+	text "I can watch Cherrygrove City"
+	line "from afar while I fish."
 
-	para "from afar while"
-	line "I fish."
+	para "Oh! And I also saw some really"
+	line "big birds the other day."
 
-	para "Oh! And I also saw"
-	line "some really big"
-
-	para "birds the other"
-	line "day."
-
-	para "I think they were"
-	line "headed to that big"
-	cont "ol' tree nearby?"
+	para "I think they were headed to"
+	line "that big ol' tree nearby?"
 	done
 
 CherrygroveBayHikerText:
-	text "I don't believe in"
-	line "legendary #mon"
-	cont "creation myths."
+	text "I don't believe in legendary"
+	line "#mon creation myths."
 
-	para "Johto was formed"
-	line "over millions of"
+	para "Johto was formed over millions"
+	line "of years"
 
-	para "years by the power"
-	line "of the earth!"
+	para "by the power of the earth!"
 	done
 
 Text_CherrygroveBayTutorEarthPower:
-	text "I can teach your"
-	line "#mon how to"
+	text "I can teach your #mon how to"
+	line "use Earth Power"
 
-	para "use Earth Power"
-	line "for a Silver Leaf."
+	para "for a Silver Leaf."
 	done
 
 
 Text_CherrygroveBayTutorQuestion:
-	text "Should I teach"
-	line "your #mon"
-	cont "Earth Power?"
+	text "Should I teach your #mon"
+	line "Earth Power?"
 	done

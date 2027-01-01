@@ -1,61 +1,53 @@
 WiltonAskNumber1Text:
-	text "Eh, our battle was"
-	line "fun, I'd say…"
+	text "Eh, our battle was fun, I'd say…"
 
 	para "When I'm fishing,"
-	line "I sometimes snag"
 
-	para "items that people"
-	line "have dropped."
+	para "I sometimes snag items that"
+	line "people have dropped."
 
-	para "Do you want them?"
-	line "What's the number?"
+	para "Do you want them? What's"
+	line "the number?"
 	done
 
 WiltonAskNumber2Text:
-	text "If I snag an item"
-	line "while I'm fishing,"
+	text "If I snag an item while"
+	line "I'm fishing,"
 
-	para "it's yours. What's"
-	line "your number?"
+	para "it's yours. What's your number?"
 	done
 
 WiltonNumberAcceptedText:
-	text "If I snag anything"
-	line "good, I'll be sure"
-	cont "to let you know."
+	text "If I snag anything good, I'll be"
+	line "sure to let you know."
 	done
 
 WiltonNumberDeclinedText:
-	text "All right… Come"
-	line "back if you have a"
-	cont "change of heart."
+	text "All right… Come back if you"
+	line "have a change of heart."
 	done
 
 WiltonPhoneFullText:
-	text "You can't register"
-	line "another number."
+	text "You can't register another"
+	line "number."
 	done
 
 WiltonRematchText:
-	text "Argh! You startled"
-	line "Betamon into"
-	cont "fleeing again!"
+	text "Argh! You startled Betamon into"
+	line "fleeing again!"
 	done
 
 WiltonGiftText:
 	text "So here you are."
 
 	para "See this?"
-	line "I snagged it just"
 
-	para "a little while"
+	para "I snagged it just a little while"
 	line "ago. It's yours."
 	done
 
 WiltonPackFullText:
 	text "Your Bag's full?"
 
-	para "I'll give it to"
-	line "you later."
+	para "I'll give it to you later."
 	done

@@ -19,16 +19,13 @@ SafariZoneFuchsiaGate_MapScriptHeader:
 SafariZoneFuchsiaGateOfficerText:
 	text "Hi there!"
 
-	para "The Warden is"
-	line "gone, so we're not"
+	para "The Warden is gone,"
 
-	para "running the Safari"
+	para "so we're not running the Safari"
 	line "Game right now."
 
-	para "You'll have to"
-	line "bring your own"
+	para "You'll have to bring your own"
+	line "Balls if you want"
 
-	para "Balls if you want"
-	line "to catch any"
-	cont "#mon."
+	para "to catch any #mon."
 	done

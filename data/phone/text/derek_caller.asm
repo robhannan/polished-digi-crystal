@@ -1,95 +1,81 @@
 DerekCheekPinchingText:
 	text "Listen to this."
-	line "My "
+
+	para "My "
 	text_ram wStringBuffer4
+	text " grins"
+	line "happily when I pinch its cheek."
 
-	para "grins happily when"
-	line "I pinch its cheek."
-
-	para "But it never grins"
-	line "for anyone else."
+	para "But it never grins for"
+	line "anyone else."
 
 	para "I must be special."
 	done
 
 DerekDefeatedMonText:
-	text "Oh, and recently,"
-	line "my Gatomon beat a"
-	cont "wild "
+	text "Oh, and recently, my Gatomon"
+	line "beat a wild"
+	cont ""
 	text_ram wStringBuffer4
 	text "!"
 
 	para "A wild "
 	text_ram wStringBuffer4
-	text ","
-	line "I tell you!"
+	text ", I"
+	line "tell you!"
 
-	para "Don't you think"
-	line "that's astounding?"
+	para "Don't you think that's"
+	line "astounding?"
 
-	para "My Gatomon is"
-	line "awesome!"
+	para "My Gatomon is awesome!"
 
-	para "My Gatomon is the"
-	line "greatest!"
+	para "My Gatomon is the greatest!"
 	done
 
 DerekLostAMonText:
-	text "Oh, and I saw a"
-	line "wild "
+	text "Oh, and I saw a wild"
+	line ""
 	text_ram wStringBuffer4
-	text " a"
-	cont "little while ago."
+	text " a little"
+	cont "while ago."
 
-	para "But it wasn't very"
-	line "cute, so I left"
+	para "But it wasn't very cute, so I"
+	line "left it…"
 
-	para "it…"
-	line "#mon have to be"
-
-	para "cute. They're no"
-	line "good otherwise."
+	para "#mon have to be cute. They're"
+	line "no good otherwise."
 	done
 
 DerekHangUpText:
-	text "Well, let's talk"
-	line "again!"
+	text "Well, let's talk again!"
 	done
 
 DerekBugCatchingContestText:
-	text "Did you remember?"
-	line "The Bug-Catching"
-	cont "Contest is today."
+	text "Did you remember? The"
+	line "Bug-Catching Contest is today."
 
-	para "You're going to"
-	line "go, aren't you?"
+	para "You're going to go, aren't you?"
 
-	para "I think I'll"
-	line "participate with"
+	para "I think I'll participate"
+	line "with Gatomon"
 
-	para "Gatomon to show"
-	line "off its cuteness."
+	para "to show off its cuteness."
 	done
 
 DerekFoundItemText:
-	text "I'd like you to"
-	line "have a Nugget."
+	text "I'd like you to have a Nugget."
 
-	para "My Gatomon just"
-	line "loves it."
+	para "My Gatomon just loves it."
 
-	para "I'm certain your"
-	line "Gatomon will love"
-	cont "it too!"
+	para "I'm certain your Gatomon will"
+	line "love it too!"
 	done
 
 DerekLetsGetTogetherText:
-	text "How is your"
-	line "Gatomon doing?"
+	text "How is your Gatomon doing?"
 
-	para "Let's get together"
-	line "and brag about our"
-	cont "Gatomon!"
+	para "Let's get together and brag"
+	line "about our Gatomon!"
 	done
 
 DerekComePickUpText:
@@ -100,6 +86,5 @@ DerekComePickUpText:
 	text_ram wStringBuffer5
 	text "."
 
-	para "Come pick this up"
-	line "anytime."
+	para "Come pick this up anytime."
 	done

@@ -1,14 +1,11 @@
 RalphNeglectingKidsText:
-	text "I've been spending"
-	line "more time with my"
-
-	para ""
+	text "I've been spending more time"
+	line "with my "
 	text_ram wStringBuffer4
-	text " than I"
-	line "have with my kids."
 
-	para "That's a bit sad,"
-	line "actually."
+	para "than I have with my kids."
+
+	para "That's a bit sad, actually."
 	done
 
 RalphDefeatedMonText:
@@ -17,14 +14,12 @@ RalphDefeatedMonText:
 	text_ram wStringBuffer4
 	text "."
 
-	para "I told my kid, but"
-	line "he scoffed that he"
+	para "I told my kid,"
 
-	para "could do the same"
-	line "thing easily."
+	para "but he scoffed that he could do"
+	line "the same thing easily."
 
-	para "Boy, has he gotten"
-	line "cocky…"
+	para "Boy, has he gotten cocky…"
 	done
 
 RalphLostAMonText:
@@ -33,28 +28,25 @@ RalphLostAMonText:
 	text_ram wStringBuffer4
 	text " slipped"
 
-	para "away from me, in"
-	line "front of my kid."
+	para "away from me, in front of"
+	line "my kid."
 
-	para "I was feeling down"
-	line "about it until he"
+	para "I was feeling down about it"
+	line "until he shared his # Balls"
 
-	para "shared his #"
-	line "Balls with me."
+	para "with me."
 
-	para "Hahah, that sure"
-	line "made my day!"
+	para "Hahah, that sure made my day!"
 	done
 
 RalphBattleRematchText:
-	text "What do you say to"
-	line "a battle with me?"
+	text "What do you say to a battle"
+	line "with me?"
 
-	para "Good, you're going"
-	line "to do it!"
+	para "Good, you're going to do it!"
 
-	para "For a kid, you're"
-	line "quite agreeable."
+	para "For a kid, you're quite"
+	line "agreeable."
 
 	para ""
 	text_ram wStringBuffer5
@@ -63,8 +55,8 @@ RalphBattleRematchText:
 	done
 
 RalphHangUpText:
-	text "You call your mom"
-	line "sometimes too!"
+	text "You call your mom sometimes"
+	line "too!"
 	done
 
 RalphItemText:
@@ -73,61 +65,50 @@ RalphItemText:
 	para "Uh, sorry! See,"
 	line ""
 	text_ram wStringBuffer4
-	text " are"
+	text " are biting"
 
-	para "biting like there"
-	line "is no tomorrow"
-
-	para "over here on"
-	line ""
+	para "like there is no tomorrow over"
+	line "here on "
 	text_ram wStringBuffer5
 	text "!"
 
 	para "Aiyee! Ouch!"
 	line "One jabbed me!"
 
-	para "Heh, they're some"
-	line "kind of feisty!"
+	para "Heh, they're some kind"
+	line "of feisty!"
 
-	para "<PLAYER>, you have"
-	line "to see this rare"
-
-	para "sight! Get ready"
-	line "to fish!"
+	para "<PLAYER>, you have to see this"
+	line "rare sight! Get ready to fish!"
 	done
 
 RalphNoItemText:
 	text "Yeah, I know."
 
-	para "You're looking for"
-	line "rare #mon."
+	para "You're looking for rare #mon."
 
-	para "Recently, all I've"
-	line "been catching are"
-	cont "Swimmon, though…"
+	para "Recently, all I've been catching"
+	line "are Swimmon, though…"
 	done
 
 RalphReminderText:
 	text "So where are you?"
-	line "I'm waiting for"
 
-	para "you to show up on"
-	line ""
+	para "I'm waiting for you to show up"
+	line "on "
 	text_ram wStringBuffer5
 	text "."
 
-	para "You shouldn't make"
-	line "your elders wait!"
+	para "You shouldn't make your"
+	line "elders wait!"
 	done
 
 RalphHurryText:
-	text "Hey, what's the"
-	line "matter with you?"
+	text "Hey, what's the matter"
+	line "with you?"
 
-	para "Aren't you coming"
-	line "over to fish for"
-	cont "Submarimon?"
+	para "Aren't you coming over to fish"
+	line "for Submarimon?"
 
-	para "I'm on Route 32,"
-	line "so hurry up!"
+	para "I'm on Route 32, so hurry up!"
 	done

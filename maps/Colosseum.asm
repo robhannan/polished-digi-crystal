@@ -58,6 +58,5 @@ MapColosseumSignpost1Script:
 CableClubFriendScript:
 	jumpthistext
 
-	text "Your friend is"
-	line "ready."
+	text "Your friend is ready."
 	done

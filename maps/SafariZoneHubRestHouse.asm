@@ -21,15 +21,13 @@ SafariZoneHubRestHouse_MapScriptHeader:
 GenericTrainerBurglarPierce:
 	generictrainer BURGLAR, PIERCE, EVENT_BEAT_BURGLAR_PIERCE, .SeenText, .BeatenText
 
-	text "There's nothing"
-	line "worth stealing"
-	cont "here anyway."
+	text "There's nothing worth stealing"
+	line "here anyway."
 	done
 
 .SeenText:
 	text "Hey!"
-	line "Get outta here!"
-	cont "This is my turf!"
+	line "Get outta here! This is my turf!"
 	done
 
 .BeatenText:
@@ -42,18 +40,11 @@ PokemonJournalKogaScript:
 
 	text "#mon Journal"
 
-	para "Special Feature:"
-	line "Elite Four Koga!"
+	para "Special Feature: Elite Four Koga!"
 
-	para "Koga is said to"
-	line "have a thorough"
+	para "Koga is said to have a thorough"
+	line "knowledge of medicine."
 
-	para "knowledge of"
-	line "medicine."
-
-	para "He even concocts"
-	line "medicine to nurse"
-
-	para "his #mon to"
-	line "health."
+	para "He even concocts medicine to"
+	line "nurse his #mon to health."
 	done

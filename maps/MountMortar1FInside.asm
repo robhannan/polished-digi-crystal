@@ -31,46 +31,39 @@ MountMortar1FInside_MapScriptHeader:
 GenericTrainerPokemaniacMiller:
 	generictrainer POKEMANIAC, MILLER, EVENT_BEAT_POKEMANIAC_MILLER, PokemaniacMillerSeenText, PokemaniacMillerBeatenText
 
-	text "A while back, this"
-	line "karate dude wanted"
+	text "A while back, this karate dude"
+	line "wanted to battle."
 
-	para "to battle. He was"
-	line "ridiculously good."
+	para "He was ridiculously good."
 
-	para "He just thrashed"
-	line "us silly."
+	para "He just thrashed us silly."
 
-	para "He went in deeper"
-	line "saying it was for"
+	para "He went in deeper saying it was"
+	line "for his training."
 
-	para "his training. I"
-	line "wonder how he is?"
+	para "I wonder how he is?"
 	done
 
 GenericTrainerSupernerdMarkus:
 	generictrainer SUPER_NERD, MARKUS, EVENT_BEAT_SUPER_NERD_MARKUS, SupernerdMarkusSeenText, SupernerdMarkusBeatenText
 
-	text "I came to explore"
-	line "Mt.Mortar, but I"
+	text "I came to explore Mt.Mortar,"
 
-	para "got separated from"
+	para "but I got separated from"
 	line "my partner…"
 
-	para "Did you run into a"
-	line "trainer who uses a"
+	para "Did you run into a trainer"
 
-	para "Seadra that knows"
-	line "Waterfall?"
+	para "who uses a Seadra that"
+	line "knows Waterfall?"
 	done
 
 PokemaniacMillerSeenText:
-	text "I'm not losing"
-	line "this time!"
+	text "I'm not losing this time!"
 	done
 
 PokemaniacMillerBeatenText:
-	text "I lost to some"
-	line "kid…?"
+	text "I lost to some kid…?"
 	done
 
 SupernerdMarkusSeenText:
@@ -78,6 +71,6 @@ SupernerdMarkusSeenText:
 	done
 
 SupernerdMarkusBeatenText:
-	text "I mistook you for"
-	line "someone else…"
+	text "I mistook you for someone"
+	line "else…"
 	done

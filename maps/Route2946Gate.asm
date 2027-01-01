@@ -18,22 +18,16 @@ Route2946Gate_MapScriptHeader:
 	object_event  6,  4, SPRITE_CAMPER, SPRITEMOVEDATA_WALK_UP_DOWN, 1, 0, -1, 0, OBJECTTYPE_COMMAND, jumptextfaceplayer, Route29Route46GateYoungsterText, -1
 
 Route29Route46GateOfficerText:
-	text "You can't climb"
-	line "ledges."
+	text "You can't climb ledges."
 
-	para "But you can jump"
-	line "down from them to"
-	cont "take a shortcut."
+	para "But you can jump down from"
+	line "them to take a shortcut."
 	done
 
 Route29Route46GateYoungsterText:
-	text "Different kinds of"
-	line "#mon appear"
-	cont "past here."
+	text "Different kinds of #mon"
+	line "appear past here."
 
-	para "If you want to"
-	line "catch them all,"
-
-	para "you have to look"
-	line "everywhere."
+	para "If you want to catch them all,"
+	line "you have to look everywhere."
 	done

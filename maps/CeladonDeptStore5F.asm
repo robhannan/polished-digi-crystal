@@ -21,29 +21,25 @@ CeladonDeptStore5F_MapScriptHeader:
 	object_event  1,  7, SPRITE_TEACHER, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, 0, OBJECTTYPE_COMMAND, jumptextfaceplayer, CeladonDeptStore5FTeacherText, -1
 
 CeladonDeptStore5FGentlemanText:
-	text "I want to buy some"
-	line "items that raise"
+	text "I want to buy some items that"
+	line "raise #mon stats,"
 
-	para "#mon stats, but"
-	line "I don't have"
-	cont "enough money…"
+	para "but I don't have enough money…"
 	done
 
 CeladonDeptStore5FSailorText:
-	text "I want PP Up, so I"
-	line "can raise the PP"
+	text "I want PP Up, so I can raise the"
+	line "PP of moves."
 
-	para "of moves. But you"
-	line "can't buy it…"
+	para "But you can't buy it…"
 	done
 
 CeladonDeptStore5FTeacherText:
-	text "Using items on"
-	line "them makes #-"
-	cont "mon happy."
+	text "Using items on them makes"
+	line "#mon happy."
 
-	para "They hate certain"
-	line "items, though…"
+	para "They hate certain items,"
+	line "though…"
 	done
 
 CeladonDeptStore5FDirectoryText:

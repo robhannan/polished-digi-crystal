@@ -1,73 +1,61 @@
 VanceAskNumber1Text:
-	text "You know, you are"
-	line "really strong."
+	text "You know, you are really strong."
 
-	para "But I don't want"
-	line "to just slink off…"
+	para "But I don't want to just"
+	line "slink off…"
 
-	para "I know! Could I"
-	line "get your number?"
+	para "I know! Could I get your"
+	line "number?"
 
-	para "Let's meet up for"
-	line "more battles!"
+	para "Let's meet up for more battles!"
 	done
 
 VanceAskNumber2Text:
-	text "I want to battle"
-	line "tough trainers as"
-	cont "often as I can!"
+	text "I want to battle tough trainers"
+	line "as often as I can!"
 
-	para "Could I get your"
-	line "number?"
+	para "Could I get your number?"
 
-	para "Let's meet up for"
-	line "more battles!"
+	para "Let's meet up for more battles!"
 	done
 
 VanceNumberAcceptedText:
-	text "Don't forget to"
-	line "come see me when I"
-	cont "challenge you!"
+	text "Don't forget to come see me"
+	line "when I challenge you!"
 	done
 
 VanceNumberDeclinedText:
-	text "A bird-user friend"
-	line "isn't a bad thing"
-	cont "to have, I think…"
+	text "A bird-user friend isn't a bad"
+	line "thing to have, I think…"
 
-	para "Won't you"
-	line "reconsider?"
+	para "Won't you reconsider?"
 	done
 
 VancePhoneFullText:
-	text "Your phone's out"
-	line "of memory. Delete"
-	cont "a number for me!"
+	text "Your phone's out of memory."
+	line "Delete a number for me!"
 	done
 
 VanceRematchText:
-	text "Am I happy to see"
-	line "you! I won't lose!"
+	text "Am I happy to see you! I"
+	line "won't lose!"
 	done
 
 VancePackFullText:
-	text "Oh, too bad. You"
-	line "don't have room."
+	text "Oh, too bad. You don't"
+	line "have room."
 
-	para "I'll give it to"
-	line "you next time!"
+	para "I'll give it to you next time!"
 	done
 
 VanceRematchGiftText:
-	text "You are really,"
-	line "really strong!"
+	text "You are really, really strong!"
 
-	para "Thanks for taking"
-	line "me on so often--I"
+	para "Thanks for taking me on so"
+	line "often--I learned"
 
-	para "learned a whole"
-	line "lot from you."
+	para "a whole lot from you."
 
-	para "I know! This will"
-	line "do as my thanks!"
+	para "I know! This will do as"
+	line "my thanks!"
 	done

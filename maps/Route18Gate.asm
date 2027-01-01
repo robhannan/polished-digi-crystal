@@ -67,18 +67,17 @@ Route17Route18GateCannotPassMovement:
 	step_end
 
 Route17Route18GateOfficerText:
-	text "Cycling Road"
-	line "starts going"
-	cont "uphill here."
+	text "Cycling Road starts going"
+	line "uphill here."
 	done
 
 Route17Route18GateCannotPassText:
-	text "Hang on! Don't you"
-	line "have a Bicycle?"
+	text "Hang on! Don't you have"
+	line "a Bicycle?"
 
-	para "The Cycling Road"
-	line "is beyond here."
+	para "The Cycling Road is beyond"
+	line "here."
 
-	para "You have to have a"
-	line "Bicycle to go on."
+	para "You have to have a Bicycle to"
+	line "go on."
 	done

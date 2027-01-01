@@ -32,20 +32,17 @@ SlowpokeWellB1F_MapScriptHeader:
 GenericTrainerGruntM29:
 	generictrainer GRUNTM, 29, EVENT_BEAT_ROCKET_GRUNTM_29, GruntM29SeenText, GruntM29BeatenText
 
-	text "Sure, we've been"
-	line "hacking the tails"
+	text "Sure,"
 
-	para "off Otamamon and"
-	line "selling them."
+	para "we've been hacking the tails off"
+	line "Otamamon and selling them."
 
-	para "Everything we do"
-	line "is for profit."
+	para "Everything we do is for profit."
 
 	para "That's right!"
-	line "We're Team Rocket,"
 
-	para "and we'll do any-"
-	line "thing for money!"
+	para "We're Team Rocket, and we'll do"
+	line "anything for money!"
 	done
 
 TrainerProton2:
@@ -87,22 +84,18 @@ Proton2Script:
 GenericTrainerGruntM2:
 	generictrainer GRUNTM, 2, EVENT_BEAT_ROCKET_GRUNTM_2, GruntM2SeenText, GruntM2BeatenText
 
-	text "We need the money,"
-	line "but selling"
-	cont "OtamamonTails?"
+	text "We need the money, but"
+	line "selling OtamamonTails?"
 
-	para "It's tough being a"
-	line "Rocket Grunt!"
+	para "It's tough being a Rocket Grunt!"
 	done
 
 GenericTrainerGruntF1:
 	generictrainer GRUNTF, 1, EVENT_BEAT_ROCKET_GRUNTF_1, GruntF1SeenText, GruntF1BeatenText
 
-	text "OtamamonTails"
-	line "grow back fast!"
+	text "OtamamonTails grow back fast!"
 
-	para "What's wrong with"
-	line "selling them?"
+	para "What's wrong with selling them?"
 	done
 
 SlowpokeWellB1FSlowpokeWithMailScript:
@@ -137,79 +130,63 @@ KurtSlowpokeWellVictoryMovementData:
 	step_end
 
 KurtLeaveSlowpokeWellText:
-	text "Kurt: Way to go,"
-	line "<PLAYER>!"
+	text "Kurt: Way to go, <PLAYER>!"
 
-	para "Team Rocket has"
-	line "taken off."
+	para "Team Rocket has taken off."
 
-	para "My back's better"
-	line "too. Let's get out"
-	cont "of here."
+	para "My back's better too. Let's get"
+	line "out of here."
 	done
 
 GruntM29SeenText:
-	text "Darn! I was stand-"
-	line "ing guard up top"
+	text "Darn! I was standing guard"
+	line "up top"
 
-	para "when some old coot"
-	line "yelled at me."
+	para "when some old coot yelled"
+	line "at me."
 
-	para "He startled me so"
-	line "much that I fell"
-	cont "down here."
+	para "He startled me so much that I"
+	line "fell down here."
 
-	para "I think I'll vent"
-	line "my anger by taking"
-	cont "it out on you!"
+	para "I think I'll vent my anger by"
+	line "taking it out on you!"
 	done
 
 GruntM29BeatenText:
-	text "Arrgh! This is NOT"
-	line "my day!"
+	text "Arrgh! This is NOT my day!"
 	done
 
 Proton2SeenText:
 	text "What do you want?"
 
-	para "I'm known as the"
-	line "scariest and"
+	para "I'm known as the scariest and"
+	line "cruelest guy in Team Rocket…"
 
-	para "cruelest guy in"
-	line "Team Rocket…"
-
-	para "If you interrupt"
-	line "our work, don't"
-	cont "expect any mercy!"
+	para "If you interrupt our work, don't"
+	line "expect any mercy!"
 	done
 
 Proton2BeatenText:
-	text "You did OK today,"
-	line "but wait till next"
-	cont "time!"
+	text "You did OK today, but wait till"
+	line "next time!"
 	done
 
 TrainerProton2WhenTalkText:
-	text "Yeah, Team Rocket"
-	line "was broken up"
-	cont "three years ago."
+	text "Yeah, Team Rocket was broken"
+	line "up three years ago."
 
-	para "But we continued"
-	line "our activities"
-	cont "underground."
+	para "But we continued our activities"
+	line "underground."
 
-	para "Now you can have"
-	line "fun watching us"
-	cont "stir up trouble!"
+	para "Now you can have fun watching"
+	line "us stir up trouble!"
 	done
 
 GruntM2SeenText:
-	text "Quit taking"
-	line "OtamamonTails?"
+	text "Quit taking OtamamonTails?"
 
-	para "If we obeyed you,"
-	line "Team Rocket's rep"
-	cont "would be ruined!"
+	para "If we obeyed you, Team Rocket's"
+	line "rep would be ruined!"
 	done
 
 GruntM2BeatenText:
@@ -220,8 +197,8 @@ GruntM2BeatenText:
 GruntF1SeenText:
 	text "Stop taking Tails?"
 
-	para "Yeah, just try to"
-	line "defeat all of us!"
+	para "Yeah, just try to defeat all"
+	line "of us!"
 	done
 
 GruntF1BeatenText:
@@ -229,27 +206,24 @@ GruntF1BeatenText:
 	done
 
 SlowpokeWellB1FSlowpokeWithMailText:
-	text "An Otamamon with"
-	line "its tail cut off…"
+	text "An Otamamon with its tail"
+	line "cut off…"
 
-	para "Huh? It has Mail."
-	line "Read it?"
+	para "Huh? It has Mail. Read it?"
 	done
 
 SlowpokeWellB1FSlowpokeMailText:
-	text "<PLAYER> read the"
-	line "Mail."
+	text "<PLAYER> read the Mail."
 
-	para "Be good and look"
-	line "after the house"
+	para "Be good and look after"
+	line "the house"
 
-	para "with Grandpa and"
-	line "Otamamon."
+	para "with Grandpa and Otamamon."
 
 	para "Love, Dad"
 	done
 
 SlowpokeWellB1FTaillessSlowpokeText:
-	text "An Otamamon with"
-	line "its tail cut off…"
+	text "An Otamamon with its tail"
+	line "cut off…"
 	done

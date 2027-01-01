@@ -40,47 +40,39 @@ Route39RuggedRoadGateSwimmerScript:
 	setevent EVENT_GOT_RARE_CANDY_FROM_RUGGED_ROAD_GATE
 	jumpthisopenedtext
 
-	text "Keep the goggles."
-	line "Thanks again!"
+	text "Keep the goggles. Thanks again!"
 	done
 
 .LovelyDay:
-	text "Lovely day today,"
-	line "isn't it?"
+	text "Lovely day today, isn't it?"
 
-	para "I heard that the"
-	line "mountaintop view"
-	cont "is great!"
+	para "I heard that the mountaintop"
+	line "view is great!"
 	done
 
 .BadDay:
-	text "Argh! A boat guard"
-	line "chased me off the"
+	text "Argh! A boat guard chased me"
+	line "off the harbor"
 
-	para "harbor when I swam"
-	line "near the boat."
+	para "when I swam near the boat."
 
-	para "And I lost my Go-"
-	line "Goggles too…"
+	para "And I lost my Go-Goggles too…"
 
-	para "Man, this is not"
-	line "my day!"
+	para "Man, this is not my day!"
 	prompt
 
 .FoundGoggles:
-	text "Oh, you found"
-	line "them!"
+	text "Oh, you found them!"
 
-	para "I already bought"
-	line "new ones, though…"
+	para "I already bought new ones,"
+	line "though…"
 
-	para "Here, take this as"
-	line "thanks!"
+	para "Here, take this as thanks!"
 	prompt
 
 .NoRoom:
-	text "Uh-oh, your Bag"
-	line "looks rather full…"
+	text "Uh-oh, your Bag looks"
+	line "rather full…"
 	done
 
 
@@ -125,24 +117,19 @@ Route39RuggedRoadGateCannotPassMovement:
 	step_end
 
 Route39RuggedRoadGateOfficerCannotPassText:
-	text "Whoa, where are"
-	line "you going?"
+	text "Whoa, where are you going?"
 
-	para "The Rugged Road to"
-	line "Snowtop Mountain"
-	cont "is really harsh!"
+	para "The Rugged Road to Snowtop"
+	line "Mountain is really harsh!"
 
-	para "I can't let you"
-	line "risk it without"
-	cont "any Go-Goggles."
+	para "I can't let you risk it without"
+	line "any Go-Goggles."
 	done
 
 Route39RuggedRoadGateOfficerText:
-	text "The trek to Snow-"
-	line "top Mountain can"
-	cont "be dangerous!"
+	text "The trek to Snowtop Mountain"
+	line "can be dangerous!"
 
-	para "That's why a #-"
-	line "mon Center was"
-	cont "built there."
+	para "That's why a #mon Center was"
+	line "built there."
 	done

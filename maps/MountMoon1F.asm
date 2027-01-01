@@ -91,62 +91,52 @@ MountMoon1FRivalBattleScene:
 GenericTrainerBugManiacKenta:
 	generictrainer BUG_MANIAC, KENTA, EVENT_BEAT_BUG_MANIAC_KENTA, BugManiacKentaSeenText, BugManiacKentaBeatenText
 
-	text "Team Rocket used"
-	line "to lurk around"
-	cont "here."
+	text "Team Rocket used to lurk"
+	line "around here."
 
-	para "I wonder if the"
-	line "red-haired boy has"
-	cont "any connection to"
-	cont "them?"
+	para "I wonder if the red-haired boy"
+	line "has any connection to them?"
 	done
 
 GenericTrainerLassMiriam:
 	generictrainer LASS, MIRIAM, EVENT_BEAT_LASS_MIRIAM, LassMiriamSeenText, LassMiriamBeatenText
 
-	text "Mt.Moon is big,"
-	line "but you'll get"
-	cont "used to it soon."
+	text "Mt.Moon is big, but you'll get"
+	line "used to it soon."
 	done
 
 GenericTrainerSuperNerdJovan:
 	generictrainer SUPER_NERD, JOVAN, EVENT_BEAT_SUPER_NERD_JOVAN, SuperNerdJovanSeenText, SuperNerdJovanBeatenText
 
-	text "I have yet to find"
-	line "stronger #mon."
+	text "I have yet to find stronger"
+	line "#mon."
 
-	para "Where might they"
-	line "be?"
+	para "Where might they be?"
 	done
 
 GenericTrainerBugManiacRobby:
 	generictrainer BUG_MANIAC, ROBBY, EVENT_BEAT_BUG_MANIAC_ROBBY, BugManiacRobbySeenText, BugManiacRobbyBeatenText
 
-	text "I used to only"
-	line "catch bug #mon"
-	cont "as a hobby,"
+	text "I used to only catch bug #mon"
+	line "as a hobby,"
 
-	para "but now it's my"
-	line "pride and joy."
+	para "but now it's my pride and joy."
 	done
 
 GenericTrainerLassIris:
 	generictrainer LASS, IRIS, EVENT_BEAT_LASS_IRIS, LassIrisSeenText, LassIrisBeatenText
 
-	text "I come here every"
-	line "day just to catch"
-	cont "a Veemon, but"
+	text "I come here every day just to"
+	line "catch a Veemon,"
 
-	para "I haven't seen a"
-	line "single one…"
+	para "but I haven't seen a single one…"
 	done
 
 GenericTrainerHikerMarcos:
 	generictrainer HIKER, MARCOS, EVENT_BEAT_HIKER_MARCOS, HikerMarcosSeenText, HikerMarcosBeatenText
 
-	text "A long time ago,"
-	line "I was beaten by a"
-	cont "kid just like you."
+	text "A long time ago, I was beaten"
+	line "by a kid just like you."
 	done
 
 MountMoon1FRivalMovementBefore:
@@ -170,86 +160,68 @@ MountMoon1FRivalMovementAfter:
 MountMoonRivalTextBefore:
 	text "…… …… ……"
 
-	para "It's been a while,"
-	line "<PLAYER>."
+	para "It's been a while, <PLAYER>."
 
-	para "…Since I lost to"
-	line "you, I thought"
+	para "…Since I lost to you,"
 
-	para "about what I was"
-	line "lacking with my"
-	cont "#mon…"
+	para "I thought about what I was"
+	line "lacking with my #mon…"
 
-	para "And we came up"
-	line "with an answer."
+	para "And we came up with an answer."
 
-	para "<PLAYER>, now we'll"
-	line "show you!"
+	para "<PLAYER>, now we'll show you!"
 	done
 
 MountMoonRivalTextWin:
 	text "…… …… ……"
 
-	para "I thought I raised"
-	line "my #mon to be"
+	para "I thought I raised my #mon to"
+	line "be the best they could be…"
 
-	para "the best they"
-	line "could be…"
-
-	para "…But it still"
-	line "wasn't enough…"
+	para "…But it still wasn't enough…"
 	done
 
 MountMoonRivalTextAfter:
 	text "…… …… ……"
 
-	para "…You won, fair"
-	line "and square."
+	para "…You won, fair and square."
 
-	para "I admit it. But"
-	line "this isn't the"
-	cont "end."
+	para "I admit it. But this isn't the end."
 
-	para "After some more"
-	line "training in"
-	cont "Dragon's Den…"
+	para "After some more training in"
+	line "Dragon's Den…"
 
-	para "I'm going to be"
-	line "the greatest #-"
-	cont "mon trainer ever."
+	para "I'm going to be the greatest"
+	line "#mon trainer ever."
 
-	para "Because these guys"
-	line "are behind me."
+	para "Because these guys are"
+	line "behind me."
 
 	para "…Listen, <PLAYER>."
 
-	para "One of these days"
-	line "I'm going to prove"
+	para "One of these days I'm going"
+	line "to prove"
 
-	para "how good I am by"
-	line "beating you."
+	para "how good I am by beating you."
 	done
 
 MountMoonRivalTextLoss:
 	text "…… …… ……"
 
-	para "I've repaid my"
-	line "debt to you."
+	para "I've repaid my debt to you."
 
-	para "With my #mon,"
-	line "I'm going to beat"
+	para "With my #mon, I'm going to"
+	line "beat the Champion"
 
-	para "the Champion and"
-	line "become the world's"
-	cont "greatest trainer."
+	para "and become the world's"
+	line "greatest trainer."
 	done
 
 BugManiacKentaSeenText:
-	text "I saw a red-haired"
-	line "boy training here."
+	text "I saw a red-haired boy"
+	line "training here."
 
-	para "Have you battled"
-	line "him?"
+	para "Have you battled him?"
 	done
 
 BugManiacKentaBeatenText:
@@ -257,11 +229,8 @@ BugManiacKentaBeatenText:
 	done
 
 LassMiriamSeenText:
-	text "When I was young-"
-	line "er, I always used"
-
-	para "to get lost in"
-	line "this place."
+	text "When I was younger, I always"
+	line "used to get lost in this place."
 	done
 
 LassMiriamBeatenText:
@@ -269,21 +238,16 @@ LassMiriamBeatenText:
 	done
 
 SuperNerdJovanSeenText:
-	text "What! Don't sneak"
-	line "up on me!"
+	text "What! Don't sneak up on me!"
 	done
 
 SuperNerdJovanBeatenText:
-	text "My #mon"
-	line "won't do!"
+	text "My #mon won't do!"
 	done
 
 BugManiacRobbySeenText:
-	text "You need to go"
-	line "through this cave"
-
-	para "to get to Cerulean"
-	line "City."
+	text "You need to go through this"
+	line "cave to get to Cerulean City."
 	done
 
 BugManiacRobbyBeatenText:
@@ -291,8 +255,7 @@ BugManiacRobbyBeatenText:
 	done
 
 LassIrisSeenText:
-	text "Have you seen a"
-	line "Veemon?"
+	text "Have you seen a Veemon?"
 
 	para "They're so cute!"
 	done
@@ -302,11 +265,10 @@ LassIrisBeatenText:
 	done
 
 HikerMarcosSeenText:
-	text "Kids like you"
-	line "shouldn't be"
+	text "Kids like you shouldn't be"
+	line "wandering around"
 
-	para "wandering around"
-	line "here in the dark."
+	para "here in the dark."
 	done
 
 HikerMarcosBeatenText:

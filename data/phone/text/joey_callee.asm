@@ -3,8 +3,7 @@ JoeyAnswerPhoneText:
 	text_ram wStringBuffer3
 	text " here!"
 
-	para "Oh, <PLAYER>? You"
-	line "doing well?"
+	para "Oh, <PLAYER>? You doing well?"
 	done
 
 JoeyAnswerPhoneDayText:
@@ -12,8 +11,7 @@ JoeyAnswerPhoneDayText:
 	text_ram wStringBuffer3
 	text " here!"
 
-	para "Oh, <PLAYER>? You"
-	line "doing well?"
+	para "Oh, <PLAYER>? You doing well?"
 	done
 
 JoeyAnswerPhoneNiteText:
@@ -21,8 +19,7 @@ JoeyAnswerPhoneNiteText:
 	text_ram wStringBuffer3
 	text " here!"
 
-	para "Oh, <PLAYER>? You"
-	line "doing well?"
+	para "Oh, <PLAYER>? You doing well?"
 	done
 
 JoeyGreetText:
@@ -36,8 +33,7 @@ JoeyGreetText:
 	done
 
 JoeyGreetDayText:
-	text "Yo, <PLAYER>! How's"
-	line "it going?"
+	text "Yo, <PLAYER>! How's it going?"
 
 	para "This is "
 	text_ram wStringBuffer3
@@ -56,18 +52,15 @@ JoeyGreetNiteText:
 	done
 
 JoeyGenericText:
-	text "How are your"
-	line "#mon doing?"
+	text "How are your #mon doing?"
 
 	para "My "
 	text_ram wStringBuffer4
-	text "'s"
-	line "raring to go, just"
-	cont "like always."
+	text "'s raring"
+	line "to go, just like always."
 
-	para "It's the only one"
-	line "I have. I'm going"
+	para "It's the only one I have."
 
-	para "to become a great"
+	para "I'm going to become a great"
 	line "trainer with it!"
 	done

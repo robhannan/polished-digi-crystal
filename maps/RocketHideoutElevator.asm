@@ -40,7 +40,6 @@ RocketHideoutElevatorButton:
 	db -1 ; end
 
 .AppearsToNeedKeyText
-	text "It appears to"
-	line "need a key to"
-	cont "operate."
+	text "It appears to need a key"
+	line "to operate."
 	done

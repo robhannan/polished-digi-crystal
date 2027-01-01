@@ -30,12 +30,10 @@ GoldenrodMagnetTrainStationOfficerScript:
 	iftruefwd .MagnetTrainToSaffron
 	jumpthisopenedtext
 
-	text "The train hasn't"
-	line "come in…"
+	text "The train hasn't come in…"
 
-	para "I know! I'll carry"
-	line "the passengers on"
-	cont "my back!"
+	para "I know! I'll carry the"
+	line "passengers on my back!"
 
 	para "That won't work."
 	done
@@ -72,20 +70,17 @@ GoldenrodMagnetTrainStationCooltrainerfScript:
 	iftruefwd .PowerRestored
 	jumpthistextfaceplayer
 
-	text "The Magnet Train"
-	line "is like, zoooom,"
-	cont "byun! Shuuu!"
+	text "The Magnet Train is like,"
+	line "zoooom, byun! Shuuu!"
 
-	para "At least when"
-	line "it's running…"
+	para "At least when it's running…"
 	done
 
 .PowerRestored
 	jumpthistextfaceplayer
 
-	text "The Magnet Train"
-	line "is like, zoooom,"
-	cont "byun! Shuuu!"
+	text "The Magnet Train is like,"
+	line "zoooom, byun! Shuuu!"
 
 	para "It's so cool!"
 	done
@@ -126,49 +121,39 @@ GoldenrodMagnetTrainStationPlayerLeaveTrainAndEnterStationMovement:
 
 
 GoldenrodMagnetTrainStationOfficerAreYouComingAboardText:
-	text "We'll soon depart"
-	line "for Saffron."
+	text "We'll soon depart for Saffron."
 
-	para "Are you coming"
-	line "aboard?"
+	para "Are you coming aboard?"
 	done
 
 GoldenrodMagnetTrainStationOfficerRightThisWayText:
-	text "May I see your"
-	line "rail pass, please?"
+	text "May I see your rail pass,"
+	line "please?"
 
-	para "OK. Right this"
-	line "way, please."
+	para "OK. Right this way, please."
 	done
 
 GoldenrodMagnetTrainStationOfficerYouDontHaveARailPassText:
-	text "Sorry. You don't"
-	line "have a rail pass."
+	text "Sorry. You don't have a"
+	line "rail pass."
 	done
 
 GoldenrodMagnetTrainStationOfficerHopeToSeeYouAgainText:
-	text "We hope to see you"
-	line "again!"
+	text "We hope to see you again!"
 	done
 
 GoldenrodMagnetTrainStationOfficerArrivedInGoldenrodText:
-	text "We have arrived in"
-	line "Goldenrod."
+	text "We have arrived in Goldenrod."
 
-	para "We hope to see you"
-	line "again."
+	para "We hope to see you again."
 	done
 
 GoldenrodMagnetTrainStationGentlemanText:
 	text "I'm the President."
 
-	para "My dream was to"
-	line "build a train that"
+	para "My dream was to build a train"
+	line "that is faster than any #mon."
 
-	para "is faster than any"
-	line "#mon."
-
-	para "It really brings"
-	line "Johto much closer"
-	cont "to Kanto."
+	para "It really brings Johto much"
+	line "closer to Kanto."
 	done

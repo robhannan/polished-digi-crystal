@@ -31,9 +31,8 @@ LyrasDadScript:
 	text "Hi, <PLAYER>!"
 	line "Lyra isn't here."
 
-	para "She's been busy"
-	line "helping the prof-"
-	cont "essor."
+	para "She's been busy helping"
+	line "the professor."
 	done
 
 .LyraInside
@@ -42,9 +41,8 @@ LyrasDadScript:
 	text "Hi, <PLAYER>!"
 	line "Lyra is upstairs."
 
-	para "She's playing"
-	line "with her #mon"
-	cont "as usual."
+	para "She's playing with her #mon"
+	line "as usual."
 	done
 
 .LyraTraining
@@ -53,9 +51,8 @@ LyrasDadScript:
 	text "Hi, <PLAYER>!"
 	line "Lyra isn't here."
 
-	para "She's collecting"
-	line "Badges all over"
-	cont "Johto!"
+	para "She's collecting Badges all"
+	line "over Johto!"
 	done
 
 
@@ -64,33 +61,26 @@ LyrasDadScript:
 LyrasFridgeScript:
 	jumpthistext
 
-	text "Let's see what's"
-	line "in the fridge…"
+	text "Let's see what's in the fridge…"
 
-	para "Fresh Water and"
-	line "rice balls!"
+	para "Fresh Water and rice balls!"
 	done
 
 LyrasSinkText:
-	text "The sink is spot-"
-	line "less."
+	text "The sink is spotless."
 	done
 
 LyrasStoveText:
-	text "Curry is simmering"
-	line "on the stove."
+	text "Curry is simmering on the stove."
 	done
 
 LyrasTVScript:
 	jumpthistext
 
-	text "There's a movie on"
-	line "TV: A girl with"
+	text "There's a movie on TV:"
 
-	para "her hair in pig-"
-	line "tails is walking"
-	cont "up a brick road."
+	para "A girl with her hair in pigtails"
+	line "is walking up a brick road."
 
-	para "I'd better get"
-	line "going too!"
+	para "I'd better get going too!"
 	done

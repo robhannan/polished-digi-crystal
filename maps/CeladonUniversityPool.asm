@@ -63,39 +63,31 @@ CeladonUniversityPoolFergusScript:
 
 .IntroText1:
 	text "The name's Fergus!"
-	line "I'm one of top four"
 
-	para "trainers at Cela-"
-	line "don University."
+	para "I'm one of top four trainers at"
+	line "Celadon University."
 
-	para "They call us the"
-	line "Celadon Four!"
+	para "They call us the Celadon Four!"
 
-	para "I'll prove to you"
-	line "that I earned my"
-	cont "rep with a battle!"
+	para "I'll prove to you that I earned"
+	line "my rep with a battle!"
 	done
 
 .IntroText2:
-	text "The name's Fergus!"
-	line "I'm one of the"
-	cont "Celadon Four!"
+	text "The name's Fergus! I'm one of"
+	line "the Celadon Four!"
 
-	para "You're taking on"
-	line "all four of us?"
+	para "You're taking on all four of us?"
 
-	para "Well then, let's"
-	line "battle!"
+	para "Well then, let's battle!"
 	done
 
 .NoBattleText:
-	text "Then don't get in"
-	line "my way."
+	text "Then don't get in my way."
 	done
 
 .SeenText:
-	text "We'll show you!"
-	line "Let's go!"
+	text "We'll show you! Let's go!"
 	done
 
 .BeatenText:
@@ -103,36 +95,31 @@ CeladonUniversityPoolFergusScript:
 	done
 
 .AfterText1:
-	text "I've spent so much"
-	line "time training my"
-	cont "team, but you beat"
+	text "I've spent so much time training"
+	line "my team, but you beat"
 	cont "us anyway."
 
 	para "With your power,"
-	line "you should take on"
 
-	para "the rest of the"
-	line "Celadon Four!"
+	para "you should take on the rest of"
+	line "the Celadon Four!"
 	done
 
 .AfterText2:
-	text "All of the Celadon"
-	line "Four lost to you?"
+	text "All of the Celadon Four lost"
+	line "to you?"
 
-	para "You really are"
-	line "something!"
+	para "You really are something!"
 
-	para "You've earned this"
-	line "reward!"
+	para "You've earned this reward!"
 	done
 
 .FinalText:
-	text "The Celadon Four"
-	line "are a big deal"
-	cont "here, but you're"
+	text "The Celadon Four are a big"
+	line "deal here,"
 
-	para "making waves in"
-	line "the real world."
+	para "but you're making waves in the"
+	line "real world."
 
 	para "Keep it up!"
 	done
@@ -140,23 +127,20 @@ CeladonUniversityPoolFergusScript:
 CeladonUniversityPoolLassText:
 	text "Ouch!"
 
-	para "I'm working out a"
-	line "cramp in my leg."
+	para "I'm working out a cramp in"
+	line "my leg."
 	done
 
 CeladonUniversityPoolSwimmer_girlText:
-	text "I applied for a"
-	line "special program to"
+	text "I applied for a special program"
 
-	para "study in the Sea-"
-	line "foam Islands!"
+	para "to study in the Seafoam"
+	line "Islands!"
 
-	para "I need to be pre-"
-	line "pared for intense"
-	cont "swimming."
+	para "I need to be prepared for"
+	line "intense swimming."
 	done
 
 CeladonUniversityPoolTeacherText:
-	text "OK, five more"
-	line "laps!"
+	text "OK, five more laps!"
 	done

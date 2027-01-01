@@ -159,12 +159,10 @@ Movement_TrainerHouseTurnBack:
 	step_end
 
 TrainerHouseB1FIntroText:
-	text "Hi. Welcome to our"
-	line "Training Hall."
+	text "Hi. Welcome to our Training Hall."
 
-	para "You may battle a"
-	line "trainer once per"
-	cont "day."
+	para "You may battle a trainer once"
+	line "per day."
 	done
 
 TrainerHouseB1FYourOpponentIsText:
@@ -174,35 +172,28 @@ TrainerHouseB1FYourOpponentIsText:
 	done
 
 TrainerHouseB1FAskWantToBattleText:
-	text "Would you like to"
-	line "battle?"
+	text "Would you like to battle?"
 	done
 
 TrainerHouseB1FGoRightInText:
-	text "Please go right"
-	line "through."
+	text "Please go right through."
 
-	para "You may begin"
-	line "right away."
+	para "You may begin right away."
 	done
 
 TrainerHouseB1FPleaseComeAgainText:
-	text "Sorry. Only those"
-	line "trainers who will"
+	text "Sorry."
 
-	para "be battling are"
-	line "allowed to go in."
+	para "Only those trainers who will be"
+	line "battling are allowed to go in."
 	done
 
 TrainerHouseB1FSecondChallengeDeniedText:
 	text "I'm sorry."
-	line "This would be your"
+	line "This would be your second time"
 
-	para "second time today."
-	line "You're permitted"
-
-	para "to enter just once"
-	line "a day."
+	para "today. You're permitted to enter"
+	line "just once a day."
 	done
 
 TrainerHouseB1FOpponentBeatenText:
@@ -211,14 +202,12 @@ TrainerHouseB1FOpponentBeatenText:
 	done
 
 TrainerHouseB1FOpponentBeforeText:
-	text "I traveled out"
-	line "here just so I"
-	cont "could battle you."
+	text "I traveled out here just so I"
+	line "could battle you."
 	done
 
 TrainerHouseB1FEarnedBattlePointText:
-	text "<PLAYER> earned"
-	line "1 BP!"
+	text "<PLAYER> earned 1 BP!"
 	done
 
 GetDailyTrainerHouseOpponent:

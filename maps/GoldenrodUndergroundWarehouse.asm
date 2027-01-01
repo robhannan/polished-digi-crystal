@@ -25,13 +25,11 @@ GoldenrodUndergroundWarehouse_MapScriptHeader:
 GenericTrainerGruntM24:
 	generictrainer GRUNTM, 24, EVENT_BEAT_ROCKET_GRUNTM_24, GruntM24SeenText, GruntM24BeatenText
 
-	text "Team Rocket will"
-	line "keep going, wait-"
-	cont "ing for the return"
+	text "Team Rocket will keep going,"
+	line "waiting for the return"
 	cont "of Giovanni."
 
-	para "We'll do whatever"
-	line "it takes."
+	para "We'll do whatever it takes."
 	done
 
 GenericTrainerGruntM14:
@@ -39,16 +37,14 @@ GenericTrainerGruntM14:
 
 	text "I lost…"
 
-	para "Please forgive me,"
-	line "Giovanni!"
+	para "Please forgive me, Giovanni!"
 	done
 
 GenericTrainerGruntM15:
 	generictrainer GRUNTM, 15, EVENT_BEAT_ROCKET_GRUNTM_15, GruntM15SeenText, GruntM15BeatenText
 
-	text "Hyuck-hyuck-hyuck!"
-	line "That was a blast!"
-	cont "I'll remember you!"
+	text "Hyuck-hyuck-hyuck! That was a"
+	line "blast! I'll remember you!"
 	done
 
 GoldenrodUndergroundWarehouseDirectorScript:
@@ -68,12 +64,10 @@ GoldenrodUndergroundWarehouseDirectorScript:
 	jumpopenedtext DirectorAfterText
 
 GruntM24SeenText:
-	text "How did you get"
-	line "this far?"
+	text "How did you get this far?"
 
-	para "I guess it can't"
-	line "be helped. I'll"
-	cont "dispose of you."
+	para "I guess it can't be helped. I'll"
+	line "dispose of you."
 	done
 
 GruntM24BeatenText:
@@ -81,12 +75,10 @@ GruntM24BeatenText:
 	done
 
 GruntM14SeenText:
-	text "You're not going"
-	line "any farther!"
+	text "You're not going any farther!"
 
-	para "I don't show mercy"
-	line "to my enemies, not"
-	cont "even brats!"
+	para "I don't show mercy to my"
+	line "enemies, not even brats!"
 	done
 
 GruntM14BeatenText:
@@ -94,65 +86,54 @@ GruntM14BeatenText:
 	done
 
 GruntM15SeenText:
-	text "Hyuck-hyuck-hyuck!"
-	line "I remember you!"
+	text "Hyuck-hyuck-hyuck! I remember"
+	line "you!"
 
-	para "You got me good"
-	line "at our hideout!"
+	para "You got me good at our hideout!"
 	done
 
 GruntM15BeatenText:
-	text "Hyuck-hyuck-hyuck!"
-	line "So, that's how?"
+	text "Hyuck-hyuck-hyuck! So,"
+	line "that's how?"
 	done
 
 DirectorIntroText:
-	text "Director: Who?"
-	line "What? You came to"
-	cont "rescue me?"
+	text "Director: Who? What? You came"
+	line "to rescue me?"
 
 	para "Thank you!"
 
 	para "The Radio Tower!"
 
-	para "What's happening"
-	line "there?"
+	para "What's happening there?"
 
-	para "Taken over by Team"
-	line "Rocket?"
+	para "Taken over by Team Rocket?"
 
-	para "Here. Take this"
-	line "Card Key."
+	para "Here. Take this Card Key."
 	done
 
 DirectorCardKeyText:
-	text "Director: Use that"
-	line "to open the shut-"
-	cont "ters on 3F."
+	text "Director: Use that to open the"
+	line "shutters on 3F."
 	done
 
 DirectorAfterText:
-	text "I'm begging you to"
-	line "help."
+	text "I'm begging you to help."
 
-	para "There's no telling"
-	line "what they'll do if"
+	para "There's no telling what"
+	line "they'll do"
 
-	para "they control the"
-	line "transmitter."
+	para "if they control the transmitter."
 
-	para "They may even be"
-	line "able to control"
+	para "They may even be able"
 
-	para "#mon using a"
+	para "to control #mon using a"
 	line "special signal!"
 
-	para "You're the only"
-	line "one I can call on."
+	para "You're the only one I can"
+	line "call on."
 
-	para "Please save the"
-	line "Radio Tower…"
+	para "Please save the Radio Tower…"
 
-	para "And all the #-"
-	line "mon nationwide!"
+	para "And all the #mon nationwide!"
 	done

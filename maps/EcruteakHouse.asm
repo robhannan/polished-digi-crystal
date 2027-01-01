@@ -84,14 +84,12 @@ EcruteakTinTowerEntranceSageScript:
 	iftrue_jumpopenedtext EcruteakTinTowerEntranceSageText_GotFogBadge
 	jumpthisopenedtext
 
-	text "Bell Tower is off"
-	line "limits to anyone"
+	text "Bell Tower is off limits"
+	line "to anyone"
 
-	para "without Ecruteak"
-	line "Gym's Badge."
+	para "without Ecruteak Gym's Badge."
 
-	para "Sorry, but you'll"
-	line "have to leave."
+	para "Sorry, but you'll have to leave."
 	done
 
 .CheckForClearBell:
@@ -103,21 +101,17 @@ EcruteakTinTowerEntranceSageScript:
 	iftruefwd .RingClearBell
 	jumpthisopenedtext
 
-	text "A momentous event"
-	line "has occurred."
+	text "A momentous event has occurred."
 
-	para "I beg your pardon,"
-	line "but I must ask you"
-	cont "to leave."
+	para "I beg your pardon, but I must"
+	line "ask you to leave."
 
-	para "…What soothes the"
-	line "soul…"
+	para "…What soothes the soul…"
 
-	para "The Wise Trio say"
-	line "things that are so"
+	para "The Wise Trio say things"
 
-	para "very difficult to"
-	line "understand…"
+	para "that are so very difficult"
+	line "to understand…"
 	done
 
 .RingClearBell:
@@ -135,15 +129,11 @@ EcruteakTinTowerEntranceWanderingSageScript:
 	iftrue_jumptextfaceplayer EcruteakTinTowerEntranceWanderingSageText_GotClearBell
 	jumpthistextfaceplayer
 
-	text "The Bell Tower"
-	line "ahead is a nine-"
+	text "The Bell Tower ahead is a"
+	line "nine-tier tower of divine beauty."
 
-	para "tier tower of"
-	line "divine beauty."
-
-	para "It soothes the"
-	line "soul of all who"
-	cont "see it."
+	para "It soothes the soul of all who"
+	line "see it."
 	done
 
 EcruteakTinTowerEntranceSageBlocksLeftMovement:
@@ -162,50 +152,42 @@ EcruteakTinTowerEntranceSageBlocksRightMovement:
 
 
 EcruteakTinTowerEntranceSageText_GotFogBadge:
-	text "Bell Tower is off"
-	line "limits to anyone"
+	text "Bell Tower is off limits"
+	line "to anyone"
 
-	para "without Ecruteak"
-	line "Gym's Badge."
+	para "without Ecruteak Gym's Badge."
 
 	para "Ah!"
 
-	para "Ecruteak's Gym"
-	line "Badge! Please, go"
-	cont "right through."
+	para "Ecruteak's Gym Badge! Please,"
+	line "go right through."
 	done
 
 
 EcruteakTinTowerEntranceSageText_HearsClearBell:
-	text "A momentous event"
-	line "has occurred."
+	text "A momentous event has occurred."
 
-	para "I beg your pardon,"
-	line "but I must ask you"
-	cont "to leave."
+	para "I beg your pardon, but I must"
+	line "ask you to leave."
 
 	para "………………"
 
 	para "Ah!"
 
-	para "The sound of that"
-	line "Clear Bell!"
+	para "The sound of that Clear Bell!"
 
 	para "It… It's sublime!"
 
-	para "I've never heard"
-	line "so beautiful a"
-	cont "sound before!"
+	para "I've never heard so beautiful a"
+	line "sound before!"
 
-	para "That bell's chime"
-	line "is indicative of"
-	cont "the bearer's soul."
+	para "That bell's chime is indicative of"
+	line "the bearer's soul."
 
 	para "You…"
 
-	para "You may be able to"
-	line "make it through"
-	cont "Bell Tower."
+	para "You may be able to make it"
+	line "through Bell Tower."
 
 	para "Please, do go on."
 	done
@@ -215,35 +197,29 @@ EcruteakTinTowerEntranceSageText_PleaseDoGoOn:
 	done
 
 EcruteakTinTowerEntranceSageText_HeardClearBell:
-	text "That bell's chime"
-	line "is indicative of"
-	cont "the bearer's soul."
+	text "That bell's chime is indicative of"
+	line "the bearer's soul."
 
 	para "You…"
 
-	para "You may be able to"
-	line "make it through"
-	cont "Bell Tower."
+	para "You may be able to make it"
+	line "through Bell Tower."
 
 	para "Please, do go on."
 	done
 
 
 EcruteakTinTowerEntranceWanderingSageText_GotClearBell:
-	text "The Bell Tower"
-	line "shook! A #mon"
-
-	para "must have returned"
-	line "to the top!"
+	text "The Bell Tower shook! A #mon"
+	line "must have returned to the top!"
 	done
 
 EcruteakTinTowerEntranceGrampsText:
 	text "Two towers…"
 	line "Two #mon…"
 
-	para "But when one"
-	line "burned down, both"
+	para "But when one burned down,"
 
-	para "#mon flew away,"
-	line "never to return."
+	para "both #mon flew away, never"
+	line "to return."
 	done

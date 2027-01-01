@@ -23,11 +23,8 @@ CeladonDeptStoreRoofGameboyKid1Script:
 	end
 
 .Text:
-	text "I traded my"
-	line "#mon while"
-
-	para "it was holding"
-	line "a Metal Coat."
+	text "I traded my #mon while it was"
+	line "holding a Metal Coat."
 	done
 
 CeladonDeptStoreRoofGameboyKid2Script:
@@ -36,39 +33,31 @@ CeladonDeptStoreRoofGameboyKid2Script:
 	end
 
 .Text:
-	text "Yay! I'm finally"
-	line "getting a Porymon!"
+	text "Yay! I'm finally getting"
+	line "a Porymon!"
 
-	para "I'm no good at the"
-	line "slots, so I could"
+	para "I'm no good at the slots, so I"
+	line "could never get enough coins…"
 
-	para "never get enough"
-	line "coins…"
-
-	para "I'll raise it well"
-	line "and see what it"
-	cont "evolves into!"
+	para "I'll raise it well and see what it"
+	line "evolves into!"
 	done
 
 CeladonDeptStoreRoofSuperNerdText:
-	text "A vending machine"
-	line "with a prize rou-"
-	cont "lette…"
+	text "A vending machine with a"
+	line "prize roulette…"
 
-	para "You never see"
-	line "those anymore."
+	para "You never see those anymore."
 	done
 
 CeladonDeptStoreRoofYoungsterText:
-	text "I can play games"
-	line "on the third"
-	cont "floor, then come"
+	text "I can play games on the"
+	line "third floor,"
 
-	para "here when I get"
-	line "thirsty!"
+	para "then come here when I"
+	line "get thirsty!"
 
-	para "This store is"
-	line "great!"
+	para "This store is great!"
 	done
 
 CeladonDeptStoreRoofDirectoryText:

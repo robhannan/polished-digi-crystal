@@ -118,55 +118,45 @@ RocketHideoutB4FMeetLeadersScript:
 
 
 .CandelaIntro1Text:
-	text "Candela: I'm tell-"
-	line "ing you, raw power"
-	cont "wins every time!"
+	text "Candela: I'm telling you, raw"
+	line "power wins every time!"
 
-	para "Training should be"
-	line "tough, like a"
-	cont "battle!"
+	para "Training should be tough, like"
+	line "a battle!"
 	done
 
 .BlancheIntro1Text:
-	text "Blanche: Strength"
-	line "is pointless with-"
-	cont "out strategy."
+	text "Blanche: Strength is pointless"
+	line "without strategy."
 
-	para "Smart planning"
-	line "wins, every time."
+	para "Smart planning wins, every time."
 	done
 
 .SparkIntro1Text:
-	text "Spark: Both of you"
-	line "are missing the"
-	cont "point!"
+	text "Spark: Both of you are missing"
+	line "the point!"
 
-	para "Instinct is key--"
-	line "trust your gut!"
+	para "Instinct is key--trust your gut!"
 	done
 
 .CandelaIntro2Text:
-	text "Candela: Instinct?"
-	line "That's just guess-"
-	cont "work!"
+	text "Candela: Instinct? That's"
+	line "just guesswork!"
 
-	para "Real trainers rely"
-	line "on strength!"
+	para "Real trainers rely on strength!"
 	done
 
 .BlancheIntro2Text:
-	text "Blanche: Candela,"
-	line "Spark, this isn't"
-	cont "the time!"
+	text "Blanche: Candela, Spark, this"
+	line "isn't the time!"
 
-	para "What about the"
-	line "the Great Tree"
-	cont "project?"
+	para "What about the the Great"
+	line "Tree project?"
 	done
 
 .SparkIntro2Text:
-	text "Spark: Right! The"
-	line "big cherry tree--"
+	text "Spark: Right! The big cherry"
+	line "tree--"
 	done
 
 .SparkIntro3Text:
@@ -174,17 +164,14 @@ RocketHideoutB4FMeetLeadersScript:
 	done
 
 .CandelaIntro3Text:
-	text "Candela: Looks"
-	line "like this one has"
-	cont "power!"
+	text "Candela: Looks like this one"
+	line "has power!"
 
-	para "Since you made it"
-	line "this far, let's"
-	cont "battle!"
+	para "Since you made it this far,"
+	line "let's battle!"
 
-	para "If you win, we'll"
-	line "let you in on our"
-	cont "big project!"
+	para "If you win, we'll let you in on"
+	line "our big project!"
 	done
 
 RocketHideoutB4FMeetLeadersScene:
@@ -225,49 +212,41 @@ RocketHideoutB4FSparkScript:
 	jumpopenedtext .RefusedText
 
 .GreetingText:
-	text "Spark: Hey! Ready"
-	line "to trust your gut?"
-	cont "In a battle?"
+	text "Spark: Hey! Ready to trust your"
+	line "gut? In a battle?"
 	done
 
 .SeenText:
-	text "Sweet! Let's see"
-	line "how far your inst-"
-	cont "inct takes you!"
+	text "Sweet! Let's see how far your"
+	line "instinct takes you!"
 	done
 
 .BeatenText:
-	text "Whoa, you totally"
-	line "nailed it!"
+	text "Whoa, you totally nailed it!"
 
-	para "Guess your gut"
-	line "was right!"
+	para "Guess your gut was right!"
 	done
 
 .AfterText1:
-	text "Spark: Here's the"
-	line "Malign Lure."
+	text "Spark: Here's the Malign Lure."
 	done
 
 .AfterText2:
-	text "The Malign Lure"
-	line "draws on bold"
-	cont "energy."
+	text "The Malign Lure draws on"
+	line "bold energy."
 
-	para "It's my way of"
-	line "sparking some"
-	cont "creativity!"
+	para "It's my way of sparking"
+	line "some creativity!"
 
 	para "Use it boldly!"
 	done
 
 .RefusedText:
 	text "Aw, bummer!"
-	line "Don't let fear"
-	cont "hold you back!"
+	line "Don't let fear hold you back!"
 
-	para "Come back when"
-	line "you're feeling it."
+	para "Come back when you're"
+	line "feeling it."
 	done
 
 RocketHideoutB4FCandelaScript:
@@ -302,48 +281,41 @@ RocketHideoutB4FCandelaScript:
 	jumpopenedtext .RefusedText
 
 .GreetingText:
-	text "Candela: Ready to"
-	line "test out your"
-	cont "strength?"
+	text "Candela: Ready to test out"
+	line "your strength?"
 	done
 
 .SeenText:
-	text "That's the spirit!"
-	line "Show me your"
-	cont "power!"
+	text "That's the spirit! Show me"
+	line "your power!"
 	done
 
 .BeatenText:
-	text "Alright, you've"
-	line "proven your"
-	cont "strength today."
+	text "Alright, you've proven your"
+	line "strength today."
 
 	para "I'll admit defeat."
 	done
 
 .AfterText1:
-	text "Candela: Here's the"
-	line "Harsh Lure."
+	text "Candela: Here's the Harsh Lure."
 	done
 
 .AfterText2:
-	text "Candela: The Harsh"
-	line "Lure draws fierce"
-	cont "power."
+	text "Candela: The Harsh Lure draws"
+	line "fierce power."
 
-	para "This is my contri-"
-	line "bution to our"
-	cont "project."
+	para "This is my contribution to"
+	line "our project."
 
 	para "Use it wisely."
 	done
 
 .RefusedText:
-	text "No? Guess your"
-	line "not ready yet."
+	text "No? Guess your not ready yet."
 
-	para "Come back when you"
-	line "have more fire!"
+	para "Come back when you have"
+	line "more fire!"
 	done
 
 RocketHideoutB4FBlancheScript:
@@ -378,50 +350,41 @@ RocketHideoutB4FBlancheScript:
 	jumpopenedtext .RefusedText
 
 .GreetingText:
-	text "Blanche: Do you"
-	line "value strategy?"
+	text "Blanche: Do you value strategy?"
 
-	para "Shall we test"
-	line "your tactics?"
+	para "Shall we test your tactics?"
 	done
 
 .SeenText:
-	text "Very well, let's"
-	line "see your"
-	cont "technique!"
+	text "Very well, let's see your"
+	line "technique!"
 	done
 
 .BeatenText:
-	text "A well-executed"
-	line "plan, indeed."
+	text "A well-executed plan, indeed."
 
 	para "You've bested me."
 	done
 
 .AfterText1:
-	text "Blanche: This is"
-	line "the Potent Lure."
+	text "Blanche: This is the Potent Lure."
 	done
 
 .AfterText2:
-	text "The Potent Lure"
-	line "amplifies its"
-	cont "precision."
+	text "The Potent Lure amplifies"
+	line "its precision."
 
-	para "It's my contri-"
-	line "bution to ensuring"
-	cont "our success."
+	para "It's my contribution to ensuring"
+	line "our success."
 
 	para "Use it carefully."
 	done
 
 .RefusedText:
-	text "Hmm, not"
-	line "feeling confident?"
+	text "Hmm, not feeling confident?"
 
-	para "Return when you're"
-	line "ready to think"
-	cont "ahead."
+	para "Return when you're ready to"
+	line "think ahead."
 	done
 
 RocketHideoutB4FYoungsterArdenScript:
@@ -448,21 +411,17 @@ RocketHideoutB4FYoungsterArdenScript:
 
 	para "Wait--no!"
 
-	para "I mean, I think"
-	line "I'm lost!"
+	para "I mean, I think I'm lost!"
 	done
 
 .BeatenText:
-	text "Which way was"
-	line "the elevator?"
+	text "Which way was the elevator?"
 	done
 
 .AfterText:
-	text "Aww, I dropped"
-	line "the lift key!"
+	text "Aww, I dropped the lift key!"
 
-	para "Candela is going"
-	line "to be so mad!"
+	para "Candela is going to be so mad!"
 	done
 
 RocketHideoutB4FTeacherSerena:
@@ -494,21 +453,16 @@ RocketHideoutB4FTeacherSerena:
 	end
 
 .AfterText
-	text "The leaders are"
-	line "only here at"
-	cont "night."
+	text "The leaders are only here"
+	line "at night."
 
-	para "They work at"
-	line "the university"
-	cont "during the day."
+	para "They work at the university"
+	line "during the day."
 	done
 
 .SeenText:
-	text "Let me see if you"
-	line "are smart enough"
-
-	para "to take on the"
-	line "leaders!"
+	text "Let me see if you are smart"
+	line "enough to take on the leaders!"
 	done
 
 .BeatenText:
@@ -544,17 +498,15 @@ RocketHideoutB4FSuperNerdNolan:
 	end
 
 .AfterText
-	text "The leaders argue"
-	line "a lot, but they"
-	cont "are good friends."
+	text "The leaders argue a lot, but"
+	line "they are good friends."
 	done
 
 .SeenText:
-	text "You here to chal-"
-	line "lenge the leaders?"
+	text "You here to challenge"
+	line "the leaders?"
 
-	para "You need to beat"
-	line "me first!"
+	para "You need to beat me first!"
 	done
 
 .BeatenText:
@@ -573,58 +525,40 @@ RocketHideoutB4FDefeatedAllLeadersScript:
 	end
 
 .FinalText:
-	text "Candela: You're"
-	line "stronger than I"
-	cont "expected."
+	text "Candela: You're stronger than"
+	line "I expected."
 
-	para "The sprays we've"
-	line "given you are more"
-	cont "than they seem."
+	para "The sprays we've given you are"
+	line "more than they seem."
 
-	para "Blanche: Each"
-	line "lure contains the"
+	para "Blanche: Each lure contains"
+	line "the essence"
 
-	para "essence of a"
-	line "legendary bird"
-	cont "#mon."
+	para "of a legendary bird #mon."
 
-	para "They were created"
-	line "to call out to"
+	para "They were created to call out to"
+	line "others of their kind."
 
-	para "others of their"
-	line "kind."
+	para "Spark: But they're only useful in"
+	line "the right place."
 
-	para "Spark: But they're"
-	line "only useful in the"
-	cont "right place."
+	para "That's why the Great Tree"
+	line "is important."
 
-	para "That's why the"
-	line "Great Tree is"
-	cont "important."
+	para "Candela: The tree is ancient, a"
+	line "sacred site for roosting."
 
-	para "Candela: The tree"
-	line "is ancient,"
+	para "It's connected to the energy of"
+	line "the region."
 
-	para "a sacred site for"
-	line "roosting."
+	para "Blanche: Birds of great power"
+	line "have gathered there"
 
-	para "It's connected to"
-	line "the energy of the"
-	cont "region."
+	para "for generations."
 
-	para "Blanche: Birds of"
-	line "great power have"
+	para "The tree amplifies the call of"
+	line "the lures."
 
-	para "gathered there for"
-	line "generations."
-
-	para "The tree amplifies"
-	line "the call of the"
-	cont "lures."
-
-	para "Spark: So if you"
-	line "use them there,"
-
-	para "who knows what"
-	line "might appear!"
+	para "Spark: So if you use them there,"
+	line "who knows what might appear!"
 	done

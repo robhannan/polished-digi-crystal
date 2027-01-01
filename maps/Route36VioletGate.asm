@@ -24,33 +24,24 @@ Route36VioletGateOfficerScript:
 	iftruefwd .ClearedSudowoodo
 	jumpthisopenedtext
 
-	text "Lately, I don't"
-	line "see people coming"
-
-	para "from Goldenrod"
-	line "City."
+	text "Lately, I don't see people"
+	line "coming from Goldenrod City."
 	done
 
 .ClearedSudowoodo
 	jumpthisopenedtext
 
-	text "Things are busy"
-	line "lately, because"
+	text "Things are busy lately,"
 
-	para "many people are"
-	line "coming from"
-
-	para "Goldenrod and"
-	line "Ecruteak!"
+	para "because many people are coming"
+	line "from Goldenrod and Ecruteak!"
 	done
 
 
 
 Route36VioletGateYoungsterText:
-	text "Plants are living"
-	line "things too!"
+	text "Plants are living things too!"
 
-	para "They would want to"
-	line "move around from"
-	cont "time to time!"
+	para "They would want to move around"
+	line "from time to time!"
 	done

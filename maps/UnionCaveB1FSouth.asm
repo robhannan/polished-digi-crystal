@@ -35,16 +35,14 @@ UnionCaveB1FSouth_MapScriptHeader:
 GenericTrainerPokemaniacAndrew:
 	generictrainer POKEMANIAC, ANDREW, EVENT_BEAT_POKEMANIAC_ANDREW, PokemaniacAndrewSeenText, PokemaniacAndrewBeatenText
 
-	text "Just me and my"
-	line "#mon. I'm de-"
-	cont "lirious with joy."
+	text "Just me and my #mon. I'm"
+	line "delirious with joy."
 	done
 
 PokemaniacAndrewSeenText:
 	text "Who's there?"
 
-	para "Leave me and my"
-	line "#mon alone!"
+	para "Leave me and my #mon alone!"
 	done
 
 PokemaniacAndrewBeatenText:
@@ -55,45 +53,37 @@ PokemaniacAndrewBeatenText:
 GenericTrainerPokemaniacCalvin:
 	generictrainer POKEMANIAC, CALVIN, EVENT_BEAT_POKEMANIAC_CALVIN, PokemaniacCalvinSeenText, PokemaniacCalvinBeatenText
 
-	text "I should compile"
-	line "and announce my"
-	cont "study findings."
+	text "I should compile and announce"
+	line "my study findings."
 
-	para "I might even be-"
-	line "come famous like"
-	cont "Prof.Elm."
+	para "I might even become famous"
+	line "like Prof.Elm."
 	done
 
 PokemaniacCalvinSeenText:
-	text "I came all the way"
-	line "here to conduct my"
-	cont "#mon research."
+	text "I came all the way here to"
+	line "conduct my #mon research."
 
-	para "Let me demonstrate"
-	line "my findings in a"
-	cont "real battle!"
+	para "Let me demonstrate my findings"
+	line "in a real battle!"
 	done
 
 PokemaniacCalvinBeatenText:
-	text "You demonstrated"
-	line "on me!"
+	text "You demonstrated on me!"
 	done
 
 GenericTrainerHikerPhillip:
 	generictrainer HIKER, PHILLIP, EVENT_BEAT_HIKER_PHILLIP, HikerPhillipSeenText, HikerPhillipBeatenText
 
-	text "I've been lost for"
-	line "a long time…"
+	text "I've been lost for a long time…"
 
-	para "I don't mind it"
-	line "here, but I am"
-	cont "soooo hungry!"
+	para "I don't mind it here, but I am"
+	line "soooo hungry!"
 	done
 
 HikerPhillipSeenText:
-	text "It's been a while"
-	line "since I last saw"
-	cont "another person."
+	text "It's been a while since I last"
+	line "saw another person."
 
 	para "Don't be shy."
 	line "Let's battle!"
@@ -108,85 +98,67 @@ GenericTrainerHikerLeonard:
 
 	text "I live down here."
 
-	para "You can, too, if"
-	line "you'd like."
+	para "You can, too, if you'd like."
 
-	para "There's plenty of"
-	line "room, you see."
+	para "There's plenty of room, you see."
 	done
 
 HikerLeonardSeenText:
-	text "What do you know!"
-	line "A visitor!"
+	text "What do you know! A visitor!"
 	done
 
 HikerLeonardBeatenText:
-	text "Wahahah! You're a"
-	line "feisty one!"
+	text "Wahahah! You're a feisty one!"
 	done
 
 GenericTrainerFirebreatherJay:
 	generictrainer FIREBREATHER, JAY, EVENT_BEAT_FIREBREATHER_JAY, .SeenText, .BeatenText
 
-	text "One time my hat"
-	line "caught on fire."
+	text "One time my hat caught on fire."
 
-	para "It looked kind of"
-	line "like a Magmar… but"
-	cont "it hurt!"
+	para "It looked kind of like a"
+	line "Magmar… but it hurt!"
 	done
 
 .SeenText:
-	text "I learned how to"
-	line "breathe fire by"
-
-	para "watching my #-"
-	line "mon!"
+	text "I learned how to breathe fire by"
+	line "watching my #mon!"
 	done
 
 .BeatenText:
-	text "Our fire couldn't"
-	line "beat you…"
+	text "Our fire couldn't beat you…"
 	done
 
 GenericTrainerSuper_nerdRory:
 	generictrainer SUPER_NERD, RORY, EVENT_BEAT_SUPER_NERD_RORY, .SeenText, .BeatenText
 
-	text "A jiffy is the"
-	line "scientific name"
-
-	para "for 1/100th of a"
-	line "second."
+	text "A jiffy is the scientific name for"
+	line "1/100th of a second."
 	done
 
 .SeenText:
-	text "This'll be over"
-	line "in a jiffy."
+	text "This'll be over in a jiffy."
 	done
 
 .BeatenText:
-	text "Maybe I was a bit"
-	line "off…"
+	text "Maybe I was a bit off…"
 	done
 
 GenericTrainerRuin_maniacGlyn:
 	generictrainer RUIN_MANIAC, GLYN, EVENT_BEAT_RUIN_MANIAC_GLYN, .SeenText, .BeatenText
 
-	text "Rocks hide all"
-	line "sorts of interest-"
-	cont "ing items."
+	text "Rocks hide all sorts of"
+	line "interesting items."
 	done
 
 .SeenText:
-	text "My #mon were"
-	line "born from fossils"
+	text "My #mon were born from"
+	line "fossils I found"
 
-	para "I found in this"
-	line "very cave!"
+	para "in this very cave!"
 	done
 
 .BeatenText:
-	text "And they lost in"
-	line "this very cave,"
-	cont "too!"
+	text "And they lost in this very"
+	line "cave, too!"
 	done

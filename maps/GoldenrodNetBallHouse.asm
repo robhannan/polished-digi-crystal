@@ -27,34 +27,27 @@ GoldenrodNetBallHouseYoungsterScript:
 	jumpthisopenedtext
 
 .Text2:
-	text "Sometimes you get"
-	line "really lucky and"
-	cont "catch a #mon at"
+	text "Sometimes you get really lucky"
+	line "and catch a #mon at full HP."
 
-	para "full HP. I love"
-	line "that feeling."
+	para "I love that feeling."
 	done
 
 .Text1:
-	text "I stocked up on"
-	line "Net Balls to catch"
-	cont "a Fanbeemon, but"
-	cont "got"
+	text "I stocked up on Net Balls to"
+	line "catch a Fanbeemon,"
 
-	para "it with my very"
+	para "but got it with my very"
 	line "first one!"
 
-	para "I won't be needing"
-	line "this anymore."
+	para "I won't be needing this anymore."
 	done
 
 GoldenrodNetBallHouseBugCatcherText:
-	text "They hold Bug-"
-	line "Catching Contests"
+	text "They hold Bug-Catching"
+	line "Contests"
 
-	para "in National Park"
-	line "on Route 35."
+	para "in National Park on Route 35."
 
-	para "Sometimes even"
-	line "Bugsy competes."
+	para "Sometimes even Bugsy competes."
 	done

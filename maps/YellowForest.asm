@@ -101,42 +101,33 @@ YellowForest_FinishBridge:
 GenericTrainerSchoolgirlSarah:
 	generictrainer SCHOOLGIRL, SARAH, EVENT_BEAT_SCHOOLGIRL_SARAH, SchoolgirlSarahSeenText, SchoolgirlSarahBeatenText
 
-	text "If we were at my"
-	line "school, I'd have"
-	cont "beaten you!"
+	text "If we were at my school, I'd"
+	line "have beaten you!"
 	done
 
 GenericTrainerSchoolgirlIsabel:
 	generictrainer SCHOOLGIRL, ISABEL, EVENT_BEAT_SCHOOLGIRL_ISABEL, SchoolgirlIsabelSeenText, SchoolgirlIsabelBeatenText
 
-	text "We're learning"
-	line "about how #mon"
-
-	para "thrive together"
-	line "in the wild."
+	text "We're learning about how #mon"
+	line "thrive together in the wild."
 	done
 
 GenericTrainerTeacherKathryn:
 	generictrainer TEACHER_F, KATHRYN, EVENT_BEAT_TEACHER_KATHRYN, TeacherKathrynSeenText, TeacherKathrynBeatenText
 
-	text "Keeping an eye on"
-	line "everyone during a"
-
-	para "field trip is"
-	line "hard work."
+	text "Keeping an eye on everyone"
+	line "during a field trip is hard work."
 	done
 
 GenericTrainerBreederSophie:
 	generictrainer BREEDER, SOPHIE, EVENT_BEAT_BREEDER_SOPHIE, BreederSophieSeenText, BreederSophieBeatenText
 
-	text "Sometimes Gatomon"
-	line "use their electric"
+	text "Sometimes Gatomon use their"
+	line "electric shocks"
 
-	para "shocks to revive"
-	line "fainted ones."
+	para "to revive fainted ones."
 
-	para "That's just the"
-	line "cutest!"
+	para "That's just the cutest!"
 	done
 
 YellowForestWalkerScript:
@@ -238,24 +229,22 @@ YellowForestTutorSeedBombScript:
 .TutorRefused
 	jumpthisopenedtext
 
-	text "Talk to me if you"
-	line "change your mind!"
+	text "Talk to me if you change"
+	line "your mind!"
 	done
 
 .NoSilverLeaf
 	jumpthisopenedtext
 
-	text "Aw, you don't have"
-	line "a Silver Leaf."
+	text "Aw, you don't have a Silver Leaf."
 	done
 
 .TeachMove
 	takeitem SILVER_LEAF
 	jumpthisopenedtext
 
-	text "Now your #mon"
-	line "knows how to use"
-	cont "Seed Bomb!"
+	text "Now your #mon knows how to"
+	line "use Seed Bomb!"
 	done
 
 YellowForestSurfPikachuDoll:
@@ -268,8 +257,8 @@ YellowForestSurfPikachuDoll:
 	waitbutton
 	jumpthisopenedtext
 
-	text "Surf Gatomon Doll"
-	line "was sent home."
+	text "Surf Gatomon Doll was"
+	line "sent home."
 	done
 
 SchoolgirlSarahSeenText:
@@ -283,34 +272,29 @@ SchoolgirlSarahBeatenText:
 	done
 
 SchoolgirlIsabelSeenText:
-	text "Do you have cute"
-	line "#mon like the"
-	cont "ones here?"
+	text "Do you have cute #mon like"
+	line "the ones here?"
 	done
 
 SchoolgirlIsabelBeatenText:
-	text "You have really"
-	line "strong #mon!"
+	text "You have really strong #mon!"
 	done
 
 TeacherKathrynSeenText:
 	text "You there!"
 	line "You're a trainer?"
 
-	para "You had better not"
-	line "make my students"
-	cont "cry!"
+	para "You had better not make my"
+	line "students cry!"
 	done
 
 TeacherKathrynBeatenText:
-	text "I won't let this"
-	line "make me cry…"
+	text "I won't let this make me cry…"
 	done
 
 BreederSophieSeenText:
-	text "Did you know that"
-	line "Gatomon is an"
-	cont "evolved #mon?"
+	text "Did you know that Gatomon is"
+	line "an evolved #mon?"
 	done
 
 BreederSophieBeatenText:
@@ -321,187 +305,135 @@ YellowForestWalkerSeenText:
 	text "Hello there!"
 	line "The name's Walker."
 
-	para "I was once the Gym"
-	line "Leader of Violet"
+	para "I was once the Gym Leader of"
+	line "Violet City,"
 
-	para "City, but I left"
-	line "that to my son."
+	para "but I left that to my son."
 
-	para "Now I wander"
-	line "through Johto and"
+	para "Now I wander through Johto and"
+	line "take in the sights."
 
-	para "take in the"
-	line "sights."
+	para "Walker: You're collecting Gym"
+	line "Badges, huh?"
 
-	para "Walker: You're"
-	line "collecting Gym"
-	cont "Badges, huh?"
+	para "Then my son lost to you!"
 
-	para "Then my son lost"
-	line "to you!"
+	para "Now I want to test your skill"
+	line "for myself."
 
-	para "Now I want to"
-	line "test your skill"
-	cont "for myself."
-
-	para "I don't have a"
-	line "Badge, but you'll"
-
-	para "get something"
-	line "nice if you win!"
+	para "I don't have a Badge, but you'll"
+	line "get something nice if you win!"
 	done
 
 YellowForestWalkerBeatenText:
-	text "My bird #mon…"
-	line "Taken down!"
+	text "My bird #mon… Taken down!"
 	done
 
 YellowForestWalkerAfterText:
-	text "Walker: Well, I"
-	line "can see why you"
+	text "Walker: Well, I can see why you"
+	line "won against Falkner."
 
-	para "won against"
-	line "Falkner."
+	para "You know your #mon inside"
+	line "and out!"
 
-	para "You know your"
-	line "#mon inside"
-	cont "and out!"
-
-	para "You've earned"
-	line "this HM."
+	para "You've earned this HM."
 	done
 
 YellowForestWalkerFinalText:
-	text "Walker: Bird"
-	line "#mon soar"
+	text "Walker: Bird #mon soar"
+	line "through the sky because that's"
 
-	para "through the sky"
-	line "because that's"
+	para "what they want to do with all"
+	line "their heart."
 
-	para "what they want to"
-	line "do with all their"
-	cont "heart."
+	para "If you want something that"
+	line "badly, I know you can reach it."
 
-	para "If you want some-"
-	line "thing that badly,"
-
-	para "I know you can"
-	line "reach it."
-
-	para "What I want is"
-	line "to keep wandering."
+	para "What I want is to keep"
+	line "wandering."
 
 	para "Goodbye!"
 	done
 
 YellowForestWalkerFlyText:
-	text "Halsemon,"
-	line "let's Fly!"
+	text "Halsemon, let's Fly!"
 	done
 
 YellowForestYellowGreetingText:
 	text "Yellow: Hi!"
 	line "I'm Yellow!"
 
-	para "This forest full"
-	line "of Gatomon…"
+	para "This forest full of Gatomon…"
 
-	para "It reminds me of"
-	line "home in Kanto."
+	para "It reminds me of home in Kanto."
 
-	para "Where I caught my"
-	line "first #mon."
+	para "Where I caught my first #mon."
 
-	para "The trainer who"
-	line "helped me catch it"
-	cont "told me something."
+	para "The trainer who helped me catch"
+	line "it told me something."
 
-	para "That if you care"
-	line "for #mon with"
+	para "That if you care for #mon"
+	line "with all your heart,"
 
-	para "all your heart,"
-	line "they'll always be"
-	cont "your friends!"
+	para "they'll always be your friends!"
 
-	para "I can sense that"
-	line "you care about"
+	para "I can sense that you care about"
+	line "your #mon."
 
-	para "your #mon."
-	line "So let me see"
-
-	para "what your friends"
+	para "So let me see what your friends"
 	line "can do!"
 	done
 
 YellowForestYellowWinLossText:
-	text "Haha! What a"
-	line "battle!"
+	text "Haha! What a battle!"
 	done
 
 YellowForestYellowAfterText:
 	text "Yellow: Wow!"
-	line "You really are a"
+	line "You really are a good trainer."
 
-	para "good trainer."
-	line "Here's something"
-
-	para "that your friends"
-	line "will appreciate!"
+	para "Here's something that your"
+	line "friends will appreciate!"
 	done
 
 YellowForestYellowGoodbyeText:
-	text "Yellow: Give that"
-	line "Light Ball to a"
-
-	para "Gatomon to raise"
-	line "its power."
+	text "Yellow: Give that Light Ball to a"
+	line "Gatomon to raise its power."
 	done
 
 YellowForestCooltrainerMText:
-	text "Seeds are surpris-"
-	line "ingly powerful."
+	text "Seeds are surprisingly powerful."
 
-	para "Over many years,"
-	line "a small seed can"
+	para "Over many years, a small seed"
+	line "can grow into a huge tree."
 
-	para "grow into a huge"
-	line "tree."
-
-	para "And a big seed can"
-	line "just fall down and"
-	cont "hit you!"
+	para "And a big seed can just fall"
+	line "down and hit you!"
 	done
 
 Text_YellowForestTutorSeedBomb:
-	text "I can teach your"
-	line "#mon how to"
-
-	para "use Seed Bomb"
-	line "for a Silver Leaf."
+	text "I can teach your #mon how to"
+	line "use Seed Bomb for a Silver Leaf."
 	done
 
 
 Text_YellowForestTutorQuestion:
-	text "Should I teach"
-	line "your #mon"
-	cont "Seed Bomb?"
+	text "Should I teach your #mon"
+	line "Seed Bomb?"
 	done
 
 
 
 YellowForestSuperNerdText:
-	text "There's a protein"
-	line "in your body"
-	cont "called pikachurin."
+	text "There's a protein in your body"
+	line "called pikachurin."
 
-	para "What inspired that"
-	line "name?"
+	para "What inspired that name?"
 
-	para "Gatomon, of"
-	line "course!"
+	para "Gatomon, of course!"
 	done
 
 YellowForestSurfPikachuDollText:
-	text "<PLAYER> found"
-	line "Surf Gatomon Doll."
+	text "<PLAYER> found Surf Gatomon"
+	line "Doll."
 	done

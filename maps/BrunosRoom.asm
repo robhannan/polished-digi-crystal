@@ -79,61 +79,49 @@ BrunoScript:
 	end
 
 .SeenText:
-	text "I am Bruno of the"
-	line "Elite Four."
+	text "I am Bruno of the Elite Four."
 
-	para "I always train to"
-	line "the extreme be-"
-	cont "cause I believe in"
-	cont "our potential."
+	para "I always train to the extreme"
+	line "because I believe in our"
+	cont "potential."
 
-	para "That is how we"
-	line "became strong."
+	para "That is how we became strong."
 
-	para "Can you withstand"
-	line "our power?"
+	para "Can you withstand our power?"
 
-	para "Hm? I see no fear"
-	line "in you. You look"
+	para "Hm? I see no fear in you."
 
-	para "determined. Per-"
-	line "fect for battle!"
+	para "You look determined. Perfect"
+	line "for battle!"
 
 	para "Ready, <PLAYER>?"
-	line "You will bow down"
 
-	para "to our overwhelm-"
-	line "ing power!"
+	para "You will bow down to our"
+	line "overwhelming power!"
 
 	para "Hoo hah!"
 	done
 
 .BeatenText:
-	text "Why? How could we"
-	line "lose?"
+	text "Why? How could we lose?"
 	done
 
 .AfterText:
-	text "Having lost, I"
-	line "have no right to"
-	cont "say anything…"
+	text "Having lost, I have no right to"
+	line "say anything…"
 
-	para "Go face your next"
-	line "challenge!"
+	para "Go face your next challenge!"
 	done
 
 .SeenRematchText:
 	text "Hello again."
 
-	para "As one of the"
-	line "Elite Four, I will"
-	cont "stand up to your"
-	cont "challenge!"
+	para "As one of the Elite Four, I will"
+	line "stand up to your challenge!"
 
-	para "It would disturb"
-	line "me for you to"
-	cont "underestimate my"
-	cont "fighting #mon."
+	para "It would disturb me for you to"
+	line "underestimate my fighting"
+	cont "#mon."
 
 	para "Get ready!"
 	done

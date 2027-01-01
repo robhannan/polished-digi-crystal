@@ -54,12 +54,11 @@ CeladonUniversity2FCooltrainerfScript:
 	jumpthisopenedtext
 
 .Text5:
-	text "Antidotes cure"
-	line "poison in #-"
-	cont "mon, but a person"
+	text "Antidotes cure poison in"
+	line "#mon,"
 
-	para "would get sick"
-	line "by drinking one."
+	para "but a person would get sick by"
+	line "drinking one."
 	done
 
 .NoRoomForAntidote:
@@ -67,96 +66,79 @@ CeladonUniversity2FCooltrainerfScript:
 	giveitem_unsafe FRESH_WATER
 	jumpthisopenedtext
 
-	text "Oh… Keep your"
-	line "Fresh Water then…"
+	text "Oh… Keep your Fresh Water"
+	line "then…"
 	done
 
 .Text1:
 	text "Wow, I'm thirsty!"
 
-	para "But I don't have"
-	line "change for the"
-	cont "vending machines…"
+	para "But I don't have change for the"
+	line "vending machines…"
 
-	para "Do you have any"
-	line "Fresh Water?"
+	para "Do you have any Fresh Water?"
 	done
 
 .Text2:
-	text "Give away a"
-	line "Fresh Water?"
+	text "Give away a Fresh Water?"
 	done
 
 .Text3:
-	text "<PLAYER> gave away"
-	line "the Fresh Water."
+	text "<PLAYER> gave away the"
+	line "Fresh Water."
 	done
 
 .Text4:
-	text "Thank you so much!"
-	line "Here, take this!"
+	text "Thank you so much! Here,"
+	line "take this!"
 	done
 
 .Text6:
-	text "Oh… But I'm so"
-	line "thirsty…"
+	text "Oh… But I'm so thirsty…"
 	done
 
 CeladonUniversity2FCooltrainermText:
-	text "The cafeteria gets"
-	line "pretty crowded,"
+	text "The cafeteria gets pretty"
+	line "crowded,"
 
-	para "so I prefer to eat"
-	line "in the hall."
+	para "so I prefer to eat in the hall."
 	done
 
 CeladonUniversity2FYoungster1Text:
-	text "I failed the"
-	line "Hyper Test again…"
+	text "I failed the Hyper Test again…"
 
-	para "But I won't"
-	line "give up!"
+	para "But I won't give up!"
 	done
 
 CeladonUniversity2FCowgirlText:
-	text "My class is going"
-	line "on a field trip to"
-	cont "the Safari Zone!"
+	text "My class is going on a field trip"
+	line "to the Safari Zone!"
 	done
 
 CeladonUniversity2FBug_catcherText:
-	text "Prof.Willow sends"
-	line "his assistants to"
+	text "Prof.Willow sends his assistants"
+	line "to wander all over the city"
 
-	para "wander all over"
-	line "the city and study"
-
-	para "the #mon that"
+	para "and study the #mon that"
 	line "live here."
 	done
 
 CeladonUniversity2FLassText:
-	text "In addition to"
-	line "being the Celadon"
-	cont "Gym Leader,"
+	text "In addition to being the Celadon"
+	line "Gym Leader,"
 
-	para "Erika was top of"
-	line "her class here at"
-	cont "the university."
+	para "Erika was top of her class here"
+	line "at the university."
 
-	para "I wish I was as"
-	line "cool as her."
+	para "I wish I was as cool as her."
 	done
 
 CeladonUniversity2FYoungster2Text:
-	text "Prof.Westwood is a"
-	line "little eccentric."
+	text "Prof.Westwood is a little"
+	line "eccentric."
 
-	para "Sometimes he apol-"
-	line "ogizes to his"
-
-	para "ancestors' por-"
-	line "traits."
+	para "Sometimes he apologizes to his"
+	line "ancestors' portraits."
 	done
 
 CeladonUniversity2FCafeteriaSignText:
@@ -172,8 +154,7 @@ CeladonUniversity2FPoolSignText:
 	done
 
 CeladonUniversity2FWillowsOfficeSignText:
-	text "Prof.Willow's"
-	line "Office"
+	text "Prof.Willow's Office"
 	done
 
 CeladonUniversity2FNursesOfficeSignText:
@@ -182,8 +163,7 @@ CeladonUniversity2FNursesOfficeSignText:
 	done
 
 CeladonUniversity2FWestwoodsOfficeSignText:
-	text "Prof.Westwood's"
-	line "Office"
+	text "Prof.Westwood's Office"
 	done
 
 CeladonUniversity2FMagikarpSign:
@@ -194,8 +174,7 @@ CeladonUniversity2FMagikarpSign:
 	closepokepic
 	jumpthistext
 
-	text "A Swimmon is"
-	line "swimming around."
+	text "A Swimmon is swimming around."
 	done
 
 CeladonUniversity2FCuboneSign:
@@ -205,7 +184,6 @@ CeladonUniversity2FCuboneSign:
 	closepokepic
 	jumpthistext
 
-	text "It's the Thick Club"
-	line "and skull helmet"
-	cont "of a Hawkmon."
+	text "It's the Thick Club and skull"
+	line "helmet of a Hawkmon."
 	done

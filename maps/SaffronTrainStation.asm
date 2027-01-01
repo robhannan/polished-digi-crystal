@@ -60,19 +60,14 @@ SaffronMagnetTrainStationGymGuideScript:
 	iftrue_jumptextfaceplayer SaffronMagnetTrainStationGymGuideText_ReturnedMachinePart
 	jumpthistextfaceplayer
 
-	text "The Magnet Train"
-	line "is a super modern"
+	text "The Magnet Train is a super"
+	line "modern rail liner that uses"
 
-	para "rail liner that"
-	line "uses electricity"
+	para "electricity and magnets to"
+	line "attain incredible speed."
 
-	para "and magnets to"
-	line "attain incredible"
-	cont "speed."
-
-	para "However, if there"
-	line "isn't any elec-"
-	cont "tricity…"
+	para "However, if there isn't"
+	line "any electricity…"
 	done
 
 SaffronMagnetTrainStationOfficerApproachTrainDoorMovement:
@@ -110,75 +105,63 @@ SaffronMagnetTrainStationPlayerLeaveTrainAndEnterStationMovement:
 	step_end
 
 SaffronMagnetTrainStationOfficerTrainIsntOperatingText:
-	text "I'm sorry, but the"
-	line "Magnet Train isn't"
-	cont "operating now."
+	text "I'm sorry, but the Magnet Train"
+	line "isn't operating now."
 	done
 
 SaffronMagnetTrainStationOfficerAreYouComingOnBoardText:
-	text "We'll soon depart"
-	line "for Goldenrod."
+	text "We'll soon depart for Goldenrod."
 
-	para "Are you coming on"
-	line "board?"
+	para "Are you coming on board?"
 	done
 
 SaffronMagnetTrainStationOfficerRightThisWayText:
-	text "May I see your"
-	line "rail pass, please?"
+	text "May I see your rail pass,"
+	line "please?"
 
-	para "OK. Right this"
-	line "way, please."
+	para "OK. Right this way, please."
 	done
 
 SaffronMagnetTrainStationOfficerYouDontHaveAPassText:
-	text "Sorry, but you"
-	line "don't have a pass."
+	text "Sorry, but you don't have"
+	line "a pass."
 	done
 
 SaffronMagnetTrainStationOfficerHopeToSeeYouAgainText:
-	text "We hope to see you"
-	line "again."
+	text "We hope to see you again."
 	done
 
 SaffronMagnetTrainStationOfficerArrivedInSaffronText:
-	text "We have arrived in"
-	line "Saffron."
+	text "We have arrived in Saffron."
 
-	para "We hope to see you"
-	line "again."
+	para "We hope to see you again."
 	done
 
 
 SaffronMagnetTrainStationGymGuideText_ReturnedMachinePart:
 	text "Whew…"
 
-	para "How many times"
-	line "have I gone back"
+	para "How many times have I"
+	line "gone back"
 
-	para "and forth between"
-	line "Kanto and Johto?"
+	para "and forth between Kanto"
+	line "and Johto?"
 	done
 
 SaffronMagnetTrainStationTeacherText:
-	text "Before the Magnet"
-	line "Train Station was"
+	text "Before the Magnet Train Station"
+	line "was built,"
 
-	para "built, there was a"
-	line "house there."
+	para "there was a house there."
 
-	para "A little girl"
-	line "named Copycat used"
-	cont "to live there."
+	para "A little girl named Copycat used"
+	line "to live there."
 	done
 
 SaffronMagnetTrainStationLassText:
-	text "Hi. Do you have a"
-	line "rail pass? I have"
+	text "Hi. Do you have a rail pass? I"
+	line "have one. All the people"
 
-	para "one. All the peo-"
-	line "ple in Saffron who"
-
-	para "ride the Magnet"
+	para "in Saffron who ride the Magnet"
 	line "Train have passes."
 	done

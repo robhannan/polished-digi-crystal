@@ -67,108 +67,84 @@ MagikarpLengthRaterScript:
 .TooShort:
 	jumpthisopenedtext
 
-	text "Wow! This one is"
-	line "outstanding!"
+	text "Wow! This one is outstanding!"
 
-	para "…I wish I could"
-	line "say that, but I've"
-
-	para "seen a bigger one"
-	line "before."
+	para "…I wish I could say that, but"
+	line "I've seen a bigger one before."
 	done
 
 .Refused:
 	jumpthisopenedtext
 
-	text "Oh… So you didn't"
-	line "get one good"
+	text "Oh… So you didn't get one good"
+	line "enough to show me?"
 
-	para "enough to show me?"
-	line "Maybe next time."
+	para "Maybe next time."
 	done
 
 MagikarpLengthRaterText_LakeOfRageHistory:
-	text "Lake of Rage is"
-	line "actually a crater"
+	text "Lake of Rage is actually a"
+	line "crater made"
 
-	para "made by rampaging"
-	line "Gyarados."
+	para "by rampaging Gyarados."
 
-	para "The crater filled"
-	line "up with rainwater"
+	para "The crater filled up with"
+	line "rainwater"
 
-	para "and the lake was"
-	line "formed."
+	para "and the lake was formed."
 
-	para "That's the story"
-	line "passed on from my"
+	para "That's the story passed"
 
-	para "Grandpa's great-"
-	line "great-grandpa."
+	para "on from my Grandpa's"
+	line "great-great-grandpa."
 
-	para "It used to be that"
-	line "you could catch"
+	para "It used to be that you could"
+	line "catch lively Swimmon there, but…"
 
-	para "lively Swimmon"
-	line "there, but…"
-
-	para "I don't understand"
-	line "what's happening."
+	para "I don't understand what's"
+	line "happening."
 	done
 
 MagikarpLengthRaterText_MenInBlack:
-	text "The lake hasn't"
-	line "been normal since"
+	text "The lake hasn't been normal"
+	line "since those"
 
-	para "those men wearing"
-	line "black arrived."
+	para "men wearing black arrived."
 	done
 
 MagikarpLengthRaterText_WorldsLargestMagikarp:
-	text "Lake of Rage is"
-	line "back to normal."
+	text "Lake of Rage is back to normal."
 
-	para "The Swimmon have"
-	line "returned."
+	para "The Swimmon have returned."
 
-	para "I may yet realize"
-	line "my dream of see-"
-	cont "ing the world's"
-	cont "largest Swimmon."
+	para "I may yet realize my dream of"
+	line "seeing the world's largest"
+	cont "Swimmon."
 
-	para "Do you have a Rod?"
-	line "Please help me if"
-	cont "you do."
+	para "Do you have a Rod? Please help"
+	line "me if you do."
 	done
 
 MagikarpLengthRaterText_YouHaveAMagikarp:
-	text "Ah, you have a"
-	line "Swimmon! Let's"
-
-	para "see how big that"
-	line "baby is."
+	text "Ah, you have a Swimmon! Let's"
+	line "see how big that baby is."
 	done
 
 MagikarpLengthRaterText_Memento:
-	text "Wow! This one is"
-	line "outstanding!"
+	text "Wow! This one is outstanding!"
 
-	para "I tip my hat to"
-	line "you!"
+	para "I tip my hat to you!"
 
-	para "Take this as a"
-	line "memento!"
+	para "Take this as a memento!"
 	done
 
 MagikarpLengthRaterText_Bonus:
-	text "The record is the"
-	line "important thing."
+	text "The record is the important"
+	line "thing."
 
-	para "Think of that as"
-	line "a bonus!"
+	para "Think of that as a bonus!"
 	done
 
 MagikarpLengthRaterText_NotMagikarp:
-	text "What? That's not a"
-	line "Swimmon!"
+	text "What? That's not a Swimmon!"
 	done

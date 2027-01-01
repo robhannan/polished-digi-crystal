@@ -24,28 +24,23 @@ PokemonJournalBlaineScript:
 
 	text "#mon Journal"
 
-	para "Special Feature:"
-	line "Leader Blaine!"
+	para "Special Feature: Leader Blaine!"
 
-	para "Blaine is said to"
-	line "only remove his"
+	para "Blaine is said to only remove"
+	line "his shades"
 
-	para "shades when he is"
-	line "thinking up new"
-	cont "riddles."
+	para "when he is thinking up"
+	line "new riddles."
 	done
 
 CinnabarPokeCenter1FCooltrainerfText:
-	text "Cinnabar Gym's"
-	line "Blaine apparently"
+	text "Cinnabar Gym's Blaine"
+	line "apparently lives alone"
 
-	para "lives alone in the"
-	line "Seafoam Islands"
-	cont "cave…"
+	para "in the Seafoam Islands cave…"
 	done
 
 CinnabarPokeCenter1FFisherText:
-	text "It's been a year"
-	line "since the volcano"
-	cont "erupted."
+	text "It's been a year since the"
+	line "volcano erupted."
 	done

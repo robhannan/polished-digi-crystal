@@ -17,18 +17,16 @@ CeruleanPoliceStation_MapScriptHeader:
 	pokemon_event  3,  5, FLORAMON, SPRITEMOVEDATA_POKEMON, -1, PAL_MON_RED_BROWN, CeruleanDiglettText, -1
 
 CeruleanPoliceStationFishingGuruText:
-	text "I heard that some"
-	line "shady character is"
-	cont "skulking about."
+	text "I heard that some shady"
+	line "character is skulking about."
 
-	para "I won't stand for"
-	line "it if he turns out"
-	cont "to be a thief."
+	para "I won't stand for it if he turns"
+	line "out to be a thief."
 	done
 
 CeruleanPoliceStationPokefanFText:
-	text "We were held up by"
-	line "robbers before."
+	text "We were held up by robbers"
+	line "before."
 	done
 
 CeruleanDiglettText:

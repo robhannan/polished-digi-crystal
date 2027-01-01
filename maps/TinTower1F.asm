@@ -181,30 +181,25 @@ TinTower1FSage4Script:
 	iftruefwd .FoughtHoOh
 	jumpthistextfaceplayer
 
-	text "Zhuqiaomon appears"
-	line "to have descended"
+	text "Zhuqiaomon appears to have"
+	line "descended upon this,"
 
-	para "upon this, the"
-	line "Bell Tower!"
+	para "the Bell Tower!"
 	done
 
 .FoughtHoOh:
 	jumpthistextfaceplayer
 
-	text "The legendary"
-	line "#mon are said"
+	text "The legendary #mon are said"
+	line "to embody three powers…"
 
-	para "to embody three"
-	line "powers…"
+	para "The lightning that struck"
+	line "the tower."
 
-	para "The lightning that"
-	line "struck the tower."
+	para "The fire that burned the tower."
 
-	para "The fire that"
-	line "burned the tower."
-
-	para "And the rain that"
-	line "put out the fire…"
+	para "And the rain that put out"
+	line "the fire…"
 	done
 
 TinTower1FSage5Script:
@@ -236,24 +231,21 @@ TinTower1FSage5Script:
 .FoughtHoOh:
 	jumpthisopenedtext
 
-	text "When the legendary"
-	line "#mon appeared…"
+	text "When the legendary #mon"
+	line "appeared…"
 
-	para "They struck terror"
-	line "in those who saw"
-	cont "their rise."
+	para "They struck terror in those who"
+	line "saw their rise."
 
 	para "And…"
 
-	para "Some even took to"
-	line "futile attacks."
+	para "Some even took to futile"
+	line "attacks."
 
-	para "The legendary"
-	line "#mon, knowing"
+	para "The legendary #mon, knowing"
+	line "their own power, fled,"
 
-	para "their own power,"
-	line "fled, ignoring the"
-	cont "frightened people."
+	para "ignoring the frightened people."
 	done
 
 TinTower1FSage6Script:
@@ -261,35 +253,27 @@ TinTower1FSage6Script:
 	iftruefwd .FoughtHoOh
 	jumpthistextfaceplayer
 
-	text "I believe you are"
-	line "being tested."
+	text "I believe you are being tested."
 
-	para "Free your mind"
-	line "from uncertainty,"
-	cont "and advance."
+	para "Free your mind from uncertainty,"
+	line "and advance."
 	done
 
 .FoughtHoOh:
 	jumpthistextfaceplayer
 
-	text "Of the legendary"
-	line "#mon, Baihumon"
+	text "Of the legendary #mon,"
 
-	para "is said to be the"
-	line "closest to"
-	cont "Zhuqiaomon."
+	para "Baihumon is said to be the"
+	line "closest to Zhuqiaomon."
 
-	para "I hear there may"
-	line "also be a link to"
+	para "I hear there may also be a link"
+	line "to #mon known as Unown."
 
-	para "#mon known as"
-	line "Unown."
+	para "The #mon Unown must be"
+	line "sharing a cooperative bond"
 
-	para "The #mon Unown"
-	line "must be sharing a"
-
-	para "cooperative bond"
-	line "with Baihumon."
+	para "with Baihumon."
 	done
 
 TinTower1FEusineAfterHoOhScript:
@@ -399,62 +383,49 @@ TinTower1FSage3EntersMovement:
 	step_end
 
 TinTowerEusineSuicuneText:
-	text "Eusine: Awesome!"
-	line "Too awesome, even!"
+	text "Eusine: Awesome! Too awesome,"
+	line "even!"
 
-	para "I've never seen a"
-	line "battle that great."
+	para "I've never seen a battle"
+	line "that great."
 
-	para "That was truly"
-	line "inspiring to see."
+	para "That was truly inspiring to see."
 
-	para "Baihumon was"
-	line "tough, but you"
-	cont "were even"
+	para "Baihumon was tough,"
 
-	para "more incredible,"
-	line "<PLAYER>."
+	para "but you were even more"
+	line "incredible, <PLAYER>."
 
-	para "I heard Baihumon's"
-	line "mystic power"
+	para "I heard Baihumon's mystic power"
 
-	para "summons a rainbow-"
-	line "colored #mon."
+	para "summons a rainbow-colored"
+	line "#mon."
 
 	para "Maybe, just maybe,"
-	line "what went on today"
 
-	para "will cause that"
-	line "#mon to appear."
+	para "what went on today will cause"
+	line "that #mon to appear."
 
-	para "I'm going to study"
-	line "the legends more."
+	para "I'm going to study the"
+	line "legends more."
 
-	para "Thanks for showing"
-	line "me that fantastic"
-	cont "battle."
+	para "Thanks for showing me that"
+	line "fantastic battle."
 
 	para "Later, <PLAYER>!"
 	done
 
 TinTower1FSage1Text:
-	text "According to"
-	line "legend…"
+	text "According to legend…"
 
-	para "When the souls of"
-	line "#mon and humans"
+	para "When the souls of #mon and"
+	line "humans commune,"
 
-	para "commune, from the"
-	line "heavens descends a"
+	para "from the heavens descends a"
+	line "#mon of rainbow colors…"
 
-	para "#mon of rainbow"
-	line "colors…"
-
-	para "Could it mean the"
-	line "legendary #mon"
-
-	para "are testing us"
-	line "humans?"
+	para "Could it mean the legendary"
+	line "#mon are testing us humans?"
 	done
 
 TinTower1FSage2Text:
@@ -465,56 +436,45 @@ else
 endc
 	line "Tower burned down,"
 
-	para "three nameless"
-	line "#mon were said"
+	para "three nameless #mon were"
+	line "said to have perished."
 
-	para "to have perished."
-	line "It was tragic."
+	para "It was tragic."
 
 	para "However…"
 
-	para "A rainbow-colored"
-	line "#mon…"
+	para "A rainbow-colored #mon…"
 
 	para "In other words…"
 
-	para "Zhuqiaomon"
-	line "descended from the"
-	cont "sky and"
+	para "Zhuqiaomon descended from the"
+	line "sky and gave new life"
 
-	para "gave new life to"
-	line "the three #mon."
+	para "to the three #mon."
 
 	para "They are…"
 
-	para "Baihumon, Entei"
-	line "and Raikou."
+	para "Baihumon, Entei and Raikou."
 
-	para "That is what they"
-	line "say."
+	para "That is what they say."
 	done
 
 TinTower1FSage3Text:
-	text "The two towers are"
-	line "said to have been"
+	text "The two towers are said to"
+	line "have been built"
 
-	para "built to foster"
-	line "friendship and"
+	para "to foster friendship and hope"
+	line "between #mon and people."
 
-	para "hope between #-"
-	line "mon and people."
+	para "That was 700 years ago,"
 
-	para "That was 700 years"
-	line "ago, but the ideal"
-
-	para "still remains"
+	para "but the ideal still remains"
 	line "important today."
 	done
 
 
 TinTower1FSage5Text1:
-	text "This will protect"
-	line "you. Take it."
+	text "This will protect you. Take it."
 	done
 
 
@@ -522,33 +482,27 @@ TinTower1FSage5Text1:
 TinTowerEusineHoOhText:
 	text "I knew it."
 
-	para "I knew you'd get"
-	line "to see the #mon"
+	para "I knew you'd get to see"
+	line "the #mon"
 
-	para "of rainbow colors,"
-	line "<PLAYER>."
+	para "of rainbow colors, <PLAYER>."
 
-	para "It happened just"
-	line "as I envisioned."
+	para "It happened just as I"
+	line "envisioned."
 
-	para "My research isn't"
-	line "bad, I might say."
+	para "My research isn't bad, I"
+	line "might say."
 
-	para "I'm going to keep"
-	line "studying #mon"
+	para "I'm going to keep studying"
+	line "#mon"
 
-	para "to become a famous"
-	line "#Maniac!"
+	para "to become a famous #Maniac!"
 
-	para "If you're ever in"
-	line "Celadon City,"
+	para "If you're ever in Celadon City,"
+	line "will you say hi to my grandpa?"
 
-	para "will you say hi to"
-	line "my grandpa?"
-
-	para "I'm sure he would"
-	line "like the company"
-	cont "while I'm away."
+	para "I'm sure he would like the"
+	line "company while I'm away."
 
 	para "Later, <PLAYER>!"
 	done

@@ -1,7 +1,6 @@
 SECTION "_FruitBearingTreeText", ROMX
 _FruitBearingTreeText::
-	text "It's a fruit-"
-	line "bearing tree."
+	text "It's a fruit-bearing tree."
 	done
 
 SECTION "_HeyItsFruitText", ROMX
@@ -38,20 +37,17 @@ _ObtainedThreeFruitText::
 
 SECTION "_FruitPackIsFullText", ROMX
 _FruitPackIsFullText::
-	text "But the Bag is"
-	line "full…"
+	text "But the Bag is full…"
 	done
 
 SECTION "_NoApricornBoxText", ROMX
 _NoApricornBoxText::
-	text "But there's nothing"
-	line "to put it in…"
+	text "But there's nothing to put it in…"
 	done
 
 SECTION "_ApricornBoxIsFullText", ROMX
 _ApricornBoxIsFullText::
-	text "But the Apricorn"
-	line "Box is full…"
+	text "But the Apricorn Box is full…"
 	done
 
 SECTION "_PutAwayTheApricornText", ROMX
@@ -65,14 +61,12 @@ _PutAwayTheApricornText::
 
 SECTION "_NothingHereText", ROMX
 _NothingHereText::
-	text "There's nothing"
-	line "here…"
+	text "There's nothing here…"
 	done
 
 SECTION "_WantToUseMulchText", ROMX
 _WantToUseMulchText::
-	text "Want to use"
-	line "Mulch?"
+	text "Want to use Mulch?"
 	done
 
 SECTION "_UsedMulchText", ROMX
@@ -80,26 +74,22 @@ _UsedMulchText::
 	text "<PLAYER> used"
 	wrap "Mulch!"
 
-	para "The tree was"
-	line "fertilized!"
+	para "The tree was fertilized!"
 	done
 
 SECTION "_WhichApricornText", ROMX
 _WhichApricornText::
-	text "Which Apricorn"
-	line "should I use?"
+	text "Which Apricorn should I use?"
 	done
 
 SECTION "_HowManyShouldIMakeText", ROMX
 _HowManyShouldIMakeText::
-	text "How many should I"
-	line "make?"
+	text "How many should I make?"
 	done
 
 SECTION "_HowManyDoYouWantToSellText", ROMX
 _HowManyDoYouWantToSellText::
-	text "How many do you"
-	line "want to sell?"
+	text "How many do you want to sell?"
 	done
 
 SECTION "_RecoveredSomeHPText", ROMX
@@ -182,8 +172,7 @@ _OakTimeWokeUpText::
 	para "Zzz… Hm? Wha…?"
 	line "You woke me up!"
 
-	para "Will you check the"
-	line "clock for me?"
+	para "Will you check the clock for me?"
 	prompt
 
 SECTION "_OakTimeWhatTimeIsItText", ROMX
@@ -245,20 +234,19 @@ _OakTimeIsItText::
 
 SECTION "_NothingToChooseText", ROMX
 _NothingToChooseText::
-	text "There's nothing to"
-	line "choose."
+	text "There's nothing to choose."
 	prompt
 
 SECTION "_WhichSidePutOnText", ROMX
 _WhichSidePutOnText::
-	text "Which side do you"
-	line "want to put it on?"
+	text "Which side do you want to put"
+	line "it on?"
 	done
 
 SECTION "_WhichSidePutAwayText", ROMX
 _WhichSidePutAwayText::
-	text "Which side do you"
-	line "want to put away?"
+	text "Which side do you want to"
+	line "put away?"
 	done
 
 SECTION "_PutAwayTheDecoText", ROMX
@@ -271,8 +259,7 @@ _PutAwayTheDecoText::
 
 SECTION "_NothingToPutAwayText", ROMX
 _NothingToPutAwayText::
-	text "There's nothing to"
-	line "put away."
+	text "There's nothing to put away."
 	prompt
 
 SECTION "_SetUpTheDecoText", ROMX
@@ -296,8 +283,7 @@ _PutAwayAndSetUpText::
 
 SECTION "_AlreadySetUpText", ROMX
 _AlreadySetUpText::
-	text "That's already set"
-	line "up."
+	text "That's already set up."
 	prompt
 
 SECTION "_LookTownMapText", ROMX
@@ -307,20 +293,17 @@ _LookTownMapText::
 
 SECTION "_LookPikachuPosterText", ROMX
 _LookPikachuPosterText::
-	text "It's a poster of a"
-	line "cute Gatomon."
+	text "It's a poster of a cute Gatomon."
 	done
 
 SECTION "_LookClefairyPosterText", ROMX
 _LookClefairyPosterText::
-	text "It's a poster of a"
-	line "cute Veemon."
+	text "It's a poster of a cute Veemon."
 	done
 
 SECTION "_LookJigglypuffPosterText", ROMX
 _LookJigglypuffPosterText::
-	text "It's a poster of a"
-	line "cute Veemon."
+	text "It's a poster of a cute Veemon."
 	done
 
 SECTION "_LookAdorableDecoText", ROMX
@@ -341,8 +324,8 @@ DecoConsoleText::
 
 SECTION "_LookGiantDecoText", ROMX
 _LookGiantDecoText::
-	text "A giant doll! It's"
-	line "fluffy and cuddly."
+	text "A giant doll! It's fluffy"
+	line "and cuddly."
 	done
 
 SECTION "_MomHiHowAreYouText", ROMX
@@ -353,33 +336,30 @@ _MomHiHowAreYouText::
 
 SECTION "_MomFoundAnItemText", ROMX
 _MomFoundAnItemText::
-	text "I found a useful"
-	line "item shopping, so"
+	text "I found a useful item shopping,"
+	line "so"
 	prompt
 
 SECTION "_MomBoughtWithYourMoneyText", ROMX
 _MomBoughtWithYourMoneyText::
-	text "I bought it with"
-	line "your money. Sorry!"
+	text "I bought it with your money."
+	line "Sorry!"
 	prompt
 
 SECTION "_MomItsInPCText", ROMX
 _MomItsInPCText::
-	text "It's in your PC."
-	line "You'll like it!"
+	text "It's in your PC. You'll like it!"
 	done
 
 SECTION "_MomFoundADollText", ROMX
 _MomFoundADollText::
-	text "While shopping"
-	line "today, I saw this"
-	cont "adorable doll, so"
+	text "While shopping today, I saw this"
+	line "adorable doll, so"
 	prompt
 
 SECTION "_MomItsInYourRoomText", ROMX
 _MomItsInYourRoomText::
-	text "It's in your room."
-	line "You'll love it!"
+	text "It's in your room. You'll love it!"
 	done
 
 SECTION "_MonWasSentToText", ROMX
@@ -1073,8 +1053,7 @@ _BugCatchingContestTimeUpText::
 
 SECTION "_BugCatchingContestIsOverText", ROMX
 _BugCatchingContestIsOverText::
-	text "Announcer: The"
-	line "Contest is over!"
+	text "Announcer: The Contest is over!"
 	done
 
 SECTION "_RepelWoreOffText", ROMX
@@ -1099,15 +1078,13 @@ _JustSawSomeRareMonText::
 	text_ram wStringBuffer2
 	text "."
 
-	para "I'll call you if I"
-	line "see another rare"
-	cont "#mon, OK?"
+	para "I'll call you if I see another"
+	line "rare #mon, OK?"
 	prompt
 
 SECTION "_SavingRecordText", ROMX
 _SavingRecordText::
-	text "Saving record…"
-	line "Don't turn off!"
+	text "Saving record… Don't turn off!"
 	done
 
 SECTION "_NoCoinsText", ROMX
@@ -1117,14 +1094,13 @@ _NoCoinsText::
 
 SECTION "_NoCoinCaseText", ROMX
 _NoCoinCaseText::
-	text "You don't have a"
-	line "Coin Case."
+	text "You don't have a Coin Case."
 	prompt
 
 SECTION "_NPCTradeCableText", ROMX
 _NPCTradeCableText::
-	text "OK, connect the"
-	line "Game Link Cable."
+	text "OK, connect the Game Link"
+	line "Cable."
 	prompt
 
 SECTION "Text_NPCTraded", ROMX
@@ -1160,8 +1136,7 @@ _NPCTradeIntroText1::
 
 SECTION "_NPCTradeCancelText1", ROMX
 _NPCTradeCancelText1::
-	text "You don't want to"
-	line "trade? Aww…"
+	text "You don't want to trade? Aww…"
 	done
 
 SECTION "_NPCTradeWrongText1", ROMX
@@ -1192,8 +1167,7 @@ _NPCTradeAfterText1::
 
 SECTION "_NPCTradeIntroText2", ROMX
 _NPCTradeIntroText2::
-	text "Hi, I'm looking"
-	line "for this #mon."
+	text "Hi, I'm looking for this #mon."
 
 	para "If you have"
 	wrap ""
@@ -1207,11 +1181,9 @@ _NPCTradeIntroText2::
 
 SECTION "_NPCTradeCancelText2", ROMX
 _NPCTradeCancelText2::
-	text "You don't have"
-	line "one either?"
+	text "You don't have one either?"
 
-	para "Gee, that's really"
-	line "disappointing…"
+	para "Gee, that's really disappointing…"
 	done
 
 SECTION "_NPCTradeWrongText2", ROMX
@@ -1259,8 +1231,8 @@ _NPCTradeIntroText3::
 
 SECTION "_NPCTradeCancelText3", ROMX
 _NPCTradeCancelText3::
-	text "You don't want to"
-	line "trade? Oh, darn…"
+	text "You don't want to trade?"
+	line "Oh, darn…"
 	done
 
 SECTION "_NPCTradeWrongText3", ROMX
@@ -1270,8 +1242,8 @@ _NPCTradeWrongText3::
 	text_ram wStringBuffer1
 	text "."
 
-	para "Please trade with"
-	line "me if you get one."
+	para "Please trade with me if you"
+	line "get one."
 	done
 
 SECTION "_NPCTradeCompleteText3", ROMX
@@ -1306,43 +1278,38 @@ SECTION "_NPCTradeAfterText4", ROMX
 _NPCTradeAfterText4::
 	text "Trading is so odd…"
 
-	para "I still have a lot"
-	line "to learn about it."
+	para "I still have a lot to learn"
+	line "about it."
 	done
 
 SECTION "_MomLeavingText1", ROMX
 _MomLeavingText1::
-	text "Wow, that's a cute"
-	line "#mon."
+	text "Wow, that's a cute #mon."
 
-	para "Where did you get"
-	line "it?"
+	para "Where did you get it?"
 
 	para "…"
 
-	para "So, you're leaving"
-	line "on an adventure…"
+	para "So, you're leaving on an"
+	line "adventure…"
 
 	para "OK!"
 	line "I'll help too."
 
-	para "But what can I do"
-	line "for you?"
+	para "But what can I do for you?"
 
-	para "I know! I'll save"
-	line "money for you."
+	para "I know! I'll save money for you."
 
-	para "On a long journey,"
-	line "money's important."
+	para "On a long journey, money's"
+	line "important."
 
-	para "Do you want me to"
-	line "save your money?"
+	para "Do you want me to save"
+	line "your money?"
 	done
 
 SECTION "_MomLeavingText2", ROMX
 _MomLeavingText2::
-	text "OK, I'll take care"
-	line "of your money."
+	text "OK, I'll take care of your money."
 
 	para "………………"
 	prompt
@@ -1351,78 +1318,67 @@ SECTION "_MomLeavingText3", ROMX
 _MomLeavingText3::
 	text "Be careful."
 
-	para "#mon are your"
-	line "friends. You need"
-	cont "to work as a team."
+	para "#mon are your friends. You"
+	line "need to work as a team."
 
 	para "Now, go on!"
 	done
 
 SECTION "_MomIsThisAboutYourMoneyText", ROMX
 _MomIsThisAboutYourMoneyText::
-	text "Hi! Welcome home!"
-	line "You're trying very"
-	cont "hard, I see."
+	text "Hi! Welcome home! You're trying"
+	line "very hard, I see."
 
-	para "I've kept your"
-	line "room tidy."
+	para "I've kept your room tidy."
 
-	para "Or is this about"
-	line "your money?"
+	para "Or is this about your money?"
 	done
 
 SECTION "_MomBankWhatDoYouWantToDoText", ROMX
 _MomBankWhatDoYouWantToDoText::
-	text "What do you want"
-	line "to do?"
+	text "What do you want to do?"
 	done
 
 SECTION "_MomStoreMoneyText", ROMX
 _MomStoreMoneyText::
-	text "How much do you"
-	line "want to save?"
+	text "How much do you want to save?"
 	done
 
 SECTION "_MomTakeMoneyText", ROMX
 _MomTakeMoneyText::
-	text "How much do you"
-	line "want to take?"
+	text "How much do you want to take?"
 	done
 
 SECTION "_MomSaveMoneyText", ROMX
 _MomSaveMoneyText::
-	text "Do you want to"
-	line "save some money?"
+	text "Do you want to save some"
+	line "money?"
 	done
 
 SECTION "_MomHaventSavedThatMuchText", ROMX
 _MomHaventSavedThatMuchText::
-	text "You haven't saved"
-	line "that much."
+	text "You haven't saved that much."
 	prompt
 
 SECTION "_MomNotEnoughRoomInWalletText", ROMX
 _MomNotEnoughRoomInWalletText::
-	text "You can't take"
-	line "that much."
+	text "You can't take that much."
 	prompt
 
 SECTION "_MomInsufficientFundsInWalletText", ROMX
 _MomInsufficientFundsInWalletText::
-	text "You don't have"
-	line "that much."
+	text "You don't have that much."
 	prompt
 
 SECTION "_MomNotEnoughRoomInBankText", ROMX
 _MomNotEnoughRoomInBankText::
-	text "You can't save"
-	line "that much."
+	text "You can't save that much."
 	prompt
 
 SECTION "_MomStartSavingMoneyText", ROMX
 _MomStartSavingMoneyText::
-	text "OK, I'll save your"
-	line "money. Trust me!"
+	text "OK, I'll save your money."
+	line "Trust me!"
 
 	para "<PLAYER>, stick"
 	wrap "with it!"
@@ -1430,8 +1386,8 @@ _MomStartSavingMoneyText::
 
 SECTION "_MomStoredMoneyText", ROMX
 _MomStoredMoneyText::
-	text "Your money's safe"
-	line "here! Get going!"
+	text "Your money's safe here!"
+	line "Get going!"
 	done
 
 SECTION "_MomTakenMoneyText", ROMX
@@ -1442,95 +1398,80 @@ _MomTakenMoneyText::
 
 SECTION "_MomJustDoWhatYouCanText", ROMX
 _MomJustDoWhatYouCanText::
-	text "Just do what"
-	line "you can."
+	text "Just do what you can."
 	done
 
 SECTION "_DayCareManIntroText", ROMX
 _DayCareManIntroText::
-	text "I'm the Day-Care"
-	line "Man. Want me to"
-	cont "raise a #mon?"
+	text "I'm the Day-Care Man. Want me"
+	line "to raise a #mon?"
 	done
 
 SECTION "_DayCareManIntroEggText", ROMX
 _DayCareManIntroEggText::
-	text "I'm the Day-Care"
-	line "Man. Do you know"
-	cont "about Eggs?"
+	text "I'm the Day-Care Man. Do you"
+	line "know about Eggs?"
 
-	para "I was raising"
-	line "#mon with my"
-	cont "wife, you see."
+	para "I was raising #mon with my"
+	line "wife, you see."
 
-	para "We were shocked to"
-	line "find an Egg!"
+	para "We were shocked to find an Egg!"
 
-	para "How incredible is"
-	line "that?"
+	para "How incredible is that?"
 
-	para "So, want me to"
-	line "raise a #mon?"
+	para "So, want me to raise a #mon?"
 	done
 
 SECTION "_DayCareLadyIntroText", ROMX
 _DayCareLadyIntroText::
-	text "I'm the Day-Care"
-	line "Lady."
+	text "I'm the Day-Care Lady."
 
-	para "Should I raise a"
-	line "#mon for you?"
+	para "Should I raise a #mon"
+	line "for you?"
 	done
 
 SECTION "_DayCareLadyIntroEggText", ROMX
 _DayCareLadyIntroEggText::
-	text "I'm the Day-Care"
-	line "Lady. Do you know"
-	cont "about Eggs?"
+	text "I'm the Day-Care Lady. Do you"
+	line "know about Eggs?"
 
-	para "My husband and I"
-	line "were raising some"
-	cont "#mon, you see."
+	para "My husband and I were raising"
+	line "some #mon, you see."
 
-	para "We were shocked to"
-	line "find an Egg!"
+	para "We were shocked to find an Egg!"
 
-	para "How incredible"
-	line "could that be?"
+	para "How incredible could that be?"
 
-	para "Should I raise a"
-	line "#mon for you?"
+	para "Should I raise a #mon"
+	line "for you?"
 	done
 
 SECTION "_WhatShouldIRaiseText", ROMX
 _WhatShouldIRaiseText::
-	text "What should I"
-	line "raise for you?"
+	text "What should I raise for you?"
 	prompt
 
 SECTION "_OnlyOneMonText", ROMX
 _OnlyOneMonText::
-	text "Oh? But you have"
-	line "just one #mon."
+	text "Oh? But you have just"
+	line "one #mon."
 	prompt
 
 SECTION "_CantAcceptEggText", ROMX
 _CantAcceptEggText::
-	text "Sorry, but I can't"
-	line "accept an Egg."
+	text "Sorry, but I can't accept an Egg."
 	prompt
 
 SECTION "_RemoveMailText", ROMX
 _RemoveMailText::
-	text "Remove Mail before"
-	line "you come see me."
+	text "Remove Mail before you come"
+	line "see me."
 	prompt
 
 SECTION "_LastHealthyMonText", ROMX
 _LastHealthyMonText::
-	text "If you give me"
-	line "that, what will"
-	cont "you battle with?"
+	text "If you give me that, what will"
+	line "you battle with?"
 	prompt
 
 SECTION "_IllRaiseYourMonText", ROMX
@@ -1543,8 +1484,7 @@ _IllRaiseYourMonText::
 
 SECTION "_ComeBackLaterText", ROMX
 _ComeBackLaterText::
-	text "Come back for it"
-	line "later."
+	text "Come back for it later."
 	done
 
 SECTION "_AreWeGeniusesText", ROMX
@@ -1576,8 +1516,7 @@ _YourMonHasGrownText::
 
 SECTION "_PerfectHeresYourMonText", ROMX
 _PerfectHeresYourMonText::
-	text "Perfect! Here's"
-	line "your #mon."
+	text "Perfect! Here's your #mon."
 	prompt
 
 SECTION "_GotBackMonText", ROMX
@@ -1596,21 +1535,18 @@ _BackAlreadyText::
 	wrap "needs a little"
 	wrap "more time with us."
 
-	para "If you want your"
-	line "#mon back, it"
-	cont "will cost ¥100."
+	para "If you want your #mon back,"
+	line "it will cost ¥100."
 	done
 
 SECTION "_HaveNoRoomText", ROMX
 _HaveNoRoomText::
-	text "You have no room"
-	line "for it."
+	text "You have no room for it."
 	prompt
 
 SECTION "_NotEnoughMoneyText", ROMX
 _NotEnoughMoneyText::
-	text "You don't have"
-	line "enough money."
+	text "You don't have enough money."
 	prompt
 
 SECTION "_OhFineThenText", ROMX
@@ -1632,8 +1568,7 @@ SECTION "_FoundAnEggAgainText", ROMX
 _FoundAnEggAgainText::
 	text "Ah, it's you!"
 
-	para "Your #mon had"
-	line "another Egg!"
+	para "Your #mon had another Egg!"
 
 	para "You want it?"
 	done
@@ -1642,20 +1577,17 @@ SECTION "_FoundAnEggText", ROMX
 _FoundAnEggText::
 	text "Ah, it's you!"
 
-	para "We were raising"
-	line "your #mon, and"
+	para "We were raising your #mon,"
 
-	para "my goodness, were"
+	para "and my goodness, were"
 	line "we surprised!"
 
-	para "Your #mon had"
-	line "an Egg!"
+	para "Your #mon had an Egg!"
 
-	para "We don't know how"
-	line "it got there, but"
+	para "We don't know how it got there,"
 
-	para "your #mon had"
-	line "it. You want it?"
+	para "but your #mon had it. You"
+	line "want it?"
 	done
 
 SECTION "_ReceivedEggText", ROMX
@@ -1666,41 +1598,35 @@ _ReceivedEggText::
 
 SECTION "_TakeGoodCareOfEggText", ROMX
 _TakeGoodCareOfEggText::
-	text "Take good care of"
-	line "it."
+	text "Take good care of it."
 	done
 
 SECTION "_IllKeepItThanksText", ROMX
 _IllKeepItThanksText::
-	text "Well then, I'll"
-	line "keep it. Thanks!"
+	text "Well then, I'll keep it. Thanks!"
 	done
 
 SECTION "_NoRoomForEggText", ROMX
 _NoRoomForEggText::
-	text "You have no room"
-	line "in your party"
-	cont "or your Box."
+	text "You have no room in your party"
+	line "or your Box."
 	cont "Come back later."
 	done
 
 SECTION "_NameRaterHelloText", ROMX
 _NameRaterHelloText::
-	text "Hello, hello! I'm"
-	line "the Name Rater."
+	text "Hello, hello! I'm the Name Rater."
 
-	para "I rate the names"
-	line "of #mon."
+	para "I rate the names of #mon."
 
-	para "Would you like me"
-	line "to rate names?"
+	para "Would you like me to rate"
+	line "names?"
 	done
 
 SECTION "_NameRaterWhichMonText", ROMX
 _NameRaterWhichMonText::
-	text "Which #mon's"
-	line "nickname should I"
-	cont "rate for you?"
+	text "Which #mon's nickname should"
+	line "I rate for you?"
 	prompt
 
 SECTION "_NameRaterBetterNameText", ROMX
@@ -1711,33 +1637,30 @@ _NameRaterBetterNameText::
 	wrap "That's a fairly"
 	wrap "decent name."
 
-	para "But, how about a"
-	line "slightly better"
-	cont "nickname?"
+	para "But, how about a slightly"
+	line "better nickname?"
 
-	para "Want me to give it"
-	line "a better name?"
+	para "Want me to give it a better"
+	line "name?"
 	done
 
 SECTION "_NameRaterWhatNameText", ROMX
 _NameRaterWhatNameText::
-	text "All right. What"
-	line "name should we"
-	cont "give it, then?"
+	text "All right. What name should we"
+	line "give it, then?"
 	prompt
 
 SECTION "_NameRaterFinishedText", ROMX
 _NameRaterFinishedText::
-	text "That's a better"
-	line "name than before!"
+	text "That's a better name than"
+	line "before!"
 
 	para "Well done!"
 	done
 
 SECTION "_NameRaterComeAgainText", ROMX
 _NameRaterComeAgainText::
-	text "OK, then. Come"
-	line "again sometime."
+	text "OK, then. Come again sometime."
 	done
 
 SECTION "_NameRaterPerfectNameText", ROMX
@@ -1755,17 +1678,16 @@ _NameRaterPerfectNameText::
 
 SECTION "_NameRaterEggText", ROMX
 _NameRaterEggText::
-	text "Whoa… That's just"
-	line "an Egg."
+	text "Whoa… That's just an Egg."
 	done
 
 SECTION "_NameRaterSameNameText", ROMX
 _NameRaterSameNameText::
-	text "It might look the"
-	line "same as before,"
+	text "It might look the same"
+	line "as before,"
 
-	para "but this new name"
-	line "is much better!"
+	para "but this new name is much"
+	line "better!"
 
 	para "Well done!"
 	done
@@ -1914,14 +1836,13 @@ _UseCutText::
 
 SECTION "_CutNothingText", ROMX
 _CutNothingText::
-	text "There's nothing to"
-	line "Cut here."
+	text "There's nothing to Cut here."
 	prompt
 
 SECTION "_AskFlashText", ROMX
 _AskFlashText::
-	text "It's pitch black."
-	line "Want to use Flash?"
+	text "It's pitch black. Want to"
+	line "use Flash?"
 	done
 
 SECTION "_BlindingFlashText", ROMX
@@ -1940,20 +1861,18 @@ _UsedSurfText::
 
 SECTION "_CantSurfText", ROMX
 _CantSurfText::
-	text "You can't Surf"
-	line "here."
+	text "You can't Surf here."
 	prompt
 
 SECTION "_AlreadySurfingText", ROMX
 _AlreadySurfingText::
-	text "You're already"
-	line "Surfing."
+	text "You're already Surfing."
 	prompt
 
 SECTION "_AskSurfText", ROMX
 _AskSurfText::
-	text "The water is calm."
-	line "Want to Surf?"
+	text "The water is calm. Want"
+	line "to Surf?"
 	done
 
 SECTION "_UseWaterfallText", ROMX
@@ -1965,14 +1884,12 @@ _UseWaterfallText::
 
 SECTION "_HugeWaterfallText", ROMX
 _HugeWaterfallText::
-	text "Wow, it's a huge"
-	line "waterfall."
+	text "Wow, it's a huge waterfall."
 	done
 
 SECTION "_AskWaterfallText", ROMX
 _AskWaterfallText::
-	text "Do you want to use"
-	line "Waterfall?"
+	text "Do you want to use Waterfall?"
 	done
 
 SECTION "_UseDigText", ROMX
@@ -2016,11 +1933,10 @@ _MoveBoulderText::
 
 SECTION "_AskStrengthText", ROMX
 _AskStrengthText::
-	text "A #mon may be"
-	line "able to move this."
+	text "A #mon may be able to"
+	line "move this."
 
-	para "Want to use"
-	line "Strength?"
+	para "Want to use Strength?"
 	done
 
 SECTION "_BouldersMoveText", ROMX
@@ -2030,8 +1946,8 @@ _BouldersMoveText::
 
 SECTION "_BouldersMayMoveText", ROMX
 _BouldersMayMoveText::
-	text "A #mon may be"
-	line "able to move this."
+	text "A #mon may be able to"
+	line "move this."
 	done
 
 SECTION "_UseWhirlpoolText", ROMX
@@ -2043,20 +1959,17 @@ _UseWhirlpoolText::
 
 SECTION "_MayPassWhirlpoolText", ROMX
 _MayPassWhirlpoolText::
-	text "It's a vicious"
-	line "whirlpool!"
+	text "It's a vicious whirlpool!"
 
-	para "A #mon may be"
-	line "able to pass it."
+	para "A #mon may be able to"
+	line "pass it."
 	done
 
 SECTION "_AskWhirlpoolText", ROMX
 _AskWhirlpoolText::
-	text "A whirlpool is in"
-	line "the way."
+	text "A whirlpool is in the way."
 
-	para "Want to use"
-	line "Whirlpool?"
+	para "Want to use Whirlpool?"
 	done
 
 SECTION "_UseHeadbuttText", ROMX
@@ -2073,11 +1986,9 @@ _HeadbuttNothingText::
 
 SECTION "_AskHeadbuttText", ROMX
 _AskHeadbuttText::
-	text "A #mon could be"
-	line "in this tree."
+	text "A #mon could be in this tree."
 
-	para "Want to Headbutt"
-	line "it?"
+	para "Want to Headbutt it?"
 	done
 
 SECTION "_UseRockSmashText", ROMX
@@ -2093,21 +2004,17 @@ endc
 
 SECTION "_MaySmashText", ROMX
 _MaySmashText::
-	text "Maybe a #mon"
-	line "can break this."
+	text "Maybe a #mon can break this."
 	done
 
 SECTION "_AskRockSmashText", ROMX
 _AskRockSmashText::
-	text "This rock looks"
-	line "breakable."
+	text "This rock looks breakable."
 
 if DEF(FAITHFUL)
-	para "Want to use Rock"
-	line "Smash?"
+	para "Want to use Rock Smash?"
 else
-	para "Want to use Brick"
-	line "Break?"
+	para "Want to use Brick Break?"
 endc
 	done
 
@@ -2126,8 +2033,7 @@ _RodNothingText::
 
 SECTION "_CantGetOffBikeText", ROMX
 _CantGetOffBikeText::
-	text "You can't get off"
-	line "here!"
+	text "You can't get off here!"
 	done
 
 SECTION "_GotOnBikeText", ROMX
@@ -2148,16 +2054,14 @@ _GotOffBikeText::
 
 SECTION "_AskCutText", ROMX
 _AskCutText::
-	text "This tree can be"
-	line "Cut!"
+	text "This tree can be Cut!"
 
 	para "Want to use Cut?"
 	done
 
 SECTION "_CanCutText", ROMX
 _CanCutText::
-	text "This tree can be"
-	line "Cut!"
+	text "This tree can be Cut!"
 	done
 
 SECTION "_FoundItemText", ROMX
@@ -2266,8 +2170,7 @@ endc
 
 SECTION "_SweetHoneyNothingText", ROMX
 _SweetHoneyNothingText::
-	text "Looks like there's"
-	line "nothing here…"
+	text "Looks like there's nothing here…"
 	done
 
 SECTION "_SquirtbottleNothingText", ROMX
@@ -2275,8 +2178,7 @@ _SquirtbottleNothingText::
 	text "<PLAYER> sprinkled"
 	wrap "water."
 
-	para "But nothing"
-	line "happened…"
+	para "But nothing happened…"
 	done
 
 SECTION "_UseSacredAshText", ROMX
@@ -2323,8 +2225,7 @@ _OakThisIsntTheTimeText::
 
 SECTION "Text_YouDontHaveAPkmn", ROMX
 Text_YouDontHaveAPkmn::
-	text "You don't have a"
-	line "#mon!"
+	text "You don't have a #mon!"
 	prompt
 
 SECTION "_RegisteredItemText", ROMX
@@ -2355,8 +2256,8 @@ _AskItemMoveText::
 
 SECTION "Text_AreYouABoyOrAreYouAGirl", ROMX
 Text_AreYouABoyOrAreYouAGirl::
-	text "Which photo is on"
-	line "your Trainer Card?"
+	text "Which photo is on your"
+	line "Trainer Card?"
 	done
 
 SECTION "Text_SoThisIsYou", ROMX
@@ -2472,8 +2373,8 @@ MailPackFullText::
 
 SECTION "MailMessageLostText", ROMX
 MailMessageLostText::
-	text "The Mail's message"
-	line "will be lost. OK?"
+	text "The Mail's message will be"
+	line "lost. OK?"
 	done
 
 SECTION "MailAlreadyHoldingItemText", ROMX
@@ -2488,8 +2389,8 @@ MailEggText::
 
 SECTION "MailMovedFromBoxText", ROMX
 MailMovedFromBoxText::
-	text "The Mail was moved"
-	line "from the Mailbox."
+	text "The Mail was moved from"
+	line "the Mailbox."
 	prompt
 
 SECTION "_ReceivedGiftMonText", ROMX
@@ -2510,8 +2411,7 @@ _EggSentToPCText::
 
 SECTION "_PCGottaHavePokemonText", ROMX
 _PCGottaHavePokemonText::
-	text "You gotta have"
-	line "#mon to call!"
+	text "You gotta have #mon to call!"
 	prompt
 
 SECTION "_ContestCaughtMonText", ROMX
@@ -2536,8 +2436,8 @@ _ContestAlreadyCaughtText::
 
 SECTION "ContestJudging_FirstPlaceText", ROMX
 ContestJudging_FirstPlaceText::
-	text "This Bug-Catching"
-	line "Contest winner is"
+	text "This Bug-Catching Contest"
+	line "winner is"
 	text_pause
 	text "…"
 
@@ -2600,8 +2500,7 @@ ContestJudging_ThirdPlaceScoreText::
 
 SECTION "_MagikarpGuruMeasureText", ROMX
 _MagikarpGuruMeasureText::
-	text "Let me measure"
-	line "that Swimmon."
+	text "Let me measure that Swimmon."
 
 	para "…Hm, it measures"
 	wrap ""
@@ -2657,9 +2556,8 @@ _CaughtAskNicknameText::
 
 SECTION "_PokecenterPCCantUseText", ROMX
 _PokecenterPCCantUseText::
-	text "Bzzzzt! You must"
-	line "have a #mon to"
-	cont "use this!"
+	text "Bzzzzt! You must have a"
+	line "#mon to use this!"
 	prompt
 
 SECTION "_PlayersPCTurnOnText", ROMX
@@ -2675,8 +2573,8 @@ _PlayersPCAskWhatDoText::
 
 SECTION "_PlayersPCHowManyWithdrawText", ROMX
 _PlayersPCHowManyWithdrawText::
-	text "How many do you"
-	line "want to withdraw?"
+	text "How many do you want"
+	line "to withdraw?"
 	done
 
 SECTION "_PlayersPCWithdrewItemsText", ROMX
@@ -2706,8 +2604,8 @@ _PlayersPCCantDepositItemText::
 
 SECTION "_PlayersPCHowManyDepositText", ROMX
 _PlayersPCHowManyDepositText::
-	text "How many do you"
-	line "want to deposit?"
+	text "How many do you want"
+	line "to deposit?"
 	done
 
 SECTION "_PlayersPCDepositItemsText", ROMX
@@ -2738,28 +2636,23 @@ _PokecenterPCWhoseText::
 
 SECTION "_PokecenterBillsPCText", ROMX
 _PokecenterBillsPCText::
-	text "Bill's PC"
-	line "accessed."
+	text "Bill's PC accessed."
 
-	para "#mon Storage"
-	line "System opened."
+	para "#mon Storage System opened."
 	prompt
 
 SECTION "_PokecenterPlayersPCText", ROMX
 _PokecenterPlayersPCText::
 	text "Accessed own PC."
 
-	para "Item Storage"
-	line "System opened."
+	para "Item Storage System opened."
 	prompt
 
 SECTION "_PokecenterOaksPCText", ROMX
 _PokecenterOaksPCText::
-	text "Prof.Oak's PC"
-	line "accessed."
+	text "Prof.Oak's PC accessed."
 
-	para "Digivice Rating"
-	line "System opened."
+	para "Digivice Rating System opened."
 	prompt
 
 SECTION "_PokecenterPCOaksClosedText", ROMX
@@ -2770,14 +2663,13 @@ _PokecenterPCOaksClosedText::
 
 SECTION "_OakPCText1", ROMX
 _OakPCText1::
-	text "Want to get your"
-	line "Digivice rated?"
+	text "Want to get your Digivice rated?"
 	done
 
 SECTION "_OakPCText2", ROMX
 _OakPCText2::
-	text "Current Digivice"
-	line "completion level:"
+	text "Current Digivice completion"
+	line "level:"
 	prompt
 
 SECTION "_OakPCText3", ROMX
@@ -2793,172 +2685,140 @@ _OakPCText3::
 
 SECTION "_OakRating01", ROMX
 _OakRating01::
-	text "Look for #mon"
-	line "in grassy areas!"
+	text "Look for #mon in grassy"
+	line "areas!"
 	done
 
 SECTION "_OakRating02", ROMX
 _OakRating02::
-	text "Good. I see you"
-	line "understand how to"
-	cont "use # Balls."
+	text "Good. I see you understand how"
+	line "to use # Balls."
 	done
 
 SECTION "_OakRating03", ROMX
 _OakRating03::
-	text "You're getting"
-	line "good at this."
+	text "You're getting good at this."
 
-	para "But you have a"
-	line "long way to go."
+	para "But you have a long way to go."
 	done
 
 SECTION "_OakRating04", ROMX
 _OakRating04::
-	text "You need to fill"
-	line "up the Digivice."
+	text "You need to fill up the Digivice."
 
-	para "Catch different"
-	line "kinds of #mon!"
+	para "Catch different kinds of"
+	line "#mon!"
 	done
 
 SECTION "_OakRating05", ROMX
 _OakRating05::
-	text "You're trying--I"
-	line "can see that."
+	text "You're trying--I can see that."
 
-	para "Your Digivice is"
-	line "coming together."
+	para "Your Digivice is coming together."
 	done
 
 SECTION "_OakRating06", ROMX
 _OakRating06::
-	text "To evolve, some"
-	line "#mon grow,"
-
-	para "others use the"
-	line "Digimentals."
+	text "To evolve, some #mon grow,"
+	line "others use the Digimentals."
 	done
 
 SECTION "_OakRating07", ROMX
 _OakRating07::
-	text "Have you gotten a"
-	line "fishing Rod? You"
+	text "Have you gotten a fishing Rod?"
 
-	para "can catch #mon"
+	para "You can catch #mon"
 	line "by fishing."
 	done
 
 SECTION "_OakRating08", ROMX
 _OakRating08::
-	text "Excellent! You"
-	line "seem to like col-"
-	cont "lecting things!"
+	text "Excellent! You seem to like"
+	line "collecting things!"
 	done
 
 SECTION "_OakRating09", ROMX
 _OakRating09::
-	text "Some #mon only"
-	line "appear during"
-
-	para "certain times of"
-	line "the day."
+	text "Some #mon only appear during"
+	line "certain times of the day."
 	done
 
 SECTION "_OakRating10", ROMX
 _OakRating10::
-	text "Your Digivice is"
-	line "filling up. Keep"
-	cont "up the good work!"
+	text "Your Digivice is filling up. Keep"
+	line "up the good work!"
 	done
 
 SECTION "_OakRating11", ROMX
 _OakRating11::
-	text "I'm impressed."
-	line "You're evolving"
-
-	para "#mon, not just"
-	line "catching them."
+	text "I'm impressed. You're evolving"
+	line "#mon, not just catching them."
 	done
 
 SECTION "_OakRating12", ROMX
 _OakRating12::
-	text "Have you met Kurt?"
-	line "His custom Balls"
-	cont "should help."
+	text "Have you met Kurt? His custom"
+	line "Balls should help."
 	done
 
 SECTION "_OakRating13", ROMX
 _OakRating13::
-	text "Wow. You've found"
-	line "more #mon than"
+	text "Wow. You've found more #mon"
 
-	para "the last Digivice"
-	line "research project."
+	para "than the last Digivice research"
+	line "project."
 	done
 
 SECTION "_OakRating14", ROMX
 _OakRating14::
-	text "Are you trading"
-	line "your #mon?"
+	text "Are you trading your #mon?"
 
-	para "It's tough to do"
-	line "this alone!"
+	para "It's tough to do this alone!"
 	done
 
 SECTION "_OakRating15", ROMX
 _OakRating15::
-	text "Wow! You've hit"
-	line "200! Your Digivice"
-	cont "is looking great!"
+	text "Wow! You've hit 200! Your"
+	line "Digivice is looking great!"
 	done
 
 SECTION "_OakRating16", ROMX
 _OakRating16::
-	text "You've found so"
-	line "many #mon!"
+	text "You've found so many #mon!"
 
-	para "You've really"
-	line "helped my studies!"
+	para "You've really helped my studies!"
 	done
 
 SECTION "_OakRating17", ROMX
 _OakRating17::
-	text "Magnificent! You"
-	line "could become a"
-
-	para "#mon professor"
-	line "right now!"
+	text "Magnificent! You could become a"
+	line "#mon professor right now!"
 	done
 
 SECTION "_OakRating18", ROMX
 _OakRating18::
-	text "Your Digivice is"
-	line "amazing! You're"
-
-	para "ready to turn"
-	line "professional!"
+	text "Your Digivice is amazing! You're"
+	line "ready to turn professional!"
 	done
 
 SECTION "_OakRating19", ROMX
 _OakRating19::
-	text "Whoa! A perfect"
-	line "Digivice! I've"
+	text "Whoa! A perfect Digivice!"
 
-	para "dreamt about this!"
+	para "I've dreamt about this!"
 	line "Congratulations!"
 	done
 
 SECTION "_OakPCText4", ROMX
 _OakPCText4::
-	text "The link to Prof."
-	line "Oak's PC closed."
+	text "The link to Prof. Oak's"
+	line "PC closed."
 	done
 
 SECTION "_StartMenuContestEndText", ROMX
 _StartMenuContestEndText::
-	text "Would you like to"
-	line "end the Contest?"
+	text "Would you like to end the"
+	line "Contest?"
 	done
 
 SECTION "_ItemsTossOutHowManyText", ROMX
@@ -3053,8 +2913,8 @@ _ItemCantHeldText::
 
 SECTION "_MailLoseMessageText", ROMX
 _MailLoseMessageText::
-	text "The Mail will lose"
-	line "its message. OK?"
+	text "The Mail will lose its message."
+	line "OK?"
 	done
 
 SECTION "_MailDetachedText", ROMX
@@ -3067,14 +2927,14 @@ _MailDetachedText::
 
 SECTION "_MailNoSpaceText", ROMX
 _MailNoSpaceText::
-	text "There's no space"
-	line "for removing Mail."
+	text "There's no space for removing"
+	line "Mail."
 	prompt
 
 SECTION "_MailAskSendToPCText", ROMX
 _MailAskSendToPCText::
-	text "Send the removed"
-	line "Mail to your PC?"
+	text "Send the removed Mail to"
+	line "your PC?"
 	done
 
 SECTION "_MailboxFullText", ROMX
@@ -3094,32 +2954,29 @@ _PokemonNotEnoughHPText::
 
 SECTION "_MayRegisterItemText", ROMX
 _MayRegisterItemText::
-	text "An item in your Bag may be"
+	text "An item in your Bag may"
+	line "be registered"
 
-	para "registered for use"
-	line "on Select Button."
+	para "for use on Select Button."
 	done
 
 SECTION "_InitialOptionsText", ROMX
 _InitialOptionsText::
-	text "Please choose how"
-	line "you want to play"
-	cont "Polished Crystal."
+	text "Please choose how you want to"
+	line "play Polished Crystal."
 	prompt
 
 SECTION "_ElmText1", ROMX
 _ElmText1::
-	text "Hello! Sorry to"
-	line "keep you waiting!"
+	text "Hello! Sorry to keep you"
+	line "waiting!"
 
 if !DEF(DEBUG)
-	para "Welcome to the"
-	line "world of #mon!"
+	para "Welcome to the world of #mon!"
 
 	para "My name is Gennai."
 
-	para "People call me the"
-	line "#mon Prof."
+	para "People call me the #mon Prof."
 endc
 	prompt
 
@@ -3133,35 +2990,28 @@ _ElmText2::
 
 SECTION "_ElmText4", ROMX
 _ElmText4::
-	text "People and #mon"
-	line "live together by"
+	text "People and #mon live together"
+	line "by supporting each other."
 
-	para "supporting each"
-	line "other."
-
-	para "Some people play"
-	line "with #mon, some"
-	cont "battle with them."
+	para "Some people play with #mon,"
+	line "some battle with them."
 	prompt
 
 SECTION "_ElmText5", ROMX
 _ElmText5::
-	text "But we don't know"
-	line "everything about"
-	cont "#mon yet."
+	text "But we don't know everything"
+	line "about #mon yet."
 
-	para "There are still"
-	line "many mysteries to"
-	cont "solve."
+	para "There are still many mysteries"
+	line "to solve."
 
-	para "That's why I study"
-	line "#mon every day."
+	para "That's why I study #mon"
+	line "every day."
 	prompt
 
 SECTION "_ElmText6", ROMX
 _ElmText6::
-	text "Please tell me"
-	line "your name."
+	text "Please tell me your name."
 	prompt
 
 SECTION "_ElmText7", ROMX
@@ -3170,23 +3020,19 @@ _ElmText7::
 	wrap "ready?"
 
 if !DEF(DEBUG)
-	para "Your very own"
-	line "#mon story is"
-	cont "about to unfold."
+	para "Your very own #mon story is"
+	line "about to unfold."
 
-	para "You'll face fun"
-	line "times and tough"
-	cont "challenges."
+	para "You'll face fun times and"
+	line "tough challenges."
 
-	para "A world of dreams"
-	line "and adventures"
+	para "A world of dreams and"
+	line "adventures with #mon awaits!"
 
-	para "with #mon"
-	line "awaits! Let's go!"
+	para "Let's go!"
 endc
 
-	para "I'll be seeing you"
-	line "later!"
+	para "I'll be seeing you later!"
 	done
 
 SECTION "_WarnVBAText", ROMX
@@ -3194,37 +3040,31 @@ _WarnVBAText::
 if !DEF(DEBUG)
 	text "Warning!"
 
-	para "This Game Boy"
-	line "emulator has bugs"
+	para "This Game Boy emulator"
+	line "has bugs"
 
-	para "that may crash"
-	line "Polished Crystal."
+	para "that may crash Polished Crystal."
 
-	para "Please use a more"
-	line "accurate emulator,"
+	para "Please use a more accurate"
+	line "emulator,"
 
-	para "such as BGB, mGBA,"
-	line "or Gambatte."
+	para "such as BGB, mGBA, or Gambatte."
 	prompt
 else
-	text "Emulator test"
-	line "failed."
+	text "Emulator test failed."
 	prompt
 endc
 
 SECTION "_ClockTimeMayBeWrongText", ROMX
 _ClockTimeMayBeWrongText::
-	text "The clock's time"
-	line "may be wrong."
+	text "The clock's time may be wrong."
 
-	para "Please reset the"
-	line "time."
+	para "Please reset the time."
 	prompt
 
 SECTION "_ClockSetWithControlPadText", ROMX
 _ClockSetWithControlPadText::
-	text "Set with the"
-	line "Control Pad."
+	text "Set with the Control Pad."
 
 	para "Confirm: A Button"
 	line "Cancel:  B Button"
@@ -3237,22 +3077,19 @@ _ClockIsThisOKText::
 
 SECTION "_ClockHasResetText", ROMX
 _ClockHasResetText::
-	text "The clock has been"
-	line "reset."
+	text "The clock has been reset."
 	done
 
 SECTION "_LinkTimeoutText", ROMX
 _LinkTimeoutText::
-	text "Too much time has"
-	line "elapsed. Please"
-	cont "try again."
+	text "Too much time has elapsed."
+	line "Please try again."
 	prompt
 
 SECTION "_LinkTradeCantBattleText", ROMX
 _LinkTradeCantBattleText::
-	text "If you trade that"
-	line "#mon, you won't"
-	cont "be able to battle."
+	text "If you trade that #mon, you"
+	line "won't be able to battle."
 	prompt
 
 SECTION "_LinkAbnormalMonText", ROMX
@@ -3275,8 +3112,8 @@ _LinkAskTradeForText::
 
 SECTION "_WouldYouLikeToSaveTheGameText", ROMX
 _WouldYouLikeToSaveTheGameText::
-	text "Would you like to"
-	line "save the game?"
+	text "Would you like to save"
+	line "the game?"
 	done
 
 SECTION "_SavedTheGameText", ROMX
@@ -3287,19 +3124,16 @@ _SavedTheGameText::
 
 SECTION "_AnotherSaveFileText", ROMX
 _AnotherSaveFileText::
-	text "Warning! There is"
-	line "a save file from"
-	cont "another game."
+	text "Warning! There is a save file"
+	line "from another game."
 
-	para "Is it OK to over-"
-	line "write the other"
-	cont "save file?"
+	para "Is it OK to overwrite the other"
+	line "save file?"
 	done
 
 SECTION "_SaveFileCorruptedText", ROMX
 _SaveFileCorruptedText::
-	text "The save file is"
-	line "corrupted!"
+	text "The save file is corrupted!"
 	prompt
 
 SECTION "_GainedItemText", ROMX
@@ -3396,14 +3230,12 @@ SECTION "_HerbShopLadyIntroText", ROMX
 _HerbShopLadyIntroText::
 	text "Hello, dear."
 
-	para "I sell inexpensive"
-	line "herbal medicine."
+	para "I sell inexpensive herbal"
+	line "medicine."
 
-	para "They're good, but"
-	line "a trifle bitter."
+	para "They're good, but a trifle bitter."
 
-	para "Your #mon may"
-	line "not like them."
+	para "Your #mon may not like them."
 
 	para "Hehehehe…"
 	done
@@ -3421,38 +3253,34 @@ _HerbalLadyFinalPriceText::
 
 SECTION "_HerbalLadyThanksText", ROMX
 _HerbalLadyThanksText::
-	text "Thank you, dear."
-	line "Hehehehe…"
+	text "Thank you, dear. Hehehehe…"
 	done
 
 SECTION "_HerbalLadyPackFullText", ROMX
 _HerbalLadyPackFullText::
-	text "Oh? Your Bag is"
-	line "full, dear."
+	text "Oh? Your Bag is full, dear."
 	done
 
 SECTION "_HerbalLadyNoMoneyText", ROMX
 _HerbalLadyNoMoneyText::
-	text "Hehehe… You don't"
-	line "have the money."
+	text "Hehehe… You don't have"
+	line "the money."
 	done
 
 SECTION "_HerbalLadyComeAgainText", ROMX
 _HerbalLadyComeAgainText::
-	text "Come again, dear."
-	line "Hehehehe…"
+	text "Come again, dear. Hehehehe…"
 	done
 
 SECTION "_BargainShopIntroText", ROMX
 _BargainShopIntroText::
-	text "Hiya! Care to see"
-	line "some bargains?"
+	text "Hiya! Care to see some"
+	line "bargains?"
 
-	para "I sell rare items"
-	line "that nobody else"
+	para "I sell rare items that nobody"
+	line "else carries--but only"
 
-	para "carries--but only"
-	line "one of each item."
+	para "one of each item."
 	done
 
 SECTION "_BargainShopFinalPriceText", ROMX
@@ -3471,33 +3299,28 @@ _BargainShopThanksText::
 
 SECTION "_BargainShopPackFullText", ROMX
 _BargainShopPackFullText::
-	text "Uh-oh, your Bag"
-	line "is chock-full."
+	text "Uh-oh, your Bag is chock-full."
 	done
 
 SECTION "_BargainShopSoldOutText", ROMX
 _BargainShopSoldOutText::
-	text "You bought that"
-	line "already. I'm all"
-	cont "sold out of it."
+	text "You bought that already. I'm all"
+	line "sold out of it."
 	done
 
 SECTION "_BargainShopNoFundsText", ROMX
 _BargainShopNoFundsText::
-	text "Uh-oh, you're"
-	line "short on funds."
+	text "Uh-oh, you're short on funds."
 	done
 
 SECTION "_BargainShopComeAgainText", ROMX
 _BargainShopComeAgainText::
-	text "Come by again"
-	line "sometime."
+	text "Come by again sometime."
 	done
 
 SECTION "_PharmacyIntroText", ROMX
 _PharmacyIntroText::
-	text "What's up? Need"
-	line "some medicine?"
+	text "What's up? Need some medicine?"
 	done
 
 SECTION "_HowManyText", ROMX
@@ -3523,14 +3346,12 @@ _PharmacyThanksText::
 
 SECTION "_PharmacyPackFullText", ROMX
 _PharmacyPackFullText::
-	text "You don't have any"
-	line "more space."
+	text "You don't have any more space."
 	done
 
 SECTION "_PharmacyNoMoneyText", ROMX
 _PharmacyNoMoneyText::
-	text "Huh? That's not"
-	line "enough money."
+	text "Huh? That's not enough money."
 	done
 
 SECTION "_PharmacyComeAgainText", ROMX
@@ -3556,32 +3377,27 @@ _MartSellPriceText::
 
 SECTION "_MartWelcomeText", ROMX
 _MartWelcomeText::
-	text "Welcome! How may I"
-	line "help you?"
+	text "Welcome! How may I help you?"
 	done
 
 SECTION "_MartThanksText", ROMX
 _MartThanksText::
-	text "Here you are."
-	line "Thank you!"
+	text "Here you are. Thank you!"
 	done
 
 SECTION "_MartNoMoneyText", ROMX
 _MartNoMoneyText::
-	text "You don't have"
-	line "enough money."
+	text "You don't have enough money."
 	done
 
 SECTION "_MartPackFullText", ROMX
 _MartPackFullText::
-	text "You can't carry"
-	line "any more items."
+	text "You can't carry any more items."
 	done
 
 SECTION "_MartCantBuyText", ROMX
 _MartCantBuyText::
-	text "Sorry, I can't buy"
-	line "that from you."
+	text "Sorry, I can't buy that from you."
 	prompt
 
 SECTION "_MartComeAgainText", ROMX
@@ -3591,8 +3407,7 @@ _MartComeAgainText::
 
 SECTION "_MartAskMoreText", ROMX
 _MartAskMoreText::
-	text "Can I do anything"
-	line "else for you?"
+	text "Can I do anything else for you?"
 	done
 
 SECTION "_MartBoughtText", ROMX
@@ -3608,8 +3423,7 @@ _MartBoughtText::
 
 SECTION "_SlotsBetHowManyCoinsText", ROMX
 _SlotsBetHowManyCoinsText::
-	text "Bet how many"
-	line "coins?"
+	text "Bet how many coins?"
 	done
 
 SECTION "TMMartCostsThisMuchText", ROMX
@@ -3624,12 +3438,11 @@ TMMartCostsThisMuchText::
 
 SECTION "BTMartHowMayIHelpYouText", ROMX
 BTMartHowMayIHelpYouText::
-	text "Welcome to the"
-	line "Exchange Service"
-	cont "Corner!"
+	text "Welcome to the Exchange"
+	line "Service Corner!"
 
-	para "You can trade your"
-	line "BP for prizes."
+	para "You can trade your BP"
+	line "for prizes."
 	done
 
 SECTION "BTMartCostsThisMuchText", ROMX
@@ -3645,21 +3458,19 @@ BTMartCostsThisMuchText::
 
 SECTION "BTMartInsufficientFundsText", ROMX
 BTMartInsufficientFundsText::
-	text "I'm sorry, but you"
-	line "don't have enough"
-	cont "BP."
+	text "I'm sorry, but you don't have"
+	line "enough BP."
 	done
 
 SECTION "BTMartBagFullText", ROMX
 BTMartBagFullText::
-	text "I'm sorry, but your"
-	line "Bag is full."
+	text "I'm sorry, but your Bag is full."
 	done
 
 SECTION "BTMartComeAgainText", ROMX
 BTMartComeAgainText::
-	text "Please come back"
-	line "any time you want!"
+	text "Please come back any time"
+	line "you want!"
 	done
 
 SECTION "_SlotsStartText", ROMX
@@ -3669,14 +3480,12 @@ _SlotsStartText::
 
 SECTION "_SlotsNotEnoughCoinsText", ROMX
 _SlotsNotEnoughCoinsText::
-	text "Not enough"
-	line "coins."
+	text "Not enough coins."
 	prompt
 
 SECTION "_SlotsRanOutOfCoinsText", ROMX
 _SlotsRanOutOfCoinsText::
-	text "Darn… Ran out of"
-	line "coins…"
+	text "Darn… Ran out of coins…"
 	done
 
 SECTION "_SlotsPlayAgainText", ROMX
@@ -3699,8 +3508,7 @@ _SlotsDarnText::
 
 SECTION "_PhoneWrongNumberText", ROMX
 _PhoneWrongNumberText::
-	text "Huh? Sorry, wrong"
-	line "number!"
+	text "Huh? Sorry, wrong number!"
 	done
 
 SECTION "_PhoneClickText", ROMX
@@ -3715,20 +3523,17 @@ _PhoneEllipseText::
 
 SECTION "_PhoneOutOfAreaText", ROMX
 _PhoneOutOfAreaText::
-	text "That number is out"
-	line "of the area."
+	text "That number is out of the area."
 	done
 
 SECTION "_PhoneJustTalkToThemText", ROMX
 _PhoneJustTalkToThemText::
-	text "Just go talk to"
-	line "that person!"
+	text "Just go talk to that person!"
 	done
 
 SECTION "_PasswordAskResetText", ROMX
 _PasswordAskResetText::
-	text "Select Continue to"
-	line "set the time."
+	text "Select Continue to set the time."
 	prompt
 
 SECTION "_PasswordAskResetClockText", ROMX
@@ -3738,14 +3543,12 @@ _PasswordAskResetClockText::
 
 SECTION "_ClearAllSaveDataText", ROMX
 _ClearAllSaveDataText::
-	text "Clear all save"
-	line "data?"
+	text "Clear all save data?"
 	done
 
 SECTION "ResetInitialOptionsText", ROMX
 ResetInitialOptionsText::
-	text "Reset the initial"
-	line "game options?"
+	text "Reset the initial game options?"
 	done
 
 SECTION "_LearnedMoveText", ROMX
@@ -3822,14 +3625,13 @@ _MoveForgotText::
 
 SECTION "_MoveCantForgetHMText", ROMX
 _MoveCantForgetHMText::
-	text "HM moves can't be"
-	line "forgotten now."
+	text "HM moves can't be forgotten"
+	line "now."
 	prompt
 
 SECTION "_CardFlipPlayWithThreeCoinsText", ROMX
 _CardFlipPlayWithThreeCoinsText::
-	text "Play with three"
-	line "coins?"
+	text "Play with three coins?"
 	done
 
 SECTION "_CardFlipNotEnoughCoinsText", ROMX
@@ -3849,14 +3651,12 @@ _CardFlipPlaceYourBetText::
 
 SECTION "_CardFlipPlayAgainText", ROMX
 _CardFlipPlayAgainText::
-	text "Want to play"
-	line "again?"
+	text "Want to play again?"
 	done
 
 SECTION "_CardFlipShuffledText", ROMX
 _CardFlipShuffledText::
-	text "The cards have"
-	line "been shuffled."
+	text "The cards have been shuffled."
 	prompt
 
 SECTION "_CardFlipYeahText", ROMX
@@ -3881,38 +3681,34 @@ _GearEllipseText::
 
 SECTION "_GearOutOfServiceText", ROMX
 _GearOutOfServiceText::
-	text "You're out of the"
-	line "service area."
+	text "You're out of the service area."
 	prompt
 
 SECTION "_PokegearAskWhoCallText", ROMX
 _PokegearAskWhoCallText::
-	text "Whom do you want"
-	line "to call?"
+	text "Whom do you want to call?"
 	done
 
 SECTION "_PokegearPressButtonText", ROMX
 _PokegearPressButtonText::
-	text "Press any button"
-	line "to exit."
+	text "Press any button to exit."
 	done
 
 SECTION "_PokegearAskDeleteText", ROMX
 _PokegearAskDeleteText::
-	text "Delete this stored"
-	line "phone number?"
+	text "Delete this stored phone"
+	line "number?"
 	done
 
 SECTION "_BuenaAskWhichPrizeText", ROMX
 _BuenaAskWhichPrizeText::
-	text "You can cash in"
-	line "your saved points"
+	text "You can cash in your saved"
+	line "points"
 
-	para "for a lovely prize"
-	line "of your choice!"
+	para "for a lovely prize of your"
+	line "choice!"
 
-	para "Which prize would"
-	line "you like?"
+	para "Which prize would you like?"
 	done
 
 SECTION "_BuenaIsThatRightText", ROMX
@@ -3929,20 +3725,17 @@ _BuenaHereYouGoText::
 
 SECTION "_BuenaNotEnoughPointsText", ROMX
 _BuenaNotEnoughPointsText::
-	text "You don't have"
-	line "enough points."
+	text "You don't have enough points."
 	done
 
 SECTION "_BuenaNoRoomText", ROMX
 _BuenaNoRoomText::
-	text "You have no room"
-	line "for it."
+	text "You have no room for it."
 	done
 
 SECTION "_BuenaComeAgainText", ROMX
 _BuenaComeAgainText::
-	text "Oh. Please come"
-	line "back again!"
+	text "Oh. Please come back again!"
 	done
 
 SECTION "_BallBrokeFreeText", ROMX
@@ -4035,14 +3828,14 @@ _ItemStatRoseText::
 
 SECTION "_ItemCantUseOnMonText", ROMX
 _ItemCantUseOnMonText::
-	text "That can't be used"
-	line "on this #mon."
+	text "That can't be used on this"
+	line "#mon."
 	prompt
 
 SECTION "Text_RepelUsedEarlierIsStillInEffect", ROMX
 Text_RepelUsedEarlierIsStillInEffect::
-	text "The Repel used earlier"
-	line "is still in effect."
+	text "The Repel used earlier is still"
+	line "in effect."
 	prompt
 
 SECTION "_BlueCardBalanceText", ROMX
@@ -4147,8 +3940,7 @@ Text_MonIsHiddenFromBall::
 
 SECTION "Text_MonCantBeCaught", ROMX
 Text_MonCantBeCaught::
-	text "The #mon can't"
-	line "be caught!"
+	text "The #mon can't be caught!"
 	prompt
 
 SECTION "_ItemUsedText", ROMX
@@ -4170,8 +3962,8 @@ _KnowsMoveText::
 
 SECTION "_MoveKnowsOneText", ROMX
 _MoveKnowsOneText::
-	text "That #mon knows"
-	line "only one move."
+	text "That #mon knows only"
+	line "one move."
 	done
 
 SECTION "_AskDeleteMoveText", ROMX
@@ -4184,38 +3976,35 @@ _AskDeleteMoveText::
 
 SECTION "_DeleterForgotMoveText", ROMX
 _DeleterForgotMoveText::
-	text "Done! Your #mon"
-	line "forgot the move."
+	text "Done! Your #mon forgot"
+	line "the move."
 	done
 
 SECTION "_DeleterEggText", ROMX
 _DeleterEggText::
-	text "An Egg doesn't"
-	line "know any moves!"
+	text "An Egg doesn't know any moves!"
 	done
 
 SECTION "_DeleterNoComeAgainText", ROMX
 _DeleterNoComeAgainText::
-	text "No? Come visit me"
-	line "again."
+	text "No? Come visit me again."
 	done
 
 SECTION "_DeleterAskWhichMoveText", ROMX
 _DeleterAskWhichMoveText::
-	text "Which move should"
-	line "it forget, then?"
+	text "Which move should it forget,"
+	line "then?"
 	prompt
 
 SECTION "_DeleterIntroText", ROMX
 _DeleterIntroText::
-	text "Um… Oh, yes, I'm"
-	line "the Move Deleter."
+	text "Um… Oh, yes, I'm the Move"
+	line "Deleter."
 
-	para "I can make #mon"
-	line "forget moves."
+	para "I can make #mon forget"
+	line "moves."
 
-	para "Shall I make a"
-	line "#mon forget?"
+	para "Shall I make a #mon forget?"
 	done
 
 SECTION "_DeleterAskWhichMonText", ROMX
@@ -4237,73 +4026,59 @@ _TimeAskOkayText::
 
 SECTION "_TimesetAskDSTText", ROMX
 _TimesetAskDSTText::
-	text "Do you want to"
-	line "switch to Daylight"
-	cont "Saving Time?"
+	text "Do you want to switch to"
+	line "Daylight Saving Time?"
 	done
 
 SECTION "_TimesetDSTText", ROMX
 _TimesetDSTText::
-	text "I set the clock"
-	line "forward by one"
-	cont "hour."
+	text "I set the clock forward by"
+	line "one hour."
 	prompt
 
 SECTION "_TimesetAskNotDSTText", ROMX
 _TimesetAskNotDSTText::
-	text "Is Daylight Saving"
-	line "Time over?"
+	text "Is Daylight Saving Time over?"
 	done
 
 SECTION "_TimesetNotDSTText", ROMX
 _TimesetNotDSTText::
-	text "I put the clock"
-	line "back one hour."
+	text "I put the clock back one hour."
 	prompt
 
 SECTION "_TimesetAskAdjustDSTText", ROMX
 _TimesetAskAdjustDSTText::
-	text "Do you want to"
-	line "adjust your clock"
-
-	para "for Daylight"
-	line "Saving Time?"
+	text "Do you want to adjust your"
+	line "clock for Daylight Saving Time?"
 	done
 
 SECTION "_MomLostGearBookletText", ROMX
 _MomLostGearBookletText::
-	text "I lost the"
-	line "D-Terminal manual."
+	text "I lost the D-Terminal manual."
 
-	para "Come back again in"
-	line "a while."
+	para "Come back again in a while."
 	prompt
 
 SECTION "WonderTradeQuestionText", ROMX
 WonderTradeQuestionText::
-	text "Would you like to"
-	line "trade?"
+	text "Would you like to trade?"
 	done
 
 SECTION "WonderTradePromptText", ROMX
 WonderTradePromptText::
-	text "Which #mon do"
-	line "you want to trade?"
+	text "Which #mon do you want"
+	line "to trade?"
 	prompt
 
 SECTION "WonderTradeCantTradeSpikyEaredPichuText", ROMX
 WonderTradeCantTradeSpikyEaredPichuText::
-	text "This Koromon"
-	line "appears to have"
-	cont "traveled through"
-	cont "time."
+	text "This Koromon appears to have"
+	line "traveled through time."
 
-	para "It would be risky"
-	line "to transfer it,"
+	para "It would be risky to transfer it,"
 
-	para "so it's best for"
-	line "Koromon to stay"
-	cont "where it is."
+	para "so it's best for Koromon to stay"
+	line "where it is."
 	prompt
 
 ;SECTION "WonderTradeCantTradeEggText", ROMX
@@ -4331,36 +4106,32 @@ WonderTradeConfirmText::
 
 SECTION "WonderTradeSetupText", ROMX
 WonderTradeSetupText::
-	text "Searching for a"
-	line "trade partner…"
+	text "Searching for a trade partner…"
 	prompt
 
 SECTION "WonderTradeReadyText", ROMX
 WonderTradeReadyText::
-	text "A trade partner"
-	line "has been found."
+	text "A trade partner has been found."
 	prompt
 
 SECTION "SilphMartIntroText", ROMX
 SilphMartIntroText::
-	text "Employees like me"
-	line "have access to"
-	cont "company swag!"
+	text "Employees like me have access"
+	line "to company swag!"
 
 	para "Want to buy some?"
 	done
 
 SECTION "SilphMartComeAgainText", ROMX
 SilphMartComeAgainText::
-	text "Come again! I"
-	line "could use the"
-	cont "side income."
+	text "Come again! I could use the"
+	line "side income."
 	done
 
 SECTION "AdventurerMartIntroText", ROMX
 AdventurerMartIntroText::
-	text "I picked up some"
-	line "rare items abroad!"
+	text "I picked up some rare"
+	line "items abroad!"
 	done
 
 SECTION "AdventurerMartComeAgainText", ROMX
@@ -4370,26 +4141,23 @@ AdventurerMartComeAgainText::
 
 SECTION "InformalMartIntroText", ROMX
 InformalMartIntroText::
-	text "What's up? Need"
-	line "some supplies?"
+	text "What's up? Need some supplies?"
 	done
 
 SECTION "BazaarMartIntroText", ROMX
 BazaarMartIntroText::
-	text "Come take a look"
-	line "at my wares!"
+	text "Come take a look at my wares!"
 	done
 
 SECTION "AlreadyHaveTMText", ROMX
 AlreadyHaveTMText::
-	text "You already have"
-	line "that TM."
+	text "You already have that TM."
 	done
 
 SECTION "MartPremierBallText", ROMX
 MartPremierBallText::
-	text "You also get a Premier"
-	line "Ball as an added bonus."
+	text "You also get a Premier Ball as"
+	line "an added bonus."
 	text_sound SFX_TRANSACTION
 	done
 
@@ -4400,14 +4168,14 @@ ItemCantBeSelectedText::
 
 SECTION "AlreadyInThatBallTextData", ROMX
 AlreadyInThatBallTextData::
-	text "Your #mon is in"
-	line "that Ball already."
+	text "Your #mon is in that"
+	line "Ball already."
 	prompt
 
 SECTION "CantChangeTradedMonBallTextData", ROMX
 CantChangeTradedMonBallTextData::
-	text "You can't change the Ball"
-	line "a traded #mon is in."
+	text "You can't change the Ball a"
+	line "traded #mon is in."
 	prompt
 
 SECTION "_DNADigivolveText", ROMX
@@ -4424,8 +4192,8 @@ _DNADigivolveText::
 
 SECTION "_DNADigivolveSeveralText", ROMX
 _DNADigivolveSeveralText::
-	text "The other three will"
-	line "be used up for good."
+	text "The other three will be used up"
+	line "for good."
 
 	para "DNA Digivolve into"
 	wrap ""

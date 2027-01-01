@@ -1,30 +1,24 @@
 UnknownGenericText:
-	text "How are your"
-	line "#mon doing?"
+	text "How are your #mon doing?"
 
-	para "My #mon are a"
-	line "bit too energetic."
+	para "My #mon are a bit too"
+	line "energetic."
 
 	para ""
 	text_ram wStringBuffer4
-	text ","
-	line "especially."
+	text ", especially."
 
-	para "Every time it"
-	line "spots a trainer,"
-	cont "it has to battle."
+	para "Every time it spots a trainer, it"
+	line "has to battle."
 
-	para "It gets to be a"
-	line "bit much for me!"
+	para "It gets to be a bit much for me!"
 	done
 
 UnknownTougherThanEverText:
 	text "My "
 	text_ram wStringBuffer4
 	text "'s"
-	line "looking tougher"
-	cont "than ever."
+	line "looking tougher than ever."
 
-	para "It looks even"
-	line "tougher than me!"
+	para "It looks even tougher than me!"
 	done

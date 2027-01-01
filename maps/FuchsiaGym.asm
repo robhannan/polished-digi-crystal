@@ -64,11 +64,9 @@ FuchsiaGymJanineScript:
 	jumpthisopenedtext
 
 	text "It's Poison Jab,"
-	line "a powerful Poison-"
 
-	para "type move that"
-	line "may poison its"
-	cont "victim."
+	para "a powerful Poison-type move"
+	line "that may poison its victim."
 	done
 
 LassAmandaScript:
@@ -176,18 +174,16 @@ FuchsiaGymGuyScript:
 	iftrue_jumptextfaceplayer FuchsiaGymGuyWinText
 	jumpthistextfaceplayer
 
-	text "Yo, Champ in"
-	line "making!"
+	text "Yo, Champ in making!"
 
-	para "Whoops! Take a"
-	line "good look around"
+	para "Whoops! Take a good look"
+	line "around you."
 
-	para "you. The trainers"
-	line "all look like the"
-	cont "Leader, Janine."
+	para "The trainers all look like the"
+	line "Leader, Janine."
 
-	para "Which of them is"
-	line "the real Janine?"
+	para "Which of them is the real"
+	line "Janine?"
 	done
 
 FuchsiaGymStatue:
@@ -217,21 +213,19 @@ Movement_NinjaSpin:
 JanineText_DisappointYou:
 	text "Fufufufu…"
 
-	para "I'm sorry to dis-"
-	line "appoint you…"
+	para "I'm sorry to disappoint you…"
 
 	para "I'm only joking!"
 
 	para "I'm the real deal!"
 
-	para "Janine of Fuchsia"
-	line "Gym, that's me!"
+	para "Janine of Fuchsia Gym,"
+	line "that's me!"
 	done
 
 JanineText_ToughOne:
-	text "Janine: You're a"
-	line "tough one. You"
-	cont "definitely won…"
+	text "Janine: You're a tough one. You"
+	line "definitely won…"
 
 if DEF(FAITHFUL)
 	para "Here's the Soul"
@@ -242,31 +236,24 @@ endc
 	done
 
 JanineText_ToxicSpeech:
-	text "Janine: You're so"
-	line "tough! I have a"
-	cont "special gift!"
+	text "Janine: You're so tough! I have"
+	line "a special gift!"
 	done
 
 JanineText_ApplyMyself:
-	text "Janine: I'm going"
-	line "to really apply"
+	text "Janine: I'm going to really apply"
+	line "myself and improve my skills."
 
-	para "myself and improve"
-	line "my skills."
-
-	para "I want to become"
-	line "better than both"
-	cont "Father and you!"
+	para "I want to become better than"
+	line "both Father and you!"
 	done
 
 LassAmandaBeforeText:
 	text "Fufufu!"
 
-	para "I'm Janine, the"
-	line "Gym Leader!"
+	para "I'm Janine, the Gym Leader!"
 
-	para "No, I'm not!"
-	line "Gotcha, sucker!"
+	para "No, I'm not! Gotcha, sucker!"
 	done
 
 LassAmandaBeatenText:
@@ -274,14 +261,12 @@ LassAmandaBeatenText:
 	done
 
 LassAmandaAfterText:
-	text "How will you dis-"
-	line "tinguish our real"
-	cont "Leader?"
+	text "How will you distinguish our"
+	line "real Leader?"
 	done
 
 LassLindaBeforeText:
-	text "Fooled you!"
-	line "Hahaha!"
+	text "Fooled you! Hahaha!"
 	done
 
 LassLindaBeatenText:
@@ -290,15 +275,14 @@ LassLindaBeatenText:
 	done
 
 LassLindaAfterText:
-	text "Well? Wasn't my"
-	line "disguise perfect?"
+	text "Well? Wasn't my disguise"
+	line "perfect?"
 	done
 
 PicnickerCindyBeforeText:
 	text "I'm Janine!"
 
-	para "How did you know I"
-	line "was real?"
+	para "How did you know I was real?"
 
 	para "Let's battle!"
 	done
@@ -309,8 +293,7 @@ PicnickerCindyBeatenText:
 	done
 
 PicnickerCindyAfterText:
-	text "You must be"
-	line "getting tired."
+	text "You must be getting tired."
 	done
 
 CamperBarryBeforeText:
@@ -321,19 +304,16 @@ CamperBarryBeforeText:
 	done
 
 CamperBarryBeatenText:
-	text "My disguise was"
-	line "right on! Dang!"
+	text "My disguise was right on! Dang!"
 	done
 
 CamperBarryAfterText:
-	text "Hey, you. Was my"
-	line "disguise cute or"
-	cont "what, huh?"
+	text "Hey, you. Was my disguise cute"
+	line "or what, huh?"
 	done
 
 
 FuchsiaGymGuyWinText:
-	text "That was a great"
-	line "battle, trainer"
-	cont "from Johto!"
+	text "That was a great battle, trainer"
+	line "from Johto!"
 	done

@@ -4,8 +4,7 @@ BeverlyAnswerPhoneText:
 	text_ram wStringBuffer3
 	text "."
 
-	para "Oh! Good morning,"
-	line "<PLAYER>."
+	para "Oh! Good morning, <PLAYER>."
 	done
 
 BeverlyAnswerPhoneDayText:
@@ -14,8 +13,7 @@ BeverlyAnswerPhoneDayText:
 	text_ram wStringBuffer3
 	text "."
 
-	para "Oh! Good day,"
-	line "<PLAYER>."
+	para "Oh! Good day, <PLAYER>."
 	done
 
 BeverlyAnswerPhoneNiteText:
@@ -24,13 +22,11 @@ BeverlyAnswerPhoneNiteText:
 	text_ram wStringBuffer3
 	text "."
 
-	para "Oh! Good evening,"
-	line "<PLAYER>."
+	para "Oh! Good evening, <PLAYER>."
 	done
 
 BeverlyGreetText:
-	text "Hello, <PLAYER>."
-	line "Good morning."
+	text "Hello, <PLAYER>. Good morning."
 
 	para "This is "
 	text_ram wStringBuffer3
@@ -57,12 +53,10 @@ BeverlyGreetNiteText:
 	done
 
 BeverlyGenericText:
-	text "Keeping your"
-	line "#mon happy?"
+	text "Keeping your #mon happy?"
 
 	para "My "
 	text_ram wStringBuffer4
 	text " is"
-	line "healthy. It eats a"
-	cont "lot every day."
+	line "healthy. It eats a lot every day."
 	done

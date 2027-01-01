@@ -1,61 +1,49 @@
 DerekAskNumber1Text:
-	text "Oh, wow! Gatomon!"
-	line "It's so soft and"
-	cont "furry! How cute!"
+	text "Oh, wow! Gatomon! It's so soft"
+	line "and furry! How cute!"
 
-	para "Let's be friends!"
-	line "Gatomon-lovers are"
-	cont "never bad people!"
+	para "Let's be friends! Gatomon-lovers"
+	line "are never bad people!"
 
-	para "Let's chat about"
-	line "Gatomon!"
+	para "Let's chat about Gatomon!"
 
-	para "Can I get your"
-	line "phone number?"
+	para "Can I get your phone number?"
 	done
 
 DerekAskNumber2Text:
-	text "Let's chat about"
-	line "Gatomon!"
+	text "Let's chat about Gatomon!"
 
-	para "Can I get your"
-	line "phone number?"
+	para "Can I get your phone number?"
 	done
 
 DerekNumberAcceptedText:
-	text "Gatomon is the"
-	line "one! If anything"
-
-	para "comes up, I'll"
-	line "give you a jingle."
+	text "Gatomon is the one! If anything"
+	line "comes up, I'll give you a jingle."
 	done
 
 DerekNumberDeclinedText:
 	text "You…"
 
-	para "I bet you don't"
-	line "even like Gatomon…"
+	para "I bet you don't even like"
+	line "Gatomon…"
 	done
 
 DerekPhoneFullText:
-	text "Wait a sec! Your"
-	line "phone list's full!"
+	text "Wait a sec! Your phone"
+	line "list's full!"
 	done
 
 DerekGiftText:
-	text "I've been looking"
-	line "for you! Here, see"
-	cont "this? This is it!"
+	text "I've been looking for you! Here,"
+	line "see this? This is it!"
 
-	para "I'm certain your"
-	line "Gatomon will love"
-	cont "my gift too!"
+	para "I'm certain your Gatomon will"
+	line "love my gift too!"
 	done
 
 DerekPackFullText:
-	text "Uh-oh, too bad."
-	line "You don't have any"
+	text "Uh-oh, too bad. You don't have"
+	line "any room."
 
-	para "room. Be sure to"
-	line "get it later."
+	para "Be sure to get it later."
 	done

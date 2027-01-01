@@ -23,38 +23,34 @@ IcePath1F_MapScriptHeader:
 GenericTrainerSkierMaria:
 	generictrainer SKIER, MARIA, EVENT_BEAT_SKIER_MARIA, SkierMariaSeenText, SkierMariaBeatenText
 
-	text "It took me a while"
-	line "to get comfortable"
-	cont "on skis."
+	text "It took me a while to get"
+	line "comfortable on skis."
 	done
 
 GenericTrainerBoarderStefan:
 	generictrainer BOARDER, STEFAN, EVENT_BEAT_BOARDER_STEFAN, BoarderStefanSeenText, BoarderStefanBeatenText
 
-	text "I'll keep warm by"
-	line "snowboarding!"
+	text "I'll keep warm by snowboarding!"
 	done
 
 SkierMariaSeenText:
-	text "Were you admiring"
-	line "my ski technique?"
+	text "Were you admiring my ski"
+	line "technique?"
 	done
 
 SkierMariaBeatenText:
-	text "Your battling"
-	line "technique is"
-	cont "admirable!"
+	text "Your battling technique"
+	line "is admirable!"
 	done
 
 BoarderStefanSeenText:
-	text "Brrr… It's so"
-	line "cold!"
+	text "Brrr… It's so cold!"
 
-	para "Let's warm up with"
-	line "a #mon battle!"
+	para "Let's warm up with a #mon"
+	line "battle!"
 	done
 
 BoarderStefanBeatenText:
-	text "This cold is the"
-	line "shame of defeat…"
+	text "This cold is the shame"
+	line "of defeat…"
 	done

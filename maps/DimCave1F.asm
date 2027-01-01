@@ -24,15 +24,13 @@ DimCave1F_MapScriptHeader:
 GenericTrainerSuper_nerdGregg:
 	generictrainer SUPER_NERD, GREGG, EVENT_BEAT_SUPER_NERD_GREGG, .SeenText, .BeatenText
 
-	text "The Magnet Train"
-	line "is fast, but it"
-	cont "can't drift."
+	text "The Magnet Train is fast, but it"
+	line "can't drift."
 	done
 
 .SeenText:
-	text "These carts are"
-	line "lame! They can't"
-	cont "drift at all!"
+	text "These carts are lame! They can't"
+	line "drift at all!"
 	done
 
 .BeatenText:
@@ -42,24 +40,20 @@ GenericTrainerSuper_nerdGregg:
 GenericTrainerScientistDexter:
 	generictrainer SCIENTIST, DEXTER, EVENT_BEAT_SCIENTIST_DEXTER, .SeenText, .BeatenText
 
-	text "I work for the"
-	line "Power Plant."
+	text "I work for the Power Plant."
 
-	para "We use the water-"
-	line "fall from this"
-	cont "cave for clean,"
-	cont "renewable energy!"
+	para "We use the waterfall from this"
+	line "cave for clean, renewable"
+	cont "energy!"
 	done
 
 .SeenText:
-	text "I'm a hydrologist"
-	line "first, and a"
-	cont "trainer second."
+	text "I'm a hydrologist first, and a"
+	line "trainer second."
 	done
 
 .BeatenText:
-	text "I should stick to"
-	line "hydrology…"
+	text "I should stick to hydrology…"
 	done
 
 TrainerGuitaristmBiff:
@@ -69,16 +63,14 @@ TrainerGuitaristmBiff:
 	endifjustbattled
 	jumpthistextfaceplayer
 
-	text "I love heavy metal"
-	line "and heavy metals!"
+	text "I love heavy metal and"
+	line "heavy metals!"
 	done
 
 .SeenText:
-	text "I dig rock and"
-	line "dig rock!"
+	text "I dig rock and dig rock!"
 	done
 
 .BeatenText:
-	text "Ground into the"
-	line "ground!"
+	text "Ground into the ground!"
 	done

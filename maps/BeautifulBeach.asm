@@ -26,11 +26,9 @@ BeautifulBeach_MapScriptHeader:
 	fruittree_event -2, 13, FRUITTREE_SHAMOUTI_ISLAND, FIGY_BERRY, PAL_NPC_BROWN
 
 BeautifulBeachWelcomeSignText:
-	text "Welcome to"
-	line "Shamouti Island!"
+	text "Welcome to Shamouti Island!"
 
-	para "The main island"
-	line "is just west."
+	para "The main island is just west."
 	done
 
 BeautifulBeachVillaSignText:
@@ -40,61 +38,50 @@ BeautifulBeachVillaSignText:
 GenericTrainerAromaLadyBryony:
 	generictrainer AROMA_LADY, BRYONY, EVENT_BEAT_AROMA_LADY_BRYONY, .SeenText, .BeatenText
 
-	text "I am always in-"
-	line "vigorated by the"
-	cont "scents here."
+	text "I am always invigorated by the"
+	line "scents here."
 	done
 
 .SeenText:
-	text "Tropical flowers,"
-	line "a sea breeze…"
+	text "Tropical flowers, a sea breeze…"
 
-	para "Shamouti Island"
-	line "is full of del-"
-	cont "icious scents!"
+	para "Shamouti Island is full of"
+	line "delicious scents!"
 	done
 
 .BeatenText:
-	text "Did the island's"
-	line "scent inspire you"
-	cont "to win?"
+	text "Did the island's scent inspire"
+	line "you to win?"
 	done
 
 GenericTrainerSightseermJaska:
 	generictrainer SIGHTSEERM, JASKA, EVENT_BEAT_SIGHTSEERM_JASKA, .SeenText, .BeatenText
 
 	text "I know it's silly,"
-	line "but I feel safer"
 
-	para "traveling with a"
+	para "but I feel safer traveling with a"
 	line "good-luck charm."
 	done
 
 .SeenText:
-	text "My lucky socks"
-	line "keep me safe dur-"
-	cont "ing my travels."
+	text "My lucky socks keep me safe"
+	line "during my travels."
 	done
 
 .BeatenText:
-	text "They don't help"
-	line "me win battles…"
+	text "They don't help me win battles…"
 	done
 
 GenericTrainerTamerVince:
 	generictrainer TAMER, VINCE, EVENT_BEAT_TAMER_VINCE, .SeenText, .BeatenText
 
-	text "My #mon are"
-	line "expertly tamed,"
-
-	para "but I remain as"
-	line "wild as ever!"
+	text "My #mon are expertly tamed,"
+	line "but I remain as wild as ever!"
 	done
 
 .SeenText:
-	text "My roaring spirit"
-	line "shall never be"
-	cont "tamed!"
+	text "My roaring spirit shall never"
+	line "be tamed!"
 	done
 
 .BeatenText:
@@ -104,25 +91,20 @@ GenericTrainerTamerVince:
 GenericTrainerSightseerfRosie:
 	generictrainer SIGHTSEERF, ROSIE, EVENT_BEAT_SIGHTSEERF_ROSIE, .SeenText, .BeatenText
 
-	text "Shamouti Island"
-	line "has so much"
-	cont "history!"
+	text "Shamouti Island has so"
+	line "much history!"
 
-	para "I can't wait to"
-	line "photograph it."
+	para "I can't wait to photograph it."
 	done
 
 .SeenText:
-	text "The shrine, the"
-	line "three temples,"
-	cont "the old ruins…"
-	cont "Where to first?"
+	text "The shrine, the three temples,"
+	line "the old ruins… Where to first?"
 	done
 
 .BeatenText:
-	text "I guess the #-"
-	line "mon Center is"
-	cont "first."
+	text "I guess the #mon Center"
+	line "is first."
 	done
 
 TrainerSwimmerfRachel:
@@ -132,45 +114,36 @@ TrainerSwimmerfRachel:
 	endifjustbattled
 	jumpthistextfaceplayer
 
-	text "I could spend all"
-	line "day in this water."
+	text "I could spend all day in"
+	line "this water."
 	done
 
 .SeenText:
-	text "White sand and"
-	line "blue water…"
+	text "White sand and blue water…"
 
-	para "Beautiful Beach"
-	line "lives up to its"
-	cont "nickname!"
+	para "Beautiful Beach lives up to"
+	line "its nickname!"
 	done
 
 .BeatenText:
-	text "You fight"
-	line "beautifully!"
+	text "You fight beautifully!"
 	done
 
 GenericTrainerArtistMarlene:
 	generictrainer ARTIST, MARLENE, EVENT_BEAT_ARTIST_MARLENE, .SeenText, .BeatenText
 
-	text "The three primary"
-	line "colors of paint"
+	text "The three primary colors of"
+	line "paint are red, blue, and yellow."
 
-	para "are red, blue,"
-	line "and yellow."
-
-	para "But for light"
-	line "they're red, blue,"
-	cont "and green."
+	para "But for light they're red, blue,"
+	line "and green."
 	done
 
 .SeenText:
-	text "My Smeargle trio"
-	line "can paint any"
-	cont "scene!"
+	text "My Smeargle trio can paint"
+	line "any scene!"
 	done
 
 .BeatenText:
-	text "They couldn't win"
-	line "a battle…"
+	text "They couldn't win a battle…"
 	done

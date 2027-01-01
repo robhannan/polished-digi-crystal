@@ -29,75 +29,58 @@ WarmBeach_MapScriptHeader:
 GenericTrainerSightseermGareth:
 	generictrainer SIGHTSEERM, GARETH, EVENT_BEAT_SIGHTSEERM_GARETH, .SeenText, .BeatenText
 
-	text "Even outside of"
-	line "battle, these"
-
-	para "items make memor-"
-	line "able souvenirs."
+	text "Even outside of battle, these"
+	line "items make memorable souvenirs."
 	done
 
 .SeenText:
-	text "I just picked up"
-	line "some useful items"
-
-	para "from the outdoor"
-	line "market!"
+	text "I just picked up some useful"
+	line "items from the outdoor market!"
 	done
 
 .BeatenText:
-	text "My items weren't"
-	line "enough…"
+	text "My items weren't enough…"
 	done
 
 GenericTrainerAromaLadyHolly:
 	generictrainer AROMA_LADY, HOLLY, EVENT_BEAT_AROMA_LADY_HOLLY, .SeenText, .BeatenText
 
-	text "The sense of smell"
-	line "is vital to living"
-	cont "in nature."
+	text "The sense of smell is vital to"
+	line "living in nature."
 	done
 
 .SeenText:
-	text "I am at one with"
-	line "the aromas of"
-	cont "nature."
+	text "I am at one with the aromas"
+	line "of nature."
 	done
 
 .BeatenText:
-	text "Defeat has its"
-	line "own scent…"
+	text "Defeat has its own scent…"
 	done
 
 WarmBeachCooltrainermText:
-	text "There's a #mon"
-	line "here that talks!"
+	text "There's a #mon here"
+	line "that talks!"
 
-	para "I would never be-"
-	line "lieve it if I"
-
-	para "hadn't seen it for"
-	line "myself!"
+	para "I would never believe it if I"
+	line "hadn't seen it for myself!"
 	done
 
 WarmBeachCooltrainerfText:
-	text "I've been selected"
-	line "as the festival"
-	cont "maiden this year,"
+	text "I've been selected as the"
+	line "festival maiden this year,"
 
-	para "so I have to play"
-	line "the melody of the"
-	cont "Chosen One."
+	para "so I have to play the melody of"
+	line "the Chosen One."
 
-	para "I'm pretty nervous,"
-	line "so I came here to"
-	cont "practice."
+	para "I'm pretty nervous, so I came"
+	line "here to practice."
 	done
 
 WarmBeachSlowkingScript:
 	jumpthistext
 
-	text "I could use"
-	line "pants…"
+	text "I could use pants…"
 	done
 
 WarmBeachLassScript:
@@ -119,34 +102,28 @@ WarmBeachLassScript:
 	special PlaceMoneyTopRight
 	jumpthisopenedtext
 
-	text "One Shell Bell,"
-	line "just for you!"
+	text "One Shell Bell, just for you!"
 	done
 
 .NotEnoughMoney:
 	jumpthisopenedtext
 
-	text "You don't have"
-	line "enough money…"
+	text "You don't have enough money…"
 	done
 
 .Text1:
-	text "I collect shells"
-	line "off the beach and"
+	text "I collect shells off the beach"
+	line "and turn them into Shell Bells."
 
-	para "turn them into"
-	line "Shell Bells."
+	para "People say their chime"
+	line "is healing."
 
-	para "People say their"
-	line "chime is healing."
-
-	para "They're ¥4000"
-	line "each. Want one?"
+	para "They're ¥4000 each. Want one?"
 	done
 
 .Text3:
-	text "I only made one"
-	line "Shell Bell today…"
+	text "I only made one Shell Bell"
+	line "today…"
 	done
 
 .Text4:
@@ -154,25 +131,18 @@ WarmBeachLassScript:
 	done
 
 .Text6:
-	text "You don't have"
-	line "enough room…"
+	text "You don't have enough room…"
 	done
 
 WarmBeachLadyText:
-	text "Those islands"
-	line "across the water"
+	text "Those islands across the water"
+	line "are known"
 
-	para "are known as the"
-	line "temples of Fire,"
+	para "as the temples of Fire, Ice,"
+	line "and Lightning."
 
-	para "Ice, and Light-"
-	line "ning."
-
-	para "That's what this"
-	line "brochure says,"
-
-	para "but what are they"
-	line "for?"
+	para "That's what this brochure says,"
+	line "but what are they for?"
 	done
 
 WarmBeachShackSignText:
@@ -180,9 +150,6 @@ WarmBeachShackSignText:
 	done
 
 WarmBeachShrineText:
-	text "It's a shrine"
-	line "dedicated to the"
-
-	para "Guardian of the"
-	line "Seas."
+	text "It's a shrine dedicated to the"
+	line "Guardian of the Seas."
 	done

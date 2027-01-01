@@ -53,119 +53,94 @@ KukuiScript:
 	jumpthistext
 
 .AfterText:
-	text "Amazing! I went"
-	line "right at you, and"
-	cont "you still won!"
+	text "Amazing! I went right at you,"
+	line "and you still won!"
 
-	para "No wonder you're"
-	line "the Champion!"
+	para "No wonder you're the Champion!"
 
-	para "I need to train"
-	line "harder before I'm"
+	para "I need to train harder before"
+	line "I'm ready for the League."
 
-	para "ready for the"
-	line "League."
-
-	para "And when I do,"
-	line "I'll battle you"
-	cont "again! Woo!"
+	para "And when I do, I'll battle you"
+	line "again! Woo!"
 	done
 
 .IntroText:
 	text "Hey there!"
 	line "The name's Kukui."
 
-	para "So, you go by"
-	line "<PLAYER>? 10-4,"
-	cont "good buddy!"
+	para "So, you go by <PLAYER>? 10-4,"
+	line "good buddy!"
 
-	para "I'm from the far-"
-	line "off region of"
-	cont "Alola!"
+	para "I'm from the far-off region"
+	line "of Alola!"
 
-	para "But we don't have a"
-	line "#mon League, so"
+	para "But we don't have a #mon"
+	line "League,"
 
-	para "I came to Kanto to"
-	line "battle the Elite"
-	cont "Four here, yeah!"
+	para "so I came to Kanto to battle the"
+	line "Elite Four here, yeah!"
 
-	para "Huh? You're the"
-	line "new Champion?"
+	para "Huh? You're the new Champion?"
 
-	para "Woo, no wonder you"
-	line "look so stylin'!"
+	para "Woo, no wonder you look"
+	line "so stylin'!"
 
-	para "My team and I feel"
-	line "ready. How about"
+	para "My team and I feel ready."
 
-	para "we skip the League"
-	line "and challenge you"
-	cont "right now?"
+	para "How about we skip the League"
+	line "and challenge you right now?"
 	done
 
 .RematchText:
-	text "Hey there,"
-	line "<PLAYER>!"
+	text "Hey there, <PLAYER>!"
 
-	para "I've been training"
-	line "hard since our"
-	cont "last battle, yeah!"
+	para "I've been training hard since our"
+	line "last battle, yeah!"
 
-	para "You look like you"
-	line "got stronger too!"
+	para "You look like you got stronger"
+	line "too!"
 
-	para "Say, how about a"
-	line "rematch?"
+	para "Say, how about a rematch?"
 	done
 
 .SeenText:
-	text "Let's have a battle"
-	line "worthy of this"
-	cont "moment!"
+	text "Let's have a battle worthy of"
+	line "this moment!"
 	done
 
 .BeatenText:
-	text "I couldn't win"
-	line "even though I"
-	cont "went all out…"
+	text "I couldn't win even though I"
+	line "went all out…"
 	done
 
 .RefusedText:
-	text "Totally focused on"
-	line "your own quest,"
-	cont "yeah?"
+	text "Totally focused on your own"
+	line "quest, yeah?"
 
 	para "I respect that!"
 	done
 
 Route22CooltrainerfText:
-	text "The name “Kanto”"
-	line "means “east of the"
-	cont "barrier.”"
+	text "The name “Kanto” means “east"
+	line "of the barrier.”"
 
-	para "I suppose the"
-	line "barrier must be"
-	cont "Mt.Silver."
+	para "I suppose the barrier must"
+	line "be Mt.Silver."
 	done
 
 VictoryRoadEntranceSignText:
 	text "Route 22"
 
-	para "#mon League"
-	line "Reception Gate"
+	para "#mon League Reception Gate"
 	done
 
 Route22AdvancedTipsSignText:
 	text "Advanced Tips!"
 
-	para "Starting a New"
-	line "Game+ will keep"
+	para "Starting a New Game+ will keep"
+	line "your previous game's money,"
 
-	para "your previous"
-	line "game's money,"
-	cont "Battle Points, and"
-
-	para "any #mon stored"
-	line "in the PC!"
+	para "Battle Points, and any #mon"
+	line "stored in the PC!"
 	done

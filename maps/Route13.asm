@@ -35,42 +35,34 @@ Route13GrampsScript:
 	iftruefwd .lucky
 	jumpthistextfaceplayer
 
-	text "I can't see Lucky"
-	line "Island today…"
+	text "I can't see Lucky Island today…"
 
-	para "But I know it's"
-	line "appeared before!"
+	para "But I know it's appeared before!"
 	done
 
 .lucky
 	jumpthistextfaceplayer
 
-	text "I can see Lucky"
-	line "Island today!"
-	cont "What a spectacle!"
+	text "I can see Lucky Island today!"
+	line "What a spectacle!"
 	done
 
 GenericTrainerCamperClark:
 	generictrainer CAMPER, CLARK, EVENT_BEAT_CAMPER_CLARK, .SeenText, .BeatenText
 
-	text "It doesn't matter"
-	line "what kind of prep"
-	cont "work you've done."
+	text "It doesn't matter what kind of"
+	line "prep work you've done."
 
-	para "If you lose, you"
-	line "lose."
+	para "If you lose, you lose."
 	done
 
 .SeenText:
-	text "Collect water!"
-	line "Don't let the fire"
-	cont "go out!"
+	text "Collect water! Don't let the fire"
+	line "go out!"
 
-	para "Look out for wild"
-	line "#mon!"
+	para "Look out for wild #mon!"
 
-	para "Let's go,"
-	line "Campfire!"
+	para "Let's go, Campfire!"
 	done
 
 .BeatenText:
@@ -80,17 +72,16 @@ GenericTrainerCamperClark:
 GenericTrainerPicnickerGinger:
 	generictrainer PICNICKER, GINGER, EVENT_BEAT_PICNICKER_GINGER, .SeenText, .BeatenText
 
-	text "You can communi-"
-	line "cate with #mon"
+	text "You can communicate with"
+	line "#mon"
 
-	para "through whistling"
-	line "instead of words!"
+	para "through whistling instead"
+	line "of words!"
 	done
 
 .SeenText:
-	text "Why do I always"
-	line "get the urge to"
-	cont "whistle outdoors?"
+	text "Why do I always get the urge to"
+	line "whistle outdoors?"
 	done
 
 .BeatenText:
@@ -100,34 +91,30 @@ GenericTrainerPicnickerGinger:
 GenericTrainerBird_keeperPerry:
 	generictrainer BIRD_KEEPER, PERRY, EVENT_BEAT_BIRD_KEEPER_PERRY, Bird_keeperPerrySeenText, Bird_keeperPerryBeatenText
 
-	text "Your #mon are"
-	line "remarkably well-"
-	cont "trained."
+	text "Your #mon are remarkably"
+	line "well-trained."
 	done
 
 Bird_keeperPerrySeenText:
-	text "Agility is the key"
-	line "attribute of bird"
-	cont "#mon."
+	text "Agility is the key attribute of"
+	line "bird #mon."
 	done
 
 Bird_keeperPerryBeatenText:
-	text "You beat me with"
-	line "your speed…"
+	text "You beat me with your speed…"
 	done
 
 GenericTrainerBird_keeperBret:
 	generictrainer BIRD_KEEPER, BRET, EVENT_BEAT_BIRD_KEEPER_BRET, Bird_keeperBretSeenText, Bird_keeperBretBeatenText
 
-	text "If you groom them,"
-	line "#mon get happy."
+	text "If you groom them, #mon"
+	line "get happy."
 	done
 
 Bird_keeperBretSeenText:
-	text "Check out my #-"
-	line "mon. Just look at"
+	text "Check out my #mon."
 
-	para "their coloring and"
+	para "Just look at their coloring and"
 	line "their plumage."
 	done
 
@@ -139,15 +126,13 @@ Bird_keeperBretBeatenText:
 GenericTrainerCamperTanner:
 	generictrainer CAMPER, TANNER, EVENT_BEAT_CAMPER_TANNER, .SeenText, .BeatenText
 
-	text "I figured it would"
-	line "be easy to knock"
-	cont "you out…"
+	text "I figured it would be easy to"
+	line "knock you out…"
 	done
 
 .SeenText:
-	text "I can fit in a"
-	line "quick battle while"
-	cont "preparing a meal!"
+	text "I can fit in a quick battle while"
+	line "preparing a meal!"
 	done
 
 .BeatenText:
@@ -157,61 +142,48 @@ GenericTrainerCamperTanner:
 GenericTrainerPicnickerPiper:
 	generictrainer PICNICKER, PIPER, EVENT_BEAT_PICNICKER_PIPER, .SeenText, .BeatenText
 
-	text "The way you were"
-	line "walking made me"
-	cont "think I could win."
+	text "The way you were walking made"
+	line "me think I could win."
 	done
 
 .SeenText:
-	text "How about we bring"
-	line "out your #mon"
-
-	para "and mine for a"
-	line "battle?"
+	text "How about we bring out your"
+	line "#mon and mine for a battle?"
 	done
 
 .BeatenText:
-	text "Oh, that's too"
-	line "bad…"
+	text "Oh, that's too bad…"
 	done
 
 GenericTrainerCoupleTimandsue1:
 	generictrainer COUPLE, TIMANDSUE1, EVENT_BEAT_COUPLE_TIM_AND_SUE, .SeenText, .BeatenText
 
-	text "Tim: If you've"
-	line "beaten her, you"
-	cont "must be strong!"
+	text "Tim: If you've beaten her, you"
+	line "must be strong!"
 	done
 
 .SeenText:
-	text "Tim: I'll give you"
-	line "a little hint."
+	text "Tim: I'll give you a little hint."
 
-	para "My girlfriend's"
-	line "stronger than me!"
+	para "My girlfriend's stronger than me!"
 	done
 
 .BeatenText:
-	text "Tim: You're the"
-	line "strongest!"
+	text "Tim: You're the strongest!"
 	done
 
 GenericTrainerCoupleTimandsue2:
 	generictrainer COUPLE, TIMANDSUE2, EVENT_BEAT_COUPLE_TIM_AND_SUE, .SeenText, .BeatenText
 
-	text "Sue: That strength"
-	line "of yours…"
-	cont "I've got it!"
+	text "Sue: That strength of yours…"
+	line "I've got it!"
 
 	para "Are you in love?"
 	done
 
 .SeenText:
-	text "Sue: Women who"
-	line "don't take love"
-
-	para "seriously might"
-	line "get hurt."
+	text "Sue: Women who don't take love"
+	line "seriously might get hurt."
 	done
 
 .BeatenText:
@@ -221,35 +193,32 @@ GenericTrainerCoupleTimandsue2:
 GenericTrainerPokefanmAlex:
 	generictrainer POKEFANM, ALEX, EVENT_BEAT_POKEFANM_ALEX, PokefanmAlexSeenText, PokefanmAlexBeatenText
 
-	text "Doesn't everyone"
-	line "wish to someday be"
-	cont "a king?"
+	text "Doesn't everyone wish to"
+	line "someday be a king?"
 	done
 
 PokefanmAlexSeenText:
-	text "Bow down before my"
-	line "regal #mon!"
+	text "Bow down before my regal"
+	line "#mon!"
 	done
 
 PokefanmAlexBeatenText:
-	text "How… How dare you"
-	line "mock royalty!"
+	text "How… How dare you mock"
+	line "royalty!"
 	done
 
 GenericTrainerPokefanmJoshua:
 	generictrainer POKEFANM, JOSHUA, EVENT_BEAT_POKEFANM_JOSHUA, PokefanmJoshuaSeenText, PokefanmJoshuaBeatenText
 
-	text "You look like you"
-	line "have many #mon,"
+	text "You look like you have"
+	line "many #mon,"
 
-	para "but Gatomon is"
-	line "still the best."
+	para "but Gatomon is still the best."
 	done
 
 PokefanmJoshuaSeenText:
-	text "Nihihi! Would you"
-	line "like to battle my"
-	cont "Gatomon gang?"
+	text "Nihihi! Would you like to battle"
+	line "my Gatomon gang?"
 	done
 
 PokefanmJoshuaBeatenText:
@@ -259,20 +228,16 @@ PokefanmJoshuaBeatenText:
 GenericTrainerHikerKenny:
 	generictrainer HIKER, KENNY, EVENT_BEAT_HIKER_KENNY, HikerKennySeenText, HikerKennyBeatenText
 
-	text "Geological fea-"
-	line "tures don't appear"
-	cont "to change."
+	text "Geological features don't appear"
+	line "to change."
 
-	para "But they actually"
-	line "change, little by"
-	cont "little."
+	para "But they actually change, little"
+	line "by little."
 	done
 
 HikerKennySeenText:
-	text "I should go to"
-	line "Rock Tunnel to get"
-	cont "myself an"
-	cont "Armdilomon."
+	text "I should go to Rock Tunnel to"
+	line "get myself an Armdilomon."
 	done
 
 HikerKennyBeatenText:
@@ -282,36 +247,30 @@ HikerKennyBeatenText:
 Route13TrainerTips1Text:
 	text "Trainer Tips"
 
-	para "Look! Right there,"
-	line "at the left side"
-	cont "of the post."
+	para "Look! Right there, at the left"
+	line "side of the post."
 	done
 
 Route13TrainerTips2Text:
 	text "Trainer Tips"
 
-	para "Some #mon need"
-	line "items to evolve."
+	para "Some #mon need items"
+	line "to evolve."
 
 	para "If you're lucky,"
-	line "a wild #mon can"
 
-	para "be found holding"
-	line "its own evolution"
-	cont "item!"
+	para "a wild #mon can be found"
+	line "holding its own evolution item!"
 	done
 
 Route13SignText:
 	text "Route 13"
 
-	para "North to Silence"
-	line "Bridge"
+	para "North to Silence Bridge"
 	done
 
 Route13DirectionsSignText:
-	text "North to Lavender"
-	line "Town"
+	text "North to Lavender Town"
 
-	para "West to Fuchsia"
-	line "City"
+	para "West to Fuchsia City"
 	done

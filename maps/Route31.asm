@@ -79,83 +79,67 @@ TrainerCooltrainermFinch:
 	jumpthisopenedtext
 
 .AfterText2:
-	text "You saw the effect"
-	line "of an Air Balloon"
-	cont "in our battle."
+	text "You saw the effect of an Air"
+	line "Balloon in our battle."
 
-	para "You may find other"
-	line "trainers like me"
-	cont "wandering Johto."
+	para "You may find other trainers like"
+	line "me wandering Johto."
 
-	para "Searching for"
-	line "strength."
+	para "Searching for strength."
 
-	para "You would do well"
-	line "to challenge them!"
+	para "You would do well to challenge"
+	line "them!"
 	done
 
 .IntroText:
-	text "I am a trainer who"
-	line "uses Air Balloons"
-	cont "in battle."
+	text "I am a trainer who uses Air"
+	line "Balloons in battle."
 
-	para "I want to be"
-	line "swayed by your"
-	cont "strength…"
+	para "I want to be swayed by"
+	line "your strength…"
 
-	para "If you can defeat"
-	line "every trainer on"
-	cont "Route 30 and 31,"
-	cont "then come face me."
+	para "If you can defeat every trainer"
+	line "on Route 30 and 31, then come"
+	cont "face me."
 	done
 
 .QuestionText:
-	text "So you've defeated"
-	line "all of the train-"
-	cont "ers here!"
+	text "So you've defeated all of the"
+	line "trainers here!"
 
-	para "Then you're fit to"
-	line "challenge me!"
+	para "Then you're fit to challenge me!"
 
 	para "Shall we battle?"
 	done
 
 .RefusedText:
-	text "You don't want to"
-	line "test your strength"
-	cont "with mine?"
+	text "You don't want to test your"
+	line "strength with mine?"
 
-	para "I'll give you my"
-	line "signature item if"
-	cont "you win…"
+	para "I'll give you my signature item"
+	line "if you win…"
 	done
 
 .SeenText:
-	text "Well met! I will"
-	line "stand before you"
-
-	para "as an Air Balloon"
-	line "user!"
+	text "Well met! I will stand before"
+	line "you as an Air Balloon user!"
 	done
 
 .BeatenText:
-	text "You've brought me"
-	line "to the ground…"
+	text "You've brought me to the"
+	line "ground…"
 	done
 
 .AfterText1:
 	text "A fine battle!"
-	line "You are a rising"
 
-	para "star among train-"
-	line "ers!"
+	para "You are a rising star among"
+	line "trainers!"
 
-	para "Here is proof of"
-	line "our battle."
-	cont "An Air Balloon!"
+	para "Here is proof of our battle."
+	line "An Air Balloon!"
 
-	para "Take it, my"
-	line "strong friend!"
+	para "Take it, my strong friend!"
 	done
 
 TrainerBug_catcherWade1:
@@ -295,16 +279,13 @@ Route31MailRecipientScript:
 
 	text "…Hnuurg… Huh?"
 
-	para "I walked too far"
-	line "today looking for"
-	cont "#mon."
+	para "I walked too far today looking"
+	line "for #mon."
 
-	para "My feet hurt and"
-	line "I'm sleepy…"
+	para "My feet hurt and I'm sleepy…"
 
-	para "If I were a wild"
-	line "#mon, I'd be"
-	cont "easy to catch…"
+	para "If I were a wild #mon, I'd be"
+	line "easy to catch…"
 
 	para "…Zzzz…"
 	done
@@ -343,52 +324,45 @@ Route31MailRecipientScript:
 .NoSilverLeaf
 	jumpthisopenedtext
 
-	text "You don't have a"
-	line "Silver Leaf,"
-	cont "though…"
+	text "You don't have a Silver"
+	line "Leaf, though…"
 	done
 
 .TeachMove
 	takeitem SILVER_LEAF
 	jumpthisopenedtext
 
-	text "There! Now your"
-	line "#mon knows"
-	cont "Sleep Talk!"
+	text "There! Now your #mon knows"
+	line "Sleep Talk!"
 	done
 
 .WrongMail:
 	jumpthisopenedtext
 
-	text "This Mail isn't"
-	line "for me."
+	text "This Mail isn't for me."
 	done
 
 .NoMail:
 	jumpthisopenedtext
 
-	text "Why is this #-"
-	line "mon so special?"
+	text "Why is this #mon so special?"
 
-	para "It doesn't have"
-	line "any Mail."
+	para "It doesn't have any Mail."
 	done
 
 .Refused:
 	jumpthisopenedtext
 
-	text "What? You don't"
-	line "want anything?"
+	text "What? You don't want anything?"
 	done
 
 .LastMon:
 	jumpthisopenedtext
 
-	text "If I take that"
-	line "#mon from you,"
+	text "If I take that #mon from you,"
 
-	para "what are you going"
-	line "to use in battle?"
+	para "what are you going to use"
+	line "in battle?"
 	done
 
 ReceivedSpearowMailText:
@@ -398,9 +372,8 @@ ReceivedSpearowMailText:
 	setcharmap default
 
 Bug_catcherWade1SeenText:
-	text "I caught a bunch"
-	line "of #mon. Let me"
-	cont "battle with you!"
+	text "I caught a bunch of #mon. Let"
+	line "me battle with you!"
 	done
 
 Bug_catcherWade1BeatenText:
@@ -408,66 +381,54 @@ Bug_catcherWade1BeatenText:
 	done
 
 Bug_catcherWade1AfterText:
-	text "You can catch"
-	line "#mon even if"
+	text "You can catch #mon even if"
+	line "you have six with you."
 
-	para "you have six with"
-	line "you."
-
-	para "If you catch one,"
-	line "it'll go to your"
-	cont "Box automatically."
+	para "If you catch one, it'll go to your"
+	line "Box automatically."
 	done
 
 
 Text_Route31SleepyManGotMail:
 	text "…Zzzz… Huh?"
 
-	para "What's that? You"
-	line "have Mail for me?"
+	para "What's that? You have Mail"
+	line "for me?"
 	done
 
 Text_Route31HandOverMailMon:
-	text "<PLAYER> handed"
-	line "over the #mon"
-	cont "holding the Mail."
+	text "<PLAYER> handed over the"
+	line "#mon holding the Mail."
 	done
 
 Text_Route31ReadingMail:
 	text "Let's see…"
 
-	para "…Dark Cave leads"
-	line "to another road…"
+	para "…Dark Cave leads to another"
+	line "road…"
 
-	para "That's good to"
-	line "know."
+	para "That's good to know."
 
-	para "Thanks for bring-"
-	line "ing this to me."
+	para "Thanks for bringing this to me."
 
-	para "My friend's a good"
-	line "guy, and you're"
-	cont "swell too!"
+	para "My friend's a good guy, and"
+	line "you're swell too!"
 
-	para "I'd like to do"
-	line "something good in"
-	cont "return!"
+	para "I'd like to do something good"
+	line "in return!"
 	done
 
 Text_Route31TutorSleepTalk:
-	text "For just one"
-	line "Silver Leaf,"
+	text "For just one Silver Leaf,"
 
-	para "I can teach your"
-	line "#mon to talk"
-	cont "in their sleep!"
+	para "I can teach your #mon to talk"
+	line "in their sleep!"
 	done
 
 
 Text_Route31TutorQuestion:
-	text "Should I teach"
-	line "your #mon"
-	cont "Sleep Talk?"
+	text "Should I teach your #mon"
+	line "Sleep Talk?"
 	done
 
 
@@ -477,23 +438,20 @@ Text_Route31TutorQuestion:
 
 
 Route31YoungsterText:
-	text "I found a good"
-	line "#mon in Dark"
-	cont "Cave."
+	text "I found a good #mon in"
+	line "Dark Cave."
 
-	para "I'm going to raise"
-	line "it to take on"
-	cont "Falkner."
+	para "I'm going to raise it to take"
+	line "on Falkner."
 
-	para "He's the leader of"
-	line "Violet City's Gym."
+	para "He's the leader of Violet"
+	line "City's Gym."
 	done
 
 Route31SignText:
 	text "Route 31"
 
-	para "Violet City -"
-	line "Cherrygrove City"
+	para "Violet City - Cherrygrove City"
 	done
 
 DarkCaveSignText:
@@ -503,7 +461,6 @@ DarkCaveSignText:
 Route31AdvancedTipsSignText:
 	text "Advanced Tips!"
 
-	para "Press Start in"
-	line "the Bag to sort"
-	cont "an item pocket!"
+	para "Press Start in the Bag to sort"
+	line "an item pocket!"
 	done

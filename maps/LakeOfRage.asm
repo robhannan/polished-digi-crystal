@@ -78,9 +78,8 @@ LakeOfRageFloodScript:
 	endcallback
 
 LakeOfRageSignText:
-	text "Lake of Rage,"
-	line "also known as"
-	cont "Gyarados Lake."
+	text "Lake of Rage, also known as"
+	line "Gyarados Lake."
 	done
 
 LakeOfRageAdvancedTipsSignText:
@@ -94,8 +93,7 @@ else
 	cont "any type, even"
 endc
 
-	para "the newly disco-"
-	line "vered Fairy type!"
+	para "the newly discovered Fairy type!"
 	done
 
 LakeOfRageFishingDudeSign:
@@ -111,8 +109,7 @@ LakeOfRageFishingDudeSign:
 	endtext
 
 .Text:
-	text "Fishing Dude's"
-	line "House"
+	text "Fishing Dude's House"
 	done
 
 LakeOfRageLanceScript:
@@ -141,9 +138,8 @@ LakeOfRageLanceScript:
 	setevent EVENT_REFUSED_TO_HELP_LANCE_AT_LAKE_OF_RAGE
 	jumpthisopenedtext
 
-	text "Oh… Well, if you"
-	line "change your mind,"
-	cont "please help me."
+	text "Oh… Well, if you change your"
+	line "mind, please help me."
 	done
 
 .AskForHelpAgain:
@@ -155,79 +151,64 @@ LakeOfRageLanceScript:
 	sjump .Agreed
 
 .OverheardText:
-	text "This lake is full"
-	line "of Gyarados but"
-	cont "nothing else…"
+	text "This lake is full of Gyarados"
+	line "but nothing else…"
 
-	para "So the Swimmon"
-	line "are being forced"
-	cont "to evolve…"
+	para "So the Swimmon are being forced"
+	line "to evolve…"
 	done
 
 .IntroText:
-	text "Did you come here"
-	line "because of the"
-	cont "rumors?"
+	text "Did you come here because of"
+	line "the rumors?"
 
 	para "You're <PLAYER>?"
-	line "I'm Lance, a"
-	cont "trainer like you."
+	line "I'm Lance, a trainer like you."
 
-	para "I heard some ru-"
-	line "mors, so I came to"
-	cont "investigate…"
+	para "I heard some rumors, so I came"
+	line "to investigate…"
 
-	para "I saw the way you"
-	line "battled earlier,"
-	cont "<PLAYER>."
+	para "I saw the way you battled"
+	line "earlier, <PLAYER>."
 
-	para "I can tell that"
-	line "you're a trainer"
+	para "I can tell that you're a trainer"
+	line "with considerable skill."
 
-	para "with considerable"
-	line "skill."
-
-	para "If you don't mind,"
-	line "could you help me"
-	cont "investigate?"
+	para "If you don't mind, could you help"
+	line "me investigate?"
 	done
 
 .YesText:
 	text "Lance: Excellent!"
 
-	para "It seems that the"
-	line "lake's Swimmon"
+	para "It seems that the lake's"
+	line "Swimmon are being forced"
 
-	para "are being forced"
-	line "to evolve."
+	para "to evolve."
 
-	para "A mysterious radio"
-	line "broadcast coming"
+	para "A mysterious radio broadcast"
+	line "coming"
 
-	para "from Mahogany is"
-	line "the cause."
+	para "from Mahogany is the cause."
 
-	para "I'll be waiting"
-	line "for you, <PLAYER>."
+	para "I'll be waiting for you,"
+	line "<PLAYER>."
 	done
 
 
 .QuestionText:
-	text "Lance: Hm? Are you"
-	line "going to help me?"
+	text "Lance: Hm? Are you going to"
+	line "help me?"
 	done
 
 LakeOfRageEngineerText:
-	text "I'm an urban"
-	line "planner."
+	text "I'm an urban planner."
 
-	para "I've got big ideas"
-	line "for this place,"
-	cont "just you wait!"
+	para "I've got big ideas for this place,"
+	line "just you wait!"
 
-	para "It's the perfect"
-	line "spot for my next"
-	cont "project."
+	para "It's the perfect spot for my"
+	line "next project."
 	done
 
 LakeOfRageRedGyaradosScript:
@@ -260,8 +241,7 @@ LakeOfRageRedGyaradosScript:
 	done
 
 .RedScaleText:
-	text "<PLAYER> found"
-	line "Red Scale."
+	text "<PLAYER> found Red Scale."
 	done
 
 WesleyScript:
@@ -283,66 +263,54 @@ WesleyScript:
 	setevent EVENT_GOT_BLACK_BELT_FROM_WESLEY
 	jumpthisopenedtext
 
-	text "Wesley: Black Belt"
-	line "beefs up the power"
-	cont "of Fighting moves."
+	text "Wesley: Black Belt beefs up the"
+	line "power of Fighting moves."
 	done
 
 .NotWednesday:
 	jumpthisopenedtext
 
-	text "Wesley: Today's"
-	line "not Wednesday."
-	cont "That's too bad."
+	text "Wesley: Today's not Wednesday."
+	line "That's too bad."
 	done
 
 .MeetText:
-	text "Wesley: Well, how"
-	line "do you do?"
+	text "Wesley: Well, how do you do?"
 
-	para "Seeing as how it's"
-	line "Wednesday today,"
-
-	para "I'm Wesley of"
-	line "Wednesday."
+	para "Seeing as how it's Wednesday"
+	line "today, I'm Wesley of Wednesday."
 	done
 
 .GivesGiftText:
-	text "Pleased to meet"
-	line "you. Please take a"
-	cont "souvenir."
+	text "Pleased to meet you. Please"
+	line "take a souvenir."
 	done
 
 .WednesdayText:
-	text "Wesley: Since you"
-	line "found me, you must"
+	text "Wesley: Since you found me,"
 
-	para "have met my broth-"
-	line "ers and sisters."
+	para "you must have met my brothers"
+	line "and sisters."
 
-	para "Or did you just"
-	line "get lucky?"
+	para "Or did you just get lucky?"
 	done
 
 GenericTrainerCooltrainermAaron:
 	generictrainer COOLTRAINERM, AARON, EVENT_BEAT_COOLTRAINERM_AARON, .SeenText, .BeatenText
 
-	text "#mon and their"
-	line "trainer become"
+	text "#mon and their trainer become"
 
-	para "powerful through"
-	line "constant battling."
+	para "powerful through constant"
+	line "battling."
 	done
 
 .SeenText:
-	text "If a trainer spots"
-	line "another trainer,"
+	text "If a trainer spots another"
+	line "trainer,"
 
-	para "he has to make a"
-	line "challenge."
+	para "he has to make a challenge."
 
-	para "That is our"
-	line "destiny."
+	para "That is our destiny."
 	done
 
 .BeatenText:
@@ -353,22 +321,20 @@ GenericTrainerCooltrainermAaron:
 GenericTrainerCooltrainerfLois:
 	generictrainer COOLTRAINERF, LOIS, EVENT_BEAT_COOLTRAINERF_LOIS, .SeenText, .BeatenText
 
-	text "Come to think of"
-	line "it, I've seen a"
-	cont "pink Stingmon."
+	text "Come to think of it, I've seen a"
+	line "pink Stingmon."
 	done
 
 .SeenText:
-	text "What happened to"
-	line "the red Gyarados?"
+	text "What happened to the red"
+	line "Gyarados?"
 
 	para "It's gone?"
 
-	para "Oh, darn. I came"
-	line "here for nothing?"
+	para "Oh, darn. I came here for"
+	line "nothing?"
 
-	para "I know--let's"
-	line "battle!"
+	para "I know--let's battle!"
 	done
 
 .BeatenText:
@@ -378,43 +344,34 @@ GenericTrainerCooltrainerfLois:
 GenericTrainerFisherAndre:
 	generictrainer FISHER, ANDRE, EVENT_BEAT_FISHER_ANDRE, FisherAndreSeenText, FisherAndreBeatenText
 
-	text "I won't lose as an"
-	line "angler! I catch"
-	cont "#mon all day."
+	text "I won't lose as an angler! I"
+	line "catch #mon all day."
 	done
 
 FisherAndreSeenText:
-	text "Let me battle with"
-	line "the #mon I just"
-	cont "caught!"
+	text "Let me battle with the #mon I"
+	line "just caught!"
 	done
 
 FisherAndreBeatenText:
-	text "I might be an ex-"
-	line "pert angler, but"
-
-	para "I stink as a #-"
-	line "mon trainer…"
+	text "I might be an expert angler, but"
+	line "I stink as a #mon trainer…"
 	done
 
 GenericTrainerFisherRaymond:
 	generictrainer FISHER, RAYMOND, EVENT_BEAT_FISHER_RAYMOND, FisherRaymondSeenText, FisherRaymondBeatenText
 
-	text "Why can't I catch"
-	line "any good #mon?"
+	text "Why can't I catch any good"
+	line "#mon?"
 	done
 
 FisherRaymondSeenText:
-	text "No matter what I"
-	line "do, all I catch"
-
-	para "are the same #-"
-	line "mon…"
+	text "No matter what I do, all I catch"
+	line "are the same #mon…"
 	done
 
 FisherRaymondBeatenText:
-	text "My line's all"
-	line "tangled up…"
+	text "My line's all tangled up…"
 	done
 
 LakeOfRageGrampsScript:
@@ -422,37 +379,29 @@ LakeOfRageGrampsScript:
 	iftrue_jumptextfaceplayer .Text2
 	jumpthistextfaceplayer
 
-	text "The Gyarados are"
-	line "angry!"
+	text "The Gyarados are angry!"
 
 	para "It's a bad omen!"
 	done
 
 .Text2:
-	text "Hahah! The Swimmon"
-	line "are biting!"
+	text "Hahah! The Swimmon are biting!"
 	done
 
 LakeOfRageSuperNerdText:
-	text "I heard this lake"
-	line "was made by ram-"
-	cont "paging Gyarados."
+	text "I heard this lake was made by"
+	line "rampaging Gyarados."
 
-	para "I wonder if there"
-	line "is any connection"
+	para "I wonder if there is any"
+	line "connection"
 
-	para "to their mass out-"
-	line "break now?"
+	para "to their mass outbreak now?"
 	done
 
 LakeOfRageCooltrainerFText:
-	text "Did my eyes de-"
-	line "ceive me? I saw a"
+	text "Did my eyes deceive me? I saw"
+	line "a red Gyarados in the lake…"
 
-	para "red Gyarados in"
-	line "the lake…"
-
-	para "But I thought"
-	line "Gyarados were"
-	cont "usually blue?"
+	para "But I thought Gyarados were"
+	line "usually blue?"
 	done

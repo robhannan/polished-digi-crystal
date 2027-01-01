@@ -6,19 +6,18 @@ ReenaMonsIsAPerfectMatchText:
 	text_ram wStringBuffer4
 	text "?"
 
-	para "Yes, exactly. That"
-	line "lovely "
+	para "Yes, exactly. That lovely"
+	line ""
 	text_ram wStringBuffer4
 	text "."
 
-	para "Wouldn't you agree"
-	line "it's a perfect"
-	cont "match for me?"
+	para "Wouldn't you agree it's a perfect"
+	line "match for me?"
 	done
 
 ReenaDefeatedMonText:
-	text "Have I ever faced"
-	line "a wild "
+	text "Have I ever faced a wild"
+	line ""
 	text_ram wStringBuffer4
 	text "?"
 
@@ -26,38 +25,33 @@ ReenaDefeatedMonText:
 
 	para ""
 	text_ram wStringBuffer4
-	text " I've"
-	line "beaten on numerous"
-	cont "occasions!"
+	text " I've beaten"
+	line "on numerous occasions!"
 	done
 
 ReenaLostAMonText:
-	text "Have I ever failed"
-	line "to catch a wild"
-	cont "#mon?"
+	text "Have I ever failed to catch a"
+	line "wild #mon?"
 
 	para "You need to ask?"
 
-	para "I would never fail"
-	line "to catch a wild"
-
-	para ""
+	para "I would never fail to catch a"
+	line "wild "
 	text_ram wStringBuffer4
 	text "…"
-	line "Oh! Never mind!"
+
+	para "Oh! Never mind!"
 	done
 
 ReenaBattleRematchText:
-	text "We are going to"
-	line "battle!"
+	text "We are going to battle!"
 
 	para "The place shall be"
 	line ""
 	text_ram wStringBuffer5
 	text "!"
 
-	para "Don't make me"
-	line "wait! Got it?"
+	para "Don't make me wait! Got it?"
 	done
 
 ReenaHangUpText:
@@ -65,24 +59,19 @@ ReenaHangUpText:
 	done
 
 ReenaForwardText:
-	text "Don't be too proud"
-	line "just because you"
-
-	para "happened to beat"
-	line "me…"
+	text "Don't be too proud just because"
+	line "you happened to beat me…"
 
 	para "It was a fluke!"
 	done
 
 ReenaHurryText:
-	text "What are you"
-	line "doing?"
+	text "What are you doing?"
 
-	para "I told you that"
-	line "the place was"
-
-	para ""
+	para "I told you that the place"
+	line "was "
 	text_ram wStringBuffer5
 	text "!"
-	line "Don't try to run!"
+
+	para "Don't try to run!"
 	done

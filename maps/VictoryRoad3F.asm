@@ -19,19 +19,15 @@ VictoryRoad3F_MapScriptHeader:
 GenericTrainerVeteranmRemy:
 	generictrainer VETERANM, REMY, EVENT_BEAT_VETERANM_REMY, VeteranmRemySeenText, VeteranmRemyBeatenText
 
-	text "I can beat you"
-	line "when it comes to"
-
-	para "knowledge about"
-	line "#mon!"
+	text "I can beat you when it comes to"
+	line "knowledge about #mon!"
 	done
 
 VeteranmRemySeenText:
-	text "If you can get"
-	line "through here, you"
+	text "If you can get through here,"
 
-	para "can challenge the"
-	line "Elite Four!"
+	para "you can challenge the Elite"
+	line "Four!"
 	done
 
 VeteranmRemyBeatenText:

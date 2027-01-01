@@ -46,8 +46,7 @@ ShamoutiIslandAlolanExeggutorScript:
 	showemote EMOTE_SLEEP, SHAMOUTIISLAND_ALOLAN_EXEGGUTOR_HEAD, 15
 	jumpthistext
 
-	text "The weird tree is…"
-	line "fast asleep?"
+	text "The weird tree is… fast asleep?"
 
 	para "Is it a #mon?"
 	done
@@ -69,14 +68,12 @@ ShamoutiIslandAlolanExeggutorScript:
 	end
 
 .PokeFluteText:
-	text "The D-Terminal was"
-	line "placed near the"
-	cont "weird tree…"
+	text "The D-Terminal was placed near"
+	line "the weird tree…"
 	done
 
 .WokeUpText:
-	text "The #mon"
-	line "woke up!"
+	text "The #mon woke up!"
 	done
 
 ShamoutiIslandGrampsScript:
@@ -99,21 +96,18 @@ ShamoutiIslandWilhomenaScript:
 	jumpthisopenedtext
 
 .Text2:
-	text "A shiny Gatomon"
-	line "would be a real"
-	cont "“Pikablu”."
+	text "A shiny Gatomon would be a"
+	line "real “Pikablu”."
 
-	para "I've never found"
-	line "one, but I'm very"
+	para "I've never found one,"
 
-	para "happy with my"
+	para "but I'm very happy with my"
 	line "little Veemon."
 	done
 
 .Text1:
-	text "Hello again! Let"
-	line "me give you that"
-	cont "souvenir."
+	text "Hello again! Let me give you"
+	line "that souvenir."
 	done
 
 ShamoutiIslandPikabluText:
@@ -121,18 +115,16 @@ ShamoutiIslandPikabluText:
 	done
 
 ShamoutiIslandFisherText:
-	text "Today we're dancing"
-	line "for no reason. ♪"
+	text "Today we're dancing for no"
+	line "reason. ♪"
 
-	para "Someday we'll"
-	line "disappear for no"
-	cont "reason."
+	para "Someday we'll disappear for"
+	line "no reason."
 
-	para "…You thought we'd"
-	line "block the road?"
+	para "…You thought we'd block"
+	line "the road?"
 
-	para "That would be"
-	line "rude!"
+	para "That would be rude!"
 	done
 
 ShamoutiIslandSignText:
@@ -144,6 +136,5 @@ ShamoutiHotelSignText:
 	done
 
 ShamoutiTouristCenterSignText:
-	text "Shamouti Tourist"
-	line "Center"
+	text "Shamouti Tourist Center"
 	done

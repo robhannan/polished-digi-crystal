@@ -23,17 +23,14 @@ DaisyScript:
 	iftruefwd .After
 	jumpthistextfaceplayer
 
-	text "Daisy: Hi! My kid"
-	line "brother is the Gym"
+	text "Daisy: Hi! My kid brother is the"
+	line "Gym Leader in Viridian City."
 
-	para "Leader in Viridian"
-	line "City."
+	para "But he goes out of town"
+	line "so often,"
 
-	para "But he goes out"
-	line "of town so often,"
-
-	para "it causes problems"
-	line "for the trainers."
+	para "it causes problems for"
+	line "the trainers."
 	done
 
 .Massage:
@@ -64,60 +61,49 @@ DaisyScript:
 	promptbutton
 	jumpthisopenedtext
 
-	text "Daisy: There you"
-	line "go! All done."
+	text "Daisy: There you go! All done."
 
-	para "See? Doesn't it"
-	line "look nice?"
+	para "See? Doesn't it look nice?"
 
-	para "It's such a cute"
-	line "#mon."
+	para "It's such a cute #mon."
 	done
 
 .IntroText:
-	text "Daisy: Hi! Good"
-	line "timing. I'm about"
-	cont "to have some tea."
+	text "Daisy: Hi! Good timing. I'm about"
+	line "to have some tea."
 
-	para "Would you like to"
-	line "join me?"
+	para "Would you like to join me?"
 
-	para "Oh, your #mon"
-	line "are a bit dirty."
+	para "Oh, your #mon are a bit dirty."
 
-	para "Would you like me"
-	line "to groom one?"
+	para "Would you like me to groom"
+	line "one?"
 	done
 
 .After:
 	jumpthistextfaceplayer
 
-	text "Daisy: I always"
-	line "have tea around"
-
-	para "this time. Come"
-	line "join me."
+	text "Daisy: I always have tea around"
+	line "this time. Come join me."
 	done
 
 .NoMassage:
 	jumpthistext
 
-	text "Daisy: You don't"
-	line "want to have one"
+	text "Daisy: You don't want to have"
+	line "one groomed?"
 
-	para "groomed? OK, we'll"
-	line "just have tea."
+	para "OK, we'll just have tea."
 	done
 
 .QuestionText:
-	text "Daisy: Which one"
-	line "should I groom?"
+	text "Daisy: Which one should"
+	line "I groom?"
 	done
 
 .OkayText:
-	text "Daisy: OK, I'll"
-	line "get it looking"
-	cont "nice in no time."
+	text "Daisy: OK, I'll get it looking nice"
+	line "in no time."
 	done
 
 .LooksContentText:
@@ -129,7 +115,6 @@ DaisyScript:
 .EggMassage:
 	jumpthistext
 
-	text "Daisy: Oh, sorry."
-	line "I honestly can't"
-	cont "groom an Egg."
+	text "Daisy: Oh, sorry. I honestly can't"
+	line "groom an Egg."
 	done

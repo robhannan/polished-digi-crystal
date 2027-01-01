@@ -17,21 +17,17 @@ CeladonHotelRoom1_MapScriptHeader:
 	itemball_event  3,  1, POKE_DOLL, 1, EVENT_CELADON_HOTEL_ROOM_1_POKE_DOLL
 
 CeladonHotelRoom1CooltrainerMText:
-	text "Where I come from,"
-	line "there aren't any"
-	cont "# Balls."
+	text "Where I come from, there aren't"
+	line "any # Balls."
 
-	para "People use Capture"
-	line "Stylers to be-"
-	cont "friend #mon."
+	para "People use Capture Stylers to"
+	line "befriend #mon."
 	done
 
 CeladonHotelRoom1LassText:
-	text "The staff here"
-	line "fold our towels"
-	cont "into flower shapes"
-	cont "every day."
+	text "The staff here fold our towels"
+	line "into flower shapes every day."
 
-	para "I should ask them"
-	line "to teach me how."
+	para "I should ask them to teach"
+	line "me how."
 	done

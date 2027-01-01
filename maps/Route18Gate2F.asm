@@ -17,19 +17,15 @@ Route18Gate2F_MapScriptHeader:
 Route18Gate2FBinoculars1:
 	jumpthistext
 
-	text "Looked into the"
-	line "binoculars."
+	text "Looked into the binoculars."
 
-	para "Pallet Town is in"
-	line "the west!"
+	para "Pallet Town is in the west!"
 	done
 
 Route18Gate2FBinoculars2:
 	jumpthistext
 
-	text "Looked into the"
-	line "binoculars."
+	text "Looked into the binoculars."
 
-	para "There are people"
-	line "swimming!"
+	para "There are people swimming!"
 	done

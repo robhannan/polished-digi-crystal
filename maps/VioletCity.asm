@@ -166,124 +166,98 @@ Text_EarlAsksIfYouBeatFalkner:
 	text "Hello!"
 	line "You are trainer?"
 
-	para "Battle Gym Leader,"
-	line "win you did?"
+	para "Battle Gym Leader, win you did?"
 	done
 
 
 Text_FollowEarl:
-	text "Is that so? Then"
-	line "study shall you!"
-	cont "Follow me!"
+	text "Is that so? Then study shall"
+	line "you! Follow me!"
 	done
 
 Text_HereTeacherIAm:
-	text "Here, teacher I"
-	line "am. Good it is"
-	cont "you study here!"
+	text "Here, teacher I am. Good it is"
+	line "you study here!"
 
-	para "Take this and"
-	line "learn you will!"
+	para "Take this and learn you will!"
 	done
 
 Text_EarlsTypeChart:
-	text "In battle, type"
-	line "advantages you"
-	cont "must know!"
+	text "In battle, type advantages you"
+	line "must know!"
 
-	para "At any time, con-"
-	line "sult this chart"
-	cont "you may!"
+	para "At any time, consult this chart"
+	line "you may!"
 	done
 
 VioletCityLassText:
-	text "Ghosts are rumored"
-	line "to appear in"
-	cont "Sprout Tower."
+	text "Ghosts are rumored to appear in"
+	line "Sprout Tower."
 
-	para "They said Normal-"
-	line "type #mon moves"
-
-	para "had no effect on"
-	line "ghosts."
+	para "They said Normal-type #mon"
+	line "moves had no effect on ghosts."
 	done
 
 VioletCityCooltrainerM1Text:
-	text "Hey, you're a"
-	line "#mon trainer?"
+	text "Hey, you're a #mon trainer?"
 
-	para "If you beat the"
-	line "Gym Leader here,"
+	para "If you beat the Gym Leader"
+	line "here,"
 
-	para "you'll be ready"
-	line "for prime time!"
+	para "you'll be ready for prime time!"
 	done
 
 VioletCityCooltrainerFText:
-	text "Lalamon is a"
-	line "popular #mon"
-	cont "in this town."
+	text "Lalamon is a popular #mon in"
+	line "this town."
 
-	para "It doesn't do well"
-	line "against our Gym"
-	cont "Leader, though…"
+	para "It doesn't do well against our"
+	line "Gym Leader, though…"
 	done
 
 VioletCityGrampsText:
-	text "Falkner, from the"
-	line "Violet #mon"
+	text "Falkner, from the Violet #mon"
+	line "Gym, is a fine trainer!"
 
-	para "Gym, is a fine"
-	line "trainer!"
+	para "He inherited his father's gym"
 
-	para "He inherited his"
-	line "father's gym and"
-
-	para "has done a great"
-	line "job with it."
+	para "and has done a great job"
+	line "with it."
 	done
 
 VioletCityYoungsterText:
-	text "I saw a wiggly"
-	line "tree up ahead!"
+	text "I saw a wiggly tree up ahead!"
 
-	para "If you touch it,"
-	line "it squirms and"
-	cont "dances! Cool!"
+	para "If you touch it, it squirms and"
+	line "dances! Cool!"
 	done
 
 VioletCityFisherText:
-	text "How does such a"
-	line "wobbly building"
+	text "How does such a wobbly building"
+	line "survive an earthquake?"
 
-	para "survive an earth-"
-	line "quake? I must be"
-	cont "missing something."
+	para "I must be missing something."
 	done
 
 VioletCityCooltrainerM2Text:
-	text "We care about the"
-	line "traditional build-"
-	cont "ings around here."
+	text "We care about the traditional"
+	line "buildings around here."
 
-	para "Even the # Mart"
-	line "and #mon Center"
+	para "Even the # Mart and #mon"
+	line "Center are painted somberly"
 
-	para "are painted som-"
-	line "berly to blend in."
+	para "to blend in."
 	done
 
 VioletCitySignText:
 	text "Violet City"
 
-	para "The City of"
-	line "Nostalgic Scents"
+	para "The City of Nostalgic Scents"
 	done
 
 VioletGymSignText:
-	text "Violet City"
-	line "#mon Gym"
-	cont "Leader: Falkner"
+	text "Violet City #mon Gym"
+	line "Leader: Falkner"
 
 	para "The Elegant Master"
 	line "of Flying #mon"
@@ -297,6 +271,5 @@ SproutTowerSignText:
 	done
 
 EarlsPokemonAcademySignText:
-	text "Earl's #mon"
-	line "Academy"
+	text "Earl's #mon Academy"
 	done

@@ -160,9 +160,8 @@ NewBarkTownTeacherScript:
 	iftrue_jumptextfaceplayer Text_YourMonIsAdorable
 	jumpthistextfaceplayer
 
-	text "There's always"
-	line "such a refreshing"
-	cont "breeze here."
+	text "There's always such a"
+	line "refreshing breeze here."
 	done
 
 NewBarkTownRivalScript:
@@ -246,12 +245,10 @@ Movement_LyraSaysGoodbye3_NBT:
 	step_end
 
 Text_GearIsImpressive:
-	text "Wow, your"
-	line "D-Terminal is"
-	cont "impressive!"
+	text "Wow, your D-Terminal is"
+	line "impressive!"
 
-	para "Did your mom get"
-	line "it for you?"
+	para "Did your mom get it for you?"
 	done
 
 
@@ -260,161 +257,131 @@ Text_WaitPlayer:
 	done
 
 Text_WhatDoYouThinkYoureDoing:
-	text "What do you think"
-	line "you're doing?"
+	text "What do you think you're doing?"
 	done
 
 Text_ItsDangerousToGoAlone:
-	text "It's dangerous to"
-	line "go out without a"
-	cont "#mon!"
+	text "It's dangerous to go out without"
+	line "a #mon!"
 
-	para "Wild #mon"
-	line "jump out of the"
+	para "Wild #mon jump out of the"
+	line "grass on the way"
 
-	para "grass on the way"
-	line "to the next town."
+	para "to the next town."
 	done
 
 Text_YourMonIsAdorable:
-	text "Oh! Your #mon"
-	line "is adorable!"
-	cont "I wish I had one!"
+	text "Oh! Your #mon is adorable!"
+	line "I wish I had one!"
 	done
 
 Text_TellMomIfLeaving:
-	text "Hi, <PLAYER>!"
-	line "Leaving again?"
+	text "Hi, <PLAYER>! Leaving again?"
 
-	para "You should tell"
-	line "your mom if you"
-	cont "are leaving."
+	para "You should tell your mom if you"
+	line "are leaving."
 	done
 
 Text_CallMomOnGear:
-	text "Call your mom on"
-	line "your D-Terminal to"
+	text "Call your mom on your"
+	line "D-Terminal"
 
-	para "let her know how"
-	line "you're doing."
+	para "to let her know how you're"
+	line "doing."
 	done
 
 Text_ElmDiscoveredNewMon:
 	text "Yo, <PLAYER>!"
 
-	para "I hear Prof.Elm"
-	line "discovered some"
-	cont "new #mon."
+	para "I hear Prof.Elm discovered some"
+	line "new #mon."
 	done
 
 NewBarkTownRivalText1:
 	text "……"
 
-	para "So this is the"
-	line "famous Elm #mon"
-	cont "Lab…"
+	para "So this is the famous Elm"
+	line "#mon Lab…"
 	done
 
 NewBarkTownRivalText2:
-	text "…What are you"
-	line "staring at?"
+	text "…What are you staring at?"
 	done
 
 Text_LyraIntro:
-	text "Lyra: Oh, hello,"
-	line "<PLAYER>!"
+	text "Lyra: Oh, hello, <PLAYER>!"
 
-	para "I came by your"
-	line "house earlier,"
+	para "I came by your house earlier,"
+	line "but you were still sleeping."
 
-	para "but you were"
-	line "still sleeping."
+	para "You know how I assist"
+	line "Prof.Elm sometimes?"
 
-	para "You know how I"
-	line "assist Prof.Elm"
-	cont "sometimes?"
+	para "He's starting new #mon"
+	line "research"
 
-	para "He's starting new"
-	line "#mon research"
+	para "and would like us both to help."
 
-	para "and would like us"
-	line "both to help."
-
-	para "Let's go and see"
-	line "what he wants!"
+	para "Let's go and see what he wants!"
 	done
 
 Text_LyraGoodbye1:
 	text "Lyra: <PLAYER>!"
 
-	para "I heard that you"
-	line "have all the Gym"
-	cont "Badges in Johto."
+	para "I heard that you have all the"
+	line "Gym Badges in Johto."
 
-	para "…You're really"
-	line "something,"
-	cont "<PLAYER>."
+	para "…You're really something,"
+	line "<PLAYER>."
 
-	para "To think that we"
-	line "both started our"
+	para "To think that we both started"
+	line "our journeys in this town…"
 
-	para "journeys in this"
-	line "town…"
+	para "I do what I can to help"
+	line "the Professor,"
 
-	para "I do what I can"
-	line "to help the Prof-"
-	cont "essor, but I could"
-
-	para "never take on the"
+	para "but I could never take on the"
 	line "League Champion."
 
 	para "…Before you go…"
 
-	para "How about one"
-	line "more battle?"
+	para "How about one more battle?"
 
-	para "I want to see the"
-	line "kind of trainer"
-	cont "you've become!"
+	para "I want to see the kind of"
+	line "trainer you've become!"
 	done
 
 Text_LyraGoodbyeWin:
-	text "You're as talented"
-	line "as I expected!"
+	text "You're as talented as I"
+	line "expected!"
 	done
 
 Text_LyraGoodbyeLoss:
-	text "I hope you didn't"
-	line "let me win…"
+	text "I hope you didn't let me win…"
 	done
 
 Text_LyraGoodbye2:
 	text "…Thanks, <PLAYER>."
 
-	para "I can tell how"
-	line "much work and"
+	para "I can tell how much work"
 
-	para "love you put into"
-	line "raising your"
-	cont "#mon."
+	para "and love you put into raising"
+	line "your #mon."
 
-	para "…So, this is"
-	line "goodbye."
+	para "…So, this is goodbye."
 
-	para "I know you can win"
-	line "at the #mon"
-	cont "League!"
+	para "I know you can win at the"
+	line "#mon League!"
 
-	para "You're going to be"
-	line "a great Champion!"
+	para "You're going to be a great"
+	line "Champion!"
 	done
 
 NewBarkTownSignText:
 	text "New Bark Town"
 
-	para "The Town Where the"
-	line "Winds of a New"
-	cont "Beginning Blow"
+	para "The Town Where the Winds of a"
+	line "New Beginning Blow"
 	done
 
 PlayersHouseSignText:

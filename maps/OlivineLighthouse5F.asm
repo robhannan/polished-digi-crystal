@@ -27,32 +27,28 @@ OlivineLighthouse5F_MapScriptHeader:
 GenericTrainerBird_keeperDenis:
 	generictrainer BIRD_KEEPER, DENIS, EVENT_BEAT_BIRD_KEEPER_DENIS, Bird_keeperDenisSeenText, Bird_keeperDenisBeatenText
 
-	text "My #mon learned"
-	line "how to use Fly in"
-	cont "the Yellow Forest."
+	text "My #mon learned how to use"
+	line "Fly in the Yellow Forest."
 
-	para "Well, since I'm a"
-	line "loser, I'll Fly"
-	cont "across the sea…"
+	para "Well, since I'm a loser, I'll Fly"
+	line "across the sea…"
 	done
 
 GenericTrainerSailorErnest:
 	generictrainer SAILOR, ERNEST, EVENT_BEAT_SAILOR_ERNEST, SailorErnestSeenText, SailorErnestBeatenText
 
-	text "A Gym Leader isn't"
-	line "just about being"
+	text "A Gym Leader isn't just about"
+	line "being strong."
 
-	para "strong. A Leader"
-	line "also needs to be"
-	cont "compassionate."
+	para "A Leader also needs to"
+	line "be compassionate."
 	done
 
 SailorErnestSeenText:
-	text "I wanted to battle"
-	line "Jasmine, but she's"
+	text "I wanted to battle Jasmine, but"
+	line "she's not up to it now."
 
-	para "not up to it now."
-	line "So, how about you?"
+	para "So, how about you?"
 	done
 
 SailorErnestBeatenText:
@@ -61,11 +57,8 @@ SailorErnestBeatenText:
 	done
 
 Bird_keeperDenisSeenText:
-	text "We're pretty high"
-	line "up here. My bird"
-
-	para "#mon are in"
-	line "prime form."
+	text "We're pretty high up here. My"
+	line "bird #mon are in prime form."
 	done
 
 Bird_keeperDenisBeatenText:

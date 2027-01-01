@@ -87,23 +87,20 @@ EcruteakShrineInsideReiScript:
 .ReiDone
 	jumpthisopenedtext
 
-	text "Rei: Please come"
-	line "again tomorrow."
+	text "Rei: Please come again tomorrow."
 	done
 
 .ReiCancel
 	jumpthisopenedtext
 
-	text "Rei: Please come"
-	line "back if you change"
-	cont "your mind."
+	text "Rei: Please come back if you"
+	line "change your mind."
 	done
 
 .EggBlessing
 	jumpthisopenedtext
 
-	text "Rei: I can't"
-	line "bless an Egg."
+	text "Rei: I can't bless an Egg."
 	done
 
 .ReiMenuDataHeader:
@@ -120,28 +117,23 @@ EcruteakShrineInsideReiScript:
 	db "Cancel@"
 
 EcruteakShrineInsideReiGreetingText:
-	text "Rei: Oh, hello."
-	line "Welcome to our"
-	cont "shrine."
+	text "Rei: Oh, hello. Welcome to"
+	line "our shrine."
 
-	para "Did you come to"
-	line "have me bless one"
-	cont "of your #mon?"
+	para "Did you come to have me bless"
+	line "one of your #mon?"
 
-	para "Or would you like"
-	line "to battle?"
+	para "Or would you like to battle?"
 	done
 
 EcruteakShrineInsideReiBlessText:
-	text "Rei: OK, which"
-	line "#mon should I"
-	cont "bless?"
+	text "Rei: OK, which #mon should"
+	line "I bless?"
 	done
 
 EcruteakShrineInsideReiBlessingText:
-	text "Rei: May you be"
-	line "at ease, and find"
-	cont "peace."
+	text "Rei: May you be at ease, and"
+	line "find peace."
 	done
 
 EcruteakShrineInsideHappinessText:
@@ -151,9 +143,8 @@ EcruteakShrineInsideHappinessText:
 	done
 
 EcruteakShrineInsideReiBattleText:
-	text "Rei: Very well."
-	line "Evil spirits,"
-	cont "begone!"
+	text "Rei: Very well. Evil spirits,"
+	line "begone!"
 	done
 
 EcruteakShrineInsideReiBeatenText:
@@ -161,48 +152,39 @@ EcruteakShrineInsideReiBeatenText:
 	done
 
 EcruteakShrineInsideGrampsText:
-	text "The shrine maiden"
-	line "here is my grand-"
-	cont "daughter."
+	text "The shrine maiden here is"
+	line "my granddaughter."
 	done
 
 EcruteakShrineInsideGrannyText:
-	text "I'm glad they didn't"
-	line "approve a stop in"
-	cont "Ecruteak for the"
+	text "I'm glad they didn't approve a"
+	line "stop in Ecruteak for the"
 	cont "Magnet Train."
 
-	para "It would ruin our"
-	line "traditional land-"
-	cont "scape."
+	para "It would ruin our traditional"
+	line "landscape."
 	done
 
 EcruteakShrineInsideSageText:
-	text "Most of us here at"
-	line "the shrine train"
+	text "Most of us here at the shrine"
+	line "train Poromon"
 
-	para "Poromon and"
-	line "Tsunomon to battle"
-	cont "ghosts."
+	para "and Tsunomon to battle ghosts."
 
 	para "Rei is unique."
-	line "She uses Fire and"
-	cont "Psychic types."
+	line "She uses Fire and Psychic types."
 	done
 
 EcruteakShrineInsideFurretText:
-	text "Salamon:"
-	line "Dook-dook!"
+	text "Salamon: Dook-dook!"
 	done
 
 EcruteakShrineInsideAltarText:
-	text "It's an altar with"
-	line "a sacred mirror"
-	cont "and flowers."
+	text "It's an altar with a sacred"
+	line "mirror and flowers."
 	done
 
 EcruteakShrineInsideSignText:
-	text "Please show honor"
-	line "and respect while"
-	cont "visiting."
+	text "Please show honor and respect"
+	line "while visiting."
 	done

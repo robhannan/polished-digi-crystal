@@ -80,8 +80,8 @@ BattleTowerOutsidePanUpHelperScript:
 BattleTowerOutsideSignText:
 	text "Battle Tower"
 
-	para "Take the Ultimate"
-	line "Trainer Challenge!"
+	para "Take the Ultimate Trainer"
+	line "Challenge!"
 	done
 
 BattleTowerOutsideAnabelScript:
@@ -118,27 +118,22 @@ BattleTowerOutsideAnabelScript:
 	end
 
 .ChallengeText:
-	text "Greetings… My name"
-	line "is Anabel."
+	text "Greetings… My name is Anabel."
 
-	para "…You are <PLAYER>?"
-	line "I have heard sev-"
-	cont "eral rumors about"
+	para "…You are <PLAYER>? I have"
+	line "heard several rumors about"
 	cont "you…"
 
-	para "Let me see your"
-	line "talent in its"
-	cont "entirety…"
+	para "Let me see your talent in"
+	line "its entirety…"
 	done
 
 .YesText:
-	text "Let's begin,"
-	line "shall we?"
+	text "Let's begin, shall we?"
 	done
 
 .NoText:
-	text "It's very dis-"
-	line "appointing…"
+	text "It's very disappointing…"
 	done
 
 .BeatenText:
@@ -146,23 +141,19 @@ BattleTowerOutsideAnabelScript:
 	done
 
 .ItemText:
-	text "Fufufu, nicely"
-	line "done…"
+	text "Fufufu, nicely done…"
 
 	para "Take this, please…"
 	done
 
 .GoodbyeText:
-	text "I urge you to keep"
-	line "battling and keep"
-	cont "on winning."
+	text "I urge you to keep battling and"
+	line "keep on winning."
 
-	para "I will be waiting"
-	line "for you in this"
-	cont "Battle Tower."
+	para "I will be waiting for you in this"
+	line "Battle Tower."
 
-	para "Until the next"
-	line "time we meet…"
+	para "Until the next time we meet…"
 	done
 
 BattleTowerOutsideYoungsterScript:
@@ -170,20 +161,17 @@ BattleTowerOutsideYoungsterScript:
 	iftrue_jumptextfaceplayer .OpenText
 	jumpthistextfaceplayer
 
-	text "Wow, the Battle"
-	line "Tower is huge! My"
+	text "Wow, the Battle Tower is huge!"
 
-	para "neck is tired from"
-	line "looking up at it."
+	para "My neck is tired from looking up"
+	line "at it."
 	done
 
 .OpenText:
-	text "Wow, the Battle"
-	line "Tower is huge!"
+	text "Wow, the Battle Tower is huge!"
 
-	para "There must be many"
-	line "kinds of #mon"
-	cont "in there!"
+	para "There must be many kinds of"
+	line "#mon in there!"
 	done
 
 BattleTowerOutsideBeautyScript:
@@ -191,39 +179,31 @@ BattleTowerOutsideBeautyScript:
 	iftrue_jumptextfaceplayer .OpenText
 	jumpthistextfaceplayer
 
-	text "What on earth do"
-	line "they do here?"
+	text "What on earth do they do here?"
 
-	para "If the name says"
-	line "anything, I guess"
+	para "If the name says anything,"
 
-	para "it must be for"
+	para "I guess it must be for"
 	line "#mon battles."
 	done
 
 .OpenText:
-	text "You can use only"
-	line "three #mon."
+	text "You can use only three #mon."
 
-	para "It's so hard to"
-	line "decide which three"
-
-	para "should go into"
-	line "battle…"
+	para "It's so hard to decide which"
+	line "three should go into battle…"
 	done
 
 BattleTowerOutsideSailorText:
-	text "Hehehe, I snuck"
-	line "out from work."
+	text "Hehehe, I snuck out from work."
 
-	para "I can't bail out"
-	line "until I've won!"
+	para "I can't bail out until I've won!"
 
-	para "I have to win it"
-	line "all. That I must!"
+	para "I have to win it all. That"
+	line "I must!"
 	done
 
 BattleTowerOutsideDoorsClosedText:
-	text "The Battle Tower's"
-	line "doors are closed…"
+	text "The Battle Tower's doors"
+	line "are closed…"
 	done

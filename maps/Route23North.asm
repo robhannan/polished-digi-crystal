@@ -55,23 +55,17 @@ Route23NorthHealOfficerScript:
 	special RestartMapMusic
 	jumpthistext
 
-	text "The #mon League"
-	line "awaits you!"
+	text "The #mon League awaits you!"
 
-	para "Just don't give up,"
-	line "OK?"
+	para "Just don't give up, OK?"
 	done
 
 .IntroText:
-	text "You need to be"
-	line "ready to face"
+	text "You need to be ready to face"
+	line "anything on Victory Road."
 
-	para "anything on"
-	line "Victory Road."
-
-	para "Let me give you a"
-	line "bit of encourage-"
-	cont "ment!"
+	para "Let me give you a bit of"
+	line "encouragement!"
 	done
 
 Route23NorthMineralBadgeOfficerScript:
@@ -141,9 +135,8 @@ Route23OfficerNoBadgeScript:
 	text_ram wStringBuffer3
 	text " yet!"
 
-	para "You have to have"
-	line "it to get to the"
-	cont "#mon League!"
+	para "You have to have it to get to"
+	line "the #mon League!"
 	done
 
 Route23OfficerHaveBadgeScript:
@@ -152,8 +145,7 @@ Route23OfficerHaveBadgeScript:
 	promptbutton
 	jumpthisopenedtext
 
-	text "OK then! Please,"
-	line "go right ahead!"
+	text "OK then! Please, go right ahead!"
 	done
 
 .SeeBadgeText:
@@ -164,9 +156,8 @@ Route23OfficerHaveBadgeScript:
 	done
 
 Route23OfficerNeedBadgeText:
-	text "You can pass here"
-	line "only if you have"
-	cont "the "
+	text "You can pass here only if you"
+	line "have the "
 	text_ram wStringBuffer3
 	text "."
 	done

@@ -35,32 +35,25 @@ SafariZoneNorth_MapScriptHeader:
 GenericTrainerBattleGirlPadma:
 	generictrainer BATTLE_GIRL, PADMA, EVENT_BEAT_BATTLE_GIRL_PADMA, BattleGirlPadmaSeenText, BattleGirlPadmaBeatenText
 
-	text "If you throw your"
-	line "emotions into"
-
-	para "training, you'll"
-	line "become strong!"
+	text "If you throw your emotions into"
+	line "training, you'll become strong!"
 	done
 
 GenericTrainerYoungsterTyler:
 	generictrainer YOUNGSTER, TYLER, EVENT_BEAT_YOUNGSTER_TYLER, YoungsterTylerSeenText, YoungsterTylerBeatenText
 
-	text "#mon leap out"
-	line "when you least"
-	cont "expect it."
+	text "#mon leap out when you least"
+	line "expect it."
 	done
 
 GenericTrainerBeautyRachael:
 	generictrainer BEAUTY, RACHAEL, EVENT_BEAT_BEAUTY_RACHAEL, BeautyRachaelSeenText, BeautyRachaelBeatenText
 
-	text "I was a Black Belt"
-	line "just one year ago."
+	text "I was a Black Belt just one"
+	line "year ago."
 
-	para "The power of med-"
-	line "ical science is"
-
-	para "amazing, wouldn't"
-	line "you say?"
+	para "The power of medical science is"
+	line "amazing, wouldn't you say?"
 	done
 
 SafariZoneNorthCooltrainerFScript:
@@ -92,8 +85,8 @@ SafariZoneNorthTutorDoubleEdgeScript:
 .NoSilverLeaf
 	jumpthisopenedtext
 
-	text "You don't have any"
-	line "Silver Leaves…"
+	text "You don't have any Silver"
+	line "Leaves…"
 	done
 
 .TeachMove
@@ -101,76 +94,62 @@ SafariZoneNorthTutorDoubleEdgeScript:
 	jumpthisopenedtext
 
 	text "There!"
-	line "Now your #mon"
 
-	para "knows how to use"
-	cont "Double-Edge!"
+	para "Now your #mon knows how to"
+	line "use Double-Edge!"
 	done
 
 BattleGirlPadmaSeenText:
-	text "I spar with my"
-	line "#mon to improve"
-	cont "as a team!"
+	text "I spar with my #mon to"
+	line "improve as a team!"
 	done
 
 BattleGirlPadmaBeatenText:
-	text "We'll have to"
-	line "train harder!"
+	text "We'll have to train harder!"
 	done
 
 YoungsterTylerSeenText:
-	text "You can find #-"
-	line "mon anywhere!"
+	text "You can find #mon anywhere!"
 
-	para "In grass, in"
-	line "water, in caves,"
-	cont "or up a tree!"
+	para "In grass, in water, in caves, or"
+	line "up a tree!"
 	done
 
 YoungsterTylerBeatenText:
-	text "I need to keep"
-	line "looking!"
+	text "I need to keep looking!"
 	done
 
 BeautyRachaelSeenText:
-	text "My sundress is"
-	line "perfect for a day"
-	cont "in the Safari"
-	cont "Zone!"
+	text "My sundress is perfect for a"
+	line "day in the Safari Zone!"
 	done
 
 BeautyRachaelBeatenText:
-	text "It's not great"
-	line "for battling…"
+	text "It's not great for battling…"
 	done
 
 SafariZoneNorthCooltrainerFText:
-	text "I caught a"
-	line "Eater!"
+	text "I caught a Eater!"
 
 	para "I'm so lucky!"
-	line "I'm going to teach"
 
-	para "it to do a really"
-	line "powerful tackle."
+	para "I'm going to teach it to do a"
+	line "really powerful tackle."
 
-	para "Let me share my"
-	line "luck with you!"
+	para "Let me share my luck with you!"
 	done
 
 Text_SafariZoneNorthTutorDoubleEdge:
-	text "I'll teach your"
-	line "#mon how to"
+	text "I'll teach your #mon how to"
+	line "use Double-Edge"
 
-	para "use Double-Edge"
-	line "for a Silver Leaf."
+	para "for a Silver Leaf."
 	done
 
 
 Text_SafariZoneNorthTutorQuestion:
-	text "Should I teach"
-	line "your #mon"
-	cont "Double-Edge?"
+	text "Should I teach your #mon"
+	line "Double-Edge?"
 	done
 
 
@@ -187,27 +166,23 @@ SafariZoneNorthRestHouseSignText:
 SafariZoneNorthTrainerTips1SignText:
 	text "Trainer Tips"
 
-	para "Moves of the same"
-	line "type can be"
-	cont "physical, special,"
-	cont "or status-based."
+	para "Moves of the same type can be"
+	line "physical, special, or"
+	cont "status-based."
 	done
 
 SafariZoneNorthTrainerTips2SignText:
 	text "Trainer Tips"
 
-	para "#mon hide in"
-	line "tall grass!"
+	para "#mon hide in tall grass!"
 
-	para "Zigzag through"
-	line "grassy areas to"
-	cont "flush them out."
+	para "Zigzag through grassy areas to"
+	line "flush them out."
 	done
 
 SafariZoneNorthTrainerTips3SignText:
 	text "Trainer Tips"
 
-	para "The rest of the"
-	line "sign has been"
-	cont "torn away…"
+	para "The rest of the sign has been"
+	line "torn away…"
 	done

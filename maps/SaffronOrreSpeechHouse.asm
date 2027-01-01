@@ -16,30 +16,22 @@ SaffronOrreSpeechHouse_MapScriptHeader:
 	object_event  5,  4, SPRITE_COOL_DUDE, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, 0, OBJECTTYPE_COMMAND, jumptextfaceplayer, SaffronOrreSpeechHouseCooltrainerMText, -1
 
 SaffronOrreSpeechHouseSilphEmployeeText:
-	text "I heard about a"
-	line "method to seal off"
-	cont "a #mon's heart"
+	text "I heard about a method to seal"
+	line "off a #mon's heart"
 
-	para "and force them to"
-	line "attack people."
+	para "and force them to attack people."
 
-	para "How could anyone"
-	line "do such a horrible"
-	cont "thing to #mon?!"
+	para "How could anyone do such a"
+	line "horrible thing to #mon?!"
 	done
 
 SaffronOrreSpeechHouseCooltrainerMText:
-	text "We just got back"
-	line "from seeing a"
+	text "We just got back from seeing a"
+	line "friend in another region."
 
-	para "friend in another"
-	line "region."
+	para "They had a lot of trouble from"
+	line "two criminal gangs,"
 
-	para "They had a lot of"
-	line "trouble from two"
-	cont "criminal gangs,"
-
-	para "but a talented"
-	line "trainer stepped up"
-	cont "to save them."
+	para "but a talented trainer stepped"
+	line "up to save them."
 	done

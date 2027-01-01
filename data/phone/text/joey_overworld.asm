@@ -1,96 +1,81 @@
 JoeyAskNumber1Text:
-	text "Listen, can I get"
-	line "your phone number?"
+	text "Listen, can I get your"
+	line "phone number?"
 
-	para "I'll ring you for"
-	line "some battles."
+	para "I'll ring you for some battles."
 
-	para "I'm a rookie too,"
-	line "so I think it'd be"
-	cont "a good motivator."
+	para "I'm a rookie too, so I think it'd"
+	line "be a good motivator."
 	done
 
 JoeyAskNumber2Text:
-	text "Can I get your"
-	line "phone number?"
+	text "Can I get your phone number?"
 
-	para "I don't want to"
-	line "lose against you!"
+	para "I don't want to lose against"
+	line "you!"
 
-	para "We have to battle"
-	line "again, OK?"
+	para "We have to battle again, OK?"
 	done
 
 JoeyNumberAcceptedText:
-	text "I'll ring you"
-	line "whenever I get the"
-	cont "urge to battle!"
+	text "I'll ring you whenever I get the"
+	line "urge to battle!"
 	done
 
 JoeyNumberDeclinedText:
 	text "Oh, all right…"
 
-	para "But I won't lose"
-	line "to you again!"
+	para "But I won't lose to you again!"
 	done
 
 JoeyPhoneFullText:
-	text "Huh, what? Your"
-	line "phone's full."
+	text "Huh, what? Your phone's full."
 	done
 
 JoeyTopPercentageText: ; TODO: use this text from HGSS
-	text "Hey, do you remem-"
-	line "ber my super cool"
-	cont ""
+	text "Hey, do you remember my super"
+	line "cool "
 	text_ram wStringBuffer4
 	text "?"
 
 	para "My "
 	text_ram wStringBuffer4
 	text " is"
-	line "different from"
-	cont "regular "
-	text_ram wStringBuffer4
-	text "."
-
-	para "It's in the top"
-	line "percentage of"
+	line "different from regular"
 	cont ""
 	text_ram wStringBuffer4
 	text "."
 
-	para "Do you know what"
-	line "I'm saying?"
+	para "It's in the top percentage"
+	line "of "
+	text_ram wStringBuffer4
+	text "."
+
+	para "Do you know what I'm saying?"
 	done
 
 JoeyRematchText:
-	text "I've been waiting!"
-	line "Let's battle now!"
+	text "I've been waiting! Let's"
+	line "battle now!"
 	done
 
 JoeyPackFullText:
-	text "Hey, wait! Your"
-	line "Bag is stuffed!"
+	text "Hey, wait! Your Bag is stuffed!"
 
-	para "Well, we'll leave"
-	line "it till next time."
+	para "Well, we'll leave it till"
+	line "next time."
 	done
 
 JoeyRematchGiftText:
-	text "And yet another"
-	line "loss…"
+	text "And yet another loss…"
 
-	para "No doubt about"
-	line "it--you're tough."
+	para "No doubt about it--you're tough."
 
-	para "Being beaten this"
-	line "often actually"
-	cont "feels good now!"
+	para "Being beaten this often actually"
+	line "feels good now!"
 
-	para "Here, take this."
-	line "Use it to get even"
+	para "Here, take this. Use it to get"
+	line "even tougher."
 
-	para "tougher. That will"
-	line "toughen me up too!"
+	para "That will toughen me up too!"
 	done

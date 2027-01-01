@@ -19,13 +19,11 @@ Route2Gate_MapScriptHeader:
 Route2GateScientistText:
 	text "Are you <PLAYER>?"
 
-	para "I work as Prof."
-	line "Oak's Aide."
+	para "I work as Prof. Oak's Aide."
 
-	para "I had no idea that"
-	line "you were out here."
+	para "I had no idea that you were"
+	line "out here."
 
-	para "Prof.Oak's Lab is"
-	line "nearby in Pallet"
-	cont "Town."
+	para "Prof.Oak's Lab is nearby in"
+	line "Pallet Town."
 	done

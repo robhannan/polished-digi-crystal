@@ -56,9 +56,8 @@ ManiaScript:
 .refusetotakeshuckie
 	jumpthisopenedtext
 
-	text "Oh, no… What'll"
-	line "I do if he comes"
-	cont "back?"
+	text "Oh, no… What'll I do if he"
+	line "comes back?"
 	done
 
 .returnshuckie
@@ -79,9 +78,8 @@ ManiaScript:
 .wrong
 	jumpthisopenedtext
 
-	text "Hey, you don't"
-	line "have my #mon"
-	cont "with you."
+	text "Hey, you don't have my #mon"
+	line "with you."
 	done
 
 .superhappy
@@ -94,29 +92,24 @@ ManiaScript:
 .refused
 	jumpthisopenedtext
 
-	text "Oh, no, no… That's"
-	line "the same as being"
-	cont "robbed."
+	text "Oh, no, no… That's the same as"
+	line "being robbed."
 	done
 
 .nothingleft
 	jumpthisopenedtext
 
-	text "If I take my #-"
-	line "mon back, what are"
-
-	para "you going to use"
-	line "in battle?"
+	text "If I take my #mon back, what"
+	line "are you going to use in battle?"
 	done
 
 .default_postevent
 	jumpthisopenedtext
 
-	text "For #mon, hap-"
-	line "piness is being"
+	text "For #mon,"
 
-	para "with a person who"
-	line "treats them well."
+	para "happiness is being with a"
+	line "person who treats them well."
 	done
 
 ShuckieName:
@@ -128,59 +121,49 @@ ShuckieOTName:
 ManiaText_AskLookAfterShuckie:
 	text "I, I'm in shock!"
 
-	para "A guy about your"
-	line "age with piercing"
+	para "A guy about your age with"
+	line "piercing eyes"
 
-	para "eyes and long hair"
-	line "came in."
+	para "and long hair came in."
 
-	para "He scared me into"
-	line "giving him my"
-	cont "prized #mon!"
+	para "He scared me into giving him my"
+	line "prized #mon!"
 
-	para "I still have one"
-	line "left, but what if"
-	cont "he comes back?"
+	para "I still have one left, but what"
+	line "if he comes back?"
 
-	para "You look strong."
-	line "Could you look"
-
-	para "after my #mon"
-	line "for a while?"
+	para "You look strong. Could you look"
+	line "after my #mon for a while?"
 	done
 
 ManiaText_TakeCareOfShuckie:
 	text "Oh, thank you!"
 
-	para "Take good care of"
-	line "it, please!"
+	para "Take good care of it, please!"
 	done
 
 ManiaText_GotShuckie:
-	text "<PLAYER> received a"
-	line "#mon."
+	text "<PLAYER> received a #mon."
 	done
 
 ManiaText_ShuckieSentToPC:
-	text "The #mon was"
-	line "sent to "
+	text "The #mon was sent to"
+	line ""
 	text_ram wStringBuffer1
 	text "."
 	done
 
 ManiaText_PartyAndBoxFull:
-	text "Your #mon party"
-	line "and Box are full."
+	text "Your #mon party and Box"
+	line "are full."
 	done
 
 
 ManiaText_CanIHaveMyMonBack:
-	text "Hi! How's my #-"
-	line "mon?"
+	text "Hi! How's my #mon?"
 
-	para "I think I'm safe"
-	line "now, so may I have"
-	cont "it back?"
+	para "I think I'm safe now, so may I"
+	line "have it back?"
 	done
 
 ManiaText_ThankYou:
@@ -189,12 +172,9 @@ ManiaText_ThankYou:
 
 
 ManiaText_ShuckieLikesYou:
-	text "My #mon has"
-	line "come to like you."
+	text "My #mon has come to like you."
 
-	para "All right, you"
-	line "should keep it."
+	para "All right, you should keep it."
 
-	para "But promise to"
-	line "be good to it!"
+	para "But promise to be good to it!"
 	done

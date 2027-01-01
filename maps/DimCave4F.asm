@@ -56,78 +56,63 @@ DimCave4FSetUpStoneTable:
 	earthquake 80
 	jumpthistext
 
-	text "The boulder fell"
-	line "through."
+	text "The boulder fell through."
 	done
 
 GenericTrainerScientistJoseph:
 	generictrainer SCIENTIST, JOSEPH, EVENT_BEAT_SCIENTIST_JOSEPH, .SeenText, .BeatenText
 
-	text "Water underground"
-	line "leaves behind"
-	cont "mineral deposits."
+	text "Water underground leaves"
+	line "behind mineral deposits."
 
-	para "Humans mine for"
-	line "them, and microbes"
-	cont "feed on them."
+	para "Humans mine for them, and"
+	line "microbes feed on them."
 	done
 
 .SeenText:
-	text "I'm studying the"
-	line "ancient microbes"
+	text "I'm studying the ancient"
+	line "microbes"
 
-	para "preserved in these"
-	line "rocks."
+	para "preserved in these rocks."
 	done
 
 .BeatenText:
-	text "It feels good to"
-	line "get out of the lab"
-	cont "and do some field"
-	cont "work."
+	text "It feels good to get out of the"
+	line "lab and do some field work."
 	done
 
 GenericTrainerScientistNigel:
 	generictrainer SCIENTIST, NIGEL, EVENT_BEAT_SCIENTIST_NIGEL, .SeenText, .BeatenText
 
-	text "The flowing water"
-	line "pushes through a"
-	cont "water wheel to"
+	text "The flowing water pushes"
+	line "through a water wheel"
 
-	para "energize a series"
-	line "of generators,"
+	para "to energize a series of"
+	line "generators,"
 
-	para "turning kinetic"
-	line "energy into elec-"
-	cont "trical energy."
+	para "turning kinetic energy into"
+	line "electrical energy."
 
-	para "Fascinating,"
-	line "right?"
+	para "Fascinating, right?"
 	done
 
 .SeenText:
-	text "How do we get pow-"
-	line "er out of water?"
+	text "How do we get power out"
+	line "of water?"
 
-	para "I'll tell you if"
-	line "you can beat me."
+	para "I'll tell you if you can beat me."
 	done
 
 .BeatenText:
-	text "Yikes! OK, I'll"
-	line "tell you."
+	text "Yikes! OK, I'll tell you."
 	done
 
 DimCave4FSuper_nerdText:
-	text "I'm walking along"
-	line "the tracks, just"
+	text "I'm walking along the tracks,"
+	line "just like in that movie!"
 
-	para "like in that"
-	line "movie!"
+	para "…Except I'm in a cave…"
+	line "all alone…"
 
-	para "…Except I'm in a"
-	line "cave… all alone…"
-
-	para "…This isn't fun"
-	line "anymore."
+	para "…This isn't fun anymore."
 	done

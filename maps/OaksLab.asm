@@ -126,9 +126,8 @@ Oak:
 .NoShinyCharm
 	jumpthisopenedtext
 
-	text "If you're in the"
-	line "area, I hope you"
-	cont "come visit again."
+	text "If you're in the area, I hope you"
+	line "come visit again."
 	done
 
 .BattleOak:
@@ -192,386 +191,301 @@ EeveeDollScript:
 	waitbutton
 	jumpthisopenedtext
 
-	text "Prof.Oak: Set it"
-	line "somewhere you can"
-	cont "appreciate it!"
+	text "Prof.Oak: Set it somewhere you"
+	line "can appreciate it!"
 	done
 
 OakWelcomeKantoText:
 	text "Oak: Ah, <PLAYER>!"
-	line "It's good of you"
 
-	para "to come all this"
+	para "It's good of you to come all this"
 	line "way to Kanto."
 
-	para "What do you think"
-	line "of the trainers"
+	para "What do you think of the"
+	line "trainers out here?"
 
-	para "out here?"
-	line "Pretty tough, huh?"
+	para "Pretty tough, huh?"
 	done
 
 OakLabGiveStarterText:
-	text "Oak: Oh, so Prof."
-	line "Ivy says hello?"
+	text "Oak: Oh, so Prof. Ivy says"
+	line "hello?"
 
-	para "Thanks for convey-"
-	line "ing her message,"
-	cont "<PLAYER>."
+	para "Thanks for conveying her"
+	line "message, <PLAYER>."
 
-	para "She's a good friend"
-	line "of mine."
+	para "She's a good friend of mine."
 
-	para "If she gave you a"
-	line "#mon, let me do"
-	cont "the same!"
+	para "If she gave you a #mon, let"
+	line "me do the same!"
 
-	para "You don't see this"
-	line "#mon very often"
-	cont "in Kanto or Johto."
+	para "You don't see this #mon very"
+	line "often in Kanto or Johto."
 	done
 
 OakLabPartyAndBoxFullText:
-	text "Hm, you don't have"
-	line "room for it, and"
-	line "your Box is full."
+	text "Hm, you don't have room for it,"
+	line "and your Box is full."
 	done
 
 OakLabDexCheckText:
-	text "How is your"
-	line "Digivice coming?"
+	text "How is your Digivice coming?"
 
 	para "Let's see…"
 	done
 
 OakLabCatchMoreText:
-	text "I want to thank"
-	line "you for being of"
+	text "I want to thank you for being"
+	line "of such help"
 
-	para "such help with"
-	line "filling out the"
-	cont "Digivice."
+	para "with filling out the Digivice."
 
-	para "Take this as a"
-	line "reward for your"
-	cont "hard work!"
+	para "Take this as a reward for your"
+	line "hard work!"
 	done
 
 OakLabCatchCharmText:
-	text "Holding a Catch"
-	line "Charm will improve"
+	text "Holding a Catch Charm will"
+	line "improve your chances"
 
-	para "your chances of a"
-	line "critical capture."
+	para "of a critical capture."
 
-	para "That's when your"
-	line "# Ball is"
+	para "That's when your # Ball is"
+	line "thrown just right"
 
-	para "thrown just right"
-	line "and is more likely"
-	cont "to succeed!"
+	para "and is more likely to succeed!"
 	done
 
 OakLabSeenAllText:
-	text "You've been meeting"
-	line "new #mon at a"
+	text "You've been meeting new #mon"
+	line "at a good clip, haven't you?"
 
-	para "good clip, haven't"
-	line "you?"
-
-	para "Take this as a"
-	line "reward for your"
-	cont "hard work!"
+	para "Take this as a reward for your"
+	line "hard work!"
 	done
 
 OakLabOvalCharmText:
-	text "Holding an Oval"
-	line "Charm will improve"
+	text "Holding an Oval Charm will"
+	line "improve your chances of finding"
 
-	para "your chances of"
-	line "finding an Egg at"
-	cont "the Day-Care."
+	para "an Egg at the Day-Care."
 	done
 
 OakLabCaughtAllText:
-	text "I was completely"
-	line "justified in"
+	text "I was completely justified in"
+	line "giving you that Digivice."
 
-	para "giving you that"
-	line "Digivice."
+	para "It is a testament to your"
+	line "effort…"
 
-	para "It is a testament"
-	line "to your effort…"
+	para "And to the support of the many"
+	line "who helped you…"
 
-	para "And to the support"
-	line "of the many who"
-	cont "helped you…"
+	para "And to the bonds you have built"
+	line "with your #mon!"
 
-	para "And to the bonds"
-	line "you have built"
-	cont "with your #mon!"
-
-	para "Take this as a"
-	line "reward for your"
-	cont "hard work!"
+	para "Take this as a reward for your"
+	line "hard work!"
 	done
 
 OakLabShinyCharmText:
-	text "Holding a Shiny"
-	line "Charm will improve"
+	text "Holding a Shiny Charm will"
+	line "improve your chances"
 
-	para "your chances of"
-	line "finding a shiny"
-	cont "#mon!"
+	para "of finding a shiny #mon!"
 	done
 
 
 OakMightBeReadyText:
-	text "Oak: Incredible,"
-	line "<PLAYER>!"
+	text "Oak: Incredible, <PLAYER>!"
 
-	para "You won against"
-	line "the Elite Four"
-	cont "a second time!"
+	para "You won against the Elite Four"
+	line "a second time!"
 
-	para "You just might be"
-	line "ready to ascend"
-	cont "Mt.Silver."
+	para "You just might be ready to"
+	line "ascend Mt.Silver."
 	done
 
 OakChallengeText:
-	text "Oak: Mt.Silver is"
-	line "a tall mountain"
+	text "Oak: Mt.Silver is a tall mountain"
+	line "that is home"
 
-	para "that is home to"
-	line "many wild #mon."
+	para "to many wild #mon."
 
-	para "It's too dangerous"
-	line "for your average"
+	para "It's too dangerous for your"
+	line "average trainer,"
 
-	para "trainer, so it's"
-	line "off limits."
+	para "so it's off limits."
 
-	para "I'll need to see"
-	line "your skills for"
-	cont "myself."
+	para "I'll need to see your skills"
+	line "for myself."
 
-	para "Are you ready for"
-	line "a battle?"
+	para "Are you ready for a battle?"
 	done
 
 OakRefusedText:
-	text "Oak: Come back"
-	line "when you're ready."
+	text "Oak: Come back when you're"
+	line "ready."
 	done
 
 OakSeenText:
-	text "Oak: Put every-"
-	line "thing you have"
-	cont "into this battle!"
+	text "Oak: Put everything you have"
+	line "into this battle!"
 	done
 
 OakWinText:
-	text "I was right in my"
-	line "assessment of you!"
+	text "I was right in my assessment"
+	line "of you!"
 	done
 
 OakOpenMtSilverText:
-	text "Oak: Spectacular,"
-	line "<PLAYER>!"
+	text "Oak: Spectacular, <PLAYER>!"
 
-	para "I'll make arrange-"
-	line "ments so that you"
+	para "I'll make arrangements so that"
+	line "you can go to Mt. Silver."
 
-	para "can go to Mt."
-	line "Silver."
+	para "It's unusual,"
 
-	para "It's unusual, but"
-	line "we can make an"
+	para "but we can make an exception in"
+	line "your case, <PLAYER>."
 
-	para "exception in your"
-	line "case, <PLAYER>."
-
-	para "Go up to Indigo"
-	line "Plateau. You can"
-
-	para "reach Mt.Silver"
-	line "from there."
+	para "Go up to Indigo Plateau. You"
+	line "can reach Mt.Silver from there."
 
 	para "…"
 
-	para "I let Red train on"
-	line "Mt.Silver after"
+	para "I let Red train on Mt.Silver"
+	line "after his first defeat"
 
-	para "his first defeat"
-	line "as Champion."
+	para "as Champion."
 
-	para "But he hasn't"
-	line "come back…"
+	para "But he hasn't come back…"
 	done
 
 OakNoKantoBadgesText:
-	text "Oak: Hmm? You're"
-	line "not collecting"
-	cont "Kanto Gym Badges?"
+	text "Oak: Hmm? You're not collecting"
+	line "Kanto Gym Badges?"
 
-	para "The Gym Leaders in"
-	line "Kanto are as tough"
+	para "The Gym Leaders in Kanto are"
+	line "as tough"
 
-	para "as any you battled"
-	line "in Johto."
+	para "as any you battled in Johto."
 
-	para "I recommend that"
-	line "you challenge"
-	cont "them."
+	para "I recommend that you challenge"
+	line "them."
 	done
 
 OakNoEliteFourRematchText:
-	text "Oak: Wow! That's"
-	line "excellent!"
+	text "Oak: Wow! That's excellent!"
 
-	para "You collected the"
-	line "Badges of Gyms in"
-	cont "Kanto. Well done!"
+	para "You collected the Badges of"
+	line "Gyms in Kanto. Well done!"
 
-	para "Now you can cha-"
-	line "llenge the Elite"
+	para "Now you can challenge the Elite"
+	line "Four with their best #mon."
 
-	para "Four with their"
-	line "best #mon."
-
-	para "Keep trying hard,"
-	line "<PLAYER>!"
+	para "Keep trying hard, <PLAYER>!"
 	done
 
 OakYesKantoBadgesText:
-	text "Oak: Ah, you're"
-	line "collecting Kanto"
-	cont "Gym Badges."
+	text "Oak: Ah, you're collecting Kanto"
+	line "Gym Badges."
 
-	para "I imagine that"
-	line "it's hard, but the"
+	para "I imagine that it's hard, but the"
+	line "experience is sure to help you."
 
-	para "experience is sure"
-	line "to help you."
+	para "After you earn all eight,"
 
-	para "After you earn all"
-	line "eight, you can"
-	cont "challenge the"
+	para "you can challenge the Elite Four"
+	line "at their best."
 
-	para "Elite Four at"
-	line "their best."
-
-	para "Keep trying hard,"
-	line "<PLAYER>!"
+	para "Keep trying hard, <PLAYER>!"
 	done
 
 OaksAssistant1Text:
-	text "The Prof's #mon"
-	line "Talk radio program"
+	text "The Prof's #mon Talk radio"
+	line "program isn't"
 
-	para "isn't aired here"
-	line "in Kanto."
+	para "aired here in Kanto."
 
-	para "It's a shame--I'd"
-	line "like to hear it."
+	para "It's a shame--I'd like to hear it."
 	done
 
 OaksAssistant2Text:
-	text "Thanks to your"
-	line "work on the"
-	cont "Digivice, the"
+	text "Thanks to your work on"
+	line "the Digivice,"
 
-	para "Prof's research is"
-	line "coming along"
-	cont "great."
+	para "the Prof's research is coming"
+	line "along great."
 	done
 
 OaksAssistant3Text:
 	text "Don't tell anyone,"
-	line "but Prof.Oak's"
 
-	para "#mon Talk isn't"
+	para "but Prof.Oak's #mon Talk isn't"
 	line "a live broadcast."
 	done
 
 OaksLabPoster1Text:
-	text "Press Start to"
-	line "open the Menu."
+	text "Press Start to open the Menu."
 	done
 
 OaksLabPoster2Text:
-	text "The Save option is"
-	line "on the Menu."
+	text "The Save option is on the Menu."
 
-	para "Use it in a timely"
-	line "manner."
+	para "Use it in a timely manner."
 	done
 
 OaksLabPCText:
-	text "There's an e-mail"
-	line "message on the PC."
+	text "There's an e-mail message on"
+	line "the PC."
 
 	para "…"
 
-	para "Prof.Oak, how is"
-	line "your research"
-	cont "coming along?"
+	para "Prof.Oak, how is your research"
+	line "coming along?"
 
-	para "I'm still plugging"
-	line "away."
+	para "I'm still plugging away."
 
-	para "I heard rumors"
-	line "that <PLAYER> is"
+	para "I heard rumors that <PLAYER>"
+	line "is getting quite a reputation."
 
-	para "getting quite a"
-	line "reputation."
+	para "I'm delighted to hear that."
 
-	para "I'm delighted to"
-	line "hear that."
-
-	para "Elm in New Bark"
-	line "Town 8-)"
+	para "Elm in New Bark Town 8-)"
 	done
 
 ProfOakEeveeDollTradeText:
-	text "Oak: Oh, are you"
-	line "admiring my"
-	cont "Eevee Doll?"
+	text "Oak: Oh, are you admiring my"
+	line "Eevee Doll?"
 
-	para "I'll trade it"
-	line "to you for an"
-	cont "Everstone."
+	para "I'll trade it to you for"
+	line "an Everstone."
 	done
 
 NoEverstoneText:
-	text "But you don't have"
-	line "one of those…"
+	text "But you don't have one"
+	line "of those…"
 	done
 
 WantToTradeText:
-	text "Do you want to"
-	line "trade?"
+	text "Do you want to trade?"
 	done
 
 NoTradeText:
-	text "It will still be"
-	line "here if you change"
-	cont "your mind."
+	text "It will still be here if you"
+	line "change your mind."
 	done
 
 EeveeDollText:
-	text "<PLAYER> received"
-	line "Eevee Doll."
+	text "<PLAYER> received Eevee Doll."
 	done
 
 EeveeDollSentText:
-	text "Eevee Doll"
-	line "was sent home."
+	text "Eevee Doll was sent home."
 	done
 
 
 OaksLabPokedexText:
-	text "It's Prof.Oak's"
-	line "Digivice."
+	text "It's Prof.Oak's Digivice."
 	done

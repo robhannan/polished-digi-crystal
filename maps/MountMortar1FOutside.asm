@@ -28,9 +28,8 @@ MountMortar1FOutside_MapScriptHeader:
 GenericTrainerBattleGirlSubaru:
 	generictrainer BATTLE_GIRL, SUBARU, EVENT_BEAT_BATTLE_GIRL_SUBARU, BattleGirlSubaruSeenText, BattleGirlSubaruBeatenText
 
-	text "All this climbing"
-	line "and I'm still not"
-	cont "the toughest…"
+	text "All this climbing and I'm still not"
+	line "the toughest…"
 	done
 
 GenericTrainerBattleGirlDiane:
@@ -52,6 +51,5 @@ BattleGirlDianeSeenText:
 	done
 
 BattleGirlDianeBeatenText:
-	text "This round goes"
-	line "to you."
+	text "This round goes to you."
 	done

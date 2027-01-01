@@ -157,9 +157,8 @@ CherrygroveYoungsterScript:
 	iftrue_jumptextfaceplayer CherrygroveYoungsterText_HavePokedex
 	jumpthistextfaceplayer
 
-	text "Mr.#mon's house"
-	line "is still farther"
-	cont "up ahead."
+	text "Mr.#mon's house is still"
+	line "farther up ahead."
 	done
 
 MysticWaterGuy:
@@ -174,8 +173,7 @@ MysticWaterGuy:
 	jumpthisopenedtext
 
 MysticWaterGuyTextAfter:
-	text "Back to fishing"
-	line "for me, then."
+	text "Back to fishing for me, then."
 	done
 
 GuideGentMovement1:
@@ -267,180 +265,140 @@ CherrygroveCity_RivalComesBack:
 	step_end
 
 GuideGentIntroText:
-	text "You're a rookie"
-	line "trainer, aren't"
-	cont "you? I can tell!"
+	text "You're a rookie trainer, aren't"
+	line "you? I can tell!"
 
-	para "That's OK! Every-"
-	line "one is a rookie"
-	cont "at some point!"
+	para "That's OK! Everyone is a rookie"
+	line "at some point!"
 
-	para "I can teach you"
-	line "a few things."
-	cont "Follow me!"
+	para "I can teach you a few things."
+	line "Follow me!"
 	done
 
 GuideGentPokeCenterText:
-	text "This is a #mon"
-	line "Center. They heal"
+	text "This is a #mon Center."
 
-	para "your #mon in no"
+	para "They heal your #mon in no"
 	line "time at all."
 
-	para "You'll be relying"
-	line "on them a lot, so"
-
-	para "you better learn"
-	line "about them."
+	para "You'll be relying on them a lot,"
+	line "so you better learn about them."
 	done
 
 GuideGentMartText:
-	text "This is a #mon"
-	line "Mart, or just"
-	cont "# Mart."
+	text "This is a #mon Mart, or just"
+	line "# Mart."
 
-	para "They sell Balls"
-	line "for catching wild"
-
-	para "#mon and other"
-	line "useful items."
+	para "They sell Balls for catching wild"
+	line "#mon and other useful items."
 	done
 
 GuideGentRoute30Text:
-	text "Route 30 is out"
-	line "this way."
+	text "Route 30 is out this way."
 
-	para "Trainers will be"
-	line "battling their"
-
-	para "prized #mon"
-	line "there."
+	para "Trainers will be battling their"
+	line "prized #mon there."
 	done
 
 GuideGentAdvancedTipsText:
-	text "Advanced Tips"
-	line "signs have this"
-	cont "unusual look."
+	text "Advanced Tips signs have this"
+	line "unusual look."
 
-	para "They're full of"
-	line "helpful advice."
+	para "They're full of helpful advice."
 	done
 
 GuideGentSeaText:
-	text "This is the sea,"
-	line "as you can see."
+	text "This is the sea, as you can see."
 
-	para "Route 32 is just"
-	line "across the bay."
+	para "Route 32 is just across the bay."
 	done
 
 GuideGentGiftText:
 	text "Here…"
 
-	para "It's my house!"
-	line "Thanks for your"
-	cont "company."
+	para "It's my house! Thanks for"
+	line "your company."
 
-	para "Let me give you a"
-	line "small gift."
+	para "Let me give you a small gift."
 	done
 
 GotMapCardText:
-	text "<PLAYER>'s"
-	line "D-Terminal now has"
-	cont "a Map!"
+	text "<PLAYER>'s D-Terminal now has"
+	line "a Map!"
 	done
 
 GuideGentPokegearText:
-	text "A D-Terminal gets"
-	line "more useful as you"
-	cont "add Cards."
+	text "A D-Terminal gets more useful"
+	line "as you add Cards."
 
-	para "I wish you luck on"
-	line "your journey!"
+	para "I wish you luck on your journey!"
 	done
 
 CherrygroveRivalText_Seen:
 	text "…… …… ……"
 
-	para "You got a #mon"
-	line "at the Lab."
+	para "You got a #mon at the Lab."
 
 	para "What a waste."
 	line "A wimp like you."
 
 	para "…… …… ……"
 
-	para "Don't you get what"
-	line "I'm saying?"
+	para "Don't you get what I'm saying?"
 
-	para "Well, I too, have"
-	line "a good #mon."
+	para "Well, I too, have a good #mon."
 
-	para "I'll show you"
-	line "what I mean!"
+	para "I'll show you what I mean!"
 	done
 
 RivalCherrygroveWinText:
-	text "Humph. Are you"
-	line "happy you won?"
+	text "Humph. Are you happy you won?"
 	done
 
 RivalCherrygroveLossText:
-	text "Humph. That was a"
-	line "waste of time."
+	text "Humph. That was a waste"
+	line "of time."
 	done
 
 CherrygroveRivalTextAfter1:
 	text "…… …… ……"
 
-	para "You want to know"
-	line "who I am?"
+	para "You want to know who I am?"
 
-	para "I'm going to be"
-	line "the world's great-"
-	cont "est #mon"
-	cont "trainer."
+	para "I'm going to be the world's"
+	line "greatest #mon trainer."
 	done
 
 CherrygroveRivalTextAfter2:
-	text "I dropped my"
-	line "Trainer Card…"
+	text "I dropped my Trainer Card…"
 
-	para "Hey! Give it"
-	line "back!"
+	para "Hey! Give it back!"
 
-	para "Oh no… You saw"
-	line "my name…"
+	para "Oh no… You saw my name…"
 	done
 
 CherrygroveTeacherText_HaveMapCard:
-	text "When you're with"
-	line "#mon, going"
-	cont "anywhere is fun."
+	text "When you're with #mon, going"
+	line "anywhere is fun."
 	done
 
 CherrygroveYoungsterText_HavePokedex:
-	text "I battled the"
-	line "trainers on the"
-	cont "road."
+	text "I battled the trainers on"
+	line "the road."
 
-	para "My #mon lost."
-	line "They're a mess! I"
+	para "My #mon lost. They're a mess!"
 
-	para "must take them to"
-	line "a #mon Center."
+	para "I must take them to a"
+	line "#mon Center."
 	done
 
 MysticWaterGuyTextBefore:
-	text "A #mon I caught"
-	line "had an item."
+	text "A #mon I caught had an item."
 
-	para "I think it's"
-	line "Mystic Water."
+	para "I think it's Mystic Water."
 
-	para "I don't need it,"
-	line "so do you want it?"
+	para "I don't need it, so do you"
+	line "want it?"
 	done
 
 CherrygrovePidgeyText:
@@ -461,10 +419,9 @@ GuideGentsHouseSignText:
 CherrygroveCityAdvancedTipsSignText:
 	text "Advanced Tips!"
 
-	para "# Marts will"
-	line "give you a free"
+	para "# Marts will give you a free"
+	line "Premier Ball"
 
-	para "Premier Ball with"
-	line "every purchase of"
-	cont "ten # Balls!"
+	para "with every purchase of ten"
+	line "# Balls!"
 	done

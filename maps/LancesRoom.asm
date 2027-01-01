@@ -154,194 +154,157 @@ LanceScript:
 	end
 
 .SeenText:
-	text "Lance: I've been"
-	line "waiting for you."
+	text "Lance: I've been waiting for you."
 
 	para "<PLAYER>!"
 
-	para "I knew that you,"
-	line "with your skills,"
+	para "I knew that you, with your"
+	line "skills,"
 
-	para "would eventually"
-	line "reach me here."
+	para "would eventually reach me here."
 
-	para "There's no need"
-	line "for words now."
+	para "There's no need for words now."
 
-	para "We will battle to"
-	line "determine who is"
+	para "We will battle to determine"
 
-	para "the stronger of"
-	line "the two of us."
+	para "who is the stronger of the two"
+	line "of us."
 
-	para "As the most power-"
-	line "ful trainer and as"
+	para "As the most powerful trainer"
 
-	para "the #mon League"
+	para "and as the #mon League"
 	line "Champion…"
 
-	para "I, Lance the drag-"
-	line "on master, accept"
-	cont "your challenge!"
+	para "I, Lance the dragon master,"
+	line "accept your challenge!"
 	done
 
 .BeatenText:
 	text "…It's over."
 
-	para "But it's an odd"
-	line "feeling."
+	para "But it's an odd feeling."
 
-	para "I'm not angry that"
-	line "I lost. In fact, I"
-	cont "feel happy."
+	para "I'm not angry that I lost. In"
+	line "fact, I feel happy."
 
-	para "Happy that I"
-	line "witnessed the rise"
-
-	para "of a great new"
-	line "Champion!"
+	para "Happy that I witnessed the rise"
+	line "of a great new Champion!"
 	done
 
 .AfterText:
 	text "…Whew."
 
-	para "You have become"
-	line "truly powerful,"
-	cont "<PLAYER>."
+	para "You have become truly"
+	line "powerful, <PLAYER>."
 
-	para "Your #mon have"
-	line "responded to your"
+	para "Your #mon have responded"
 
-	para "strong and up-"
-	line "standing nature."
+	para "to your strong and upstanding"
+	line "nature."
 
-	para "As a trainer, you"
-	line "will continue to"
+	para "As a trainer,"
 
-	para "grow strong with"
-	line "your #mon."
+	para "you will continue to grow strong"
+	line "with your #mon."
 	done
 
 .SeenRematchText:
-	text "Lance: There's no"
-	line "need for words"
-	cont "now."
+	text "Lance: There's no need for"
+	line "words now."
 
-	para "We will battle to"
-	line "determine who is"
+	para "We will battle to determine"
 
-	para "the stronger of"
-	line "the two of us."
+	para "who is the stronger of the two"
+	line "of us."
 
-	para "I, Lance the drag-"
-	line "on master, accept"
-	cont "your challenge!"
+	para "I, Lance the dragon master,"
+	line "accept your challenge!"
 	done
 
 .AfterRematchText:
-	text "Just as I"
-	line "expected."
+	text "Just as I expected."
 
-	para "You and your"
-	line "#mon make"
-	cont "quite a team."
+	para "You and your #mon make"
+	line "quite a team."
 
-	para "As a trainer, you"
-	line "will continue to"
+	para "As a trainer,"
 
-	para "grow strong with"
-	line "your #mon."
+	para "you will continue to grow strong"
+	line "with your #mon."
 	done
 
 .MaryText1:
 	text "Mary: Oh, no!"
 	line "It's all over!"
 
-	para "Prof.Oak, if you"
-	line "weren't so slow…"
+	para "Prof.Oak, if you weren't"
+	line "so slow…"
 	done
 
 .OakSpeechText:
-	text "Prof.Oak: Ah,"
-	line "<PLAYER>!"
+	text "Prof.Oak: Ah, <PLAYER>!"
 
-	para "It's been a long"
-	line "while."
+	para "It's been a long while."
 
-	para "You certainly look"
-	line "more impressive."
+	para "You certainly look more"
+	line "impressive."
 
-	para "Your conquest of"
-	line "the League is just"
-	cont "fantastic!"
+	para "Your conquest of the League is"
+	line "just fantastic!"
 
 	para "Your dedication,"
-	line "trust and love for"
 
-	para "your #mon made"
-	line "this happen."
+	para "trust and love for your #mon"
+	line "made this happen."
 
-	para "Your #mon were"
-	line "outstanding too."
+	para "Your #mon were outstanding"
+	line "too."
 
-	para "Because they be-"
-	line "lieved in you as a"
+	para "Because they believed in you as"
+	line "a trainer, they persevered."
 
-	para "trainer, they per-"
-	line "severed."
-
-	para "Congratulations,"
-	line "<PLAYER>!"
+	para "Congratulations, <PLAYER>!"
 	done
 
 .OakRematchSpeechText:
-	text "Prof.Oak: Ah,"
-	line "<PLAYER>!"
+	text "Prof.Oak: Ah, <PLAYER>!"
 
-	para "Your rematch with"
-	line "the League was"
-	cont "just fantastic!"
+	para "Your rematch with the League"
+	line "was just fantastic!"
 
-	para "It's clear to me"
-	line "that you deeply"
+	para "It's clear to me that you"
+	line "deeply understand,"
 
-	para "understand, trust,"
-	line "and love #mon."
+	para "trust, and love #mon."
 
-	para "Your team's out-"
-	line "standing skills"
-	cont "demonstrate that."
+	para "Your team's outstanding skills"
+	line "demonstrate that."
 
-	para "I think you just"
-	line "might be capable"
+	para "I think you just might be"
+	line "capable of handling"
 
-	para "of handling a"
-	line "certain dangerous"
-	cont "challenge."
+	para "a certain dangerous challenge."
 
-	para "Come see me in my"
-	line "lab after this!"
+	para "Come see me in my lab"
+	line "after this!"
 	done
 
 .MaryText2:
-	text "Mary: Let's inter-"
-	line "view the brand new"
-	cont "Champion!"
+	text "Mary: Let's interview the brand"
+	line "new Champion!"
 	done
 
 .LanceLeavingText:
-	text "Lance: This is"
-	line "getting to be a"
-	cont "bit too noisy…"
+	text "Lance: This is getting to be a"
+	line "bit too noisy…"
 
-	para "<PLAYER>, could you"
-	line "come with me?"
+	para "<PLAYER>, could you come"
+	line "with me?"
 	done
 
 .MaryText3:
 	text "Mary: Oh, wait!"
-	line "We haven't done"
-	cont "the interview!"
+	line "We haven't done the interview!"
 	done
 
 .RushInMovement:

@@ -28,18 +28,14 @@ FastShipCabins_NNW_NNE_NE_MapScriptHeader:
 GenericTrainerPILooker:
 	generictrainer PI, LOOKER, EVENT_BEAT_PI_LOOKER, PILookerSeenText, PILookerBeatenText
 
-	text "My code name,"
-	line "it is Looker."
+	text "My code name, it is Looker."
 
-	para "It is what they"
-	line "all call me."
+	para "It is what they all call me."
 
-	para "I am on the look-"
-	line "out for members"
-	cont "of Team Rocket."
+	para "I am on the lookout for members"
+	line "of Team Rocket."
 
-	para "What?! You defeat-"
-	line "ed them?"
+	para "What?! You defeated them?"
 
 	para "Bravo!"
 	done
@@ -47,59 +43,49 @@ GenericTrainerPILooker:
 GenericTrainerCooltrainermSean:
 	generictrainer COOLTRAINERM, SEAN, EVENT_BEAT_COOLTRAINERM_SEAN, CooltrainermSeanSeenText, CooltrainermSeanBeatenText
 
-	text "Trainers from"
-	line "Johto can battle"
-
-	para "with Kanto Gym"
-	line "Leaders."
+	text "Trainers from Johto can battle"
+	line "with Kanto Gym Leaders."
 	done
 
 GenericTrainerCooltrainerfCarol:
 	generictrainer COOLTRAINERF, CAROL, EVENT_BEAT_COOLTRAINERF_CAROL, CooltrainerfCarolSeenText, CooltrainerfCarolBeatenText
 
-	text "I'm going to beat"
-	line "you someday!"
+	text "I'm going to beat you someday!"
 	done
 
 GenericTrainerPokemaniacEthan:
 	generictrainer POKEMANIAC, ETHAN, EVENT_BEAT_POKEMANIAC_ETHAN, PokemaniacEthanSeenText, PokemaniacEthanBeatenText
 
-	text "Lily's nice, but"
-	line "Mary's the best!"
+	text "Lily's nice, but Mary's the best!"
 
-	para "I want to check"
-	line "out Johto's radio"
-	cont "programs!"
+	para "I want to check out Johto's"
+	line "radio programs!"
 	done
 
 GenericTrainerHikerNoland:
 	generictrainer HIKER, NOLAND, EVENT_BEAT_HIKER_NOLAND, HikerNolandSeenText, HikerNolandBeatenText
 
-	text "I wonder if there"
-	line "are any mountains"
+	text "I wonder if there are any"
+	line "mountains"
 
-	para "worth climbing in"
-	line "Kanto?"
+	para "worth climbing in Kanto?"
 	done
 
 GenericTrainerGentlemanEdward:
 	generictrainer GENTLEMAN, EDWARD, EVENT_BEAT_GENTLEMAN_EDWARD, GentlemanEdwardSeenText, GentlemanEdwardBeatenText
 
 	text "I give up."
-	line "You don't have to"
+	line "You don't have to look."
 
-	para "look. Just forget"
-	line "about it!"
+	para "Just forget about it!"
 	done
 
 GenericTrainerBurglarCorey:
 	generictrainer BURGLAR, COREY, EVENT_BEAT_BURGLAR_COREY, BurglarCoreySeenText, BurglarCoreyBeatenText
 
-	text "I found a pretty"
-	line "coin here."
+	text "I found a pretty coin here."
 
-	para "Someone must have"
-	line "lost it…"
+	para "Someone must have lost it…"
 	done
 
 FastShipLazySailorScript:
@@ -150,22 +136,20 @@ FastShipLazySailorLeavesMovement2:
 PILookerSeenText:
 	text "WHAAAT?!"
 
-	para "…How did you know?"
-	line "How did you unmask"
+	para "…How did you know? How did"
+	line "you unmask me"
 
-	para "me as a member of"
-	line "the International"
-	cont "Police?!"
+	para "as a member of the"
+	line "International Police?!"
 	done
 
 PILookerBeatenText:
-	text "Quite admirable,"
-	line "you are!"
+	text "Quite admirable, you are!"
 	done
 
 CooltrainermSeanSeenText:
-	text "I'm going to Kanto"
-	line "to test my skills."
+	text "I'm going to Kanto to test"
+	line "my skills."
 	done
 
 CooltrainermSeanBeatenText:
@@ -173,19 +157,17 @@ CooltrainermSeanBeatenText:
 	done
 
 CooltrainerfCarolSeenText:
-	text "I'm training to"
-	line "become the Champ!"
+	text "I'm training to become"
+	line "the Champ!"
 	done
 
 CooltrainerfCarolBeatenText:
-	text "What's so differ-"
-	line "ent between us?"
+	text "What's so different between us?"
 	done
 
 PokemaniacEthanSeenText:
-	text "Do you know Lily?"
-	line "She's a hot DJ in"
-	cont "Kanto."
+	text "Do you know Lily? She's a hot"
+	line "DJ in Kanto."
 	done
 
 PokemaniacEthanBeatenText:
@@ -193,51 +175,41 @@ PokemaniacEthanBeatenText:
 	done
 
 HikerNolandSeenText:
-	text "Are you alone?"
-	line "Then let's battle!"
+	text "Are you alone? Then let's"
+	line "battle!"
 	done
 
 HikerNolandBeatenText:
-	text "That's too much to"
-	line "handle!"
+	text "That's too much to handle!"
 	done
 
 SailorStanlySeenText:
-	text "Yeah, I'm a sail-"
-	line "or, all right."
+	text "Yeah, I'm a sailor, all right."
 
-	para "I wasn't goofing"
-	line "off!"
+	para "I wasn't goofing off!"
 
-	para "This cabin was"
-	line "vacant, so I just"
-	cont "took a quick nap!"
+	para "This cabin was vacant, so I just"
+	line "took a quick nap!"
 
-	para "Ah, forget it!"
-	line "Let's battle!"
+	para "Ah, forget it! Let's battle!"
 	done
 
 SailorStanlyBeatenText:
-	text "Sorry! It's all my"
-	line "fault!"
+	text "Sorry! It's all my fault!"
 	done
 
 SailorStanlyAfterBattleText:
-	text "Being a sailor, I"
-	line "have to do phys-"
-	cont "ical labor. It's"
-	cont "exhausting!"
+	text "Being a sailor, I have to do"
+	line "physical labor. It's exhausting!"
 	done
 
 GentlemanEdwardSeenText:
-	text "Oh, no. I've lost"
-	line "something that's"
-	cont "very important."
+	text "Oh, no. I've lost something"
+	line "that's very important."
 	done
 
 GentlemanEdwardBeatenText:
-	text "I… I can't find"
-	line "it…"
+	text "I… I can't find it…"
 	done
 
 BurglarCoreySeenText:

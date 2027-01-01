@@ -154,8 +154,7 @@ VermilionSnorlax:
 	iftruefwd .Awake
 	jumpthisopenedtext
 
-	text "Snorlax is snoring"
-	line "peacefully…"
+	text "Snorlax is snoring peacefully…"
 	done
 
 .Awake:
@@ -180,40 +179,34 @@ VermilionGymBadgeGuy:
 	ifgreater 9, .SomeBadges
 	jumpthistextfaceplayer
 
-	text "Skilled trainers"
-	line "gather in Kanto."
+	text "Skilled trainers gather in Kanto."
 
-	para "Gym Leaders are"
-	line "especially strong."
+	para "Gym Leaders are especially"
+	line "strong."
 
-	para "They won't be easy"
-	line "to defeat."
+	para "They won't be easy to defeat."
 	done
 
 .SomeBadges:
 	jumpthistextfaceplayer
 
-	text "You've started to"
-	line "collect Kanto Gym"
-	cont "Badges?"
+	text "You've started to collect Kanto"
+	line "Gym Badges?"
 
-	para "Don't you agree"
-	line "that the trainers"
-	cont "here are tough?"
+	para "Don't you agree that the"
+	line "trainers here are tough?"
 	done
 
 .MostBadges:
 	jumpthistextfaceplayer
 
-	text "I guess you'll be"
-	line "finished with your"
+	text "I guess you'll be finished"
 
-	para "conquest of Kanto"
+	para "with your conquest of Kanto"
 	line "Gyms soon."
 
-	para "Let me know if"
-	line "you get all eight"
-	cont "Badges."
+	para "Let me know if you get all"
+	line "eight Badges."
 	done
 
 .AllBadges:
@@ -231,15 +224,11 @@ VermilionMachokeOwnerScript:
 	iftrue_jumptextfaceplayer VermilionMachokeOwnerText
 	jumpthistextfaceplayer
 
-	text "My #mon"
-	line "prepared the land"
+	text "My #mon prepared the land to"
+	line "construct that huge building!"
 
-	para "to construct that"
-	line "huge building!"
-
-	para "It's quite a shame"
-	line "that the public"
-	cont "can't enter yet…"
+	para "It's quite a shame that the"
+	line "public can't enter yet…"
 	done
 
 VermilionCitySuperNerd2Script:
@@ -247,149 +236,119 @@ VermilionCitySuperNerd2Script:
 	iftrue_jumptextfaceplayer VermilionCitySuperNerd2Text
 	jumpthistextfaceplayer
 
-	text "The Battle Factory"
-	line "is brand-new!"
+	text "The Battle Factory is"
+	line "brand-new!"
 
-	para "But it draws a"
-	line "huge amount of"
-	cont "power…"
+	para "But it draws a huge amount"
+	line "of power…"
 
-	para "With the Power"
-	line "Plant offline,"
-	cont "it's useless!"
+	para "With the Power Plant offline,"
+	line "it's useless!"
 	done
 
 VermilionCityBadgeGuyBattleEdgeText:
-	text "Having a variety"
-	line "of #mon types"
+	text "Having a variety of #mon"
+	line "types should give you"
 
-	para "should give you an"
-	line "edge in battle."
+	para "an edge in battle."
 
-	para "I'm sure the Kanto"
-	line "Gym Badges will"
-	cont "help you."
+	para "I'm sure the Kanto Gym Badges"
+	line "will help you."
 	done
 
 LawrenceOverheardText:
-	text "…So the legendary"
-	line "#mon was not"
-	cont "on that island…"
+	text "…So the legendary #mon was"
+	line "not on that island…"
 
-	para "I must continue my"
-	line "search elsewhere…"
+	para "I must continue my search"
+	line "elsewhere…"
 	done
 
 LawrenceIntroText:
-	text "Lawrence: Please"
-	line "excuse me for"
-	cont "bumping into you."
+	text "Lawrence: Please excuse me for"
+	line "bumping into you."
 
-	para "I'm in a hurry to"
-	line "complete my"
-	cont "collection."
+	para "I'm in a hurry to complete"
+	line "my collection."
 
-	para "My name is"
-	line "Lawrence III."
+	para "My name is Lawrence III."
 
-	para "And you're the"
-	line "League Champion?"
+	para "And you're the League"
+	line "Champion?"
 
-	para "…Well, appearances"
-	line "can be deceiving."
+	para "…Well, appearances can"
+	line "be deceiving."
 
-	para "Legendary #mon"
-	line "have always been"
-	cont "my passion."
+	para "Legendary #mon have always"
+	line "been my passion."
 
-	para "I took the Seagal-"
-	line "lop Ferry here to"
+	para "I took the Seagallop Ferry here"
+	line "to Shamouti Island,"
 
-	para "Shamouti Island,"
-	line "but did not find"
-	cont "the one I sought."
+	para "but did not find the one"
+	line "I sought."
 
-	para "Oh, you've encoun-"
-	line "tered #mon out"
-	cont "of Johto's legends?"
+	para "Oh, you've encountered #mon"
+	line "out of Johto's legends?"
 
-	para "Then our paths may"
-	line "cross again as"
-	cont "fellow collectors."
+	para "Then our paths may cross again"
+	line "as fellow collectors."
 
-	para "But I really must"
-	line "be on my way."
-	cont "Farewell!"
+	para "But I really must be on my"
+	line "way. Farewell!"
 	done
 
 VermilionCityTeacherText:
-	text "Vermilion Port is"
-	line "Kanto's seaside"
-	cont "gateway."
+	text "Vermilion Port is Kanto's"
+	line "seaside gateway."
 
-	para "Luxury liners from"
-	line "around the world"
-	cont "dock here."
+	para "Luxury liners from around the"
+	line "world dock here."
 	done
 
 VermilionMachokeOwnerText:
-	text "My #mon"
-	line "prepared the land"
+	text "My #mon prepared the land to"
+	line "construct that huge building!"
 
-	para "to construct that"
-	line "huge building!"
+	para "It was an Impmon three"
+	line "years ago,"
 
-	para "It was an Impmon"
-	line "three years ago,"
-
-	para "but the effort"
-	line "made it evolve!"
+	para "but the effort made it evolve!"
 	done
 
 VermilionMachokeText:
-	text "Strkdramon: Guooh"
-	line "gogogoh!"
+	text "Strkdramon: Guooh gogogoh!"
 	done
 
 VermilionCitySuperNerdText:
-	text "There are eight"
-	line "Gyms in Kanto."
+	text "There are eight Gyms in Kanto."
 
-	para "That big building"
-	line "is Vermilion's"
-	cont "#mon Gym."
+	para "That big building is Vermilion's"
+	line "#mon Gym."
 	done
 
 VermilionCitySuperNerd2Text:
-	text "The Battle Factory"
-	line "is brand-new, but"
+	text "The Battle Factory is brand-"
+	line "new, but trainers are already"
 
-	para "trainers are al-"
-	line "ready arriving"
-
-	para "from distant"
-	line "regions to take"
-	cont "its challenge!"
+	para "arriving from distant regions to"
+	line "take its challenge!"
 	done
 
 VermilionCityOfficerFText:
-	text "Sorry, the Battle"
-	line "Factory is closed"
+	text "Sorry, the Battle Factory is"
+	line "closed until the Power Plant"
 
-	para "until the Power"
-	line "Plant is up and"
-	cont "running again."
+	para "is up and running again."
 	done
 
 VermilionCitySailorText:
-	text "Nothing beats"
-	line "good sea air!"
+	text "Nothing beats good sea air!"
 	done
 
 VermilionCityRadioNearSnorlaxText:
-	text "The D-Terminal was"
-	line "placed near the"
-	cont "sleeping Snorlax…"
+	text "The D-Terminal was placed near"
+	line "the sleeping Snorlax…"
 
 	para "…"
 
@@ -399,34 +358,30 @@ VermilionCityRadioNearSnorlaxText:
 VermilionCityBadgeGuyAllBadgesText:
 	text "Congratulations!"
 
-	para "You got all the"
-	line "Kanto Gym Badges."
+	para "You got all the Kanto Gym"
+	line "Badges."
 
-	para "I've got a reward"
-	line "for your efforts."
+	para "I've got a reward for your"
+	line "efforts."
 	done
 
 VermilionCitySignText:
 	text "Vermilion City"
 
-	para "The Port of"
-	line "Exquisite Sunsets"
+	para "The Port of Exquisite Sunsets"
 	done
 
 VermilionGymSignText:
-	text "Vermilion City"
-	line "#mon Gym"
-	cont "Leader: Lt.Surge"
+	text "Vermilion City #mon Gym"
+	line "Leader: Lt.Surge"
 
-	para "The Lightning"
-	line "American"
+	para "The Lightning American"
 	done
 
 PokemonFanClubSignText:
 	text "#mon Fan Club"
 
-	para "All #mon Fans"
-	line "Welcome!"
+	para "All #mon Fans Welcome!"
 	done
 
 VermilionCityDiglettsCaveSignText:
@@ -434,8 +389,7 @@ VermilionCityDiglettsCaveSignText:
 	done
 
 VermilionCityPortSignText:
-	text "Vermilion Port"
-	line "Entrance"
+	text "Vermilion Port Entrance"
 	done
 
 VermilionCityPierSignText:
@@ -447,14 +401,12 @@ VermilionCityPierSignText:
 VermilionCityAdvancedTipsSignText:
 	text "Advanced Tips!"
 
-	para "Your Trainer Card"
-	line "has room to show"
-	cont "sixteen Badges!"
+	para "Your Trainer Card has room to"
+	line "show sixteen Badges!"
 	done
 
 VermilionCityBattleFactorySignText:
 	text "Battle Factory"
 
-	para "Win it All with"
-	line "Rental #mon!"
+	para "Win it All with Rental #mon!"
 	done

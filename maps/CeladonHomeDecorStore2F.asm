@@ -100,58 +100,48 @@ CeladonHomeDecorStore2FClerkScript:
 	db "Cancel@"
 
 CeladonHomeDecorStore2FClerkText:
-	text "Welcome! Are you"
-	line "in the market for"
-	cont "a new bed?"
+	text "Welcome! Are you in the market"
+	line "for a new bed?"
 	done
 
 BoughtPinkBedText:
-	text "<PLAYER> bought"
-	line "Pink Bed."
+	text "<PLAYER> bought Pink Bed."
 	done
 
 PinkBedSentText:
-	text "Pink Bed"
-	line "was sent home."
+	text "Pink Bed was sent home."
 	done
 
 BoughtPolkaDotBedText:
-	text "<PLAYER> bought"
-	line "PolkaDot Bed."
+	text "<PLAYER> bought PolkaDot Bed."
 	done
 
 PolkaDotBedSentText:
-	text "PolkaDot Bed"
-	line "was sent home."
+	text "PolkaDot Bed was sent home."
 	done
 
 BoughtPikachuBedText:
-	text "<PLAYER> bought"
-	line "Gatomon Bed."
+	text "<PLAYER> bought Gatomon Bed."
 	done
 
 PikachuBedSentText:
-	text "Gatomon Bed"
-	line "was sent home."
+	text "Gatomon Bed was sent home."
 	done
 
 CeladonHomeDecorStore2FNoMoneyText:
-	text "You can't afford"
-	line "that!"
+	text "You can't afford that!"
 	done
 
 CeladonHomeDecorStore2FAlreadyBoughtText:
-	text "You already have"
-	line "that!"
+	text "You already have that!"
 	done
 
 CeladonHomeDecorStore2FPokefanfText:
-	text "Brand-name items"
-	line "cost more than"
-	cont "generic ones."
+	text "Brand-name items cost more"
+	line "than generic ones."
 
-	para "But the Gatomon"
-	line "Bed is so cute…"
+	para "But the Gatomon Bed is"
+	line "so cute…"
 	done
 
 CeladonHomeDecorStore2FDirectoryText:

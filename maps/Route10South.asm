@@ -32,27 +32,24 @@ Route10SouthSetUpPaletteSwap:
 GenericTrainerHikerJim:
 	generictrainer HIKER, JIM, EVENT_BEAT_HIKER_JIM, HikerJimSeenText, HikerJimBeatenText
 
-	text "Hay fever is"
-	line "making me sneeze!"
-	cont "Ahahah-CHOO!"
+	text "Hay fever is making me"
+	line "sneeze! Ahahah-CHOO!"
 	done
 
 GenericTrainerPokefanmRobert:
 	generictrainer POKEFANM, ROBERT, EVENT_BEAT_POKEFANM_ROBERT, PokefanmRobertSeenText, PokefanmRobertBeatenText
 
-	text "Look what you did"
-	line "to my #mon…"
+	text "Look what you did to my"
+	line "#mon…"
 
-	para "I won't forget"
-	line "this…"
+	para "I won't forget this…"
 	done
 
 GenericTrainerHexManiacAmy:
 	generictrainer HEX_MANIAC, AMY, EVENT_BEAT_HEX_MANIAC_AMY, HexManiacAmySeenText, HexManiacAmyBeatenText
 
-	text "A Hex Maniac is"
-	line "at peace among"
-	cont "the spirits…"
+	text "A Hex Maniac is at peace among"
+	line "the spirits…"
 	done
 
 HikerJimSeenText:
@@ -64,33 +61,29 @@ HikerJimBeatenText:
 	done
 
 PokefanmRobertSeenText:
-	text "You like #mon,"
-	line "don't you?"
+	text "You like #mon, don't you?"
 
 	para "Me too!"
 	done
 
 PokefanmRobertBeatenText:
-	text "I'd have to say"
-	line "that's my loss."
+	text "I'd have to say that's my loss."
 	done
 
 HexManiacAmySeenText:
 	text "Lavender Town…"
 
-	para "Where the spirits"
-	line "of #mon sleep…"
+	para "Where the spirits of #mon"
+	line "sleep…"
 	done
 
 HexManiacAmyBeatenText:
-	text "Your #mon are"
-	line "overflowing with"
-	cont "vitality…"
+	text "Your #mon are overflowing"
+	line "with vitality…"
 	done
 
 Route10SignText:
 	text "Route 10"
 
-	para "Cerulean City -"
-	line "Lavender Town"
+	para "Cerulean City - Lavender Town"
 	done

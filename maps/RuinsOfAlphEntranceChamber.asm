@@ -16,7 +16,6 @@ RuinsOfAlphEntranceChamber_MapScriptHeader:
 	def_object_events
 
 RuinsofAlphStatueText:
-	text "It's a replica of"
-	line "an ancient #-"
-	cont "mon."
+	text "It's a replica of an ancient"
+	line "#mon."
 	done

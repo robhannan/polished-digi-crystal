@@ -45,121 +45,96 @@ OreManiacScript:
 	special PlaceMoneyTopRight
 	jumpthisopenedtext
 
-	text "The deal is done!"
-	line "I've scored an ore"
-	cont "I can adore!"
+	text "The deal is done! I've scored an"
+	line "ore I can adore!"
 	done
 
 .GreetingText:
-	text "Ore, ore, ore…"
-	line "Ores that I adore!"
+	text "Ore, ore, ore… Ores that"
+	line "I adore!"
 
-	para "I'll pay you well"
-	line "for rare ores."
+	para "I'll pay you well for rare ores."
 
-	para "Don't you have an"
-	line "adorable ore that"
-	cont "shakes my core?"
+	para "Don't you have an adorable ore"
+	line "that shakes my core?"
 	done
 
 .OfferText:
-	text "That ore, it's"
-	line "shaking me!"
+	text "That ore, it's shaking me!"
 
-	para "Will you sell it"
-	line "for ¥"
+	para "Will you sell it for ¥"
 	text_decimal hMoneyTemp, 3, 7
 	text "?"
 	done
 
 .WrongItemText:
-	text "Huh? What on earth"
-	line "is this?"
+	text "Huh? What on earth is this?"
 
-	para "You can't shake my"
-	line "core with an ore"
-	cont "so poor!"
+	para "You can't shake my core with an"
+	line "ore so poor!"
 	done
 
 .NoItemText:
-	text "Hmmm. My core won't"
-	line "change."
+	text "Hmmm. My core won't change."
 
-	para "I hope you sell"
-	line "one to me someday."
+	para "I hope you sell one to"
+	line "me someday."
 	done
 
 GenericTrainerTamerOswald:
 	generictrainer TAMER, OSWALD, EVENT_BEAT_TAMER_OSWALD, .SeenText, .BeatenText
 
-	text "I'm a Tamer now,"
-	line "but when I first"
+	text "I'm a Tamer now, but when I"
+	line "first started out in the circus I"
 
-	para "started out in"
-	line "the circus I was"
-
-	para "in the #mon"
-	line "trapeze act."
+	para "was in the #mon trapeze act."
 	done
 
 .SeenText:
-	text "I was born a"
-	line "circus man."
+	text "I was born a circus man."
 
-	para "Now I'm also a"
-	line "fierce battler."
+	para "Now I'm also a fierce battler."
 	done
 
 .BeatenText:
-	text "I couldn't tame"
-	line "your #mon…"
+	text "I couldn't tame your #mon…"
 	done
 
 GenericTrainerFirebreatherTala:
 	generictrainer FIREBREATHER, TALA, EVENT_BEAT_FIREBREATHER_TALA, .SeenText, .BeatenText
 
-	text "My fire-breathing"
-	line "act is really"
+	text "My fire-breathing act is really"
+	line "popular with the tourists."
 
-	para "popular with the"
-	line "tourists."
-
-	para "Some even leave"
-	line "donations!"
+	para "Some even leave donations!"
 	done
 
 .SeenText:
-	text "Roll up, roll up,"
-	line "for my spectacular"
-	cont "fire-breathing"
+	text "Roll up, roll up, for my"
+	line "spectacular fire-breathing"
 	cont "extravaganza!"
 	done
 
 .BeatenText:
-	text "Burned out"
-	line "already!"
+	text "Burned out already!"
 	done
 
 GenericTrainerSightseerfNoelle:
 	generictrainer SIGHTSEERF, NOELLE, EVENT_BEAT_SIGHTSEERF_NOELLE, .SeenText, .BeatenText
 
-	text "I'm making a photo"
-	line "album to show my"
-	cont "parents."
+	text "I'm making a photo album to"
+	line "show my parents."
 
-	para "Hey, don't look!"
-	line "It's private!"
+	para "Hey, don't look! It's private!"
 	done
 
 .SeenText:
 	text "Oh my gosh!"
-	line "You have #mon"
 
-	para "that I haven't"
+	para "You have #mon that I haven't"
 	line "seen before!"
 
-	para "Can I take a"
-	line "photo?"
+	para "Can I take a photo?"
 	done
 
 .BeatenText:
@@ -173,25 +148,20 @@ GenericTrainerSightseerfNoelle:
 GenericTrainerSightseermChester:
 	generictrainer SIGHTSEERM, CHESTER, EVENT_BEAT_SIGHTSEERM_CHESTER, .SeenText, .BeatenText
 
-	text "So you're from"
-	line "Johto? I haven't"
-	cont "been there!"
+	text "So you're from Johto? I haven't"
+	line "been there!"
 
-	para "Maybe I'll see"
-	line "you in the Battle"
-	cont "Tower."
+	para "Maybe I'll see you in the"
+	line "Battle Tower."
 	done
 
 .SeenText:
-	text "I'm traveling"
-	line "around the world."
+	text "I'm traveling around the world."
 
-	para "Which region"
-	line "should I visit"
-	cont "next?"
+	para "Which region should I visit"
+	line "next?"
 	done
 
 .BeatenText:
-	text "What a great"
-	line "experience!"
+	text "What a great experience!"
 	done

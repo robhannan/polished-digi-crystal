@@ -29,9 +29,8 @@ GenericTrainerKimono_girlNaoko:
 	assert !DEF(TRAINERPAL_NAOKO) ; the default TRAINERPAL_KIMONO_GIRL is hers
 	generictrainer KIMONO_GIRL, NAOKO, EVENT_BEAT_KIMONO_GIRL_NAOKO, Kimono_girlNaokoSeenText, Kimono_girlNaokoBeatenText
 
-	text "I enjoyed that"
-	line "bout. I would like"
-	cont "to see you again."
+	text "I enjoyed that bout. I would like"
+	line "to see you again."
 	done
 
 GenericTrainerKimono_girlSayo:
@@ -41,11 +40,8 @@ GenericTrainerKimono_girlSayo:
 	endifjustbattled
 	jumpthistextfaceplayer
 
-	text "Rhythm is impor-"
-	line "tant for both"
-
-	para "dancing and #-"
-	line "mon."
+	text "Rhythm is important for both"
+	line "dancing and #mon."
 	done
 
 GenericTrainerKimono_girlZuki:
@@ -55,9 +51,8 @@ GenericTrainerKimono_girlZuki:
 	endifjustbattled
 	jumpthistextfaceplayer
 
-	text "I put a different"
-	line "flower in my bar-"
-	cont "rette every month."
+	text "I put a different flower in my"
+	line "barrette every month."
 	done
 
 GenericTrainerKimono_girlKuni:
@@ -67,11 +62,10 @@ GenericTrainerKimono_girlKuni:
 	endifjustbattled
 	jumpthistextfaceplayer
 
-	text "I trained a lot,"
-	line "so I thought I was"
+	text "I trained a lot, so I thought I"
+	line "was a capable trainer."
 
-	para "a capable trainer."
-	line "I guess I'm not."
+	para "I guess I'm not."
 	done
 
 GenericTrainerKimono_girlMiki:
@@ -81,14 +75,13 @@ GenericTrainerKimono_girlMiki:
 	endifjustbattled
 	jumpthistextfaceplayer
 
-	text "I can keep dancing"
-	line "because there are"
+	text "I can keep dancing because"
+	line "there are people"
 
-	para "people who enjoy"
-	line "what I do."
+	para "who enjoy what I do."
 
-	para "My #mon keep my"
-	line "spirits up too."
+	para "My #mon keep my spirits"
+	line "up too."
 	done
 
 DanceTheaterSurfGuy:
@@ -116,46 +109,39 @@ DanceTheaterSurfGuy:
 
 	text "That's Surf."
 
-	para "It's a move that"
-	line "lets #mon swim"
-	cont "across water."
+	para "It's a move that lets #mon"
+	line "swim across water."
 	done
 
 .KimonoGirlsUndefeated:
 	jumpthisopenedtext
 
-	text "Kiddo! If you can"
-	line "defeat all the"
+	text "Kiddo!"
 
-	para "Kimono Girls, I'll"
-	line "give you a gift."
+	para "If you can defeat all the Kimono"
+	line "Girls, I'll give you a gift."
 	done
 
 MapDanceTheatreSignpost1Script:
 	jumpthistext
 
-	text "It's a fancy panel"
-	line "that's decorated"
-	cont "with flowers."
+	text "It's a fancy panel that's"
+	line "decorated with flowers."
 	done
 
 Kimono_girlNaokoSeenText:
-	text "You have lovely"
-	line "#mon. May I see"
-	cont "them in battle?"
+	text "You have lovely #mon. May I"
+	line "see them in battle?"
 	done
 
 Kimono_girlNaokoBeatenText:
-	text "Oh, you are very"
-	line "strong."
+	text "Oh, you are very strong."
 	done
 
 Kimono_girlSayoSeenText:
-	text "I always dance"
-	line "with my #mon."
+	text "I always dance with my #mon."
 
-	para "Of course, I also"
-	line "train them."
+	para "Of course, I also train them."
 	done
 
 Kimono_girlSayoBeatenText:
@@ -164,124 +150,98 @@ Kimono_girlSayoBeatenText:
 	done
 
 Kimono_girlZukiSeenText:
-	text "Isn't my barrette"
-	line "pretty?"
+	text "Isn't my barrette pretty?"
 
-	para "Oh. A #mon"
-	line "battle?"
+	para "Oh. A #mon battle?"
 	done
 
 Kimono_girlZukiBeatenText:
-	text "I don't have any"
-	line "#mon left…"
+	text "I don't have any #mon left…"
 	done
 
 Kimono_girlKuniSeenText:
-	text "Oh, you're a cute"
-	line "trainer. Would you"
-	cont "like to battle?"
+	text "Oh, you're a cute trainer. Would"
+	line "you like to battle?"
 	done
 
 Kimono_girlKuniBeatenText:
-	text "You're stronger"
-	line "than you look."
+	text "You're stronger than you look."
 	done
 
 Kimono_girlMikiSeenText:
-	text "Do you like my"
-	line "dancing? I'm good"
-	cont "at #mon too."
+	text "Do you like my dancing? I'm"
+	line "good at #mon too."
 	done
 
 Kimono_girlMikiBeatenText:
-	text "Ooh, you're good"
-	line "at #mon too."
+	text "Ooh, you're good at #mon too."
 	done
 
 SurfGuyNeverLeftAScratchText:
-	text "Not only are the"
-	line "Kimono Girls great"
+	text "Not only are the Kimono Girls"
+	line "great dancers,"
 
-	para "dancers, they're"
-	line "also skilled at"
-	cont "#mon."
+	para "they're also skilled at #mon."
 
-	para "I always challenge"
-	line "them, but I've"
-
-	para "never even left a"
-	line "scratch…"
+	para "I always challenge them, but"
+	line "I've never even left a scratch…"
 	done
 
 SurfGuyLikeADanceText:
-	text "The way you bat-"
-	line "tled, it was like"
-	cont "watching a dance."
+	text "The way you battled, it was like"
+	line "watching a dance."
 
-	para "It was a rare"
-	line "treat to see!"
+	para "It was a rare treat to see!"
 
-	para "I want you to have"
-	line "this. Don't worry"
-	cont "--take it!"
+	para "I want you to have this. Don't"
+	line "worry--take it!"
 	done
 
 SurfGuyElegantKimonoGirlsText:
-	text "I wish my #mon"
-	line "were as elegant as"
-	cont "the Kimono Girls."
+	text "I wish my #mon were as"
+	line "elegant as the Kimono Girls."
 	done
 
 RhydonText:
-	text "Apocalymon: Gugooh"
-	line "gugogooh!"
+	text "Apocalymon: Gugooh gugogooh!"
 	done
 
 DanceTheatreCooltrainerMText:
-	text "That man's always"
-	line "with his"
-	cont "Apocalymon."
+	text "That man's always with"
+	line "his Apocalymon."
 
-	para "Says he wants a"
-	line "#mon that can"
-	cont "Surf and dance."
+	para "Says he wants a #mon that"
+	line "can Surf and dance."
 
-	para "Is he trying to"
-	line "make a synchro-"
-	cont "nized swimming"
-	cont "#mon?"
+	para "Is he trying to make a"
+	line "synchronized swimming #mon?"
 	done
 
 DanceTheatreGrannyText:
-	text "The Kimono Girls"
-	line "are so beautiful…"
+	text "The Kimono Girls are so"
+	line "beautiful…"
 
-	para "But they have to"
-	line "go through rigor-"
-	cont "ous training."
+	para "But they have to go through"
+	line "rigorous training."
 
-	para "And they have to"
-	line "learn to follow"
+	para "And they have to learn"
 
-	para "customs before ap-"
-	line "pearing in public."
+	para "to follow customs before"
+	line "appearing in public."
 
-	para "But if you love"
-	line "something, any-"
-	cont "thing is possible."
+	para "But if you love something,"
+	line "anything is possible."
 	done
 
 DanceTheatreLadyText:
-	text "Eevee can evolve"
-	line "into Leafeon, Gla-"
-	cont "ceon, or Sylveon,"
+	text "Eevee can evolve into Leafeon,"
+	line "Glaceon, or Sylveon,"
 
-	para "but I don't see"
-	line "any of them here."
+	para "but I don't see any of"
+	line "them here."
 
-	para "I wonder if the"
-	line "Kimono Girls who"
+	para "I wonder if the Kimono Girls"
 
-	para "use them are"
-	line "somewhere else?"
+	para "who use them are somewhere"
+	line "else?"
 	done

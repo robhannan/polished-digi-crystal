@@ -67,22 +67,19 @@ BlackthornCitySetUpPaletteSwap:
 BlackthornCitySignText:
 	text "Blackthorn City"
 
-	para "A Quiet Mountain"
-	line "Retreat"
+	para "A Quiet Mountain Retreat"
 	done
 
 BlackthornGymSignText:
-	text "Blackthorn City"
-	line "#mon Gym"
-	cont "Leader: Clair"
+	text "Blackthorn City #mon Gym"
+	line "Leader: Clair"
 
 	para "The Blessed User"
 	line "of Dragon #mon"
 	done
 
 MoveDeletersHouseSignText:
-	text "Move Deleter's"
-	line "House"
+	text "Move Deleter's House"
 	done
 
 DragonDensSignText:
@@ -93,12 +90,10 @@ DragonDensSignText:
 BlackthornCityTrainerTipsText:
 	text "Trainer Tips"
 
-	para "A #mon holding"
-	line "a Lum Berry"
+	para "A #mon holding a Lum Berry"
+	line "will cure itself"
 
-	para "will cure itself"
-	line "of any status"
-	cont "problem."
+	para "of any status problem."
 	done
 
 SantosScript:
@@ -124,18 +119,15 @@ SantosScript:
 
 	para "Spell Tag…"
 
-	para "Ghost-type moves"
-	line "get stronger…"
+	para "Ghost-type moves get stronger…"
 
-	para "It will frighten"
-	line "you…"
+	para "It will frighten you…"
 	done
 
 .NotSaturday:
 	jumpthistextfaceplayer
 
-	text "Santos: Today's"
-	line "not Saturday…"
+	text "Santos: Today's not Saturday…"
 	done
 
 .MeetText:
@@ -143,8 +135,7 @@ SantosScript:
 
 	para "It's Saturday…"
 
-	para "I'm Santos of"
-	line "Saturday…"
+	para "I'm Santos of Saturday…"
 	done
 
 .GivesGiftText:
@@ -154,11 +145,10 @@ SantosScript:
 .SaturdayText:
 	text "Santos: …"
 
-	para "See you again on"
-	line "another Saturday…"
+	para "See you again on another"
+	line "Saturday…"
 
-	para "I won't have any"
-	line "more gifts…"
+	para "I won't have any more gifts…"
 	done
 
 BlackthornDragonTamer1Script:
@@ -170,40 +160,34 @@ BlackthornDragonTamer1Script:
 
 	text "I am sorry."
 
-	para "Clair, our Gym"
-	line "Leader, entered"
+	para "Clair, our Gym Leader,"
 
-	para "the Dragon's Den"
-	line "behind the Gym."
+	para "entered the Dragon's Den behind"
+	line "the Gym."
 
-	para "I have no idea"
-	line "when our Leader"
-	cont "will return."
+	para "I have no idea when our Leader"
+	line "will return."
 	done
 
 .ClairIsInText:
-	text "Clair, our Gym"
-	line "Leader, is waiting"
-	cont "for you."
+	text "Clair, our Gym Leader, is"
+	line "waiting for you."
 
-	para "However, it would"
-	line "be impossible for"
+	para "However,"
 
-	para "a run-of-the-mill"
-	line "trainer to win."
+	para "it would be impossible for a"
+	line "run-of-the-mill trainer to win."
 	done
 
 .ClairIsBeatenText:
-	text "You defeated"
-	line "Clair?"
+	text "You defeated Clair?"
 
 	para "That's amazing!"
 
-	para "I've never heard"
-	line "of her losing to"
+	para "I've never heard of her losing"
 
-	para "anyone other than"
-	line "her cousin Lance."
+	para "to anyone other than her"
+	line "cousin Lance."
 	done
 
 BlackthornBlackbeltScript:
@@ -211,86 +195,71 @@ BlackthornBlackbeltScript:
 	iftrue_jumptextfaceplayer .Text2
 	jumpthistextfaceplayer
 
-	text "My radio's busted?"
-	line "Lately, I only get"
-	cont "this weird signal."
+	text "My radio's busted? Lately, I"
+	line "only get this weird signal."
 	done
 
 .Text2:
-	text "Arooo! Voices in"
-	line "my head!"
+	text "Arooo! Voices in my head!"
 
-	para "Huh? I'm listening"
-	line "to my radio!"
+	para "Huh? I'm listening to my radio!"
 	done
 
 BlackthornGramps1Text:
-	text "No. Only chosen"
-	line "trainers may train"
-	cont "here."
+	text "No. Only chosen trainers may"
+	line "train here."
 
 	para "Please leave."
 	done
 
 BlackthornGramps2Text:
-	text "If Clair allows"
-	line "it, her grand-"
-	cont "father--our Master"
-	cont "--will also."
+	text "If Clair allows it, her"
+	line "grandfather--our Master--will"
+	cont "also."
 
 	para "You may enter."
 	done
 
 BlackthornLassText:
-	text "Are you going to"
-	line "make your #mon"
-	cont "forget some moves?"
+	text "Are you going to make your"
+	line "#mon forget some moves?"
 	done
 
 BlackthornYoungsterText:
-	text "Dragon masters all"
-	line "come from the city"
-	cont "of Blackthorn."
+	text "Dragon masters all come from"
+	line "the city of Blackthorn."
 	done
 
 BlackthornCooltrainerF1Text:
-	text "Wow, you came"
-	line "through the Ice"
-	cont "Path?"
+	text "Wow, you came through the"
+	line "Ice Path?"
 
-	para "You must be a real"
-	line "hotshot trainer!"
+	para "You must be a real hotshot"
+	line "trainer!"
 	done
 
 BlackthornCooltrainerF2Text:
-	text "The Fairy type was"
-	line "discovered only"
-	cont "recently."
+	text "The Fairy type was discovered"
+	line "only recently."
 
-	para "It totally shuts"
-	line "down Dragon types."
+	para "It totally shuts down Dragon"
+	line "types."
 	done
 
 BlackthornDragonTamer2Text:
-	text "When our Gym Lead-"
-	line "er was a young"
+	text "When our Gym Leader was a"
+	line "young girl,"
 
-	para "girl, she used to"
-	line "train in the"
-
-	para "Dragon's Den non-"
-	line "stop."
+	para "she used to train in the"
+	line "Dragon's Den nonstop."
 	done
 
 BlackthornDragonTamer3Text:
-	text "Blackthorn City is"
-	line "the home of many"
+	text "Blackthorn City is the home of"
+	line "many famous dragon tamers,"
 
-	para "famous dragon"
-	line "tamers, including"
-	cont "Lance."
+	para "including Lance."
 
-	para "He's our Gym Lead-"
-	line "er's cousin, you"
-	cont "know!"
+	para "He's our Gym Leader's cousin,"
+	line "you know!"
 	done

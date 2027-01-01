@@ -1,19 +1,16 @@
 BikeShopPhoneCallerText:
 	text "Hi, <PLAYER>!"
-	line "Our Bicycle sales"
 
-	para "have gone through"
-	line "the roof!"
+	para "Our Bicycle sales have gone"
+	line "through the roof!"
 
-	para "We owe it all to"
-	line "your advertising"
+	para "We owe it all to your"
+	line "advertising"
 
-	para "by riding around"
-	line "on our Bicycle."
+	para "by riding around on our Bicycle."
 
-	para "As our way of say-"
-	line "ing thanks, please"
+	para "As our way of saying thanks,"
 
-	para "keep that Bicycle."
+	para "please keep that Bicycle."
 	line "Thanks again!"
 	done

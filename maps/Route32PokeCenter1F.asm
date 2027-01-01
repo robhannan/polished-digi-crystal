@@ -25,17 +25,12 @@ PokemonJournalKurtScript:
 
 	text "#mon Journal"
 
-	para "Special Feature:"
-	line "Craftsman Kurt!"
+	para "Special Feature: Craftsman Kurt!"
 
-	para "Kurt does not let"
-	line "anyone near while"
+	para "Kurt does not let anyone near"
 
-	para "he is making #"
-	line "Balls except his"
-
-	para "granddaughter"
-	line "Maizie."
+	para "while he is making # Balls"
+	line "except his granddaughter Maizie."
 	done
 
 Route32Pokecenter1FFishingGuruScript:
@@ -56,43 +51,33 @@ Route32Pokecenter1FFishingGuruScript:
 	end
 
 .IntroText:
-	text "This is a great"
-	line "fishing spot."
+	text "This is a great fishing spot."
 
-	para "You saw people"
-	line "fishing? How"
-	cont "about you?"
+	para "You saw people fishing? How"
+	line "about you?"
 
-	para "Would you like one"
-	line "of my Rods?"
+	para "Would you like one of my Rods?"
 	done
 
 .YesText:
-	text "Heh, that's good"
-	line "to hear."
+	text "Heh, that's good to hear."
 
-	para "Now you're an"
-	line "angler too!"
+	para "Now you're an angler too!"
 	done
 
 .AfterText:
 	text "Fishing is great!"
 
-	para "If there's water,"
-	line "be it the sea or a"
-
-	para "stream, try out"
-	line "your Rod."
+	para "If there's water, be it the sea"
+	line "or a stream, try out your Rod."
 	done
 
 .NoText:
-	text "Oh. That's rather"
-	line "disappointing…"
+	text "Oh. That's rather disappointing…"
 	done
 
 .DoneText:
-	text "Yo, kid. How are"
-	line "they biting?"
+	text "Yo, kid. How are they biting?"
 	done
 
 Route32PokeCenter1FPokefanMScript:
@@ -113,57 +98,44 @@ Route32PokeCenter1FPokefanMScript:
 	setevent EVENT_GOT_LURE_BALL_FROM_FRENCHMAN
 	jumpthisopenedtext
 
-	text "This Ball easily"
-	line "catches #mon"
-	cont "hooked on a Rod!"
+	text "This Ball easily catches #mon"
+	line "hooked on a Rod!"
 
-	para "Kurt of Azalea"
-	line "Town made it from"
-	cont "an Apricorn."
+	para "Kurt of Azalea Town made it"
+	line "from an Apricorn."
 
-	para "Apricorns,"
-	line "hourrah!"
+	para "Apricorns, hourrah!"
 	done
 
 .NoRoom
 	endtext
 
 .Text1:
-	text "Bonjour. How are"
-	line "you? Do you know"
-	cont "about Apricorns?"
+	text "Bonjour. How are you? Do you"
+	line "know about Apricorns?"
 	done
 
 .Text2:
-	text "Non? What a waste!"
-	line "I will show you"
-
-	para "how great Apri-"
-	line "corns are!"
+	text "Non? What a waste! I will show"
+	line "you how great Apricorns are!"
 	done
 
 .Text3:
-	text "Youpi! Way to go!"
-	line "I feel so great,"
-
-	para "I want to give you"
-	line "this!"
+	text "Youpi! Way to go! I feel so"
+	line "great, I want to give you this!"
 	done
 
 .Text5:
-	text "Kurt is the hero"
-	line "of every Apricorn"
-	cont "collector."
+	text "Kurt is the hero of every"
+	line "Apricorn collector."
 
-	para "Apricorns,"
-	line "hourrah!"
+	para "Apricorns, hourrah!"
 	done
 
 Route32Pokecenter1FCooltrainerFText:
-	text "What should I make"
-	line "my #mon hold?"
+	text "What should I make my"
+	line "#mon hold?"
 
-	para "Maybe an item that"
-	line "increases Attack"
-	cont "power…"
+	para "Maybe an item that increases"
+	line "Attack power…"
 	done

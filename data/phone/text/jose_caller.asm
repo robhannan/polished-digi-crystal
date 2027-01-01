@@ -1,28 +1,25 @@
 JoseMonsStickHasADeliciousAromaText:
-	text "Hey listen, my"
-	line ""
+	text "Hey listen,"
+
+	para "my "
 	text_ram wStringBuffer4
 	text "'s stick"
+	line "has this really delicious aroma."
 
-	para "has this really"
-	line "delicious aroma."
-
-	para "That aroma gets my"
-	line "appetite going!"
+	para "That aroma gets my appetite"
+	line "going!"
 	done
 
 JoseDefeatedMonText:
-	text "A while ago, my"
-	line "Hagurumon KO'd"
-	cont "this "
+	text "A while ago, my Hagurumon KO'd"
+	line "this "
 	text_ram wStringBuffer4
 	text "."
 
-	para "You should have"
-	line "seen Hagurumon"
+	para "You should have seen"
+	line "Hagurumon wield that stick."
 
-	para "wield that stick."
-	line "Amazing stuff!"
+	para "Amazing stuff!"
 	done
 
 JoseLostAMonText:
@@ -31,33 +28,27 @@ JoseLostAMonText:
 	text_ram wStringBuffer4
 	text "…"
 
-	para "I was trying to"
-	line "catch it, but it"
+	para "I was trying to catch it, but it"
+	line "took off faster"
 
-	para "took off faster"
-	line "than I thought it"
-
-	para "would. It was a"
-	line "bit disappointing."
+	para "than I thought it would. It was"
+	line "a bit disappointing."
 	done
 
 JoseBattleRematchText:
-	text "Want to battle"
-	line "again?"
+	text "Want to battle again?"
 
 	para "For some reason,"
-	line "my Hagurumon is"
 
-	para "all worked up and"
-	line "raring to go."
+	para "my Hagurumon is all worked up"
+	line "and raring to go."
 
 	para ""
 	text_ram wStringBuffer5
-	text "'s"
-	line "where I'm at."
+	text "'s where"
+	line "I'm at."
 
-	para "Keep an eye out"
-	line "for me, OK?"
+	para "Keep an eye out for me, OK?"
 	done
 
 JoseHangUpText:
@@ -65,51 +56,42 @@ JoseHangUpText:
 	done
 
 JoseFoundItemText:
-	text "My Hagurumon had"
-	line "something pretty"
-	cont "in its beak."
+	text "My Hagurumon had something"
+	line "pretty in its beak."
 
-	para "Like I promised,"
-	line "you can have it."
+	para "Like I promised, you can"
+	line "have it."
 
 	para "Catch up to me on"
 	line ""
 	text_ram wStringBuffer5
 	text ","
 
-	para "and I'll let you"
-	line "have it."
+	para "and I'll let you have it."
 	done
 
 JoseHaventGottenItemYetText:
-	text "I haven't gotten"
-	line "what I promised"
-	cont "you yet."
+	text "I haven't gotten what I promised"
+	line "you yet."
 
-	para "I'll call you as"
-	line "soon as I get it,"
+	para "I'll call you as soon as I get it,"
 
-	para "so could you wait"
-	line "a little longer?"
+	para "so could you wait a little"
+	line "longer?"
 	done
 
 JoseReminderText:
-	text "<PLAYER>, could you"
-	line "hurry over?"
+	text "<PLAYER>, could you hurry"
+	line "over?"
 
-	para "Hagurumon is"
-	line "agitated."
+	para "Hagurumon is agitated."
 
-	para "If you don't come"
-	line "soon, it might"
-
-	para "smack me with its"
-	line "stick!"
+	para "If you don't come soon, it might"
+	line "smack me with its stick!"
 
 	para ""
 	text_ram wStringBuffer5
 	text "!"
 
-	para "Please come as"
-	line "soon as you can!"
+	para "Please come as soon as you can!"
 	done

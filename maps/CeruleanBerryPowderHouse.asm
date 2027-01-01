@@ -27,19 +27,15 @@ CeruleanBerryPowderHouseGrampsScript:
 	jumpthisopenedtext
 
 .Text2:
-	text "Concocting med-"
-	line "icines was a"
-	cont "rewarding job,"
+	text "Concocting medicines was a"
+	line "rewarding job,"
 
-	para "but I deserve a"
-	line "break."
+	para "but I deserve a break."
 	done
 
 .Text1:
-	text "Berry Powder?"
-	line "Sorry, kid, I'm"
-	cont "retired now."
+	text "Berry Powder? Sorry, kid, I'm"
+	line "retired now."
 
-	para "I do have this"
-	line "left over…"
+	para "I do have this left over…"
 	done

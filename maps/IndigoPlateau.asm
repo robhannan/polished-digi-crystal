@@ -22,8 +22,7 @@ IndigoPlateauFlyPoint:
 IndigoPlateauSignText:
 	text "Indigo Plateau"
 
-	para "The Ultimate Goal"
-	line "for Trainers!"
+	para "The Ultimate Goal for Trainers!"
 
 	para "#mon League HQ"
 	done

@@ -60,27 +60,24 @@ BattleFactoryHallwayEnterScene:
 	ifequalfwd BTCHALLENGE_FACILITYBRAIN, .WarnAboutHead
 .AskNextBattle:
 	writethistext
-		text "Next up, opponent"
-		line "No. "
+		text "Next up, opponent No. "
 		text_decimal wStringBuffer3, 2, 5
-		text ". Ready?"
+		text "."
+		line "Ready?"
 		done
 	sjumpfwd .ShownText
 .WarnAboutHead:
 	writethistext
-		text "Congratulations"
-		line "on your winning"
-		cont "streak, trainer!"
+		text "Congratulations on your winning"
+		line "streak, trainer!"
 
-		para "The Factory Head"
-		line "has sent word that"
+		para "The Factory Head has sent word"
 
-		para "he is demanding"
-		line "a match with you."
+		para "that he is demanding a match"
+		line "with you."
 
-		para "Are you ready to"
-		line "battle the"
-		cont "Factory Head?"
+		para "Are you ready to battle the"
+		line "Factory Head?"
 		done
 .ShownText
 	yesorno
@@ -91,8 +88,7 @@ BattleFactoryHallwayEnterScene:
 
 .DontBattleNextOpponent:
 	writethistext
-		text "Save and end the"
-		line "session?"
+		text "Save and end the session?"
 		done
 	yesorno
 	iffalsefwd .DontSaveAndEndTheSession
@@ -105,11 +101,10 @@ BattleFactoryHallwayEnterScene:
 	special SoftReset
 .DontSaveAndEndTheSession:
 	writethistext
-		text "Cancel your Battle"
-		line "Floor challenge?"
+		text "Cancel your Battle Floor"
+		line "challenge?"
 
-		para "Beware, it counts"
-		line "as a loss."
+		para "Beware, it counts as a loss."
 		done
 	yesorno
 	iffalse .AskNextBattle
@@ -130,17 +125,16 @@ BattleFactoryHallwayEnterScene:
 	opentext
 .NextRentalBattle_AfterOpenText:
 	writethistext
-		text "I've researched the"
-		line "next opponent."
+		text "I've researched the next"
+		line "opponent."
 		prompt
 
 	special Special_BattleTower_NextRentalBattle
 	iftruefwd .Continue
 
 	writethistext
-		text "Cancel your run?"
-		line "This counts as a"
-		cont "streak loss."
+		text "Cancel your run? This counts as"
+		line "a streak loss."
 		done
 	yesorno
 	iffalse .NextRentalBattle_AfterOpenText
@@ -174,8 +168,7 @@ BattleFactoryHallwayEnterScene:
 	step_end
 
 .PleaseStepThisWayText:
-	text "Please step this"
-	line "way."
+	text "Please step this way."
 	prompt
 
 .StepAbovePlayerMovement:

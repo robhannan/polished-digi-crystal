@@ -32,65 +32,51 @@ CeladonMansionRoofHousePharmacistScript:
 .CurseText:
 	text "TM03 is Curse."
 
-	para "It's a terrifying"
-	line "move that slowly"
+	para "It's a terrifying move that"
+	line "slowly whittles"
 
-	para "whittles down the"
-	line "victim's HP."
+	para "down the victim's HP."
 	done
 
 .IntroText:
-	text "Let me recount a"
-	line "terrifying tale…"
+	text "Let me recount a terrifying"
+	line "tale…"
 	done
 
 .NotNiteText:
-	text "Then again, it's"
-	line "not as scary while"
+	text "Then again, it's not as scary"
+	line "while it's still light outside."
 
-	para "it's still light"
-	line "outside."
-
-	para "Come back after"
-	line "sunset, OK?"
+	para "Come back after sunset, OK?"
 	done
 
 .StoryText:
 	text "Once upon a time,"
-	line "there was a little"
 
-	para "boy who was given"
-	line "a new Bicycle…"
+	para "there was a little boy who was"
+	line "given a new Bicycle…"
 
-	para "He wanted to try"
-	line "it right away…"
+	para "He wanted to try it right away…"
 
-	para "He was having so"
-	line "much fun that he"
+	para "He was having so much fun"
 
-	para "didn't notice the"
-	line "sun had set…"
+	para "that he didn't notice the sun"
+	line "had set…"
 
-	para "While riding home"
-	line "in the pitch-black"
+	para "While riding home in the"
+	line "pitch-black night,"
 
-	para "night, the bike"
-	line "suddenly slowed!"
+	para "the bike suddenly slowed!"
 
-	para "The pedals became"
-	line "heavy!"
+	para "The pedals became heavy!"
 
-	para "When he stopped"
-	line "pedaling, the bike"
+	para "When he stopped pedaling, the"
+	line "bike began slipping backwards!"
 
-	para "began slipping"
-	line "backwards!"
+	para "It was as if the bike were"
+	line "cursed and trying"
 
-	para "It was as if the"
-	line "bike were cursed"
-
-	para "and trying to drag"
-	line "him into oblivion!"
+	para "to drag him into oblivion!"
 
 	para "…"
 
@@ -98,14 +84,12 @@ CeladonMansionRoofHousePharmacistScript:
 
 	para "SHRIEEEEK!"
 
-	para "The boy had been"
-	line "riding uphill on"
-	cont "Cycling Road!"
+	para "The boy had been riding uphill"
+	line "on Cycling Road!"
 
 	para "…"
 	line "Ba-dum ba-dum!"
 
-	para "For listening so"
-	line "patiently, you may"
-	cont "take this--TM03!"
+	para "For listening so patiently, you"
+	line "may take this--TM03!"
 	done

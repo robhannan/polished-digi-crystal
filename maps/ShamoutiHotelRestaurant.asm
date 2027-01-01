@@ -61,30 +61,23 @@ ShamoutiHotelRestaurantChallengeScript:
 	sjumpfwd ShamoutiHotelRestaurantLeaveScript
 
 .GreetingText:
-	text "Welcome to the"
-	line "Oasis Restaurant."
+	text "Welcome to the Oasis"
+	line "Restaurant."
 
-	para "Here you can par-"
-	line "take, not just in"
+	para "Here you can partake, not just"
+	line "in food, but in #mon battles."
 
-	para "food, but in #-"
-	line "mon battles."
+	para "Every day we have a new menu."
 
-	para "Every day we have"
-	line "a new menu."
-
-	para "The fee is ¥5000."
-	line "Would you like to"
-	cont "enter?"
+	para "The fee is ¥5000. Would you"
+	line "like to enter?"
 	done
 
 .AlreadyAteText:
-	text "I'm so sorry, but"
-	line "you already came"
-	cont "here today."
+	text "I'm so sorry, but you already"
+	line "came here today."
 
-	para "Please do visit"
-	line "again tomorrow."
+	para "Please do visit again tomorrow."
 	done
 
 .NeverMindText:
@@ -93,9 +86,8 @@ ShamoutiHotelRestaurantChallengeScript:
 	done
 
 .NotEnoughMoneyText:
-	text "I'm so sorry, but"
-	line "you don't have"
-	cont "enough money."
+	text "I'm so sorry, but you don't have"
+	line "enough money."
 	done
 
 ShamoutiHotelRestaurantLeavingTrigger2:
@@ -118,16 +110,13 @@ ShamoutiHotelRestaurantLeavingTrigger1:
 	end
 
 .LeavingText:
-	text "Are you ready to"
-	line "leave?"
+	text "Are you ready to leave?"
 	done
 
 .GoodbyeText:
-	text "Thank you for"
-	line "coming."
+	text "Thank you for coming."
 
-	para "Please do visit"
-	line "again tomorrow."
+	para "Please do visit again tomorrow."
 	done
 
 ShamoutiHotelRestaurantLeaveScript:
@@ -141,6 +130,6 @@ ShamoutiHotelRestaurantLeaveScript:
 	end
 
 ShamoutiHotelRestaurantReceptionistText:
-	text "Please enjoy a"
-	line "meal and a battle."
+	text "Please enjoy a meal and"
+	line "a battle."
 	done

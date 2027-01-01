@@ -259,108 +259,91 @@ MagnetTunnelAlarmSounds:
 	end
 
 MagnetTunnelInsideMachineText1:
-	text "The machine is"
-	line "powered off."
+	text "The machine is powered off."
 
 	para "Turn it on?"
 	done
 
 MagnetTunnelInsideMachineText2:
-	text "Ping! The machine"
-	line "powered on."
+	text "Ping! The machine powered on."
 	done
 
 MagnetTunnelInsideMachineText3:
-	text "The machine is"
-	line "running smoothly."
+	text "The machine is running"
+	line "smoothly."
 	done
 
 MagnetTunnelInsideMachineText4:
-	text "Huh?! Something's"
-	line "wrong!"
+	text "Huh?! Something's wrong!"
 	done
 
 MagnetTunnelInsideMachineText5:
-	text "This machine isn't"
-	line "running properly!"
+	text "This machine isn't running"
+	line "properly!"
 
-	para "Multiple WARNING"
-	line "messages rapidly"
+	para "Multiple WARNING messages"
+	line "rapidly flash across the small"
 
-	para "flash across the"
-	line "small screen and"
+	para "screen and a burning smell fills"
+	line "the air."
 
-	para "a burning smell"
-	line "fills the air."
-
-	para "Hit the emergency"
-	line "shutdown button?"
+	para "Hit the emergency shutdown"
+	line "button?"
 	done
 
 MagnetTunnelInsideMachineText6:
-	text "Ding! The machine"
-	line "powered off."
+	text "Ding! The machine powered off."
 	done
 
 MagnetTunnelInsideMachineText7:
-	text "The machine is"
-	line "surrounded by the"
+	text "The machine is surrounded"
 
-	para "faint stench of"
+	para "by the faint stench of"
 	line "melted plastic…"
 
-	para "It appears to be"
-	line "totally fried."
+	para "It appears to be totally fried."
 	done
 
 MagnetTunnelInsideLodestoneText:
-	text "The lodestone is"
-	line "smooth and warm."
+	text "The lodestone is smooth"
+	line "and warm."
 
-	para "It has a faint"
-	line "aura of static."
+	para "It has a faint aura of static."
 	done
 
 MagnetTunnelInsideEngineerText1:
-	text "The lodestone here"
-	line "gives off a strong"
-	cont "magnetic field."
+	text "The lodestone here gives off a"
+	line "strong magnetic field."
 
-	para "We had to bring in"
-	line "specialized equip-"
+	para "We had to bring in specialized"
+	line "equipment"
 
-	para "ment to complete"
-	line "this tunnel by the"
-	cont "foreman's deadline."
+	para "to complete this tunnel by the"
+	line "foreman's deadline."
 
-	para "Our team was under"
-	line "heavy pressure to"
-	cont "deliver on time."
+	para "Our team was under heavy"
+	line "pressure to deliver on time."
 	done
 
 MagnetTunnelInsideEngineerText2:
-	text "Since the day we"
-	line "began construction"
+	text "Since the day we began"
+	line "construction on this tunnel,"
 
-	para "on this tunnel,"
-	line "the number of wild"
+	para "the number of wild Electric-type"
+	line "#mon here has more"
 
-	para "Electric-type"
-	line "#mon here has"
-	cont "more than doubled."
+	para "than doubled."
 	done
 
 MagnetTunnelInsideScientistText:
-	text "Every day, more"
-	line "Hagurumon arrive"
-	cont "and cause issues."
+	text "Every day, more Hagurumon"
+	line "arrive and cause issues."
 
-	para "The foreman thinks"
-	line "they must be drawn"
+	para "The foreman thinks they must"
+	line "be drawn"
 
-	para "to the lodestone's"
-	line "unique magnetic"
-	cont "properties."
+	para "to the lodestone's unique"
+	line "magnetic properties."
 
 	para "I wonder why?"
 	done
@@ -368,88 +351,76 @@ MagnetTunnelInsideScientistText:
 GenericTrainerEngineerGraden:
 	generictrainer ENGINEER, GRADEN, EVENT_BEAT_ENGINEER_GRADEN, .SeenText, .BeatenText
 
-	text "I'm the foreman"
-	line "on this jobsite."
+	text "I'm the foreman on this jobsite."
 
-	para "We dug out this"
-	line "tunnel to make a"
+	para "We dug out this tunnel to make"
+	line "a path"
 
-	para "path for the new"
-	line "Magnet Train"
-	cont "railway, but…"
+	para "for the new Magnet Train"
+	line "railway, but…"
 
 	para "Little did I know,"
-	line "all of the lode-"
 
-	para "stone would cause"
+	para "all of the lodestone would cause"
 	line "so much headache!"
 	done
 
 .SeenText:
-	text "Admiring all of"
-	line "our handiwork?"
+	text "Admiring all of our handiwork?"
 
 	para "Haha!"
 	line "Admire this!"
 	done
 
 .BeatenText:
-	text "Haha! You've got"
-	line "guts. I like that!"
+	text "Haha! You've got guts. I"
+	line "like that!"
 	done
 
 GenericTrainerEngineerGustav:
 	generictrainer ENGINEER, GUSTAV, EVENT_BEAT_ENGINEER_GUSTAV, .SeenText, .BeatenText
 
-	text "I've tried to fix"
-	line "it, but its been"
-	cont "no use…"
+	text "I've tried to fix it, but its been"
+	line "no use…"
 
-	para "I can't seem to"
-	line "figure out what's"
-	cont "going on!"
+	para "I can't seem to figure out what's"
+	line "going on!"
 
-	para "I'm worried if I"
-	line "turn it on again,"
+	para "I'm worried if I turn it on again,"
 
-	para "the machine will"
-	line "short-circuit and"
-	cont "be kaput…"
+	para "the machine will short-circuit"
+	line "and be kaput…"
 	done
 
 .SeenText:
 	text "Stand back!"
 
-	para "This machine has"
-	line "been on the fritz!"
+	para "This machine has been on"
+	line "the fritz!"
 	done
 
 .BeatenText:
-	text "Blown out! Just"
-	line "like a fuse…"
+	text "Blown out! Just like a fuse…"
 	done
 
 GenericTrainerEngineerNicolas:
 	generictrainer ENGINEER, NICOLAS, EVENT_BEAT_ENGINEER_NICOLAS, .SeenText, .BeatenText
 
-	text "These things can"
-	line "generate some"
-	cont "serious voltage!"
+	text "These things can generate some"
+	line "serious voltage!"
 
 	para "When powered on,"
-	line "they create an"
 
-	para "extremely strong"
+	para "they create an extremely strong"
 	line "magnetic field."
 
-	para "So be careful in"
-	line "here, alright kid?"
+	para "So be careful in here,"
+	line "alright kid?"
 	done
 
 .SeenText:
-	text "Hey! Be careful"
-	line "around the equip-"
-	cont "ment kid!"
+	text "Hey! Be careful around the"
+	line "equipment kid!"
 	done
 
 .BeatenText:

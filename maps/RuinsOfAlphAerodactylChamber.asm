@@ -112,8 +112,7 @@ MapRuinsofAlphAerodactylChamberSignpost4Script:
 	endtext
 
 RuinsOfAlphAerodactylChamberWallPatternLeftText:
-	text "Patterns appeared"
-	line "on the walls…"
+	text "Patterns appeared on the walls…"
 	done
 
 RuinsOfAlphChambersItsUnownText:
@@ -121,14 +120,10 @@ RuinsOfAlphChambersItsUnownText:
 	done
 
 RuinsOfAlphAerodactylChamberWallHoleText:
-	text "There's a big hole"
-	line "in the wall!"
+	text "There's a big hole in the wall!"
 	done
 
 RuinsOfAlphAerodactylChamberDescriptionText:
-	text "This flying #-"
-	line "mon attacked its"
-
-	para "prey with saw-like"
-	line "fangs."
+	text "This flying #mon attacked its"
+	line "prey with saw-like fangs."
 	done

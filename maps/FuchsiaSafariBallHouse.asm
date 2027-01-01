@@ -26,8 +26,7 @@ FuchsiaSafariBallHouseOfficerScript:
 	ifequalfwd $2, .Buy10
 	jumpthisopenedtext ; cancel
 
-	text "What will I do"
-	line "with them all?"
+	text "What will I do with them all?"
 	done
 
 .Buy1:
@@ -55,26 +54,20 @@ FuchsiaSafariBallHouseOfficerScript:
 .NotEnoughMoney:
 	jumpthisopenedtext
 
-	text "You don't have"
-	line "enough money."
+	text "You don't have enough money."
 	done
 
 .IntroText:
-	text "I used to manage"
-	line "the Safari Game."
+	text "I used to manage the Safari"
+	line "Game."
 
-	para "Now that it's"
-	line "closed I need to"
+	para "Now that it's closed I need to"
+	line "make money another way."
 
-	para "make money an-"
-	line "other way."
+	para "Want to buy some leftover"
+	line "Safari Balls?"
 
-	para "Want to buy some"
-	line "leftover Safari"
-	cont "Balls?"
-
-	para "They're a collec-"
-	line "tor's item!"
+	para "They're a collector's item!"
 	done
 
 .GoodbyeText:
@@ -82,8 +75,7 @@ FuchsiaSafariBallHouseOfficerScript:
 	done
 
 .BagFullText:
-	text "You can't carry"
-	line "them!"
+	text "You can't carry them!"
 	done
 
 .MenuDataHeader:

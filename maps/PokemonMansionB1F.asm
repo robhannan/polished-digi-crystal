@@ -32,48 +32,38 @@ PokemonMansionB1F_MapScriptHeader:
 GenericTrainerScientistBraydon:
 	generictrainer SCIENTIST, BRAYDON, EVENT_BEAT_SCIENTIST_BRAYDON, ScientistBraydonSeenText, ScientistBraydonBeatenText
 
-	text "This place was"
-	line "once the site of"
-
-	para "serious #mon"
-	line "research."
+	text "This place was once the site of"
+	line "serious #mon research."
 	done
 
 ScientistBraydonSeenText:
-	text "I miss the old"
-	line "Cinnabar Lab…"
+	text "I miss the old Cinnabar Lab…"
 	done
 
 ScientistBraydonBeatenText:
-	text "Whew!"
-	line "Overwhelming!"
+	text "Whew! Overwhelming!"
 	done
 
 PokemonMansionDiaryText:
 	text "Diary: July 5"
 
-	para "A new #mon was"
-	line "discovered deep in"
-	cont "the jungle."
+	para "A new #mon was discovered"
+	line "deep in the jungle."
 
 	para "Diary: July 10"
 
-	para "We christened the"
-	line "newly discovered"
-	cont "#mon, Mew."
+	para "We christened the newly"
+	line "discovered #mon, Mew."
 
 	para "Diary: Feb. 6"
 
 	para "Mew gave birth."
-	line "We named the"
-	cont "newborn Mewtwo."
+	line "We named the newborn Mewtwo."
 
 	para "Diary: Sept. 1"
 
-	para "Mewtwo is far"
-	line "too powerful."
+	para "Mewtwo is far too powerful."
 
-	para "We have failed to"
-	line "curb its vicious"
-	cont "tendencies…"
+	para "We have failed to curb its"
+	line "vicious tendencies…"
 	done

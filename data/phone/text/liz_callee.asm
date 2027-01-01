@@ -26,8 +26,7 @@ LizAnswerPhoneNiteText:
 	done
 
 LizGreetText:
-	text "Good morning,"
-	line "<PLAYER>."
+	text "Good morning, <PLAYER>."
 
 	para "This is "
 	text_ram wStringBuffer3
@@ -41,13 +40,11 @@ LizGreetDayText:
 	text_ram wStringBuffer3
 	text "."
 
-	para "How are things"
-	line "going for you?"
+	para "How are things going for you?"
 	done
 
 LizGreetNiteText:
-	text "Good evening,"
-	line "<PLAYER>."
+	text "Good evening, <PLAYER>."
 
 	para "This is "
 	text_ram wStringBuffer3
@@ -56,23 +53,20 @@ LizGreetNiteText:
 	done
 
 LizGenericText:
-	text "I had some time,"
-	line "so I called you."
+	text "I had some time, so I called"
+	line "you."
 
-	para "So anyway, how are"
-	line "your #mon?"
+	para "So anyway, how are your"
+	line "#mon?"
 
 	para "Me, I take my"
 	line ""
 	text_ram wStringBuffer4
 	text " to the"
 
-	para "#mon Center in"
-	line "Violet every day,"
+	para "#mon Center in Violet every"
+	line "day, so it's doing just fantastic!"
 
-	para "so it's doing just"
-	line "fantastic!"
-
-	para "I'm friends with"
-	line "the receptionist!"
+	para "I'm friends with the"
+	line "receptionist!"
 	done

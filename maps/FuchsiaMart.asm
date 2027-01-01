@@ -17,26 +17,20 @@ FuchsiaMart_MapScriptHeader:
 	object_event  7,  6, SPRITE_BATTLE_GIRL, SPRITEMOVEDATA_WALK_LEFT_RIGHT, 0, 2, -1, PAL_NPC_GREEN, OBJECTTYPE_COMMAND, jumptextfaceplayer, FuchsiaMartCooltrainerFText, -1
 
 FuchsiaMartFisherText:
-	text "I was hoping to"
-	line "buy some Safari"
+	text "I was hoping to buy some Safari"
+	line "Zone souvenirs,"
 
-	para "Zone souvenirs,"
-	line "but they're not"
-
-	para "being sold any"
-	line "more…"
+	para "but they're not being sold"
+	line "any more…"
 	done
 
 FuchsiaMartCooltrainerFText:
-	text "The Safari Zone"
-	line "Warden's grand-"
-	cont "daughter lives in"
-	cont "his old house."
+	text "The Safari Zone Warden's"
+	line "granddaughter lives in his"
+	cont "old house."
 
-	para "Maybe she knows"
-	line "what happened"
-	cont "to make him leave."
+	para "Maybe she knows what happened"
+	line "to make him leave."
 
-	para "All I've heard are"
-	line "vague rumors."
+	para "All I've heard are vague rumors."
 	done

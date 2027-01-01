@@ -3,8 +3,8 @@ BrentAnswerPhoneText:
 	text_ram wStringBuffer3
 	text " here…"
 
-	para "Ah, <PLAYER>. What"
-	line "can I do for you?"
+	para "Ah, <PLAYER>. What can I do"
+	line "for you?"
 	done
 
 BrentAnswerPhoneDayText:
@@ -12,8 +12,8 @@ BrentAnswerPhoneDayText:
 	text_ram wStringBuffer3
 	text " here…"
 
-	para "Ah, <PLAYER>. What"
-	line "can I do for you?"
+	para "Ah, <PLAYER>. What can I do"
+	line "for you?"
 	done
 
 BrentAnswerPhoneNiteText:
@@ -21,13 +21,13 @@ BrentAnswerPhoneNiteText:
 	text_ram wStringBuffer3
 	text " here…"
 
-	para "Ah, <PLAYER>. What"
-	line "can I do for you?"
+	para "Ah, <PLAYER>. What can I do"
+	line "for you?"
 	done
 
 BrentGreetText:
-	text "Hiya, <PLAYER>. How"
-	line "are you doing?"
+	text "Hiya, <PLAYER>. How are"
+	line "you doing?"
 
 	para "Hey! It's me,"
 	line ""
@@ -36,8 +36,8 @@ BrentGreetText:
 	done
 
 BrentGreetDayText:
-	text "Hiya, <PLAYER>, how"
-	line "are you doing?"
+	text "Hiya, <PLAYER>, how are"
+	line "you doing?"
 
 	para "Hey, it's me,"
 	line ""
@@ -46,8 +46,8 @@ BrentGreetDayText:
 	done
 
 BrentGreetNiteText:
-	text "Hiya, <PLAYER>, how"
-	line "are you doing?"
+	text "Hiya, <PLAYER>, how are"
+	line "you doing?"
 
 	para "Hey, it's me,"
 	line ""
@@ -56,23 +56,21 @@ BrentGreetNiteText:
 	done
 
 BrentGenericText:
-	text "Oh yeah, I saw you"
-	line "coming out of a"
+	text "Oh yeah,"
 
-	para "#mon Center the"
-	line "other day."
+	para "I saw you coming out of a"
+	line "#mon Center the other day."
 
-	para "You heal your"
-	line "#mon regularly,"
+	para "You heal your #mon regularly,"
 
 	para "don't you?"
 	line "I'm impressed."
 
 	para "Heh, my "
 	text_ram wStringBuffer4
-	line "is so tough, it"
+	text " is"
+	line "so tough,"
 
-	para "doesn't need to go"
-	line "to #mon Centers"
-	cont "often. Heheh!"
+	para "it doesn't need to go to #mon"
+	line "Centers often. Heheh!"
 	done

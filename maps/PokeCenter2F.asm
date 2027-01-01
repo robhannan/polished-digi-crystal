@@ -169,12 +169,10 @@ LinkReceptionistScript_DoTradeOrBattle:
 
 LinkReceptionistScript_HasMail:
 	writethistext
-		text "I am sorry, but"
-		line "we are unable to"
+		text "I am sorry, but we are unable"
 
-		para "trade #mon"
-		line "carrying mail"
-		cont "at this time."
+		para "to trade #mon carrying mail"
+		line "at this time."
 		done
 	waitbutton
 	endtext
@@ -182,9 +180,8 @@ LinkReceptionistScript_HasMail:
 Script_TradeCenterClosed:
 	jumpthistextfaceplayer
 
-	text "I'm sorry--the"
-	line "Trade Machine is"
-	cont "being adjusted."
+	text "I'm sorry--the Trade Machine is"
+	line "being adjusted."
 	done
 
 LinkReceptionistScript_Battle:
@@ -203,9 +200,8 @@ endc
 .BattleRoomClosed:
 	jumpthistextfaceplayer
 
-	text "I'm sorry--the"
-	line "Battle Machine is"
-	cont "being adjusted."
+	text "I'm sorry--the Battle Machine is"
+	line "being adjusted."
 	done
 
 PokeCenter2F_EnterRoom:
@@ -259,37 +255,30 @@ PokeCenter2FMovementData_ReceptionistStepsRightAndDown:
 	step_end
 
 Text_BattleReceptionistIntro:
-	text "Welcome to Cable"
-	line "Club Colosseum."
+	text "Welcome to Cable Club"
+	line "Colosseum."
 
-	para "You may battle a"
-	line "friend here."
+	para "You may battle a friend here."
 
-	para "Would you like to"
-	line "battle?"
+	para "Would you like to battle?"
 	done
 
 Text_TradeReceptionistIntro:
-	text "Welcome to Cable"
-	line "Trade Center."
+	text "Welcome to Cable Trade Center."
 
-	para "You may trade your"
-	line "#mon here with"
-	cont "a friend."
+	para "You may trade your #mon"
+	line "here with a friend."
 
-	para "Would you like to"
-	line "trade?"
+	para "Would you like to trade?"
 	done
 
 Text_FriendNotReady:
-	text "Your friend is not"
-	line "ready."
+	text "Your friend is not ready."
 	prompt
 
 Text_MustSaveGame:
-	text "Before opening the"
-	line "link, you must"
-	cont "save your game."
+	text "Before opening the link, you"
+	line "must save your game."
 	done
 
 Text_PleaseWait:
@@ -297,13 +286,11 @@ Text_PleaseWait:
 	done
 
 Text_LinkTimedOut:
-	text "The link has been"
-	line "closed because of"
-	cont "inactivity."
+	text "The link has been closed"
+	line "because of inactivity."
 
-	para "Please contact"
-	line "your friend and"
-	cont "come again."
+	para "Please contact your friend and"
+	line "come again."
 	prompt
 
 Text_PleaseComeAgain:
@@ -315,68 +302,56 @@ Text_PleaseComeIn:
 	prompt
 
 Text_CantLinkToThePast:
-	text "You can't link to"
-	line "the past here."
+	text "You can't link to the past here."
 	prompt
 
 Text_OldVersionDetected:
-	text "You are connected"
-	line "to an old"
-
-	para "version of"
-	line "Polished Crystal."
+	text "You are connected to an old"
+	line "version of Polished Crystal."
 	prompt
 
 Text_WrongGameID:
-	text "Your game is not"
-	line "compatible with"
-	cont "the other game."
+	text "Your game is not compatible"
+	line "with the other game."
 	prompt
 
 Text_WrongVersion:
-	text "Your game versions"
-	line "do not match."
+	text "Your game versions do"
+	line "not match."
 
-	para "In order to play"
-	line "Link Colosseum,"
+	para "In order to play Link"
+	line "Colosseum,"
 
-	para "your game versions"
-	line "must match."
+	para "your game versions must match."
 	prompt
 
 Text_WrongMinVersion:
-	text "Your game does not"
-	line "meet the minimum"
-	cont "version"
+	text "Your game does not meet the"
+	line "minimum version requirement"
 
-	para "requirement for"
-	line "the other game."
+	para "for the other game."
 	prompt
 
 Text_OtherPlayerWrongMinVersion:
-	text "The other game"
-	line "system does not"
+	text "The other game system does"
+	line "not meet"
 
-	para "meet the"
-	line "minimum version"
-	cont "requirement."
+	para "the minimum version"
+	line "requirement."
 	prompt
 
 Text_WrongOptions:
-	text "Your game options"
-	line "are not compatible"
+	text "Your game options are"
+	line "not compatible"
 
-	para "with the other"
-	line "player."
+	para "with the other player."
 	prompt
 
 Text_IncompatibleRooms:
-	text "Incompatible rooms"
-	line "were chosen."
+	text "Incompatible rooms were chosen."
 	prompt
 
 Text_TimeCapsuleClosed:
-	text "I'm sorry--the"
-	line "Time Capsule is"
-	cont "inoperative."
+	text "I'm sorry--the Time Capsule"
+	line "is inoperative."
 	done

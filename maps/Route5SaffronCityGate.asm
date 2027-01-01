@@ -18,12 +18,10 @@ Route5SaffronCityGate_MapScriptHeader:
 	object_event  6,  4, SPRITE_BLACK_BELT, SPRITEMOVEDATA_WALK_UP_DOWN, 1, 0, -1, 0, OBJECTTYPE_SCRIPT, 0, Route5SaffronCityGateBlackBeltScript, -1
 
 Route5SaffronCityGateOfficerText:
-	text "You're from Johto,"
-	line "aren't you?"
+	text "You're from Johto, aren't you?"
 
-	para "How do you like"
-	line "Kanto? It's nice,"
-	cont "don't you agree?"
+	para "How do you like Kanto? It's"
+	line "nice, don't you agree?"
 	done
 
 Route5SaffronCityGateBlackBeltScript:
@@ -38,22 +36,17 @@ Route5SaffronCityGateBlackBeltScript:
 	jumpthisopenedtext
 
 .Text2:
-	text "Eat lots of Pro-"
-	line "tein and see your"
-	cont "strength grow!"
+	text "Eat lots of Protein and see your"
+	line "strength grow!"
 	done
 
 .Text1:
-	text "Get a load of"
-	line "these muscles!"
+	text "Get a load of these muscles!"
 
-	para "Impressive, I"
-	line "know!"
+	para "Impressive, I know!"
 
 	para "You're pretty puny,"
-	line "so if you wanna"
-	cont "get big like me"
 
-	para "you'll need some"
-	line "of this."
+	para "so if you wanna get big like me"
+	line "you'll need some of this."
 	done

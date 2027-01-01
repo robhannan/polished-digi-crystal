@@ -23,27 +23,21 @@ PokemonJournalBillScript:
 
 	text "#mon Journal"
 
-	para "Special Feature:"
-	line "#Maniac Bill!"
+	para "Special Feature: #Maniac Bill!"
 
-	para "Bill invented the"
-	line "#mon Storage"
-	cont "System to hold his"
+	para "Bill invented the #mon"
+	line "Storage System"
 
-	para "own vast #mon"
+	para "to hold his own vast #mon"
 	line "collection."
 
-	para "Apparently, the"
-	line "first one he"
-
-	para "caught was a"
-	line "Wizardmon."
+	para "Apparently, the first one he"
+	line "caught was a Wizardmon."
 	done
 
 BillsHousePCText:
-	text "There's a spinning"
-	line "3D model of a"
-	cont "Porymon."
+	text "There's a spinning 3D model of"
+	line "a Porymon."
 	done
 
 BillsHouseBillScript:
@@ -66,58 +60,43 @@ BillsHouseBillScript:
 	jumpthistext
 
 .AfterText:
-	text "That was one rad"
-	line "battle!"
+	text "That was one rad battle!"
 
-	para "Any #Maniac"
-	line "would be thrilled"
-
-	para "to see what"
-	line "you've caught."
+	para "Any #Maniac would be thrilled"
+	line "to see what you've caught."
 	done
 
 .IntroText:
-	text "Bill: Eevee is"
-	line "such a fascinating"
-	cont "#mon."
+	text "Bill: Eevee is such a fascinating"
+	line "#mon."
 
-	para "Some say that the"
-	line "three legendary"
+	para "Some say that the three"
+	line "legendary beasts of Johto"
 
-	para "beasts of Johto"
-	line "were once three"
-
-	para "#mon that"
+	para "were once three #mon that"
 	line "evolve from Eevee."
 
-	para "But that might be"
-	line "only a rumor."
+	para "But that might be only a rumor."
 
-	para "Still, I'd sure"
-	line "love to see them…"
+	para "Still, I'd sure love to see them…"
 	done
 
 .SeenText:
-	text "You caught all"
-	line "three of the"
-	cont "legendary beasts?"
+	text "You caught all three of the"
+	line "legendary beasts?"
 
-	para "That's so cool,"
-	line "<PLAYER>!"
+	para "That's so cool, <PLAYER>!"
 
-	para "Do you think they"
-	line "were once related"
-	cont "to Eevee?"
+	para "Do you think they were once"
+	line "related to Eevee?"
 
-	para "Oh man, now I have"
-	line "to show you my"
-	cont "team!"
+	para "Oh man, now I have to show you"
+	line "my team!"
 
-	para "You can compare"
-	line "the three legends"
+	para "You can compare the three"
+	line "legends you battled"
 
-	para "you battled to"
-	line "my own #mon!"
+	para "to my own #mon!"
 	done
 
 .BeatenText:

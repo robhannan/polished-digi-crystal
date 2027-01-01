@@ -4,8 +4,7 @@ ErinAnswerPhoneText:
 	text_ram wStringBuffer3
 	text "…"
 
-	para "Oh. Hi, <PLAYER>!"
-	line "Good morning!"
+	para "Oh. Hi, <PLAYER>! Good morning!"
 	done
 
 ErinAnswerPhoneDayText:
@@ -14,8 +13,7 @@ ErinAnswerPhoneDayText:
 	text_ram wStringBuffer3
 	text "…"
 
-	para "Oh, hi, <PLAYER>!"
-	line "Yahoo!"
+	para "Oh, hi, <PLAYER>! Yahoo!"
 	done
 
 ErinAnswerPhoneNiteText:
@@ -50,13 +48,12 @@ ErinGreetNiteText:
 
 	para "It's "
 	text_ram wStringBuffer3
-	text "!"
-	line "Were you up?"
+	text "! Were"
+	line "you up?"
 	done
 
 ErinGenericText:
-	text "Are you raising"
-	line "your #mon?"
+	text "Are you raising your #mon?"
 
 	para "Hey, "
 	text_ram wStringBuffer3

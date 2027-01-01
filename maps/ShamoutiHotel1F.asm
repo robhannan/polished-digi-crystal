@@ -27,14 +27,12 @@ ShamoutiHotel1FRestaurantTrigger:
 	endcallback
 
 ShamoutiHotel1FReceptionistText:
-	text "Welcome to the"
-	line "Shamouti Hotel."
+	text "Welcome to the Shamouti Hotel."
 
-	para "I'm afraid our"
-	line "rooms are all"
-	cont "booked, but please"
+	para "I'm afraid our rooms are"
+	line "all booked,"
 
-	para "visit our deluxe"
+	para "but please visit our deluxe"
 	line "Oasis Restaurant."
 	done
 
@@ -59,44 +57,37 @@ ShamoutiHotel1FArtistScript:
 	jumpopenedtext .Text5
 
 .Text1:
-	text "No matter where"
-	line "you go, <TRENDY>"
+	text "No matter where you go,"
+	line "<TRENDY> is the coolest thing"
 
-	para "is the coolest"
-	line "thing around!"
-	cont "Isn't that so?"
+	para "around!"
+	line "Isn't that so?"
 	done
 
 .Text2:
-	text "What?! <TRENDY>"
-	line "isn't the coolest"
-	cont "thing around?"
+	text "What?! <TRENDY> isn't the"
+	line "coolest thing around?"
 
-	para "Well, what is the"
-	line "coolest thing"
-	cont "these days?"
+	para "Well, what is the coolest thing"
+	line "these days?"
 	done
 
 .Text3:
-	text "Oh, yeah! I've got"
-	line "it now!"
+	text "Oh, yeah! I've got it now!"
 
-	para "<TRENDY> is"
-	line "totally the best"
-	cont "thing ever!"
+	para "<TRENDY> is totally the best"
+	line "thing ever!"
 	done
 
 .Text4:
-	text "<TRENDY> is the"
-	line "hip and happening"
-	cont "thing right now!"
+	text "<TRENDY> is the hip and"
+	line "happening thing right now!"
 	done
 
 .Text5:
 	text "You know it!"
-	line "I just can't get"
-	cont "enough of"
-	cont "<TRENDY>!"
+	line "I just can't get enough"
+	cont "of <TRENDY>!"
 	done
 
 ShamoutiHotel1FCooltrainermText:
@@ -107,26 +98,21 @@ ShamoutiHotel1FCooltrainermText:
 	done
 
 ShamoutiHotel1FLadyText:
-	text "Have you ever"
-	line "found a Bottle Cap"
-	cont "while fishing?"
+	text "Have you ever found a Bottle"
+	line "Cap while fishing?"
 
-	para "In Alola, where I'm"
-	line "from, there's a man"
+	para "In Alola, where I'm from,"
 
-	para "who will “Hyper"
-	line "Train” your #-"
-	cont "mon--bringing out"
+	para "there's a man who will “Hyper"
+	line "Train” your #mon--bringing"
 
-	para "its full poten-"
-	line "tial--just for a"
-	cont "Bottle Cap."
+	para "out its full potential--just for a"
+	line "Bottle Cap."
 	done
 
 ShamoutiHotel1FYoungsterText:
-	text "I heard that"
-	line "<TRENDY> is “in”"
-	cont "right now!"
+	text "I heard that <TRENDY> is “in”"
+	line "right now!"
 	done
 
 ShamoutiHotelRestaurantSignText:

@@ -81,8 +81,7 @@ VermilionPortSailorAtGangwayScript:
 VermilionPortAlreadyRodeScript:
 	jumpthisopenedtext
 
-	text "Sorry. You can't"
-	line "board now."
+	text "Sorry. You can't board now."
 	done
 
 VermilionPortWalkUpToShipScript:
@@ -205,67 +204,57 @@ VermilionPortApproachFastShipRightMovement:
 	step_end
 
 VermilionPortDepartingText:
-	text "We're departing"
-	line "soon. Please get"
-	cont "on board."
+	text "We're departing soon. Please get"
+	line "on board."
 	done
 
 
 VermilionPortAskBoardingText:
-	text "Welcome to Fast"
-	line "Ship S.S.Aqua."
+	text "Welcome to Fast Ship S.S.Aqua."
 
-	para "Will you be board-"
-	line "ing today?"
+	para "Will you be boarding today?"
 	done
 
 VermilionPortAskTicketText:
-	text "May I see your"
-	line "S.S.Ticket?"
+	text "May I see your S.S.Ticket?"
 	done
 
 VermilionPortComeAgainText:
-	text "We hope to see you"
-	line "again!"
+	text "We hope to see you again!"
 	done
 
 VermilionPortSSTicketText:
-	text "<PLAYER> flashed"
-	line "the S.S.Ticket."
+	text "<PLAYER> flashed the S.S.Ticket."
 
 	para "That's it."
 	line "Thank you!"
 	done
 
 VermilionPortNoTicketText:
-	text "<PLAYER> tried to"
-	line "show the S.S."
-	cont "Ticket…"
+	text "<PLAYER> tried to show the"
+	line "S.S. Ticket…"
 
 	para "…But no Ticket!"
 
 	para "Sorry!"
-	line "You may board only"
 
-	para "if you have an"
-	line "S.S.Ticket."
+	para "You may board only if you have"
+	line "an S.S.Ticket."
 	done
 
 VermilionPortSailMondayText:
-	text "The Fast Ship will"
-	line "sail on Wednesday."
+	text "The Fast Ship will sail"
+	line "on Wednesday."
 	done
 
 VermilionPortSailSundayText:
-	text "The Fast Ship will"
-	line "sail next Sunday."
+	text "The Fast Ship will sail"
+	line "next Sunday."
 	done
 
 VermilionPortSuperNerdText:
-	text "You came from"
-	line "Johto?"
+	text "You came from Johto?"
 
-	para "I hear many rare"
-	line "#mon live over"
-	cont "there."
+	para "I hear many rare #mon live"
+	line "over there."
 	done

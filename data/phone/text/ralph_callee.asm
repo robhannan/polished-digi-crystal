@@ -1,31 +1,28 @@
 RalphAnswerPhoneText:
 	text "Yes? Ah, <PLAYER>."
 
-	para "You're courteous"
-	line "enough to state"
+	para "You're courteous enough to"
+	line "state your name"
 
-	para "your name when you"
-	line "call on the phone."
+	para "when you call on the phone."
 	done
 
 RalphAnswerPhoneDayText:
 	text "Yes? Ah, <PLAYER>."
 
-	para "You're courteous"
-	line "enough to state"
+	para "You're courteous enough to"
+	line "state your name"
 
-	para "your name when you"
-	line "call on the phone."
+	para "when you call on the phone."
 	done
 
 RalphAnswerPhoneNiteText:
 	text "Yes? Ah, <PLAYER>."
 
-	para "You're courteous"
-	line "enough to state"
+	para "You're courteous enough to"
+	line "state your name"
 
-	para "your name when you"
-	line "call on the phone."
+	para "when you call on the phone."
 	done
 
 RalphGreetText:
@@ -50,10 +47,9 @@ RalphGreetNiteText:
 	done
 
 RalphGenericText:
-	text "Are you taking"
-	line "good care of your"
+	text "Are you taking good care of"
+	line "your #mon?"
 
-	para "#mon? You have"
-	line "to be good to your"
-	cont "partners!"
+	para "You have to be good to"
+	line "your partners!"
 	done

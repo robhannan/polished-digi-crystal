@@ -1,63 +1,50 @@
 KenjiHangUpText:
-	text "Anyway, we'll chat"
-	line "again!"
+	text "Anyway, we'll chat again!"
 	done
 
 KenjiRemainDedicatedText:
-	text "Are you still on"
-	line "your journey?"
+	text "Are you still on your journey?"
 
-	para "I remain dedicated"
-	line "to my training."
+	para "I remain dedicated to my"
+	line "training."
 
 	para "Oooooaaarrrgh!"
 	done
 
 KenjiCallMeBackAnotherTimeText:
-	text "I'm in training"
-	line "now. I apologize,"
-
-	para "but call me back"
-	line "another time."
+	text "I'm in training now. I apologize,"
+	line "but call me back another time."
 
 	para "Oooooaaarrrgh!"
 	done
 
 KenjiIllHaveTimeToChatTomorrowText:
-	text "I apologize, but I"
-	line "don't have time to"
+	text "I apologize,"
 
-	para "chat while I am in"
-	line "training!"
+	para "but I don't have time to chat"
+	line "while I am in training!"
 
-	para "I'll have time to"
-	line "chat tomorrow!"
+	para "I'll have time to chat tomorrow!"
 
 	para "Yiiihah!"
 	done
 
 KenjiHangUpMorningText:
-	text "I plan to take a"
-	line "lunch break, so"
-
-	para "come see me then!"
-	line "Ayiiiyah!"
+	text "I plan to take a lunch break, so"
+	line "come see me then! Ayiiiyah!"
 	done
 
 KenjiTakingABreakText:
-	text "I'm taking a break"
-	line "on Route 45!"
+	text "I'm taking a break on Route 45!"
 
-	para "Why not drop by if"
-	line "you are free?"
+	para "Why not drop by if you"
+	line "are free?"
 	done
 
 KenjiHangUpNightText:
-	text "I rested up over"
-	line "my lunch break."
+	text "I rested up over my lunch break."
 
-	para "Now it's time to"
-	line "resume training!"
+	para "Now it's time to resume training!"
 
 	para "Oooryaah!"
 	done

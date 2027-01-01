@@ -28,27 +28,23 @@ SafariZoneHub_MapScriptHeader:
 GenericTrainerBug_maniacKai:
 	generictrainer BUG_MANIAC, KAI, EVENT_BEAT_BUG_MANIAC_KAI, Bug_maniacKaiSeenText, Bug_maniacKaiBeatenText
 
-	text "Kunemon is so"
-	line "similar to"
-	cont "Stingmon!"
+	text "Kunemon is so similar to"
+	line "Stingmon!"
 
-	para "Their weight,"
-	line "their eyes,"
-	cont "their abilities…"
+	para "Their weight, their eyes,"
+	line "their abilities…"
 
-	para "Evolution is"
-	line "weird sometimes."
+	para "Evolution is weird sometimes."
 	done
 
 Bug_maniacKaiSeenText:
-	text "My Kunemon evolved"
-	line "into a Vikemon?!"
+	text "My Kunemon evolved into"
+	line "a Vikemon?!"
 	done
 
 Bug_maniacKaiBeatenText:
-	text "I thought it would"
-	line "for sure evolve"
-	cont "into Stingmon!"
+	text "I thought it would for sure"
+	line "evolve into Stingmon!"
 	done
 
 SafariZoneHubAreaSignText:

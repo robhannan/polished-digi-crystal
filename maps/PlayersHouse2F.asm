@@ -364,16 +364,14 @@ PokemonJournalProfElmScript:
 
 	text "#mon Journal"
 
-	para "Special Feature:"
-	line "#mon Prof.Elm!"
+	para "Special Feature: #mon"
+	line "Prof.Elm!"
 
-	para "Prof.Elm was the"
-	line "top student of"
-	cont "Prof.Oak."
+	para "Prof.Elm was the top student"
+	line "of Prof.Oak."
 
-	para "They're said to"
-	line "often argue about"
-	cont "research."
+	para "They're said to often argue"
+	line "about research."
 	done
 
 PlayersHousePC:
@@ -385,9 +383,8 @@ PlayersHousePC:
 	end
 
 InitialRadioText1:
-	text "Prof.Oak's #mon"
-	line "Talk! Please tune"
-	cont "in next time!"
+	text "Prof.Oak's #mon Talk! Please"
+	line "tune in next time!"
 	done
 
 InitialRadioText2:
@@ -395,8 +392,7 @@ InitialRadioText2:
 	done
 
 InitialRadioText3:
-	text "This is DJ Mary,"
-	line "your co-host!"
+	text "This is DJ Mary, your co-host!"
 	done
 
 InitialRadioText4:

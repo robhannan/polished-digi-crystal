@@ -30,30 +30,25 @@ OlivineLighthouse1FSailorScript:
 	jumpthisopenedtext
 
 .Text2:
-	text "The trainers here"
-	line "are all keen to"
-	cont "battle."
+	text "The trainers here are all keen"
+	line "to battle."
 
 	para "Be prepared!"
 	done
 
 .Text1:
-	text "People are train-"
-	line "ing hard at this"
-	cont "Lighthouse."
+	text "People are training hard at"
+	line "this Lighthouse."
 
-	para "You should take"
-	line "this."
+	para "You should take this."
 	done
 
 OlivineLighthouse1FPokefanFText:
-	text "In the past, #-"
-	line "mon used to light"
+	text "In the past,"
 
-	para "the sea around"
-	line "Olivine at night."
+	para "#mon used to light the sea"
+	line "around Olivine at night."
 
-	para "The Lighthouse was"
-	line "made in honor of"
-	cont "those #mon."
+	para "The Lighthouse was made in"
+	line "honor of those #mon."
 	done

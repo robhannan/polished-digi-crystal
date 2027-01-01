@@ -78,29 +78,24 @@ WillScript:
 	end
 
 .SeenText:
-	text "Welcome to the"
-	line "#mon League,"
-	cont "<PLAYER>."
+	text "Welcome to the #mon"
+	line "League, <PLAYER>."
 
-	para "Allow me to intro-"
-	line "duce myself. I am"
-	cont "Will."
+	para "Allow me to introduce myself. I"
+	line "am Will."
 
-	para "I have trained all"
-	line "around the world,"
+	para "I have trained all around"
+	line "the world,"
 
-	para "making my Psychic"
-	line "#mon powerful."
+	para "making my Psychic #mon"
+	line "powerful."
 
-	para "And, at last, I've"
-	line "been accepted into"
-	cont "the Elite Four."
+	para "And, at last, I've been accepted"
+	line "into the Elite Four."
 
-	para "I can only keep"
-	line "getting better!"
+	para "I can only keep getting better!"
 
-	para "Losing is not an"
-	line "option!"
+	para "Losing is not an option!"
 	done
 
 .BeatenText:
@@ -109,44 +104,34 @@ WillScript:
 	done
 
 .AfterText:
-	text "Even though I was"
-	line "defeated, I won't"
-	cont "change my course."
+	text "Even though I was defeated, I"
+	line "won't change my course."
 
-	para "I will continue"
-	line "battling until I"
+	para "I will continue battling until I"
+	line "stand above all trainers!"
 
-	para "stand above all"
-	line "trainers!"
+	para "Now, <PLAYER>,"
 
-	para "Now, <PLAYER>, move"
-	line "on and experience"
-
-	para "the true ferocity"
-	line "of the Elite Four."
+	para "move on and experience the true"
+	line "ferocity of the Elite Four."
 	done
 
 .SeenRematchText:
-	text "So, you have"
-	line "finally appeared."
+	text "So, you have finally appeared."
 
-	para "I have observed"
-	line "your battle"
-	cont "techniques."
+	para "I have observed your battle"
+	line "techniques."
 
 	para "I'm ready for you!"
 
 	para "All right."
 
-	para "Prepare for"
-	line "battle!"
+	para "Prepare for battle!"
 	done
 
 .AfterRematchText:
-	text "I've expended all"
-	line "my power."
+	text "I've expended all my power."
 
-	para "I have no regrets"
-	line "about losing"
-	cont "this way."
+	para "I have no regrets about losing"
+	line "this way."
 	done

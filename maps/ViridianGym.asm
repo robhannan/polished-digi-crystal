@@ -52,46 +52,37 @@ ViridianGymBlueScript:
 	setevent EVENT_GOT_TM71_STONE_EDGE
 	jumpthisopenedtext
 
-	text "It contains Stone"
-	line "Edge. It's not only"
+	text "It contains Stone Edge."
 
-	para "for Rock-type"
+	para "It's not only for Rock-type"
 	line "#mon, got it?"
 
 	para "…"
 
-	para "All right, I was"
-	line "wrong. You're the"
+	para "All right, I was wrong. You're"
+	line "the real deal."
 
-	para "real deal. You are"
-	line "a good trainer."
+	para "You are a good trainer."
 
-	para "With eight Badges"
-	line "from Kanto, you"
+	para "With eight Badges from Kanto,"
 
-	para "can challenge the"
-	line "Elite Four again."
+	para "you can challenge the Elite"
+	line "Four again."
 
-	para "They won't go easy"
-	line "on a trainer who"
-	cont "beat two regions."
+	para "They won't go easy on a trainer"
+	line "who beat two regions."
 
-	para "You can practice"
-	line "with me at the"
+	para "You can practice with me at the"
+	line "Fighting Dojo"
 
-	para "Fighting Dojo in"
-	line "Saffron City on"
-	cont "Mondays."
+	para "in Saffron City on Mondays."
 
-	para "All of the Gym"
-	line "Leaders show up"
-	cont "there to train."
+	para "All of the Gym Leaders show up"
+	line "there to train."
 
-	para "I'm going to beat"
-	line "you someday."
+	para "I'm going to beat you someday."
 
-	para "Don't you forget"
-	line "it!"
+	para "Don't you forget it!"
 	done
 
 ViridianGymGuyScript:
@@ -99,76 +90,63 @@ ViridianGymGuyScript:
 	iftrue_jumptextfaceplayer ViridianGymGuyWinText
 	jumpthistextfaceplayer
 
-	text "Yo, Champ in"
-	line "making!"
+	text "Yo, Champ in making!"
 
-	para "How's it going?"
-	line "Looks like you're"
-	cont "on a roll."
+	para "How's it going? Looks like"
+	line "you're on a roll."
 
-	para "The Gym Leader is"
-	line "a guy who battled"
+	para "The Gym Leader is a guy"
 
-	para "the Champion three"
+	para "who battled the Champion three"
 	line "years ago."
 
 	para "He's no pushover."
 
-	para "Give it everything"
-	line "you've got!"
+	para "Give it everything you've got!"
 	done
 
 GenericTrainerAceDuoAraandbela1:
 	generictrainer ACE_DUO, ARAANDBELA1, EVENT_BEAT_ACE_DUO_ARA_AND_BELA, AceDuoAraandbela1SeenText, AceDuoAraandbela1BeatenText
 
-	text "Ara: Me, I should"
-	line "be a pretty good"
-	cont "practice partner…"
+	text "Ara: Me, I should be a pretty"
+	line "good practice partner…"
 	done
 
 GenericTrainerAceDuoAraandbela2:
 	generictrainer ACE_DUO, ARAANDBELA2, EVENT_BEAT_ACE_DUO_ARA_AND_BELA, AceDuoAraandbela2SeenText, AceDuoAraandbela2BeatenText
 
-	text "Bela: Our practice"
-	line "battles didn't pre-"
-	cont "pare us for this."
+	text "Bela: Our practice battles didn't"
+	line "prepare us for this."
 	done
 
 GenericTrainerCooltrainerfSalma:
 	generictrainer COOLTRAINERF, SALMA, EVENT_BEAT_COOLTRAINERF_SALMA, CooltrainerfSalmaSeenText, CooltrainerfSalmaBeatenText
 
-	text "There are many"
-	line "Gyms in the world,"
-
-	para "but I really like"
-	line "this one!"
+	text "There are many Gyms in the"
+	line "world, but I really like this one!"
 	done
 
 GenericTrainerCooltrainerfBonita:
 	generictrainer COOLTRAINERF, BONITA, EVENT_BEAT_COOLTRAINERF_BONITA, CooltrainerfBonitaSeenText, CooltrainerfBonitaBeatenText
 
-	text "Looks like you've"
-	line "still got some"
-	cont "energy left."
+	text "Looks like you've still got some"
+	line "energy left."
 	done
 
 GenericTrainerAceDuoElanandida1:
 	generictrainer ACE_DUO, ELANANDIDA1, EVENT_BEAT_ACE_DUO_ELAN_AND_IDA, AceDuoElanandida1SeenText, AceDuoElanandida1BeatenText
 
-	text "Elan: You're"
-	line "stronger than we"
-	cont "anticipated!"
+	text "Elan: You're stronger than"
+	line "we anticipated!"
 	done
 
 GenericTrainerAceDuoElanandida2:
 	generictrainer ACE_DUO, ELANANDIDA2, EVENT_BEAT_ACE_DUO_ELAN_AND_IDA, AceDuoElanandida2SeenText, AceDuoElanandida2BeatenText
 
-	text "Ida: If all you"
-	line "have is strength,"
-	cont "you won't do well."
+	text "Ida: If all you have is strength,"
+	line "you won't do well."
 
-	para "Strategy is also"
-	line "important!"
+	para "Strategy is also important!"
 	done
 
 ViridianGymStatue:
@@ -180,107 +158,85 @@ ViridianGymStatue:
 	jumpstd gymstatue2
 
 LeaderBlueBeforeText:
-	text "Blue: Yo! Finally"
-	line "got here, huh?"
+	text "Blue: Yo! Finally got here, huh?"
 
-	para "I wasn't in the"
-	line "mood at Cinnabar,"
+	para "I wasn't in the mood at"
+	line "Cinnabar,"
 
-	para "but now I'm ready"
-	line "to battle you."
+	para "but now I'm ready to battle you."
 
 	para "…"
 
-	para "You're telling me"
-	line "you conquered all"
-	cont "the Gyms in Johto?"
+	para "You're telling me you conquered"
+	line "all the Gyms in Johto?"
 
-	para "Heh! Johto's Gyms"
-	line "must be pretty"
-	cont "pathetic then."
+	para "Heh! Johto's Gyms must be"
+	line "pretty pathetic then."
 
-	para "Hey, don't worry"
-	line "about it."
+	para "Hey, don't worry about it."
 
-	para "I'll know if you"
-	line "are good or not by"
+	para "I'll know if you are good or not"
+	line "by battling you right now."
 
-	para "battling you right"
-	line "now."
-
-	para "Ready, Johto"
-	line "Champ?"
+	para "Ready, Johto Champ?"
 	done
 
 LeaderBlueWinText:
 	text "Blue: What?"
 
-	para "How the heck did I"
-	line "lose to you?"
+	para "How the heck did I lose to you?"
 
 	para "…"
 
-	para "Tch, all right…"
-	line "Here, take this--"
-
-	para "it's the Earth"
-	line "Badge."
+	para "Tch, all right… Here, take this--"
+	line "it's the Earth Badge."
 	done
 
 LeaderBlueAfterText:
-	text "Blue: Here! Take"
-	line "this as well!"
+	text "Blue: Here! Take this as well!"
 	done
 
 
 LeaderBlueEpilogueText:
 	text "Blue: Listen, you."
 
-	para "You'd better not"
-	line "lose until I beat"
-	cont "you. Got it?"
+	para "You'd better not lose until I"
+	line "beat you. Got it?"
 	done
 
 
 ViridianGymGuyWinText:
-	text "Man, you are truly"
-	line "tough…"
+	text "Man, you are truly tough…"
 
-	para "That was a heck of"
-	line "an inspirational"
+	para "That was a heck of an"
+	line "inspirational battle."
 
-	para "battle. It brought"
-	line "tears to my eyes."
+	para "It brought tears to my eyes."
 	done
 
 AceDuoAraandbela1SeenText:
-	text "Ara: Come on,"
-	line "fight us and see"
-	cont "how good we are!"
+	text "Ara: Come on, fight us and see"
+	line "how good we are!"
 	done
 
 AceDuoAraandbela1BeatenText:
-	text "Ara: We were"
-	line "deceived!"
+	text "Ara: We were deceived!"
 	done
 
 AceDuoAraandbela2SeenText:
-	text "Bela: Come on,"
-	line "fight us and see"
-	cont "how good we are!"
+	text "Bela: Come on, fight us and see"
+	line "how good we are!"
 	done
 
 AceDuoAraandbela2BeatenText:
-	text "Bela: We were"
-	line "deceived!"
+	text "Bela: We were deceived!"
 	done
 
 CooltrainerfSalmaSeenText:
 	text "What do you think?"
 
-	para "You've never seen"
-	line "such a wonderful"
-	cont "Gym, have you?"
+	para "You've never seen such a"
+	line "wonderful Gym, have you?"
 	done
 
 CooltrainerfSalmaBeatenText:
@@ -288,38 +244,32 @@ CooltrainerfSalmaBeatenText:
 	done
 
 CooltrainerfBonitaSeenText:
-	text "Looking around the"
-	line "room, doesn't it"
-	cont "make you dizzy?"
+	text "Looking around the room,"
+	line "doesn't it make you dizzy?"
 	done
 
 CooltrainerfBonitaBeatenText:
 	text "All of my #mon…"
 
-	para "All dizzy and"
-	line "fainting…"
+	para "All dizzy and fainting…"
 	done
 
 AceDuoElanandida1SeenText:
-	text "Elan: All right,"
-	line "let's get this"
-	cont "fight started!"
+	text "Elan: All right, let's get this"
+	line "fight started!"
 	done
 
 AceDuoElanandida1BeatenText:
-	text "Elan: Well, this"
-	line "is surprising."
+	text "Elan: Well, this is surprising."
 	done
 
 AceDuoElanandida2SeenText:
-	text "Ida: I'm Ida! Next"
-	line "to me is Elan!"
+	text "Ida: I'm Ida! Next to me is Elan!"
 
-	para "Together, we're an"
-	line "Ace Duo!"
+	para "Together, we're an Ace Duo!"
 	done
 
 AceDuoElanandida2BeatenText:
-	text "Ida: Wow. You're"
-	line "really something."
+	text "Ida: Wow. You're really"
+	line "something."
 	done

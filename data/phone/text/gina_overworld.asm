@@ -1,67 +1,57 @@
 GinaAskNumber1Text:
-	text "Whenever I see a"
-	line "strong trainer, I"
+	text "Whenever I see a strong"
+	line "trainer,"
 
-	para "want to be their"
-	line "cheerleader."
+	para "I want to be their cheerleader."
 
-	para "When I'm on my"
-	line "walk, I sometimes"
-	cont "pick up items."
+	para "When I'm on my walk, I"
+	line "sometimes pick up items."
 
-	para "If I get anything,"
-	line "you can have it!"
+	para "If I get anything, you can"
+	line "have it!"
 
-	para "Want to give me"
-	line "your number?"
+	para "Want to give me your number?"
 
-	para "I'll call as soon"
-	line "as I get anything."
+	para "I'll call as soon as I get"
+	line "anything."
 	done
 
 GinaAskNumber2Text:
-	text "If I find an item,"
-	line "you can have it!"
+	text "If I find an item, you can"
+	line "have it!"
 
-	para "Want to give me"
-	line "your number?"
+	para "Want to give me your number?"
 	done
 
 GinaNumberAcceptedText:
-	text "I'll call as soon"
-	line "as I get anything!"
+	text "I'll call as soon as I get"
+	line "anything!"
 	done
 
 GinaNumberDeclinedText:
-	text "Is that so? Well,"
-	line "I'll still be"
-	cont "rooting for you!"
+	text "Is that so? Well, I'll still be"
+	line "rooting for you!"
 	done
 
 GinaPhoneFullText:
-	text "But your phone is"
-	line "all filled up!"
+	text "But your phone is all filled up!"
 	done
 
 GinaRematchText:
 	text "I've been waiting!"
 
-	para "I've gotten a bit"
-	line "better at this!"
+	para "I've gotten a bit better at this!"
 	done
 
 GinaGiftText:
-	text "So you're finally"
-	line "here!"
+	text "So you're finally here!"
 
-	para "I think this will"
-	line "make you happy."
+	para "I think this will make you"
+	line "happy."
 	done
 
 GinaPackFullText:
-	text "Your Bag looks"
-	line "completely full."
+	text "Your Bag looks completely full."
 
-	para "I'll have to hold"
-	line "on to this."
+	para "I'll have to hold on to this."
 	done

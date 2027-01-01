@@ -65,11 +65,10 @@ PowerPlantOfficerScript:
 	iftrue_jumptextfaceplayer PowerPlantOfficer1CouldIAskForYourCooperationText
 	jumpthistextfaceplayer
 
-	text "A thief broke into"
-	line "the Power Plant…"
+	text "A thief broke into the"
+	line "Power Plant…"
 
-	para "What is the world"
-	line "coming to?"
+	para "What is the world coming to?"
 	done
 
 PowerPlantGymGuide1Script:
@@ -77,15 +76,13 @@ PowerPlantGymGuide1Script:
 	iftrue_jumptextfaceplayer PowerPlantGymGuide1GeneratorUpAndRunningText
 	jumpthistextfaceplayer
 
-	text "Someone made off"
-	line "with a part that's"
+	text "Someone made off with a part"
+	line "that's essential"
 
-	para "essential for the"
-	line "generator."
+	para "for the generator."
 
-	para "Without it, the"
-	line "new generator's"
-	cont "useless!"
+	para "Without it, the new generator's"
+	line "useless!"
 	done
 
 PowerPlantGymGuide2Script:
@@ -93,15 +90,13 @@ PowerPlantGymGuide2Script:
 	iftrue_jumptextfaceplayer PowerPlantGymGuide2GeneratorIsRunningAgainText
 	jumpthistextfaceplayer
 
-	text "This Power Plant"
-	line "had been abandoned"
-	cont "in the past."
+	text "This Power Plant had been"
+	line "abandoned in the past."
 
-	para "We got it back up"
-	line "and running to"
+	para "We got it back up and running"
+	line "to provide power"
 
-	para "provide power to"
-	line "the Magnet Train."
+	para "to the Magnet Train."
 	done
 
 PowerPlantOfficer2Script:
@@ -109,15 +104,12 @@ PowerPlantOfficer2Script:
 	iftrue_jumptextfaceplayer PowerPlantOfficer2ManagerHasBeenCheerfulText
 	jumpthistextfaceplayer
 
-	text "The Power Plant's"
-	line "Manager is up"
-	cont "ahead."
+	text "The Power Plant's Manager is"
+	line "up ahead."
 
-	para "But since someone"
-	line "wrecked the gener-"
-	cont "ator, he's been"
-	cont "both sad and"
-	cont "furious…"
+	para "But since someone wrecked the"
+	line "generator, he's been both sad"
+	cont "and furious…"
 	done
 
 PowerPlantGymGuide4Script:
@@ -125,13 +117,11 @@ PowerPlantGymGuide4Script:
 	iftrue_jumptextfaceplayer PowerPlantGymGuide4WeCanGetMagnetTrainRunningText
 	jumpthistextfaceplayer
 
-	text "The Magnet Train"
-	line "consumes a lot of"
-	cont "electricity."
+	text "The Magnet Train consumes a"
+	line "lot of electricity."
 
-	para "It can't move if"
-	line "the new generator"
-	cont "isn't operating."
+	para "It can't move if the new"
+	line "generator isn't operating."
 	done
 
 PowerPlantManager:
@@ -194,8 +184,8 @@ PowerPlantTutorZapCannonScript:
 .TeachMove
 	jumpthisopenedtext
 
-	text "Now your #mon"
-	line "knows Zap Cannon!"
+	text "Now your #mon knows"
+	line "Zap Cannon!"
 
 	para "Wahahah!"
 	done
@@ -217,87 +207,69 @@ PowerPlantOfficer1ReturnToPostMovement:
 
 
 PowerPlantOfficer1CeruleanShadyCharacterText:
-	text "I just got word"
-	line "from Cerulean."
+	text "I just got word from Cerulean."
 
-	para "It appears that a"
-	line "shady character"
+	para "It appears that a shady"
+	line "character"
 
-	para "has been loitering"
-	line "around."
+	para "has been loitering around."
 	done
 
 PowerPlantOfficer1CouldIAskForYourCooperationText:
-	text "Could I ask for"
-	line "your cooperation?"
+	text "Could I ask for your"
+	line "cooperation?"
 	done
 
 PowerPlantOfficer1HaveToBeefUpSecurityText:
-	text "We'll have to beef"
-	line "up our security"
-	cont "presence."
+	text "We'll have to beef up our"
+	line "security presence."
 	done
 
 
 PowerPlantGymGuide1GeneratorUpAndRunningText:
-	text "The generator's up"
-	line "and running. It's"
-
-	para "making electricity"
-	line "to spare."
+	text "The generator's up and running."
+	line "It's making electricity to spare."
 	done
 
 
 PowerPlantGymGuide2GeneratorIsRunningAgainText:
-	text "The generator's"
-	line "running again!"
+	text "The generator's running again!"
 	done
 
 
 PowerPlantOfficer2ManagerHasBeenCheerfulText:
-	text "Since the gener-"
-	line "ator's been fixed,"
+	text "Since the generator's been"
+	line "fixed,"
 
-	para "the Manager has"
-	line "been cheerful."
+	para "the Manager has been cheerful."
 	done
 
 
 PowerPlantGymGuide4WeCanGetMagnetTrainRunningText:
-	text "All right! We can"
-	line "finally get the"
-
-	para "Magnet Train"
-	line "running again."
+	text "All right! We can finally get the"
+	line "Magnet Train running again."
 	done
 
 PowerPlantManagerWhoWouldRuinMyGeneratorText:
-	text "Manager: I, I, I'm"
-	line "ready to blast"
-	cont "someone!"
+	text "Manager: I, I, I'm ready to"
+	line "blast someone!"
 
-	para "Who would dare"
-	line "ruin my generator?"
+	para "Who would dare ruin my"
+	line "generator?"
 
-	para "I spent so much"
-	line "time on it!"
+	para "I spent so much time on it!"
 
-	para "If I catch him,"
-	line "he's going to get"
-
-	para "a taste of my Zap"
-	line "Cannon!"
+	para "If I catch him, he's going to get"
+	line "a taste of my Zap Cannon!"
 	done
 
 PowerPlantManagerIWontForgiveCulpritText:
-	text "Manager: I won't"
-	line "forgive him!"
+	text "Manager: I won't forgive him!"
 
-	para "The culprit can"
-	line "cry and apologize,"
+	para "The culprit can cry and"
+	line "apologize,"
 
-	para "but I'll still"
-	line "hammer him!"
+	para "but I'll still hammer him!"
 
 	para "Gahahahah!"
 	done
@@ -305,49 +277,36 @@ PowerPlantManagerIWontForgiveCulpritText:
 PowerPlantManagerThatsThePartText:
 	text "Manager: Ah! Yeah!"
 
-	para "That's the missing"
-	line "part from my be-"
-	cont "loved generator!"
+	para "That's the missing part from my"
+	line "beloved generator!"
 
-	para "You found it?"
-	line "Wahah! Thanks!"
+	para "You found it? Wahah! Thanks!"
 
-	para "Let's get my"
-	line "generator up and"
-	cont "running!"
+	para "Let's get my generator up"
+	line "and running!"
 	done
 
 PowerPlantManagerYouDeserveARewardText:
-	text "You deserve a"
-	line "reward!"
+	text "You deserve a reward!"
 	done
 
 Text_PowerPlantTutorZapCannon:
-	text "Manager: I can"
-	line "teach your"
+	text "Manager: I can teach your"
+	line "#mon to use my Zap Cannon!"
 
-	para "#mon to use"
-	line "my Zap Cannon!"
+	para "It's not what anyone would"
+	line "consider accurate,"
 
-	para "It's not what any-"
-	line "one would consider"
+	para "but it packs a wallop!"
 
-	para "accurate, but it"
-	line "packs a wallop!"
-
-	para "Should I teach"
-	line "your #mon"
-	cont "Zap Cannon?"
+	para "Should I teach your #mon"
+	line "Zap Cannon?"
 	done
 
 PowerPlantForestText:
-	text "Guardromon behaves"
-	line "strangely in Rock"
-	cont "Tunnel."
+	text "Guardromon behaves strangely"
+	line "in Rock Tunnel."
 
-	para "Could the Power"
-	line "Plant's turbines"
-
-	para "have something to"
-	line "do with it?"
+	para "Could the Power Plant's turbines"
+	line "have something to do with it?"
 	done

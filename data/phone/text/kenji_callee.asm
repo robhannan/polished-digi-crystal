@@ -2,24 +2,24 @@ KenjiAnswerPhoneText:
 	text_ram wStringBuffer3
 	text " here…"
 
-	para "<PLAYER>! Beautiful"
-	line "morning, hey?"
+	para "<PLAYER>! Beautiful morning,"
+	line "hey?"
 	done
 
 KenjiAnswerPhoneDayText:
 	text_ram wStringBuffer3
 	text " here…"
 
-	para "<PLAYER>! Beautiful"
-	line "weather, hey?"
+	para "<PLAYER>! Beautiful weather,"
+	line "hey?"
 	done
 
 KenjiAnswerPhoneNiteText:
 	text_ram wStringBuffer3
 	text " here…"
 
-	para "<PLAYER>! Beautiful"
-	line "moonlight, hey?"
+	para "<PLAYER>! Beautiful moonlight,"
+	line "hey?"
 	done
 
 KenjiGreetText:

@@ -58,22 +58,18 @@ LarryScript:
 .Done
 	jumpthisopenedtext
 
-	text "Now, I'd better"
-	line "get back to work."
+	text "Now, I'd better get back to work."
 
-	para "If you'll excuse"
-	line "me."
+	para "If you'll excuse me."
 	done
 
 .RewardText:
-	text "For me, the best"
-	line "part of traveling"
+	text "For me,"
 
-	para "is trying out the"
-	line "local dishes."
+	para "the best part of traveling is"
+	line "trying out the local dishes."
 
-	para "The restaurant"
-	line "nearby makes a"
+	para "The restaurant nearby makes a"
 
 	para "decadent dessert"
 if DEF(FAITHFUL)
@@ -82,61 +78,49 @@ else
 	line "with Sweet Honey."
 endc
 
-	para "Let me share some"
-	line "with you."
+	para "Let me share some with you."
 	done
 
 .IntroText:
 	text "Hello."
 	line "I'm Larry."
 
-	para "My boss sent me"
-	line "out here on"
+	para "My boss sent me out here"
+	line "on business,"
 
-	para "business, but I"
-	line "may as well enjoy"
+	para "but I may as well enjoy myself"
+	line "while I'm at it."
 
-	para "myself while I'm"
-	line "at it."
+	para "I just ate at the Oasis"
+	line "Restaurant in the hotel."
 
-	para "I just ate at the"
-	line "Oasis Restaurant"
-	cont "in the hotel."
-
-	para "It whet my appe-"
-	line "tite for an even"
-	cont "stronger battle."
+	para "It whet my appetite for an even"
+	line "stronger battle."
 
 	para "Care to join me?"
 	done
 
 .RematchText:
-	text "Hello again,"
-	line "<PLAYER>."
+	text "Hello again, <PLAYER>."
 
-	para "You already faced"
-	line "me, so I doubt"
+	para "You already faced me,"
 
-	para "this will leave"
-	line "much of an impres-"
-	cont "sion on you."
+	para "so I doubt this will leave much"
+	line "of an impression on you."
 
-	para "In any case, shall"
-	line "we get started?"
+	para "In any case, shall we get"
+	line "started?"
 	done
 
 .SeenText:
-	text "I, Larry, will be"
-	line "at your service."
+	text "I, Larry, will be at your service."
 	done
 
 .BeatenText:
-	text "Well, I've had"
-	line "my fill…"
+	text "Well, I've had my fill…"
 	done
 
 .RefusedText:
-	text "Maybe another time"
-	line "when our schedules"
-	cont "align."
+	text "Maybe another time when our"
+	line "schedules align."
 	done

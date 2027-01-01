@@ -16,21 +16,16 @@ CeladonDevelopmentSpeechHouse_MapScriptHeader:
 	object_event  5,  3, SPRITE_BEAUTY, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, 0, OBJECTTYPE_COMMAND, jumptextfaceplayer, CeladonDevelopmentSpeechHouseBeautyText, -1
 
 CeladonDevelopmentSpeechHouseCooltrainermText:
-	text "Celadon has become"
-	line "quite the tourist"
-	cont "spot."
+	text "Celadon has become quite the"
+	line "tourist spot."
 
-	para "The hotel's always"
-	line "fully booked!"
+	para "The hotel's always fully booked!"
 	done
 
 CeladonDevelopmentSpeechHouseBeautyText:
-	text "This city used to"
-	line "be a haven for"
-	cont "Team Rocket."
+	text "This city used to be a haven"
+	line "for Team Rocket."
 
-	para "I was scared to"
-	line "leave the house"
-	cont "while they were"
-	cont "lurking about!"
+	para "I was scared to leave the house"
+	line "while they were lurking about!"
 	done

@@ -1,8 +1,8 @@
 DanaAnswerPhoneText:
 	text "Hi, "
 	text_ram wStringBuffer3
-	text " on the"
-	line "line."
+	text " on"
+	line "the line."
 
 	para "Hey! It's <PLAYER>!"
 	done
@@ -10,8 +10,8 @@ DanaAnswerPhoneText:
 DanaAnswerPhoneDayText:
 	text "Hi, "
 	text_ram wStringBuffer3
-	text " on the"
-	line "line."
+	text " on"
+	line "the line."
 
 	para "I know!"
 	line "It's <PLAYER>!"
@@ -20,8 +20,8 @@ DanaAnswerPhoneDayText:
 DanaAnswerPhoneNiteText:
 	text "Hi, "
 	text_ram wStringBuffer3
-	text " on the"
-	line "line."
+	text " on"
+	line "the line."
 
 	para "<PLAYER>?"
 	line "What's up?"
@@ -57,12 +57,10 @@ DanaGreetNiteText:
 DanaGenericText:
 	text "My "
 	text_ram wStringBuffer4
-	text " is"
-	line "so full of energy,"
+	text " is so"
+	line "full of energy,"
 
-	para "it's a little"
-	line "scary."
+	para "it's a little scary."
 
-	para "How are your"
-	line "#mon doing?"
+	para "How are your #mon doing?"
 	done

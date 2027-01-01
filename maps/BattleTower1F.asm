@@ -49,8 +49,7 @@ BattleTower1FContinueChallenge:
 	; We saved in-between rounds. Resume Battle Tower challenge.
 	opentext
 	writethistext
-		text "We've been waiting"
-		line "for you."
+		text "We've been waiting for you."
 		prompt
 
 	sdefer Script_ReturnToBattleTowerChallenge
@@ -66,16 +65,14 @@ BattleTower1FContinueChallenge:
 	opentext
 	writethistext
 		text "Excuse me!"
-		line "You didn't save"
 
-		para "before exiting"
+		para "You didn't save before exiting"
 		line "the Battle Room."
 
 		para "I'm awfully sorry,"
-		line "but your challenge"
 
-		para "will be declared"
-		line "invalid."
+		para "but your challenge will be"
+		line "declared invalid."
 		done
 	waitbutton
 	sjumpfwd Script_CommitBattleTowerResult
@@ -94,11 +91,10 @@ BattleTower1FContinueChallenge:
 	writethistext
 		text "Congratulations!"
 
-		para "You've beaten all"
-		line "the trainers!"
+		para "You've beaten all the trainers!"
 
-		para "For that, you get"
-		line "this great prize!"
+		para "For that, you get this"
+		line "great prize!"
 		prompt
 	; Commit the challenge result even if the Bag cannot fit the prize.
 	verbosegiveitem_unsafe ABILITYPATCH
@@ -109,8 +105,7 @@ Script_CommitBattleTowerResult:
 	setevent EVENT_BEAT_PALMER
 .WeHopeToServeYouAgain:
 	writethistext
-		text "We hope to serve"
-		line "you again."
+		text "We hope to serve you again."
 		done
 	waitbutton
 	endtext
@@ -118,28 +113,24 @@ Script_CommitBattleTowerResult:
 BattleTower1FRulesScript:
 	opentext
 	writethistext
-		text "Battle Tower rules"
-		line "are written here."
+		text "Battle Tower rules are"
+		line "written here."
 
 		para "Read the rules?"
 		done
 	yesorno
 	iffalse_endtext
 	jumpthisopenedtext
-		text "Three #mon may"
-		line "enter battles."
+		text "Three #mon may enter"
+		line "battles."
 
-		para "All three must be"
-		line "different."
+		para "All three must be different."
 
-		para "The items they"
-		line "hold must also be"
-		cont "different."
+		para "The items they hold must also"
+		line "be different."
 
-		para "Eggs or certain"
-		line "Legendary #mon"
-		cont "aren't eligible"
-		cont "to battle."
+		para "Eggs or certain Legendary"
+		line "#mon aren't eligible to battle."
 		done
 
 BattleTower1FStreakText:
@@ -154,11 +145,10 @@ BattleTower1FStreakText:
 BattleTower1FReceptionistScript:
 	opentext
 	writethistext
-		text "Battle Tower"
-		line "welcomes you!"
+		text "Battle Tower welcomes you!"
 
-		para "I could show you"
-		line "to a Battle Room."
+		para "I could show you to a"
+		line "Battle Room."
 		done
 	promptbutton
 	checkevent EVENT_BATTLE_TOWER_INTRO
@@ -167,54 +157,43 @@ BattleTower1FReceptionistScript:
 	; only ask once, so set the flag regardless
 	setevent EVENT_BATTLE_TOWER_INTRO
 	writethistext
-		text "Would you like to"
-		line "hear about the"
-		cont "Battle Tower?"
+		text "Would you like to hear about"
+		line "the Battle Tower?"
 		done
 	yesorno
 	iffalsefwd .BattleTowerMenu
 
 .Explanation:
 	writethistext
-		text "Battle Tower is a"
-		line "facility made for"
-		cont "#mon battles."
+		text "Battle Tower is a facility made"
+		line "for #mon battles."
 
-		para "Countless #mon"
-		line "trainers gather"
+		para "Countless #mon trainers"
+		line "gather from all over"
 
-		para "from all over to"
-		line "hold battles in"
+		para "to hold battles in specially"
+		line "designed Battle Rooms."
 
-		para "specially designed"
-		line "Battle Rooms."
+		para "There are many Battle Rooms in"
+		line "the Battle Tower."
 
-		para "There are many"
-		line "Battle Rooms in"
-		cont "the Battle Tower."
+		para "Each Room holds seven trainers."
 
-		para "Each Room holds"
-		line "seven trainers."
+		para "Beat them all to get Battle"
+		line "Points."
 
-		para "Beat them all to"
-		line "get Battle Points."
+		para "To interrupt a session, you"
+		line "must save."
 
-		para "To interrupt a"
-		line "session, you must"
-
-		para "save. If not, you"
-		line "won't be able to"
-
-		para "resume your Room"
-		line "challenge."
+		para "If not, you won't be able to"
+		line "resume your Room challenge."
 		prompt
 	; fallthrough
 .BattleTowerMenu:
 	; Setscene here in case the player aborted a quicksave prompted by challenge
 	setscene SCENE_BATTLETOWER1F_NOOP
 	writethistext
-		text "Want to go into a"
-		line "Battle Room?"
+		text "Want to go into a Battle Room?"
 		done
 	loadmenu MenuDataHeader_BattleInfoCancel
 	verticalmenu
@@ -222,24 +201,19 @@ BattleTower1FReceptionistScript:
 	ifequalfwd $1, .Challenge
 	ifequal $2, .Explanation
 	writethistext
-		text "We hope to serve"
-		line "you again."
+		text "We hope to serve you again."
 		prompt
 	endtext
 
 .Challenge:
 	writethistext
-		text "Choose #mon"
-		line "to enter."
+		text "Choose #mon to enter."
 		prompt
 	special Special_BattleTower_SelectParticipants
 	iffalse .BattleTowerMenu
 	writethistext
-		text "Before entering"
-		line "the Battle Room,"
-
-		para "your progress will"
-		line "be saved."
+		text "Before entering the Battle Room,"
+		line "your progress will be saved."
 		done
 	yesorno
 	iffalse .BattleTowerMenu
@@ -261,8 +235,8 @@ Script_ReturnToBattleTowerChallenge:
 
 	; Everything ready to go for challenge start
 	writethistext
-		text "Right this way to"
-		line "your Battle Room."
+		text "Right this way to your"
+		line "Battle Room."
 		done
 	waitbutton
 	closetext
@@ -307,34 +281,29 @@ BattleTowerPharmacistScript:
 	checkevent EVENT_LISTENED_TO_TRICK_INTRO
 	iftruefwd BattleTowerTutorTrickScript
 	writethistext
-		text "The trainers here"
-		line "strategically use"
-		cont "held items."
+		text "The trainers here strategically"
+		line "use held items."
 
-		para "But I've got a"
-		line "trick up my"
-		cont "sleeve--I'll swap"
+		para "But I've got a trick up my"
+		line "sleeve--I'll swap their items"
 
-		para "their items for"
-		line "mine with Trick!"
+		para "for mine with Trick!"
 		done
 	waitbutton
 	setevent EVENT_LISTENED_TO_TRICK_INTRO
 BattleTowerTutorTrickScript:
 	writethistext
-		text "I'll teach your"
-		line "#mon how to"
+		text "I'll teach your #mon how to"
+		line "use Trick…"
 
-		para "use Trick…"
-		line "for a Silver Leaf."
+		para "for a Silver Leaf."
 		done
 	waitbutton
 	checkitem SILVER_LEAF
 	iffalsefwd .NoSilverLeaf
 	writethistext
-		text "Should I teach"
-		line "your #mon"
-		cont "Trick?"
+		text "Should I teach your #mon"
+		line "Trick?"
 		done
 	yesorno
 	iffalsefwd .TutorRefused
@@ -344,55 +313,42 @@ BattleTowerTutorTrickScript:
 	ifequalfwd $0, .TeachMove
 .TutorRefused
 	jumpthisopenedtext
-		text "Talk to me if you"
-		line "change your mind."
+		text "Talk to me if you change"
+		line "your mind."
 		done
 
 .NoSilverLeaf
 	jumpthisopenedtext
-		text "Tch. You don't have"
-		line "a Silver Leaf…"
+		text "Tch. You don't have a Silver"
+		line "Leaf…"
 		done
 
 .TeachMove
 	takeitem SILVER_LEAF
 	jumpthisopenedtext
-		text "Now your #mon"
-		line "can use Trick too!"
-		cont "Isn't it devious?"
+		text "Now your #mon can use Trick"
+		line "too! Isn't it devious?"
 		done
 
 Text_BattleTowerCooltrainerF:
-	text "There are lots of"
-	line "Battle Rooms, but"
-
-	para "I'm going to win"
-	line "them all!"
+	text "There are lots of Battle Rooms,"
+	line "but I'm going to win them all!"
 	done
 
 Text_BattleTowerGranny:
-	text "It's a grueling"
-	line "task, not being"
+	text "It's a grueling task, not being"
+	line "able to use items in battle."
 
-	para "able to use items"
-	line "in battle."
-
-	para "Making your"
-	line "#mon hold items"
-
-	para "is the key to"
-	line "winning battles."
+	para "Making your #mon hold items"
+	line "is the key to winning battles."
 	done
 
 Text_BattleTowerBugCatcher:
-	text "I'm trying to see"
-	line "how far I can go"
+	text "I'm trying to see how far I can"
+	line "go using just bug #mon."
 
-	para "using just bug"
-	line "#mon."
-
-	para "Don't let there be"
-	line "any fire #mon…"
+	para "Don't let there be any"
+	line "fire #mon…"
 	done
 
 PokemonJournalPalmerScript:
@@ -401,14 +357,12 @@ PokemonJournalPalmerScript:
 
 	text "#mon Journal"
 
-	para "Special Feature:"
-	line "Tower Tycoon"
-	cont "Palmer!"
+	para "Special Feature: Tower"
+	line "Tycoon Palmer!"
 
-	para "Palmer is reported"
-	line "to have a son in"
+	para "Palmer is reported to have a"
+	line "son in the Sinnoh region"
 
-	para "the Sinnoh region"
-	line "who wants to be a"
-	cont "trainer like him."
+	para "who wants to be a trainer"
+	line "like him."
 	done

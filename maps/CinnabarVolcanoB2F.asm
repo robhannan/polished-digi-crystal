@@ -112,54 +112,41 @@ MoltresText:
 	done
 
 CinnabarVolcanoB2FLawrenceSpeechText:
-	text "Lawrence: Hello"
-	line "again, <PLAYER>."
+	text "Lawrence: Hello again,"
+	line "<PLAYER>."
 
-	para "So you are search-"
-	line "ing for Phoenixmon"
-	cont "here too."
+	para "So you are searching for"
+	line "Phoenixmon here too."
 	cont "Did I inspire you?"
 
-	para "…What?! You caught"
-	line "it already?"
-	cont "Impossible."
+	para "…What?! You caught it"
+	line "already? Impossible."
 
-	para "I spent years"
-	line "hunting through"
+	para "I spent years hunting through"
+	line "Victory Road,"
 
-	para "Victory Road, and"
-	line "the islands south"
-	cont "of Kanto…"
+	para "and the islands south of Kanto…"
 
-	para "Why have you"
-	line "succeeded where I"
-	cont "failed?"
+	para "Why have you succeeded where"
+	line "I failed?"
 
-	para "Can you appreciate"
-	line "the majesty of the"
-	cont "winged mirages?"
+	para "Can you appreciate the majesty"
+	line "of the winged mirages?"
 
-	para "Have you even"
-	line "heard of the"
+	para "Have you even heard of the"
+	line "guardian of the sea before?"
 
-	para "guardian of the"
-	line "sea before?"
+	para "This is unacceptable."
 
-	para "This is unaccept-"
-	line "able."
+	para "Meet me at the ruined shrine on"
+	line "Shamouti Island."
 
-	para "Meet me at the"
-	line "ruined shrine on"
-	cont "Shamouti Island."
-
-	para "I'll show you that"
-	line "I deserve to own"
-	cont "those #mon."
+	para "I'll show you that I deserve to"
+	line "own those #mon."
 	done
 
 CinnabarVolcanoB2FLawrenceEscapeRopeText:
-	text "Lawrence used an"
-	line "Escape Rope!"
+	text "Lawrence used an Escape Rope!"
 	done
 
 CinnabarVolcanoB2FMovementData_LawrenceApproachUp:

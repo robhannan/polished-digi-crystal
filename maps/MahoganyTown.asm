@@ -71,8 +71,7 @@ RageCandyBarMerchantScript:
 .NotEnoughMoney:
 	jumpthisopenedtext
 
-	text "You don't have"
-	line "enough money."
+	text "You don't have enough money."
 	done
 
 MahoganyTownGrampsScript:
@@ -80,9 +79,8 @@ MahoganyTownGrampsScript:
 	iftrue_jumptextfaceplayer MahoganyTownGrampsText_ClearedRocketHideout
 	jumpthistextfaceplayer
 
-	text "Are you off to see"
-	line "the Gyarados ram-"
-	cont "page at the lake?"
+	text "Are you off to see the Gyarados"
+	line "rampage at the lake?"
 	done
 
 MahoganyTownSouvenirShopSign:
@@ -108,23 +106,20 @@ MahoganyTownRageCandyBarMerchantReturnsMovement:
 RageCandyBarMerchantTryOneText:
 	text "Hiya, kid!"
 
-	para "I see you're new"
-	line "in Mahogany Town."
+	para "I see you're new in Mahogany"
+	line "Town."
 
-	para "Since you're new,"
-	line "you should try a"
+	para "Since you're new, you should"
+	line "try a"
 
 if DEF(FAITHFUL)
-	para "yummy RageCandy-"
-	line "Bar!"
+	para "yummy RageCandyBar!"
 else
-	para "yummy Cake of"
-	line "Rage!"
+	para "yummy Cake of Rage!"
 endc
 
-	para "Right now, it can"
-	line "be yours for just"
-	cont "¥300! Want one?"
+	para "Right now, it can be yours for"
+	line "just ¥300! Want one?"
 	done
 
 RageCandyBarMerchantRefusedText:
@@ -132,8 +127,7 @@ RageCandyBarMerchantRefusedText:
 	done
 
 RageCandyBarMerchantNoRoomText:
-	text "You don't have"
-	line "room for this."
+	text "You don't have room for this."
 	done
 
 RageCandyBarMerchantSoldOutText:
@@ -144,42 +138,32 @@ else
 endc
 	line "sold out."
 
-	para "I'm packing up."
-	line "Don't bother me,"
-	cont "kiddo."
+	para "I'm packing up. Don't bother"
+	line "me, kiddo."
 	done
 
 
 MahoganyTownGrampsText_ClearedRocketHideout:
-	text "Swimmon have"
-	line "returned to Lake"
-	cont "of Rage."
+	text "Swimmon have returned to Lake"
+	line "of Rage."
 
-	para "That should be"
-	line "good news for the"
-	cont "anglers there."
+	para "That should be good news for"
+	line "the anglers there."
 	done
 
 MahoganyTownFisherText:
-	text "Since you came"
-	line "this far, take the"
+	text "Since you came this far, take"
+	line "the time to do some sightseeing."
 
-	para "time to do some"
-	line "sightseeing."
+	para "You should head north"
 
-	para "You should head"
-	line "north and check"
-
-	para "out Lake of Rage"
+	para "and check out Lake of Rage"
 	line "right now."
 	done
 
 MahoganyTownLassText:
-	text "Visit Grandma's"
-	line "shop. She sells"
-
-	para "stuff that nobody"
-	line "else has."
+	text "Visit Grandma's shop. She sells"
+	line "stuff that nobody else has."
 	done
 
 MahoganyTownSignText:
@@ -190,20 +174,16 @@ MahoganyTownSignText:
 	done
 
 MahoganyTownSouvenirShopSignText1:
-	text "Just a Souvenir"
-	line "Shop"
+	text "Just a Souvenir Shop"
 
-	para "Nothing Suspicious"
-	line "About It"
+	para "Nothing Suspicious About It"
 
-	para "No Need to Be"
-	line "Alarmed"
+	para "No Need to Be Alarmed"
 	done
 
 MahoganyGymSignText:
-	text "Mahogany Town"
-	line "#mon Gym"
-	cont "Leader: Pryce"
+	text "Mahogany Town #mon Gym"
+	line "Leader: Pryce"
 
 	para "The Teacher of"
 	line "Winter's Harshness"

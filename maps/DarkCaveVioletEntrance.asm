@@ -121,74 +121,56 @@ DarkCaveVioletEntranceMovementData_FalknerLeave:
 	step_end
 
 DarkCaveVioletEntranceFalknerAttackText:
-	text "Falkner: Use Wing"
-	line "Attack, Angemon!"
+	text "Falkner: Use Wing Attack,"
+	line "Angemon!"
 	done
 
 DarkCaveVioletEntranceFalknerReturnText:
-	text "Good job,"
-	line "Angemon."
+	text "Good job, Angemon."
 	done
 
 DarkCaveVioletEntranceFalknerIntroText:
-	text "Oh! You must be"
-	line "a trainer."
+	text "Oh! You must be a trainer."
 	prompt
 
 DarkCaveVioletEntranceFalknerDarkIntroText:
-	text "You must be brave"
-	line "to come here in"
-	cont "pitch darkness."
+	text "You must be brave to come here"
+	line "in pitch darkness."
 	prompt
 
 DarkCaveVioletEntranceFalknerExplanationText:
-	text "I'm Falkner, the"
-	line "Violet #mon"
-	cont "Gym Leader."
+	text "I'm Falkner, the Violet #mon"
+	line "Gym Leader."
 
-	para "I don't explore"
-	line "caves for fun,"
+	para "I don't explore caves for fun,"
+	line "but that Monzaemon"
 
-	para "but that Monzaemon"
-	line "was attacking"
+	para "was attacking trainers too weak"
+	line "to defend themselves."
 
-	para "trainers too weak"
-	line "to defend them-"
-	cont "selves."
+	para "As a Gym Leader, it's my job to"
+	line "handle this sort of situation."
 
-	para "As a Gym Leader,"
-	line "it's my job to"
+	para "So you're here to earn a Badge?"
 
-	para "handle this sort"
-	line "of situation."
-
-	para "So you're here to"
-	line "earn a Badge?"
-
-	para "Then meet me at"
-	line "the Violet Gym."
+	para "Then meet me at the Violet Gym."
 	done
 
 DarkCaveVioletEntranceFalknerDarknessText:
-	text "Falkner: Is"
-	line "someone there?"
+	text "Falkner: Is someone there?"
 
-	para "Don't come any"
-	line "closer!"
+	para "Don't come any closer!"
 
-	para "It's too dark, you"
-	line "could get hurt."
+	para "It's too dark, you could"
+	line "get hurt."
 	done
 
 DarkCaveVioletEntranceFalknerProgressAnywayText:
-	text "Falkner: Is"
-	line "someone there?"
+	text "Falkner: Is someone there?"
 
-	para "It's reckless to"
-	line "explore Dark Cave"
-	cont "without any light!"
+	para "It's reckless to explore Dark"
+	line "Cave without any light!"
 
-	para "I'm in the middle"
-	line "of a battle, so"
-	cont "stay back!"
+	para "I'm in the middle of a battle, so"
+	line "stay back!"
 	done

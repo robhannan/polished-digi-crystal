@@ -77,8 +77,7 @@ KabutoPuzzleScript:
 	end
 
 .Text:
-	text "It's the completed"
-	line "Kabuto panel!"
+	text "It's the completed Kabuto panel!"
 	done
 
 OmanytePuzzleScript:
@@ -91,8 +90,8 @@ OmanytePuzzleScript:
 	end
 
 .Text:
-	text "It's the completed"
-	line "Omanyte panel!"
+	text "It's the completed Omanyte"
+	line "panel!"
 	done
 
 AerodactylPuzzleScript:
@@ -105,8 +104,8 @@ AerodactylPuzzleScript:
 	end
 
 .Text:
-	text "It's the completed"
-	line "Aerodactyl panel!"
+	text "It's the completed Aerodactyl"
+	line "panel!"
 	done
 
 HoOhPuzzleScript:
@@ -119,16 +118,13 @@ HoOhPuzzleScript:
 	end
 
 .Text:
-	text "It's the completed"
-	line "Zhuqiaomon panel!"
+	text "It's the completed Zhuqiaomon"
+	line "panel!"
 	done
 
 EmptyPuzzleText:
-	text "Ruins of Alph"
-	line "panel replica"
-
-	para "(restoration"
-	line "in progress)"
+	text "Ruins of Alph panel replica"
+	line "(restoration in progress)"
 	done
 
 PokemonJournalCynthiaScript:
@@ -137,33 +133,26 @@ PokemonJournalCynthiaScript:
 
 	text "#mon Journal"
 
-	para "Special Feature:"
-	line "Researcher"
-	cont "Cynthia!"
+	para "Special Feature: Researcher"
+	line "Cynthia!"
 
-	para "Cynthia is said to"
-	line "have learned many"
+	para "Cynthia is said to have learned"
+	line "many legends"
 
-	para "legends and myths"
-	line "from her grand-"
-	cont "mother in Sinnoh."
+	para "and myths from her grandmother"
+	line "in Sinnoh."
 	done
 
 TowerRelicText:
-	text "An ancient mural"
-	line "depicting a mys-"
-	cont "terious #mon."
+	text "An ancient mural depicting a"
+	line "mysterious #mon."
 	done
 
 GoldenrodMuseum2FSightseerMText:
-	text "These paintings"
-	line "are beautiful!"
+	text "These paintings are beautiful!"
 
-	para "One day, I hope my"
-	line "art is hung in a"
-
-	para "museum for all to"
-	line "see too."
+	para "One day, I hope my art is hung"
+	line "in a museum for all to see too."
 	done
 
 GoldenrodMuseum2FSmeargleText:
@@ -181,24 +170,20 @@ GoldenrodMuseum2FScientistScript:
 	iftrue_jumptextfaceplayer GoldenrodMuseum2FScientistSomeArtifactsText
 	jumpthistextfaceplayer
 
-	text "I was expecting"
-	line "there to be more"
-	cont "exhibits…"
+	text "I was expecting there to be"
+	line "more exhibits…"
 
-	para "Where are the"
-	line "Alph carvings?"
+	para "Where are the Alph carvings?"
 	done
 
 GoldenrodMuseum2FScientistSomeArtifactsText:
-	text "These artifacts"
-	line "are fascinating!"
+	text "These artifacts are fascinating!"
 
-	para "Its a shame they're"
-	line "just replicas…"
+	para "Its a shame they're just"
+	line "replicas…"
 
-	para "I'd love to study"
-	line "the real thing"
-	cont "up close."
+	para "I'd love to study the real thing"
+	line "up close."
 	done
 
 GoldenrodMuseum2FTeacherScript:
@@ -231,58 +216,43 @@ GoldenrodMuseum2FTutorBatonPassScript:
 .NoSilverLeaf
 	jumpthisopenedtext
 
-	text "You don't have a"
-	line "Silver Leaf!"
+	text "You don't have a Silver Leaf!"
 	done
 
 .TeachMove
 	takeitem SILVER_LEAF
 	jumpthisopenedtext
 
-	text "Now your #mon"
-	line "knows how to use"
-	cont "Baton Pass!"
+	text "Now your #mon knows how to"
+	line "use Baton Pass!"
 	done
 
 GoldenrodMuseum2FTutorIntroText:
-	text "Before the con-"
-	line "struction of the"
+	text "Before the construction of the"
+	line "new Radio Tower,"
 
-	para "new Radio Tower,"
-	line "there once stood"
+	para "there once stood an ancient"
+	line "wooden tower."
 
-	para "an ancient wooden"
-	line "tower."
+	para "This mural was originally in"
+	line "that tower."
 
-	para "This mural was"
-	line "originally in"
-	cont "that tower."
+	para "Moving it here was necessary"
 
-	para "Moving it here"
-	line "was necessary"
+	para "to preserve a piece of"
+	line "Johto's history."
 
-	para "to preserve a"
-	line "piece of Johto's"
-	cont "history."
-
-	para "Even #mon"
-	line "can understand"
-
-	para "the value of"
-	line "preservation!"
+	para "Even #mon can understand the"
+	line "value of preservation!"
 	done
 
 GoldenrodMuseum2FTutorBatonPassText:
-	text "I can teach your"
-	line "#mon to use"
-
-	para "Baton Pass for one"
-	line "Silver Leaf."
+	text "I can teach your #mon to use"
+	line "Baton Pass for one Silver Leaf."
 	done
 
 
 GoldenrodMuseum2FTutorQuestion:
-	text "Should I teach"
-	line "your #mon"
-	cont "Baton Pass?"
+	text "Should I teach your #mon"
+	line "Baton Pass?"
 	done

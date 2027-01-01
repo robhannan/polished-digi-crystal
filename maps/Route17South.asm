@@ -38,13 +38,12 @@ Route17SouthAlwaysOnBikeCallback:
 GenericTrainerBikerReilly:
 	generictrainer BIKER, REILLY, EVENT_BEAT_BIKER_REILLY, BikerReillySeenText, BikerReillyBeatenText
 
-	text "Don't get cocky,"
-	line "you Johto punk!"
+	text "Don't get cocky, you Johto punk!"
 	done
 
 BikerReillySeenText:
-	text "Hey, you! You're"
-	line "from Johto, huh?"
+	text "Hey, you! You're from Johto,"
+	line "huh?"
 	done
 
 BikerReillyBeatenText:
@@ -54,74 +53,66 @@ BikerReillyBeatenText:
 GenericTrainerBikerJoel:
 	generictrainer BIKER, JOEL, EVENT_BEAT_BIKER_JOEL, BikerJoelSeenText, BikerJoelBeatenText
 
-	text "I look cool, but"
-	line "I'm weak, so I'm"
-	cont "not really cool."
+	text "I look cool, but I'm weak, so I'm"
+	line "not really cool."
 
-	para "I have to train"
-	line "harder…"
+	para "I have to train harder…"
 	done
 
 BikerJoelSeenText:
-	text "Wow. That's a cool"
-	line "Bicycle!"
+	text "Wow. That's a cool Bicycle!"
 	done
 
 BikerJoelBeatenText:
-	text "But you don't just"
-	line "look cool…"
+	text "But you don't just look cool…"
 	done
 
 GenericTrainerBikerGlenn:
 	generictrainer BIKER, GLENN, EVENT_BEAT_BIKER_GLENN, BikerGlennSeenText, BikerGlennBeatenText
 
-	text "Hands-free riding"
-	line "is considered cool"
-	cont "on Cycling Road."
+	text "Hands-free riding is considered"
+	line "cool on Cycling Road."
 	done
 
 BikerGlennSeenText:
-	text "Hey! Want to have"
-	line "a speed battle?"
+	text "Hey! Want to have a speed"
+	line "battle?"
 	done
 
 BikerGlennBeatenText:
-	text "Yikes! You've got"
-	line "awesome torque!"
+	text "Yikes! You've got awesome"
+	line "torque!"
 	done
 
 GenericTrainerBikerDale:
 	generictrainer BIKER, DALE, EVENT_BEAT_BIKER_DALE, BikerDaleSeenText, BikerDaleBeatenText
 
 	text "You're so cool!"
-	line "You don't do any-"
-	cont "thing halfway!"
+	line "You don't do anything halfway!"
 	done
 
 BikerDaleSeenText:
-	text "You're gonna lose!"
-	line "I've got a hunch!"
+	text "You're gonna lose! I've got"
+	line "a hunch!"
 	done
 
 BikerDaleBeatenText:
-	text "Maybe my hunch was"
-	line "a little off…"
+	text "Maybe my hunch was a"
+	line "little off…"
 	done
 
 GenericTrainerBikerJacob:
 	generictrainer BIKER, JACOB, EVENT_BEAT_BIKER_JACOB, BikerJacobSeenText, BikerJacobBeatenText
 
-	text "Chopper? Oh, I"
-	line "was talking about"
-	cont "my Bicycle!"
+	text "Chopper? Oh, I was talking"
+	line "about my Bicycle!"
 	done
 
 BikerJacobSeenText:
-	text "Modding my"
-	line "chopper costs a"
+	text "Modding my chopper costs a"
+	line "bunch of money!"
 
-	para "bunch of money!"
-	line "I need a job!"
+	para "I need a job!"
 	done
 
 BikerJacobBeatenText:
@@ -131,21 +122,17 @@ BikerJacobBeatenText:
 GenericTrainerBikerAiden:
 	generictrainer BIKER, AIDEN, EVENT_BEAT_BIKER_AIDEN, BikerAidenSeenText, BikerAidenBeatenText
 
-	text "Gaon gaooon!"
-	line "Buwaribaribari…!"
+	text "Gaon gaooon! Buwaribaribari…!"
 
-	para "There, my engine"
-	line "imitation has"
-	cont "evolved!"
+	para "There, my engine imitation"
+	line "has evolved!"
 	done
 
 BikerAidenSeenText:
-	text "Vroom vroom!"
-	line "Baribaribaribari!"
+	text "Vroom vroom! Baribaribaribari!"
 
-	para "What do you think"
-	line "of my engine"
-	cont "imitation?"
+	para "What do you think of my"
+	line "engine imitation?"
 	done
 
 BikerAidenBeatenText:
@@ -156,20 +143,16 @@ BikerAidenBeatenText:
 GenericTrainerBikerDan:
 	generictrainer BIKER, DAN, EVENT_BEAT_BIKER_DAN, BikerDanSeenText, BikerDanBeatenText
 
-	text "I love this melan-"
-	line "choly melody."
+	text "I love this melancholy melody."
 
-	para "It really suits me"
-	line "well…"
+	para "It really suits me well…"
 	done
 
 BikerDanSeenText:
-	text "Parara parapara"
-	line "para-parara!"
+	text "Parara parapara para-parara!"
 
-	para "My horn's got a"
-	line "great sound to it,"
-	cont "don't you think?"
+	para "My horn's got a great sound to"
+	line "it, don't you think?"
 	done
 
 BikerDanBeatenText:
@@ -186,8 +169,8 @@ GenericTrainerBikerTeddy:
 	done
 
 BikerTeddySeenText:
-	text "Hey, that's a cool"
-	line "Bike you're riding!"
+	text "Hey, that's a cool Bike"
+	line "you're riding!"
 	done
 
 BikerTeddyBeatenText:
@@ -197,14 +180,13 @@ BikerTeddyBeatenText:
 GenericTrainerRoughneckBrian:
 	generictrainer ROUGHNECK, BRIAN, EVENT_BEAT_ROUGHNECK_BRIAN, RoughneckBrianSeenText, RoughneckBrianBeatenText
 
-	text "See you later!"
-	line "Come back anytime!"
+	text "See you later! Come back"
+	line "anytime!"
 	done
 
 RoughneckBrianSeenText:
-	text "Hey, who told you"
-	line "you could ride"
-	cont "on this road?"
+	text "Hey, who told you you could"
+	line "ride on this road?"
 	done
 
 RoughneckBrianBeatenText:
@@ -214,17 +196,14 @@ RoughneckBrianBeatenText:
 GenericTrainerRoughneckTheron:
 	generictrainer ROUGHNECK, THERON, EVENT_BEAT_ROUGHNECK_THERON, RoughneckTheronSeenText, RoughneckTheronBeatenText
 
-	text "You wanna join"
-	line "my team?"
+	text "You wanna join my team?"
 
-	para "Won't you give it"
-	line "a try?"
+	para "Won't you give it a try?"
 	done
 
 RoughneckTheronSeenText:
-	text "I'll toughen you"
-	line "up. Now, you come"
-	cont "along with me."
+	text "I'll toughen you up. Now, you"
+	line "come along with me."
 	done
 
 RoughneckTheronBeatenText:
@@ -236,8 +215,7 @@ GenericTrainerRoughneckMarkey:
 
 	text "All right!"
 
-	para "That fighting"
-	line "yell was great!"
+	para "That fighting yell was great!"
 	done
 
 RoughneckMarkeySeenText:
@@ -254,37 +232,30 @@ RoughneckMarkeyBeatenText:
 Route17SouthNotice1Text:
 	text "It's a notice."
 
-	para "Watch out for"
-	line "discarded items!"
+	para "Watch out for discarded items!"
 	done
 
 Route17SouthTrainerTips1Text:
 	text "Trainer Tips"
 
-	para "All #mon are"
-	line "unique."
+	para "All #mon are unique."
 
-	para "Two #mon of the"
-	line "same species and"
-	cont "level may still"
+	para "Two #mon of the same"
+	line "species and level may still look,"
 
-	para "look, act, and"
-	line "grow differently."
+	para "act, and grow differently."
 	done
 
 Route17SouthTrainerTips2Text:
 	text "Trainer Tips"
 
-	para "Open the Start"
-	line "menu to stay in"
-	cont "place while on a"
-	cont "slope."
+	para "Open the Start menu to stay in"
+	line "place while on a slope."
 	done
 
 Route17SouthNotice2Text:
 	text "It's a notice."
 
-	para "Don't throw the"
-	line "game, throw #"
-	cont "Balls instead!"
+	para "Don't throw the game, throw #"
+	line "Balls instead!"
 	done

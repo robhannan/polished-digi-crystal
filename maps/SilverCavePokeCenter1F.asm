@@ -24,14 +24,10 @@ PokemonJournalLanceScript:
 
 	text "#mon Journal"
 
-	para "Special Feature:"
-	line "Champion Lance!"
+	para "Special Feature: Champion Lance!"
 
-	para "Lance has been"
-	line "spotted buying"
-
-	para "his capes at Cel-"
-	line "adon Dept.Store."
+	para "Lance has been spotted buying"
+	line "his capes at Celadon Dept.Store."
 	done
 
 SilverCavePokeCenterGrampsScript:
@@ -48,25 +44,22 @@ SilverCavePokeCenterGrampsScript:
 
 	text "Oh, you've read "
 	text_decimal hScriptVar, 1, 2
-	line "of them?"
+	text " of them?"
 
-	para "Not bad, but I've"
-	line "read all {d:NUM_POKEMON_JOURNALS}!"
+	para "Not bad, but I've read all {d:NUM_POKEMON_JOURNALS}!"
 	done
 
 .ReadNone:
 	jumpthisopenedtext
 
-	text "You haven't read"
-	line "any? What a shame."
+	text "You haven't read any? What"
+	line "a shame."
 
-	para "#mon Centers"
-	line "have most of them"
-	cont "on their shelves,"
+	para "#mon Centers have most of"
+	line "them on their shelves,"
 
-	para "but real fans like"
-	line "me track down the"
-	cont "rare issues."
+	para "but real fans like me track down"
+	line "the rare issues."
 	done
 
 .ReadThemAll:
@@ -77,48 +70,37 @@ SilverCavePokeCenterGrampsScript:
 	jumpthisopenedtext
 
 .AfterText:
-	text "That Belt's not"
-	line "just for show."
+	text "That Belt's not just for show."
 
-	para "It'll power up your"
-	line "#mon if they"
-	cont "hold it."
+	para "It'll power up your #mon if"
+	line "they hold it."
 	done
 
 .GreetingText:
-	text "In my youth I was"
-	line "a talented trainer"
-	cont "myself."
+	text "In my youth I was a talented"
+	line "trainer myself."
 
-	para "Now I just read"
-	line "about others in"
-	cont "#mon Journal."
+	para "Now I just read about others in"
+	line "#mon Journal."
 
-	para "Are you a Journal"
-	line "reader too?"
+	para "Are you a Journal reader too?"
 	done
 
 .ReadAllText:
-	text "You've read them"
-	line "all? Then you're"
+	text "You've read them all? Then"
+	line "you're a Journal expert like me!"
 
-	para "a Journal expert"
-	line "like me!"
-
-	para "Take this to show"
-	line "you're a fan!"
+	para "Take this to show you're a fan!"
 	done
 
 SilverCavePokeCenter1FGrannyText:
-	text "Trainers who seek"
-	line "power climb Mt."
+	text "Trainers who seek power climb"
+	line "Mt. Silver"
 
-	para "Silver despite its"
-	line "many dangers…"
+	para "despite its many dangers…"
 
-	para "With their trusted"
-	line "#mon, they must"
+	para "With their trusted #mon,"
 
-	para "feel they can go"
-	line "anywhere…"
+	para "they must feel they can"
+	line "go anywhere…"
 	done

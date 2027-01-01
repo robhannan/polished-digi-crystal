@@ -71,25 +71,22 @@ GoldenrodHarborTutorHyperVoiceScript:
 .NoSilverLeaf
 	jumpthisopenedtext
 
-	text "You don't have a"
-	line "Silver Leaf!"
+	text "You don't have a Silver Leaf!"
 	done
 
 .TeachMove
 	takeitem SILVER_LEAF
 	jumpthisopenedtext
 
-	text "Now your #mon"
-	line "knows how to use"
-	cont "Hyper Voice!"
+	text "Now your #mon knows how to"
+	line "use Hyper Voice!"
 	done
 
 GenericTrainerFisherPaton:
 	generictrainer FISHER, PATON, EVENT_BEAT_FISHER_PATON, FisherPatonSeenText, FisherPatonBeatenText
 
-	text "You're filling"
-	line "a Digivice?"
-	cont "That's neat!"
+	text "You're filling a Digivice?"
+	line "That's neat!"
 	done
 
 TrainerSwimmerfKatie:
@@ -99,30 +96,25 @@ TrainerSwimmerfKatie:
 	endifjustbattled
 	jumpthistextfaceplayer
 
-	text "Why is the sea"
-	line "blue?"
+	text "Why is the sea blue?"
 
-	para "I heard it ref-"
-	line "lects the sky…"
+	para "I heard it reflects the sky…"
 
-	para "But then why is"
-	line "the sky blue?"
+	para "But then why is the sky blue?"
 	done
 
 GenericTrainerSwimmermJames:
 	generictrainer SWIMMERM, JAMES, EVENT_BEAT_SWIMMERM_JAMES, SwimmermJamesSeenText, SwimmermJamesBeatenText
 
-	text "Can't a Swimmer"
-	line "use a rowboat"
-	cont "sometimes?"
+	text "Can't a Swimmer use a"
+	line "rowboat sometimes?"
 	done
 
 
 GoldenrodHarborMagikarpScript:
 	jumpthistext
 
-	text "This is a Fish"
-	line "#mon! Huh?"
+	text "This is a Fish #mon! Huh?"
 
 	para "It's only a doll…"
 	done
@@ -302,56 +294,46 @@ GoldenrodHarborSailboatScript:
 	waitsfx
 	jumpthistext
 
-	text "It's a sailboat"
-	line "named SeaKing."
+	text "It's a sailboat named SeaKing."
 	done
 
 GoldenrodHarborFisherText:
 	text "If you're fishing,"
-	line "you have to be"
 
-	para "quiet so you don't"
-	line "scare the #mon."
+	para "you have to be quiet so you"
+	line "don't scare the #mon."
 
-	para "But to be heard"
-	line "over the waves,"
-
-	para "you have to say"
-	line "things LOUD!"
+	para "But to be heard over the waves,"
+	line "you have to say things LOUD!"
 	done
 
 Text_GoldenrodHarborTutorHyperVoice:
-	text "I can teach your"
-	line "#mon how to"
+	text "I can teach your #mon how to"
+	line "use Hyper Voice"
 
-	para "use Hyper Voice"
-	line "for a Silver Leaf."
+	para "for a Silver Leaf."
 	done
 
 
 Text_GoldenrodHarborTutorQuestion:
-	text "Should I teach"
-	line "your #mon"
-	cont "Hyper Voice?"
+	text "Should I teach your #mon"
+	line "Hyper Voice?"
 	done
 
 
 
 FisherPatonSeenText:
-	text "The fish I caught"
-	line "was attached to"
-	cont "another #mon!"
+	text "The fish I caught was attached"
+	line "to another #mon!"
 	done
 
 FisherPatonBeatenText:
-	text "Aren't #mon"
-	line "interesting?"
+	text "Aren't #mon interesting?"
 	done
 
 SwimmerfKatieSeenText:
-	text "Swimming in the"
-	line "deep blue sea"
-	cont "feels wonderful!"
+	text "Swimming in the deep blue sea"
+	line "feels wonderful!"
 	done
 
 SwimmerfKatieBeatenText:
@@ -360,105 +342,85 @@ SwimmerfKatieBeatenText:
 	done
 
 SwimmermJamesSeenText:
-	text "I can swim, but"
-	line "I can also row!"
+	text "I can swim, but I can also row!"
 	done
 
 SwimmermJamesBeatenText:
-	text "Maybe I can't"
-	line "battle…"
+	text "Maybe I can't battle…"
 	done
 
 GoldenrodHarborDollVendorText:
-	text "Welcome! I have"
-	line "adorable aquatic"
-	cont "dolls for sale."
+	text "Welcome! I have adorable"
+	line "aquatic dolls for sale."
 	done
 
 GoldenrodHarborMagikarpDollText:
-	text "<PLAYER> bought"
-	line "Swimmon Doll."
+	text "<PLAYER> bought Swimmon Doll."
 	done
 
 GoldenrodHarborMagikarpDollSentText:
-	text "Swimmon Doll"
-	line "was sent home."
+	text "Swimmon Doll was sent home."
 	done
 
 GoldenrodHarborMarillDollText:
-	text "<PLAYER> bought"
-	line "Veemon Doll."
+	text "<PLAYER> bought Veemon Doll."
 	done
 
 GoldenrodHarborMarillDollSentText:
-	text "Veemon Doll"
-	line "was sent home."
+	text "Veemon Doll was sent home."
 	done
 
 GoldenrodHarborOctilleryDollText:
-	text "<PLAYER> bought"
-	line "Octillery Doll."
+	text "<PLAYER> bought Octillery Doll."
 	done
 
 GoldenrodHarborOctilleryDollSentText:
-	text "Octillery Doll"
-	line "was sent home."
+	text "Octillery Doll was sent home."
 	done
 
 GoldenrodHarborNoMoneyText:
-	text "You can't afford"
-	line "that!"
+	text "You can't afford that!"
 	done
 
 GoldenrodHarborAlreadyBoughtText:
-	text "You already have"
-	line "that!"
+	text "You already have that!"
 	done
 
 GoldenrodHarborPlantVendorText:
-	text "Welcome! I have"
-	line "a selection of"
+	text "Welcome!"
 
-	para "exotic plants to"
-	line "adorn your home."
+	para "I have a selection of exotic"
+	line "plants to adorn your home."
 	done
 
 GoldenrodHarborMagnaPlantText:
-	text "<PLAYER> bought"
-	line "Magna Plant."
+	text "<PLAYER> bought Magna Plant."
 	done
 
 GoldenrodHarborMagnaPlantSentText:
-	text "Magna Plant"
-	line "was sent home."
+	text "Magna Plant was sent home."
 	done
 
 GoldenrodHarborTropicPlantText:
-	text "<PLAYER> bought"
-	line "Tropic Plant."
+	text "<PLAYER> bought Tropic Plant."
 	done
 
 GoldenrodHarborTropicPlantSentText:
-	text "Tropic Plant"
-	line "was sent home."
+	text "Tropic Plant was sent home."
 	done
 
 GoldenrodHarborJumboPlantText:
-	text "<PLAYER> bought"
-	line "Jumbo Plant."
+	text "<PLAYER> bought Jumbo Plant."
 	done
 
 GoldenrodHarborJumboPlantSentText:
-	text "Jumbo Plant"
-	line "was sent home."
+	text "Jumbo Plant was sent home."
 	done
 
 GoldenrodHarborLass2Text:
-	text "All this water,"
-	line "it's totally…"
+	text "All this water, it's totally…"
 
-	para "bloop-bloop,"
-	line "splish-splish."
+	para "bloop-bloop, splish-splish."
 
 	para "Don't you agree?"
 	done
@@ -470,17 +432,13 @@ GoldenrodHarborSignText:
 GoldenrodHarborAdvancedTipsSignText:
 	text "Advanced Tips!"
 
-	para "Sometimes you'll"
-	line "get lucky with a"
+	para "Sometimes you'll get lucky with"
+	line "a vending machine"
 
-	para "vending machine"
-	line "and get two drinks"
-
-	para "for the price of"
-	line "one!"
+	para "and get two drinks for the price"
+	line "of one!"
 	done
 
 GoldenrodHarborCrateSignText:
-	text "A crate full of"
-	line "rare items!"
+	text "A crate full of rare items!"
 	done

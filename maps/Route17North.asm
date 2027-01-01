@@ -40,8 +40,8 @@ OfficerfJamieScript:
 	endtext
 
 OfficerfJamieSeenText:
-	text "Hey you! Are you"
-	line "causing trouble?"
+	text "Hey you! Are you causing"
+	line "trouble?"
 	done
 
 OfficerfJamieBeatenText:
@@ -49,25 +49,19 @@ OfficerfJamieBeatenText:
 	done
 
 OfficerfJamieAfterText:
-	text "Riding around late"
-	line "at night just"
-	cont "looks suspicious."
+	text "Riding around late at night just"
+	line "looks suspicious."
 	done
 
 OfficerfJamieDaytimeText:
-	text "Bikers and"
-	line "Roughnecks like"
+	text "Bikers and Roughnecks like to"
+	line "make trouble on this road."
 
-	para "to make trouble"
-	line "on this road."
-
-	para "Don't you get"
-	line "involved, got it?"
+	para "Don't you get involved, got it?"
 	done
 
 CyclingRoadSignText:
 	text "Cycling Road"
 
-	para "Downhill coasting"
-	line "all the way!"
+	para "Downhill coasting all the way!"
 	done

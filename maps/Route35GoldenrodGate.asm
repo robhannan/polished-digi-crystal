@@ -44,30 +44,25 @@ RandyScript:
 .alreadyhavekenya
 	jumpthisopenedtext
 
-	text "You can read it,"
-	line "but don't lose it!"
-	cont "Route 31!"
+	text "You can read it, but don't lose"
+	line "it! Route 31!"
 
-	para "Oh, yeah. There"
-	line "was a weird tree"
-	cont "blocking the road."
+	para "Oh, yeah. There was a weird"
+	line "tree blocking the road."
 
-	para "I wonder if it's"
-	line "been cleared?"
+	para "I wonder if it's been cleared?"
 	done
 
 .partyfull
 	jumpthisopenedtext
 
-	text "You can't carry"
-	line "another #mon…"
+	text "You can't carry another #mon…"
 	done
 
 .refused
 	jumpthisopenedtext
 
-	text "Oh… Never mind,"
-	line "then…"
+	text "Oh… Never mind, then…"
 	done
 
 .questcomplete
@@ -101,86 +96,73 @@ Route35GoldenrodGatePokefanFScript:
 	iftruefwd .aftersudowoodo
 	jumpthisopenedtext
 
-	text "A strange tree is"
-	line "blocking the road."
+	text "A strange tree is blocking"
+	line "the road."
 
-	para "It wriggles around"
-	line "if you talk to it."
+	para "It wriggles around if you talk"
+	line "to it."
 
-	para "I heard it became"
-	line "wild when someone"
+	para "I heard it became wild"
 
-	para "watered it with a"
-	line "SquirtBottle."
+	para "when someone watered it with"
+	line "a SquirtBottle."
 	done
 
 .aftersudowoodo
 	jumpthisopenedtext
 
-	text "I like the #mon"
-	line "Lullaby they play"
-	cont "on the radio."
+	text "I like the #mon Lullaby they"
+	line "play on the radio."
 	done
 
 Route35GoldenrodGateRandyAskTakeThisMonToMyFriendText:
-	text "Excuse me, kid!"
-	line "Can you do a guy"
-	cont "a favor?"
+	text "Excuse me, kid! Can you do a"
+	line "guy a favor?"
 
-	para "Can you take this"
-	line "#mon with Mail"
-	cont "to my friend?"
+	para "Can you take this #mon with"
+	line "Mail to my friend?"
 
 	para "He's on Route 31."
 	done
 
 Route35GoldenrodGateRandyThanksText:
-	text "You will? Perfect!"
-	line "Thanks, kid!"
+	text "You will? Perfect! Thanks, kid!"
 
-	para "My pal's a chubby"
-	line "guy who snoozes"
-	cont "all the time."
+	para "My pal's a chubby guy who"
+	line "snoozes all the time."
 
-	para "You'll recognize"
-	line "him right away!"
+	para "You'll recognize him right away!"
 	done
 
 Route35GoldenrodGatePlayerReceivedAMonWithMailText:
-	text "<PLAYER> received a"
-	line "#mon with Mail."
+	text "<PLAYER> received a #mon"
+	line "with Mail."
 	done
 
 
 
 
 Route35GoldenrodGateRandySomethingForYourTroubleText:
-	text "Thanks, kid! You"
-	line "made the delivery"
-	cont "for me!"
+	text "Thanks, kid! You made the"
+	line "delivery for me!"
 
-	para "Here's something"
-	line "for your trouble!"
+	para "Here's something for your"
+	line "trouble!"
 	done
 
 Route35GoldenrodGateRandyMyPalWasSnoozingRightText:
-	text "My pal was snooz-"
-	line "ing, right? Heh,"
-	cont "what'd I say?"
+	text "My pal was snoozing, right?"
+	line "Heh, what'd I say?"
 	done
 
 
 
 Route35GoldenrodGateFisherText:
-	text "I wonder how many"
-	line "kinds of #mon"
-
-	para "there are in the"
-	line "world."
+	text "I wonder how many kinds of"
+	line "#mon there are in the world."
 
 	para "Three years ago,"
-	line "Prof.Oak said that"
 
-	para "there were 150"
-	line "different kinds."
+	para "Prof.Oak said that there were"
+	line "150 different kinds."
 	done

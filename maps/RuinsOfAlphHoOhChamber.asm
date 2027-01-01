@@ -113,9 +113,6 @@ MapRuinsofAlphHoOhChamberSignpost4Script:
 	endtext
 
 RuinsOfAlphHoOhChamberDescriptionText:
-	text "A #mon that"
-	line "flew gracefully on"
-
-	para "rainbow-colored"
-	line "wings."
+	text "A #mon that flew gracefully"
+	line "on rainbow-colored wings."
 	done

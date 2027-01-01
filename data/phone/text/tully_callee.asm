@@ -4,8 +4,7 @@ TullyAnswerPhoneText:
 	text_ram wStringBuffer3
 	text "…"
 
-	para "Oh, Good morning,"
-	line "<PLAYER>."
+	para "Oh, Good morning, <PLAYER>."
 	done
 
 TullyAnswerPhoneDayText:
@@ -14,8 +13,7 @@ TullyAnswerPhoneDayText:
 	text_ram wStringBuffer3
 	text "…"
 
-	para "That voice…"
-	line "<PLAYER>, right?"
+	para "That voice… <PLAYER>, right?"
 	done
 
 TullyAnswerPhoneNiteText:
@@ -24,8 +22,7 @@ TullyAnswerPhoneNiteText:
 	text_ram wStringBuffer3
 	text "…"
 
-	para "This must be"
-	line "<PLAYER>!"
+	para "This must be <PLAYER>!"
 	done
 
 TullyGreetText:
@@ -34,8 +31,8 @@ TullyGreetText:
 	text_ram wStringBuffer3
 	text " here…"
 
-	para "Good morning! The"
-	line "weather's great!"
+	para "Good morning! The weather's"
+	line "great!"
 	done
 
 TullyGreetDayText:
@@ -44,8 +41,7 @@ TullyGreetDayText:
 	text_ram wStringBuffer3
 	text " here…"
 
-	para "What a perfect day"
-	line "for fishing!"
+	para "What a perfect day for fishing!"
 	done
 
 TullyGreetNiteText:
@@ -54,14 +50,12 @@ TullyGreetNiteText:
 	text_ram wStringBuffer3
 	text " here…"
 
-	para "It's a great night"
-	line "for fishing!"
+	para "It's a great night for fishing!"
 	done
 
 TullyGenericText:
-	text "How's your trip"
-	line "coming along?"
+	text "How's your trip coming along?"
 
-	para "I can't complain"
-	line "about my fishing!"
+	para "I can't complain about my"
+	line "fishing!"
 	done

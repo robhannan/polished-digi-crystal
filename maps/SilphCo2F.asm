@@ -39,58 +39,46 @@ SilphCo2FEmployee1Script:
 	endtext
 
 .Text1:
-	text "You traveled here"
-	line "from Johto?"
+	text "You traveled here from Johto?"
 
-	para "Since you came"
-	line "such a long way,"
-
-	para "have this neat"
-	line "little souvenir."
+	para "Since you came such a long way,"
+	line "have this neat little souvenir."
 	done
 
 .Text2:
-	text "It's Silph Co.'s"
-	line "latest product."
+	text "It's Silph Co.'s latest product."
 
-	para "It's not for sale"
-	line "anywhere yet."
+	para "It's not for sale anywhere yet."
 	done
 
 SilphCo2FSilphEmployee2Text:
-	text "We used to use"
-	line "teleporters to get"
+	text "We used to use teleporters to"
+	line "get around,"
 
-	para "around, but they"
-	line "were disabled."
+	para "but they were disabled."
 
-	para "Good thing I'm on"
-	line "the second floor!"
+	para "Good thing I'm on the second"
+	line "floor!"
 	done
 
 SilphCo2FScientist1Text:
-	text "We're always work-"
-	line "ing on new TMs."
+	text "We're always working on"
+	line "new TMs."
 
-	para "Some have been"
-	line "discontinued, but"
+	para "Some have been discontinued,"
+	line "but others are so popular"
 
-	para "others are so pop-"
-	line "ular that they"
-
-	para "haven't changed in"
+	para "that they haven't changed in"
 	line "over 30 years!"
 	done
 
 SilphCo2FScientist2Text:
-	text "I'm coding! Don't"
-	line "break my concen-"
-	cont "tration!"
+	text "I'm coding! Don't break"
+	line "my concentration!"
 	done
 
 SilphCo2FDeptSignText:
-	text "Silph Co. 2F"
-	line "Software Dev."
+	text "Silph Co. 2F Software Dev."
 	done
 
 SilphCo2FPrinterText:

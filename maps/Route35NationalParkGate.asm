@@ -176,11 +176,10 @@ Route35NationalParkGateOfficerScript:
 Route35NationalParkGate_NoContestToday:
 	jumpthistextfaceplayer
 
-	text "We hold Contests"
-	line "regularly in the"
+	text "We hold Contests regularly in"
+	line "the park."
 
-	para "park. You should"
-	line "give it a shot."
+	para "You should give it a shot."
 	done
 
 Route35NationalParkGatePlayerApproachOfficer1Movement:
@@ -217,177 +216,144 @@ Route35NationalParkGateTutorCharmScript:
 .TutorRefused
 	jumpthisopenedtext
 
-	text "Aw, I guess your"
-	line "#mon are cute"
-	cont "enough,"
+	text "Aw, I guess your #mon are"
+	line "cute enough,"
 
-	para "but they still"
-	line "could be cuter!"
+	para "but they still could be cuter!"
 	done
 
 .NoSilverLeaf
 	jumpthisopenedtext
 
-	text "Sorry, but I can't"
-	line "teach the move"
+	text "Sorry,"
 
-	para "unless you have a"
-	line "a Silver Leaf."
+	para "but I can't teach the move"
+	line "unless you have a a Silver Leaf."
 	done
 
 .TeachMove
 	takeitem SILVER_LEAF
 	jumpthisopenedtext
 
-	text "Your #mon is"
-	line "cuter already!"
+	text "Your #mon is cuter already!"
 	done
 
 Route35NationalParkGateOfficer1AskToParticipateText:
 	text "Today's "
 	text_ram wStringBuffer3
 	text "."
-	line "That means the"
 
-	para "Bug-Catching Con-"
-	line "test is on today."
+	para "That means the Bug-Catching"
+	line "Contest is on today."
 
-	para "The rules are sim-"
-	line "ple."
+	para "The rules are simple."
 
-	para "Using one of your"
-	line "#mon, catch a"
+	para "Using one of your #mon, catch"
+	line "a bug #mon to be judged."
 
-	para "bug #mon to be"
-	line "judged."
-
-	para "Would you like to"
-	line "give it a try?"
+	para "Would you like to give it a try?"
 	done
 
 Route35NationalParkGateOfficer1GiveParkBallsText:
-	text "Here are the Park"
-	line "Balls for the"
-	cont "Contest."
+	text "Here are the Park Balls for"
+	line "the Contest."
 	done
 
 Route35NationalParkGatePlayerReceivedParkBallsText:
-	text "<PLAYER> gained"
-	line "{d:BUG_CONTEST_BALLS} Park Balls."
+	text "<PLAYER> gained {d:BUG_CONTEST_BALLS} Park Balls."
 	done
 
 Route35NationalParkGateOfficer1ExplainsRulesText:
-	text "The person who"
-	line "gets the strong-"
-	cont "est bug #mon"
-	cont "is the winner."
+	text "The person who gets the"
+	line "strongest bug #mon is"
+	cont "the winner."
 
-	para "You have {d:BUG_CONTEST_MINUTES}"
-	line "minutes."
+	para "You have {d:BUG_CONTEST_MINUTES} minutes."
 
-	para "If you run out of"
-	line "Park Balls, you're"
-	cont "done."
+	para "If you run out of Park Balls,"
+	line "you're done."
 
-	para "You can keep the"
-	line "last #mon you"
-	cont "catch as your own."
+	para "You can keep the last #mon"
+	line "you catch as your own."
 
-	para "Go out and catch"
-	line "the strongest bug"
-
-	para "#mon you can"
-	line "find!"
+	para "Go out and catch the strongest"
+	line "bug #mon you can find!"
 	done
 
 Route35NationalParkGateOfficer1AskToUseFirstMonText:
 	text "Uh-oh…"
 
-	para "You have more than"
-	line "one #mon."
+	para "You have more than one #mon."
 
 	para "You'll have to use"
 	line ""
 	text_ram wStringBuffer3
-	text ", the"
+	text ","
 
-	para "first #mon in"
-	line "your party."
+	para "the first #mon in your party."
 
-	para "Is that OK with"
-	line "you?"
+	para "Is that OK with you?"
 	done
 
 Route35NationalParkGateOfficer1WellHoldYourMonText:
-	text "Fine, we'll hold"
-	line "your other #mon"
-	cont "while you compete."
+	text "Fine, we'll hold your other"
+	line "#mon while you compete."
 	done
 
 Route35NationalParkGatePlayersMonLeftWithHelperText:
-	text "<PLAYER>'s #mon"
-	line "were left with the"
-	cont "Contest Helper."
+	text "<PLAYER>'s #mon were left"
+	line "with the Contest Helper."
 	done
 
 Route35NationalParkGateOfficer1ChooseMonAndComeBackText:
-	text "Please choose the"
-	line "#mon to be used"
+	text "Please choose the #mon to be"
+	line "used in the Contest,"
 
-	para "in the Contest,"
-	line "then come see me."
+	para "then come see me."
 	done
 
 Route35NationalParkGateOfficer1TakePartInFutureText:
-	text "OK. We hope you'll"
-	line "take part in the"
-	cont "future."
+	text "OK. We hope you'll take part in"
+	line "the future."
 	done
 
 Route35NationalParkGateOfficer1FirstMonCantBattleText:
 	text "Uh-oh…"
-	line "The first #mon"
 
-	para "in your party"
+	para "The first #mon in your party"
 	line "can't battle."
 
-	para "Please switch it"
-	line "with the #mon"
+	para "Please switch it with the"
+	line "#mon you want to use,"
 
-	para "you want to use,"
-	line "then come see me."
+	para "then come see me."
 	done
 
 Route35NationalParkGateOfficer1MakeRoomText:
 	text "Uh-oh…"
-	line "Both your party"
 
-	para "and your PC Box"
-	line "are full."
+	para "Both your party and your PC"
+	line "Box are full."
 
-	para "You have no room"
-	line "to put the bug"
-	cont "#mon you catch."
+	para "You have no room to put the"
+	line "bug #mon you catch."
 
-	para "Please make room"
-	line "in your party or"
+	para "Please make room in your party"
+	line "or your PC Box,"
 
-	para "your PC Box, then"
-	line "come see me."
+	para "then come see me."
 	done
 
 Route35NationalParkGateOfficer1EggAsFirstMonText:
 	text "Uh-oh…"
-	line "You have an Egg as"
 
-	para "the first #mon"
-	line "in your party."
+	para "You have an Egg as the first"
+	line "#mon in your party."
 
-	para "Please switch it"
-	line "with the #mon"
+	para "Please switch it with the"
+	line "#mon you want to use,"
 
-	para "you want to use,"
-	line "then come see me."
+	para "then come see me."
 	done
 
 Route35NationalParkGateOfficer1WantToFinishText:
@@ -397,88 +363,71 @@ Route35NationalParkGateOfficer1WantToFinishText:
 	text_plural
 	text " left."
 
-	para "Do you want to"
-	line "finish now?"
+	para "Do you want to finish now?"
 	done
 
 Route35NationalParkGateOfficer1WaitAtNorthGateText:
-	text "OK. Please wait at"
-	line "the North Gate for"
+	text "OK. Please wait at the"
+	line "North Gate"
 
-	para "the announcement"
-	line "of the winners."
+	para "for the announcement of"
+	line "the winners."
 	done
 
 Route35NationalParkGateOfficer1OkGoFinishText:
-	text "OK. Please get"
-	line "back outside and"
-	cont "finish up."
+	text "OK. Please get back outside and"
+	line "finish up."
 	done
 
 Route35NationalParkGateOfficer1ContestIsOverText:
-	text "Today's Contest is"
-	line "over. We hope you"
+	text "Today's Contest is over."
 
-	para "will participate"
-	line "in the future."
+	para "We hope you will participate in"
+	line "the future."
 	done
 
 Route35NationalParkGateYoungsterText:
-	text "When is the next"
-	line "Bug-Catching Con-"
-	cont "test going to be?"
+	text "When is the next Bug-Catching"
+	line "Contest going to be?"
 	done
 
 BugCatchingContestExplanationText:
-	text "The Bug-Catching"
-	line "Contest is held on"
+	text "The Bug-Catching Contest is"
+	line "held on Tuesday,"
 
-	para "Tuesday, Thursday"
-	line "and Saturday."
+	para "Thursday and Saturday."
 
-	para "Not only do you"
-	line "earn a prize just"
+	para "Not only do you earn a prize"
+	line "just for participating,"
 
-	para "for participating,"
-	line "you also get to"
-
-	para "keep the bug"
+	para "you also get to keep the bug"
 	line "#mon you may"
 
-	para "have at the end of"
-	line "the contest."
+	para "have at the end of the contest."
 	done
 
 Route35NationalParkGatePokefanFText:
-	text "Many #mon come"
-	line "to National Park"
+	text "Many #mon come to National"
+	line "Park with their trainers,"
 
-	para "with their"
-	line "trainers,"
+	para "and they're all so, so cute!"
 
-	para "and they're all"
-	line "so, so cute!"
-
-	para "Yes, the Bug"
-	line "#mon too!"
+	para "Yes, the Bug #mon too!"
 	done
 
 Text_Route35NationalParkGateTutorCharm:
-	text "I can make your"
-	line "#mon cuter with"
-	cont "the move Charm."
+	text "I can make your #mon cuter"
+	line "with the move Charm."
 
-	para "Even opposing"
-	line "#mon won't want"
+	para "Even opposing #mon"
+	line "won't want"
 
-	para "to hit it as"
-	line "hard afterwards!"
+	para "to hit it as hard afterwards!"
 	done
 
 Text_Route35NationalParkGateTutorQuestion:
-	text "I just need a"
-	line "Silver Leaf, so"
+	text "I just need a Silver Leaf,"
 
-	para "can I teach Charm?"
+	para "so can I teach Charm?"
 	line "Pretty please?"
 	done

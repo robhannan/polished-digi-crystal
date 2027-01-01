@@ -79,21 +79,18 @@ Route3CableCarGateReceptionistScript:
 	end
 
 .ReadyToGoUpText:
-	text "The cable car is"
-	line "ready to go up."
+	text "The cable car is ready to go up."
 
-	para "Would you like"
-	line "to be on it?"
+	para "Would you like to be on it?"
 	done
 
 .AnotherTimeText:
-	text "Please ride with"
-	line "us another time."
+	text "Please ride with us another"
+	line "time."
 	done
 
 .StepThisWayText:
-	text "Please step this"
-	line "way."
+	text "Please step this way."
 	done
 
 .ApproachCableCarMovement:
@@ -123,60 +120,47 @@ Route3CableCarGateNurseScript:
 	special RestartMapMusic
 	jumpthistext
 
-	text "Your #mon"
-	line "are fully healed."
+	text "Your #mon are fully healed."
 	done
 
 .IntroText:
 	text "Hello!"
-	line "Welcome to our"
-	cont "#mon Ce--"
+	line "Welcome to our #mon Ce--"
 
-	para "Oops! Sorry,"
-	line "force of habit."
+	para "Oops! Sorry, force of habit."
 
-	para "This used to be"
-	line "the #mon Center"
-	cont "where I worked."
+	para "This used to be the #mon"
+	line "Center where I worked."
 
-	para "It's a cable car"
-	line "station now,"
-	cont "but even so,"
+	para "It's a cable car station now, but"
+	line "even so,"
 	prompt
 
 .HealText:
-	text "I can heal your"
-	line "#mon to perfect"
-	cont "health."
+	text "I can heal your #mon to"
+	line "perfect health."
 	done
 
 Route3CableCarGatePokefanMText:
-	text "A few years ago"
-	line "I sold a weird-"
+	text "A few years ago I sold a weird-"
+	line "colored Swimmon to this boy…"
 
-	para "colored Swimmon"
-	line "to this boy…"
+	para "I thought there was something"
+	line "wrong with it."
 
-	para "I thought there"
-	line "was something"
-	cont "wrong with it."
+	para "Turns out it was a rare"
+	line "shiny #mon!"
 
-	para "Turns out it was"
-	line "a rare shiny"
-	cont "#mon!"
-
-	para "I could have made"
-	line "a lot more money!"
+	para "I could have made a lot"
+	line "more money!"
 	done
 
 Route3CableCarGateYoungsterText:
-	text "Many trainers are"
-	line "on the mountain."
+	text "Many trainers are on the"
+	line "mountain."
 
-	para "Many wild #mon"
-	line "too."
+	para "Many wild #mon too."
 
-	para "You never know who"
-	line "or what you'll en-"
-	cont "counter."
+	para "You never know who or what"
+	line "you'll encounter."
 	done

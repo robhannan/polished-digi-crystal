@@ -25,25 +25,22 @@ Route7_MapScriptHeader:
 GenericTrainerBreederCarlene:
 	generictrainer BREEDER, CARLENE, EVENT_BEAT_BREEDER_CARLENE, .SeenText, .BeatenText
 
-	text "I make my Smeargle"
-	line "Sketch a move,"
+	text "I make my Smeargle Sketch"
+	line "a move,"
 
-	para "then breed it"
-	line "to pass the move"
-	cont "down!"
+	para "then breed it to pass the"
+	line "move down!"
 
 	para "Isn't that smart?"
 	done
 
 .SeenText:
-	text "My team is bred"
-	line "to handle any"
-	cont "situation!"
+	text "My team is bred to handle"
+	line "any situation!"
 	done
 
 .BeatenText:
-	text "We couldn't"
-	line "handle you!"
+	text "We couldn't handle you!"
 	done
 
 Route7Snorlax:
@@ -52,8 +49,7 @@ Route7Snorlax:
 	iftruefwd .Awake
 	jumpthisopenedtext
 
-	text "Snorlax is snoring"
-	line "peacefully…"
+	text "Snorlax is snoring peacefully…"
 	done
 
 .Awake:
@@ -70,9 +66,8 @@ Route7Snorlax:
 	end
 
 .AwakeText:
-	text "The D-Terminal was"
-	line "placed near the"
-	cont "sleeping Snorlax…"
+	text "The D-Terminal was placed near"
+	line "the sleeping Snorlax…"
 
 	para "…"
 
@@ -82,17 +77,14 @@ Route7Snorlax:
 Route7UndergroundPathSignText:
 	text "What's this flyer?"
 
-	para "“Uncouth trainers"
-	line "have been holding"
+	para "“Uncouth trainers have been"
+	line "holding battles"
 
-	para "battles in the"
-	line "Underground Path."
+	para "in the Underground Path."
 
-	para "Because of rising"
-	line "complaints by lo-"
-	cont "cal residents, the"
-	cont "Underground Path"
-	cont "has been sealed"
+	para "Because of rising complaints by"
+	line "local residents, the Underground"
+	cont "Path has been sealed"
 	cont "indefinitely.”"
 
 	para "-- Celadon Police"

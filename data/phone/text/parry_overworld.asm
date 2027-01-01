@@ -1,73 +1,61 @@
 ParryAskNumber1Text:
-	text "Sheesh, the way"
-	line "you attacked! That"
+	text "Sheesh, the way you attacked!"
+	line "That was something!"
 
-	para "was something! We"
-	line "should meet again!"
+	para "We should meet again!"
 
-	para "How about giving"
-	line "me your number?"
+	para "How about giving me your"
+	line "number?"
 	done
 
 ParryAskNumber2Text:
-	text "So you want to"
-	line "register my phone"
+	text "So you want to register my"
+	line "phone number"
 
-	para "number for a re-"
-	line "match, huh?"
+	para "for a rematch, huh?"
 	done
 
 ParryNumberAcceptedText:
-	text "I'll call you"
-	line "whenever I feel"
-	cont "like battling!"
+	text "I'll call you whenever I feel"
+	line "like battling!"
 	done
 
 ParryNumberDeclinedText:
 	text "No? That's fine."
 
-	para "A definite no is"
-	line "easy to take!"
+	para "A definite no is easy to take!"
 
-	para "I'll be right here"
-	line "when you're ready"
-	cont "for a rematch."
+	para "I'll be right here when you're"
+	line "ready for a rematch."
 	done
 
 ParryPhoneFullText:
-	text "Oh? There's no"
-	line "room to register"
-	cont "my phone number."
+	text "Oh? There's no room to register"
+	line "my phone number."
 	done
 
 ParryRematchText:
-	text "Hey, here comes"
-	line "the kid! Let's go!"
+	text "Hey, here comes the kid!"
+	line "Let's go!"
 
-	para "Ready for my usual"
-	line "no-brainer, all-"
-	cont "out offense?"
+	para "Ready for my usual no-brainer,"
+	line "all-out offense?"
 	done
 
 ParryPackFullText:
-	text "Your Bag looks"
-	line "stuffed full!"
+	text "Your Bag looks stuffed full!"
 
-	para "You can't have"
-	line "this now."
+	para "You can't have this now."
 	done
 
 ParryRematchGiftText:
-	text "Well, you're"
-	line "special all right."
+	text "Well, you're special all right."
 
-	para "If only I'd begun"
-	line "#mon when I was"
-	cont "a tad younger…"
+	para "If only I'd begun #mon when I"
+	line "was a tad younger…"
 
-	para "I want you to work"
-	line "and succeed for"
+	para "I want you to work and succeed"
+	line "for the both of us."
 
-	para "the both of us."
-	line "So take this, OK?"
+	para "So take this, OK?"
 	done

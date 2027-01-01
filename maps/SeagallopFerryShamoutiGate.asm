@@ -119,30 +119,26 @@ SeagallopFerryShamoutiGateSailorArrive2MovementData:
 	step_end
 
 SeagallopFerryShamoutiWhichIslandText:
-	text "Welcome back!"
-	line "Where to now?"
+	text "Welcome back! Where to now?"
 	done
 
 SeagallopFerryShamoutiToVermilionQuestionText:
-	text "Ready to head back"
-	line "to Vermilion City?"
+	text "Ready to head back to"
+	line "Vermilion City?"
 	done
 
 SeagallopFerryShamoutiDepartureText:
 	text "All right!"
 
-	para "All aboard the"
-	line "Seagallop Ferry!"
+	para "All aboard the Seagallop Ferry!"
 	done
 
 SeagallopFerryShamoutiIslandRefusedText:
-	text "I'll be waiting"
-	line "right here."
+	text "I'll be waiting right here."
 	done
 
 SeagallopFerryShamoutiGateTwinText:
-	text "I'm here to greet"
-	line "the tourists."
+	text "I'm here to greet the tourists."
 
 	para "Have a nice stay!"
 	done

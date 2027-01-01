@@ -1,201 +1,161 @@
 NurseMornText:
-	text "Good morning!"
-	line "Welcome to our"
-	cont "#mon Center."
+	text "Good morning! Welcome to our"
+	line "#mon Center."
 	done
 
 NurseDayText:
 	text "Hello!"
-	line "Welcome to our"
-	cont "#mon Center."
+	line "Welcome to our #mon Center."
 	done
 
 NurseEveText:
-	text "Good evening!"
-	line "Welcome to our"
-	cont "#mon Center."
+	text "Good evening! Welcome to our"
+	line "#mon Center."
 	done
 
 NurseNiteText:
-	text "Good evening!"
-	line "You're out late."
+	text "Good evening! You're out late."
 
-	para "Welcome to our"
-	line "#mon Center."
+	para "Welcome to our #mon Center."
 	done
 
 PokeComNurseMornText:
 	text "Good morning!"
 
-	para "This is the #-"
-	line "mon Communication"
+	para "This is the #mon"
+	line "Communication"
 
-	para "Center--or the"
-	line "#Com Center."
+	para "Center--or the #Com Center."
 	done
 
 PokeComNurseDayText:
 	text "Hello!"
 
-	para "This is the #-"
-	line "mon Communication"
+	para "This is the #mon"
+	line "Communication"
 
-	para "Center--or the"
-	line "#Com Center."
+	para "Center--or the #Com Center."
 	done
 
 PokeComNurseEveText:
 	text "Good evening!"
 
-	para "This is the #-"
-	line "mon Communication"
+	para "This is the #mon"
+	line "Communication"
 
-	para "Center--or the"
-	line "#Com Center."
+	para "Center--or the #Com Center."
 	done
 
 PokeComNurseNiteText:
-	text "Good to see you"
-	line "working so late."
+	text "Good to see you working"
+	line "so late."
 
-	para "This is the #-"
-	line "mon Communication"
+	para "This is the #mon"
+	line "Communication"
 
-	para "Center--or the"
-	line "#Com Center."
+	para "Center--or the #Com Center."
 	done
 
 NurseAskHealText:
-	text "We can heal your"
-	line "#mon to perfect"
-	cont "health."
+	text "We can heal your #mon to"
+	line "perfect health."
 
-	para "Shall we heal your"
-	line "#mon?"
+	para "Shall we heal your #mon?"
 	done
 
 NurseTrainerStarText:
-	text "We can heal your"
-	line "#mon to perfect"
-	cont "health."
+	text "We can heal your #mon to"
+	line "perfect health."
 
 	para "Shall we…"
 
-	para "Th-that Trainer"
-	line "Card!"
+	para "Th-that Trainer Card!"
 
-	para "That wonderful"
-	line "shade! And that"
-	cont "shiny star!"
+	para "That wonderful shade! And that"
+	line "shiny star!"
 
-	para "You're an impres-"
-	line "sive Trainer."
+	para "You're an impressive Trainer."
 
-	para "Please, <PLAYER>,"
-	line "may I heal your"
-	cont "#mon?"
+	para "Please, <PLAYER>, may I heal"
+	line "your #mon?"
 	done
 
 NurseTheUsualText:
-	text "Great to see you"
-	line "again, <PLAYER>!"
+	text "Great to see you again,"
+	line "<PLAYER>!"
 
-	para "You want the"
-	line "usual, right?"
+	para "You want the usual, right?"
 	done
 
 NurseTakePokemonText:
-	text "OK, may I see your"
-	line "#mon?"
+	text "OK, may I see your #mon?"
 	done
 
 NurseReturnPokemonText:
-	text "Thank you for"
-	line "waiting."
+	text "Thank you for waiting."
 
-	para "Your #mon are"
-	line "fully healed."
+	para "Your #mon are fully healed."
 	done
 
 NurseGoodbyeText:
-	text "We hope to see you"
-	line "again."
+	text "We hope to see you again."
 	done
 
 NursePokerusText:
-	text "Your #mon"
-	line "appear to be"
+	text "Your #mon appear to be"
+	line "infected by tiny life forms."
 
-	para "infected by tiny"
-	line "life forms."
+	para "Your #mon are healthy and"
+	line "seem to be fine."
 
-	para "Your #mon are"
-	line "healthy and seem"
-	cont "to be fine."
-
-	para "But we can't tell"
-	line "you anything more"
-
-	para "at a #mon"
-	line "Center."
+	para "But we can't tell you anything"
+	line "more at a #mon Center."
 	done
 
 PokeComNursePokerusText:
-	text "Your #mon"
-	line "appear to be"
+	text "Your #mon appear to be"
+	line "infected by tiny life forms."
 
-	para "infected by tiny"
-	line "life forms."
+	para "Your #mon are healthy and"
+	line "seem to be fine."
 
-	para "Your #mon are"
-	line "healthy and seem"
-	cont "to be fine."
-
-	para "But we can't tell"
-	line "you anything more."
+	para "But we can't tell you anything"
+	line "more."
 	done
 
 DifficultBookshelfText:
-	text "It's full of"
-	line "difficult books."
+	text "It's full of difficult books."
 	done
 
 PictureBookshelfText:
-	text "A whole collection"
-	line "of #mon picture"
-	cont "books!"
+	text "A whole collection of #mon"
+	line "picture books!"
 	done
 
 MagazineBookshelfText:
 	text "#mon magazines…"
-	line "#mon Pal,"
 
-	para "#mon Handbook,"
+	para "#mon Pal, #mon Handbook,"
 	line "#mon Graph…"
 	done
 
 TeamRocketOathText:
 	text "Team Rocket Oath"
 
-	para "Steal #mon for"
-	line "profit!"
+	para "Steal #mon for profit!"
 
-	para "Exploit #mon"
-	line "for profit!"
+	para "Exploit #mon for profit!"
 
-	para "All #mon exist"
-	line "for the glory of"
-	cont "Team Rocket!"
+	para "All #mon exist for the glory"
+	line "of Team Rocket!"
 	done
 
 IncenseBurnerText:
-	text "It's an incense"
-	line "burner!"
+	text "It's an incense burner!"
 	done
 
 MerchandiseShelfText:
-	text "Lots of #mon"
-	line "merchandise!"
+	text "Lots of #mon merchandise!"
 	done
 
 TownMapText:
@@ -207,8 +167,7 @@ DiplomaText:
 	done
 
 WindowText:
-	text "My reflection!"
-	line "Lookin' good!"
+	text "My reflection! Lookin' good!"
 	done
 
 TVText:
@@ -220,8 +179,8 @@ WrongSideText:
 	done
 
 RadioOffAirText:
-	text "The radio is just"
-	line "playing static…"
+	text "The radio is just playing"
+	line "static…"
 	done
 
 RefrigeratorText:
@@ -237,8 +196,7 @@ StoveText:
 	done
 
 TrashCanText:
-	text "There's nothing in"
-	line "here…"
+	text "There's nothing in here…"
 	done
 
 PokeCenterSignText:
@@ -247,60 +205,55 @@ PokeCenterSignText:
 	done
 
 MartSignText:
-	text "For All Your"
-	line "#mon Needs"
+	text "For All Your #mon Needs"
 
 	para "#mon Mart"
 	done
 
 ContestResults_ReadyToJudgeText:
-	text "We will now judge"
-	line "the #mon you've"
-	cont "caught."
+	text "We will now judge the #mon"
+	line "you've caught."
 
 	para "……"
 	line "……"
 
-	para "We have chosen the"
-	line "winners!"
+	para "We have chosen the winners!"
 
-	para "Are you ready for"
-	line "this?"
+	para "Are you ready for this?"
 	done
 
 ContestResults_PlayerWonAPrizeText:
 	text "<PLAYER>, the No."
 	text_ram wStringBuffer3
-	line "finisher, wins"
-	cont ""
+	text " finisher,"
+	line "wins "
 	text_ram wStringBuffer4
 	text "!"
 	done
 
 ContestResults_JoinUsNextTimeText:
-	text "Please join us for"
-	line "the next Contest!"
+	text "Please join us for the"
+	line "next Contest!"
 	done
 
 ContestResults_ConsolationPrizeText:
-	text "Everyone else gets"
-	line "a "
+	text "Everyone else gets a"
+	line ""
 	text_ram wStringBuffer4
 	text " as a"
 	cont "consolation prize!"
 	done
 
 ContestResults_DidNotWinText:
-	text "We hope you do"
-	line "better next time."
+	text "We hope you do better"
+	line "next time."
 	done
 
 ContestResults_ReturnPartyText:
-	text "We'll return the"
-	line "#mon we kept"
+	text "We'll return the #mon we kept"
+	line "for you."
 
-	para "for you."
-	line "Here you go!"
+	para "Here you go!"
 	done
 
 ContestResults_PartyFullText:
@@ -319,44 +272,36 @@ GymStatue_CityGymText:
 	done
 
 GymStatue_WinningTrainersText:
-	text "Winning Trainers:"
-	line "<RIVAL>"
+	text "Winning Trainers: <RIVAL>"
 	done
 
 GymStatue_TwoWinningTrainersText:
-	text "Winning Trainers:"
-	line "<RIVAL>"
-	cont "<PLAYER>"
+	text "Winning Trainers: <RIVAL>"
+	line "<PLAYER>"
 	done
 
 GymStatue_ThreeWinningTrainersText:
-	text "Winning Trainers:"
-	line "<RIVAL>"
-	cont "<PLAYER>"
+	text "Winning Trainers: <RIVAL>"
+	line "<PLAYER>"
 	cont "Lyra"
 	done
 
 CoinVendor_WelcomeText:
-	text "Welcome to the"
-	line "Game Corner."
+	text "Welcome to the Game Corner."
 	done
 
 CoinVendor_NoCoinCaseText:
-	text "Do you need game"
-	line "coins?"
+	text "Do you need game coins?"
 
-	para "Oh, you don't have"
-	line "a Coin Case for"
-	cont "your coins."
+	para "Oh, you don't have a Coin Case"
+	line "for your coins."
 	done
 
 CoinVendor_IntroText:
-	text "Do you need some"
-	line "game coins?"
+	text "Do you need some game coins?"
 
-	para "It costs ¥1000 for"
-	line "50 coins. Do you"
-	cont "want some?"
+	para "It costs ¥1000 for 50 coins. Do"
+	line "you want some?"
 	done
 
 CoinVendor_Buy50CoinsText:
@@ -365,56 +310,44 @@ CoinVendor_Buy50CoinsText:
 	done
 
 CoinVendor_Buy500CoinsText:
-	text "Thank you! Here"
-	line "are 500 coins."
+	text "Thank you! Here are 500 coins."
 	done
 
 CoinVendor_NotEnoughMoneyText:
-	text "You don't have"
-	line "enough money."
+	text "You don't have enough money."
 	done
 
 CoinVendor_CoinCaseFullText:
-	text "Whoops! Your Coin"
-	line "Case is full."
+	text "Whoops! Your Coin Case is full."
 	done
 
 CoinVendor_CancelText:
-	text "No coins for you?"
-	line "Come again!"
+	text "No coins for you? Come again!"
 	done
 
 BugContestPrizeNoRoomText:
-	text "Oh? Your Bag is"
-	line "full."
+	text "Oh? Your Bag is full."
 
-	para "We'll keep this"
-	line "for you today, so"
+	para "We'll keep this for you today,"
 
-	para "come back when you"
-	line "make room for it."
+	para "so come back when you make"
+	line "room for it."
 	done
 
 HappinessText3:
-	text "Wow! You and your"
-	line "#mon are really"
-	cont "close!"
+	text "Wow! You and your #mon are"
+	line "really close!"
 	done
 
 HappinessText2:
-	text "#mon get more"
-	line "friendly if you"
-
-	para "spend time with"
-	line "them."
+	text "#mon get more friendly if you"
+	line "spend time with them."
 	done
 
 HappinessText1:
-	text "You haven't tamed"
-	line "your #mon."
+	text "You haven't tamed your #mon."
 
-	para "If you aren't"
-	line "nice, it'll pout."
+	para "If you aren't nice, it'll pout."
 	done
 
 RegisteredNumber1Text:
@@ -432,8 +365,8 @@ RegisteredNumber2Text:
 	done
 
 VendingMachineText:
-	text "A vending machine!"
-	line "Here's the menu."
+	text "A vending machine! Here's"
+	line "the menu."
 	done
 
 VendingMachineClangText:
@@ -441,30 +374,27 @@ VendingMachineClangText:
 
 	para ""
 	text_ram wStringBuffer3
-	line "popped out."
+	text " popped out."
 	done
 
 VendingMachineScoreText:
 	text "Score! An extra"
 	line ""
 	text_ram wStringBuffer3
-	cont "popped out."
+	text " popped out."
 	done
 
 VendingMachineNoMoneyText:
-	text "Oops, not enough"
-	line "money…"
+	text "Oops, not enough money…"
 	done
 
 VendingMachineNoSpaceText:
-	text "There's no more"
-	line "room for stuff…"
+	text "There's no more room for stuff…"
 	done
 
 HiddenGrottoText:
-	text "Look! You've found"
-	line "a narrow path!"
+	text "Look! You've found a narrow"
+	line "path!"
 
-	para "Will you follow"
-	line "it?"
+	para "Will you follow it?"
 	done

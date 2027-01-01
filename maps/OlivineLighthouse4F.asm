@@ -26,17 +26,13 @@ OlivineLighthouse4F_MapScriptHeader:
 GenericTrainerLassConnie:
 	generictrainer LASS, CONNIE, EVENT_BEAT_LASS_CONNIE, LassConnieSeenText, LassConnieBeatenText
 
-	text "Right. Anybody"
-	line "would be worried"
+	text "Right. Anybody would be worried"
+	line "if their own #mon were hurt."
 
-	para "if their own #-"
-	line "mon were hurt."
+	para "I'll pray for the #mon here,"
 
-	para "I'll pray for the"
-	line "#mon here, so"
-
-	para "Jasmine can come"
-	line "back to the Gym."
+	para "so Jasmine can come back to"
+	line "the Gym."
 	done
 
 TrainerSailorKent:
@@ -49,44 +45,38 @@ SailorKentScript:
 	jumpthistextfaceplayer
 
 	text "Speaking of sick,"
-	line "I've heard there's"
 
-	para "a good Pharmacy in"
-	line "Cianwood."
+	para "I've heard there's a good"
+	line "Pharmacy in Cianwood."
 	done
 
 SailorKentSeenText:
-	text "Jasmine must be"
-	line "worried sick about"
-	cont "the #mon here."
+	text "Jasmine must be worried sick"
+	line "about the #mon here."
 
-	para "She won't even"
-	line "smile these days."
+	para "She won't even smile these days."
 	done
 
 SailorKentBeatenText:
-	text "I can't manage a"
-	line "smile either…"
+	text "I can't manage a smile either…"
 	done
 
 SailorKentFinalText:
-	text "The #mon here"
-	line "is well again."
+	text "The #mon here is well again."
 
-	para "Cianwood Pharmacy"
-	line "lived up to its"
-	cont "reputation!"
+	para "Cianwood Pharmacy lived up to"
+	line "its reputation!"
 	done
 
 LassConnieSeenText:
-	text "Jasmine is this"
-	line "city's Gym Leader."
+	text "Jasmine is this city's Gym"
+	line "Leader."
 
-	para "I mean to bring"
-	line "her back with me."
+	para "I mean to bring her back"
+	line "with me."
 
-	para "Nobody had better"
-	line "get in my way!"
+	para "Nobody had better get in"
+	line "my way!"
 	done
 
 LassConnieBeatenText:

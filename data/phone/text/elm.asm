@@ -1,208 +1,165 @@
 ElmPhoneStartText:
 	text "Hello, <PLAYER>?"
 
-	para "Try not to overdo"
-	line "it."
+	para "Try not to overdo it."
 
-	para "Be sure to heal"
-	line "your #mon if"
-	cont "they are hurt."
+	para "Be sure to heal your #mon if"
+	line "they are hurt."
 	done
 
 ElmPhoneSawMrPokemonText:
 	text "Hello, <PLAYER>?"
 
-	para "Did you meet Mr."
-	line "#mon? Great!"
-	cont "Come back safely!"
+	para "Did you meet Mr. #mon?"
+	line "Great! Come back safely!"
 	done
 
 ElmPhonePokemonStolenText:
-	text "<PLAYER>? I'm very"
-	line "upset now."
+	text "<PLAYER>? I'm very upset now."
 
-	para "We had a #mon"
-	line "stolen from here."
+	para "We had a #mon stolen"
+	line "from here."
 
-	para "How could anyone"
-	line "do that?"
+	para "How could anyone do that?"
 	prompt
 
 ElmPhoneCheckingEggText:
 	text "Hello, <PLAYER>?"
 
-	para "We're checking the"
-	line "Egg now. It does"
+	para "We're checking the Egg now."
 
-	para "appear to be a"
+	para "It does appear to be a"
 	line "#mon Egg."
 	prompt
 
 ElmPhoneAssistantText:
 	text "Hello, <PLAYER>?"
 
-	para "Did you see my"
-	line "assistant? He's at"
+	para "Did you see my assistant?"
 
-	para "the #mon Center"
-	line "in Violet City."
+	para "He's at the #mon Center in"
+	line "Violet City."
 	done
 
 ElmPhoneEggUnhatchedText:
 	text "Hello, <PLAYER>?"
 
-	para "How's the Egg? Has"
-	line "anything changed?"
+	para "How's the Egg? Has anything"
+	line "changed?"
 
-	para "If anything hap-"
-	line "pens, please call."
+	para "If anything happens, please call."
 	prompt
 
 ElmPhoneEggHatchedText:
-	text "Hello, <PLAYER>?"
-	line "How is the Egg?"
+	text "Hello, <PLAYER>? How is"
+	line "the Egg?"
 
-	para "What? It hatched?"
-	line "Wow! What kind of"
-	cont "#mon is it?"
+	para "What? It hatched? Wow! What"
+	line "kind of #mon is it?"
 
-	para "Please come show"
-	line "me now!"
+	para "Please come show me now!"
 	prompt
 
 ElmPhoneDiscovery1Text:
 	text "Hello, <PLAYER>?"
 
-	para "I just made a new"
-	line "discovery."
+	para "I just made a new discovery."
 
-	para "The time it takes"
-	line "for an Egg to"
-
-	para "hatch depends on"
-	line "the #mon."
+	para "The time it takes for an Egg to"
+	line "hatch depends on the #mon."
 	prompt
 
 ElmPhoneDiscovery2Text:
 	text "Hello, <PLAYER>?"
 
-	para "It's still a"
-	line "mystery what kinds"
+	para "It's still a mystery what kinds"
+	line "of moves hatched #mon have."
 
-	para "of moves hatched"
-	line "#mon have."
-
-	para "We're investigat-"
-	line "ing that now."
+	para "We're investigating that now."
 	prompt
 
 ElmPhonePokerusText:
 	text "Hello, <PLAYER>?"
 
-	para "I discovered an"
-	line "odd thing."
+	para "I discovered an odd thing."
 
-	para "Apparently there's"
-	line "something called"
+	para "Apparently there's something"
+	line "called #rus"
 
-	para "#rus that in-"
-	line "fects #mon."
+	para "that infects #mon."
 
-	para "Yes, it's like a"
-	line "virus, so it's"
-	cont "called #rus."
+	para "Yes, it's like a virus, so it's"
+	line "called #rus."
 
-	para "It multiplies fast"
-	line "and infects other"
+	para "It multiplies fast and infects"
+	line "other #mon too."
 
-	para "#mon too. When"
-	line "infected, they"
+	para "When infected, they seem to put"
+	line "more effort into their training."
 
-	para "seem to put more"
-	line "effort into their"
+	para "Luckily, it isn't harmful."
 
-	para "training. Luckily,"
-	line "it isn't harmful."
-
-	para "It goes away"
-	line "with time, so"
-	cont "don't worry!"
+	para "It goes away with time, so"
+	line "don't worry!"
 	done
 
 ElmPhoneDisasterText:
-	text "H-hello? <PLAYER>?"
-	line "It's a disaster!"
+	text "H-hello? <PLAYER>? It's"
+	line "a disaster!"
 
-	para "Uh, um, it's just"
-	line "terrible!"
+	para "Uh, um, it's just terrible!"
 
-	para "What should I do?"
-	line "It… Oh, no…"
+	para "What should I do? It… Oh, no…"
 
-	para "Please get back"
-	line "here now!"
+	para "Please get back here now!"
 	done
 
 ElmPhoneEggAssistantText:
-	text "Hello, <PLAYER>? We"
-	line "discovered some-"
+	text "Hello, <PLAYER>? We discovered"
+	line "something about the Egg!"
 
-	para "thing about the"
-	line "Egg!"
+	para "My assistant is at the #mon"
+	line "Center in Violet City."
 
-	para "My assistant is at"
-	line "the #mon Center"
-
-	para "in Violet City."
-	line "Could you talk to"
-	cont "him?"
+	para "Could you talk to him?"
 	done
 
 ElmPhoneRocketText:
-	text "<PLAYER>, how are"
-	line "things going?"
+	text "<PLAYER>, how are things"
+	line "going?"
 
-	para "I called because"
-	line "something weird is"
+	para "I called because something"
+	line "weird is happening"
 
-	para "happening with the"
-	line "radio broadcasts."
+	para "with the radio broadcasts."
 
-	para "They were talking"
-	line "about Team Rocket."
+	para "They were talking about"
+	line "Team Rocket."
 
-	para "<PLAYER>, do you"
-	line "know anything"
-	cont "about it?"
+	para "<PLAYER>, do you know anything"
+	line "about it?"
 
-	para "Maybe Team Rocket"
-	line "has returned. No,"
+	para "Maybe Team Rocket has"
+	line "returned."
 
-	para "that just can't"
-	line "be true."
+	para "No, that just can't be true."
 
-	para "Sorry to bug you."
-	line "Take care!"
+	para "Sorry to bug you. Take care!"
 	done
 
 ElmPhoneGiftText:
 	text "Hello, <PLAYER>?"
 
-	para "I have something"
-	line "here for you."
+	para "I have something here for you."
 
-	para "Could you swing by"
-	line "my Lab?"
+	para "Could you swing by my Lab?"
 
 	para "See you later!"
 	done
 
 ElmPhoneEvolutionQuestionText:
-	text "By the way,"
-	line "<PLAYER>, want to"
-
-	para "know how your"
-	line "#mon evolves?"
+	text "By the way, <PLAYER>, want to"
+	line "know how your #mon evolves?"
 	done
 
 ElmPhoneEvoText_None:
@@ -213,17 +170,17 @@ ElmPhoneEvoText_None:
 
 ElmPhoneEvoText_Level:
 	text_ram wStringBuffer3
-	line "evolves when it"
-	cont "reaches level "
+	text " evolves"
+	line "when it reaches level "
 	text_decimal wStringBuffer4, 1, 3
 	text "."
 	prompt
 
 ElmPhoneEvoText_Item:
 	text_ram wStringBuffer3
-	line "evolves when it's"
+	text " evolves"
 
-	para "exposed to a"
+	para "when it's exposed to a"
 	line ""
 	text_ram wStringBuffer4
 	text "."
@@ -231,29 +188,30 @@ ElmPhoneEvoText_Item:
 
 ElmPhoneEvoText_TradeNoItem:
 	text_ram wStringBuffer3
-	line "evolves by trade,"
+	text " evolves"
+	line "by trade,"
 
-	para "or when exposed to"
-	line "a "
+	para "or when exposed to a"
+	line ""
 	text_ram wStringBuffer4
 	text "."
 	prompt
 
 ElmPhoneEvoText_TradeWithItem:
 	text_ram wStringBuffer3
-	line "evolves by trade,"
+	text " evolves"
+	line "by trade,"
 
-	para "or when gaining a"
-	line "level with"
-	cont ""
+	para "or when gaining a level with"
+	line ""
 	text_ram wStringBuffer4
 	text " held."
 	prompt
 
 ElmPhoneEvoText_Holding:
 	text_ram wStringBuffer3
-	line "evolves when it"
-	cont "gains a level"
+	text " evolves"
+	line "when it gains a level"
 
 	para "while holding a"
 	line ""
@@ -263,75 +221,72 @@ ElmPhoneEvoText_Holding:
 
 ElmPhoneEvoText_Holding_MornDay:
 	text_ram wStringBuffer3
-	line "evolves when it"
-	cont "gains a level"
+	text " evolves"
+	line "when it gains a level"
 
 	para "while holding a"
 	line ""
 	text_ram wStringBuffer4
-	text ", but"
+	text ","
 
-	para "only during the"
-	line "morning or day."
+	para "but only during the morning"
+	line "or day."
 	prompt
 
 ElmPhoneEvoText_Holding_EveNite:
 	text_ram wStringBuffer3
-	line "evolves when it"
-	cont "gains a level"
+	text " evolves"
+	line "when it gains a level"
 
 	para "while holding a"
 	line ""
 	text_ram wStringBuffer4
-	text ", but"
+	text ","
 
-	para "only during the"
-	line "evening or night."
+	para "but only during the evening"
+	line "or night."
 	prompt
 
 ElmPhoneEvoText_Happiness:
 	text_ram wStringBuffer3
-	line "evolves when it's"
-	cont "really happy!"
+	text " evolves"
+	line "when it's really happy!"
 	prompt
 
 ElmPhoneEvoText_Happiness_MornDay:
 	text_ram wStringBuffer3
-	line "evolves when it's"
-	cont "really happy, but"
+	text " evolves"
+	line "when it's really happy,"
 
-	para "only during the"
-	line "morning or day."
+	para "but only during the morning"
+	line "or day."
 	prompt
 
 ElmPhoneEvoText_Happiness_EveNite:
 	text_ram wStringBuffer3
-	line "evolves when it's"
-	cont "really happy, but"
+	text " evolves"
+	line "when it's really happy,"
 
-	para "only during the"
-	line "evening or night."
+	para "but only during the evening"
+	line "or night."
 	prompt
 
 ElmPhoneEvoText_Stat:
 	text_ram wStringBuffer3
-	line "evolves at level"
-	cont ""
+	text " evolves at"
+	line "level "
 	text_decimal wStringBuffer4, 1, 3
-	text ", but what it"
+	text ", but what it evolves"
 
-	para "evolves into de-"
-	line "pends on its"
-
-	para "Attack and"
+	para "into depends on its Attack and"
 	line "Defense stats."
 	prompt
 
 ElmPhoneEvoText_Location:
 	text_ram wStringBuffer3
-	line "evolves when it"
+	text " evolves"
 
-	para "gains a level at"
+	para "when it gains a level at"
 	line ""
 	text_ram wStringBuffer4
 	text "."
@@ -339,254 +294,220 @@ ElmPhoneEvoText_Location:
 
 ElmPhoneEvoText_Move:
 	text_ram wStringBuffer3
-	line "evolves when it"
+	text " evolves"
+	line "when it gains a level"
 
-	para "gains a level"
-	line "while it knows"
-
-	para "how to use"
-	line ""
+	para "while it knows how to"
+	line "use "
 	text_ram wStringBuffer4
 	text "."
 	prompt
 
 ElmPhoneEvoText_Crit:
 	text_ram wStringBuffer3
-	line "evolves after it"
+	text " evolves"
+	line "after it lands three critical"
 
-	para "lands three crit-"
-	line "ical hits in one"
-	cont "battle."
+	para "hits in one battle."
 	prompt
 
 ElmPhoneEvoText_Party:
 	text_ram wStringBuffer3
-	line "evolves when it"
-	cont "gains a level"
+	text " evolves"
+	line "when it gains a level while you"
 
-	para "while you have a"
-	line ""
+	para "have a "
 	text_ram wStringBuffer4
 	text " in"
-	cont "your party too."
+	line "your party too."
 	prompt
 
 ElmPhoneEvoText_Fainted:
 	text_ram wStringBuffer3
-	line "is a mystery."
+	text " is"
+	line "a mystery."
 
-	para "It's said that if"
-	line "it faints at level"
-	cont ""
+	para "It's said that if it faints at"
+	line "level "
 	text_decimal wStringBuffer4, 1, 3
-	text " or higher, but"
+	text " or higher,"
 
-	para "the battle is won,"
-	line "it may not stay"
-	cont "down for long…"
+	para "but the battle is won, it may"
+	line "not stay down for long…"
 	prompt
 
 ElmPhoneEvoText_Several:
 	text_ram wStringBuffer3
-	line "can evolve in more"
-	cont "than one way!"
+	text " can evolve"
+	line "in more than one way!"
 
-	para "Its level matters,"
-	line "but so can the"
+	para "Its level matters, but so can"
+	line "the time of day,"
 
-	para "time of day, how"
-	line "it's treated, and"
-	cont "Digimentals."
+	para "how it's treated, and"
+	line "Digimentals."
 	prompt
 
 ElmPhoneEvoText_Egg:
-	text "Eggs don't evolve,"
-	line "they hatch!"
+	text "Eggs don't evolve, they hatch!"
 	prompt
 
 ElmPhoneEvoText_Pikachu:
 	text_ram wStringBuffer3
-	line "evolves when it's"
+	text " evolves"
+	line "when it's exposed"
 
-	para "exposed to a"
-	line "Digimental of"
-	cont "Friendship or an"
-	cont "Odd Souvenir."
+	para "to a Digimental of Friendship or"
+	line "an Odd Souvenir."
 	prompt
 
 ElmPhoneEvoText_Gloom:
 	text_ram wStringBuffer3
-	line "evolves when it's"
+	text " evolves"
+	line "when it's exposed"
 
-	para "exposed to a"
-	line "Digimental of"
-	cont "Sincerity or Hope."
+	para "to a Digimental of Sincerity"
+	line "or Hope."
 	prompt
 
 ElmPhoneEvoText_Poliwhirl:
 	text_ram wStringBuffer3
-	line "evolves when it's"
+	text " evolves"
+	line "when it's exposed"
 
-	para "exposed to a"
-	line "Digimental of"
-	cont "Reliability, or"
+	para "to a Digimental of Reliability, or"
+	line "when holding a King's Rock,"
 
-	para "when holding a"
-	line "King's Rock, if"
-
-	para "traded, or upon"
-	line "leveling up."
+	para "if traded, or upon leveling up."
 	prompt
 
 ElmPhoneEvoText_SlowpokePlain:
 ElmPhoneEvoText_SlowpokeGalarian:
 	text_ram wStringBuffer3
-	line "evolves at level"
-	cont "37, or when it"
+	text " evolves at"
+	line "level 37,"
 
-	para "holds King's Rock"
-	line "when traded or"
-	cont "gaining a level."
+	para "or when it holds King's Rock"
+	line "when traded or gaining a level."
 	prompt
 
 ElmPhoneEvoText_Magneton:
 	text_ram wStringBuffer3
-	line "evolves when it's"
+	text " evolves"
+	line "when it's exposed"
 
-	para "exposed to a"
-	line "Digimental of"
-	cont "Friendship, or"
+	para "to a Digimental of Friendship,"
 
-	para "when it gains a"
-	line "level in a mag-"
-	cont "netic field."
+	para "or when it gains a level in a"
+	line "magnetic field."
 
-	para "I've heard Magnet"
-	line "Tunnel and Dim"
-	cont "Cave have that."
+	para "I've heard Magnet Tunnel and"
+	line "Dim Cave have that."
 	prompt
 
 ElmPhoneEvoText_Exeggcute:
 	text_ram wStringBuffer3
-	line "evolves when it's"
+	text " evolves"
+	line "when it's exposed"
 
-	para "exposed to a"
-	line "Digimental of"
-	cont "Sincerity or an"
-	cont "Odd Souvenir."
+	para "to a Digimental of Sincerity or"
+	line "an Odd Souvenir."
 	prompt
 
 ElmPhoneEvoText_Koffing:
 	text_ram wStringBuffer3
-	line "evolves at level"
-	cont "35, or when it"
+	text " evolves at"
+	line "level 35,"
 
-	para "holds Charcoal"
-	line "when traded or"
-	cont "gaining a level."
+	para "or when it holds Charcoal when"
+	line "traded or gaining a level."
 	prompt
 
 ElmPhoneEvoText_Cubone:
 	text_ram wStringBuffer3
-	line "evolves at level"
-	cont "28, or when it's"
+	text " evolves at"
+	line "level 28,"
 
-	para "exposed to an"
+	para "or when it's exposed to an"
 	line "Odd Souvenir."
 	prompt
 
 ElmPhoneEvoText_Scyther:
 	text_ram wStringBuffer3
-	line "evolves when it"
-	cont "gains a level"
+	text " evolves"
+	line "when it gains a level"
 
-	para "while holding a"
-	line "Metal Coat or a"
-	cont "Hard Stone."
+	para "while holding a Metal Coat or a"
+	line "Hard Stone."
 
-	para "The Metal Coat"
-	line "can also be held"
-	cont "while trading."
+	para "The Metal Coat can also be held"
+	line "while trading."
 	prompt
 
 ElmPhoneEvoText_Eevee:
 	text_ram wStringBuffer3
-	line "evolves in so"
-	cont "many ways!"
+	text " evolves in"
+	line "so many ways!"
 
-	para "It can be exposed"
-	line "to any of eight"
-	cont "Digimentals,"
+	para "It can be exposed to any of"
+	line "eight Digimentals,"
 
-	para "or gain a level"
-	line "near a Moss Rock"
-	cont "or an Ice Rock."
+	para "or gain a level near a Moss"
+	line "Rock or an Ice Rock."
 
-	para "I've heard Ilex"
-	line "Forest and Ice"
-	cont "Path have those."
+	para "I've heard Ilex Forest and Ice"
+	line "Path have those."
 
-	para "But also, Eevee"
-	line "will evolve just"
+	para "But also,"
 
-	para "from the sun or"
-	line "moon if it's very"
-	cont "happy!"
+	para "Eevee will evolve just from the"
+	line "sun or moon if it's very happy!"
 	prompt
 
 ElmPhoneEvoText_MimeJr:
 	text_ram wStringBuffer3
-	line "evolves when it's"
+	text " evolves"
+	line "when it's exposed"
 
-	para "exposed to an"
-	line "Digimental of"
-	cont "Miracles, or"
+	para "to an Digimental of Miracles,"
 
-	para "when it gains a"
-	line "level near an"
-	cont "Ice Rock."
+	para "or when it gains a level near an"
+	line "Ice Rock."
 
-	para "I've heard there's"
-	line "one in Ice Path."
+	para "I've heard there's one in"
+	line "Ice Path."
 	prompt
 
 ElmPhoneEvoText_Stantler:
 	text_ram wStringBuffer3
-	line "evolves when it's"
+	text " evolves"
+	line "when it's exposed"
 
-	para "exposed to harsh"
-	line "hail or sand."
+	para "to harsh hail or sand."
 
-	para "I've heard Rugged"
-	line "Road and Snowtop"
+	para "I've heard Rugged Road"
 
-	para "Mountain have"
+	para "and Snowtop Mountain have"
 	line "weather like that."
 	prompt
 
 ElmPhoneEvoText_AncientSinnoh:
-	text "But based on its"
-	line "ancestry, it"
+	text "But based on its ancestry, it"
+	line "may also evolve"
 
-	para "may also evolve"
-	line "when reminded"
-
-	para "of ancient Sinnoh…"
-	line "somehow…"
+	para "when reminded of ancient"
+	line "Sinnoh… somehow…"
 	prompt
 
 ElmPhoneEvoText_DunsparceSegments:
-	text "Some of them end"
-	line "up being longer"
-	cont "than others."
+	text "Some of them end up being"
+	line "longer than others."
 
-	para "It's just in their"
-	line "genes."
+	para "It's just in their genes."
 	prompt
 
 ElmPhoneEvolutionRefusedText:
-	text "Sorry to bug you"
-	line "then."
+	text "Sorry to bug you then."
 	prompt
 
 ElmPhoneEndText:

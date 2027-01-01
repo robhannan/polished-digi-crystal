@@ -29,11 +29,8 @@ Route15_MapScriptHeader:
 GenericTrainerTeacherColette:
 	generictrainer TEACHER_F, COLETTE, EVENT_BEAT_TEACHER_COLETTE, TeacherColetteSeenText, TeacherColetteBeatenText
 
-	text "Before I became a"
-	line "teacher, I used to"
-
-	para "forget a lot of"
-	line "things."
+	text "Before I became a teacher, I"
+	line "used to forget a lot of things."
 	done
 
 TrainerTeacherHillary:
@@ -43,52 +40,47 @@ TrainerTeacherHillary:
 	endifjustbattled
 	jumpthistextfaceplayer
 
-	text "Studying is impor-"
-	line "tant, but exercise"
-	cont "is just as vital."
+	text "Studying is important, but"
+	line "exercise is just as vital."
 	done
 
 GenericTrainerSchoolboyKipp:
 	generictrainer SCHOOLBOY, KIPP, EVENT_BEAT_SCHOOLBOY_KIP, SchoolboyKippSeenText, SchoolboyKippBeatenText
 
-	text "My mom worries so"
-	line "much about me, I"
+	text "My mom worries so much"
+	line "about me,"
 
-	para "have to phone her"
-	line "all the time."
+	para "I have to phone her all"
+	line "the time."
 	done
 
 GenericTrainerSchoolboyTommy:
 	generictrainer SCHOOLBOY, TOMMY, EVENT_BEAT_SCHOOLBOY_TOMMY, SchoolboyTommySeenText, SchoolboyTommyBeatenText
 
-	text "Sayonara! I just"
-	line "learned that in my"
-	cont "Japanese class."
+	text "Sayonara! I just learned that in"
+	line "my Japanese class."
 	done
 
 GenericTrainerSchoolboyBilly:
 	generictrainer SCHOOLBOY, BILLY, EVENT_BEAT_SCHOOLBOY_BILLY, SchoolboyBillySeenText, SchoolboyBillyBeatenText
 
-	text "If #mon were a"
-	line "subject at school,"
-	cont "I'd be the best!"
+	text "If #mon were a subject at"
+	line "school, I'd be the best!"
 	done
 
 GenericTrainerSchoolgirlFaith:
 	generictrainer SCHOOLGIRL, FAITH, EVENT_BEAT_SCHOOLGIRL_FAITH, SchoolgirlFaithSeenText, SchoolgirlFaithBeatenText
 
-	text "I'm tired of walk-"
-	line "ing. I need to"
-	cont "take a break."
+	text "I'm tired of walking. I need to"
+	line "take a break."
 	done
 
 GenericTrainerPokefanfBoone:
 	generictrainer POKEFANF, BOONE, EVENT_BEAT_POKEFANF_BOONE, PokefanfBooneSeenText, PokefanfBooneBeatenText
 
-	text "When you battle,"
-	line "you get to see"
-	cont "#mon you've"
-	cont "never seen before."
+	text "When you battle, you get to see"
+	line "#mon you've never seen"
+	cont "before."
 
 	para "It's so great!"
 	done
@@ -96,28 +88,24 @@ GenericTrainerPokefanfBoone:
 GenericTrainerPokefanfEleanor:
 	generictrainer POKEFANF, ELEANOR, EVENT_BEAT_POKEFANF_ELEANOR, PokefanfEleanorSeenText, PokefanfEleanorBeatenText
 
-	text "My #mon aren't"
-	line "weak! Your #mon"
-	cont "are too strong!"
+	text "My #mon aren't weak! Your"
+	line "#mon are too strong!"
 	done
 
 GenericTrainerTwinsKayandtia1:
 	generictrainer TWINS, KAYANDTIA1, EVENT_BEAT_TWINS_KAY_AND_TIA, TwinsKayandtia1SeenText, TwinsKayandtia1BeatenText
 
-	text "Absolute truth--"
-	line "I'm Kay! Maybe…"
+	text "Absolute truth--I'm Kay! Maybe…"
 	done
 
 GenericTrainerTwinsKayandtia2:
 	generictrainer TWINS, KAYANDTIA2, EVENT_BEAT_TWINS_KAY_AND_TIA, TwinsKayandtia2SeenText, TwinsKayandtia2BeatenText
 
-	text "Maybe truth--I'm"
-	line "Tia! Absolutely!"
+	text "Maybe truth--I'm Tia! Absolutely!"
 	done
 
 TeacherColetteSeenText:
-	text "Have you forgotten"
-	line "anything?"
+	text "Have you forgotten anything?"
 	done
 
 TeacherColetteBeatenText:
@@ -125,24 +113,20 @@ TeacherColetteBeatenText:
 	done
 
 TeacherHillarySeenText:
-	text "On sunny days, I"
-	line "think that the"
+	text "On sunny days, I think that the"
+	line "kids would rather be playing"
 
-	para "kids would rather"
-	line "be playing in the"
-
-	para "schoolyard than"
-	line "studying in class."
+	para "in the schoolyard than studying"
+	line "in class."
 	done
 
 TeacherHillaryBeatenText:
-	text "I didn't want to"
-	line "lose…"
+	text "I didn't want to lose…"
 	done
 
 SchoolboyKippSeenText:
-	text "Hang on. I have to"
-	line "phone my mom."
+	text "Hang on. I have to phone"
+	line "my mom."
 	done
 
 SchoolboyKippBeatenText:
@@ -156,26 +140,20 @@ SchoolboyTommySeenText:
 	done
 
 SchoolboyTommyBeatenText:
-	text "I forgot to do my"
-	line "homework!"
+	text "I forgot to do my homework!"
 	done
 
 SchoolgirlFaithSeenText:
-	text "We're on a field"
-	line "trip to Lavender"
-
-	para "Radio Tower for"
-	line "social studies."
+	text "We're on a field trip to Lavender"
+	line "Radio Tower for social studies."
 	done
 
 SchoolgirlFaithBeatenText:
-	text "You're wickedly"
-	line "tough!"
+	text "You're wickedly tough!"
 	done
 
 SchoolboyBillySeenText:
-	text "My favorite class"
-	line "is gym!"
+	text "My favorite class is gym!"
 	done
 
 SchoolboyBillyBeatenText:
@@ -184,22 +162,18 @@ SchoolboyBillyBeatenText:
 	done
 
 PokefanfBooneSeenText:
-	text "Hey, your"
-	line "#mon…"
+	text "Hey, your #mon…"
 
-	para "Show me. Show me."
-	line "Show me!"
+	para "Show me. Show me. Show me!"
 	done
 
 PokefanfBooneBeatenText:
-	text "Yay! That was"
-	line "great!"
+	text "Yay! That was great!"
 	done
 
 PokefanfEleanorSeenText:
-	text "All right,"
-	line "#mon, time for"
-	cont "a battle!"
+	text "All right, #mon, time for"
+	line "a battle!"
 	done
 
 PokefanfEleanorBeatenText:
@@ -207,34 +181,27 @@ PokefanfEleanorBeatenText:
 	done
 
 TwinsKayandtia1SeenText:
-	text "We're the twins"
-	line "Kay and Tia!"
+	text "We're the twins Kay and Tia!"
 
-	para "Do you know which"
-	line "one I am?"
+	para "Do you know which one I am?"
 	done
 
 TwinsKayandtia1BeatenText:
-	text "Tia and Kay both"
-	line "lost…"
+	text "Tia and Kay both lost…"
 	done
 
 TwinsKayandtia2SeenText:
-	text "We're the twins"
-	line "Kay and Tia!"
+	text "We're the twins Kay and Tia!"
 
-	para "Do you know which"
-	line "one I am?"
+	para "Do you know which one I am?"
 	done
 
 TwinsKayandtia2BeatenText:
-	text "Tia and Kay both"
-	line "lost…"
+	text "Tia and Kay both lost…"
 	done
 
 Route15SignText:
 	text "Route 15"
 
-	para "Fuchsia City -"
-	line "Lavender Town"
+	para "Fuchsia City - Lavender Town"
 	done

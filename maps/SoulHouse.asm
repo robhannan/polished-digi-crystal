@@ -44,9 +44,8 @@ AgathaScript:
 AgathaAfterScript:
 	jumpthisopenedtext
 
-	text "I expect great"
-	line "things from you,"
-	cont "if you will them."
+	text "I expect great things from you,"
+	line "if you will them."
 	done
 
 MrFujiScript:
@@ -67,116 +66,92 @@ MrFujiScript:
 MrFujiText:
 	text "Mr.Fuji: Welcome."
 
-	para "Hmm… You appear to"
-	line "be raising your"
+	para "Hmm… You appear to be raising"
+	line "your #mon in a kind"
 
-	para "#mon in a kind"
-	line "and loving manner."
+	para "and loving manner."
 
-	para "#mon lovers"
-	line "come here to pay"
+	para "#mon lovers come here"
 
-	para "their respects to"
+	para "to pay their respects to"
 	line "departed #mon."
 
-	para "Please offer con-"
-	line "dolences for the"
+	para "Please offer condolences for the"
+	line "souls of the departed #mon."
 
-	para "souls of the de-"
-	line "parted #mon."
-
-	para "I'm sure that will"
-	line "make them happy."
+	para "I'm sure that will make"
+	line "them happy."
 	done
 
 MrFujiGiveSilphScopeText:
-	text "Here, I have"
-	line "a gift for you."
+	text "Here, I have a gift for you."
 
 	para "Please, take it."
 	done
 
 MrFujiUseThisText:
-	text "You may use that"
-	line "to help ease the"
+	text "You may use that to help ease"
+	line "the souls"
 
-	para "souls of any"
-	line "restless #mon."
+	para "of any restless #mon."
 	done
 
 SoulHouseTeacherText:
-	text "There are other"
-	line "graves of #mon"
-	cont "here, I think."
+	text "There are other graves of"
+	line "#mon here, I think."
 
-	para "There are many"
-	line "chambers that only"
-	cont "Mr.Fuji may enter."
+	para "There are many chambers that"
+	line "only Mr.Fuji may enter."
 	done
 
 SoulHouseLassText:
-	text "I came with my mom"
-	line "to visit #mon"
-	cont "graves…"
+	text "I came with my mom to visit"
+	line "#mon graves…"
 	done
 
 SoulHouseGrannyText:
-	text "The #mon that"
-	line "lived with me…"
+	text "The #mon that lived with me…"
 
-	para "I loved them like"
-	line "my grandchildren…"
+	para "I loved them like my"
+	line "grandchildren…"
 	done
 
 AgathaSeenText:
-	text "Agatha: Hello,"
-	line "child."
+	text "Agatha: Hello, child."
 
-	para "My name is"
-	line "Agatha."
+	para "My name is Agatha."
 
-	para "I fought for years"
-	line "as a member of"
-	cont "the Elite Four."
+	para "I fought for years as a member"
+	line "of the Elite Four."
 
 	para "…………"
 
-	para "Have you come to"
-	line "mourn a #mon?"
+	para "Have you come to mourn"
+	line "a #mon?"
 
-	para "It might not be"
-	line "here any longer."
+	para "It might not be here any longer."
 
-	para "Mr.Fuji kept many"
-	line "of the graves"
-	cont "elsewhere after"
+	para "Mr.Fuji kept many of the graves"
+	line "elsewhere after"
 
-	para "the radio company"
-	line "took over."
+	para "the radio company took over."
 
 	para "…………"
 
-	para "He could have"
-	line "fought to preserve"
-	cont "the tower! But he"
+	para "He could have fought to"
+	line "preserve the tower! But he"
 
-	para "wouldn't get"
-	line "involved. Too"
-
-	para "scared of abusing"
-	line "his influence."
+	para "wouldn't get involved. Too"
+	line "scared of abusing his influence."
 
 	para "That old fool…"
 
-	para "Power is meant to"
-	line "be used!"
+	para "Power is meant to be used!"
 
-	para "You clearly"
-	line "understand me."
+	para "You clearly understand me."
 
-	para "I'll show you"
-	line "what a powerful"
-	cont "trainer can do!"
+	para "I'll show you what a powerful"
+	line "trainer can do!"
 	done
 
 AgathaBeatenText:
@@ -184,15 +159,10 @@ AgathaBeatenText:
 	done
 
 AgathaRewardText:
-	text "You're quite"
-	line "something, child."
+	text "You're quite something, child."
 
-	para "A strong trainer"
-	line "with a deep"
+	para "A strong trainer with a deep"
+	line "connection to your #mon."
 
-	para "connection to"
-	line "your #mon."
-
-	para "Here, take this"
-	line "TM!"
+	para "Here, take this TM!"
 	done

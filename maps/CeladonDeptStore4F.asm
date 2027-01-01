@@ -103,67 +103,59 @@ PosterClerkScript:
 	db "Cancel@"
 
 PosterClerkText:
-	text "Welcome! Would you"
-	line "like a poster?"
+	text "Welcome! Would you like"
+	line "a poster?"
 	done
 
 PosterClerkNoMoneyText:
-	text "You don't have"
-	line "enough money."
+	text "You don't have enough money."
 	done
 
 PosterClerkAlreadyBoughtText:
-	text "You bought that"
-	line "already."
+	text "You bought that already."
 	done
 
 BoughtMarillPosterText:
-	text "<PLAYER> bought"
-	line "Veemon Poster."
+	text "<PLAYER> bought Veemon"
+	line "Poster."
 	done
 
 MarillPosterSentText:
-	text "Veemon Poster"
-	line "was sent home."
+	text "Veemon Poster was sent home."
 	done
 
 BoughtClefairyPosterText:
-	text "<PLAYER> bought"
-	line "Veemon Poster."
+	text "<PLAYER> bought Veemon"
+	line "Poster."
 	done
 
 ClefairyPosterSentText:
-	text "Veemon Poster"
-	line "was sent home."
+	text "Veemon Poster was sent home."
 	done
 
 BoughtPikachuPosterText:
-	text "<PLAYER> bought"
-	line "Gatomon Poster."
+	text "<PLAYER> bought Gatomon"
+	line "Poster."
 	done
 
 PikachuPosterSentText:
-	text "Gatomon Poster"
-	line "was sent home."
+	text "Gatomon Poster was sent home."
 	done
 
 CeladonDeptStore4FSuperNerdText:
-	text "I'm here to buy"
-	line "Lovely Mail for"
-	cont "my girlfriend."
+	text "I'm here to buy Lovely Mail for"
+	line "my girlfriend."
 	done
 
 CeladonDeptStore4FYoungsterText:
-	text "This is the only"
-	line "place where you"
+	text "This is the only place where"
+	line "you can buy posters."
 
-	para "can buy posters."
-	line "I collect them!"
+	para "I collect them!"
 	done
 
 CeladonDeptStore4FDirectoryText:
-	text "Express Yourself"
-	line "With Gifts!"
+	text "Express Yourself With Gifts!"
 
 	para "4F: Wiseman Gifts"
 	done

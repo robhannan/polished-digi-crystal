@@ -18,41 +18,30 @@ PlayersNeighborsHouse_MapScriptHeader:
 	object_event  5,  4, SPRITE_SCHOOLBOY, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, (1 << EVE) | (1 << NITE), 0, OBJECTTYPE_COMMAND, jumptextfaceplayer, PlayersNeighborsHusbandText, -1
 
 PlayersNeighborsDaughterText:
-	text "Gatomon is an"
-	line "evolved #mon."
+	text "Gatomon is an evolved #mon."
 
-	para "I was amazed by"
-	line "Prof.Elm's find-"
-	cont "ings."
+	para "I was amazed by Prof.Elm's"
+	line "findings."
 
-	para "He's so famous for"
-	line "his research on"
-	cont "#mon evolution."
+	para "He's so famous for his research"
+	line "on #mon evolution."
 
 	para "…sigh…"
 
-	para "I wish I could be"
-	line "a researcher like"
-	cont "him…"
+	para "I wish I could be a researcher"
+	line "like him…"
 	done
 
 PlayersNeighborsHusbandText:
-	text "This town is the"
-	line "farthest south-"
-
-	para "east one in all"
-	line "of Johto."
+	text "This town is the farthest"
+	line "southeast one in all of Johto."
 	done
 
 PlayersNeighborText:
-	text "My daughter is"
-	line "adamant about"
+	text "My daughter is adamant about"
+	line "becoming Prof. Elm's assistant."
 
-	para "becoming Prof."
-	line "Elm's assistant."
-
-	para "She really loves"
-	line "#mon!"
+	para "She really loves #mon!"
 
 	para "But then, so do I!"
 	done

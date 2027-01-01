@@ -54,67 +54,54 @@ CeladonGymErikaScript:
 
 	text "It is Giga Drain."
 
-	para "It is a wonderful"
-	line "move that drains"
+	para "It is a wonderful move"
 
-	para "half the damage it"
-	line "inflicts to heal"
-	cont "your #mon."
+	para "that drains half the damage it"
+	line "inflicts to heal your #mon."
 
-	para "Please use it if"
-	line "it pleases you…"
+	para "Please use it if it pleases you…"
 	done
 
 GenericTrainerLassMichelle:
 	generictrainer LASS, MICHELLE, EVENT_BEAT_LASS_MICHELLE, LassMichelleSeenText, LassMichelleBeatenText
 
-	text "I just got care-"
-	line "less, that's all!"
+	text "I just got careless, that's all!"
 	done
 
 GenericTrainerPicnickerTanya:
 	generictrainer PICNICKER, TANYA, EVENT_BEAT_PICNICKER_TANYA, PicnickerTanyaSeenText, PicnickerTanyaBeatenText
 
-	text "Oh, look at all"
-	line "your Badges. No"
-
-	para "wonder I couldn't"
-	line "win!"
+	text "Oh, look at all your Badges. No"
+	line "wonder I couldn't win!"
 	done
 
 GenericTrainerBeautyJulia:
 	generictrainer BEAUTY, JULIA, EVENT_BEAT_BEAUTY_JULIA, BeautyJuliaSeenText, BeautyJuliaBeatenText
 
-	text "How do I go about"
-	line "becoming ladylike"
-	cont "like Erika?"
+	text "How do I go about becoming"
+	line "ladylike like Erika?"
 	done
 
 GenericTrainerAroma_ladyDahlia:
 	generictrainer AROMA_LADY, DAHLIA, EVENT_BEAT_AROMA_LADY_DAHLIA, Aroma_ladyDahliaSeenText, Aroma_ladyDahliaBeatenText
 
-	text "Ogremon releases a"
-	line "foul fragrance,"
+	text "Ogremon releases a foul"
+	line "fragrance,"
 
-	para "but Erika knows"
-	line "how to turn it"
-
-	para "into a sweet"
-	line "perfume."
+	para "but Erika knows how to turn it"
+	line "into a sweet perfume."
 	done
 
 GenericTrainerTwinsJoandzoe1:
 	generictrainer TWINS, JOANDZOE1, EVENT_BEAT_TWINS_JO_AND_ZOE, TwinsJoandzoe1SeenText, TwinsJoandzoe1BeatenText
 
-	text "Erika will get you"
-	line "back for us!"
+	text "Erika will get you back for us!"
 	done
 
 GenericTrainerTwinsJoandzoe2:
 	generictrainer TWINS, JOANDZOE2, EVENT_BEAT_TWINS_JO_AND_ZOE, TwinsJoandzoe2SeenText, TwinsJoandzoe2BeatenText
 
-	text "Erika is much,"
-	line "much stronger!"
+	text "Erika is much, much stronger!"
 	done
 
 CeladonGymStatue:
@@ -127,69 +114,56 @@ CeladonGymStatue:
 
 ErikaBeforeBattleText:
 	text "Erika: Hello…"
-	line "Lovely weather,"
 
-	para "isn't it?"
+	para "Lovely weather, isn't it?"
 	line "It's so pleasant…"
 
-	para "…I'm afraid I may"
-	line "doze off…"
+	para "…I'm afraid I may doze off…"
 
-	para "My name is Erika."
-	line "I am the Leader of"
-	cont "Celadon Gym."
+	para "My name is Erika. I am the"
+	line "Leader of Celadon Gym."
 
-	para "…Oh? All the way"
-	line "from Johto, you"
-	cont "say? How nice…"
+	para "…Oh? All the way from Johto,"
+	line "you say? How nice…"
 
-	para "Oh. I'm sorry, I"
-	line "didn't realize"
+	para "Oh. I'm sorry, I didn't realize"
+	line "that you wished to challenge me."
 
-	para "that you wished to"
-	line "challenge me."
-
-	para "Very well, but I"
-	line "shall not lose."
+	para "Very well, but I shall not lose."
 	done
 
 ErikaBeatenText:
 	text "Erika: Oh!"
 	line "I concede defeat…"
 
-	para "You are remarkably"
-	line "strong…"
+	para "You are remarkably strong…"
 
-	para "I shall give you"
-	line "the Rainbow Badge…"
+	para "I shall give you the Rainbow"
+	line "Badge…"
 	done
 
 ErikaExplainTMText:
-	text "Erika: That was a"
-	line "delightful match."
+	text "Erika: That was a delightful"
+	line "match."
 
-	para "I felt inspired."
-	line "Please, I wish you"
-	cont "to have this TM."
+	para "I felt inspired. Please, I wish"
+	line "you to have this TM."
 	done
 
 
 ErikaAfterBattleText:
-	text "Erika: Losing"
-	line "leaves a bitter"
-	cont "aftertaste…"
+	text "Erika: Losing leaves a"
+	line "bitter aftertaste…"
 
-	para "But knowing that"
-	line "there are strong"
+	para "But knowing that there are"
+	line "strong trainers spurs me"
 
-	para "trainers spurs me"
-	line "to do better…"
+	para "to do better…"
 	done
 
 LassMichelleSeenText:
-	text "Do you think a"
-	line "girls-only Gym"
-	cont "is rare?"
+	text "Do you think a girls-only Gym"
+	line "is rare?"
 	done
 
 LassMichelleBeatenText:
@@ -197,9 +171,8 @@ LassMichelleBeatenText:
 	done
 
 PicnickerTanyaSeenText:
-	text "Oh, a battle?"
-	line "That's kind of"
-	cont "scary, but OK!"
+	text "Oh, a battle? That's kind of"
+	line "scary, but OK!"
 	done
 
 PicnickerTanyaBeatenText:
@@ -207,9 +180,8 @@ PicnickerTanyaBeatenText:
 	done
 
 BeautyJuliaSeenText:
-	text "Were you looking"
-	line "at these flowers"
-	cont "or at me?"
+	text "Were you looking at these"
+	line "flowers or at me?"
 	done
 
 BeautyJuliaBeatenText:
@@ -217,20 +189,17 @@ BeautyJuliaBeatenText:
 	done
 
 Aroma_ladyDahliaSeenText:
-	text "There is an in-"
-	line "triguing scent"
-	cont "around you…"
+	text "There is an intriguing scent"
+	line "around you…"
 	done
 
 Aroma_ladyDahliaBeatenText:
-	text "The foul scent"
-	line "of defeat…"
+	text "The foul scent of defeat…"
 	done
 
 TwinsJoandzoe1SeenText:
-	text "We'll show you"
-	line "#mon moves that"
-	cont "Erika taught us!"
+	text "We'll show you #mon moves"
+	line "that Erika taught us!"
 	done
 
 TwinsJoandzoe1BeatenText:
@@ -238,8 +207,7 @@ TwinsJoandzoe1BeatenText:
 	done
 
 TwinsJoandzoe2SeenText:
-	text "We're going to"
-	line "protect Erika!"
+	text "We're going to protect Erika!"
 	done
 
 TwinsJoandzoe2BeatenText:

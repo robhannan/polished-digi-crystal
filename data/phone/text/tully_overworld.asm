@@ -1,73 +1,56 @@
 TullyAskNumber1Text:
-	text "Hey, you're trying"
-	line "to be the ultimate"
+	text "Hey, you're trying to be the"
+	line "ultimate trainer too?"
 
-	para "trainer too? Then"
-	line "we're comrades!"
+	para "Then we're comrades!"
 
-	para "If I find any more"
-	line "items by the"
+	para "If I find any more items by the"
+	line "water, I'll give you some."
 
-	para "water, I'll give"
-	line "you some."
-
-	para "Just give me your"
-	line "phone number."
+	para "Just give me your phone"
+	line "number."
 	done
 
 TullyAskNumber2Text:
-	text "If I find any more"
-	line "items by the"
+	text "If I find any more items by the"
+	line "water, I'll give you some."
 
-	para "water, I'll give"
-	line "you some."
-
-	para "Just give me your"
-	line "phone number."
+	para "Just give me your phone"
+	line "number."
 	done
 
 TullyNumberAcceptedText:
-	text "You'll be hearing"
-	line "from me if I find"
-	cont "something good."
+	text "You'll be hearing from me if I"
+	line "find something good."
 	done
 
 TullyNumberDeclinedText:
-	text "Is that so? Then"
-	line "I'll just have to"
-	cont "use them myself."
+	text "Is that so? Then I'll just have"
+	line "to use them myself."
 	done
 
 TullyPhoneFullText:
-	text "Your phone list is"
-	line "all filled up."
+	text "Your phone list is all filled up."
 
-	para "Come back if you"
-	line "make room for me."
+	para "Come back if you make room"
+	line "for me."
 	done
 
 TullyRematchText:
-	text "I've been doing"
-	line "more than just"
+	text "I've been doing more than just"
+	line "fishing since we last met."
 
-	para "fishing since we"
-	line "last met."
-
-	para "You're in for a"
-	line "big surprise!"
+	para "You're in for a big surprise!"
 	done
 
 TullyGiftText:
-	text "Hey, there you"
-	line "are!"
+	text "Hey, there you are!"
 
-	para "Here's a gift, as"
-	line "promised!"
+	para "Here's a gift, as promised!"
 	done
 
 TullyPackFullText:
 	text "Your Bag's full?"
 
-	para "Come back later--"
-	line "that'll do it."
+	para "Come back later--that'll do it."
 	done

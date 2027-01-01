@@ -164,22 +164,17 @@ BurnedTowerRivalBattleScript:
 GenericTrainerHexManiacTamara:
 	generictrainer HEX_MANIAC, TAMARA, EVENT_BEAT_HEX_MANIAC_TAMARA, HexManiacTamaraSeenText, HexManiacTamaraBeatenText
 
-	text "There are powers"
-	line "beyond our under-"
-
-	para "standing in the"
-	line "world…"
+	text "There are powers beyond our"
+	line "understanding in the world…"
 	done
 
 GenericTrainerFirebreatherNed:
 	generictrainer FIREBREATHER, NED, EVENT_BEAT_FIREBREATHER_NED, FirebreatherNedSeenText, FirebreatherNedBeatenText
 
-	text "We Firebreathers"
-	line "know the true"
+	text "We Firebreathers know the true"
+	line "power of fire better"
 
-	para "power of fire"
-	line "better than"
-	cont "anyone!"
+	para "than anyone!"
 	done
 
 BurnedTower1FEusineMovement:
@@ -195,124 +190,98 @@ BurnedTowerRival_BeforeText:
 
 	para "…Oh, it's you."
 
-	para "I came looking for"
-	line "some legendary"
+	para "I came looking for some"
+	line "legendary #mon"
 
-	para "#mon that they"
-	line "say roosts here."
+	para "that they say roosts here."
 
-	para "But there's"
-	line "nothing here!"
+	para "But there's nothing here!"
 
-	para "Nothing after all"
-	line "the trouble of"
+	para "Nothing after all the trouble of"
+	line "coming to this dump? No way!"
 
-	para "coming to this"
-	line "dump? No way!"
-
-	para "It's all your"
-	line "fault!"
+	para "It's all your fault!"
 	done
 
 BurnedTowerRival_WinText:
 	text "…Humph!"
 
-	para "This is why I hate"
-	line "battling wimps."
+	para "This is why I hate battling"
+	line "wimps."
 
-	para "There's no"
-	line "challenge in it."
+	para "There's no challenge in it."
 	done
 
 BurnedTowerRival_AfterText1:
 	text "…Aw, whatever."
 
-	para "You would never be"
-	line "able to catch a"
+	para "You would never be able"
 
-	para "legendary #mon"
+	para "to catch a legendary #mon"
 	line "anyway."
 	done
 
 BurnedTowerRival_LossText:
 	text "…Humph!"
 
-	para "This is why I hate"
-	line "battling wimps."
+	para "This is why I hate battling"
+	line "wimps."
 
-	para "It's just a waste"
-	line "of my time."
+	para "It's just a waste of my time."
 	done
 
 BurnedTowerRival_AfterText2:
 	text "Humph!"
 
-	para "What are you doing"
-	line "falling into a"
-
-	para "hole? Some genius"
-	line "you are!"
+	para "What are you doing falling into"
+	line "a hole? Some genius you are!"
 
 	para "Serves you right!"
 	done
 
 BurnedTower1FEusineIntroText:
-	text "Eusine: My name's"
-	line "Eusine."
+	text "Eusine: My name's Eusine."
 
-	para "I'm on the trail"
-	line "of a #mon named"
-	cont "Baihumon."
+	para "I'm on the trail of a #mon"
+	line "named Baihumon."
 
 	para "And you are…?"
 
-	para "<PLAYER>? Glad to"
-	line "meet you!"
+	para "<PLAYER>? Glad to meet you!"
 
-	para "I heard rumors"
-	line "that Baihumon is"
-	cont "in"
+	para "I heard rumors that Baihumon is"
+	line "in this Burned Tower,"
 
-	para "this Burned Tower,"
-	line "so I came to look."
+	para "so I came to look."
 
-	para "But where exactly"
-	line "could it be?"
+	para "But where exactly could it be?"
 	done
 
 BurnedTower1FEusineText:
-	text "Eusine: I heard"
-	line "that Baihumon is"
-	cont "in"
+	text "Eusine: I heard that Baihumon is"
+	line "in this Burned Tower,"
 
-	para "this Burned Tower,"
-	line "so I came to look."
+	para "so I came to look."
 
-	para "But where exactly"
-	line "could it be?"
+	para "But where exactly could it be?"
 	done
 
 BurnedTower1FMortyText:
-	text "Morty: Ecruteak's"
-	line "Gym Leader has to"
+	text "Morty: Ecruteak's Gym Leader"
+	line "has to study what are said"
 
-	para "study what are"
-	line "said to be the"
+	para "to be the legendary #mon--"
+	line "Baihumon, Entei and Raikou."
 
-	para "legendary #mon"
-	line "--Baihumon, Entei"
-	cont "and Raikou."
+	para "Eusine is here,"
 
-	para "Eusine is here, so"
-	line "I've decided to"
-
-	para "investigate the"
-	line "Tower with him."
+	para "so I've decided to investigate"
+	line "the Tower with him."
 	done
 
 HexManiacTamaraSeenText:
-	text "A strange power is"
-	line "present here…"
+	text "A strange power is present"
+	line "here…"
 	done
 
 HexManiacTamaraBeatenText:
@@ -320,35 +289,25 @@ HexManiacTamaraBeatenText:
 	done
 
 FirebreatherNedSeenText:
-	text "My soul is on"
-	line "fire. I'll show"
-
-	para "you how hot it"
-	line "burns!"
+	text "My soul is on fire. I'll show you"
+	line "how hot it burns!"
 	done
 
 FirebreatherNedBeatenText:
-	text "Still not hot"
-	line "enough…"
+	text "Still not hot enough…"
 	done
 
 FirebreatherDickBeforeText:
-	text "Hey, I'm training"
-	line "secretly here!"
+	text "Hey, I'm training secretly here!"
 
-	para "Don't embarrass me"
-	line "by looking!"
+	para "Don't embarrass me by looking!"
 	done
 
 FirebreatherDickBeatenText:
-	text "I burned down to"
-	line "white ashes…"
+	text "I burned down to white ashes…"
 	done
 
 FirebreatherDickAfterText:
-	text "I was so into my"
-	line "training that I"
-
-	para "fell down this"
-	line "hole."
+	text "I was so into my training that I"
+	line "fell down this hole."
 	done

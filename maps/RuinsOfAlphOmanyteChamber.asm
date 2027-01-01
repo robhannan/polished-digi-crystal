@@ -113,9 +113,6 @@ MapRuinsofAlphOmanyteChamberSignpost4Script:
 	endtext
 
 RuinsOfAlphOmanyteChamberDescriptionText:
-	text "This #mon"
-	line "drifted in the"
-
-	para "sea by twisting"
-	line "its ten tentacles."
+	text "This #mon drifted in the sea"
+	line "by twisting its ten tentacles."
 	done

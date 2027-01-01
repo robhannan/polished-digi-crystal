@@ -66,26 +66,21 @@ RuggedRoadNorthFixBridgeCallback:
 GenericTrainerBattleGirlMei:
 	generictrainer BATTLE_GIRL, MEI, EVENT_BEAT_BATTLE_GIRL_MEI, .SeenText, .BeatenText
 
-	text "Pushing yourself"
-	line "a little further"
-	cont "every day."
+	text "Pushing yourself a little further"
+	line "every day."
 
-	para "That's my training"
-	line "style."
+	para "That's my training style."
 	done
 
 .SeenText:
-	text "Training in harsh"
-	line "environments like"
+	text "Training in harsh environments"
+	line "like this is essential"
 
-	para "this is essential"
-	line "if you want to be"
-	cont "your best."
+	para "if you want to be your best."
 	done
 
 .BeatenText:
-	text "I see you've done"
-	line "your training."
+	text "I see you've done your training."
 	done
 
 RuggedRoadNorthHikerScript:
@@ -100,26 +95,23 @@ RuggedRoadNorthHikerScript:
 	jumpthisopenedtext
 
 .Text2:
-	text "When you reach the"
-	line "top, don't forget"
+	text "When you reach the top,"
 
-	para "to thank your"
+	para "don't forget to thank your"
 	line "lucky stone!"
 	done
 
 .Text1:
-	text "It's not just your"
-	line "skills that get"
+	text "It's not just your skills that"
+	line "get you"
 
-	para "you to the top of"
-	line "a tough mountain."
+	para "to the top of a tough mountain."
 
-	para "Luck must be on"
-	line "your side to reach"
-	cont "the top!"
+	para "Luck must be on your side to"
+	line "reach the top!"
 
-	para "This Hard Stone I"
-	line "found feels lucky."
+	para "This Hard Stone I found"
+	line "feels lucky."
 
 	para "Here, take it!"
 	done
@@ -131,27 +123,22 @@ RuggedRoadNorthFirebreatherScript:
 
 	text "Huff… puff…"
 
-	para "Gathering wood for"
-	line "a fire tonight is"
-	cont "hard work,"
+	para "Gathering wood for a fire"
+	line "tonight is hard work,"
 
-	para "but without it,"
-	line "I'd turn into a"
-	cont "NeverMeltIce."
+	para "but without it, I'd turn into"
+	line "a NeverMeltIce."
 	done
 
 .FireText:
 	text "Huff… puff…"
 
-	para "Keeping this fire"
-	line "lit is hard work,"
+	para "Keeping this fire lit is hard"
+	line "work, but without it,"
 
-	para "but without it,"
-	line "I'd turn into a"
-	cont "NeverMeltIce."
+	para "I'd turn into a NeverMeltIce."
 	done
 
 RuggedRoadNorthCampfireText:
-	text "The campfire"
-	line "burns steadily."
+	text "The campfire burns steadily."
 	done

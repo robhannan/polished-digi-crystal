@@ -36,9 +36,8 @@ GoldenrodMuseum1FLodestoneSignpostScript:
 	closepokepic
 	jumpthistext
 
-	text "Lodestone from the"
-	line "construction of"
-	cont "Magnet Tunnel."
+	text "Lodestone from the construction"
+	line "of Magnet Tunnel."
 	done
 
 GoldenrodMuseum1FRocketScoutScript:
@@ -53,87 +52,67 @@ GoldenrodMuseum1FRocketScoutScript:
 	end
 
 GoldenrodMuseumReceptionistText:
-	text "Welcome to the"
-	line "Goldenrod City"
-	cont "Museum."
+	text "Welcome to the Goldenrod"
+	line "City Museum."
 
-	para "In celebration of"
-	line "our grand opening,"
+	para "In celebration of our grand"
+	line "opening,"
 
-	para "admission is free"
-	line "of charge."
+	para "admission is free of charge."
 
-	para "Please, feel free"
-	line "to look around,"
+	para "Please, feel free to look"
+	line "around,"
 
-	para "and we hope you"
-	line "enjoy your visit."
+	para "and we hope you enjoy"
+	line "your visit."
 	done
 
 GoldenrodMuseumOfficerText:
-	text "I'm keeping my eye"
-	line "on you kid!"
+	text "I'm keeping my eye on you kid!"
 
-	para "Hahaha! I'm just"
-	line "messing with ya!"
+	para "Hahaha! I'm just messing"
+	line "with ya!"
 
-	para "I'm keeping an eye"
-	line "on everyone…"
+	para "I'm keeping an eye on everyone…"
 	done
 
 
 GoldenrodMuseum1FDrillText:
-	text "It's a large drill"
-	line "used to tunnel"
-
-	para "through super"
-	line "dense rock."
+	text "It's a large drill used to tunnel"
+	line "through super dense rock."
 	done
 
 GoldenrodMuseum1FHikerText:
-	text "I heard they had"
-	line "to use equipment"
+	text "I heard they had to use"
+	line "equipment like this drill"
 
-	para "like this drill"
-	line "to excavate the"
-
-	para "tunnel for the"
+	para "to excavate the tunnel for the"
 	line "Magnet Train."
 	done
 
 GoldenrodMuseum1FRadioDishText:
-	text "A metallic dish"
-	line "used for trans-"
-
-	para "mitting radio"
-	line "waves."
+	text "A metallic dish used for"
+	line "transmitting radio waves."
 	done
 
 GoldenrodMuseum1FHarborText:
-	text "An aquarium filled"
-	line "with Swimmon!"
+	text "An aquarium filled with Swimmon!"
 	done
 
 GoldenrodMuseum1FBigPearlText:
-	text "It's a huge pearl"
-	line "fished up from"
-	cont "Goldenrod Harbor."
+	text "It's a huge pearl fished up from"
+	line "Goldenrod Harbor."
 	done
 
 GoldenrodMuseum1FRocketScoutText1:
-	text "Hmm… This would"
-	line "fetch quite a"
-	cont "heavy price."
+	text "Hmm… This would fetch quite a"
+	line "heavy price."
 
-	para "Now… how do I get"
-	line "it out of here"
-
-	para "without getting"
-	line "caught?"
+	para "Now… how do I get it out of"
+	line "here without getting caught?"
 	done
 
 GoldenrodMuseum1FRocketScoutText2:
-	text "Don't you know it's"
-	line "rude to stare?"
-	cont "Beat it kid!"
+	text "Don't you know it's rude to"
+	line "stare? Beat it kid!"
 	done

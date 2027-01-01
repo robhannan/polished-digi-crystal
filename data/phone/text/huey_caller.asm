@@ -1,17 +1,15 @@
 HueyBattleRematchText:
-	text "Hey, I challenge"
-	line "you to a battle!"
+	text "Hey, I challenge you to"
+	line "a battle!"
 
-	para "It won't be like"
-	line "last time!"
+	para "It won't be like last time!"
 
 	para ""
 	text_ram wStringBuffer5
-	text "'s"
-	line "where I'm waiting"
+	text "'s where I'm"
+	line "waiting for you."
 
-	para "for you. Hustle"
-	line "over here pronto!"
+	para "Hustle over here pronto!"
 	done
 
 HueyHangUpText:
@@ -19,25 +17,20 @@ HueyHangUpText:
 	done
 
 HueyWeHaveToBattleAgainSometimeText:
-	text "We have to battle"
-	line "again sometime."
+	text "We have to battle again"
+	line "sometime."
 
-	para "You can bet I'm"
-	line "going to keep"
-
-	para "challenging you"
-	line "till I win."
+	para "You can bet I'm going to keep"
+	line "challenging you till I win."
 	done
 
 HueyReminderText:
-	text "Hey, you'd better"
-	line "not have forgotten"
-	cont "about our battle!"
+	text "Hey, you'd better not have"
+	line "forgotten about our battle!"
 
 	para ""
 	text_ram wStringBuffer5
 	text "!"
 
-	para "Hustle over quick!"
-	line "I'm waiting!"
+	para "Hustle over quick! I'm waiting!"
 	done

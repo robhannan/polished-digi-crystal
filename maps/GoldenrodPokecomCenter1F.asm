@@ -67,31 +67,24 @@ GoldenrodPokecenter1FNurseScript:
 	jumpstd pokecenternurse
 
 GoldenrodPokecenter1FGameboyKidText:
-	text "The Colosseum"
-	line "upstairs is for"
-	cont "link battles."
+	text "The Colosseum upstairs is for"
+	line "link battles."
 
-	para "Battle records are"
-	line "posted on the"
+	para "Battle records are posted on"
+	line "the wall,"
 
-	para "wall, so I can't"
-	line "afford to lose."
+	para "so I can't afford to lose."
 	done
 
 GoldenrodPokecenter1FLassText:
-	text "A higher level"
-	line "#mon doesn't"
-	cont "always win."
+	text "A higher level #mon doesn't"
+	line "always win."
 
-	para "After all, it may"
-	line "have a type dis-"
-	cont "advantage."
+	para "After all, it may have a"
+	line "type disadvantage."
 
-	para "I don't think"
-	line "there is a single"
-
-	para "#mon that is"
-	line "the toughest."
+	para "I don't think there is a single"
+	line "#mon that is the toughest."
 	done
 
 GoldenrodPokecenter1FPokefanF:
@@ -115,8 +108,7 @@ GoldenrodPokecenter1FPokefanF:
 	setevent EVENT_GOT_EVIOLITE_IN_GOLDENROD
 	jumpthisopenedtext
 
-	text "My daughter will"
-	line "be delighted!"
+	text "My daughter will be delighted!"
 	done
 
 .NoRoomForEviolite:
@@ -124,54 +116,46 @@ GoldenrodPokecenter1FPokefanF:
 	giveitem_unsafe EON_MAIL
 	jumpthisopenedtext
 
-	text "Oh… Well, another"
-	line "time, then."
+	text "Oh… Well, another time, then."
 	done
 
 GoldenrodPokecenter1FPokefanFDoYouHaveEonMailText:
-	text "Oh my, your bag"
-	line "looks so heavy!"
+	text "Oh my, your bag looks so heavy!"
 
-	para "Oh! Do you happen"
-	line "to have something"
-	cont "named Eon Mail?"
+	para "Oh! Do you happen to have"
+	line "something named Eon Mail?"
 
-	para "My daughter is"
-	line "after one."
+	para "My daughter is after one."
 
-	para "You can part with"
-	line "one, can't you?"
+	para "You can part with one,"
+	line "can't you?"
 	done
 
 GoldenrodPokecenter1FAskGiveAwayAnEonMailText:
-	text "Give away an Eon"
-	line "Mail?"
+	text "Give away an Eon Mail?"
 	done
 
 GoldenrodPokecenter1FPokefanFThisIsForYouText:
-	text "Oh, that's great!"
-	line "Thank you, honey!"
+	text "Oh, that's great! Thank"
+	line "you, honey!"
 
-	para "Here, this is for"
-	line "you in return!"
+	para "Here, this is for you in return!"
 	done
 
 GoldenrodPokecenter1FPokefanFTooBadText:
-	text "Oh? You don't have"
-	line "one? Too bad."
+	text "Oh? You don't have one?"
+	line "Too bad."
 	done
 
 GoldenrodPokecenter1FPlayerGaveAwayTheEonMailText:
-	text "<PLAYER> gave away"
-	line "the Eon Mail."
+	text "<PLAYER> gave away the"
+	line "Eon Mail."
 	done
 
 GoldenrodPokecenter1FPokefanFGotEvioliteText:
-	text "Thank you for"
-	line "the Eon Mail!"
+	text "Thank you for the Eon Mail!"
 
-	para "My daughter will"
-	line "be delighted!"
+	para "My daughter will be delighted!"
 	done
 
 WonderTradeReceptionistScript:
@@ -204,77 +188,60 @@ WonderTradeReceptionistScript:
 .done
 	jumpthisopenedtext
 
-	text "We hope to see you"
-	line "again."
+	text "We hope to see you again."
 	done
 
 WonderTradeIntroText:
-	text "Hello! Welcome to"
-	line "#Com Center"
-	cont "Wonder Trade Hub."
+	text "Hello! Welcome to #Com"
+	line "Center Wonder Trade Hub."
 	done
 
 IntroduceTealaText:
-	text "I'm Teala, your"
-	line "trade attendant."
+	text "I'm Teala, your trade attendant."
 	done
 
 WonderTradeExplanationText:
-	text "You can trade"
-	line "#mon with other"
-	cont "people far away."
+	text "You can trade #mon with"
+	line "other people far away."
 	done
 
 WonderTradeCompleteText:
-	text "It's your new"
-	line "partner."
+	text "It's your new partner."
 
-	para "Please take care"
-	line "of it with love."
+	para "Please take care of it with love."
 	done
 
 
 WonderTradeForGSBallPichuText:
 	text "…But what's this?"
-	line "Is something wrong"
 
-	para "with the Wonder"
-	line "Trade machine?"
+	para "Is something wrong with the"
+	line "Wonder Trade machine?"
 
-	para "It seems like you"
-	line "just traded a"
+	para "It seems like you just traded a"
+	line "#mon with yourself."
 
-	para "#mon with"
-	line "yourself."
+	para "But that can't be right… You"
+	line "can't be in two places at once."
 
-	para "But that can't be"
-	line "right… You can't"
+	para "Besides,"
 
-	para "be in two places"
-	line "at once."
+	para "the machine communicates"
+	line "through space, not time…"
 
-	para "Besides, the ma-"
-	line "chine communicates"
+	para "And what is that strange Ball"
+	line "it's holding?"
 
-	para "through space,"
-	line "not time…"
-
-	para "And what is that"
-	line "strange Ball it's"
-
-	para "holding? Is it an"
-	line "Apricorn Ball?"
+	para "Is it an Apricorn Ball?"
 
 	para "Here, take a look…"
 	done
 
 WonderTradeForGSBallPichuText2:
-	text "It may be unusual,"
-	line "but a #mon"
-	cont "is a #mon."
+	text "It may be unusual, but a"
+	line "#mon is a #mon."
 
-	para "Please look after"
-	line "it carefully."
+	para "Please look after it carefully."
 	done
 
 InfoSignScript:
@@ -283,8 +250,7 @@ InfoSignScript:
 	text "#Com Center"
 	line "1F Information"
 
-	para "Left:"
-	line "Administration"
+	para "Left: Administration"
 
 	para "Center:"
 	line "Wonder Trade Hub"
@@ -299,12 +265,10 @@ PokemonJournalWhitneyScript:
 
 	text "#mon Journal"
 
-	para "Special Feature:"
-	line "Leader Whitney!"
+	para "Special Feature: Leader Whitney!"
 
-	para "Whitney is said to"
-	line "admire Bruno of"
-	cont "the Elite Four."
+	para "Whitney is said to admire Bruno"
+	line "of the Elite Four."
 	done
 
 JudgeMachineScript:
@@ -313,42 +277,33 @@ JudgeMachineScript:
 	waitendtext
 
 GoldenrodPokecenter1FSuperNerdText:
-	text "Whoa, this #mon"
-	line "Center is huge."
+	text "Whoa, this #mon Center"
+	line "is huge."
 
-	para "They just built"
-	line "this place. They"
+	para "They just built this place."
 
-	para "installed lots of"
-	line "new machines too."
+	para "They installed lots of new"
+	line "machines too."
 	done
 
 GoldenrodPokecenter1FLassText_PidgeyMail:
-	text "I thought up a fun"
-	line "new thing for the"
-	cont "Wonder Trade Hub!"
+	text "I thought up a fun new thing"
+	line "for the Wonder Trade Hub!"
 
-	para "I make a Wormmon"
-	line "hold Mail, then"
+	para "I make a Wormmon hold Mail,"
 
-	para "put it up for"
-	line "trade for another"
-	cont "one!"
+	para "then put it up for trade for"
+	line "another one!"
 
-	para "If everyone did"
-	line "that, Mail could"
+	para "If everyone did that,"
 
-	para "be traded with all"
+	para "Mail could be traded with all"
 	line "sorts of people!"
 
-	para "I call it Wormmon"
-	line "Mail!"
+	para "I call it Wormmon Mail!"
 
-	para "If it becomes"
-	line "popular, I might"
-
-	para "make lots of new"
-	line "friends!"
+	para "If it becomes popular, I might"
+	line "make lots of new friends!"
 	done
 
 JudgeMachineEngineerScript:
@@ -377,64 +332,48 @@ JudgeMachineEngineerScript:
 	end
 
 JudgeMachineEngineerWorkingText:
-	text "The #mon"
-	line "Judge Machine…"
+	text "The #mon Judge Machine…"
 
-	para "It's been my dream"
-	line "for a long time."
+	para "It's been my dream for a"
+	line "long time."
 
-	para "And with the #-"
-	line "Com Center funding"
-	cont "my work, it can"
-	cont "become a reality,"
+	para "And with the #Com Center"
+	line "funding my work, it can become"
 
-	para "even if it takes"
-	line "a computer the"
-	cont "size of a room!"
+	para "a reality, even if it takes a"
+	line "computer the size of a room!"
 
-	para "Think of how use-"
-	line "ful it will be"
-	cont "for Breeders who"
-	cont "hatch many Eggs!"
+	para "Think of how useful it will be"
+	line "for Breeders who hatch"
+	cont "many Eggs!"
 
 	para "I'm almost done…"
 	done
 
 JudgeMachineEngineerFinishedText:
-	text "The #mon"
-	line "Judge Machine…"
+	text "The #mon Judge Machine…"
 
-	para "It's finally done!"
-	line "My dream has be-"
-	cont "come reality!"
+	para "It's finally done! My dream has"
+	line "become reality!"
 
 	para "What is it?"
-	line "It's a machine for"
 
-	para "judging the stats"
-	line "of any #mon!"
+	para "It's a machine for judging the"
+	line "stats of any #mon!"
 
-	para "It uses the latest"
-	line "AI technology to"
+	para "It uses the latest AI technology"
+	line "to evaluate a #mon's inherent"
 
-	para "evaluate a #-"
-	line "mon's inherent"
-	cont "potential, as well"
+	para "potential, as well as the effort"
+	line "it's put into becoming stronger."
 
-	para "as the effort it's"
-	line "put into becoming"
-	cont "stronger."
+	para "It's the perfect way to measure"
+	line "a #mon's power!"
 
-	para "It's the perfect"
-	line "way to measure a"
-	cont "#mon's power!"
+	para "Go ahead and try using it. It's"
+	line "perfectly safe."
 
-	para "Go ahead and try"
-	line "using it. It's"
-	cont "perfectly safe."
-
-	para "As for me, I'm ta-"
-	line "king a vacation!"
+	para "As for me, I'm taking a vacation!"
 	done
 
 JudgeMachineEngineerLeavesMovement:
@@ -446,31 +385,26 @@ JudgeMachineEngineerLeavesMovement:
 	step_end
 
 GoldenrodPokecenter1FPokefanFText_Sunflora:
-	text "Some girl I don't"
-	line "know sent me her"
-	cont "Sunflora."
+	text "Some girl I don't know sent me"
+	line "her Sunflora."
 
-	para "You should trade"
-	line "for a #mon that"
-	cont "you want."
+	para "You should trade for a #mon"
+	line "that you want."
 	done
 
 GoldenrodPokecenter1FRockerText:
-	text "The machines here"
-	line "can't all be used"
-	cont "yet."
+	text "The machines here can't all be"
+	line "used yet."
 
-	para "Still, it's nice"
-	line "coming to a trendy"
+	para "Still,"
 
-	para "place before other"
-	line "people."
+	para "it's nice coming to a trendy"
+	line "place before other people."
 	done
 
 GoldenrodPokecenter1FGrampsText:
-	text "Just seeing all"
-	line "these new things"
+	text "Just seeing all these new"
+	line "things here"
 
-	para "here makes me feel"
-	line "younger!"
+	para "makes me feel younger!"
 	done

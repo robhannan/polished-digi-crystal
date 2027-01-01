@@ -52,8 +52,8 @@ GoldenrodDeptStore5FReceptionistScript:
 
 	text "It's adorable!"
 
-	para "You should teach"
-	line "it good TM moves."
+	para "You should teach it good"
+	line "TM moves."
 	done
 
 .VeryHappy:
@@ -66,10 +66,9 @@ GoldenrodDeptStore5FReceptionistScript:
 .EventIsOver:
 	jumpthisopenedtext
 
-	text "There are sure to"
-	line "be TMs that are"
+	text "There are sure to be TMs"
 
-	para "just perfect for"
+	para "that are just perfect for"
 	line "your #mon."
 	done
 
@@ -88,66 +87,50 @@ GoldenrodDeptStore5FTwinScript:
 	jumpthisopenedtext
 
 .ComeBackText:
-	text "You can have"
-	line "another Berry"
-	cont "tomorrow."
+	text "You can have another Berry"
+	line "tomorrow."
 	done
 
 GoldenrodDeptStore5FReceptionistOhYourMonDotDotDotText:
-	text "Hello. Oh, your"
-	line "#mon…"
+	text "Hello. Oh, your #mon…"
 	done
 
 GoldenrodDeptStore5FReceptionistThisMoveShouldBePerfectText:
-	text "It's very attached"
-	line "to you."
+	text "It's very attached to you."
 
-	para "This move should"
-	line "be perfect for a"
-	cont "pair like you."
+	para "This move should be perfect for"
+	line "a pair like you."
 	done
 
 
 GoldenrodDeptStore5FCarrieMysteryGiftRequiresGBCText:
-	text "Looking at the"
-	line "ground while I was"
+	text "Looking at the ground while I"
+	line "was walking made me dizzy."
 
-	para "walking made me"
-	line "dizzy."
-
-	para "But, I did find"
-	line "this Berry!"
+	para "But, I did find this Berry!"
 	done
 
 MysteryGiftGirl_NoRoomText:
-	text "But you can't"
-	line "carry it…"
+	text "But you can't carry it…"
 	done
 
 GoldenrodDeptStore5FLassText:
-	text "On Sundays, a lady"
-	line "comes to check out"
-	cont "#mon."
+	text "On Sundays, a lady comes to"
+	line "check out #mon."
 
-	para "She even gives"
-	line "away TMs!"
+	para "She even gives away TMs!"
 	done
 
 GoldenrodDeptStore5FPokefanMText:
-	text "You can't rename a"
-	line "#mon you get in"
-	cont "a trade."
+	text "You can't rename a #mon you"
+	line "get in a trade."
 
-	para "The name is a re-"
-	line "flection of the"
-
-	para "original trainer's"
-	line "feelings for it."
+	para "The name is a reflection of the"
+	line "original trainer's feelings for it."
 	done
 
 GoldenrodDeptStore5FDirectoryText:
-	text "Customize Your"
-	line "#mon"
+	text "Customize Your #mon"
 
 	para "5F TM Corner"
 	done

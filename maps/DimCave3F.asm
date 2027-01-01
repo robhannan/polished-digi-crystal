@@ -57,20 +57,17 @@ DimCave3FSetUpStoneTable:
 	earthquake 80
 	jumpthistext
 
-	text "The boulder fell"
-	line "through."
+	text "The boulder fell through."
 	done
 
 GenericTrainerEngineerHugo:
 	generictrainer ENGINEER, HUGO, EVENT_BEAT_ENGINEER_HUGO, .SeenText, .BeatenText
 
-	text "The noise of that"
-	line "mine cart gave me"
-	cont "a scare."
+	text "The noise of that mine cart"
+	line "gave me a scare."
 
-	para "You always have to"
-	line "stay alert for a"
-	cont "cave-in here."
+	para "You always have to stay alert"
+	line "for a cave-in here."
 	done
 
 .SeenText:
@@ -78,51 +75,44 @@ GenericTrainerEngineerHugo:
 	done
 
 .BeatenText:
-	text "Oh, you just"
-	line "pushed a boulder!"
+	text "Oh, you just pushed a boulder!"
 	done
 
 GenericTrainerBlackbeltTakeo:
 	generictrainer BLACKBELT_T, TAKEO, EVENT_BEAT_BLACKBELT_TAKEO, .SeenText, .BeatenText
 
-	text "All I want is to"
-	line "train in peace."
+	text "All I want is to train in peace."
 	done
 
 .SeenText:
-	text "I'm training here"
-	line "alone with my"
-	cont "#mon."
+	text "I'm training here alone with"
+	line "my #mon."
 
 	para "Leave at once!"
 	done
 
 .BeatenText:
-	text "Clearly I need"
-	line "more training…"
+	text "Clearly I need more training…"
 	done
 
 GenericTrainerHikerFloyd:
 	generictrainer HIKER, FLOYD, EVENT_BEAT_HIKER_FLOYD, .SeenText, .BeatenText
 
-	text "I am SO lost in"
-	line "here!"
+	text "I am SO lost in here!"
 
-	para "I should stick to"
-	line "hiking outdoors."
+	para "I should stick to hiking"
+	line "outdoors."
 	done
 
 .SeenText:
-	text "This cave makes me"
-	line "so ANGRY!"
+	text "This cave makes me so ANGRY!"
 
-	para "I'll battle to let"
-	line "off some steam!"
+	para "I'll battle to let off some"
+	line "steam!"
 	done
 
 .BeatenText:
-	text "I got beat down by"
-	line "a kid!"
+	text "I got beat down by a kid!"
 	done
 
 DimCave3FPokefanmScript:
@@ -133,8 +123,7 @@ DimCave3FPokefanmScript:
 	iftrue_jumpopenedtext .YesText
 	jumpthisopenedtext
 
-	text "What?! Do you"
-	line "have a map?"
+	text "What?! Do you have a map?"
 	done
 
 .QuestionText:
@@ -144,9 +133,6 @@ DimCave3FPokefanmScript:
 .YesText:
 	text "Me too!"
 
-	para "The Power Plant"
-	line "messes with my"
-
-	para "compass, and I"
-	line "don't have a map."
+	para "The Power Plant messes with my"
+	line "compass, and I don't have a map."
 	done

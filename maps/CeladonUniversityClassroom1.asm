@@ -73,158 +73,122 @@ CeladonUniversityClassroom1ImakuniScript:
 	jumpthisopenedtext
 
 .Text6:
-	text "In both battle and"
-	line "dance, soul and"
-	cont "rhythm are the"
-	cont "secret."
+	text "In both battle and dance, soul"
+	line "and rhythm are the secret."
 
-	para "Hey, that sounds"
-	line "pretty cool!"
+	para "Hey, that sounds pretty cool!"
 
-	para "Maybe I'll become"
-	line "a poet!"
+	para "Maybe I'll become a poet!"
 	done
 
 .Text1:
-	text "Huh? W…Who are"
-	line "you?"
+	text "Huh? W…Who are you?"
 
-	para "Who? Me? You don't"
-	line "know who I am?"
+	para "Who? Me? You don't know who"
+	line "I am?"
 
-	para "I am the super"
-	line "musical star,"
-	cont "Imakuni!"
+	para "I am the super musical"
+	line "star, Imakuni!"
 
-	para "I'll sing the"
-	line "#Rap--you"
-	cont "dance!"
+	para "I'll sing the #Rap--you dance!"
 
-	para "♪ La di da di da,"
-	line "La di da di da… ♪"
+	para "♪ La di da di da, La di da di"
+	line "da… ♪"
 
-	para "Hey! Move those"
-	line "feet!"
+	para "Hey! Move those feet!"
 
 	para "What? #mon?"
 
-	para "You want to"
-	line "battle me?"
+	para "You want to battle me?"
 	done
 
 .Text2:
-	text "Come on, don't be"
-	line "cruel!"
+	text "Come on, don't be cruel!"
 
-	para "You're going to"
-	line "make me cry!"
+	para "You're going to make me cry!"
 	done
 
 .Text3:
-	text "OK, but if I win,"
-	line "you dance!"
+	text "OK, but if I win, you dance!"
 	done
 
 .Text4:
-	text "Even if I lost, is"
-	line "it really so bad?"
+	text "Even if I lost, is it really"
+	line "so bad?"
 	done
 
 .Text5:
-	text "Hey! You're pretty"
-	line "good!"
+	text "Hey! You're pretty good!"
 
-	para "I'll give you this"
-	line "Berry, so don't"
-
-	para "tell anyone I"
-	line "lost, OK?"
+	para "I'll give you this Berry, so don't"
+	line "tell anyone I lost, OK?"
 	done
 
 CeladonUniversityClassroom1AndyText:
 	text "Hello there!"
-	line "I'm Prof.Andy,"
 
-	para "and I teach what"
+	para "I'm Prof.Andy, and I teach what"
 	line "I love--art!"
 
-	para "Remember, draw"
-	line "what you see,"
+	para "Remember, draw what you see,"
+	line "not what you think you see."
 
-	para "not what you think"
-	line "you see."
-
-	para "Get past your pre-"
-	line "conceptions about"
-	cont "how things look."
+	para "Get past your preconceptions"
+	line "about how things look."
 	done
 
 CeladonUniversityClassroom1Dragon_tamerText:
-	text "I've been holding"
-	line "this pose for a"
-	cont "while now."
+	text "I've been holding this pose for"
+	line "a while now."
 	done
 
 CeladonUniversityClassroom1LadyText:
-	text "You meet some"
-	line "unique people in"
-	cont "art class, but"
+	text "You meet some unique people in"
+	line "art class,"
 
-	para "that guy in the"
-	line "black costume is"
-	cont "really suspicious!"
+	para "but that guy in the black"
+	line "costume is really suspicious!"
 	done
 
 CeladonUniversityClassroom1Artist1Text:
-	text "It's tough getting"
-	line "the folds of this"
-	cont "cape just right."
+	text "It's tough getting the folds of"
+	line "this cape just right."
 	done
 
 CeladonUniversityClassroom1Artist2Text:
 	text "Aah-choo!"
 
 	para "Ugh. We just had a"
-	line "flower-arranging"
-	cont "seminar, but now"
+	line "flower-arranging seminar,"
 
-	para "I can't stop"
-	line "sneezing."
+	para "but now I can't stop sneezing."
 
-	para "I must be aller-"
-	line "gic…"
+	para "I must be allergic…"
 	done
 
 CeladonUniversityClassroom1Artist3Text:
-	text "I work a lot dur-"
-	line "ing the day, so I"
-
-	para "take classes in"
-	line "the evenings."
+	text "I work a lot during the day, so"
+	line "I take classes in the evenings."
 	done
 
 CeladonUniversityClassroom1BlackboardText:
-	text "There's a descrip-"
-	line "tion of two-point"
+	text "There's a description of"
+	line "two-point"
 
-	para "and three-point"
-	line "perspective."
+	para "and three-point perspective."
 	done
 
 CeladonUniversityClassroom1Bookshelf1Text:
-	text "It's a book about"
-	line "Smeargle, a"
-	cont "#mon artist."
+	text "It's a book about Smeargle, a"
+	line "#mon artist."
 
-	para "It's full of beau-"
-	line "tiful drawings."
+	para "It's full of beautiful drawings."
 	done
 
 CeladonUniversityClassroom1Bookshelf2Text:
-	text "It's a brochure"
-	line "showcasing fine"
-	cont "art from a place"
+	text "It's a brochure showcasing"
+	line "fine art"
 
-	para "called Lilycove"
+	para "from a place called Lilycove"
 	line "Museum."
 	done

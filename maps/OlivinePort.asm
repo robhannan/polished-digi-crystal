@@ -84,8 +84,7 @@ OlivinePortSailorAtGangwayScript:
 OlivinePortAlreadyRodeScript:
 	jumpthisopenedtext
 
-	text "Sorry. You can't"
-	line "board now."
+	text "Sorry. You can't board now."
 	done
 
 OlivinePortWalkUpToShipScript:
@@ -258,96 +257,83 @@ OlivinePortApproachFastShipAfterHOFRightMovement:
 	step_end
 
 OlivinePortSailorGetOnBoardText:
-	text "We're departing"
-	line "soon. Please get"
-	cont "on board."
+	text "We're departing soon. Please get"
+	line "on board."
 	done
 
 
 OlivinePortAskBoardText:
-	text "Welcome to Fast"
-	line "Ship S.S.Aqua."
+	text "Welcome to Fast Ship S.S.Aqua."
 
-	para "Will you be board-"
-	line "ing today?"
+	para "Will you be boarding today?"
 	done
 
 OlivinePortAskTicketText:
-	text "May I see your"
-	line "S.S.Ticket?"
+	text "May I see your S.S.Ticket?"
 	done
 
 OlivinePortComeAgainText:
-	text "We hope to see you"
-	line "again!"
+	text "We hope to see you again!"
 	done
 
 OlivinePortFlashTicketText:
-	text "<PLAYER> flashed"
-	line "the S.S.Ticket."
+	text "<PLAYER> flashed the S.S.Ticket."
 
 	para "That's it."
 	line "Thank you!"
 	done
 
 OlivinePortNoTicketText:
-	text "<PLAYER> tried to"
-	line "show the S.S."
-	cont "Ticket…"
+	text "<PLAYER> tried to show the"
+	line "S.S. Ticket…"
 
 	para "…But no Ticket!"
 
 	para "Sorry!"
-	line "You may board only"
 
-	para "if you have an"
-	line "S.S.Ticket."
+	para "You may board only if you have"
+	line "an S.S.Ticket."
 	done
 
 OlivinePortMondayShipText:
-	text "The Fast Ship will"
-	line "sail next Monday."
+	text "The Fast Ship will sail"
+	line "next Monday."
 	done
 
 OlivinePortFridayShipText:
-	text "The Fast Ship will"
-	line "sail next Friday."
+	text "The Fast Ship will sail"
+	line "next Friday."
 	done
 
 OlivinePortFishingGuru1Text:
-	text "Hagurumon are easy"
-	line "to catch here."
+	text "Hagurumon are easy to"
+	line "catch here."
 
-	para "They're kind of"
-	line "rare elsewhere."
+	para "They're kind of rare elsewhere."
 	done
 
 OlivinePortFishingGuru2Text:
-	text "How many Rods do"
-	line "you have?"
+	text "How many Rods do you have?"
 
-	para "Different Rods"
-	line "catch different"
-	cont "#mon."
+	para "Different Rods catch different"
+	line "#mon."
 	done
 
 OlivinePortYoungsterText:
-	text "S.S.Aqua uses jets"
-	line "to skim over the"
-	cont "waves!"
+	text "S.S.Aqua uses jets to skim over"
+	line "the waves!"
 	done
 
 OlivinePortCooltrainerFText:
-	text "There are lots of"
-	line "#mon in Kanto."
+	text "There are lots of #mon"
+	line "in Kanto."
 
 	para "I wish I could go…"
 	done
 
 OlivinePortSailorBeforeHOFText:
-	text "We don't want you"
-	line "to fall into the"
+	text "We don't want you to fall into"
+	line "the sea,"
 
-	para "sea, so you're not"
-	line "allowed in."
+	para "so you're not allowed in."
 	done

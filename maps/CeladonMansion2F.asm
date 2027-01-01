@@ -26,29 +26,22 @@ CeladonMansion2FSign:
 	done
 
 CeladonMansion2FComputerText:
-	text "<PLAYER> turned on"
-	line "the PC."
+	text "<PLAYER> turned on the PC."
 
 	para "…"
 
-	para "Someone was in the"
-	line "middle of compos-"
-	cont "ing an e-mail."
+	para "Someone was in the middle of"
+	line "composing an e-mail."
 
-	para "…I hope you'll"
-	line "come visit Kanto."
+	para "…I hope you'll come visit Kanto."
 
-	para "I think you'll be"
-	line "surprised at how"
+	para "I think you'll be surprised at"
+	line "how much"
 
-	para "much things have"
-	line "changed here."
+	para "things have changed here."
 
-	para "You'll also see"
-	line "many #mon that"
-
-	para "aren't native to"
-	line "Johto."
+	para "You'll also see many #mon"
+	line "that aren't native to Johto."
 
 	para "To the Producer"
 

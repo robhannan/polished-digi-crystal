@@ -193,14 +193,10 @@ DragonShrineElder1Script:
 	iftrue_jumptextfaceplayer DragonShrineSilverIsInTrainingText
 	jumpthistextfaceplayer
 
-	text "Clair appears to"
-	line "have learned an"
+	text "Clair appears to have learned"
+	line "an invaluable lesson from you."
 
-	para "invaluable lesson"
-	line "from you."
-
-	para "I thank you as her"
-	line "grandfather."
+	para "I thank you as her grandfather."
 	done
 
 .GiveDratini:
@@ -344,162 +340,128 @@ DragonShrineClairWalkOutMovement:
 	step_end
 
 DragonShrineElderGreetingText:
-	text "Hm… Good to see"
-	line "you here."
+	text "Hm… Good to see you here."
 
-	para "No need to explain"
-	line "why you came."
+	para "No need to explain why"
+	line "you came."
 
-	para "Clair sent you"
-	line "here, didn't she?"
+	para "Clair sent you here, didn't she?"
 
-	para "That girl is a"
-	line "handful…"
+	para "That girl is a handful…"
 
-	para "I am sorry, but I"
-	line "must test you."
+	para "I am sorry, but I must test you."
 
-	para "Not to worry, you"
-	line "are to answer only"
-	cont "a few questions."
+	para "Not to worry, you are to answer"
+	line "only a few questions."
 
 	para "Ready?"
 	done
 
 DragonShrineQuestion1Text:
-	text "What are #mon"
-	line "to you?"
+	text "What are #mon to you?"
 	done
 
 DragonShrineQuestion2Text:
-	text "What helps you to"
-	line "win battles?"
+	text "What helps you to win battles?"
 	done
 
 DragonShrineQuestion3Text:
-	text "What kind of"
-	line "trainer do you"
-	cont "wish to battle?"
+	text "What kind of trainer do you"
+	line "wish to battle?"
 	done
 
 DragonShrineQuestion4Text:
-	text "What is most"
-	line "important for"
-	cont "raising #mon?"
+	text "What is most important for"
+	line "raising #mon?"
 	done
 
 DragonShrineQuestion5Text:
-	text "Strong #mon."
-	line "Weak #mon."
+	text "Strong #mon. Weak #mon."
 
-	para "Which is more"
-	line "important?"
+	para "Which is more important?"
 	done
 
 DragonShrinePassedTestText:
 	text "Hm… I see…"
 
-	para "You care deeply"
-	line "for #mon."
+	para "You care deeply for #mon."
 
 	para "Very commendable."
 
-	para "That conviction is"
-	line "what is important!"
+	para "That conviction is what"
+	line "is important!"
 
-	para "<PLAYER>, don't"
-	line "lose that belief."
+	para "<PLAYER>, don't lose that belief."
 
-	para "It will see you"
-	line "through at the"
-	cont "#mon League."
+	para "It will see you through at the"
+	line "#mon League."
 	done
 
 DragonShrineMustIInformLanceText:
 	text "Clair!"
 
-	para "This child is"
-	line "impeccable, in"
-	cont "skill and spirit!"
+	para "This child is impeccable, in skill"
+	line "and spirit!"
 
-	para "Admit defeat and"
-	line "confer the Rising"
-	cont "Badge!"
+	para "Admit defeat and confer the"
+	line "Rising Badge!"
 
-	para "…Or must I inform"
-	line "Lance of this?"
+	para "…Or must I inform Lance"
+	line "of this?"
 	done
 
 DragonShrineElderScoldsClairText:
 	text "Clair…"
 
-	para "Reflect upon what"
-	line "it is that you"
-
-	para "lack and this"
-	line "child has."
+	para "Reflect upon what it is that you"
+	line "lack and this child has."
 	done
 
 DragonShrineComeAgainText:
-	text "Come again, if you"
-	line "so desire."
+	text "Come again, if you so desire."
 	done
 
 DragonShrineTakeThisDratiniText:
-	text "Hm… Good to see"
-	line "you here."
+	text "Hm… Good to see you here."
 
-	para "Your arrival is"
-	line "most fortunate."
+	para "Your arrival is most fortunate."
 
-	para "I have something"
-	line "for you."
+	para "I have something for you."
 
-	para "Take this Dratini"
-	line "as proof that I"
-
-	para "have recognized"
-	line "your worth."
+	para "Take this Dratini as proof that"
+	line "I have recognized your worth."
 	done
 
 DragonShrinePartyAndBoxFullText:
-	text "Hm? Your party and"
-	line "Box are both full."
+	text "Hm? Your party and Box are"
+	line "both full."
 	done
 
 DragonShrineSymbolicDragonText:
-	text "Dragon #mon are"
-	line "symbolic of our"
-	cont "clan."
+	text "Dragon #mon are symbolic of"
+	line "our clan."
 
-	para "You have shown"
-	line "that you can be"
-
-	para "entrusted with"
-	line "one."
+	para "You have shown that you can be"
+	line "entrusted with one."
 	done
 
 
 DragonShrineSilverIsInTrainingText:
-	text "A boy close to"
-	line "your age is in"
-	cont "training here."
+	text "A boy close to your age is in"
+	line "training here."
 
-	para "He is much like"
-	line "Clair when she was"
+	para "He is much like Clair when she"
+	line "was younger."
 
-	para "younger. It is a"
-	line "little worrisome…"
+	para "It is a little worrisome…"
 	done
 
 DragonShrineWrongAnswerText1:
-	text "Hah? I didn't"
-	line "quite catch that…"
+	text "Hah? I didn't quite catch that…"
 	done
 
 DragonShrineWrongAnswerText2:
-	text "What was it you"
-	line "said?"
+	text "What was it you said?"
 	done
 
 DragonShrineRightAnswerText:
@@ -507,34 +469,28 @@ DragonShrineRightAnswerText:
 	done
 
 DragonShrineElder2Text:
-	text "It's been quite"
-	line "some time since a"
+	text "It's been quite some time since"
+	line "a trainer has gained"
 
-	para "trainer has gained"
-	line "our Master's rare"
-	cont "approval."
+	para "our Master's rare approval."
 
-	para "In fact, not since"
-	line "Master Lance."
+	para "In fact, not since Master Lance."
 	done
 
 DragonShrineElder3Text:
-	text "You know young"
-	line "Master Lance?"
+	text "You know young Master Lance?"
 
-	para "He looks so much"
-	line "like our Master"
-	cont "did in his youth."
+	para "He looks so much like our"
+	line "Master did in his youth."
 
-	para "It's in their"
-	line "blood."
+	para "It's in their blood."
 	done
 
 DragonShrineClairYouPassedText:
 	text "So how did it go?"
 
-	para "I guess there's no"
-	line "point in asking."
+	para "I guess there's no point"
+	line "in asking."
 
 	para "You did fail?"
 
@@ -550,8 +506,7 @@ DragonShrineClairThatCantBeText:
 DragonShrineClairYoureLyingText:
 	text "You're lying!"
 
-	para "Even I haven't"
-	line "been approved!"
+	para "Even I haven't been approved!"
 	done
 
 DragonShrineIUnderstandText:
@@ -559,28 +514,23 @@ DragonShrineIUnderstandText:
 	done
 
 DragonShrineHereRisingBadgeText:
-	text "Here, this is the"
-	line "Rising Badge…"
+	text "Here, this is the Rising Badge…"
 
 	para "Hurry up! Take it!"
 	done
 
 DragonShrineRisingBadgeExplanationText:
-	text "The Rising Badge"
-	line "will enable your"
+	text "The Rising Badge will enable"
+	line "your #mon"
 
-	para "#mon to use the"
-	line "move for climbing"
-	cont "waterfalls."
+	para "to use the move for climbing"
+	line "waterfalls."
 
-	para "Also, all #mon"
-	line "will recognize you"
+	para "Also, all #mon will recognize"
+	line "you as a trainer"
 
-	para "as a trainer and"
-	line "obey your every"
-
-	para "command without"
-	line "question."
+	para "and obey your every command"
+	line "without question."
 	done
 
 DragonShrineSpeechlessText:
@@ -619,54 +569,41 @@ KimonoGirlMinaScript:
 	jumpthisopenedtext
 
 .OutroText:
-	text "Coming here from"
-	line "Ecruteak City"
+	text "Coming here from Ecruteak City"
+	line "was worth the trouble."
 
-	para "was worth the"
-	line "trouble."
-
-	para "Dragon's Den is an"
-	line "ideal place for me"
-	cont "to train."
+	para "Dragon's Den is an ideal place"
+	line "for me to train."
 	done
 
 .BagFullText:
-	text "…That is, once you"
-	line "have freed up some"
-	cont "space in your Bag."
+	text "…That is, once you have freed"
+	line "up some space in your Bag."
 	done
 
 .IntroText:
-	text "I am a Kimono"
-	line "Girl."
+	text "I am a Kimono Girl."
 
-	para "Haven't you met my"
-	line "five dancing cou-"
-	cont "sins in Ecruteak?"
+	para "Haven't you met my five dancing"
+	line "cousins in Ecruteak?"
 
-	para "Let me know if"
-	line "you do."
+	para "Let me know if you do."
 	done
 
 .SeenText:
-	text "She who knows the"
-	line "most speaks the"
-	cont "least!"
+	text "She who knows the most speaks"
+	line "the least!"
 
-	para "Allow me to cha-"
-	line "llenge you and"
-	cont "your #mon!"
+	para "Allow me to challenge you and"
+	line "your #mon!"
 	done
 
 .BeatenText:
-	text "Oh, you are"
-	line "wonderful…"
+	text "Oh, you are wonderful…"
 	done
 
 .AfterText:
-	text "You are quite the"
-	line "Trainer."
+	text "You are quite the Trainer."
 
-	para "You are worthy of"
-	line "this item!"
+	para "You are worthy of this item!"
 	done

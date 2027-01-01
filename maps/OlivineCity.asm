@@ -153,10 +153,9 @@ OlivineCityYoungster1Script:
 	iffalse_jumptextfaceplayer OlivineCityStandingYoungsterPokedexText
 	jumpthistextfaceplayer
 
-	text "That thing you"
-	line "have--it's a"
-	cont "D-Terminal, right?"
-	cont "Wow, that's cool."
+	text "That thing you have--it's a"
+	line "D-Terminal, right? Wow,"
+	cont "that's cool."
 	done
 
 OlivineCityPokefanMScript:
@@ -164,11 +163,8 @@ OlivineCityPokefanMScript:
 	iffalse_jumptextfaceplayer OlivineCityPokefanMText
 	jumpthistextfaceplayer
 
-	text "Fast Ship S.S.Aqua"
-	line "sails to Kanto on"
-
-	para "Mondays and Fri-"
-	line "days."
+	text "Fast Ship S.S.Aqua sails to"
+	line "Kanto on Mondays and Fridays."
 	done
 
 OlivineCityPanUpMovementData:
@@ -213,39 +209,26 @@ OlivineCityRivalGymText:
 
 	para "You again?"
 
-	para "There's no need to"
-	line "panic. I don't"
+	para "There's no need to panic. I don't"
+	line "bother with wimps like you."
 
-	para "bother with wimps"
-	line "like you."
+	para "Speaking of weaklings, the city's"
+	line "Gym Leader isn't here."
 
-	para "Speaking of weak-"
-	line "lings, the city's"
+	para "Supposedly taking care of a sick"
+	line "#mon at the Lighthouse."
 
-	para "Gym Leader isn't"
-	line "here."
+	para "Humph! Boo-hoo! Just let sick"
+	line "#mon go!"
 
-	para "Supposedly taking"
-	line "care of a sick"
+	para "A #mon that can't battle"
+	line "is worthless!"
 
-	para "#mon at the"
-	line "Lighthouse."
+	para "Why don't you go train at"
+	line "the Lighthouse?"
 
-	para "Humph! Boo-hoo!"
-	line "Just let sick"
-	cont "#mon go!"
-
-	para "A #mon that"
-	line "can't battle is"
-	cont "worthless!"
-
-	para "Why don't you go"
-	line "train at the"
-	cont "Lighthouse?"
-
-	para "Who knows. It may"
-	line "make you a bit"
-	cont "less weak!"
+	para "Who knows. It may make you a"
+	line "bit less weak!"
 	done
 
 OlivineCityRivalLighthouseText:
@@ -253,35 +236,25 @@ OlivineCityRivalLighthouseText:
 
 	para "You again?"
 
-	para "There's no need to"
-	line "panic. I don't"
+	para "There's no need to panic. I don't"
+	line "bother with wimps like you."
 
-	para "bother with wimps"
-	line "like you."
+	para "Speaking of weaklings, the city's"
+	line "Gym Leader is taking care"
 
-	para "Speaking of weak-"
-	line "lings, the city's"
+	para "of a sick #mon in the"
+	line "Lighthouse."
 
-	para "Gym Leader is"
-	line "taking care of a"
+	para "Humph! Boo-hoo! Just let sick"
+	line "#mon go!"
 
-	para "sick #mon in"
-	line "the Lighthouse."
+	para "A #mon that can't battle"
+	line "is worthless!"
 
-	para "Humph! Boo-hoo!"
-	line "Just let sick"
-	cont "#mon go!"
+	para "Why don't you go train inside?"
 
-	para "A #mon that"
-	line "can't battle is"
-	cont "worthless!"
-
-	para "Why don't you go"
-	line "train inside?"
-
-	para "Who knows. It may"
-	line "make you a bit"
-	cont "less weak!"
+	para "Who knows. It may make you a"
+	line "bit less weak!"
 	done
 
 OlivineCitySailboatScript:
@@ -293,146 +266,114 @@ OlivineCitySailboatScript:
 	waitsfx
 	jumpthistext
 
-	text "It's a sailboat"
-	line "named Gravitas."
+	text "It's a sailboat named Gravitas."
 	done
 
 OlivineCityStandingYoungsterPokedexText:
-	text "Wow, you have a"
-	line "Digivice!"
+	text "Wow, you have a Digivice!"
 
-	para "That is just so"
-	line "awesome."
+	para "That is just so awesome."
 	done
 
 OlivineCitySailor1Text:
-	text "Dark roads are"
-	line "dangerous at"
-	cont "night."
+	text "Dark roads are dangerous"
+	line "at night."
 
-	para "But in the pitch-"
-	line "black of night,"
+	para "But in the pitch-black of night,"
 
-	para "the sea is even"
-	line "more treacherous!"
+	para "the sea is even more"
+	line "treacherous!"
 
-	para "Without the beacon"
-	line "of the Lighthouse"
+	para "Without the beacon of the"
+	line "Lighthouse to guide it,"
 
-	para "to guide it, no"
-	line "ship can sail."
+	para "no ship can sail."
 	done
 
 OlivineCitySailor2Text:
 	text "The sea is sweet!"
 
-	para "Sunsets on the sea"
-	line "are marvelous!"
+	para "Sunsets on the sea are"
+	line "marvelous!"
 
 	para "Sing with me!"
-	line "♪ Yo-ho! Blow the"
-	cont "man down!… ♪"
+	line "♪ Yo-ho! Blow the man down!… ♪"
 	done
 
 OlivineCityFisherText:
-	text "You remind me of"
-	line "a kid who used to"
-	cont "live here."
+	text "You remind me of a kid who"
+	line "used to live here."
 
-	para "The family moved"
-	line "away when their"
+	para "The family moved away"
 
-	para "father became a"
-	line "Gym Leader in"
-	cont "another region."
+	para "when their father became a Gym"
+	line "Leader in another region."
 	done
 
 OlivineCitySailor3Text:
-	text "To see the Light-"
-	line "house illuminate"
+	text "To see the Lighthouse"
+	line "illuminate"
 
-	para "the sea at night--"
-	line "it's beautiful!"
+	para "the sea at night--it's beautiful!"
 	done
 
 OlivineCityPokefanFText:
-	text "Have you been to"
-	line "Olivine Café?"
+	text "Have you been to Olivine Café?"
 
-	para "The food is"
-	line "delicious."
+	para "The food is delicious."
 	done
 
 OlivineCityPokefanMText:
-	text "Most trainers who"
-	line "visit Olivine head"
+	text "Most trainers who visit Olivine"
+	line "head straight"
 
-	para "straight for the"
-	line "Battle Tower."
+	para "for the Battle Tower."
 
-	para "Only the best can"
-	line "compete there."
+	para "Only the best can compete"
+	line "there."
 	done
 
 OlivineCitySailor4Text:
-	text "♪ A home like"
-	line "O-li-vine,"
+	text "♪ A home like O-li-vine, I'm so"
+	line "hap-py I can call you mine,"
 
-	para "I'm so hap-py I"
-	line "can call you mine,"
+	para "Next to the deep blue brine,"
 
-	para "Next to the deep"
-	line "blue brine,"
+	para "Ci-ty oh so di-vine,"
 
-	para "Ci-ty oh so"
-	line "di-vine,"
-
-	para "Shine bright my"
-	line "O-li-vine!… ♪"
+	para "Shine bright my O-li-vine!… ♪"
 	done
 
 OlivineCitySailor5Text:
-	text "Us sailors love"
-	line "a sing-song."
-	cont "Join in!"
+	text "Us sailors love a sing-song."
+	line "Join in!"
 
-	para "♪ From off the"
-	line "plank,"
+	para "♪ From off the plank, 'twas then"
+	line "he thank,"
 
-	para "'twas then he"
-	line "thank,"
-
-	para "oh fiddle-dee"
-	line "fiddle-dee dee… ♪"
+	para "oh fiddle-dee fiddle-dee dee… ♪"
 	done
 
 OlivineCityLass1Text:
-	text "The sailors here"
-	line "may seem like a"
-
-	para "handful, but"
-	line "they're harmless."
+	text "The sailors here may seem like"
+	line "a handful, but they're harmless."
 	done
 
 OlivineCityYoungster2Text:
-	text "Sailors and camp-"
-	line "ers have something"
-	cont "in common:"
+	text "Sailors and campers have"
+	line "something in common:"
 
-	para "we both like to"
-	line "sing!"
+	para "we both like to sing!"
 
-	para "But sailors' songs"
-	line "are really…"
-	cont "different."
+	para "But sailors' songs are"
+	line "really… different."
 	done
 
 OlivineCityLass2Text:
-	text "Jasmine, our Gym"
-	line "Leader, is a shy"
+	text "Jasmine, our Gym Leader, is a"
+	line "shy girl."
 
-	para "girl. She's no"
-	line "pushover, mind!"
+	para "She's no pushover, mind!"
 	done
 
 OlivineCitySignText:
@@ -448,23 +389,21 @@ OlivineCityPortSignText:
 	done
 
 OlivineGymSignText:
-	text "Olivine City"
-	line "#mon Gym"
-	cont "Leader: Jasmine"
+	text "Olivine City #mon Gym"
+	line "Leader: Jasmine"
 
-	para "The Steel-Clad"
-	line "Defense Girl"
+	para "The Steel-Clad Defense Girl"
 	done
 
 OlivineLighthouseSignText:
 	text "Olivine Lighthouse"
-	line "Also known as the"
-	cont "Glitter Lighthouse"
+	line "Also known as the Glitter"
+	cont "Lighthouse"
 	done
 
 OlivineCityBattleTowerSignText:
-	text "Battle Tower Ahead"
-	line "Opening Now!"
+	text "Battle Tower Ahead Opening"
+	line "Now!"
 	done
 
 OlivineCityCafeSignText:

@@ -84,69 +84,58 @@ Route44VeteranmScript:
 	jumpthisopenedtext
 
 .AfterText2:
-	text "You're a very"
-	line "quiet person."
+	text "You're a very quiet person."
 
-	para "Has anybody told"
-	line "you that before?"
+	para "Has anybody told you that"
+	line "before?"
 	done
 
 .IntroText:
-	text "My #mon are"
-	line "wearing Rocky"
-	cont "Helmets."
+	text "My #mon are wearing"
+	line "Rocky Helmets."
 
-	para "Want to challenge"
-	line "them?"
+	para "Want to challenge them?"
 
-	para "OK, then you've"
-	line "got to beat every"
+	para "OK,"
 
-	para "trainer on this"
-	line "route first."
+	para "then you've got to beat every"
+	line "trainer on this route first."
 	done
 
 .QuestionText:
-	text "I saw your"
-	line "battles."
+	text "I saw your battles."
 
-	para "Your #mon are"
-	line "really tough."
+	para "Your #mon are really tough."
 
 	para "Are you ready?"
 	done
 
 .RefusedText:
-	text "You beat Team"
-	line "Rocket and you're"
-	cont "scared of me?"
+	text "You beat Team Rocket and"
+	line "you're scared of me?"
 
-	para "Do I look that"
-	line "scary?"
+	para "Do I look that scary?"
 	done
 
 .SeenText:
-	text "I'll show you the"
-	line "power of my Rocky"
-	cont "Helmets!"
+	text "I'll show you the power of my"
+	line "Rocky Helmets!"
 	done
 
 .BeatenText:
-	text "Bah. These Helmets"
-	line "weren't enough."
+	text "Bah. These Helmets weren't"
+	line "enough."
 	done
 
 .AfterText1:
-	text "You're really"
-	line "strong for someone"
-	cont "so young."
+	text "You're really strong for someone"
+	line "so young."
 	cont "Keep it up!"
 
-	para "Take one of these"
-	line "Rocky Helmets."
+	para "Take one of these Rocky"
+	line "Helmets."
 
-	para "You can use it as"
-	line "well as me."
+	para "You can use it as well as me."
 	done
 
 TrainerBird_keeperVance1:
@@ -270,9 +259,8 @@ Route44RematchGiftM:
 GenericTrainerPsychicPhil:
 	generictrainer PSYCHIC_T, PHIL, EVENT_BEAT_PSYCHIC_PHIL, PsychicPhilSeenText, PsychicPhilBeatenText
 
-	text "It's important to"
-	line "have conviction"
-	cont "on your side."
+	text "It's important to have conviction"
+	line "on your side."
 	done
 
 TrainerFisherWilton1:
@@ -375,99 +363,81 @@ FisherWilton1Script:
 GenericTrainerFisherEdgar:
 	generictrainer FISHER, EDGAR, EVENT_BEAT_FISHER_EDGAR, FisherEdgarSeenText, FisherEdgarBeatenText
 
-	text "That's 100 wins"
-	line "to 101 losses."
+	text "That's 100 wins to 101 losses."
 
-	para "I won't battle"
-	line "again for a while."
+	para "I won't battle again for a while."
 	done
 
 GenericTrainerCooltrainerfCybil:
 	generictrainer COOLTRAINERF, CYBIL, EVENT_BEAT_COOLTRAINERF_CYBIL, CooltrainerfCybilSeenText, CooltrainerfCybilBeatenText
 
-	text "We all get better"
-	line "by experiencing"
-	cont "many battles."
+	text "We all get better by"
+	line "experiencing many battles."
 
-	para "I battled a lot to"
-	line "become what I am"
-	cont "today--an elite."
+	para "I battled a lot to become what I"
+	line "am today--an elite."
 	done
 
 GenericTrainerPokemaniacZach:
 	generictrainer POKEMANIAC, ZACH, EVENT_BEAT_POKEMANIAC_ZACH, PokemaniacZachSeenText, PokemaniacZachBeatenText
 
-	text "If a #mon has"
-	line "different colors"
+	text "If a #mon has different"
+	line "colors from usual,"
 
-	para "from usual, it's"
-	line "more valuable."
+	para "it's more valuable."
 
-	para "What? You mean"
-	line "that's not true?"
+	para "What? You mean that's"
+	line "not true?"
 	done
 
 GenericTrainerCooltrainermAllen:
 	generictrainer COOLTRAINERM, ALLEN, EVENT_BEAT_COOLTRAINERM_ALLEN, CooltrainermAllenSeenText, CooltrainermAllenBeatenText
 
-	text "Wow. You have a"
-	line "lot of Badges."
+	text "Wow. You have a lot of Badges."
 
-	para "No wonder you're"
-	line "so tough."
+	para "No wonder you're so tough."
 
-	para "I wonder if"
-	line "Ecruteak Gym's"
+	para "I wonder if Ecruteak Gym's"
+	line "Morty is still in training?"
 
-	para "Morty is still in"
-	line "training?"
-
-	para "He really hammered"
-	line "me."
+	para "He really hammered me."
 	done
 
 FisherWilton1SeenText:
-	text "Aack! You made me"
-	line "lose a Betamon!"
+	text "Aack! You made me lose"
+	line "a Betamon!"
 
-	para "What are you going"
-	line "to do about it?"
+	para "What are you going to do"
+	line "about it?"
 	done
 
 FisherWilton1BeatenText:
-	text "Just forget about"
-	line "it."
+	text "Just forget about it."
 	done
 
 FisherWiltonHugePoliwagText_Imperial:
-	text "That Betamon that"
-	line "got away…"
-	cont "It was huge."
+	text "That Betamon that got away…"
+	line "It was huge."
 
-	para "I swear it must've"
-	line "been 16 feet long!"
+	para "I swear it must've been 16"
+	line "feet long!"
 	done
 
 FisherWiltonHugePoliwagText_Metric:
-	text "That Betamon that"
-	line "got away…"
-	cont "It was huge."
+	text "That Betamon that got away…"
+	line "It was huge."
 
-	para "I swear it must've"
-	line "been five meters"
-	cont "long!"
+	para "I swear it must've been five"
+	line "meters long!"
 	done
 
 FisherEdgarSeenText:
-	text "I fish until I"
-	line "can't anymore."
+	text "I fish until I can't anymore."
 
-	para "I also battle"
-	line "until I drop."
+	para "I also battle until I drop."
 
-	para "That's my"
-	line "relationship"
-	cont "with my #mon."
+	para "That's my relationship with"
+	line "my #mon."
 	done
 
 FisherEdgarBeatenText:
@@ -476,87 +446,73 @@ FisherEdgarBeatenText:
 	done
 
 Bird_keeperVance1SeenText:
-	text "Do you know about"
-	line "the legendary bird"
-	cont "#mon?"
+	text "Do you know about the"
+	line "legendary bird #mon?"
 	done
 
 Bird_keeperVance1BeatenText:
-	text "Whew! You're hot"
-	line "stuff."
+	text "Whew! You're hot stuff."
 	done
 
 BirdKeeperVanceLegendaryBirdsText:
-	text "Mileniumon,"
-	line "Valkyrimon and"
-	cont "Phoenixmon are"
+	text "Mileniumon, Valkyrimon"
 
-	para "the three legend-"
-	line "ary bird #mon."
+	para "and Phoenixmon are the three"
+	line "legendary bird #mon."
 
-	para "I heard there are"
-	line "other legendary"
-	cont "birds, though."
+	para "I heard there are other"
+	line "legendary birds, though."
 	done
 
 BirdKeeperVance2BeatenText:
-	text "Why can't I ever"
-	line "beat you?"
+	text "Why can't I ever beat you?"
 
-	para "Oh yeah, here you"
-	line "go. It's that gift"
+	para "Oh yeah, here you go."
 
-	para "I couldn't give"
-	line "you last time."
+	para "It's that gift I couldn't give you"
+	line "last time."
 	done
 
 PsychicPhilSeenText:
-	text "I'm gonna win,"
-	line "for sure!"
+	text "I'm gonna win, for sure!"
 	done
 
 PsychicPhilBeatenText:
-	text "Arrgh… That's a"
-	line "shocking loss…"
+	text "Arrgh… That's a shocking loss…"
 	done
 
 PokemaniacZachSeenText:
-	text "I'll do anything"
-	line "to get my hands on"
-	cont "rare #mon!"
+	text "I'll do anything to get my hands"
+	line "on rare #mon!"
 	done
 
 PokemaniacZachBeatenText:
-	text "Oooh, your #mon"
-	line "are so appealing."
+	text "Oooh, your #mon are"
+	line "so appealing."
 	done
 
 CooltrainermAllenSeenText:
-	text "I can tell you're"
-	line "a good trainer by"
-	cont "looking at you."
+	text "I can tell you're a good trainer"
+	line "by looking at you."
 
-	para "I'm good at #-"
-	line "mon, and I can see"
-	cont "that you are too."
+	para "I'm good at #mon, and I can"
+	line "see that you are too."
 	done
 
 CooltrainermAllenBeatenText:
-	text "Tch! It's a total"
-	line "loss on my part."
+	text "Tch! It's a total loss on"
+	line "my part."
 	done
 
 CooltrainerfCybilSeenText:
 	text "You look strong."
 
-	para "Good trainers seek"
-	line "tough opponents"
-	cont "instinctively."
+	para "Good trainers seek tough"
+	line "opponents instinctively."
 	done
 
 CooltrainerfCybilBeatenText:
-	text "Nope! This won't"
-	line "do at all."
+	text "Nope! This won't do at all."
 	done
 
 Route44Sign1Text:

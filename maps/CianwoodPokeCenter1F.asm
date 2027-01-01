@@ -26,19 +26,15 @@ PokemonJournalChuckScript:
 
 	text "#mon Journal"
 
-	para "Special Feature:"
-	line "Leader Chuck!"
+	para "Special Feature: Leader Chuck!"
 
-	para "Chuck is said to"
-	line "really like sweet"
-	cont "desserts."
+	para "Chuck is said to really like"
+	line "sweet desserts."
 
-	para "However, he has"
-	line "also been seen"
+	para "However, he has also been seen"
+	line "training under a heavy waterfall"
 
-	para "training under a"
-	line "heavy waterfall"
-	cont "to work them off."
+	para "to work them off."
 	done
 
 CianwoodGymGuyScript:
@@ -61,51 +57,40 @@ CianwoodGymGuyScript:
 	waitendtext
 
 .Text:
-	text "The #mon Gym"
-	line "trainers here are"
-	cont "macho bullies."
+	text "The #mon Gym trainers here"
+	line "are macho bullies."
 
-	para "If I stick around,"
-	line "they might come"
-	cont "after me."
+	para "If I stick around, they might"
+	line "come after me."
 
-	para "Here's some ad-"
-	line "vice: the Gym"
+	para "Here's some advice: the Gym"
+	line "Leader uses the Fighting-type."
 
-	para "Leader uses the"
-	line "Fighting-type."
+	para "So you should confound him with"
+	line "Psychic #mon."
 
-	para "So you should"
-	line "confound him with"
-	cont "Psychic #mon."
+	para "Wipe out his #mon before"
+	line "they can"
 
-	para "Wipe out his #-"
-	line "mon before they"
+	para "use their physical strength."
 
-	para "can use their"
-	line "physical strength."
+	para "And those boulders in the"
+	line "middle of the Gym?"
 
-	para "And those boulders"
-	line "in the middle of"
-	cont "the Gym?"
+	para "If you don't move them"
+	line "correctly,"
 
-	para "If you don't move"
-	line "them correctly,"
+	para "you won't reach the Gym Leader."
 
-	para "you won't reach"
-	line "the Gym Leader."
-
-	para "If you get stuck,"
-	line "go outside."
+	para "If you get stuck, go outside."
 	done
 
 .StrengthText1:
-	text "You can't move the"
-	line "boulders aside?"
+	text "You can't move the boulders"
+	line "aside?"
 
-	para "Here, use this"
-	line "and teach your"
-	cont "#mon Strength!"
+	para "Here, use this and teach your"
+	line "#mon Strength!"
 	done
 
 .StrengthText2:
@@ -113,39 +98,33 @@ CianwoodGymGuyScript:
 	done
 
 .WinText:
-	text "<PLAYER>! You won!"
-	line "I could tell by"
-	cont "looking at you!"
+	text "<PLAYER>! You won! I could tell"
+	line "by looking at you!"
 	done
 
 CianwoodPokeCenter1FLassText:
-	text "Did you meet the"
-	line "#Maniac?"
+	text "Did you meet the #Maniac?"
 
-	para "He's always brag-"
-	line "ging about his"
-	cont "rare #mon."
+	para "He's always bragging about his"
+	line "rare #mon."
 	done
 
 CianwoodPokeCenter1FSuperNerdText:
-	text "I love showing off"
-	line "the #mon that"
+	text "I love showing off the #mon"
+	line "that I've raised."
 
-	para "I've raised."
-	line "Don't you?"
+	para "Don't you?"
 
-	para "I'm going to get"
-	line "into a bunch of"
+	para "I'm going to get into a bunch"
+	line "of battles,"
 
-	para "battles, and show"
-	line "off my #mon!"
+	para "and show off my #mon!"
 	done
 
 CianwoodPokeCenter1FRichBoyText:
-	text "There's no #"
-	line "Mart in this town,"
+	text "There's no # Mart in"
+	line "this town,"
 
-	para "so we have to im-"
-	line "port products from"
-	cont "across the sea."
+	para "so we have to import products"
+	line "from across the sea."
 	done

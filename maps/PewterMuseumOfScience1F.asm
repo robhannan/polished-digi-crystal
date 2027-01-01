@@ -55,12 +55,10 @@ Museum1FReceptionistScript:
 
 	text "Welcome!"
 
-	para "Thanks to a gene-"
-	line "rous donation"
-	cont "by Silph Co.,"
+	para "Thanks to a generous donation"
+	line "by Silph Co.,"
 
-	para "admission is free"
-	line "of charge!"
+	para "admission is free of charge!"
 
 	para "Please go ahead."
 	done
@@ -68,8 +66,7 @@ Museum1FReceptionistScript:
 .Sneak:
 	jumpthistextfaceplayer
 
-	text "You can't sneak"
-	line "in the back way!"
+	text "You can't sneak in the back way!"
 	done
 
 KabutopsFossilSignpostScript:
@@ -79,11 +76,9 @@ KabutopsFossilSignpostScript:
 	closepokepic
 	jumpthistext
 
-	text "Kabutops Fossil"
-	line "(Dome)"
+	text "Kabutops Fossil (Dome)"
 
-	para "A primitive and"
-	line "rare #mon."
+	para "A primitive and rare #mon."
 	done
 
 OmastarFossilSignpostScript:
@@ -93,11 +88,9 @@ OmastarFossilSignpostScript:
 	closepokepic
 	jumpthistext
 
-	text "Omastar Fossil"
-	line "(Helix)"
+	text "Omastar Fossil (Helix)"
 
-	para "A primitive and"
-	line "rare #mon."
+	para "A primitive and rare #mon."
 	done
 
 AerodactylFossilSignpostScript:
@@ -109,64 +102,48 @@ AerodactylFossilSignpostScript:
 
 	text "Aerodactyl Fossil"
 
-	para "A primitive and"
-	line "rare #mon."
+	para "A primitive and rare #mon."
 	done
 
 Museum1FScientistText:
-	text "We are proud of"
-	line "three fossils of"
+	text "We are proud of three fossils of"
+	line "rare, prehistoric #mon."
 
-	para "rare, prehistoric"
-	line "#mon."
-
-	para "I helped assemble"
-	line "them!"
+	para "I helped assemble them!"
 	done
 
 Museum1FFossilScientistText:
-	text "Did you know that"
-	line "you can extract"
+	text "Did you know that you can"
+	line "extract #mon from fossils?"
 
-	para "#mon from"
-	line "fossils?"
-
-	para "If you ever need"
-	line "to, let me take"
-	cont "care of it!"
+	para "If you ever need to, let me take"
+	line "care of it!"
 	done
 
 Museum1FGrampsText:
-	text "That is one"
-	line "magnificent"
-	cont "fossil!"
+	text "That is one magnificent fossil!"
 	done
 
 Museum1FYoungsterText:
-	text "There are two"
-	line "places that I"
-	cont "love!"
+	text "There are two places that"
+	line "I love!"
 
-	para "One is the Ruins"
-	line "of Alph in Johto."
+	para "One is the Ruins of Alph"
+	line "in Johto."
 
-	para "The other is the"
-	line "Pewter Museum!"
+	para "The other is the Pewter"
+	line "Museum!"
 
-	para "I get a sense of"
-	line "history from both"
-	cont "of them."
+	para "I get a sense of history from"
+	line "both of them."
 	done
 
 Museum1FBookshelfSignpostText:
-	text "Thick and well-"
-	line "read books!"
+	text "Thick and well-read books!"
 
-	para "Archaeology Man-"
-	line "ual, Lost #mon,"
-	cont "#mon Ancestors,"
+	para "Archaeology Manual, Lost"
+	line "#mon, #mon Ancestors,"
 
-	para "Caring at the"
-	line "Loamy Layer of"
-	cont "Kanto…"
+	para "Caring at the Loamy Layer"
+	line "of Kanto…"
 	done

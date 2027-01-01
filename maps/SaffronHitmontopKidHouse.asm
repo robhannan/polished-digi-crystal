@@ -35,19 +35,16 @@ SaffronHitmontopKidHouseChildScript:
 	end
 
 .Text1:
-	text "Top! Top!"
-	line "Hit-mon-TOP!"
+	text "Top! Top! Hit-mon-TOP!"
 	done
 
 .Text2:
-	text "Top… Top? TOP!"
-	line "HITMONTOP! ♥"
+	text "Top… Top? TOP! HITMONTOP! ♥"
 	done
 
 .Text3:
-	text "That's a"
-	line "Hitmontop!"
-	cont "Oh boy! So cool!"
+	text "That's a Hitmontop! Oh boy!"
+	line "So cool!"
 	done
 
 .SpinMovement:
@@ -81,32 +78,25 @@ SaffronHitmontopKidHouseTeacherScript:
 	jumpthisopenedtext
 
 .Text3:
-	text "My son finally got"
-	line "to meet his favor-"
-	cont "ite #mon."
+	text "My son finally got to meet his"
+	line "favorite #mon."
 	done
 
 .Text1:
-	text "My son likes to"
-	line "pretend he's a"
-	cont "#mon."
+	text "My son likes to pretend he's"
+	line "a #mon."
 
-	para "It gets a little"
-	line "embarrassing some-"
-	cont "times."
+	para "It gets a little embarrassing"
+	line "sometimes."
 
-	para "Maybe if he saw a"
-	line "real Hitmontop he"
-	cont "would calm down…"
+	para "Maybe if he saw a real"
+	line "Hitmontop he would calm down…"
 	done
 
 .Text2:
-	text "Oh my! You made my"
-	line "son so happy!"
+	text "Oh my! You made my son"
+	line "so happy!"
 
-	para "It's not much of a"
-	line "thank-you, but I'd"
-
-	para "like you to have"
-	line "this."
+	para "It's not much of a thank-you,"
+	line "but I'd like you to have this."
 	done

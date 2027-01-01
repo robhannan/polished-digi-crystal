@@ -81,51 +81,41 @@ ElderLiScript:
 	setevent EVENT_BEAT_ELDER_LI
 	jumpthisopenedtext
 
-	text "Flash illuminates"
-	line "even the darkest"
-	cont "of all places."
+	text "Flash illuminates even the"
+	line "darkest of all places."
 
-	para "You need not teach"
-	line "it to your #mon"
+	para "You need not teach it to your"
+	line "#mon unless you wish"
 
-	para "unless you wish"
-	line "to use Flash in"
-	cont "battle."
+	para "to use Flash in battle."
 
-	para "Simply press A in"
-	line "the darkness, and"
+	para "Simply press A in the darkness,"
 
-	para "if any of your"
-	line "#mon can use"
-	cont "Flash, they will."
+	para "and if any of your #mon can"
+	line "use Flash, they will."
 	done
 
 GenericTrainerSageJin:
 	generictrainer SAGE, JIN, EVENT_BEAT_SAGE_JIN, SageJinSeenText, SageJinBeatenText
 
-	text "As #mon grow"
-	line "stronger, so does"
-	cont "the trainer."
+	text "As #mon grow stronger, so"
+	line "does the trainer."
 
-	para "No, wait. As the"
-	line "trainer grows"
-
-	para "stronger, so do"
-	line "the #mon."
+	para "No, wait. As the trainer grows"
+	line "stronger, so do the #mon."
 	done
 
 GenericTrainerSageTroy:
 	generictrainer SAGE, TROY, EVENT_BEAT_SAGE_TROY, SageTroySeenText, SageTroyBeatenText
 
-	text "It is not far to"
-	line "the Elder."
+	text "It is not far to the Elder."
 	done
 
 GenericTrainerSageNeal:
 	generictrainer SAGE, NEAL, EVENT_BEAT_SAGE_NEAL, SageNealSeenText, SageNealBeatenText
 
-	text "Let there be light"
-	line "on your journey."
+	text "Let there be light on your"
+	line "journey."
 	done
 
 SproutTower3FPlayerApproachesRivalMovement:
@@ -141,78 +131,61 @@ SproutTower3FRivalLeavesElderMovement:
 	step_end
 
 SproutTowerElderLecturesRivalText:
-	text "Elder: You are in-"
-	line "deed skilled as a"
-	cont "trainer."
+	text "Elder: You are indeed skilled as"
+	line "a trainer."
 
-	para "As promised, here"
-	line "is your TM."
+	para "As promised, here is your TM."
 
-	para "But let me say"
-	line "this: You should"
+	para "But let me say this: You should"
+	line "treat your #mon better."
 
-	para "treat your"
-	line "#mon better."
+	para "The way you battle is far"
+	line "too harsh."
 
-	para "The way you battle"
-	line "is far too harsh."
-
-	para "#mon are not"
-	line "tools of war…"
+	para "#mon are not tools of war…"
 	done
 
 SproutTowerRivalOnlyCareAboutStrongText:
 	text "…"
 	line "…Humph!"
 
-	para "He claims to be"
-	line "the Elder but"
-	cont "he's weak."
+	para "He claims to be the Elder but"
+	line "he's weak."
 
-	para "It stands to"
-	line "reason."
+	para "It stands to reason."
 
-	para "I'd never lose to"
-	line "fools who babble"
+	para "I'd never lose to fools"
 
-	para "about being nice"
+	para "who babble about being nice"
 	line "to #mon."
 
-	para "I only care about"
-	line "strong #mon"
-	cont "that can win."
+	para "I only care about strong #mon"
+	line "that can win."
 
-	para "I really couldn't"
-	line "care less about"
-	cont "weak #mon."
+	para "I really couldn't care less about"
+	line "weak #mon."
 	done
 
 SproutTowerRivalUsedEscapeRopeText:
-	text "<RIVAL> used an"
-	line "Escape Rope!"
+	text "<RIVAL> used an Escape Rope!"
 	done
 
 SageLiSeenText:
-	text "So good of you to"
-	line "come here!"
+	text "So good of you to come here!"
 
-	para "Sprout Tower is a"
-	line "place of training."
+	para "Sprout Tower is a place"
+	line "of training."
 
-	para "People and #mon"
-	line "test their bonds"
+	para "People and #mon test"
+	line "their bonds"
 
-	para "to build a bright"
-	line "future together."
+	para "to build a bright future"
+	line "together."
 
-	para "I am the final"
-	line "test."
+	para "I am the final test."
 
-	para "Allow me to check"
-	line "the ties between"
-
-	para "your #mon and"
-	line "you!"
+	para "Allow me to check the ties"
+	line "between your #mon and you!"
 	done
 
 SageLiBeatenText:
@@ -220,64 +193,53 @@ SageLiBeatenText:
 	done
 
 SageLiTakeThisFlashText:
-	text "You and your #-"
-	line "mon should have"
+	text "You and your #mon should"
+	line "have no"
 
-	para "no problem using"
-	line "this move."
+	para "problem using this move."
 
-	para "Take this Flash"
-	line "TM."
+	para "Take this Flash TM."
 	done
 
 SageLiAfterBattleText:
-	text "I hope you learn"
-	line "and grow from your"
-	cont "journey."
+	text "I hope you learn and grow from"
+	line "your journey."
 	done
 
 SageJinSeenText:
-	text "I train to find"
-	line "enlightenment in"
-	cont "#mon!"
+	text "I train to find enlightenment"
+	line "in #mon!"
 	done
 
 SageJinBeatenText:
-	text "My training is"
-	line "incomplete…"
+	text "My training is incomplete…"
 	done
 
 SageTroySeenText:
-	text "Let me see how"
-	line "much you trust"
-	cont "your #mon."
+	text "Let me see how much you trust"
+	line "your #mon."
 	done
 
 SageTroyBeatenText:
-	text "Yes, your trust is"
-	line "real!"
+	text "Yes, your trust is real!"
 	done
 
 SageNealSeenText:
-	text "The Elder's TM"
-	line "lights even pitch-"
-	cont "black darkness."
+	text "The Elder's TM lights even"
+	line "pitch-black darkness."
 	done
 
 SageNealBeatenText:
-	text "It is my head that"
-	line "is bright!"
+	text "It is my head that is bright!"
 	done
 
 SproutTower3FPaintingText:
-	text "It's a powerful"
-	line "painting of a"
-	cont "Lalamon."
+	text "It's a powerful painting of"
+	line "a Lalamon."
 	done
 
 SproutTower3FStatueText:
 	text "A #mon statue…"
 
-	para "It looks very"
-	line "distinguished."
+	para "It looks very distinguished."
 	done

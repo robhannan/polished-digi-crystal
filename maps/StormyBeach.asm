@@ -31,36 +31,29 @@ StormyBeach_MapScriptHeader:
 GenericTrainerSwimmerfBarbara:
 	generictrainer SWIMMERF, BARBARA, EVENT_BEAT_SWIMMERF_BARBARA, .SeenText, .BeatenText
 
-	text "I'm being dragged"
-	line "by the tides…"
+	text "I'm being dragged by the tides…"
 	done
 
 .SeenText:
-	text "I was resting for"
-	line "a while, but I am"
-
-	para "always ready to"
-	line "fight!"
+	text "I was resting for a while, but I"
+	line "am always ready to fight!"
 	done
 
 .BeatenText:
-	text "It was a good"
-	line "battle, even if"
-	cont "I lost."
+	text "It was a good battle, even if"
+	line "I lost."
 	done
 
 GenericTrainerBird_keeperJulian:
 	generictrainer BIRD_KEEPER, JULIAN, EVENT_BEAT_BIRD_KEEPER_JULIAN, .SeenText, .BeatenText
 
-	text "It's harder to fly"
-	line "in stormy places"
-	cont "like this."
+	text "It's harder to fly in stormy"
+	line "places like this."
 	done
 
 .SeenText:
-	text "I'm training my"
-	line "Flying-type #-"
-	cont "mon here."
+	text "I'm training my Flying-type"
+	line "#mon here."
 
 	para "Want to help me?"
 	done
@@ -73,31 +66,26 @@ GenericTrainerBird_keeperJulian:
 GenericTrainerCamperFelix:
 	generictrainer CAMPER, FELIX, EVENT_BEAT_CAMPER_FELIX, .SeenText, .BeatenText
 
-	text "We're having a"
-	line "barbecue later!"
+	text "We're having a barbecue later!"
 
-	para "All I need is some"
-	line "firewood for my"
-	cont "#mon to light."
+	para "All I need is some firewood for"
+	line "my #mon to light."
 	done
 
 .SeenText:
-	text "I'm searching for"
-	line "firewood."
-	cont "Wanna help?"
+	text "I'm searching for firewood."
+	line "Wanna help?"
 	done
 
 .BeatenText:
-	text "I'll take that as"
-	line "a no…"
+	text "I'll take that as a no…"
 	done
 
 GenericTrainerPicnickerLily:
 	generictrainer PICNICKER, LILY, EVENT_BEAT_PICNICKER_LILY, .SeenText, .BeatenText
 
-	text "I came here for a"
-	line "picnic, but forgot"
-	cont "the food!"
+	text "I came here for a picnic, but"
+	line "forgot the food!"
 	cont "How embarrassing!"
 	done
 
@@ -106,25 +94,21 @@ GenericTrainerPicnickerLily:
 	done
 
 .BeatenText:
-	text "I was battling on"
-	line "an empty stomach!"
+	text "I was battling on an empty"
+	line "stomach!"
 	done
 
 StormyBeachSwimmermText:
-	text "We're here on a"
-	line "camping trip,"
+	text "We're here on a camping trip,"
 
-	para "but the weather"
-	line "doesn't look great…"
+	para "but the weather doesn't"
+	line "look great…"
 	done
 
 StormyBeachGrampsText:
-	text "Can you feel it in"
-	line "the air? A storm"
-	cont "is brewing."
+	text "Can you feel it in the air? A"
+	line "storm is brewing."
 
-	para "A befitting omen"
-	line "for those looking"
-	cont "to explore the"
-	cont "swamp."
+	para "A befitting omen for those"
+	line "looking to explore the swamp."
 	done

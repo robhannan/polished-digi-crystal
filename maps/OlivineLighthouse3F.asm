@@ -74,72 +74,61 @@ OlivineLighthouse3FBattleGirlEmy:
 	jumpthisopenedtext
 
 .AfterText2:
-	text "One of the Elite"
-	line "Four, Bruno, is a"
-	cont "fighter like me."
+	text "One of the Elite Four, Bruno, is"
+	line "a fighter like me."
 
-	para "To become as"
-	line "strong as him--"
-	cont "that's my aim."
+	para "To become as strong as him--"
+	line "that's my aim."
 	done
 
 .IntroText:
-	text "As a Battle Girl,"
-	line "I train intensely"
-	cont "every day."
+	text "As a Battle Girl, I train"
+	line "intensely every day."
 
-	para "There's something"
-	line "intense about you."
+	para "There's something intense"
+	line "about you."
 
-	para "Can you beat all"
-	line "the trainers in"
-	cont "this Lighthouse?"
+	para "Can you beat all the trainers in"
+	line "this Lighthouse?"
 
-	para "If you can, then"
-	line "I will battle you."
+	para "If you can, then I will"
+	line "battle you."
 	done
 
 .QuestionText:
-	text "So you've bested"
-	line "this entire tower?"
+	text "So you've bested this entire"
+	line "tower?"
 
-	para "Then you have one"
-	line "opponent left--"
-	cont "Chuck's own stu-"
-	cont "dent--me!"
+	para "Then you have one opponent"
+	line "left--Chuck's own student--me!"
 
 	para "Ready to spar?"
 	done
 
 .RefusedText:
-	text "Back to training"
-	line "on my own…"
+	text "Back to training on my own…"
 	done
 
 .SeenText:
-	text "From behind my"
-	line "Protect Pads, I"
-	cont "attack! Ki-yaah!"
+	text "From behind my Protect Pads, I"
+	line "attack! Ki-yaah!"
 	done
 
 .BeatenText:
-	text "You broke through"
-	line "my defense!"
+	text "You broke through my defense!"
 	done
 
 .AfterText1:
-	text "Your team is"
-	line "formidable!"
+	text "Your team is formidable!"
 
-	para "But you can become"
-	line "even stronger."
+	para "But you can become even"
+	line "stronger."
 
-	para "These Protect Pads"
-	line "will let you make"
+	para "These Protect Pads will let you"
+	line "make contact"
 
-	para "contact with your"
-	line "opponent without"
-	cont "being harmed."
+	para "with your opponent without"
+	line "being harmed."
 	done
 
 TrainerBird_keeperTheo:
@@ -151,80 +140,63 @@ Bird_keeperTheoScript:
 	iftrue_jumptextfaceplayer Bird_keeperTheoFinalText
 	jumpthistextfaceplayer
 
-	text "How the heck do"
-	line "you go up?"
+	text "How the heck do you go up?"
 
-	para "I want to visit"
-	line "the sick #mon,"
-
-	para "but I can't get up"
-	line "there…"
+	para "I want to visit the sick #mon,"
+	line "but I can't get up there…"
 	done
 
 GenericTrainerGentlemanPreston:
 	generictrainer GENTLEMAN, PRESTON, EVENT_BEAT_GENTLEMAN_PRESTON, GentlemanPrestonSeenText, GentlemanPrestonBeatenText
 
-	text "Jasmine used to"
-	line "use Rock #mon"
-	cont "like Armdilomon."
+	text "Jasmine used to use Rock"
+	line "#mon like Armdilomon."
 	done
 
 GenericTrainerSailorTerrell:
 	generictrainer SAILOR, TERRELL, EVENT_BEAT_SAILOR_TERRELL, SailorTerrellSeenText, SailorTerrellBeatenText
 
-	text "Every time I come"
-	line "back to Olivine, I"
-	cont "visit the Gym."
+	text "Every time I come back to"
+	line "Olivine, I visit the Gym."
 
-	para "The Gym Leader's"
-	line "#mon type has"
-
-	para "changed without me"
-	line "noticing."
+	para "The Gym Leader's #mon type"
+	line "has changed without me noticing."
 	done
 
 Bird_keeperTheoSeenText:
-	text "Why are you here?"
-	line "Are you just going"
+	text "Why are you here? Are you just"
+	line "going to gawk?"
 
-	para "to gawk? I suggest"
-	line "that you leave!"
+	para "I suggest that you leave!"
 	done
 
 Bird_keeperTheoBeatenText:
-	text "You really are"
-	line "concerned…"
+	text "You really are concerned…"
 	done
 
 Bird_keeperTheoFinalText:
-	text "How the heck do"
-	line "you go up?"
+	text "How the heck do you go up?"
 
-	para "I heard the sick"
-	line "#mon is better"
-	cont "now, but I can't"
-	cont "get up there…"
+	para "I heard the sick #mon is"
+	line "better now, but I can't get"
+	cont "up there…"
 	done
 
 SailorTerrellSeenText:
-	text "Sailors are both"
-	line "kind and strong."
-	cont "How about you?"
+	text "Sailors are both kind and"
+	line "strong. How about you?"
 	done
 
 SailorTerrellBeatenText:
-	text "You are both kind"
-	line "and strong…"
+	text "You are both kind and strong…"
 	done
 
 GentlemanPrestonSeenText:
-	text "I travel the world"
-	line "to train my #-"
-	cont "mon. I wish to"
-	cont "battle with you."
+	text "I travel the world to train my"
+	line "#mon. I wish to battle"
+	cont "with you."
 	done
 
 GentlemanPrestonBeatenText:
-	text "…sigh… I must"
-	line "train some more…"
+	text "…sigh… I must train some more…"
 	done

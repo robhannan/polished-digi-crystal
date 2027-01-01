@@ -21,15 +21,13 @@ Route43MahoganyGateOfficer:
 	iftrue_jumptextfaceplayer Route43MahoganyGateOfficerRocketsClearedText
 	jumpthistextfaceplayer
 
-	text "Only people headed"
-	line "up to Lake of Rage"
+	text "Only people headed up"
 
-	para "have been through"
-	line "here lately."
+	para "to Lake of Rage have been"
+	line "through here lately."
 	done
 
 Route43MahoganyGateOfficerRocketsClearedText:
-	text "Nobody goes up to"
-	line "Lake of Rage these"
-	cont "days."
+	text "Nobody goes up to Lake of Rage"
+	line "these days."
 	done

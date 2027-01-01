@@ -1,59 +1,54 @@
 _BTGreetingM1Text:
-	text "Hello, glad to"
-	line "meet you!"
+	text "Hello, glad to meet you!"
 
-	para "I do hope we have"
-	line "a good battle."
+	para "I do hope we have a good"
+	line "battle."
 	done
 
 _BTLossM1Text:
-	text "Thank you! A most"
-	line "enjoyable battle!"
+	text "Thank you! A most enjoyable"
+	line "battle!"
 	done
 
 _BTWinM1Text:
-	text "Thank you. You are"
-	line "formidable."
+	text "Thank you. You are formidable."
 	done
 
 _BTGreetingM2Text:
-	text "Work, work, work…"
-	line "I'm always busy!"
+	text "Work, work, work… I'm always"
+	line "busy!"
 	done
 
 _BTLossM2Text:
-	text "But, I work hard"
-	line "in battle too!"
+	text "But, I work hard in battle too!"
 	done
 
 _BTWinM2Text:
-	text "I'm too busy to be"
-	line "battling!"
+	text "I'm too busy to be battling!"
 	done
 
 _BTGreetingM3Text:
-	text "Brace yourself for"
-	line "my all-out attack!"
+	text "Brace yourself for my all-out"
+	line "attack!"
 	done
 
 _BTLossM3Text:
-	text "What a cakewalk!"
-	line "You're too easy!"
+	text "What a cakewalk! You're"
+	line "too easy!"
 	done
 
 _BTWinM3Text:
-	text "I won't lose next"
-	line "time, all right?"
+	text "I won't lose next time,"
+	line "all right?"
 	done
 
 _BTGreetingM4Text:
-	text "Heh, your #mon"
-	line "look pretty cool."
+	text "Heh, your #mon look"
+	line "pretty cool."
 	done
 
 _BTLossM4Text:
-	text "Hey, hey, no way!"
-	line "You won't win!"
+	text "Hey, hey, no way! You won't win!"
 	done
 
 _BTWinM4Text:
@@ -62,81 +57,72 @@ _BTWinM4Text:
 	done
 
 _BTGreetingM5Text:
-	text "#mon every day!"
-	line "I love battling!"
+	text "#mon every day! I love"
+	line "battling!"
 	done
 
 _BTLossM5Text:
-	text "I'm on top of my"
-	line "game, but not you!"
+	text "I'm on top of my game, but"
+	line "not you!"
 	done
 
 _BTWinM5Text:
-	text "I don't care that"
-	line "I lost, really!"
+	text "I don't care that I lost, really!"
 	done
 
 _BTGreetingM6Text:
-	text "Hi, there! Let's"
-	line "keep this clean!"
+	text "Hi, there! Let's keep this clean!"
 	done
 
 _BTLossM6Text:
-	text "Whoops, sorry for"
-	line "that wipeout!"
+	text "Whoops, sorry for that wipeout!"
 	done
 
 _BTWinM6Text:
-	text "Whoops! Come on,"
-	line "let me win one!"
+	text "Whoops! Come on, let me"
+	line "win one!"
 	done
 
 _BTGreetingM7Text:
-	text "Do you want to see"
-	line "my battle level?"
+	text "Do you want to see my"
+	line "battle level?"
 	done
 
 _BTLossM7Text:
-	text "Hehehe, I know"
-	line "your level now!"
+	text "Hehehe, I know your level now!"
 	done
 
 _BTWinM7Text:
-	text "Ouch… I'm just too"
-	line "weak…"
+	text "Ouch… I'm just too weak…"
 	done
 
 _BTGreetingM8Text:
-	text "Hey, let's battle."
-	line "I'm your opponent."
+	text "Hey, let's battle. I'm your"
+	line "opponent."
 	done
 
 _BTLossM8Text:
-	text "Wow, you're not"
-	line "serious about it!"
+	text "Wow, you're not serious"
+	line "about it!"
 	done
 
 _BTWinM8Text:
-	text "…Urgh… Nothing"
-	line "positive here…"
+	text "…Urgh… Nothing positive here…"
 	done
 
 _BTGreetingM9Text:
-	text "I'm your"
-	line "opponent."
+	text "I'm your opponent."
 
-	para "Get ready to be"
-	line "hammered."
+	para "Get ready to be hammered."
 	done
 
 _BTLossM9Text:
-	text "Hahah! That was a"
-	line "pushover!"
+	text "Hahah! That was a pushover!"
 	done
 
 _BTWinM9Text:
-	text "No way! There has"
-	line "to be a mistake!"
+	text "No way! There has to be"
+	line "a mistake!"
 	done
 
 _BTGreetingM10Text:
@@ -145,13 +131,11 @@ _BTGreetingM10Text:
 	done
 
 _BTLossM10Text:
-	text "Wahahaha! Didn't"
-	line "break a sweat!"
+	text "Wahahaha! Didn't break a sweat!"
 	done
 
 _BTWinM10Text:
-	text "Tough! I'm no"
-	line "match for you!"
+	text "Tough! I'm no match for you!"
 	done
 
 _BTGreetingM11Text:
@@ -170,32 +154,24 @@ _BTWinM11Text:
 	done
 
 _BTGreetingM12Text:
-	text "You want to be a"
-	line "leader?"
+	text "You want to be a leader?"
 
-	para "Let me battle you,"
-	line "then!"
+	para "Let me battle you, then!"
 	done
 
 _BTLossM12Text:
-	text "You need another"
-	line "ten years of"
-
-	para "training to get"
-	line "better, I'd say."
+	text "You need another ten years of"
+	line "training to get better, I'd say."
 	done
 
 _BTWinM12Text:
-	text "You're incredibly"
-	line "talented."
+	text "You're incredibly talented."
 
-	para "No one can touch"
-	line "you now!"
+	para "No one can touch you now!"
 	done
 
 _BTGreetingM13Text:
-	text "Today, I'm going"
-	line "to whomp you."
+	text "Today, I'm going to whomp you."
 	done
 
 _BTLossM13Text:
@@ -204,28 +180,23 @@ _BTLossM13Text:
 	done
 
 _BTWinM13Text:
-	text "Uh? My plans are"
-	line "out of whack…"
+	text "Uh? My plans are out of whack…"
 	done
 
 _BTGreetingM14Text:
-	text "I bet you can't"
-	line "beat me!"
+	text "I bet you can't beat me!"
 	done
 
 _BTLossM14Text:
-	text "Those #mon"
-	line "aren't enough!"
+	text "Those #mon aren't enough!"
 	done
 
 _BTWinM14Text:
-	text "I want your"
-	line "#mon. Please?"
+	text "I want your #mon. Please?"
 	done
 
 _BTGreetingM15Text:
-	text "I'll show you a"
-	line "real battle!"
+	text "I'll show you a real battle!"
 	done
 
 _BTLossM15Text:
@@ -234,8 +205,7 @@ _BTLossM15Text:
 	done
 
 _BTWinM15Text:
-	text "…I won't turn tail"
-	line "in battle!"
+	text "…I won't turn tail in battle!"
 	done
 
 _BTGreetingM16Text:
@@ -244,8 +214,7 @@ _BTGreetingM16Text:
 	done
 
 _BTLossM16Text:
-	text "Sorry! I wanted"
-	line "the win more!"
+	text "Sorry! I wanted the win more!"
 	done
 
 _BTWinM16Text:
@@ -254,21 +223,19 @@ _BTWinM16Text:
 	done
 
 _BTGreetingM17Text:
-	text "My #mon skills"
-	line "are phenomenal!"
+	text "My #mon skills are"
+	line "phenomenal!"
 	done
 
 _BTLossM17Text:
-	text "You've got a long"
-	line "way to go."
+	text "You've got a long way to go."
 
-	para "Well, keep trying!"
-	line "Best of luck!"
+	para "Well, keep trying! Best of luck!"
 	done
 
 _BTWinM17Text:
-	text "Aww… Don't lose"
-	line "after beating me."
+	text "Aww… Don't lose after beating"
+	line "me."
 	done
 
 _BTGreetingM18Text:
@@ -277,11 +244,9 @@ _BTGreetingM18Text:
 	done
 
 _BTLossM18Text:
-	text "I must've imagined"
-	line "that."
+	text "I must've imagined that."
 
-	para "There seems to be"
-	line "no one here…"
+	para "There seems to be no one here…"
 	done
 
 _BTWinM18Text:
@@ -290,51 +255,45 @@ _BTWinM18Text:
 	done
 
 _BTGreetingM19Text:
-	text "Um… Are you that…"
-	line "um…person?"
+	text "Um… Are you that… um…person?"
 	done
 
 _BTLossM19Text:
-	text "It doesn't appear"
-	line "to be you…"
+	text "It doesn't appear to be you…"
 	done
 
 _BTWinM19Text:
-	text "Then you really"
-	line "are the legendary…"
+	text "Then you really are the"
+	line "legendary…"
 	done
 
 _BTGreetingM20Text:
-	text "I heard that"
-	line "you're hot!"
+	text "I heard that you're hot!"
 	done
 
 _BTLossM20Text:
-	text "Not bad. I was"
-	line "just a bit better."
+	text "Not bad. I was just a bit better."
 	done
 
 _BTWinM20Text:
-	text "Eh, you're not"
-	line "that special."
+	text "Eh, you're not that special."
 	done
 
 _BTGreetingM21Text:
-	text "I'm scared about"
-	line "what might happen."
+	text "I'm scared about what might"
+	line "happen."
 
-	para "My #mon are way"
-	line "too strong."
+	para "My #mon are way too strong."
 	done
 
 _BTLossM21Text:
-	text "See? My #mon"
-	line "were too strong."
+	text "See? My #mon were"
+	line "too strong."
 	done
 
 _BTWinM21Text:
-	text "Graa! My #mon"
-	line "were total wimps!"
+	text "Graa! My #mon were"
+	line "total wimps!"
 	done
 
 _BTGreetingM22Text:
@@ -343,18 +302,17 @@ _BTGreetingM22Text:
 	done
 
 _BTLossM22Text:
-	text "Don't you have a"
-	line "better strategy?"
+	text "Don't you have a better"
+	line "strategy?"
 	done
 
 _BTWinM22Text:
-	text "You've got decent"
-	line "style!"
+	text "You've got decent style!"
 	done
 
 _BTGreetingM23Text:
-	text "I wonder if I can"
-	line "battle properly…"
+	text "I wonder if I can battle"
+	line "properly…"
 	done
 
 _BTLossM23Text:
@@ -363,8 +321,8 @@ _BTLossM23Text:
 	done
 
 _BTWinM23Text:
-	text "I guess I'm not"
-	line "good enough yet…"
+	text "I guess I'm not good enough"
+	line "yet…"
 	done
 
 _BTGreetingM24Text:
@@ -373,38 +331,31 @@ _BTGreetingM24Text:
 	done
 
 _BTLossM24Text:
-	text "Wrrooar! I knew"
-	line "I was a genius!"
+	text "Wrrooar! I knew I was a genius!"
 	done
 
 _BTWinM24Text:
-	text "Arrooh! I hate it"
-	line "when I lose!"
+	text "Arrooh! I hate it when I lose!"
 	done
 
 _BTGreetingM25Text:
-	text "Sorry, but I'm"
-	line "going to win."
+	text "Sorry, but I'm going to win."
 	done
 
 _BTLossM25Text:
-	text "Yeah! My #mon"
-	line "rule!"
+	text "Yeah! My #mon rule!"
 	done
 
 _BTWinM25Text:
-	text "Oh, close! I lost"
-	line "by just a bit!"
+	text "Oh, close! I lost by just a bit!"
 	done
 
 _BTGreetingF1Text:
-	text "OK, I'm not"
-	line "fooling around!"
+	text "OK, I'm not fooling around!"
 	done
 
 _BTLossF1Text:
-	text "Yay! Too easy!"
-	line "Like, no way!"
+	text "Yay! Too easy! Like, no way!"
 	done
 
 _BTWinF1Text:
@@ -413,103 +364,89 @@ _BTWinF1Text:
 	done
 
 _BTGreetingF2Text:
-	text "Look! My #mon"
-	line "are really cute!"
+	text "Look! My #mon are really"
+	line "cute!"
 	done
 
 _BTLossF2Text:
-	text "Aren't they really"
-	line "adorable?"
+	text "Aren't they really adorable?"
 	done
 
 _BTWinF2Text:
-	text "I'm sorry, it's"
-	line "all my fault!"
+	text "I'm sorry, it's all my fault!"
 	done
 
 _BTGreetingF3Text:
-	text "Let's get our"
-	line "battle started!"
+	text "Let's get our battle started!"
 	done
 
 _BTLossF3Text:
-	text "Was I too strong"
-	line "for you?"
+	text "Was I too strong for you?"
 	done
 
 _BTWinF3Text:
-	text "Ooh, you're in a"
-	line "different class."
+	text "Ooh, you're in a different class."
 	done
 
 _BTGreetingF4Text:
-	text "Are we going to"
-	line "battle? Let's!"
+	text "Are we going to battle? Let's!"
 	done
 
 _BTLossF4Text:
-	text "Oh, you're too"
-	line "weak. Shame."
+	text "Oh, you're too weak. Shame."
 	done
 
 _BTWinF4Text:
-	text "Wow! Are you quite"
-	line "satisfied?"
+	text "Wow! Are you quite satisfied?"
 	done
 
 _BTGreetingF5Text:
-	text "Oh, you have some"
-	line "rare #mon."
+	text "Oh, you have some rare #mon."
 	done
 
 _BTLossF5Text:
-	text "May I have one of"
-	line "your #mon?"
+	text "May I have one of your"
+	line "#mon?"
 	done
 
 _BTWinF5Text:
-	text "…I want one of"
-	line "your #mon."
+	text "…I want one of your #mon."
 	done
 
 _BTGreetingF6Text:
-	text "Want to hear about"
-	line "my cute #mon?"
+	text "Want to hear about my"
+	line "cute #mon?"
 	done
 
 _BTLossF6Text:
-	text "What do you think"
-	line "about my cuties?"
+	text "What do you think about"
+	line "my cuties?"
 	done
 
 _BTWinF6Text:
-	text "Oh! My! You're a"
-	line "dreadful trainer!"
+	text "Oh! My! You're a dreadful"
+	line "trainer!"
 	done
 
 _BTGreetingF7Text:
-	text "Battle? Sure!"
-	line "Right now!"
+	text "Battle? Sure! Right now!"
 	done
 
 _BTLossF7Text:
-	text "Oh, I love it!"
-	line "Battling is wild!"
+	text "Oh, I love it! Battling is wild!"
 	done
 
 _BTWinF7Text:
-	text "Oh, how rude! Wait"
-	line "till next time!"
+	text "Oh, how rude! Wait till"
+	line "next time!"
 	done
 
 _BTGreetingF8Text:
-	text "Please let me win!"
-	line "Please?"
+	text "Please let me win! Please?"
 	done
 
 _BTLossF8Text:
-	text "Wow, thank you!"
-	line "You're so nice!"
+	text "Wow, thank you! You're so nice!"
 	done
 
 _BTWinF8Text:
@@ -518,18 +455,15 @@ _BTWinF8Text:
 	done
 
 _BTGreetingF9Text:
-	text "Well, can we"
-	line "begin?"
+	text "Well, can we begin?"
 	done
 
 _BTLossF9Text:
-	text "Well, I beg your"
-	line "pardon…"
+	text "Well, I beg your pardon…"
 	done
 
 _BTWinF9Text:
-	text "Sob… That's not"
-	line "fair!"
+	text "Sob… That's not fair!"
 	done
 
 _BTGreetingF10Text:
@@ -538,23 +472,19 @@ _BTGreetingF10Text:
 	done
 
 _BTLossF10Text:
-	text "Giving up? You're"
-	line "pretty weak!"
+	text "Giving up? You're pretty weak!"
 	done
 
 _BTWinF10Text:
-	text "I won't accept"
-	line "this… No way!"
+	text "I won't accept this… No way!"
 	done
 
 _BTGreetingF11Text:
-	text "Are you treating"
-	line "this seriously?"
+	text "Are you treating this seriously?"
 	done
 
 _BTLossF11Text:
-	text "Oh, sorry! Looks"
-	line "like I won!"
+	text "Oh, sorry! Looks like I won!"
 	done
 
 _BTWinF11Text:
@@ -563,48 +493,40 @@ _BTWinF11Text:
 	done
 
 _BTGreetingF12Text:
-	text "Ahahah! I'll take"
-	line "it easy on you!"
+	text "Ahahah! I'll take it easy on you!"
 	done
 
 _BTLossF12Text:
-	text "Oops, sorry! But"
-	line "I'm happy too!"
+	text "Oops, sorry! But I'm happy too!"
 	done
 
 _BTWinF12Text:
-	text "Oh, oh, I lost!"
-	line "Thanks. Bye!"
+	text "Oh, oh, I lost! Thanks. Bye!"
 	done
 
 _BTGreetingF13Text:
-	text "Battle Tower is a"
-	line "tough place!"
+	text "Battle Tower is a tough place!"
 	done
 
 _BTLossF13Text:
-	text "You might have a"
-	line "hard time."
+	text "You might have a hard time."
 	done
 
 _BTWinF13Text:
-	text "Ooh, you might"
-	line "make a run here!"
+	text "Ooh, you might make a run here!"
 	done
 
 _BTGreetingF14Text:
-	text "I want to see your"
-	line "style in action!"
+	text "I want to see your style"
+	line "in action!"
 	done
 
 _BTLossF14Text:
-	text "Every battle is a"
-	line "drama!"
+	text "Every battle is a drama!"
 	done
 
 _BTWinF14Text:
-	text "Oh… Want to trade"
-	line "something?"
+	text "Oh… Want to trade something?"
 	done
 
 _BTGreetingF15Text:
@@ -613,35 +535,26 @@ _BTGreetingF15Text:
 	done
 
 _BTLossF15Text:
-	text "See, I rolled"
-	line "right over you!"
+	text "See, I rolled right over you!"
 	done
 
 _BTWinF15Text:
-	text "No! This did not"
-	line "happen!"
+	text "No! This did not happen!"
 	done
 
 BattleTowerText_GreetingTycoon:
-	text "Hi! My name's"
-	line "Palmer."
+	text "Hi! My name's Palmer."
 
-	para "You're <PLAYER>"
-	line "from New Bark"
-	cont "Town, right?"
+	para "You're <PLAYER> from New Bark"
+	line "Town, right?"
 
-	para "I've heard a lot"
-	line "about you."
+	para "I've heard a lot about you."
 
-	para "Show me the bond"
-	line "you've built with"
-	cont "your #mon."
+	para "Show me the bond you've built"
+	line "with your #mon."
 
-	para "Show me what you've"
-	line "learned through"
-
-	para "battles with"
-	line "trainers!"
+	para "Show me what you've learned"
+	line "through battles with trainers!"
 	done
 
 BattleTowerText_LossTycoon:
@@ -650,11 +563,8 @@ BattleTowerText_LossTycoon:
 	done
 
 BattleTowerText_WinTycoon:
-	text "I have no problem"
-	line "losing to a spec-"
-
-	para "tacular trainer"
-	line "like you!"
+	text "I have no problem losing to a"
+	line "spectacular trainer like you!"
 	done
 
 BattleFactoryText_GreetingHead:
@@ -669,31 +579,25 @@ BattleFactoryText_GreetingHead:
 .Text
 	text "Bzweeeeep!"
 
-	para "Sorry, don't mind"
-	line "me. I'm Thorton."
+	para "Sorry, don't mind me. I'm"
+	line "Thorton."
 
-	para "I'm using my data-"
-	line "analyzing machine"
-	cont "for this match."
+	para "I'm using my data-analyzing"
+	line "machine for this match."
 
-	para "I see! It's reading"
-	line ""
+	para "I see! It's reading "
 	text_decimal wRandomValue, 1, 2
 	text " percent."
 
-	para "Oh, don't let that"
-	line "concern you!"
+	para "Oh, don't let that concern you!"
 
-	para "All righty, let's"
-	line "get going!"
+	para "All righty, let's get going!"
 	done
 
 BattleFactoryText_LossHead:
-	text "See? Just as"
-	line "analyzed."
+	text "See? Just as analyzed."
 	done
 
 BattleFactoryText_WinHead:
-	text "Whoa! You sure"
-	line "showed me!"
+	text "Whoa! You sure showed me!"
 	done

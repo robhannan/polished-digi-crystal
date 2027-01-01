@@ -26,17 +26,13 @@ PokemonJournalBugsyScript:
 
 	text "#mon Journal"
 
-	para "Special Feature:"
-	line "Leader Bugsy!"
+	para "Special Feature: Leader Bugsy!"
 
-	para "Bugsy is reported"
-	line "to have won the"
+	para "Bugsy is reported to have won"
+	line "the Bug-Catching Contest"
 
-	para "Bug-Catching Con-"
-	line "test so often that"
-
-	para "he no longer par-"
-	line "ticipates."
+	para "so often that he no longer"
+	line "participates."
 	done
 
 AzaleaPokeCenter1FCooltrainermScript:
@@ -44,69 +40,48 @@ AzaleaPokeCenter1FCooltrainermScript:
 	iftrue_jumptextfaceplayer .NiteText
 	jumpthistextfaceplayer
 
-	text "For a guy who"
-	line "makes # Balls,"
+	text "For a guy who makes # Balls,"
+	line "Kurt isn't much of a trainer."
 
-	para "Kurt isn't much of"
-	line "a trainer."
-
-	para "He does have a"
-	line "#mon, but he"
-
-	para "doesn't use it"
-	line "much."
+	para "He does have a #mon, but he"
+	line "doesn't use it much."
 	done
 
 .NiteText:
-	text "Kurt and Prof.Oak"
-	line "are old friends."
+	text "Kurt and Prof.Oak are old"
+	line "friends."
 
-	para "They're also close"
-	line "with Agatha, a"
+	para "They're also close with Agatha,"
 
-	para "former member of"
-	line "the Elite Four."
+	para "a former member of the"
+	line "Elite Four."
 	done
 
 AzaleaPokeCenter1FGentlemanText:
-	text "Do your #mon"
-	line "know HM moves?"
+	text "Do your #mon know HM"
+	line "moves?"
 
-	para "Those moves can"
-	line "be used even if"
-
-	para "your #mon has"
-	line "fainted."
+	para "Those moves can be used even"
+	line "if your #mon has fainted."
 	done
 
 AzaleaPokeCenter1FSightseermText:
-	text "This Bill guy"
-	line "created the system"
+	text "This Bill guy created the system"
+	line "for storing #mon in a PC."
 
-	para "for storing"
-	line "#mon in a PC."
-
-	para "Bill's PC can"
-	line "store up to 20"
-	cont "#mon per Box."
+	para "Bill's PC can store up to 20"
+	line "#mon per Box."
 	done
 
 AzaleaPokeCenter1FPokefanfText:
-	text "Do you know about"
-	line "Apricorns?"
+	text "Do you know about Apricorns?"
 
-	para "Crack one open,"
-	line "hollow it out and"
+	para "Crack one open, hollow it out"
+	line "and fit it with a special device."
 
-	para "fit it with a"
-	line "special device."
+	para "Then you can catch #mon"
+	line "with it."
 
-	para "Then you can catch"
-	line "#mon with it."
-
-	para "Before # Balls"
-	line "were invented,"
-
-	para "everyone used"
-	line "Apricorns."
+	para "Before # Balls were invented,"
+	line "everyone used Apricorns."
 	done

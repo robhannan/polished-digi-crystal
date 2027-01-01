@@ -2,23 +2,19 @@ JackIntelligenceKeepsRisingText:
 	text "My "
 	text_ram wStringBuffer4
 	text "'s"
-	line "intelligence keeps"
+	line "intelligence keeps rising."
 
-	para "rising. It might"
-	line "be smarter than"
-	cont "yours!"
+	para "It might be smarter than yours!"
 	done
 
 JackDefeatedMonText:
-	text "The other day, I"
-	line "easily defeated a"
-	cont ""
+	text "The other day, I easily"
+	line "defeated a "
 	text_ram wStringBuffer4
 	text "."
 
-	para "I think swapping"
-	line "tips with you is"
-	cont "starting to help."
+	para "I think swapping tips with you"
+	line "is starting to help."
 	done
 
 JackLostAMonText:
@@ -27,30 +23,23 @@ JackLostAMonText:
 
 	para "a "
 	text_ram wStringBuffer4
-	text " by"
-	line "just a tiny bit."
+	text " by just a"
+	line "tiny bit."
 
-	para "If I'd been a bit"
-	line "more informed, I'm"
-
-	para "sure I would've"
-	line "caught it…"
+	para "If I'd been a bit more informed,"
+	line "I'm sure I would've caught it…"
 	done
 
 JackBattleRematchText:
-	text "Do you want to"
-	line "battle? I'll show"
+	text "Do you want to battle? I'll show"
+	line "you how to battle logically."
 
-	para "you how to battle"
-	line "logically."
-
-	para "I'll be in"
-	line ""
+	para "I'll be in "
 	text_ram wStringBuffer5
 	text "."
 
-	para "Give me a shout if"
-	line "you're nearby."
+	para "Give me a shout if you're"
+	line "nearby."
 	done
 
 JackHangUpText:
@@ -60,138 +49,116 @@ JackHangUpText:
 JackThunderTriviaText:
 	text "Did you know?"
 
-	para "When it's raining,"
-	line "Thunder is sure to"
-	cont "strike."
+	para "When it's raining, Thunder is"
+	line "sure to strike."
 	done
 
 JackRolloutTriviaText:
 	text "Did you know…?"
 
-	para "If you use Defense"
-	line "Curl, Rollout's"
+	para "If you use Defense Curl,"
 
-	para "power goes way up"
+	para "Rollout's power goes way up"
 	line "past normal."
 	done
 
 JackSolarbeamTriviaText:
 	text "Did you know…?"
 
-	para "If the sunlight is"
-	line "harsh, Solar Beam"
+	para "If the sunlight is harsh,"
 
-	para "doesn't need to be"
+	para "Solar Beam doesn't need to be"
 	line "charged up."
 	done
 
 JackStompTriviaText:
 	text "Did you know…?"
 
-	para "If the opponent"
-	line "uses Minimize,"
+	para "If the opponent uses Minimize,"
 
-	para "your Stomp becomes"
-	line "more powerful."
+	para "your Stomp becomes more"
+	line "powerful."
 	done
 
 JackGustTriviaText:
 	text "Did you know…?"
 
-	para "If your opponent"
-	line "is Flying, your"
+	para "If your opponent is Flying,"
 
-	para "Gust becomes much"
+	para "your Gust becomes much"
 	line "more powerful."
 	done
 
 JackKnockOffTriviaText:
 	text "Did you know…?"
 
-	para "If your opponent"
-	line "is holding an item"
+	para "If your opponent is holding an"
+	line "item that your Knock Off can"
 
-	para "that your Knock"
-	line "Off can remove,"
-
-	para "your Knock Off"
-	line "becomes more"
-	cont "powerful."
+	para "remove, your Knock Off becomes"
+	line "more powerful."
 	done
 
 JackEarthquakeTriviaText:
 	text "Did you know…?"
 
-	para "If your opponent"
-	line "uses Dig, your"
+	para "If your opponent uses Dig,"
 
-	para "Earthquake becomes"
+	para "your Earthquake becomes"
 	line "more powerful."
 	done
 
 JackMagnitudeTriviaText:
 	text "Did you know…?"
 
-	para "If your opponent"
-	line "uses Dig, your"
+	para "If your opponent uses Dig,"
 
-	para "Magnitude becomes"
+	para "your Magnitude becomes"
 	line "more powerful."
 	done
 
 JackSandstormTriviaText:
 	text "Did you know…?"
 
-	para "The Rock, Ground"
-	line "and Steel types"
+	para "The Rock,"
 
-	para "can't be hurt by"
-	line "Sandstorm."
+	para "Ground and Steel types can't be"
+	line "hurt by Sandstorm."
 	done
 
 JackSunnyDayTriviaText:
 	text "Did you know…?"
 
-	para "If the sunlight is"
-	line "harsh, Water-type"
-
-	para "moves become much"
-	line "weaker."
+	para "If the sunlight is harsh, Water-"
+	line "type moves become much weaker."
 	done
 
 JackRainDanceTriviaText:
 	text "Did you know…?"
 
 	para "When it's raining,"
-	line "Fire-type moves"
 
-	para "become much weaker"
-	line "than usual."
+	para "Fire-type moves become much"
+	line "weaker than usual."
 	done
 
 JackHeardSomeGreatTipsText:
-	text "My friend heard"
-	line "some great tips."
+	text "My friend heard some great tips."
 
-	para "He's going to let"
-	line "me in on some."
+	para "He's going to let me in on some."
 
-	para "When he tells me,"
-	line "I'll call right"
-	cont "away and tell you."
+	para "When he tells me, I'll call right"
+	line "away and tell you."
 	done
 
 JackReminderText:
 	text "Hey, <PLAYER>!"
 
-	para "Do you remember"
-	line "your promise?"
+	para "Do you remember your promise?"
 
-	para "We have to battle"
-	line "soon!"
+	para "We have to battle soon!"
 
-	para "I'll be at"
-	line ""
+	para "I'll be at "
 	text_ram wStringBuffer5
 	text "."
 	done

@@ -121,9 +121,8 @@ CianwoodGymSetUpStoneTable:
 	refreshmap
 	jumpthistext
 
-	text "The boulders"
-	line "blocked the"
-	cont "waterfall!"
+	text "The boulders blocked the"
+	line "waterfall!"
 	done
 
 CianwoodGymChuckScript:
@@ -163,30 +162,24 @@ CianwoodGymChuckScript:
 	setevent EVENT_GOT_TM01_DYNAMICPUNCH
 	jumpthisopenedtext
 
-	text "That is Dynamic-"
-	line "Punch."
+	text "That is DynamicPunch."
 
-	para "It doesn't always"
-	line "hit, but when it"
-
-	para "does, it causes"
-	line "confusion!"
+	para "It doesn't always hit, but when"
+	line "it does, it causes confusion!"
 	done
 
 GenericTrainerBlackbeltYoshi:
 	generictrainer BLACKBELT_T, YOSHI, EVENT_BEAT_BLACKBELT_YOSHI, BlackbeltYoshiSeenText, BlackbeltYoshiBeatenText
 
-	text "You seem to have a"
-	line "strong bond with"
-	cont "your #mon too!"
+	text "You seem to have a strong bond"
+	line "with your #mon too!"
 	done
 
 GenericTrainerBlackbeltLao:
 	generictrainer BLACKBELT_T, LAO, EVENT_BEAT_BLACKBELT_LAO, BlackbeltLaoSeenText, BlackbeltLaoBeatenText
 
-	text "Fighting #mon"
-	line "are afraid of psy-"
-	cont "chics…"
+	text "Fighting #mon are afraid"
+	line "of psychics…"
 	done
 
 GenericTrainerBlackbeltNob:
@@ -199,9 +192,8 @@ GenericTrainerBlackbeltNob:
 GenericTrainerBlackbeltLung:
 	generictrainer BLACKBELT_T, LUNG, EVENT_BEAT_BLACKBELT_LUNG, BlackbeltLungSeenText, BlackbeltLungBeatenText
 
-	text "My #mon lost…"
-	line "My… my pride is"
-	cont "shattered…"
+	text "My #mon lost… My… my pride"
+	line "is shattered…"
 	done
 
 CianwoodGymStatue:
@@ -229,22 +221,17 @@ CianwoodGymMovement_ChuckChucksBoulder:
 ChuckIntroText1:
 	text "WARRGH!"
 
-	para "The water pound-"
-	line "ing right onto my"
-	cont "head…"
+	para "The water pounding right onto"
+	line "my head…"
 
-	para "Why did you stop"
-	line "the waterfall?"
+	para "Why did you stop the waterfall?"
 
-	para "You just spoiled"
-	line "my training!"
+	para "You just spoiled my training!"
 
-	para "Let me tell you,"
-	line "I'm tough!"
+	para "Let me tell you, I'm tough!"
 
-	para "My #mon will"
-	line "crush stones and"
-	cont "shatter bones!"
+	para "My #mon will crush stones"
+	line "and shatter bones!"
 
 	para "Watch this!"
 	done
@@ -257,59 +244,48 @@ ChuckIntroText2:
 	done
 
 ChuckIntroText3:
-	text "There! Scared now,"
-	line "are you?"
+	text "There! Scared now, are you?"
 
 	para "What?"
-	line "It has nothing to"
 
-	para "do with #mon?"
-	line "That's true!"
+	para "It has nothing to do with"
+	line "#mon? That's true!"
 
-	para "Come on. We shall"
-	line "do battle!"
+	para "Come on. We shall do battle!"
 	done
 
 ChuckLossText:
 	text "Wha? Huh?"
 	line "I lost?"
 
-	para "How about that!"
-	line "You're worthy of"
-	cont "the Storm Badge!"
+	para "How about that! You're worthy"
+	line "of the Storm Badge!"
 	done
 
 ChuckExplainBadgeText:
-	text "The Storm Badge"
-	line "lets your #mon"
+	text "The Storm Badge lets your"
+	line "#mon Fly to any city"
 
-	para "Fly to any city"
-	line "or town you've"
-	cont "already been to."
+	para "or town you've already been to."
 
-	para "Here, take this"
-	line "too!"
+	para "Here, take this too!"
 	done
 
 ChuckAfterText:
-	text "WAHAHAH! I enjoyed"
-	line "battling you!"
+	text "WAHAHAH! I enjoyed battling"
+	line "you!"
 
-	para "But a loss is a"
-	line "loss!"
+	para "But a loss is a loss!"
 
-	para "From now on, I'm"
-	line "going to train 24"
-	cont "hours a day!"
+	para "From now on, I'm going to train"
+	line "24 hours a day!"
 	done
 
 BlackbeltYoshiSeenText:
-	text "My #mon and I"
-	line "are bound togeth-"
-	cont "er by friendship."
+	text "My #mon and I are bound"
+	line "together by friendship."
 
-	para "Our bond will"
-	line "never be broken!"
+	para "Our bond will never be broken!"
 	done
 
 BlackbeltYoshiBeatenText:
@@ -317,8 +293,7 @@ BlackbeltYoshiBeatenText:
 	done
 
 BlackbeltLaoSeenText:
-	text "We martial artists"
-	line "fear nothing!"
+	text "We martial artists fear nothing!"
 	done
 
 BlackbeltLaoBeatenText:
@@ -326,9 +301,8 @@ BlackbeltLaoBeatenText:
 	done
 
 BlackbeltNobSeenText:
-	text "Words are useless."
-	line "Let your fists do"
-	cont "the talking!"
+	text "Words are useless. Let your"
+	line "fists do the talking!"
 	done
 
 BlackbeltNobBeatenText: ; text > text
@@ -336,9 +310,8 @@ BlackbeltNobBeatenText: ; text > text
 	done
 
 BlackbeltLungSeenText:
-	text "My raging fists"
-	line "will shatter your"
-	cont "#mon!"
+	text "My raging fists will shatter"
+	line "your #mon!"
 	done
 
 BlackbeltLungBeatenText:
@@ -346,26 +319,23 @@ BlackbeltLungBeatenText:
 	done
 
 CianwoodGymBlackBeltText:
-	text "The Gym guide is"
-	line "too scared of us"
-	cont "to stay here."
+	text "The Gym guide is too scared of"
+	line "us to stay here."
 
 	para "What a wimp!"
 	done
 
 CianwoodGymChuckTrainingText:
-	text "He's so into his"
-	line "training that he"
-	cont "doesn't notice you."
+	text "He's so into his training that he"
+	line "doesn't notice you."
 	done
 
 CianwoodGymBoulderText:
-	text "The boulder is"
-	line "blocking the"
-	cont "waterfall."
+	text "The boulder is blocking"
+	line "the waterfall."
 	done
 
 CianwoodGymChucksBoulderText:
-	text "The boulder is"
-	line "too heavy to move."
+	text "The boulder is too heavy"
+	line "to move."
 	done

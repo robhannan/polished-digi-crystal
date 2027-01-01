@@ -24,18 +24,15 @@ RocketHideoutB2F_MapScriptHeader:
 RocketHideoutB2FHexManiacCoryn:
 	generictrainer HEX_MANIAC, CORYN, EVENT_BEAT_HEX_MANIAC_CORYN, .SeenText, .BeatenText
 
-	text "Team Mystic could"
-	line "use more talents"
-	cont "like yours."
+	text "Team Mystic could use more"
+	line "talents like yours."
 	done
 
 .SeenText:
-	text "You might have"
-	line "potential for"
-	cont "Team Mystic."
+	text "You might have potential for"
+	line "Team Mystic."
 
-	para "Let me test your"
-	line "limits."
+	para "Let me test your limits."
 	done
 
 .BeatenText:

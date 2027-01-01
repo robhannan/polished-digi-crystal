@@ -28,54 +28,47 @@ QuietCave1F_MapScriptHeader:
 GenericTrainerHexManiacAshley:
 	generictrainer HEX_MANIAC, ASHLEY, EVENT_BEAT_HEX_MANIAC_ASHLEY, HexManiacAshleySeenText, HexManiacAshleyBeatenText
 
-	text "I see things that"
-	line "others can't see…"
+	text "I see things that others"
+	line "can't see…"
 	done
 
 GenericTrainerCooltrainermHenri:
 	generictrainer COOLTRAINERM, HENRI, EVENT_BEAT_COOLTRAINERM_HENRI, CooltrainermHenriSeenText, CooltrainermHenriBeatenText
 
-	text "Having a diverse"
-	line "team to support"
+	text "Having a diverse team"
 
-	para "each others' weak-"
-	line "nesses is key."
+	para "to support each others'"
+	line "weaknesses is key."
 	done
 
 GenericTrainerHikerGrady:
 	generictrainer HIKER, GRADY, EVENT_BEAT_HIKER_GRADY, HikerGradySeenText, HikerGradyBeatenText
 
-	text "You could hear a"
-	line "pin drop in this"
-	cont "place!"
+	text "You could hear a pin drop in"
+	line "this place!"
 	done
 
 GenericTrainerScientistCarl:
 	generictrainer SCIENTIST, CARL, EVENT_BEAT_SCIENTIST_CARL, ScientistCarlSeenText, ScientistCarlBeatenText
 
-	text "It's interesting"
-	line "that such a quiet"
-	cont "environment can"
+	text "It's interesting that such a"
+	line "quiet environment can exist"
 
-	para "exist right near"
-	line "rushing water."
+	para "right near rushing water."
 	done
 
 HexManiacAshleySeenText:
-	text "The spirits have"
-	line "shown me your"
-	cont "defeat!"
+	text "The spirits have shown me"
+	line "your defeat!"
 	done
 
 HexManiacAshleyBeatenText:
-	text "No! The spirits"
-	line "can't be wrong!"
+	text "No! The spirits can't be wrong!"
 	done
 
 CooltrainermHenriSeenText:
-	text "Can you handle my"
-	line "balanced team of"
-	cont "#mon?"
+	text "Can you handle my balanced"
+	line "team of #mon?"
 	done
 
 CooltrainermHenriBeatenText: ; text > text
@@ -83,8 +76,8 @@ CooltrainermHenriBeatenText: ; text > text
 	done
 
 HikerGradySeenText:
-	text "I heard you long"
-	line "before I saw you!"
+	text "I heard you long before I"
+	line "saw you!"
 	done
 
 HikerGradyBeatenText:
@@ -92,12 +85,11 @@ HikerGradyBeatenText:
 	done
 
 ScientistCarlSeenText:
-	text "I'm studying the"
-	line "acoustics of this"
-	cont "cave system."
+	text "I'm studying the acoustics of"
+	line "this cave system."
 	done
 
 ScientistCarlBeatenText:
-	text "My studies don't"
-	line "apply to battles!"
+	text "My studies don't apply"
+	line "to battles!"
 	done

@@ -38,12 +38,10 @@ SSAquaCaptain:
 	iftrue_jumptextfaceplayer SSAquaCaptainHowDoYouLikeText
 	jumpthistextfaceplayer
 
-	text "Whew! Thanks for"
-	line "coming along."
+	text "Whew! Thanks for coming along."
 
-	para "Keeping that lit-"
-	line "tle girl amused"
-	cont "was exhausting."
+	para "Keeping that little girl amused"
+	line "was exhausting."
 	done
 
 SSAquaGranddaughterBefore:
@@ -112,9 +110,8 @@ SSAquaMachoBraceAndDocking:
 	endtext
 
 .NoRoomForMachoBrace:
-	text "But you can't carry"
-	line "it! I'll keep it"
-	cont "for another trip."
+	text "But you can't carry it! I'll keep"
+	line "it for another trip."
 	done
 
 SSAquaFoundGranddaughter:
@@ -127,59 +124,51 @@ SSAquaFoundGranddaughter:
 GenericTrainerPokefanmColin:
 	generictrainer POKEFANM, COLIN, EVENT_BEAT_POKEFANM_COLIN, PokefanmColinSeenText, PokefanmColinBeatenText
 
-	text "You're traveling"
-	line "all alone?"
+	text "You're traveling all alone?"
 
-	para "Isn't your mom"
-	line "worried?"
+	para "Isn't your mom worried?"
 	done
 
 GenericTrainerTwinsMegandpeg1:
 	generictrainer TWINS, MEGANDPEG1, EVENT_BEAT_TWINS_MEG_AND_PEG, TwinsMegandpeg1SeenText, TwinsMegandpeg1BeatenText
 
-	text "Baby is a rude"
-	line "name to call us"
-	cont "girls!"
+	text "Baby is a rude name to call"
+	line "us girls!"
 	done
 
 GenericTrainerTwinsMegandpeg2:
 	generictrainer TWINS, MEGANDPEG2, EVENT_BEAT_TWINS_MEG_AND_PEG, TwinsMegandpeg2SeenText, TwinsMegandpeg2BeatenText
 
-	text "Sometimes, kids"
-	line "are smarter than"
-	cont "grown-ups!"
+	text "Sometimes, kids are smarter"
+	line "than grown-ups!"
 	done
 
 GenericTrainerPsychicRodney:
 	generictrainer PSYCHIC_T, RODNEY, EVENT_BEAT_PSYCHIC_RODNEY, PsychicRodneySeenText, PsychicRodneyBeatenText
 
-	text "I get it. You can"
-	line "hear Johto's radio"
-	cont "on the Fast Ship."
+	text "I get it. You can hear Johto's"
+	line "radio on the Fast Ship."
 	done
 
 GenericTrainerPokefanmJeremy:
 	generictrainer POKEFANM, JEREMY, EVENT_BEAT_POKEFANM_JEREMY, PokefanmJeremySeenText, PokefanmJeremyBeatenText
 
-	text "I must go to the"
-	line "#mon Salon and"
-	cont "fix them up nice!"
+	text "I must go to the #mon Salon"
+	line "and fix them up nice!"
 	done
 
 GenericTrainerPokefanfGeorgia:
 	generictrainer POKEFANF, GEORGIA, EVENT_BEAT_POKEFANF_GEORGIA, PokefanfGeorgiaSeenText, PokefanfGeorgiaBeatenText
 
-	text "Oh, yes! I have to"
-	line "get my #mon out"
-	cont "of Day-Care!"
+	text "Oh, yes! I have to get my"
+	line "#mon out of Day-Care!"
 	done
 
 GenericTrainerSupernerdShawn:
 	generictrainer SUPER_NERD, SHAWN, EVENT_BEAT_SUPER_NERD_SHAWN, SupernerdShawnSeenText, SupernerdShawnBeatenText
 
-	text "You should use the"
-	line "right Balls to fit"
-	cont "the situation."
+	text "You should use the right Balls"
+	line "to fit the situation."
 	done
 
 SSAquaCaptainsCabinWarpsToGrandpasCabinMovement:
@@ -200,89 +189,75 @@ SSAquaGranddaughterEntersCabinMovement:
 
 
 SSAquaCaptainHowDoYouLikeText:
-	text "How do you like"
-	line "S.S.Aqua's ride?"
+	text "How do you like S.S.Aqua's ride?"
 
-	para "She practically"
-	line "skates across the"
-	cont "waves."
+	para "She practically skates across"
+	line "the waves."
 	done
 
 SSAquaCantFindGranddaughterText:
 	text "Oh, hello…"
 
-	para "I still can't find"
-	line "my granddaughter."
+	para "I still can't find my"
+	line "granddaughter."
 
-	para "If she's on the"
-	line "ship, that's OK."
+	para "If she's on the ship, that's OK."
 
-	para "She's an energetic"
-	line "child, so she may"
+	para "She's an energetic child,"
 
-	para "be bugging some-"
-	line "one. I'm worried…"
+	para "so she may be bugging someone."
+	line "I'm worried…"
 	done
 
 SSAquaEntertainedGranddaughterText:
 	text "<PLAYER>, was it?"
-	line "I heard you enter-"
-	cont "tained my grand-"
-	cont "daughter."
+	line "I heard you entertained"
+	cont "my granddaughter."
 
-	para "I want to thank"
-	line "you for that."
+	para "I want to thank you for that."
 	done
 
 SSAquaGrandpaHaveThisText:
-	text "I know! I'd like"
-	line "you to have this!"
+	text "I know! I'd like you to"
+	line "have this!"
 	done
 
 SSAquaGrandpaTravellingText:
-	text "We're traveling"
-	line "around the world."
+	text "We're traveling around the world."
 	done
 
 SSAquaGranddaughterCaptainPlayWithMeText:
-	text "Captain, play with"
-	line "me, please?"
+	text "Captain, play with me, please?"
 
-	para "I'm bored! I want"
-	line "to play more!"
+	para "I'm bored! I want to play more!"
 	done
 
 SSAquaGranddaughterHasToFindGrandpaText:
-	text "Hi! Will you play"
-	line "with me?"
+	text "Hi! Will you play with me?"
 
 	para "…Oh!"
 
-	para "Grandpa's worried"
-	line "about me?"
+	para "Grandpa's worried about me?"
 
 	para "I have to go!"
 
-	para "I have to go find"
-	line "Grandpa!"
+	para "I have to go find Grandpa!"
 	done
 
 SSAquaGranddaughterWasPlayingText:
-	text "Grandpa, here I"
-	line "am! I was playing"
+	text "Grandpa, here I am!"
 
-	para "with the Captain"
+	para "I was playing with the Captain"
 	line "and this big kid!"
 	done
 
 SSAquaGranddaughterHadFunText:
-	text "I had lots of fun"
-	line "playing!"
+	text "I had lots of fun playing!"
 	done
 
 PokefanmColinSeenText:
-	text "Hey, kid! Want to"
-	line "battle with me?"
+	text "Hey, kid! Want to battle"
+	line "with me?"
 	done
 
 PokefanmColinBeatenText:
@@ -290,9 +265,8 @@ PokefanmColinBeatenText:
 	done
 
 TwinsMegandpeg1SeenText:
-	text "You think I'm a"
-	line "baby?"
-	cont "That's not fair!"
+	text "You think I'm a baby?"
+	line "That's not fair!"
 	done
 
 TwinsMegandpeg1BeatenText:
@@ -302,8 +276,7 @@ TwinsMegandpeg1BeatenText:
 TwinsMegandpeg2SeenText:
 	text "I'm not a baby!"
 
-	para "That's not nice to"
-	line "say to a lady!"
+	para "That's not nice to say to a lady!"
 	done
 
 TwinsMegandpeg2BeatenText:
@@ -311,51 +284,42 @@ TwinsMegandpeg2BeatenText:
 	done
 
 PsychicRodneySeenText:
-	text "Ssh! My brain is"
-	line "picking up radio"
-	cont "signals!"
+	text "Ssh! My brain is picking up"
+	line "radio signals!"
 	done
 
 PsychicRodneyBeatenText:
-	text "…I hear some-"
-	line "thing!"
+	text "…I hear something!"
 	done
 
 PokefanmJeremySeenText:
-	text "What do you think?"
-	line "My #mon are"
-	cont "beautiful, yes?"
+	text "What do you think? My #mon"
+	line "are beautiful, yes?"
 	done
 
 PokefanmJeremyBeatenText:
-	text "Oh, no! My beauti-"
-	line "ful #mon!"
+	text "Oh, no! My beautiful #mon!"
 	done
 
 PokefanfGeorgiaSeenText:
-	text "I'm going to shop"
-	line "at the Dept.Store"
-	cont "and then…"
+	text "I'm going to shop at the"
+	line "Dept.Store and then…"
 	done
 
 PokefanfGeorgiaBeatenText:
-	text "What was I going"
-	line "to do?"
+	text "What was I going to do?"
 	done
 
 SupernerdShawnSeenText:
-	text "What kinds of #"
-	line "Balls do you have"
-	cont "with you?"
+	text "What kinds of # Balls do you"
+	line "have with you?"
 	done
 
 SupernerdShawnBeatenText:
-	text "Wait! Stop! Don't!"
-	line "Please!"
+	text "Wait! Stop! Don't! Please!"
 	done
 
 SSAquaHasArrivedVermilionText:
-	text "Fast Ship S.S.Aqua"
-	line "has arrived in"
-	cont "Vermilion City."
+	text "Fast Ship S.S.Aqua has arrived"
+	line "in Vermilion City."
 	done

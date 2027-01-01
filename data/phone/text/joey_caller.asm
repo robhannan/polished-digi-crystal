@@ -2,61 +2,50 @@ JoeyMonLookingSharperText:
 	text "My "
 	text_ram wStringBuffer4
 	text "'s"
-	line "looking sharper"
-	cont "than before!"
+	line "looking sharper than before!"
 
-	para "I doubt there's a"
-	line "#mon as cool as"
-
-	para "this guy in your"
-	line "party!"
+	para "I doubt there's a #mon as"
+	line "cool as this guy in your party!"
 	done
 
 JoeyDefeatedMonText:
-	text "Oh yeah, I took"
-	line "down a "
+	text "Oh yeah, I took down a"
+	line ""
 	text_ram wStringBuffer4
 
-	para "in the wild the"
-	line "other day."
+	para "in the wild the other day."
 
 	para "It was a cakewalk."
-	line "Well, I guess it"
 
-	para "can't be helped,"
+	para "Well, I guess it can't be helped,"
 	line "us being so tough."
 	done
 
 JoeyLostAMonText:
-	text "Oh yeah, I saw a"
-	line "wild "
+	text "Oh yeah, I saw a wild"
+	line ""
 	text_ram wStringBuffer4
 	text "!"
 
-	para "I thought about"
-	line "going for it, but"
+	para "I thought about going for it,"
+	line "but I decided to work"
 
-	para "I decided to work"
-	line "with my one-and-"
-
-	para "only right to the"
-	line "extreme end."
+	para "with my one-and-only right to"
+	line "the extreme end."
 	done
 
 JoeyBattleRematchText:
-	text "Let's get together"
-	line "and battle!"
+	text "Let's get together and battle!"
 
-	para "I promise things"
-	line "will be different!"
+	para "I promise things will be"
+	line "different!"
 
 	para ""
 	text_ram wStringBuffer5
-	text "'s"
-	line "where I'll be."
+	text "'s where"
+	line "I'll be."
 
-	para "Give me a shout"
-	line "when you come."
+	para "Give me a shout when you come."
 	done
 
 JoeyHangUpText:
@@ -69,20 +58,17 @@ JoeyDevisingStrategiesText:
 	text_ram wStringBuffer4
 	text "'s moves"
 
-	para "and devising some"
-	line "strategies."
+	para "and devising some strategies."
 
-	para "When I come up"
-	line "with a good one,"
-	cont "let's battle!"
+	para "When I come up with a good one,"
+	line "let's battle!"
 	done
 
 JoeyReminderText:
-	text "What's keeping"
-	line "you, <PLAYER>!"
+	text "What's keeping you, <PLAYER>!"
 
-	para "Let's get down and"
-	line "battle already!"
+	para "Let's get down and battle"
+	line "already!"
 
 	para "I'm waiting on"
 	line ""

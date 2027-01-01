@@ -37,65 +37,50 @@ WarmBeachHouseBookScript:
 	iffalse_endtext
 	jumpthisopenedtext
 
-	text "From the trio of"
-	line "islands, ancient"
-	cont "spheres shall you"
-	cont "take."
+	text "From the trio of islands, ancient"
+	line "spheres shall you take."
 
-	para "For between life"
-	line "and death, all the"
-	cont "difference you'll"
-	cont "make."
+	para "For between life and death, all"
+	line "the difference you'll make."
 
-	para "Climb to the"
-	line "shrine to right"
-	cont "what is wrong,"
+	para "Climb to the shrine to right"
+	line "what is wrong,"
 
-	para "and the world"
-	line "shall be healed"
-	cont "by the guardian's"
-	cont "song…"
+	para "and the world shall be healed"
+	line "by the guardian's song…"
 	done
 
 .Text0:
-	text "The Shamouti"
-	line "Prophecy"
+	text "The Shamouti Prophecy"
 
 	para "Want to read it?"
 	done
 
 .Text1:
-	text "Disturb not the"
-	line "harmony of fire,"
-	cont "ice, or lightning,"
+	text "Disturb not the harmony of fire,"
+	line "ice, or lightning, lest these"
 
-	para "lest these titans"
-	line "wreak destruction"
-	cont "upon the world in"
-	cont "which they clash."
+	para "titans wreak destruction upon"
+	line "the world in which they clash."
 
-	para "Though the water's"
-	line "great guardian sh-"
-	cont "all arise to quell"
-	cont "the fighting,"
+	para "Though the water's great"
+	line "guardian shall arise"
 
-	para "alone its song"
-	line "will fail, and"
-	cont "thus the earth"
-	cont "shall turn to ash."
+	para "to quell the fighting, alone its"
+	line "song will fail,"
+
+	para "and thus the earth shall turn"
+	line "to ash."
 
 	para "Keep reading?"
 	done
 
 .Text2:
-	text "O Chosen One,"
-	line "into thine hands"
-	cont "bring together"
-	cont "all three."
+	text "O Chosen One, into thine hands"
+	line "bring together all three."
 
-	para "Their treasures"
-	line "combined tame the"
-	cont "beast of the sea."
+	para "Their treasures combined tame"
+	line "the beast of the sea."
 
 	para "Keep reading?"
 	done

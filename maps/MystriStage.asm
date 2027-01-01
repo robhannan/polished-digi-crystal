@@ -118,18 +118,15 @@ MystriStageBeatCynthiaScript:
 	pause 40
 	jumpthistextfaceplayer
 
-	text "Cynthia: Could it"
-	line "be… an Egg?"
+	text "Cynthia: Could it be… an Egg?"
 
-	para "Did we just"
-	line "witness the very"
+	para "Did we just witness the very"
+	line "moment an Egg was brought"
 
-	para "moment an Egg was"
-	line "brought to this"
-	cont "world?"
+	para "to this world?"
 
-	para "A moment no one"
-	line "has ever seen?"
+	para "A moment no one has ever"
+	line "seen?"
 	done
 
 MystriStageEggScript:
@@ -151,178 +148,143 @@ MystriStageEggScript:
 	waitendtext
 
 MystriStageCynthiaIntroText:
-	text "My name is"
-	line "Cynthia. I am a"
-	cont "#mon trainer."
+	text "My name is Cynthia. I am a"
+	line "#mon trainer."
 
 	para "And you are?"
 
-	para "…I see. The power"
-	line "of the Unown"
-	cont "brought you here."
+	para "…I see. The power of the Unown"
+	line "brought you here."
 	done
 
 MystriStageCynthiaSpeechText:
-	text "Cynthia: These are"
-	line "the Sinjoh Ruins."
+	text "Cynthia: These are the"
+	line "Sinjoh Ruins."
 
 	para "A long time ago…"
-	line "people came from"
 
-	para "Sinnoh, my home"
-	line "region, to live"
-	cont "here."
+	para "people came from Sinnoh, my"
+	line "home region, to live here."
 
-	para "They must have"
-	line "longed for home,"
+	para "They must have longed"
+	line "for home,"
 
-	para "and built this"
-	line "temple to honor"
-	cont "their traditions."
+	para "and built this temple to honor"
+	line "their traditions."
 
-	para "We are standing on"
-	line "the Mystri Stage."
+	para "We are standing on the"
+	line "Mystri Stage."
 
-	para "People once cele-"
-	line "brated here with"
-	cont "music and dance."
+	para "People once celebrated here"
+	line "with music and dance."
 
-	para "Cynthia: I study"
-	line "myths about"
+	para "Cynthia: I study myths about"
+	line "ancient sites"
 
-	para "ancient sites like"
-	line "the Sinjoh Ruins."
+	para "like the Sinjoh Ruins."
 
-	para "One claims that"
-	line "this stage is"
+	para "One claims that this stage"
+	line "is imbued"
 
-	para "imbued with the"
-	line "power of creation."
+	para "with the power of creation."
 
-	para "It speaks of when"
-	line "“the lead enters"
+	para "It speaks of when “the"
+	line "lead enters"
 
-	para "the Mystri Stage"
-	line "at last…”"
+	para "the Mystri Stage at last…”"
 	done
 
 MystriStageCynthiaLeadText2:
 	text "Cynthia: What?"
-	line "You read that"
 
-	para "phrase in the"
+	para "You read that phrase in the"
 	line "Ruins of Alph?"
 
-	para "That is very"
-	line "intriguing."
+	para "That is very intriguing."
 
-	para "Could “the lead”"
-	line "be a #mon?"
-	cont "Or a person?"
+	para "Could “the lead” be a #mon?"
+	line "Or a person?"
 	done
 
 MystriStageCynthiaIdeaText:
-	text "Cynthia: …I have"
-	line "an idea. Call it"
+	text "Cynthia: …I have an idea. Call it"
+	line "a trainer's intuition."
 
-	para "a trainer's"
-	line "intuition."
-
-	para "When you and I"
-	line "battle on this"
-
-	para "stage, something"
-	line "will happen."
+	para "When you and I battle on this"
+	line "stage, something will happen."
 	done
 
 MystriStageCynthiaNotNowText:
-	text "Cynthia: But I"
-	line "don't think we"
+	text "Cynthia: But I don't think we"
+	line "should battle now."
 
-	para "should battle now."
-	line "You aren't ready."
+	para "You aren't ready."
 
-	para "Come back when"
-	line "you've beaten the"
-	cont "Elite Four."
+	para "Come back when you've beaten"
+	line "the Elite Four."
 	done
 
 MystriStageCynthiaChallengeText:
-	text "Cynthia: Are you"
-	line "prepared to be my"
-	cont "opponent?"
+	text "Cynthia: Are you prepared to be"
+	line "my opponent?"
 	done
 
 MystriStageCynthiaNoText:
-	text "Cynthia: Come back"
-	line "when you're ready."
+	text "Cynthia: Come back when"
+	line "you're ready."
 	done
 
 MystriStageCynthiaYesText:
-	text "Cynthia: Before"
-	line "I send out my"
-	cont "#mon,"
+	text "Cynthia: Before I send out"
+	line "my #mon,"
 
-	para "my heart always"
-	line "begins to race…"
+	para "my heart always begins to race…"
 	done
 
 MystriStageCynthiaWinText:
-	text "I can't remember"
-	line "the last time I"
-
-	para "was outclassed"
-	line "like this!"
+	text "I can't remember the last time I"
+	line "was outclassed like this!"
 	done
 
 MystriStageCynthiaItemText:
-	text "Cynthia: That was"
-	line "beyond my expec-"
-	cont "tation!"
+	text "Cynthia: That was beyond"
+	line "my expectation!"
 
-	para "What an excep-"
-	line "tional battle!"
+	para "What an exceptional battle!"
 
-	para "Please take this"
-	line "item. I believe"
+	para "Please take this item."
 
-	para "you will know how"
-	line "to use it well."
+	para "I believe you will know how to"
+	line "use it well."
 	done
 
 MystriStageCynthiaAfterText:
-	text "Cynthia: But did"
-	line "our battle affect"
-	cont "the Mystri Stage?"
+	text "Cynthia: But did our battle"
+	line "affect the Mystri Stage?"
 	done
 
 
 MystriStageCynthiaFinalText:
-	text "Cynthia: An Egg"
-	line "is the cradle of"
-	cont "every being."
+	text "Cynthia: An Egg is the cradle of"
+	line "every being."
 
-	para "The planet itself"
-	line "is an Egg in a"
-	cont "sense…"
+	para "The planet itself is an Egg in"
+	line "a sense…"
 
-	para "Life that comes"
-	line "from an Egg will"
-	cont "come to an end in"
+	para "Life that comes from an Egg will"
+	line "come to an end in due course…"
 
-	para "due course… to"
-	line "begin anew…"
+	para "to begin anew…"
 	done
 
 MystriStageEggText:
-	text "<PLAYER> found"
-	line "a mysterious Egg!"
+	text "<PLAYER> found a mysterious"
+	line "Egg!"
 	done
 
 MystriStageNoRoomText:
-	text "You don't have"
-	line "room for this,"
-	cont "even in your Box!"
+	text "You don't have room for this,"
+	line "even in your Box!"
 	done
 
 MystriStageMovementData_CynthiaStepsUp:

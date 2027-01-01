@@ -37,12 +37,10 @@ Route35_MapScriptHeader:
 GenericTrainerBreederTheresa:
 	generictrainer BREEDER, THERESA, EVENT_BEAT_BREEDER_THERESA, BreederTheresaSeenText, BreederTheresaBeatenText
 
-	text "I take my #mon"
-	line "to get haircuts"
+	text "I take my #mon to get"
+	line "haircuts in Goldenrod City,"
 
-	para "in Goldenrod City,"
-	line "and blessings in"
-	cont "Ecruteak City."
+	para "and blessings in Ecruteak City."
 
 	para "They're so happy!"
 	done
@@ -97,33 +95,29 @@ Route35RematchM:
 GenericTrainerCamperIvan:
 	generictrainer CAMPER, IVAN, EVENT_BEAT_CAMPER_IVAN, CamperIvanSeenText, CamperIvanBeatenText
 
-	text "Music on the radio"
-	line "changes the moods"
-	cont "of wild #mon."
+	text "Music on the radio changes the"
+	line "moods of wild #mon."
 	done
 
 GenericTrainerCoupleGailandeli1:
 	generictrainer COUPLE, GAILANDELI1, EVENT_BEAT_COUPLE_GAIL_AND_ELI, CoupleGailandeli1SeenText, CoupleGailandeli1BeatenText
 
-	text "Eli: I was humili-"
-	line "ated in front of"
-	cont "my girlfriend…"
+	text "Eli: I was humiliated in front of"
+	line "my girlfriend…"
 	done
 
 GenericTrainerCoupleGailandeli2:
 	generictrainer COUPLE, GAILANDELI2, EVENT_BEAT_COUPLE_GAIL_AND_ELI, CoupleGailandeli2SeenText, CoupleGailandeli2BeatenText
 
-	text "Gail: I can count"
-	line "on my #mon more"
-	cont "than my boyfriend."
+	text "Gail: I can count on my #mon"
+	line "more than my boyfriend."
 	done
 
 GenericTrainerPicnickerKim:
 	generictrainer PICNICKER, KIM, EVENT_BEAT_PICNICKER_KIM, PicnickerKimSeenText, PicnickerKimBeatenText
 
-	text "The Gym Badges are"
-	line "pretty. I collect"
-	cont "them."
+	text "The Gym Badges are pretty. I"
+	line "collect them."
 	done
 
 TrainerBug_catcherArnie1:
@@ -220,19 +214,16 @@ TrainerBug_catcherArnie1:
 .YanmaSwarming:
 	jumpthisopenedtext
 
-	text "Wow… Look at all"
-	line "those Yanma!"
+	text "Wow… Look at all those Yanma!"
 
-	para "I'm so blown away,"
-	line "I can't move."
+	para "I'm so blown away, I can't move."
 	done
 
 GenericTrainerFirebreatherWalt:
 	generictrainer FIREBREATHER, WALT, EVENT_BEAT_FIREBREATHER_WALT, FirebreatherWaltSeenText, FirebreatherWaltBeatenText
 
-	text "The #mon March"
-	line "on the radio lures"
-	cont "wild #mon."
+	text "The #mon March on the radio"
+	line "lures wild #mon."
 	done
 
 TrainerOfficerDirk:
@@ -257,30 +248,23 @@ TrainerOfficerDirk:
 .AfterBattle:
 	jumpthisopenedtext
 
-	text "You know, night-"
-	line "time is fun in its"
-	cont "own ways."
+	text "You know, nighttime is fun in"
+	line "its own ways."
 
-	para "But don't overdo"
-	line "it, OK?"
+	para "But don't overdo it, OK?"
 	done
 
 .NotNight:
 	jumpthisopenedtext
 
-	text "Your #mon look"
-	line "pretty tough."
+	text "Your #mon look pretty tough."
 
-	para "You could go any-"
-	line "where safely."
+	para "You could go anywhere safely."
 	done
 
 CamperIvanSeenText:
-	text "I've been getting"
-	line "#mon data off"
-
-	para "my radio. I think"
-	line "I'm good."
+	text "I've been getting #mon data"
+	line "off my radio. I think I'm good."
 	done
 
 CamperIvanBeatenText:
@@ -288,99 +272,87 @@ CamperIvanBeatenText:
 	done
 
 CoupleGailandeli1SeenText:
-	text "Eli: I'm gonna"
-	line "show my girlfriend"
-	cont "I'm hot stuff!"
+	text "Eli: I'm gonna show my girlfriend"
+	line "I'm hot stuff!"
 	done
 
 CoupleGailandeli1BeatenText:
-	text "Eli: I wish you'd"
-	line "have lost for me…"
+	text "Eli: I wish you'd have lost"
+	line "for me…"
 	done
 
 CoupleGailandeli2SeenText:
-	text "Gail: My boy-"
-	line "friend's weak, so I"
-	cont "can't rely on him."
+	text "Gail: My boyfriend's weak, so I"
+	line "can't rely on him."
 	done
 
 CoupleGailandeli2BeatenText:
-	text "Gail: Oh, my!"
-	line "You're so strong!"
+	text "Gail: Oh, my! You're so strong!"
 	done
 
 PicnickerKimSeenText:
-	text "Are you going to"
-	line "the Gym? Me too!"
+	text "Are you going to the Gym?"
+	line "Me too!"
 	done
 
 PicnickerKimBeatenText:
-	text "Oh. I couldn't"
-	line "win…"
+	text "Oh. I couldn't win…"
 	done
 
 BreederTheresaSeenText:
-	text "How do you care"
-	line "for your #mon?"
+	text "How do you care for your"
+	line "#mon?"
 	done
 
 BreederTheresaBeatenText:
-	text "Ah! You take good"
-	line "care of them!"
+	text "Ah! You take good care of them!"
 	done
 
 JugglerIrwin1SeenText:
-	text "Behold my graceful"
-	line "Ball dexterity!"
+	text "Behold my graceful Ball"
+	line "dexterity!"
 	done
 
 JugglerIrwin1BeatenText:
-	text "Whew! That was a"
-	line "jolt!"
+	text "Whew! That was a jolt!"
 	done
 
 JugglerIrwinAfterBattleText:
-	text "I was going to"
-	line "dazzle you with my"
-	cont "prize #mon."
+	text "I was going to dazzle you with"
+	line "my prize #mon."
 
-	para "But your prowess"
-	line "electrified me!"
+	para "But your prowess electrified me!"
 	done
 
 Bug_catcherArnie1SeenText:
-	text "I'll go anywhere"
-	line "if bug #mon"
-	cont "appear there."
+	text "I'll go anywhere if bug #mon"
+	line "appear there."
 	done
 
 Bug_catcherArnie1BeatenText:
-	text "Huh? I shouldn't"
-	line "have lost that…"
+	text "Huh? I shouldn't have"
+	line "lost that…"
 	done
 
 BugCatcherArnieAfterBattleText:
-	text "My Kunemon won me"
-	line "the Bug-Catching"
+	text "My Kunemon won me the"
+	line "Bug-Catching Contest"
 
-	para "Contest at the"
-	line "National Park."
+	para "at the National Park."
 	done
 
 
 FirebreatherWaltSeenText:
-	text "I'm practicing my"
-	line "fire breathing."
+	text "I'm practicing my fire breathing."
 	done
 
 FirebreatherWaltBeatenText:
-	text "Ow! I scorched the"
-	line "tip of my nose!"
+	text "Ow! I scorched the tip of"
+	line "my nose!"
 	done
 
 OfficerDirkSeenText:
-	text "Danger lurks in"
-	line "the night!"
+	text "Danger lurks in the night!"
 	done
 
 OfficerDirkBeatenText:
@@ -396,10 +368,9 @@ Route35SignText:
 Route35AdvancedTipsSignText:
 	text "Advanced Tips!"
 
-	para "You can register"
-	line "up to four Key"
+	para "You can register up to four"
+	line "Key Items"
 
-	para "Items for quick"
-	line "use via the"
-	cont "Select button!"
+	para "for quick use via the Select"
+	line "button!"
 	done

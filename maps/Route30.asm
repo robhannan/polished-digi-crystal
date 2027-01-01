@@ -192,24 +192,20 @@ TrainerYoungsterJoey:
 GenericTrainerYoungsterMikey:
 	generictrainer YOUNGSTER, MIKEY, EVENT_BEAT_YOUNGSTER_MIKEY, YoungsterMikeySeenText, YoungsterMikeyBeatenText
 
-	text "Becoming a good"
-	line "trainer is really"
-	cont "tough."
+	text "Becoming a good trainer is"
+	line "really tough."
 
-	para "I'm going to bat-"
-	line "tle other people"
-	cont "to get better."
+	para "I'm going to battle other people"
+	line "to get better."
 	done
 
 GenericTrainerBug_catcherDon:
 	generictrainer BUG_CATCHER, DON, EVENT_BEAT_BUG_CATCHER_DON, Bug_catcherDonSeenText, Bug_catcherDonBeatenText
 
-	text "I ran out of #"
-	line "Balls while I was"
-	cont "catching #mon."
+	text "I ran out of # Balls while I"
+	line "was catching #mon."
 
-	para "I should've bought"
-	line "some more…"
+	para "I should've bought some more…"
 	done
 
 Route30_JoeysPunimonAttacksMovement:
@@ -229,44 +225,34 @@ Text_UseTackle:
 	done
 
 Text_ThisIsABigBattle:
-	text "What? This is a"
-	line "big battle!"
-	cont "Leave me alone!"
+	text "What? This is a big battle!"
+	line "Leave me alone!"
 	done
 
 YoungsterJoey1SeenText:
-	text "I just lost, so"
-	line "I'm trying to find"
-	cont "more #mon."
+	text "I just lost, so I'm trying to find"
+	line "more #mon."
 
-	para "Wait! You look"
-	line "weak! Come on,"
-	cont "let's battle!"
+	para "Wait! You look weak! Come on,"
+	line "let's battle!"
 	done
 
 YoungsterJoey1BeatenText:
-	text "Ack! I lost again!"
-	line "Doggone it!"
+	text "Ack! I lost again! Doggone it!"
 	done
 
 YoungsterJoey1AfterText:
-	text "Do I have to have"
-	line "more #mon in"
+	text "Do I have to have more #mon"
+	line "in order to battle better?"
 
-	para "order to battle"
-	line "better?"
-
-	para "No! I'm sticking"
-	line "with this one no"
-	cont "matter what!"
+	para "No! I'm sticking with this one no"
+	line "matter what!"
 	done
 
 YoungsterMikeySeenText:
-	text "You're a #mon"
-	line "trainer, right?"
+	text "You're a #mon trainer, right?"
 
-	para "Then you have to"
-	line "battle!"
+	para "Then you have to battle!"
 	done
 
 YoungsterMikeyBeatenText:
@@ -275,43 +261,38 @@ YoungsterMikeyBeatenText:
 	done
 
 Bug_catcherDonSeenText:
-	text "Instead of a bug"
-	line "#mon, I found"
-	cont "a trainer!"
+	text "Instead of a bug #mon, I"
+	line "found a trainer!"
 	done
 
 Bug_catcherDonBeatenText:
-	text "Argh! You're too"
-	line "strong!"
+	text "Argh! You're too strong!"
 	done
 
 Route30YoungsterText:
-	text "These train tracks"
-	line "lead all the way"
-	cont "to Goldenrod City!"
+	text "These train tracks lead all the"
+	line "way to Goldenrod City!"
 
-	para "I'm having fun"
-	line "balancing on them."
+	para "I'm having fun balancing"
+	line "on them."
 	done
 
 Route30CooltrainerFText:
 	text "I'm not a trainer."
 
-	para "But if you look"
-	line "one in the eyes,"
-	cont "prepare to battle."
+	para "But if you look one in the eyes,"
+	line "prepare to battle."
 	done
 
 Route30SignText:
 	text "Route 30"
 
-	para "Cherrygrove City -"
-	line "Violet City"
+	para "Cherrygrove City - Violet City"
 	done
 
 MrPokemonsHouseDirectionsSignText:
-	text "Mr.#mon's House"
-	line "Straight Ahead!"
+	text "Mr.#mon's House Straight"
+	line "Ahead!"
 	done
 
 MrPokemonsHouseSignText:
@@ -319,57 +300,45 @@ MrPokemonsHouseSignText:
 	done
 
 BerryMastersHouseSignText:
-	text "Berry Master's"
-	line "House"
+	text "Berry Master's House"
 	done
 
 Route30TrainerTipsText:
 	text "Trainer Tips"
 
-	para "No stealing other"
-	line "people's #mon!"
+	para "No stealing other people's"
+	line "#mon!"
 
-	para "# Balls are to"
-	line "be thrown only at"
-	cont "wild #mon!"
+	para "# Balls are to be thrown only"
+	line "at wild #mon!"
 	done
 
 Route30AdvancedTipsText:
 	text "Advanced Tips!"
 
-	para "During a battle,"
-	line "press Select to"
-	cont "switch #mon!"
+	para "During a battle, press Select to"
+	line "switch #mon!"
 
-	para "Press Start to"
-	line "reuse an item!"
+	para "Press Start to reuse an item!"
 
-	para "Or press B to"
-	line "run away or"
-	cont "forfeit!"
+	para "Or press B to run away"
+	line "or forfeit!"
 
-	para "When you're choos-"
-	line "ing a move to use,"
+	para "When you're choosing a move to"
+	line "use, press Select to swap it"
 
-	para "press Select to"
-	line "swap it with an-"
-	cont "other one, or"
-
-	para "press Start to see"
-	line "its description!"
+	para "with another one, or press Start"
+	line "to see its description!"
 	done
 
 YoungsterJoeyText_GiveHPUpAfterBattle:
 	text "I lost again…"
 	line "Gee, you're tough!"
 
-	para "Oh yeah, I almost"
-	line "forgot that I had"
-	cont "to give you this."
+	para "Oh yeah, I almost forgot that I"
+	line "had to give you this."
 
-	para "Use it to get even"
-	line "tougher, OK?"
+	para "Use it to get even tougher, OK?"
 
-	para "I'm going to get"
-	line "tougher too."
+	para "I'm going to get tougher too."
 	done

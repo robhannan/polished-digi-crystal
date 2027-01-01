@@ -78,106 +78,82 @@ BlackthornGymClairScript:
 .IntroText:
 	text "I am Clair."
 
-	para "The world's best"
-	line "dragon master."
+	para "The world's best dragon master."
 
-	para "I can hold my own"
-	line "against even the"
+	para "I can hold my own against even"
+	line "the #mon League's Elite Four."
 
-	para "#mon League's"
-	line "Elite Four."
-
-	para "Do you still want"
-	line "to take me on?"
+	para "Do you still want to take"
+	line "me on?"
 
 	para "…Fine."
 	line "Let's do it!"
 
 	para "As a Gym Leader,"
-	line "I will use my full"
 
-	para "power against any"
-	line "opponent!"
+	para "I will use my full power against"
+	line "any opponent!"
 	done
 
 .WinText:
 	text "I lost?"
 
-	para "I don't believe"
-	line "it. There must be"
-	cont "some mistake…"
+	para "I don't believe it. There must be"
+	line "some mistake…"
 	done
 
 .GoToDragonsDenText:
-	text "I won't admit"
-	line "this."
+	text "I won't admit this."
 
 	para "I may have lost,"
-	line "but you're still"
 
-	para "not ready for the"
-	line "#mon League."
+	para "but you're still not ready for"
+	line "the #mon League."
 
-	para "I know. You should"
-	line "take the Dragon-"
-	cont "master challenge."
+	para "I know. You should take the"
+	line "Dragon-master challenge."
 
-	para "Behind this Gym is"
-	line "a place called"
-	cont "Dragon's Den."
+	para "Behind this Gym is a place"
+	line "called Dragon's Den."
 
-	para "There is a small"
-	line "shrine at its"
-	cont "center."
+	para "There is a small shrine at"
+	line "its center."
 	cont "Go there."
 
-	para "If you can prove"
-	line "that you've lost"
+	para "If you can prove that you've"
+	line "lost your lazy ideals,"
 
-	para "your lazy ideals,"
-	line "I will recognize"
-
-	para "you as a trainer"
-	line "worthy of a Gym"
-	cont "Badge!"
+	para "I will recognize you as a trainer"
+	line "worthy of a Gym Badge!"
 	done
 
 .TooMuchToExpectText:
 	text "What's the matter?"
 
-	para "Is it too much to"
-	line "expect of you?"
+	para "Is it too much to expect"
+	line "of you?"
 	done
 
 ClairPokemonLeagueDirectionsText:
 	text "What's the matter?"
 
-	para "Aren't you headed"
-	line "to the #mon"
-	cont "League?"
+	para "Aren't you headed to the"
+	line "#mon League?"
 
-	para "Do you know how to"
-	line "get there?"
+	para "Do you know how to get there?"
 
-	para "From here, go to"
-	line "New Bark Town."
-	cont "Then Surf east."
+	para "From here, go to New Bark Town."
+	line "Then Surf east."
 
-	para "The route there is"
-	line "very tough."
+	para "The route there is very tough."
 
-	para "Don't you dare"
-	line "lose at the #-"
-	cont "mon League!"
+	para "Don't you dare lose at the"
+	line "#mon League!"
 
-	para "If you do, I'll"
-	line "feel even worse"
+	para "If you do, I'll feel even worse"
+	line "about having lost to you!"
 
-	para "about having lost"
-	line "to you!"
-
-	para "Give it everything"
-	line "you've got."
+	para "Give it everything you've got."
 	done
 
 BlackthornGymGuyScript:
@@ -185,80 +161,65 @@ BlackthornGymGuyScript:
 	iftrue_jumptextfaceplayer .WinText
 	jumpthistextfaceplayer
 
-	text "Yo! Champ in"
-	line "making!"
+	text "Yo! Champ in making!"
 
-	para "It's been a long"
-	line "journey, but we"
+	para "It's been a long journey, but we"
+	line "are almost done! Count on me!"
 
-	para "are almost done!"
-	line "Count on me!"
+	para "Clair uses the mythical and"
+	line "sacred Dragon-type #mon."
 
-	para "Clair uses the"
-	line "mythical and sac-"
-	cont "red Dragon-type"
-	cont "#mon."
-
-	para "You can't damage"
-	line "them very easily."
+	para "You can't damage them"
+	line "very easily."
 
 	para "But you know,"
-	line "they're supposed"
 
-	para "to be weak against"
-	line "Ice-type moves."
+	para "they're supposed to be weak"
+	line "against Ice-type moves."
 	done
 
 .WinText:
-	text "You were great to"
-	line "beat Clair!"
+	text "You were great to beat Clair!"
 
-	para "All that's left is"
-	line "the #mon League"
-	cont "challenge."
+	para "All that's left is the #mon"
+	line "League challenge."
 
-	para "You're on the way"
-	line "to becoming the"
-	cont "#mon Champion!"
+	para "You're on the way to becoming"
+	line "the #mon Champion!"
 	done
 
 GenericTrainerDragonTamerPaul:
 	generictrainer DRAGON_TAMER, PAUL, EVENT_BEAT_DRAGON_TAMER_PAUL, .SeenText, .BeatenText
 
-	text "Lance told you"
-	line "that he'd like to"
+	text "Lance told you that he'd like to"
+	line "see you again?"
 
-	para "see you again?"
-	line "Not a chance!"
+	para "Not a chance!"
 	done
 
 .SeenText:
-	text "Your first battle"
-	line "against dragons?"
+	text "Your first battle against"
+	line "dragons?"
 
-	para "I'll show you how"
-	line "tough they are!"
+	para "I'll show you how tough"
+	line "they are!"
 	done
 
 .BeatenText:
-	text "My dragon #mon"
-	line "lost?"
+	text "My dragon #mon lost?"
 	done
 
 GenericTrainerCooltrainermMike:
 	generictrainer COOLTRAINERM, MIKE, EVENT_BEAT_COOLTRAINERM_MIKE, .SeenText, .BeatenText
 
-	text "I know my short-"
-	line "comings now."
+	text "I know my shortcomings now."
 
-	para "Thanks for showing"
-	line "me!"
+	para "Thanks for showing me!"
 	done
 
 .SeenText:
-	text "My chance of"
-	line "losing? Not even"
-	cont "one percent!"
+	text "My chance of losing? Not even"
+	line "one percent!"
 	done
 
 .BeatenText:
@@ -268,23 +229,17 @@ GenericTrainerCooltrainermMike:
 GenericTrainerCooltrainerfLola:
 	generictrainer COOLTRAINERF, LOLA, EVENT_BEAT_COOLTRAINERF_LOLA, .SeenText, .BeatenText
 
-	text "Dragons are weak"
-	line "against Dragon-"
-	cont "type moves."
+	text "Dragons are weak against"
+	line "Dragon-type moves."
 	done
 
 .SeenText:
-	text "Dragons are sacred"
-	line "#mon."
+	text "Dragons are sacred #mon."
 
-	para "They are full of"
-	line "life energy."
+	para "They are full of life energy."
 
-	para "If you're not"
-	line "serious, you won't"
-
-	para "be able to beat"
-	line "them."
+	para "If you're not serious, you won't"
+	line "be able to beat them."
 	done
 
 .BeatenText:

@@ -250,9 +250,8 @@ BugCatchingContestant1BScript:
 	iffalse_jumptextfaceplayer BugCatchingContestant1BStillCompetingText
 	jumpthistextfaceplayer
 
-	text "Don: Wow, you beat"
-	line "me. You're pretty"
-	cont "good."
+	text "Don: Wow, you beat me. You're"
+	line "pretty good."
 	done
 
 BugCatchingContestant2BScript:
@@ -261,8 +260,7 @@ BugCatchingContestant2BScript:
 	jumpthistextfaceplayer
 
 	text "Lou: I envy you."
-	line "I just couldn't"
-	cont "do it this time."
+	line "I just couldn't do it this time."
 	done
 
 BugCatchingContestant3BScript:
@@ -270,9 +268,8 @@ BugCatchingContestant3BScript:
 	iffalse_jumptextfaceplayer BugCatchingContestant3BStillCompetingText
 	jumpthistextfaceplayer
 
-	text "Nick: Well done!"
-	line "I'm going to raise"
-	cont "my #mon better."
+	text "Nick: Well done! I'm going to"
+	line "raise my #mon better."
 	done
 
 BugCatchingContestant4BScript:
@@ -280,9 +277,8 @@ BugCatchingContestant4BScript:
 	iffalse_jumptextfaceplayer BugCatchingContestant4BStillCompetingText
 	jumpthistextfaceplayer
 
-	text "William: You're"
-	line "the winner? What"
-	cont "did you catch?"
+	text "William: You're the winner? What"
+	line "did you catch?"
 	done
 
 BugCatchingContestant5BScript:
@@ -290,9 +286,8 @@ BugCatchingContestant5BScript:
 	iffalse_jumptextfaceplayer BugCatchingContestant5BStillCompetingText
 	jumpthistextfaceplayer
 
-	text "Benny: Congrats!"
-	line "You have earned my"
-	cont "respect!"
+	text "Benny: Congrats! You have"
+	line "earned my respect!"
 	done
 
 BugCatchingContestant6BScript:
@@ -300,9 +295,8 @@ BugCatchingContestant6BScript:
 	iffalse_jumptextfaceplayer BugCatchingContestant6BStillCompetingText
 	jumpthistextfaceplayer
 
-	text "Barry: That #-"
-	line "mon you caught…"
-	cont "it's awesome!"
+	text "Barry: That #mon you caught…"
+	line "it's awesome!"
 	done
 
 BugCatchingContestant7BScript:
@@ -310,12 +304,10 @@ BugCatchingContestant7BScript:
 	iffalse_jumptextfaceplayer BugCatchingContestant7BStillCompetingText
 	jumpthistextfaceplayer
 
-	text "Cindy: You won?"
-	line "That's great!"
+	text "Cindy: You won? That's great!"
 
-	para "Do you feel like"
-	line "looking for bug"
-	cont "#mon with me?"
+	para "Do you feel like looking for bug"
+	line "#mon with me?"
 	done
 
 BugCatchingContestant8BScript:
@@ -323,9 +315,8 @@ BugCatchingContestant8BScript:
 	iffalse_jumptextfaceplayer BugCatchingContestant8BStillCompetingText
 	jumpthistextfaceplayer
 
-	text "Josh: I… I can't"
-	line "believe I lost at"
-	cont "bug-catching…"
+	text "Josh: I… I can't believe I lost"
+	line "at bug-catching…"
 	done
 
 BugCatchingContestant9BScript:
@@ -333,8 +324,8 @@ BugCatchingContestant9BScript:
 	iffalse_jumptextfaceplayer BugCatchingContestant9BStillCompetingText
 	jumpthistextfaceplayer
 
-	text "Johnny: Next time,"
-	line "I'm going to win."
+	text "Johnny: Next time, I'm going"
+	line "to win."
 	done
 
 BugCatchingContestant10BScript:
@@ -342,11 +333,10 @@ BugCatchingContestant10BScript:
 	iffalse_jumptextfaceplayer BugCatchingContestant10BStillCompetingText
 	jumpthistextfaceplayer
 
-	text "Kipp: Could you"
-	line "give me some tips?"
+	text "Kipp: Could you give me"
+	line "some tips?"
 
-	para "I want to study"
-	line "your style."
+	para "I want to study your style."
 	done
 
 Route36NationalParkGatePlayerWaitWithContestantsMovement:
@@ -356,118 +346,98 @@ Route36NationalParkGatePlayerWaitWithContestantsMovement:
 	step_end
 
 Route36NationalParkGateOfficer1WaitHereForAnnouncementText:
-	text "OK. Please wait"
-	line "here for the"
-
-	para "announcement of"
-	line "the winners."
+	text "OK. Please wait here for the"
+	line "announcement of the winners."
 	done
 
 Route36NationalParkGateOfficer1SomeMonOnlySeenInParkText:
-	text "Some #mon can"
-	line "only be seen in"
-	cont "the Park."
+	text "Some #mon can only be seen"
+	line "in the Park."
 	done
 
 
 BugCatchingContestant1BStillCompetingText:
-	text "Don: Luck plays a"
-	line "big part in this."
+	text "Don: Luck plays a big part"
+	line "in this."
 
-	para "You never know"
-	line "what #mon will"
-	cont "appear."
+	para "You never know what #mon"
+	line "will appear."
 	done
 
 
 BugCatchingContestant2BStillCompetingText:
-	text "Lou: Maybe you win"
-	line "with big #mon?"
+	text "Lou: Maybe you win with"
+	line "big #mon?"
 	done
 
 
 BugCatchingContestant3BStillCompetingText:
-	text "Nick: Maybe you"
-	line "get a higher score"
+	text "Nick: Maybe you get a higher"
+	line "score"
 
-	para "for a #mon of"
-	line "an unusual color."
+	para "for a #mon of an unusual"
+	line "color."
 	done
 
 
 BugCatchingContestant4BStillCompetingText:
-	text "William: Well, I'm"
-	line "satisfied because"
+	text "William: Well,"
 
-	para "I caught a #mon"
-	line "that I wanted."
+	para "I'm satisfied because I caught a"
+	line "#mon that I wanted."
 	done
 
 
 BugCatchingContestant5BStillCompetingText:
-	text "Benny: I caught a"
-	line "Kuwagamon before,"
-	cont "but I didn't win."
+	text "Benny: I caught a Kuwagamon"
+	line "before, but I didn't win."
 	done
 
 
 BugCatchingContestant6BStillCompetingText:
-	text "Barry: It's easier"
-	line "to win if you get"
+	text "Barry: It's easier to win if you"
+	line "get a high-level bug #mon."
 
-	para "a high-level bug"
-	line "#mon."
-
-	para "But I think they"
-	line "also consider some"
-	cont "other points."
+	para "But I think they also consider"
+	line "some other points."
 	done
 
 
 BugCatchingContestant7BStillCompetingText:
-	text "Cindy: I really"
-	line "love bug #mon!"
+	text "Cindy: I really love bug #mon!"
 	done
 
 
 BugCatchingContestant8BStillCompetingText:
-	text "Josh: I heard that"
-	line "somebody won with"
-	cont "a Minomon!"
+	text "Josh: I heard that somebody"
+	line "won with a Minomon!"
 	done
 
 
 BugCatchingContestant9BStillCompetingText:
 	text "Johnny: Darn."
-	line "I thought I would"
-	cont "score higher…"
+	line "I thought I would score higher…"
 	done
 
 
 BugCatchingContestant10BStillCompetingText:
-	text "Kipp: I study a"
-	line "lot, but that's"
-
-	para "not good enough to"
-	line "win."
+	text "Kipp: I study a lot, but that's"
+	line "not good enough to win."
 	done
 
 Route36NationalParkGateOfficer1WellHoldPrizeText:
-	text "Uh-oh… Your Bag"
-	line "is full."
+	text "Uh-oh… Your Bag is full."
 
-	para "We'll hold on to"
-	line "your prize, but"
-	cont "only for today."
+	para "We'll hold on to your prize, but"
+	line "only for today."
 
-	para "Please make room,"
-	line "then come see me."
+	para "Please make room, then come"
+	line "see me."
 	done
 
 Route36NationalParkGateOfficer1HeresThePrizeText:
 	text "<PLAYER>?"
 
-	para "Here's the prize"
-	line "we were holding"
-	cont "for you."
+	para "Here's the prize we were holding"
+	line "for you."
 	done

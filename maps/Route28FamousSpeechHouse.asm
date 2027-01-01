@@ -30,23 +30,20 @@ CelebrityText1:
 	text "Oh, dear."
 	line "You've found me."
 
-	para "Please don't tell"
-	line "anyone about me."
+	para "Please don't tell anyone"
+	line "about me."
 
-	para "I'll give you this"
-	line "for keeping my"
-	cont "secret. Please?"
+	para "I'll give you this for keeping my"
+	line "secret. Please?"
 	done
 
 CelebrityText2:
-	text "It's tough being a"
-	line "top celebrity."
+	text "It's tough being a top celebrity."
 
-	para "Everywhere I go,"
-	line "people chase me."
+	para "Everywhere I go, people"
+	line "chase me."
 
-	para "I just want to be"
-	line "left alone…"
+	para "I just want to be left alone…"
 	done
 
 CelebritysSkarmoryText:

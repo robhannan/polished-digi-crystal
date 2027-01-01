@@ -32,28 +32,22 @@ YellowForestGateNurseScript:
 
 	text "All done!"
 
-	para "Your #mon"
-	line "are fully healed."
+	para "Your #mon are fully healed."
 	done
 
 YellowForestGateOfficerText:
-	text "There are rare"
-	line "#mon in"
-	cont "Yellow Forest!"
+	text "There are rare #mon in"
+	line "Yellow Forest!"
 
-	para "Don't forget to"
-	line "bring # Balls!"
+	para "Don't forget to bring # Balls!"
 
-	para "That guy is sell-"
-	line "ing some spares."
+	para "That guy is selling some spares."
 	done
 
 YellowForestGateNurseText:
-	text "Your #mon look"
-	line "worn out."
+	text "Your #mon look worn out."
 
-	para "Let me heal them"
-	line "for you."
+	para "Let me heal them for you."
 	done
 
 

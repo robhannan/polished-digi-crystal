@@ -88,12 +88,10 @@ CeladonEusine:
 .OwnSuicune
 	jumpthistext
 
-	text "If you catch even"
-	line "one, I hope that"
-	cont "you'll inform me."
+	text "If you catch even one, I hope"
+	line "that you'll inform me."
 
-	para "I'm counting on"
-	line "you, <PLAYER>!"
+	para "I'm counting on you, <PLAYER>!"
 	done
 
 .Gone:
@@ -119,35 +117,30 @@ EusinesHouseGrampsScript:
 	ifequalfwd EUSINE_TRAVELING, .AfterFarewell
 	jumpthistextfaceplayer
 
-	text "My grandson Eusine"
-	line "is on another"
-	cont "adventure."
+	text "My grandson Eusine is on"
+	line "another adventure."
 
-	para "He left to visit"
-	line "Bell Tower in"
-	cont "Ecruteak City."
+	para "He left to visit Bell Tower in"
+	line "Ecruteak City."
 	done
 
 .Home:
 	jumpthistextfaceplayer
 
-	text "My grandson came"
-	line "home!"
-	cont "I'm overjoyed!"
+	text "My grandson came home!"
+	line "I'm overjoyed!"
 	done
 
 .Searching:
 	jumpthistextfaceplayer
 
-	text "My grandson Eusine"
-	line "is in Johto,"
+	text "My grandson Eusine is in Johto,"
 
-	para "searching far and"
-	line "wide for Baihumon."
+	para "searching far and wide"
+	line "for Baihumon."
 
-	para "I taught him all"
-	line "about the legend-"
-	cont "ary #mon!"
+	para "I taught him all about the"
+	line "legendary #mon!"
 	done
 
 .AfterFarewell:
@@ -168,60 +161,48 @@ EusinesHouseGrampsScript:
 	end
 
 ReceivedAbraDollText:
-	text "<PLAYER> received"
-	line "Wizardmon Doll."
+	text "<PLAYER> received Wizardmon"
+	line "Doll."
 	done
 
 AbraDollSentHomeText:
-	text "Wizardmon Doll"
-	line "was sent home."
+	text "Wizardmon Doll was sent home."
 	done
 
 CeladonEusineText1:
 	text "Eusine: Hi!"
 
-	para "I'm back visiting"
-	line "my hometown."
+	para "I'm back visiting my hometown."
 
-	para "It's been quite a"
-	line "while."
+	para "It's been quite a while."
 	done
 
 EusineLeavesCeladonText:
-	text "<PLAYER>, have you"
-	line "heard?"
+	text "<PLAYER>, have you heard?"
 
-	para "There have been"
-	line "fresh rumors of a"
+	para "There have been fresh rumors"
+	line "of a rainbow-colored #mon"
 
-	para "rainbow-colored"
-	line "#mon appearing"
-	cont "at Bell Tower."
+	para "appearing at Bell Tower."
 
-	para "I've just had my"
-	line "party healed, so"
+	para "I've just had my party healed,"
+	line "so now I'm headed to Ecruteak."
 
-	para "now I'm headed to"
-	line "Ecruteak."
-
-	para "I'll be seeing"
-	line "you, <PLAYER>!"
+	para "I'll be seeing you, <PLAYER>!"
 	done
 
 EusineNoBeastsText:
-	text "Oh, by the way,"
-	line "<PLAYER>."
+	text "Oh, by the way, <PLAYER>."
 
-	para "Have you caught"
-	line "the legendary"
-	cont "beast #mon?"
+	para "Have you caught the legendary"
+	line "beast #mon?"
 
 	para "………………"
 
 	para "OK…"
 
-	para "Let me give you"
-	line "my research notes."
+	para "Let me give you my research"
+	line "notes."
 	done
 
 EusineShowsRaikouText:
@@ -233,31 +214,25 @@ EusineShowsEnteiText:
 	done
 
 EusineShowsSuicuneText:
-	text "This, of course,"
-	line "is Baihumon:"
+	text "This, of course, is Baihumon:"
 	done
 
 EusinesHouseGrampsThankYouGiftText:
-	text "My grandson Eusine"
-	line "called."
+	text "My grandson Eusine called."
 
 	para "He's doing well."
 	line "I'm happy for him!"
 
-	para "Thank you for"
-	line "checking on me,"
-	cont "<PLAYER>!"
+	para "Thank you for checking on"
+	line "me, <PLAYER>!"
 
-	para "Please take this"
-	line "to show my"
-	cont "appreciation."
+	para "Please take this to show"
+	line "my appreciation."
 	done
 
 EusinesHouseGrampsEusineTravelingWorldText:
-	text "Eusine is out"
-	line "traveling the"
-	cont "world."
+	text "Eusine is out traveling"
+	line "the world."
 
-	para "I'm so proud of"
-	line "him!"
+	para "I'm so proud of him!"
 	done

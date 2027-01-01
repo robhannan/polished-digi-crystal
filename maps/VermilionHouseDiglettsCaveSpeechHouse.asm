@@ -15,10 +15,9 @@ VermilionHouseDiglettsCaveSpeechHouse_MapScriptHeader:
 	object_event  1,  3, SPRITE_GENTLEMAN, SPRITEMOVEDATA_WALK_UP_DOWN, 1, 0, -1, PAL_NPC_RED, OBJECTTYPE_COMMAND, jumptextfaceplayer, VermilionDiglettsCaveSpeechHouseGentlemanText, -1
 
 VermilionDiglettsCaveSpeechHouseGentlemanText:
-	text "Over many years,"
-	line "Floramon dug a"
-	cont "large tunnel."
+	text "Over many years, Floramon dug"
+	line "a large tunnel."
 
-	para "That tunnel goes"
-	line "to a distant town."
+	para "That tunnel goes to a"
+	line "distant town."
 	done

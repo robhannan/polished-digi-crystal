@@ -44,72 +44,55 @@ Route1617Gate2FTutorTrickRoomScript:
 .NoSilverLeaf
 	jumpthisopenedtext
 
-	text "But I'll need a"
-	line "Silver Leaf first,"
-
-	para "so come back when"
-	line "you get one."
+	text "But I'll need a Silver Leaf first,"
+	line "so come back when you get one."
 	done
 
 .TeachMove
 	takeitem SILVER_LEAF
 	jumpthisopenedtext
 
-	text "My technique is"
-	line "pretty clever,"
-	cont "don't you think?"
+	text "My technique is pretty clever,"
+	line "don't you think?"
 	done
 
 Route1617Gate2FBinoculars1:
 	jumpthistext
 
-	text "Looked into the"
-	line "binoculars."
+	text "Looked into the binoculars."
 
-	para "It's Celadon Dept."
-	line "Store!"
+	para "It's Celadon Dept. Store!"
 	done
 
 Route1617Gate2FBinoculars2:
 	jumpthistext
 
-	text "Looked into the"
-	line "binoculars."
+	text "Looked into the binoculars."
 
-	para "There's a long"
-	line "path over water!"
+	para "There's a long path over water!"
 	done
 
 Route1617Gate2FPsychicText:
-	text "There's a Psychic"
-	line "not far from here"
+	text "There's a Psychic not far from"
+	line "here who has the power"
 
-	para "who has the power"
-	line "to change his"
-
-	para "surroundings in a"
+	para "to change his surroundings in a"
 	line "#mon battle."
 
-	para "He's an inspiration"
-	line "of mine, so I've"
+	para "He's an inspiration of mine,"
 
-	para "worked on my own"
+	para "so I've worked on my own"
 	line "technique."
 	done
 
 Text_Route1617Gate2FTutorTrickRoom:
-	text "I can teach your"
-	line "#mon the move"
-	cont "Trick Room."
+	text "I can teach your #mon the"
+	line "move Trick Room."
 
-	para "This will let"
-	line "slower #mon"
-
-	para "outspeed faster"
-	line "ones for a time."
+	para "This will let slower #mon"
+	line "outspeed faster ones for a time."
 	done
 
 Text_Route1617Gate2FTutorQuestion:
-	text "Is a Silver Leaf"
-	line "a fair price?"
+	text "Is a Silver Leaf a fair price?"
 	done

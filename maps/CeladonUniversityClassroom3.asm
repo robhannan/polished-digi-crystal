@@ -25,114 +25,87 @@ CeladonUniversityClassroom3_MapScriptHeader:
 
 CeladonUniversityClassroom3SparkText:
 	text "Hey! I'm Spark."
-	line "I teach Science--"
 
-	para "right now, it's"
-	line "#biology."
+	para "I teach Science--right now,"
+	line "it's #biology."
 
-	para "We're studying how"
-	line "#mon reproduce."
+	para "We're studying how #mon"
+	line "reproduce."
 
-	para "Prof.Elm has pion-"
-	line "eered the field."
+	para "Prof.Elm has pioneered the field."
 
-	para "Oh, you know him!"
-	line "Is it true that he"
-	cont "actually lives in"
+	para "Oh, you know him! Is it true"
+	line "that he actually lives in"
 	cont "his lab?"
 	done
 
 CeladonUniversityClassroom3TeacherText:
-	text "Are you looking"
-	line "for Spark?"
+	text "Are you looking for Spark?"
 
-	para "He will be back"
-	line "tomorrow morning."
+	para "He will be back tomorrow"
+	line "morning."
 	done
 
 CeladonUniversityClassroom3ChildText:
-	text "#mon inside"
-	line "# Balls are"
+	text "#mon inside # Balls are"
+	line "converted to light energy,"
 
-	para "converted to light"
-	line "energy, then"
+	para "then changed back to matter"
+	line "when they're sent out."
 
-	para "changed back to"
-	line "matter when they're"
-	cont "sent out."
-
-	para "Don't worry, it"
-	line "doesn't hurt them"
-	cont "one bit!"
+	para "Don't worry, it doesn't hurt them"
+	line "one bit!"
 	done
 
 CeladonUniversityClassroom3LassText:
-	text "My instructor said"
-	line "that Guardromon is"
-	cont "a"
+	text "My instructor said that"
+	line "Guardromon is a union of three"
 
-	para "union of three"
-	line "Hagurumon, but"
+	para "Hagurumon,"
 
-	para "Guardromon is 10"
-	line "times heavier than"
-	cont "Hagurumon."
+	para "but Guardromon is 10 times"
+	line "heavier than Hagurumon."
 
-	para "How does that"
-	line "work?!"
+	para "How does that work?!"
 	done
 
 CeladonUniversityClassroom3Super_nerdText:
-	text "Have you heard of"
-	line "the Electric-type"
-	cont "Flamedrmon?"
+	text "Have you heard of the"
+	line "Electric-type Flamedrmon?"
 
-	para "Its name derives"
-	line "from the unit of"
+	para "Its name derives from the unit"
+	line "of electric current,"
 
-	para "electric current,"
-	line "the “ampere.”"
+	para "the “ampere.”"
 
-	para "Rearrange the"
-	line "letters, and"
-	cont "you'll see!"
+	para "Rearrange the letters, and"
+	line "you'll see!"
 	done
 
 CeladonUniversityClassroom3BlackboardText:
-	text "'Phylogenetics'"
-	line "is on the board."
+	text "'Phylogenetics' is on the board."
 
-	para "“…#mon can be"
-	line "divided into 14"
-	cont "“Egg groups”,"
-	cont "plus Ditto."
+	para "“…#mon can be divided into 14"
+	line "“Egg groups”, plus Ditto."
 
-	para "Baby #mon can-"
-	line "not breed."
+	para "Baby #mon cannot breed."
 
-	para "Legendary #mon"
-	line "have not been"
-	cont "studied.”"
+	para "Legendary #mon have not"
+	line "been studied.”"
 	done
 
 CeladonUniversityClassroom3Bookshelf1Text:
-	text "It's a book of"
-	line "prototype designs"
+	text "It's a book of prototype designs"
+	line "for technological devices."
 
-	para "for technological"
-	line "devices."
-
-	para "Hey! An early"
-	line "D-Terminal diagram"
-	cont "is in here!"
+	para "Hey! An early D-Terminal"
+	line "diagram is in here!"
 	done
 
 CeladonUniversityClassroom3Bookshelf2Text:
-	text "It's a paper writ-"
-	line "ten by Prof."
-	cont "Silktree."
+	text "It's a paper written by"
+	line "Prof. Silktree."
 
-	para "“Ruins of Alph"
-	line "Investigation"
-	cont "Report”…"
+	para "“Ruins of Alph Investigation"
+	line "Report”…"
 	done

@@ -1,63 +1,55 @@
 ErinAskNumber1Text:
-	text "It really made me"
-	line "angry to lose."
+	text "It really made me angry to lose."
 
-	para "I'll have to train"
-	line "much harder…"
+	para "I'll have to train much harder…"
 
-	para "Here's my number."
-	line "I'm Erin--don't"
+	para "Here's my number. I'm Erin--don't"
+	line "forget!"
 
-	para "forget! Want to"
-	line "battle me again?"
+	para "Want to battle me again?"
 	done
 
 ErinAskNumber2Text:
-	text "I want to battle"
-	line "with you again."
+	text "I want to battle with you again."
 
-	para "Do you want to"
-	line "exchange numbers?"
+	para "Do you want to exchange"
+	line "numbers?"
 	done
 
 ErinNumberAcceptedText:
-	text "I'll remember to"
-	line "call when I want"
-	cont "to battle again!"
+	text "I'll remember to call when I"
+	line "want to battle again!"
 	done
 
 ErinNumberDeclinedText:
 	text "Oh… I'm sad…"
-	line "If you do want to"
 
-	para "battle, come see"
-	line "Erin--that's me!"
+	para "If you do want to battle, come"
+	line "see Erin--that's me!"
 	done
 
 ErinPhoneFullText:
-	text "Oh no. Your phone"
-	line "is all filled up."
+	text "Oh no. Your phone is all"
+	line "filled up."
 	done
 
 ErinRematchText:
-	text "Yay! I waited!"
-	line "Let's start now!"
+	text "Yay! I waited! Let's start now!"
 	done
 
 ErinPackFullText:
 	text "That's too bad!"
 	line "You have no room…"
 
-	para "I'll give it to"
-	line "you another time."
+	para "I'll give it to you another time."
 	done
 
 ErinRematchGiftText:
 	text "Aww… I lost again!"
 
-	para "I wonder how many"
-	line "times that is…"
+	para "I wonder how many times"
+	line "that is…"
 
-	para "Thanks for coming!"
-	line "Here's a present!"
+	para "Thanks for coming! Here's"
+	line "a present!"
 	done

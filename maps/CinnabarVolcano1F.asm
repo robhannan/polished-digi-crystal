@@ -77,8 +77,7 @@ CinnabarVolcano1FBouldersFall:
 	earthquake 80
 	jumpthistext
 
-	text "The boulder fell"
-	line "through!"
+	text "The boulder fell through!"
 	done
 
 CinnabarVolcano1FBuckScript:
@@ -115,39 +114,32 @@ CinnabarVolcano1FBuckScript:
 	end
 
 .ChallengeText:
-	text "Howdy! I'm Buck."
-	line "And you're…"
-	cont "<PLAYER>?"
+	text "Howdy! I'm Buck. And you're…"
+	line "<PLAYER>?"
 
-	para "Don't tell me"
-	line "you're hunting for"
-	cont "treasure too?"
+	para "Don't tell me you're hunting for"
+	line "treasure too?"
 
-	para "Stark Mountain"
-	line "back home has"
+	para "Stark Mountain back home has"
+	line "treasure deep inside,"
 
-	para "treasure deep in-"
-	line "side, so I'm sure"
-	cont "this volcano does"
-	cont "too!"
+	para "so I'm sure this volcano"
+	line "does too!"
 
 	para "That's why I'm here."
 
-	para "So, <PLAYER>, what"
-	line "do you say we bat-"
-	cont "tle for it?"
+	para "So, <PLAYER>, what do you say"
+	line "we battle for it?"
 	done
 
 .YesText:
-	text "OK! I'm telling you"
-	line "right now. I'm ser-"
-	cont "iously tough."
+	text "OK! I'm telling you right now. I'm"
+	line "seriously tough."
 	done
 
 .NoText:
-	text "I'll keep asking"
-	line "until you say"
-	cont "“Yes!”"
+	text "I'll keep asking until you"
+	line "say “Yes!”"
 	done
 
 .BeatenText:
@@ -158,73 +150,58 @@ CinnabarVolcano1FBuckScript:
 .ItemText:
 	text "Fweh! Too much!"
 
-	para "This volcano's"
-	line "treasure isn't for"
-	cont "me…"
+	para "This volcano's treasure isn't"
+	line "for me…"
 
-	para "But, hey, <PLAYER>!"
-	line "You're an amazing"
-	cont "trainer!"
+	para "But, hey, <PLAYER>! You're an"
+	line "amazing trainer!"
 
-	para "You should like"
-	line "this!"
+	para "You should like this!"
 	done
 
 .GoodbyeText:
-	text "I guess I'll better"
-	line "my team at the"
-	cont "Battle Tower."
+	text "I guess I'll better my team at"
+	line "the Battle Tower."
 
-	para "Be seeing you,"
-	line "<PLAYER>!"
-	cont "Bye-bye!"
+	para "Be seeing you, <PLAYER>!"
+	line "Bye-bye!"
 	done
 
 GenericTrainerScientistOskar:
 	generictrainer SCIENTIST, OSKAR, EVENT_BEAT_SCIENTIST_OSKAR, ScientistOskarSeenText, ScientistOskarBeatenText
 
-	text "It's important to"
-	line "study natural"
-	cont "disasters so we"
+	text "It's important to study natural"
+	line "disasters so we can prepare"
 
-	para "can prepare for"
-	line "the next one."
+	para "for the next one."
 	done
 
 GenericTrainerSuperNerdLuis:
 	generictrainer SUPER_NERD, LUIS, EVENT_BEAT_SUPER_NERD_LUIS, SuperNerdLuisSeenText, SuperNerdLuisBeatenText
 
-	text "It's so thrilling"
-	line "to be inside a"
-	cont "volcano!"
+	text "It's so thrilling to be inside"
+	line "a volcano!"
 
-	para "But scary at the"
-	line "same time."
+	para "But scary at the same time."
 	done
 
 ScientistOskarSeenText:
-	text "I'm studying the"
-	line "volcano to learn"
-	cont "why it erupted."
+	text "I'm studying the volcano to"
+	line "learn why it erupted."
 	done
 
 ScientistOskarBeatenText:
-	text "Better luck next"
-	line "time!"
+	text "Better luck next time!"
 	done
 
 SuperNerdLuisSeenText:
-	text "Did you know that"
-	line "magma is only"
+	text "Did you know that magma is only"
+	line "called lava once it reaches"
 
-	para "called lava once"
-	line "it reaches the"
-
-	para "surface through"
-	line "a volcano vent?"
+	para "the surface through a"
+	line "volcano vent?"
 	done
 
 SuperNerdLuisBeatenText:
-	text "You just taught"
-	line "me…"
+	text "You just taught me…"
 	done

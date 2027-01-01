@@ -99,79 +99,65 @@ ProfIvyScript:
 	jumpthisopenedtext
 
 .NoBerryText:
-	text "Ivy: I under-"
-	line "stand…"
+	text "Ivy: I understand…"
 
-	para "You don't have"
-	line "three Liechi"
-	cont "Berries to spare."
+	para "You don't have three Liechi"
+	line "Berries to spare."
 	done
 
 .RequestText:
-	text "Ivy: Hello again,"
-	line "<PLAYER>!"
+	text "Ivy: Hello again, <PLAYER>!"
 
-	para "Can I ask you to"
-	line "do me a favor?"
+	para "Can I ask you to do me"
+	line "a favor?"
 
-	para "This Tentomon"
-	line "is sick, and my"
+	para "This Tentomon is sick, and my"
+	line "Lum Berries aren't helping it."
 
-	para "Lum Berries aren't"
-	line "helping it."
-
-	para "Can you please"
-	line "find three Liechi"
-	cont "Berries for it?"
+	para "Can you please find three Liechi"
+	line "Berries for it?"
 	done
 
 .OkayText:
-	text "Ivy: Perfect!"
-	line "Thanks, <PLAYER>!"
+	text "Ivy: Perfect! Thanks, <PLAYER>!"
 
-	para "Let's see if this"
-	line "helps Tentomon…"
+	para "Let's see if this helps"
+	line "Tentomon…"
 	done
 
 .ThanksText:
-	text "Ivy: Thank you,"
-	line "<PLAYER>!"
+	text "Ivy: Thank you, <PLAYER>!"
 
-	para "Tentomon looks"
-	line "much healthier!"
+	para "Tentomon looks much healthier!"
 
-	para "Please take this"
-	line "for your trouble."
+	para "Please take this for your"
+	line "trouble."
 	done
 
 .ChallengeText:
-	text "Ivy: I could use a"
-	line "break from work."
+	text "Ivy: I could use a break"
+	line "from work."
 
-	para "How about a quick"
-	line "battle?"
+	para "How about a quick battle?"
 	done
 
 .NoText:
-	text "Ah well, I'll just"
-	line "keep on with my"
-	cont "research."
+	text "Ah well, I'll just keep on with"
+	line "my research."
 	done
 
 .SeenText:
-	text "Professor versus"
-	line "Champion--let's go!"
+	text "Professor versus Champion--"
+	line "let's go!"
 	done
 
 .BeatenText:
-	text "No surprises"
-	line "here!"
+	text "No surprises here!"
 	done
 
 .AfterText:
-	text "Ivy: That was an"
-	line "exhilarating"
-	cont "battle!"
+	text "Ivy: That was an exhilarating"
+	line "battle!"
 	done
 
 IvysLabHopeScript:
@@ -179,21 +165,16 @@ IvysLabHopeScript:
 	iftrue_jumptextfaceplayer .Text2
 	jumpthistextfaceplayer
 
-	text "Hope: Prof.Ivy"
-	line "takes care of the"
+	text "Hope: Prof.Ivy takes care of the"
+	line "#mon on this island."
 
-	para "#mon on this"
-	line "island."
-
-	para "Right now she's"
-	line "tending to a sick"
-	cont "Tentomon."
+	para "Right now she's tending to a"
+	line "sick Tentomon."
 	done
 
 .Text2:
-	text "Hope: Thanks for"
-	line "helping out with"
-	cont "that Tentomon!"
+	text "Hope: Thanks for helping out"
+	line "with that Tentomon!"
 	done
 
 IvysLabNidorinoScript:
@@ -224,8 +205,7 @@ IvysLabNidorinoText:
 IvysLabWindowText:
 	text "The window's open."
 
-	para "An ocean breeze"
-	line "is blowing in."
+	para "An ocean breeze is blowing in."
 	done
 
 IvysLabHealingMachine:
@@ -246,8 +226,8 @@ IvysLabHealingMachine:
 	endtext
 
 .Text:
-	text "Would you like to"
-	line "heal your #mon?"
+	text "Would you like to heal"
+	line "your #mon?"
 	done
 
 PokemonJournalProfIvyScript:
@@ -256,14 +236,12 @@ PokemonJournalProfIvyScript:
 
 	text "#mon Journal"
 
-	para "Special Feature:"
-	line "#mon Prof.Ivy!"
+	para "Special Feature: #mon"
+	line "Prof.Ivy!"
 
-	para "Philena Ivy worked"
-	line "with Brock of Pew-"
-	cont "ter City to study"
+	para "Philena Ivy worked with Brock"
+	line "of Pewter City"
 
-	para "a shiny"
-	line "Armdilomon's"
-	cont "crystalline body."
+	para "to study a shiny Armdilomon's"
+	line "crystalline body."
 	done

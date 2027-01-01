@@ -37,31 +37,27 @@ CeladonUniversityLibrary1F_MapScriptHeader:
 	object_event 10,  7, SPRITE_BOOK_PAPER_POKEDEX, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, 0, OBJECTTYPE_COMMAND, jumptext, CeladonUniversityLibrary1FBookText, -1
 
 CeladonUniversityLibrary1FLadyText:
-	text "This library is on"
-	line "university"
-	cont "grounds, but it's"
+	text "This library is on university"
+	line "grounds,"
 
-	para "open for anyone"
-	line "to use."
+	para "but it's open for anyone to use."
 
 	para "Isn't that great?"
 	done
 
 CeladonUniversityLibrary1FGentlemanText:
-	text "Shh! Can't you see"
-	line "I'm reading here?"
+	text "Shh! Can't you see I'm"
+	line "reading here?"
 	done
 
 CeladonUniversityLibrary1FCooltrainerfText:
-	text "Prof.Oak used to"
-	line "teach here, so the"
+	text "Prof.Oak used to teach here,"
 
-	para "library has copies"
-	line "of all his journal"
-	cont "articles."
+	para "so the library has copies of all"
+	line "his journal articles."
 
-	para "I've read each one"
-	line "cover to cover!"
+	para "I've read each one cover"
+	line "to cover!"
 	done
 
 CeladonUniversityLibrary1FGameboyKidScript:
@@ -70,18 +66,16 @@ CeladonUniversityLibrary1FGameboyKidScript:
 	end
 
 .Text:
-	text "My Digivice has a"
-	line "game upgrade."
+	text "My Digivice has a game upgrade."
 
 	para "I'm playing Tetris!"
 	done
 
 CeladonUniversityLibrary1FPokefan_fText:
-	text "We have a mutual"
-	line "lending agreement"
+	text "We have a mutual lending"
+	line "agreement"
 
-	para "with Canalave"
-	line "Library in Sinnoh."
+	para "with Canalave Library in Sinnoh."
 	done
 
 CeladonUniversityLibrary1FCooltrainermScript:
@@ -96,189 +90,141 @@ CeladonUniversityLibrary1FCooltrainermScript:
 	jumpopenedtext .Text2
 
 .Text1:
-	text "I have a big test"
-	line "coming up, so I'm"
+	text "I have a big test coming up, so"
+	line "I'm planning to be here a while."
 
-	para "planning to be"
-	line "here a while."
+	para "I just need to hang in there."
 
-	para "I just need to"
-	line "hang in there."
-
-	para "This is what helps"
-	line "me out."
+	para "This is what helps me out."
 	done
 
 .Text2:
-	text "If you want your"
-	line "#mon to hang in"
-	cont "there, give them"
-	cont "that Focus Band."
+	text "If you want your #mon to"
+	line "hang in there, give them that"
+	cont "Focus Band."
 	done
 
 CeladonUniversityLibrary1FTeacherText:
-	text "I'm the head"
-	line "librarian."
+	text "I'm the head librarian."
 
-	para "If you need any-"
-	line "thing, just shout."
+	para "If you need anything, just"
+	line "shout."
 
-	para "Quietly, though."
-	line "This IS a library."
+	para "Quietly, though. This IS"
+	line "a library."
 	done
 
 CeladonUniversityLibrary1FBookText:
-	text "It's a book about"
-	line "flower arranging."
+	text "It's a book about flower"
+	line "arranging."
 
-	para "A Sunflora is on"
-	line "the cover."
+	para "A Sunflora is on the cover."
 	done
 
 CeladonUniversityLibrary1FSignpost1Text:
-	text "Please do not"
-	line "disturb students"
-
-	para "reading in the"
-	line "library."
+	text "Please do not disturb students"
+	line "reading in the library."
 	done
 
 CeladonUniversityLibrary1FSignpost2Text:
-	text "Please do not"
-	line "bring food or"
-
-	para "beverages into"
-	line "the library."
+	text "Please do not bring food or"
+	line "beverages into the library."
 	done
 
 CeladonUniversityLibrary1FBookshelf1Text:
-	text "Huh? Someone left"
-	line "an old photograph"
-	cont "in this book."
+	text "Huh? Someone left an old"
+	line "photograph in this book."
 
-	para "Erika and a man"
-	line "with a gentle"
+	para "Erika and a man with a gentle"
+	line "smile are posing"
 
-	para "smile are posing"
-	line "happily alongside"
-	cont "a Goblimon."
+	para "happily alongside a Goblimon."
 	done
 
 CeladonUniversityLibrary1FBookshelf2Text:
-	text "It's a photo album"
-	line "containing many"
+	text "It's a photo album containing"
+	line "many pictures of #mon."
 
-	para "pictures of"
-	line "#mon."
-
-	para "“Todd Snap's Scrap-"
-	line "folio” is written"
-	cont "on the cover."
+	para "“Todd Snap's Scrapfolio” is"
+	line "written on the cover."
 	done
 
 CeladonUniversityLibrary1FBookshelf3Text:
-	text "It's a book about"
-	line "a man who taught"
+	text "It's a book about a man who"
+	line "taught his #mon"
 
-	para "his #mon to"
-	line "play a musical"
-	cont "instrument."
+	para "to play a musical instrument."
 
-	para "They seem the best"
-	line "of friends."
+	para "They seem the best of friends."
 	done
 
 CeladonUniversityLibrary1FBookshelf4Text:
-	text "It's a book about"
-	line "#mon palin-"
-	cont "dromes."
+	text "It's a book about #mon"
+	line "palindromes."
 
-	para "There's an Eevee"
-	line "and a Girafarig"
-	cont "on the cover."
+	para "There's an Eevee and a"
+	line "Girafarig on the cover."
 	done
 
 CeladonUniversityLibrary1FBookshelf5Text:
-	text "This book is about"
-	line "Toy #mon that"
+	text "This book is about Toy #mon"
+	line "that come"
 
-	para "come to life after"
-	line "being wound up by"
-	cont "a Wonder Key."
+	para "to life after being wound up by"
+	line "a Wonder Key."
 
-	para "They look kinda"
-	line "cute."
+	para "They look kinda cute."
 	done
 
 CeladonUniversityLibrary1FBookshelf6Text:
-	text "It's a book about"
-	line "a #mon puppet"
-	cont "that can't tell"
-	cont "lies."
+	text "It's a book about a #mon"
+	line "puppet that can't tell lies."
 
-	para "“Pinpokéo” is"
-	line "written on the"
-	cont "cover."
+	para "“Pinpokéo” is written on"
+	line "the cover."
 	done
 
 CeladonUniversityLibrary1FBookshelf7Text:
 	text "It's a bo…"
 	line "wait…"
 
-	para "This is a video"
-	line "game!"
+	para "This is a video game!"
 
-	para "A #mon pinball"
-	line "machine is shown"
-
-	para "proudly on the"
-	line "box art."
+	para "A #mon pinball machine is"
+	line "shown proudly on the box art."
 	done
 
 CeladonUniversityLibrary1FBookshelf8Text:
-	text "It's a book writ-"
-	line "ten by a fishing"
-	cont "guru providing"
+	text "It's a book written by a fishing"
+	line "guru providing advice"
 
-	para "advice to new"
-	line "anglers."
+	para "to new anglers."
 
-	para "“Odds and Rods” is"
-	line "written on the"
-	cont "cover."
+	para "“Odds and Rods” is written on"
+	line "the cover."
 	done
 
 CeladonUniversityLibrary1FBookshelf9Text:
-	text "It's a manual"
-	line "explaining the"
-
-	para "#mon Trading"
-	line "Card game."
+	text "It's a manual explaining the"
+	line "#mon Trading Card game."
 	done
 
 CeladonUniversityLibrary1FBookshelf10Text:
-	text "It's a cookbook"
-	line "full of #mon-"
-	cont "themed recipes!"
+	text "It's a cookbook full of"
+	line "#mon-themed recipes!"
 
-	para "Candlemon Jello,"
-	line "Guilmon Chut-"
-	cont "ney, Munchlax"
-	cont "Snacks…"
+	para "Candlemon Jello, Guilmon"
+	line "Chutney, Munchlax Snacks…"
 	done
 
 CeladonUniversityLibrary1FBookshelf11Text:
-	text "It's a guide to"
-	line "Poffin blending."
+	text "It's a guide to Poffin blending."
 
-	para "A famous #mon"
-	line "breeder is on the"
-	cont "cover."
+	para "A famous #mon breeder is on"
+	line "the cover."
 	done
 
 CeladonUniversityLibrary1FBookshelf12Text:
-	text "“The Secret Life"
-	line "of Laughter” by"
-	cont "Joe King."
-	cont "Puntastic!"
+	text "“The Secret Life of Laughter”"
+	line "by Joe King. Puntastic!"
 	done

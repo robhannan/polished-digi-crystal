@@ -547,41 +547,32 @@ NoExplodingTrap:
 GenericTrainerRocketScientistJed:
 	generictrainer ROCKET_SCIENTIST, JED, EVENT_BEAT_ROCKET_SCIENTIST_JED, RocketScientistJedSeenText, RocketScientistJedBeatenText
 
-	text "All right. I'll"
-	line "divulge a secret"
-	cont "about our hideout."
+	text "All right. I'll divulge a secret"
+	line "about our hideout."
 
-	para "That thing on the"
-	line "floor up ahead is"
-	cont "a warp panel."
+	para "That thing on the floor up"
+	line "ahead is a warp panel."
 
-	para "If you step on it,"
-	line "you'll be warped"
-
-	para "back to the en-"
-	line "trance."
+	para "If you step on it, you'll be"
+	line "warped back to the entrance."
 	done
 
 GenericTrainerGruntM16:
 	generictrainer GRUNTM, 16, EVENT_BEAT_ROCKET_GRUNTM_16, GruntM16SeenText, GruntM16BeatenText
 
-	text "I don't even know"
-	line "where the traps"
-	cont "are planted."
+	text "I don't even know where the"
+	line "traps are planted."
 
-	para "You'll just have"
-	line "to collect your"
-	cont "courage and walk."
+	para "You'll just have to collect your"
+	line "courage and walk."
 	done
 
 TeamRocketBaseB1FSecurityCamera:
 	jumpthistext
 
-	text "It's a Flamedrmon"
-	line "statue…"
+	text "It's a Flamedrmon statue…"
 
-	para "Its eyes are oddly"
-	line "shiny."
+	para "Its eyes are oddly shiny."
 	done
 
 TeamRocketBaseB1FSecretSwitch:
@@ -603,8 +594,7 @@ TeamRocketBaseB1FSecretSwitch:
 .SecretSwitchOff:
 	jumpthisopenedtext
 
-	text "The switch is"
-	line "turned off."
+	text "The switch is turned off."
 	done
 
 SecurityCameraMovement1:
@@ -705,27 +695,22 @@ CameraGrunt1BeatenText:
 	done
 
 CameraGrunt2SeenText:
-	text "It's my turn!"
-	line "There's no escape!"
+	text "It's my turn! There's no escape!"
 	done
 
 CameraGrunt2BeatenText:
-	text "Surveillance cams"
-	line "are in the #mon"
-	cont "statues."
+	text "Surveillance cams are in the"
+	line "#mon statues."
 
-	para "We'll keep appear-"
-	line "ing until you trip"
-	cont "a secret switch."
+	para "We'll keep appearing until you"
+	line "trip a secret switch."
 	done
 
 RocketScientistJedSeenText:
-	text "This was once a"
-	line "ninja hideout."
+	text "This was once a ninja hideout."
 
-	para "There are traps to"
-	line "confound intruders"
-	cont "like you."
+	para "There are traps to confound"
+	line "intruders like you."
 	done
 
 RocketScientistJedBeatenText:
@@ -733,14 +718,11 @@ RocketScientistJedBeatenText:
 	done
 
 GruntM16SeenText:
-	text "Heheh. Feeling"
-	line "lucky, punk?"
+	text "Heheh. Feeling lucky, punk?"
 
-	para "Go ahead, take"
-	line "another step."
+	para "Go ahead, take another step."
 
-	para "We've got traps"
-	line "set in the floor!"
+	para "We've got traps set in the floor!"
 	done
 
 GruntM16BeatenText:
@@ -749,6 +731,5 @@ GruntM16BeatenText:
 
 
 TeamRocketBaseB1FSecretSwitchText:
-	text "A secret switch!"
-	line "Better press it."
+	text "A secret switch! Better press it."
 	done

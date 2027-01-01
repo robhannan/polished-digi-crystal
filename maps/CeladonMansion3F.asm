@@ -52,12 +52,10 @@ GameFreakGameDesignerScript:
 	setevent EVENT_ENABLE_DIPLOMA_PRINTING
 	jumpthisopenedtext
 
-	text "The Graphic Artist"
-	line "will print out a"
-	cont "Diploma for you."
+	text "The Graphic Artist will print out"
+	line "a Diploma for you."
 
-	para "You should go show"
-	line "that off!"
+	para "You should go show that off!"
 	done
 
 GameFreakGraphicArtistScript:
@@ -83,16 +81,14 @@ GameFreakGraphicArtistScript:
 MapCeladonMansion3FSignpost0Script:
 	jumpthistext
 
-	text "Game Freak"
-	line "Development Room"
+	text "Game Freak Development Room"
 	done
 
 MapCeladonMansion3FSignpost1Script:
 	jumpthistext
 
-	text "It's a detailed"
-	line "drawing of a"
-	cont "pretty girl."
+	text "It's a detailed drawing of a"
+	line "pretty girl."
 	done
 
 MapCeladonMansion3FSignpost2Script:
@@ -113,98 +109,82 @@ MapCeladonMansion3FSignpost2Script:
 MapCeladonMansion3FSignpost3Script:
 	jumpthistext
 
-	text "It's crammed with"
-	line "reference materi-"
-	cont "als. There's even"
-	cont "a # Doll."
+	text "It's crammed with reference"
+	line "materials. There's even a"
+	cont "# Doll."
 	done
 
 GameFreakGameDesignerText:
 	text "Is that right?"
 
-	para "I'm the Game"
-	line "Designer!"
+	para "I'm the Game Designer!"
 
-	para "Filling up your"
-	line "Digivice is tough,"
-	cont "but don't give up!"
+	para "Filling up your Digivice is tough,"
+	line "but don't give up!"
 	done
 
 GameFreakGameDesignerCompletedPokedexText:
-	text "Wow! Excellent!"
-	line "You completed your"
-	cont "Digivice!"
+	text "Wow! Excellent! You completed"
+	line "your Digivice!"
 
 	para "Congratulations!"
 	done
 
 GameFreakGameDesignerPauseForDiplomaText:
-	text "To recognize your"
-	line "achievement…"
-	cont "here you go!"
+	text "To recognize your achievement…"
+	line "here you go!"
 
-	para "A crisp new"
-	line "Diploma!"
+	para "A crisp new Diploma!"
 	done
 
 GameFreakGameDesignerGiveDiplomaText:
-	text "<PLAYER> received"
-	line "Diploma!"
+	text "<PLAYER> received Diploma!"
 	done
 
 GameFreakGameDesignerDiplomaSentText:
-	text "Diploma"
-	line "was sent home."
+	text "Diploma was sent home."
 	done
 
 
 GameFreakDesignerGaveDiplomaText:
-	text "Congratulations"
-	line "for completing"
-	cont "your Digivice!"
+	text "Congratulations for completing"
+	line "your Digivice!"
 
-	para "You should show"
-	line "off that Diploma!"
+	para "You should show off that"
+	line "Diploma!"
 	done
 
 GameFreakGraphicArtistText:
-	text "I'm the Graphic"
-	line "Artist."
+	text "I'm the Graphic Artist."
 
 	para "I drew you!"
 	done
 
 GameFreakGraphicArtistPrintDiplomaText:
-	text "I'm the Graphic"
-	line "Arist."
+	text "I'm the Graphic Arist."
 
-	para "Oh, you completed"
-	line "your Digivice?"
+	para "Oh, you completed your"
+	line "Digivice?"
 
-	para "Want me to print"
-	line "out your Diploma?"
+	para "Want me to print out your"
+	line "Diploma?"
 	done
 
 GameFreakGraphicArtistRefusedText:
-	text "Give me a shout if"
-	line "you want your"
-	cont "Diploma printed."
+	text "Give me a shout if you want"
+	line "your Diploma printed."
 	done
 
 GameFreakProgrammerText:
-	text "Who, me? I'm the"
-	line "Programmer."
+	text "Who, me? I'm the Programmer."
 
-	para "Use the Wonder"
-	line "Trade Hub!"
+	para "Use the Wonder Trade Hub!"
 	done
 
 GameFreakCharacterDesignerText:
-	text "Isn't Lyra"
-	line "adorable?"
+	text "Isn't Lyra adorable?"
 
-	para "Jasmine's pretty"
-	line "too."
+	para "Jasmine's pretty too."
 
 	para "Oh, I love them!"
 	done
@@ -212,14 +192,12 @@ GameFreakCharacterDesignerText:
 
 
 CeladonMansion3FGameProgramText:
-	text "It's the game"
-	line "program. Messing"
+	text "It's the game program."
 
-	para "with it could put"
-	line "a bug in the game!"
+	para "Messing with it could put a bug"
+	line "in the game!"
 
-	para "Want to mess with"
-	line "it anyway?"
+	para "Want to mess with it anyway?"
 	done
 
 CeladonMansion3FAreYouSureText:

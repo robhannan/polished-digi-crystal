@@ -13,8 +13,7 @@ ToddAnswerPhoneDayText:
 	text_ram wStringBuffer3
 	text " speaking."
 
-	para "This must be"
-	line "<PLAYER>."
+	para "This must be <PLAYER>."
 	done
 
 ToddAnswerPhoneNiteText:
@@ -41,8 +40,7 @@ ToddGreetDayText:
 	text_ram wStringBuffer3
 	text "."
 
-	para "<PLAYER>, what are"
-	line "you doing?"
+	para "<PLAYER>, what are you doing?"
 	done
 
 ToddGreetNiteText:
@@ -51,20 +49,16 @@ ToddGreetNiteText:
 	text_ram wStringBuffer3
 	text "."
 
-	para "<PLAYER>, sorry to"
-	line "call you so late."
+	para "<PLAYER>, sorry to call you"
+	line "so late."
 	done
 
 ToddGenericText:
-	text "How do you raise"
-	line "your #mon?"
+	text "How do you raise your #mon?"
 
-	para "I do all sorts"
-	line "of things, like"
+	para "I do all sorts of things, like"
+	line "leaving them in Day-Care"
 
-	para "leaving them in"
-	line "Day-Care and"
-
-	para "toughening them up"
+	para "and toughening them up"
 	line "with items."
 	done

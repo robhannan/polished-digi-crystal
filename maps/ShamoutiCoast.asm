@@ -27,27 +27,22 @@ ShamoutiCoast_MapScriptHeader:
 GenericTrainerArtistRin:
 	generictrainer ARTIST, RIN, EVENT_BEAT_ARTIST_RIN, .SeenText, .BeatenText
 
-	text "There's a strange"
-	line "sense of power"
-	cont "from the islands."
+	text "There's a strange sense of"
+	line "power from the islands."
 
-	para "I want to capture"
-	line "that in my paint-"
-	cont "ing."
+	para "I want to capture that in"
+	line "my painting."
 	done
 
 .SeenText:
-	text "I'm painting the"
-	line "three islands!"
+	text "I'm painting the three islands!"
 
-	para "Please don't block"
-	line "my view!"
+	para "Please don't block my view!"
 	done
 
 .BeatenText:
-	text "I can't paint and"
-	line "battle at the same"
-	cont "time."
+	text "I can't paint and battle at the"
+	line "same time."
 	done
 
 TrainerSwimmerfMarina:
@@ -57,76 +52,61 @@ TrainerSwimmerfMarina:
 	endifjustbattled
 	jumpthistextfaceplayer
 
-	text "If I were stran-"
-	line "ded on a desert"
-	cont "island, I'd take…"
+	text "If I were stranded on a desert"
+	line "island, I'd take…"
 
-	para "my #mon, of"
-	line "course!"
+	para "my #mon, of course!"
 	done
 
 .SeenText:
-	text "If you were stran-"
-	line "ded on a desert"
-	cont "island, what three"
+	text "If you were stranded on a"
+	line "desert island,"
 
-	para "things would you"
-	line "bring?"
+	para "what three things would"
+	line "you bring?"
 	done
 
 .BeatenText:
-	text "Washed away with-"
-	line "out a paddle!"
+	text "Washed away without a paddle!"
 	done
 
 GenericTrainerFisherDallas:
 	generictrainer FISHER, DALLAS, EVENT_BEAT_FISHER_DALLAS, .SeenText, .BeatenText
 
-	text "No matter where I"
-	line "fish, I just keep"
+	text "No matter where I fish, I just"
+	line "keep reeling in Bottle Caps."
 
-	para "reeling in Bottle"
-	line "Caps."
-
-	para "It's driving me"
-	line "nuts!"
+	para "It's driving me nuts!"
 	done
 
 .SeenText:
-	text "Gah! Not another"
-	line "one!"
+	text "Gah! Not another one!"
 	done
 
 .BeatenText:
-	text "Huh? Oh, not you--"
-	line "you're fine."
+	text "Huh? Oh, not you--you're fine."
 	done
 
 GenericTrainerSightseerfPilar:
 	generictrainer SIGHTSEERF, PILAR, EVENT_BEAT_SIGHTSEERF_PILAR, .SeenText, .BeatenText
 
-	text "¡Qué fuertes son"
-	line "tus #mon!"
+	text "¡Qué fuertes son tus #mon!"
 
-	para "Debes de haber"
-	line "viajado un montón"
+	para "Debes de haber viajado"
+	line "un montón"
 
-	para "para tener tanta"
-	line "experiencia."
+	para "para tener tanta experiencia."
 	done
 
 .SeenText:
-	text "¡Hola! He venido"
-	line "hasta acá desde"
-	cont "muy lejos."
+	text "¡Hola! He venido hasta acá"
+	line "desde muy lejos."
 
-	para "¿Qué tal si"
-	line "combatimos?"
+	para "¿Qué tal si combatimos?"
 	done
 
 .BeatenText:
-	text "Pensé que duraría"
-	line "más…"
+	text "Pensé que duraría más…"
 	done
 
 GenericTrainerSightseersCyandvi1:
@@ -166,22 +146,19 @@ TrainerSwimmermAshe:
 	endifjustbattled
 	jumpthistextfaceplayer
 
-	text "I couldn't swim at"
-	line "all a while ago."
+	text "I couldn't swim at all a"
+	line "while ago."
 
-	para "Now I do it so"
-	line "much it's hard to"
+	para "Now I do it so much it's hard"
+	line "to remember"
 
-	para "remember what I"
-	line "did before. Haha!"
+	para "what I did before. Haha!"
 	done
 
 .SeenText:
-	text "Swimming? Me?"
-	line "Yeah, I dig it."
+	text "Swimming? Me? Yeah, I dig it."
 	done
 
 .BeatenText:
-	text "I have that sink-"
-	line "ing feeling…"
+	text "I have that sinking feeling…"
 	done

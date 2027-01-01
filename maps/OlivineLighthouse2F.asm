@@ -28,15 +28,13 @@ GentlemanAlfredScript:
 	iftrue_jumptextfaceplayer GentlemanAlfredFinalText
 	jumpthistextfaceplayer
 
-	text "Up top is a #-"
-	line "mon that keeps the"
-	cont "Lighthouse lit."
+	text "Up top is a #mon that keeps"
+	line "the Lighthouse lit."
 
-	para "But I hear that"
-	line "it's sick now and"
+	para "But I hear that it's sick now"
 
-	para "can't be cured by"
-	line "ordinary medicine."
+	para "and can't be cured by ordinary"
+	line "medicine."
 	done
 
 TrainerSailorHuey1:
@@ -162,9 +160,8 @@ SailorHuey1Script:
 	jumpstd rematchgiftm
 
 SailorHuey1SeenText:
-	text "Men of the sea are"
-	line "always spoiling"
-	cont "for a good fight!"
+	text "Men of the sea are always"
+	line "spoiling for a good fight!"
 	done
 
 SailorHuey1BeatenText:
@@ -173,32 +170,27 @@ SailorHuey1BeatenText:
 	done
 
 GentlemanAlfredSeenText:
-	text "Hm? This is no"
-	line "place for playing."
+	text "Hm? This is no place for"
+	line "playing."
 	done
 
 GentlemanAlfredBeatenText:
-	text "Ah! I can see that"
-	line "you're serious."
+	text "Ah! I can see that you're"
+	line "serious."
 	done
 
 GentlemanAlfredFinalText:
-	text "Up top is a #-"
-	line "mon that keeps the"
-	cont "Lighthouse lit."
+	text "Up top is a #mon that keeps"
+	line "the Lighthouse lit."
 
-	para "You helped cure"
-	line "its sickness?"
+	para "You helped cure its sickness?"
 
-	para "You've done us a"
-	line "real service!"
+	para "You've done us a real service!"
 	done
 
 SailorHueyGiveProteinText:
-	text "Man! You're as"
-	line "tough as ever!"
+	text "Man! You're as tough as ever!"
 
-	para "Anyway, here's"
-	line "that medicine from"
-	cont "before."
+	para "Anyway, here's that medicine"
+	line "from before."
 	done

@@ -38,80 +38,66 @@ ProfOaksAide2Script:
 .Explain
 	jumpthisopenedtext
 
-	text "That Linking Cord"
-	line "gives certain"
+	text "That Linking Cord gives certain"
+	line "#mon a sense of connection"
 
-	para "#mon a sense"
-	line "of connection"
+	para "that may help them evolve."
 
-	para "that may help"
-	line "them evolve."
-
-	para "Use it to complete"
-	line "the Digivice!"
+	para "Use it to complete the Digivice!"
 	done
 
 .NoRoom
 	jumpthisopenedtext
 
-	text "Oh! I see you"
-	line "don't have any"
-	cont "room for this."
+	text "Oh! I see you don't have any"
+	line "room for this."
 	done
 
 Route38EcruteakGateOfficerText:
-	text "Where did you say"
-	line "you're from?"
+	text "Where did you say you're from?"
 
 	para "New Bark Town?"
 
-	para "Prof.Elm lives"
-	line "over there, right?"
+	para "Prof.Elm lives over there, right?"
 
-	para "You've come a long"
-	line "way to get here."
+	para "You've come a long way to"
+	line "get here."
 	done
 
 ProfOaksAide2HiText:
-	text "Hello there! I'm"
-	line "Prof.Oak's aide."
+	text "Hello there! I'm Prof.Oak's aide."
 
-	para "If you caught 30"
-	line "kinds of #mon,"
+	para "If you caught 30 kinds"
+	line "of #mon,"
 
-	para "I'm supposed to"
-	line "give you an item."
+	para "I'm supposed to give you"
+	line "an item."
 
-	para "So, <PLAYER>,"
-	line "have you caught"
-
-	para "at least 30 kinds"
-	line "of #mon?"
+	para "So, <PLAYER>, have you caught"
+	line "at least 30 kinds of #mon?"
 	done
 
 ProfOaksAide2UhOhText:
 	text "Let's see…"
-	line "Uh-oh! You've only"
+	line "Uh-oh!"
 
-	para "caught "
+	para "You've only caught "
 	text_decimal wTempDexOwn, 2, 3
 	text " kinds"
 	line "of #mon."
 
-	para "Come back and see"
-	line "me when you catch"
-	cont "30 kinds."
+	para "Come back and see me when you"
+	line "catch 30 kinds."
 	done
 
 ProfOaksAide2HereYouGoText:
 	text "Let's see…"
-	line "Great job! You've"
+	line "Great job!"
 
-	para "caught "
+	para "You've caught "
 	text_decimal wTempDexOwn, 2, 3
 	text " kinds"
 	line "of #mon."
 
-	para "Congratulations!"
-	line "Here you go!"
+	para "Congratulations! Here you go!"
 	done

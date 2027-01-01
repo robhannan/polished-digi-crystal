@@ -32,121 +32,90 @@ PokemonJournalKarenScript:
 
 	text "#mon Journal"
 
-	para "Special Feature:"
-	line "Elite Four Karen!"
+	para "Special Feature: Elite Four"
+	line "Karen!"
 
-	para "Karen supposedly"
-	line "began training"
+	para "Karen supposedly began training"
+	line "Dark-type #mon"
 
-	para "Dark-type #mon"
-	line "to help overcome"
-
-	para "their sinister"
-	line "reputation."
+	para "to help overcome their"
+	line "sinister reputation."
 	done
 
 TrainerHouse1FReceptionistText:
-	text "Welcome to Trainer"
-	line "House, the newest"
+	text "Welcome to Trainer House,"
 
-	para "and most happening"
+	para "the newest and most happening"
 	line "place in Viridian."
 
-	para "We're open to"
-	line "trainers only."
+	para "We're open to trainers only."
 
-	para "You can battle"
-	line "against the best"
-
-	para "of the best right"
-	line "downstairs."
+	para "You can battle against the best"
+	line "of the best right downstairs."
 	done
 
 TrainerHouse1FCooltrainerMText:
-	text "Viridian is the"
-	line "town closest to"
-	cont "Indigo Plateau."
+	text "Viridian is the town closest to"
+	line "Indigo Plateau."
 
-	para "It's known as the"
-	line "gateway to Indigo"
-	cont "Plateau!"
+	para "It's known as the gateway to"
+	line "Indigo Plateau!"
 
-	para "They built this"
-	line "place because so"
+	para "They built this place because so"
+	line "many trainers pass"
 
-	para "many trainers pass"
-	line "through on their"
-
-	para "way up to the"
+	para "through on their way up to the"
 	line "#mon League."
 	done
 
 TrainerHouse1FCooltrainerFText:
-	text "They hold practice"
-	line "battles downstairs"
-	cont "here."
+	text "They hold practice battles"
+	line "downstairs here."
 
-	para "I would love to"
-	line "see how well a"
-
-	para "trainer from Johto"
-	line "battles."
+	para "I would love to see how well a"
+	line "trainer from Johto battles."
 	done
 
 TrainerHouse1FYoungsterText:
-	text "I guess you can't"
-	line "become the Champ"
+	text "I guess you can't become the"
+	line "Champ unless you go all over"
 
-	para "unless you go all"
-	line "over the place and"
-
-	para "battle all kinds"
+	para "the place and battle all kinds"
 	line "of people."
 
-	para "The Champion from"
-	line "Pallet traveled to"
+	para "The Champion from Pallet"
+	line "traveled to all the cities"
 
-	para "all the cities and"
-	line "towns in Kanto."
+	para "and towns in Kanto."
 	done
 
 TrainerHouse1FGentlemanText:
-	text "Whew… I'm taking a"
-	line "rest from #mon"
-	cont "battles."
+	text "Whew… I'm taking a rest from"
+	line "#mon battles."
 	done
 
 TrainerHouseSign1Text:
-	text "Practice battles"
-	line "are held in the"
+	text "Practice battles are held in the"
+	line "Training Hall downstairs."
 
-	para "Training Hall"
-	line "downstairs."
-
-	para "Skilled trainers"
-	line "are invited to"
-	cont "participate."
+	para "Skilled trainers are invited"
+	line "to participate."
 	done
 
 TrainerHouseSign2Text:
-	text "There are no rules"
-	line "or regulations for"
+	text "There are no rules or"
+	line "regulations for practice matches."
 
-	para "practice matches."
-	line "Just like in field"
-
-	para "battles, anything"
-	line "goes!"
+	para "Just like in field battles,"
+	line "anything goes!"
 	done
 
 TrainerHouseIllegibleText:
 	text "…What's this?"
 	line "A strategy memo?"
 
-	para "This writing looks"
-	line "like Armdilomon"
-	cont "tracks…"
+	para "This writing looks like"
+	line "Armdilomon tracks…"
 
-	para "It's completely"
-	line "illegible…"
+	para "It's completely illegible…"
 	done

@@ -133,49 +133,41 @@ TrainerSchoolgirlImogen:
 	endifjustbattled
 	jumpthistextfaceplayer
 
-	text "I'm trying hard so"
-	line "I can be the star"
-	cont "in my class."
+	text "I'm trying hard so I can be the"
+	line "star in my class."
 	done
 
 HikerAnthony1SeenText:
-	text "I came through the"
-	line "tunnel, but I"
-
-	para "still have plenty"
-	line "of energy left."
+	text "I came through the tunnel, but I"
+	line "still have plenty of energy left."
 	done
 
 HikerAnthony1BeatenText:
-	text "Whoa! You've got"
-	line "more zip than me!"
+	text "Whoa! You've got more zip"
+	line "than me!"
 	done
 
 HikerAnthony1AfterText:
-	text "We Hikers are at"
-	line "our best in the"
-	cont "mountains."
+	text "We Hikers are at our best in"
+	line "the mountains."
 	done
 
 HikerAnthonyDunsparceText:
-	text "Hey, did you get a"
-	line "Kudamon?"
+	text "Hey, did you get a Kudamon?"
 
 	para "I caught one too."
 
-	para "Take a look at it"
-	line "in the light. It's"
-	cont "got a funny face!"
+	para "Take a look at it in the light."
+	line "It's got a funny face!"
 	done
 
 SchoolgirlImogenSeenText:
-	text "I'm the best in my"
-	line "class at #mon."
+	text "I'm the best in my class"
+	line "at #mon."
 	done
 
 SchoolgirlImogenBeatenText:
-	text "So there are bet-"
-	line "ter trainers…"
+	text "So there are better trainers…"
 	done
 
 Route33SignText:

@@ -35,48 +35,37 @@ EcruteakDestinyKnotHouseCooltrainerFScript:
 	jumpthisopenedtext
 
 .Text4:
-	text "The red string of"
-	line "fate ties you to"
+	text "The red string of fate ties you"
+	line "to the legendary #mon…"
 
-	para "the legendary"
-	line "#mon…"
-
-	para "Are you some kind"
-	line "of Chosen One?"
+	para "Are you some kind of Chosen"
+	line "One?"
 	done
 
 .Text1:
-	text "Two mighty bird"
-	line "#mon of Johto,"
+	text "Two mighty bird #mon"
+	line "of Johto,"
 
-	para "each guarding a"
-	line "trio of legendary"
-	cont "#mon."
+	para "each guarding a trio of"
+	line "legendary #mon."
 
-	para "Legends within"
-	line "legends…"
+	para "Legends within legends…"
 	done
 
 .Text2:
-	text "What if a trainer"
-	line "were to catch all"
-	cont "of them?"
+	text "What if a trainer were to catch"
+	line "all of them?"
 
-	para "What an unlikely"
-	line "destiny!"
+	para "What an unlikely destiny!"
 	done
 
 .Text3:
-	text "What? You've seen"
-	line "them? And you even"
-	cont "caught them?!"
+	text "What? You've seen them? And"
+	line "you even caught them?!"
 
-	para "Let me see your"
-	line "Digivice… Wow!"
+	para "Let me see your Digivice… Wow!"
 
-	para "It must have been"
-	line "your destiny."
+	para "It must have been your destiny."
 
-	para "Here, you should"
-	line "have this."
+	para "Here, you should have this."
 	done

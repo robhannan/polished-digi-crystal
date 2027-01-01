@@ -19,27 +19,24 @@ Route18East_MapScriptHeader:
 GenericTrainerBird_keeperBoris:
 	generictrainer BIRD_KEEPER, BORIS, EVENT_BEAT_BIRD_KEEPER_BORIS, Bird_keeperBorisSeenText, Bird_keeperBorisBeatenText
 
-	text "Since you're so"
-	line "strong, it must be"
-	cont "fun to battle."
+	text "Since you're so strong, it must"
+	line "be fun to battle."
 	done
 
 GenericTrainerBird_keeperBob:
 	generictrainer BIRD_KEEPER, BOB, EVENT_BEAT_BIRD_KEEPER_BOB, Bird_keeperBobSeenText, Bird_keeperBobBeatenText
 
-	text "If you don't have"
-	line "a Bicycle, you're"
+	text "If you don't have a Bicycle,"
 
-	para "not allowed to use"
+	para "you're not allowed to use"
 	line "the shortcut."
 	done
 
 Bird_keeperBorisSeenText:
-	text "If you're looking"
-	line "for #mon, you"
+	text "If you're looking for #mon,"
 
-	para "have to look in"
-	line "the tall grass."
+	para "you have to look in the"
+	line "tall grass."
 	done
 
 Bird_keeperBorisBeatenText:
@@ -47,9 +44,8 @@ Bird_keeperBorisBeatenText:
 	done
 
 Bird_keeperBobSeenText:
-	text "Cycling Road is a"
-	line "quick shortcut to"
-	cont "Celadon."
+	text "Cycling Road is a quick shortcut"
+	line "to Celadon."
 	done
 
 Bird_keeperBobBeatenText:
@@ -59,6 +55,5 @@ Bird_keeperBobBeatenText:
 Route18SignText:
 	text "Route 18"
 
-	para "Celadon City -"
-	line "Fuchsia City"
+	para "Celadon City - Fuchsia City"
 	done

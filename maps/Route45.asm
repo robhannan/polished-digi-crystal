@@ -82,77 +82,62 @@ Route45Dragon_tamerScript:
 	jumpthisopenedtext
 
 .AfterText2:
-	text "The art of train-"
-	line "ing Dragon-type"
-	cont "#mon is just"
-	cont "amazing."
+	text "The art of training Dragon-type"
+	line "#mon is just amazing."
 
-	para "You should become"
-	line "a Dragon Tamer"
-	cont "too."
+	para "You should become a Dragon"
+	line "Tamer too."
 	done
 
 .IntroText:
-	text "I'm training my"
-	line "dragons here."
+	text "I'm training my dragons here."
 
 	para "Huh? A battle?"
-	line "I want a good one,"
 
-	para "so prove to me"
-	line "that you're strong."
+	para "I want a good one, so prove to"
+	line "me that you're strong."
 
-	para "Win against every"
-	line "trainer on this"
-
-	para "route and I'll"
-	line "battle you."
+	para "Win against every trainer on"
+	line "this route and I'll battle you."
 	done
 
 .QuestionText:
-	text "Oh, you're ready."
-	line "It's time for a"
-	cont "duel: your #mon"
-	cont "versus my dragons."
+	text "Oh, you're ready. It's time for a"
+	line "duel: your #mon versus"
+	cont "my dragons."
 
-	para "Should we start"
-	line "now?"
+	para "Should we start now?"
 	done
 
 .RefusedText:
 	text "No problem."
-	line "I'll keep on"
-	cont "training."
+	line "I'll keep on training."
 	done
 
 .SeenText:
-	text "Let's see if you"
-	line "can handle my"
+	text "Let's see if you can handle my"
+	line "dragons' unyielding focus."
 
-	para "dragons' unyield-"
-	line "ing focus."
-	cont "Go, Kimeramon!"
+	para "Go, Kimeramon!"
 	done
 
 .BeatenText:
 	text "How powerful!"
-	line "My #mon were"
-	cont "no match for you."
+	line "My #mon were no match"
+	cont "for you."
 	done
 
 .AfterText1:
-	text "Your strength"
-	line "rivals my own!"
+	text "Your strength rivals my own!"
 
-	para "Take this. You"
-	line "deserve it."
+	para "Take this. You deserve it."
 	done
 
 GenericTrainerBattleGirlNozomi:
 	generictrainer BATTLE_GIRL, NOZOMI, EVENT_BEAT_BATTLE_GIRL_NOZOMI, BattleGirlNozomiSeenText, BattleGirlNozomiBeatenText
 
-	text "Thanks for the"
-	line "workout, <PLAYER>!"
+	text "Thanks for the workout,"
+	line "<PLAYER>!"
 	done
 
 TrainerBlackbeltKenji:
@@ -200,22 +185,19 @@ BlackbeltKenji1Script:
 .Morning:
 	jumpthisopenedtext
 
-	text "I'm going to train"
-	line "a bit more before"
-	cont "I break for lunch."
+	text "I'm going to train a bit more"
+	line "before I break for lunch."
 	done
 
 .Night:
 	jumpthisopenedtext
 
-	text "We had plenty of"
-	line "rest at lunch, so"
+	text "We had plenty of rest at lunch,"
 
-	para "now we're all"
-	line "ready to go again!"
+	para "so now we're all ready to"
+	line "go again!"
 
-	para "We're going to"
-	line "train again!"
+	para "We're going to train again!"
 	done
 
 .NoRoom:
@@ -259,21 +241,17 @@ Route45RematchGiftM:
 GenericTrainerHikerErik:
 	generictrainer HIKER, ERIK, EVENT_BEAT_HIKER_ERIK, HikerErikSeenText, HikerErikBeatenText
 
-	text "I'll head back to"
-	line "Blackthorn's Ice"
-
-	para "Path and train"
-	line "some more."
+	text "I'll head back to Blackthorn's Ice"
+	line "Path and train some more."
 	done
 
 GenericTrainerHikerMichael:
 	generictrainer HIKER, MICHAEL, EVENT_BEAT_HIKER_MICHAEL, HikerMichaelSeenText, HikerMichaelBeatenText
 
-	text "Boy, do I love"
-	line "HP Up! Mmmm, yum!"
+	text "Boy, do I love HP Up! Mmmm,"
+	line "yum!"
 
-	para "I keep drinking my"
-	line "#mon's!"
+	para "I keep drinking my #mon's!"
 
 	para "I can't help it!"
 	done
@@ -364,50 +342,42 @@ HikerParry1Script:
 GenericTrainerHikerTimothy:
 	generictrainer HIKER, TIMOTHY, EVENT_BEAT_HIKER_TIMOTHY, HikerTimothySeenText, HikerTimothyBeatenText
 
-	text "The best thing to"
-	line "ever happen to me"
-
-	para "was discovering"
-	line "#mon."
+	text "The best thing to ever happen"
+	line "to me was discovering #mon."
 	done
 
 GenericTrainerCooltrainermRyan:
 	generictrainer COOLTRAINERM, RYAN, EVENT_BEAT_COOLTRAINERM_RYAN, CooltrainermRyanSeenText, CooltrainermRyanBeatenText
 
-	text "I see you're rais-"
-	line "ing your #mon"
-	cont "with care."
+	text "I see you're raising your"
+	line "#mon with care."
 
-	para "The bond you build"
-	line "will save you in"
-	cont "tough situations."
+	para "The bond you build will save"
+	line "you in tough situations."
 	done
 
 GenericTrainerCooltrainerfKelly:
 	generictrainer COOLTRAINERF, KELLY, EVENT_BEAT_COOLTRAINERF_KELLY, CooltrainerfKellySeenText, CooltrainerfKellyBeatenText
 
-	text "I'm not in favor"
-	line "of overly power-"
-	cont "ful moves."
+	text "I'm not in favor of overly"
+	line "powerful moves."
 
-	para "I want to win, but"
-	line "I also don't want"
-	cont "to harm #mon."
+	para "I want to win, but I also don't"
+	line "want to harm #mon."
 	done
 
 GenericTrainerCamperQuentin:
 	generictrainer CAMPER, QUENTIN, EVENT_BEAT_CAMPER_QUENTIN, CamperQuentinSeenText, CamperQuentinBeatenText
 
-	text "Have you been to"
-	line "the Battle Tower?"
+	text "Have you been to the Battle"
+	line "Tower?"
 
-	para "I never, ever lose"
-	line "there, but…"
+	para "I never, ever lose there, but…"
 	done
 
 BattleGirlNozomiSeenText:
-	text "This is no place"
-	line "for weak #mon!"
+	text "This is no place for weak"
+	line "#mon!"
 	done
 
 BattleGirlNozomiBeatenText:
@@ -415,12 +385,10 @@ BattleGirlNozomiBeatenText:
 	done
 
 HikerErikSeenText:
-	text "Be prepared for"
-	line "anything!"
+	text "Be prepared for anything!"
 
-	para "Let me see if your"
-	line "#mon have been"
-	cont "raised properly!"
+	para "Let me see if your #mon have"
+	line "been raised properly!"
 	done
 
 HikerErikBeatenText:
@@ -428,49 +396,42 @@ HikerErikBeatenText:
 	done
 
 HikerMichaelSeenText:
-	text "Yo! You're spunky!"
-	line "But you know what?"
+	text "Yo! You're spunky! But you"
+	line "know what?"
 
-	para "When it comes to"
-	line "sheer spunkiness,"
-	cont "I'm the man!"
+	para "When it comes to sheer"
+	line "spunkiness, I'm the man!"
 	done
 
 HikerMichaelBeatenText:
-	text "My #mon weren't"
-	line "spunky enough!"
+	text "My #mon weren't spunky"
+	line "enough!"
 	done
 
 HikerParry1SeenText:
-	text "My #mon are"
-	line "power packed!"
+	text "My #mon are power packed!"
 	done
 
 HikerParry1BeatenText:
-	text "Wahahah! I'm the"
-	line "big loser!"
+	text "Wahahah! I'm the big loser!"
 	done
 
 HikerParryAfterBattleText:
-	text "I'm not much good"
-	line "at thinking, see?"
+	text "I'm not much good at thinking,"
+	line "see?"
 
-	para "So, I just plow"
-	line "ahead with power!"
+	para "So, I just plow ahead with"
+	line "power!"
 	done
 
 HikerTimothySeenText:
-	text "Why do I climb"
-	line "mountains?"
+	text "Why do I climb mountains?"
 
-	para "Because they're"
-	line "there."
+	para "Because they're there."
 
-	para "Why do I train"
-	line "#mon?"
+	para "Why do I train #mon?"
 
-	para "Because they're"
-	line "there!"
+	para "Because they're there!"
 	done
 
 HikerTimothyBeatenText:
@@ -479,24 +440,20 @@ HikerTimothyBeatenText:
 	done
 
 HikerParryGivesIronText:
-	text "I just can't find"
-	line "a way to win!"
+	text "I just can't find a way to win!"
 
 	para "Keep it up!"
 
-	para "Oh, and take this"
-	line "--it's the gift"
+	para "Oh,"
 
-	para "you couldn't take"
-	line "when we last met."
+	para "and take this--it's the gift you"
+	line "couldn't take when we last met."
 	done
 
 BlackbeltKenji1SeenText:
-	text "I was training"
-	line "here alone."
+	text "I was training here alone."
 
-	para "Behold the fruits"
-	line "of my labor!"
+	para "Behold the fruits of my labor!"
 	done
 
 BlackbeltKenji1BeatenText:
@@ -504,32 +461,26 @@ BlackbeltKenji1BeatenText:
 	done
 
 BlackbeltKenjiAfterBattleText:
-	text "This calls for"
-	line "extreme measures."
+	text "This calls for extreme measures."
 
-	para "I must take to the"
-	line "hills and train in"
-	cont "solitude."
+	para "I must take to the hills and"
+	line "train in solitude."
 	done
 
 CooltrainermRyanSeenText:
-	text "What are your"
-	line "thoughts on rais-"
-	cont "ing #mon?"
+	text "What are your thoughts on"
+	line "raising #mon?"
 	done
 
 CooltrainermRyanBeatenText:
-	text "You've won my"
-	line "respect."
+	text "You've won my respect."
 	done
 
 CooltrainerfKellySeenText:
-	text "What is your"
-	line "battle strategy?"
+	text "What is your battle strategy?"
 
-	para "It is foolish to"
-	line "use strong moves"
-	cont "indiscriminately."
+	para "It is foolish to use strong"
+	line "moves indiscriminately."
 	done
 
 CooltrainerfKellyBeatenText:
@@ -537,17 +488,15 @@ CooltrainerfKellyBeatenText:
 	done
 
 CamperQuentinSeenText:
-	text "I'm really, really"
-	line "tough!"
+	text "I'm really, really tough!"
 
-	para "Is there anywhere"
-	line "I can prove how"
-	cont "tough I really am?"
+	para "Is there anywhere I can prove"
+	line "how tough I really am?"
 	done
 
 CamperQuentinBeatenText:
-	text "I was tough at the"
-	line "Battle Tower…"
+	text "I was tough at the Battle"
+	line "Tower…"
 	done
 
 Route45SignText:

@@ -70,24 +70,19 @@ ScaryCave1FMiraScript:
 
 .ChallengeText:
 	text "I'm Mira…"
-	line "I was catching"
 
-	para "#mon, but this"
+	para "I was catching #mon, but this"
 	line "cave is too scary…"
 
-	para "I want to get"
-	line "tougher so I won't"
-	cont "be such a scaredy-"
-	cont "cat."
+	para "I want to get tougher so I won't"
+	line "be such a scaredy-cat."
 
-	para "Please! Please"
-	line "battle with me!"
+	para "Please! Please battle with me!"
 	done
 
 .YesText:
-	text "Yes! Mira will"
-	line "show you her #-"
-	cont "mon!"
+	text "Yes! Mira will show you"
+	line "her #mon!"
 	done
 
 .NoText:
@@ -95,42 +90,34 @@ ScaryCave1FMiraScript:
 	done
 
 .BeatenText:
-	text "Mira wants to get"
-	line "a lot, lot strong-"
-	cont "er, like <PLAYER>!"
+	text "Mira wants to get a lot, lot"
+	line "stronger, like <PLAYER>!"
 	done
 
 .ItemText:
-	text "<PLAYER>, did you"
-	line "get to be so good"
+	text "<PLAYER>, did you get to be"
+	line "so good"
 
-	para "because you're al-"
-	line "ways with your"
-	cont "#mon?"
+	para "because you're always with"
+	line "your #mon?"
 
-	para "Yes! That has to"
-	line "be it!"
+	para "Yes! That has to be it!"
 
-	para "Mira is beginning"
-	line "to understand!"
+	para "Mira is beginning to understand!"
 
-	para "Thank you,"
-	line "<PLAYER>!"
+	para "Thank you, <PLAYER>!"
 
-	para "Mira wants you to"
-	line "have this!"
+	para "Mira wants you to have this!"
 	done
 
 .GoodbyeText:
-	text "Mira will try like"
-	line "you, <PLAYER>!"
+	text "Mira will try like you,"
+	line "<PLAYER>!"
 
-	para "I'll get stronger"
-	line "at the Battle"
-	cont "Tower!"
+	para "I'll get stronger at the"
+	line "Battle Tower!"
 
-	para "<PLAYER>,"
-	line "bye-bye!"
+	para "<PLAYER>, bye-bye!"
 	done
 
 ScaryCave1FPharmacistScript:
@@ -158,90 +145,75 @@ ScaryCave1FPharmacistScript:
 	done
 
 .IntroText:
-	text "Ghosts are masters"
-	line "of the cheap shot."
+	text "Ghosts are masters of the"
+	line "cheap shot."
 
-	para "The way to deal"
-	line "with them is to"
-	cont "hit them first!"
+	para "The way to deal with them is to"
+	line "hit them first!"
 
-	para "Give 'em a good"
-	line "surprise Sucker"
-	cont "Punch!"
+	para "Give 'em a good surprise"
+	line "Sucker Punch!"
 	done
 
 .QuestionText:
-	text "I'll teach you to"
-	line "Sucker Punch, but"
-
-	para "I want a Silver"
-	line "Leaf."
+	text "I'll teach you to Sucker Punch,"
+	line "but I want a Silver Leaf."
 	done
 
 .NoSilverLeaf
 	waitbutton
 	jumpthisopenedtext
 
-	text "No Silver Leaf?"
-	line "Forget it then."
+	text "No Silver Leaf? Forget it then."
 	done
 
 .TeachMove
 	takeitem SILVER_LEAF
 	jumpthisopenedtext
 
-	text "Now you can use"
-	line "Sucker Punch!"
+	text "Now you can use Sucker Punch!"
 
-	para "If a foe is about"
-	line "to hit you, you"
-	cont "hit them first!"
+	para "If a foe is about to hit you,"
+	line "you hit them first!"
 	done
 
 GenericTrainerRuin_maniacSmilte:
 	generictrainer RUIN_MANIAC, SMILTE, EVENT_BEAT_RUIN_MANIAC_SMILTE, .SeenText, .BeatenText
 
-	text "I hear an echo."
-	line "There's a deeper"
-	cont "cave nearby!"
+	text "I hear an echo. There's a deeper"
+	line "cave nearby!"
 
-	para "I wonder if that"
-	line "is where I'll find"
-	cont "my big discovery…"
+	para "I wonder if that is where I'll"
+	line "find my big discovery…"
 	done
 
 .SeenText:
-	text "I'm on the edge of"
-	line "a big discovery!"
+	text "I'm on the edge of a big"
+	line "discovery!"
 
-	para "I can just feel"
-	line "it!"
+	para "I can just feel it!"
 	done
 
 .BeatenText:
-	text "Are you after my"
-	line "discovery?!"
+	text "Are you after my discovery?!"
 	done
 
 GenericTrainerSuper_nerdKouta:
 	generictrainer SUPER_NERD, KOUTA, EVENT_BEAT_SUPER_NERD_KOUTA, .SeenText, .BeatenText
 
-	text "I guess even the"
-	line "best-laid plans"
-	cont "can be ruined."
+	text "I guess even the best-laid"
+	line "plans can be ruined."
 	done
 
 .SeenText:
-	text "You can't beat me!"
-	line "I've got the per-"
-	cont "fect plan!"
+	text "You can't beat me! I've got the"
+	line "perfect plan!"
 	done
 
 .BeatenText:
 	text "My plan failed?!"
 
-	para "Back to the draw-"
-	line "ing board…"
+	para "Back to the drawing board…"
 	done
 
 TrainerCoupleJoeandjo1:
@@ -251,23 +223,19 @@ TrainerCoupleJoeandjo1:
 	endifjustbattled
 	jumpthistextfaceplayer
 
-	text "Joe: We're on a"
-	line "ghost hunt, but"
+	text "Joe: We're on a ghost hunt,"
 
-	para "I'm not scared as"
-	line "long as I have my"
-	cont "Jo beside me!"
+	para "but I'm not scared as long as I"
+	line "have my Jo beside me!"
 	done
 
 .SeenText:
 	text "Joe: A ghost!"
-	line "Stay close, my"
-	cont "dear Jo!"
+	line "Stay close, my dear Jo!"
 	done
 
 .BeatenText:
-	text "Joe: Oh. It was"
-	line "just a trainer."
+	text "Joe: Oh. It was just a trainer."
 	done
 
 TrainerCoupleJoeandjo2:
@@ -277,31 +245,25 @@ TrainerCoupleJoeandjo2:
 	endifjustbattled
 	jumpthistextfaceplayer
 
-	text "Jo: I'm so lucky"
-	line "to have my wonder-"
-	cont "ful Joe to ward"
+	text "Jo: I'm so lucky to have my"
+	line "wonderful Joe"
 
-	para "off any creepy"
-	line "ghosts."
+	para "to ward off any creepy ghosts."
 	done
 
 .SeenText:
-	text "Jo: Eek! Hold me"
-	line "tight, Joe!"
+	text "Jo: Eek! Hold me tight, Joe!"
 	done
 
 .BeatenText:
-	text "Jo: Aren't you"
-	line "scared?"
+	text "Jo: Aren't you scared?"
 	done
 
 GenericTrainerHex_maniacBethany:
 	generictrainer HEX_MANIAC, BETHANY, EVENT_BEAT_HEX_MANIAC_BETHANY, .SeenText, .BeatenText
 
-	text "The aura of fear"
-	line "in this cave is"
-	cont "delightful…"
-	cont "Fufufufu…"
+	text "The aura of fear in this cave is"
+	line "delightful… Fufufufu…"
 	done
 
 .SeenText: ; text > text
@@ -315,24 +277,18 @@ GenericTrainerHex_maniacBethany:
 GenericTrainerScientistPiotr:
 	generictrainer SCIENTIST, PIOTR, EVENT_BEAT_SCIENTIST_PIOTR, .SeenText, .BeatenText
 
-	text "Algae grow here"
-	line "and release a"
+	text "Algae grow here and release a"
+	line "cloudy pigment in the water."
 
-	para "cloudy pigment"
-	line "in the water."
-
-	para "It's nothing to"
-	line "be afraid of!"
-	cont "…Right?"
+	para "It's nothing to be afraid"
+	line "of! …Right?"
 	done
 
 .SeenText:
-	text "Do you know why"
-	line "the water here is"
-	cont "so dark?"
+	text "Do you know why the water here"
+	line "is so dark?"
 	done
 
 .BeatenText:
-	text "Fine, I'll tell"
-	line "you!"
+	text "Fine, I'll tell you!"
 	done

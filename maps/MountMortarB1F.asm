@@ -45,25 +45,22 @@ MountMortarB1FTutorDefenseCurlScript:
 .TutorRefused
 	jumpthisopenedtext
 
-	text "I'll be right here"
-	line "waiting."
+	text "I'll be right here waiting."
 	done
 
 .NoSilverLeaf
 	jumpthisopenedtext
 
-	text "Shucks, you don't"
-	line "have a Silver"
-	cont "Leaf."
+	text "Shucks, you don't have a"
+	line "Silver Leaf."
 	done
 
 .TeachMove
 	takeitem SILVER_LEAF
 	jumpthisopenedtext
 
-	text "There! Now your"
-	line "#mon can use"
-	cont "Defense Curl!"
+	text "There! Now your #mon can use"
+	line "Defense Curl!"
 	done
 
 MountMortarB1FKiyoScript:
@@ -89,15 +86,13 @@ MountMortarB1FKiyoScript:
 	jumpthisopenedtext
 
 MountMortarB1FKiyoGotTyrogueText:
-	text "Kuramon is a"
-	line "Fighting-type."
+	text "Kuramon is a Fighting-type."
 
-	para "It evolves into a"
-	line "tougher #mon."
+	para "It evolves into a tougher"
+	line "#mon."
 
-	para "Keep up the hard"
-	line "work. I'll keep"
-	cont "training too."
+	para "Keep up the hard work. I'll keep"
+	line "training too."
 
 	para "Farewell!"
 	done
@@ -110,27 +105,23 @@ else
 	line "Brick Break on a"
 endc
 
-	para "boulder, but it"
-	line "was undamaged."
+	para "boulder, but it was undamaged."
 
-	para "It turned out to"
-	line "be a Gotsumon that"
-	cont "used Defense Curl!"
+	para "It turned out to be a Gotsumon"
+	line "that used Defense Curl!"
 	done
 
 Text_MountMortarB1FTutorDefenseCurl:
-	text "I can teach your"
-	line "#mon to use"
+	text "I can teach your #mon to use"
+	line "Defense Curl"
 
-	para "Defense Curl for"
-	line "one Silver Leaf."
+	para "for one Silver Leaf."
 	done
 
 
 Text_MountMortarB1FTutorQuestion:
-	text "Should I teach"
-	line "your #mon"
-	cont "Defense Curl?"
+	text "Should I teach your #mon"
+	line "Defense Curl?"
 	done
 
 
@@ -138,11 +129,9 @@ Text_MountMortarB1FTutorQuestion:
 MountMortarB1FKiyoIntroText:
 	text "Hey!"
 
-	para "I am the Karate"
-	line "King!"
+	para "I am the Karate King!"
 
-	para "I train alone here"
-	line "in the dark!"
+	para "I train alone here in the dark!"
 
 	para "You!"
 	line "Battle with me!"
@@ -158,21 +147,17 @@ MountMortarB1FKiyoWinText:
 MountMortarB1FTyrogueRewardText:
 	text "I… I'm crushed…"
 
-	para "My training is"
-	line "still not enough…"
+	para "My training is still not enough…"
 
-	para "But a loss is a"
-	line "loss. I admit it."
+	para "But a loss is a loss. I admit it."
 
-	para "As proof that you"
-	line "defeated me, I'll"
+	para "As proof that you defeated me,"
 
-	para "give you a rare"
-	line "fighting #mon."
+	para "I'll give you a rare fighting"
+	line "#mon."
 	done
 
 MountMortarB1FKiyoFullPartyAndBoxText:
-	text "You have no room"
-	line "in your party"
+	text "You have no room in your party"
 	line "or Box!"
 	done

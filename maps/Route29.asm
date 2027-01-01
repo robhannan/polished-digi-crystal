@@ -112,12 +112,10 @@ Route29CooltrainerMScript:
 	iftrue_jumptextfaceplayer Text_WaitingForMorning
 	jumpthistextfaceplayer
 
-	text "I'm waiting for"
-	line "#mon that"
+	text "I'm waiting for #mon"
 
-	para "appear only in"
-	line "the evening or"
-	cont "at night."
+	para "that appear only in the evening"
+	line "or at night."
 	done
 
 TuscanyScript:
@@ -139,23 +137,20 @@ TuscanyScript:
 	setevent EVENT_GOT_SILK_SCARF_FROM_TUSCANY
 	jumpthisopenedtext
 
-	text "Tuscany: Wouldn't"
-	line "you agree that it"
-	cont "is most elegant?"
+	text "Tuscany: Wouldn't you agree that"
+	line "it is most elegant?"
 
-	para "It strengthens"
-	line "Normal-type moves."
+	para "It strengthens Normal-type"
+	line "moves."
 
-	para "I am certain it"
-	line "will be of use."
+	para "I am certain it will be of use."
 	done
 
 TuscanyNotTuesdayScript:
 	jumpthisopenedtext
 
-	text "Tuscany: Today is"
-	line "not Tuesday. That"
-	cont "is unfortunate…"
+	text "Tuscany: Today is not Tuesday."
+	line "That is unfortunate…"
 	done
 
 LyraMovementData1a:
@@ -196,34 +191,27 @@ LyraMovementData3:
 CatchingTutorialIntroText:
 	text "Lyra: <PLAYER>!"
 
-	para "You can catch wild"
-	line "#mon with #"
+	para "You can catch wild #mon with"
+	line "# Balls."
 
-	para "Balls. Follow me"
-	line "and I'll show you!"
+	para "Follow me and I'll show you!"
 	done
 
 CatchingTutorialDebriefText:
-	text "Lyra: See? Just"
-	line "like that!"
+	text "Lyra: See? Just like that!"
 
-	para "If you weaken them"
-	line "first, #mon are"
-	cont "easier to catch."
+	para "If you weaken them first,"
+	line "#mon are easier to catch."
 
-	para "I'll give you"
-	line "these. Good luck!"
+	para "I'll give you these. Good luck!"
 	done
 
 CatchingTutorialRefusedText:
-	text "Aww… I wanted to"
-	line "show off my cap-"
-	cont "turing skills a"
-	cont "little…"
+	text "Aww… I wanted to show off my"
+	line "capturing skills a little…"
 
-	para "Anyway, I'll give"
-	line "you these."
-	cont "Good luck!"
+	para "Anyway, I'll give you these."
+	line "Good luck!"
 	done
 
 CatchingTutorialGoodbyeText:
@@ -231,78 +219,59 @@ CatchingTutorialGoodbyeText:
 	done
 
 Route29YoungsterText:
-	text "Yo. How are your"
-	line "#mon?"
+	text "Yo. How are your #mon?"
 
-	para "If they're weak"
-	line "and not ready for"
+	para "If they're weak and not ready"
+	line "for battle,"
 
-	para "battle, keep out"
-	line "of the grass."
+	para "keep out of the grass."
 	done
 
 Route29TeacherText:
-	text "See those ledges?"
-	line "It's scary to jump"
-	cont "off them."
+	text "See those ledges? It's scary to"
+	line "jump off them."
 
-	para "But you can go to"
-	line "New Bark without"
+	para "But you can go to New Bark"
 
-	para "walking through"
+	para "without walking through"
 	line "the grass."
 	done
 
 Route29FisherText:
-	text "I wanted to take a"
-	line "break, so I saved"
-
-	para "to record my"
-	line "progress."
+	text "I wanted to take a break, so I"
+	line "saved to record my progress."
 	done
 
 
 Text_WaitingForMorning:
-	text "I'm waiting for"
-	line "#mon that"
-
-	para "appear only in the"
-	line "morning."
+	text "I'm waiting for #mon that"
+	line "appear only in the morning."
 	done
 
 MeetTuscanyText:
-	text "Tuscany: I do be-"
-	line "lieve that this is"
+	text "Tuscany: I do believe that this"
+	line "is the first time we've met?"
 
-	para "the first time"
-	line "we've met?"
+	para "Please allow me to introduce"
+	line "myself."
 
-	para "Please allow me to"
-	line "introduce myself."
-
-	para "I am Tuscany of"
-	line "Tuesday."
+	para "I am Tuscany of Tuesday."
 	done
 
 TuscanyGivesGiftText:
-	text "By way of intro-"
-	line "duction, please"
-
-	para "accept this gift,"
-	line "a Silk Scarf."
+	text "By way of introduction, please"
+	line "accept this gift, a Silk Scarf."
 	done
 
 
 TuscanyTuesdayText:
-	text "Tuscany: Have you"
-	line "met Monica, my"
-	cont "older sister?"
+	text "Tuscany: Have you met Monica,"
+	line "my older sister?"
 
-	para "Or my younger"
-	line "brother, Wesley?"
+	para "Or my younger brother, Wesley?"
 
-	para "I am the second of"
-	line "seven children."
+	para "I am the second of seven"
+	line "children."
 	done
 
 
@@ -323,13 +292,9 @@ Route29Sign2Text:
 Route29AdvancedTipsSignText:
 	text "Advanced Tips!"
 
-	para "Press Down+B at"
-	line "the title screen"
+	para "Press Down+B at the title screen"
+	line "to reset the clock!"
 
-	para "to reset the"
-	line "clock!"
-
-	para "Press Left+B to"
-	line "reset the initial"
-	cont "game options!"
+	para "Press Left+B to reset the initial"
+	line "game options!"
 	done

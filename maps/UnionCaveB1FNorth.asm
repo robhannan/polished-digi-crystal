@@ -24,42 +24,35 @@ UnionCaveB1FNorth_MapScriptHeader:
 GenericTrainerRuin_maniacLeland:
 	generictrainer RUIN_MANIAC, LELAND, EVENT_BEAT_RUIN_MANIAC_LELAND, .SeenText, .BeatenText
 
-	text "Someday I'll dis-"
-	line "cover a new ruin"
-	cont "and become famous."
+	text "Someday I'll discover a new ruin"
+	line "and become famous."
 	done
 
 .SeenText:
-	text "I'm on the trail of"
-	line "an ancient ruin"
-	cont "site!"
+	text "I'm on the trail of an ancient"
+	line "ruin site!"
 	done
 
 .BeatenText:
-	text "I was distracted"
-	line "by clues the"
-	cont "ancients left."
+	text "I was distracted by clues the"
+	line "ancients left."
 	done
 
 GenericTrainerRuin_maniacPetry:
 	generictrainer RUIN_MANIAC, PETRY, EVENT_BEAT_RUIN_MANIAC_PETRY, .SeenText, .BeatenText
 
-	text "Ancient history"
-	line "is my passion,"
+	text "Ancient history is my passion,"
 
-	para "but to investigate"
-	line "it properly we use"
-	cont "modern technology."
+	para "but to investigate it properly"
+	line "we use modern technology."
 	done
 
 .SeenText:
-	text "I'll go anywhere"
-	line "to investigate"
-	cont "old secrets and"
-	cont "legends."
+	text "I'll go anywhere to investigate"
+	line "old secrets and legends."
 	done
 
 .BeatenText:
-	text "What is the secret"
-	line "of your power?"
+	text "What is the secret of your"
+	line "power?"
 	done

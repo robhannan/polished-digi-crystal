@@ -45,9 +45,8 @@ OlivineGymJasmineScript:
 	setevent EVENT_GOT_TM23_IRON_TAIL
 	jumpthisopenedtext
 
-	text "…You could use"
-	line "that TM to teach"
-	cont "Iron Tail."
+	text "…You could use that TM to"
+	line "teach Iron Tail."
 	done
 
 OlivineGymGuyScript:
@@ -57,12 +56,10 @@ OlivineGymGuyScript:
 	iffalse_jumptextfaceplayer OlivineGymGuyPreText
 	jumpthistextfaceplayer
 
-	text "Jasmine uses the"
-	line "newly discovered"
-	cont "Steel-type."
+	text "Jasmine uses the newly"
+	line "discovered Steel-type."
 
-	para "I don't know very"
-	line "much about it."
+	para "I don't know very much about it."
 	done
 
 OlivineGymLassConnie:
@@ -75,28 +72,23 @@ OlivineGymLassConnie:
 	jumpthistextfaceplayer
 
 .SeenText:
-	text "Giggle… I know"
-	line "how capable you"
+	text "Giggle… I know how capable you"
+	line "are from the Lighthouse."
 
-	para "are from the"
-	line "Lighthouse."
-
-	para "It's time you"
-	line "showed that to"
-	cont "Jasmine!"
+	para "It's time you showed that"
+	line "to Jasmine!"
 
 	para "Good luck!"
 	done
 
 .AfterText:
 	text "You are amazing…"
-	line "You should aim"
 
-	para "even higher, with"
-	line "such potential."
+	para "You should aim even higher,"
+	line "with such potential."
 
-	para "Have you been to"
-	line "Mahogany Town?"
+	para "Have you been to Mahogany"
+	line "Town?"
 	done
 
 OlivineGymGentlemanPreston:
@@ -109,25 +101,21 @@ OlivineGymGentlemanPreston:
 	jumpthistextfaceplayer
 
 .SeenText:
-	text "I knew you'd"
-	line "come here."
+	text "I knew you'd come here."
 
-	para "Thank you for"
-	line "helping the"
-	cont "Gym Leader,"
+	para "Thank you for helping the"
+	line "Gym Leader,"
 
-	para "but battle is a"
-	line "separate matter."
+	para "but battle is a separate matter."
 
 	para "Go for it!"
 	done
 
 .AfterText:
 	text "Impressive!"
-	line "You should earn"
 
-	para "more Badges with"
-	line "that much skill."
+	para "You should earn more Badges"
+	line "with that much skill."
 	done
 
 OlivineGymStatue:
@@ -147,84 +135,62 @@ OlivineGymStatue:
 	jumpstd gymstatue3
 
 Jasmine_SteelTypeIntro:
-	text "…Thank you for"
-	line "your help at the"
-	cont "Lighthouse…"
+	text "…Thank you for your help at"
+	line "the Lighthouse…"
 
-	para "But this is dif-"
-	line "ferent. Please"
+	para "But this is different. Please"
+	line "allow me to introduce myself."
 
-	para "allow me to intro-"
-	line "duce myself."
+	para "I am Jasmine, a Gym Leader. I"
+	line "use the Steel-type."
 
-	para "I am Jasmine, a"
-	line "Gym Leader. I use"
-	cont "the Steel-type."
+	para "…Do you know about the"
+	line "Steel-type?"
 
-	para "…Do you know about"
-	line "the Steel-type?"
-
-	para "They are very"
-	line "hard, cold, sharp,"
-	cont "and really strong."
+	para "They are very hard, cold, sharp,"
+	line "and really strong."
 
 	para "…Um… May I begin?"
 	done
 
 Jasmine_BetterTrainer:
-	text "…You are a better"
-	line "trainer than me,"
+	text "…You are a better trainer than"
+	line "me, in both skill and kindness."
 
-	para "in both skill and"
-	line "kindness."
-
-	para "In accordance with"
-	line "League rules, I"
-
-	para "confer upon you"
-	line "this Badge."
+	para "In accordance with League rules,"
+	line "I confer upon you this Badge."
 	done
 
 Jasmine_BadgeSpeech:
-	text "With that Badge,"
-	line "all #mon up"
+	text "With that Badge, all #mon up"
+	line "to <LV>70, even traded ones,"
 
-	para "to <LV>70, even"
-	line "traded ones, will"
+	para "will obey you without question."
 
-	para "obey you without"
-	line "question."
-
-	para "…Um… Please take"
-	line "this too…"
+	para "…Um… Please take this too…"
 	done
 
 Jasmine_GoodLuck:
-	text "Um… I don't know"
-	line "how to say this,"
-	cont "but good luck…"
+	text "Um… I don't know how to say"
+	line "this, but good luck…"
 	done
 
 OlivineGymGuyWinText:
 	text "That was awesome."
 
-	para "The Steel-type,"
-	line "huh?"
+	para "The Steel-type, huh?"
 
-	para "That was a close"
-	line "encounter of an"
-	cont "unknown kind!"
+	para "That was a close encounter of"
+	line "an unknown kind!"
 	done
 
 OlivineGymGuyPreText:
-	text "Jasmine, the Gym"
-	line "Leader, is at the"
-	cont "Lighthouse."
+	text "Jasmine, the Gym Leader, is at"
+	line "the Lighthouse."
 
-	para "She's been tending"
-	line "to a sick #mon."
+	para "She's been tending to a"
+	line "sick #mon."
 
-	para "A strong trainer"
-	line "has to be compas-"
-	cont "sionate."
+	para "A strong trainer has to"
+	line "be compassionate."
 	done

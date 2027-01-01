@@ -89,62 +89,54 @@ CeruleanGymMistyScript:
 	setevent EVENT_GOT_TM63_WATER_PULSE
 	jumpthisopenedtext
 
-	text "It contains the"
-	line "move Water Pulse."
+	text "It contains the move Water"
+	line "Pulse."
 
-	para "It can sometimes"
-	line "confuse your foe."
+	para "It can sometimes confuse"
+	line "your foe."
 	done
 
 GenericTrainerSwimmerfDiana:
 	generictrainer SWIMMERF, DIANA, EVENT_BEAT_SWIMMERF_DIANA, SwimmerfDianaSeenText, SwimmerfDianaBeatenText
 
-	text "I'll be swimming"
-	line "quietly."
+	text "I'll be swimming quietly."
 	done
 
 GenericTrainerSwimmerfViola:
 	generictrainer SWIMMERF, VIOLA, EVENT_BEAT_SWIMMERF_VIOLA, SwimmerfViolaSeenText, SwimmerfViolaBeatenText
 
-	text "Swimming is good"
-	line "for both beauty"
-	cont "and health!"
+	text "Swimming is good for both"
+	line "beauty and health!"
 
-	para "Just look at"
-	line "Misty, you'll see."
+	para "Just look at Misty, you'll see."
 	done
 
 GenericTrainerSwimmerfBriana:
 	generictrainer SWIMMERF, BRIANA, EVENT_BEAT_SWIMMERF_BRIANA, SwimmerfBrianaSeenText, SwimmerfBrianaBeatenText
 
-	text "Don't be too smug"
-	line "about beating me."
+	text "Don't be too smug about"
+	line "beating me."
 
-	para "Misty will destroy"
-	line "you if you get"
-	cont "complacent."
+	para "Misty will destroy you if you"
+	line "get complacent."
 	done
 
 GenericTrainerSailorParker:
 	generictrainer SAILOR, PARKER, EVENT_BEAT_SAILOR_PARKER, SailorParkerSeenText, SailorParkerBeatenText
 
-	text "Misty has gotten"
-	line "much better in the"
-	cont "past few years."
+	text "Misty has gotten much better in"
+	line "the past few years."
 
-	para "Don't let your"
-	line "guard down, or"
-	cont "you'll be crushed!"
+	para "Don't let your guard down, or"
+	line "you'll be crushed!"
 	done
 
 GenericTrainerSailorEddie:
 	generictrainer SAILOR, EDDIE, EVENT_BEAT_SAILOR_EDDIE, SailorEddieSeenText, SailorEddieBeatenText
 
-	text "Hey, let's go for"
-	line "a swim!"
+	text "Hey, let's go for a swim!"
 
-	para "Sailors have to"
-	line "be able to swim!"
+	para "Sailors have to be able to swim!"
 	done
 
 CeruleanGymGuyScript:
@@ -152,14 +144,10 @@ CeruleanGymGuyScript:
 	iftrue_jumptextfaceplayer CeruleanGymGuyWinText
 	jumpthistextfaceplayer
 
-	text "Yo! Champ in"
-	line "making!"
+	text "Yo! Champ in making!"
 
-	para "Since Misty was"
-	line "away, I went out"
-
-	para "for some fun too."
-	line "He-he-he."
+	para "Since Misty was away, I went"
+	line "out for some fun too. He-he-he."
 	done
 
 CeruleanGymHiddenMachinePart:
@@ -182,9 +170,8 @@ CeruleanGymStatue1:
 	iffalsefwd CeruleanGymStatue
 	jumpthistext
 
-	text "Sorry, I'll be out"
-	line "for a while."
-	cont "Misty, Gym Leader"
+	text "Sorry, I'll be out for a while."
+	line "Misty, Gym Leader"
 	done
 
 CeruleanGymStatue2:
@@ -192,9 +179,8 @@ CeruleanGymStatue2:
 	iffalsefwd CeruleanGymStatue
 	jumpthistext
 
-	text "Since Misty's out,"
-	line "we'll be away too."
-	cont "Gym Trainers"
+	text "Since Misty's out, we'll be away"
+	line "too. Gym Trainers"
 	done
 
 CeruleanGymStatue:
@@ -236,29 +222,25 @@ CeruleanGymGruntBacksAwayMovement:
 	step_end
 
 CeruleanGymGruntIntroText:
-	text "Oops! I so sorry!"
-	line "You not hurt,"
-	cont "okay?"
+	text "Oops! I so sorry! You not"
+	line "hurt, okay?"
 
 	para "I very busy."
-	line "No time for talk-"
-	cont "ing with you. Not"
-	cont "good for me if"
-	cont "seen by somebody."
+	line "No time for talking with you. Not"
+	cont "good for me if seen by"
+	cont "somebody."
 	done
 
 CeruleanGymGruntBigMistakeText:
-	text "Oh no! You seen"
-	line "me already! I make"
-	cont "big mistake!"
+	text "Oh no! You seen me already! I"
+	line "make big mistake!"
 	done
 
 CeruleanGymGruntByeText:
-	text "Hey, you! Forget"
-	line "you see me, okay?"
+	text "Hey, you! Forget you see"
+	line "me, okay?"
 
-	para "You see, hear,"
-	line "know nothing,"
+	para "You see, hear, know nothing,"
 
 	para "okay?"
 	line "Bye, kid! Nothing!"
@@ -269,92 +251,74 @@ CeruleanGymGruntByeText:
 
 
 MistyIntroText:
-	text "Misty: I was ex-"
-	line "pecting you, you"
-	cont "pest!"
+	text "Misty: I was expecting you,"
+	line "you pest!"
 
-	para "You may have a"
-	line "lot of Johto Gym"
+	para "You may have a lot of Johto"
+	line "Gym Badges,"
 
-	para "Badges, but you'd"
-	line "better not take me"
-	cont "too lightly."
+	para "but you'd better not take me"
+	line "too lightly."
 
-	para "My Water-type"
-	line "#mon are tough!"
+	para "My Water-type #mon"
+	line "are tough!"
 	done
 
 MistyWinLossText:
-	text "Misty: You really"
-	line "are good…"
+	text "Misty: You really are good…"
 
-	para "I'll admit that"
-	line "you are skilled…"
+	para "I'll admit that you are skilled…"
 
-	para "Here you go. It's"
-	line "the Cascade Badge."
+	para "Here you go. It's the Cascade"
+	line "Badge."
 	done
 
 MistyGiveTMText:
-	text "Misty: Here's"
-	line "another memento"
-
-	para "from this battle."
-	line "Take it!"
+	text "Misty: Here's another memento"
+	line "from this battle. Take it!"
 	done
 
 
 MistyFightDoneText:
-	text "Misty: Are there"
-	line "many strong train-"
-	cont "ers in Johto? Like"
-	cont "you, I mean."
+	text "Misty: Are there many strong"
+	line "trainers in Johto? Like you,"
+	cont "I mean."
 
-	para "I'm going to"
-	line "travel one day, so"
-
-	para "I can battle some"
-	line "skilled trainers."
+	para "I'm going to travel one day, so I"
+	line "can battle some skilled trainers."
 	done
 
 SwimmerfDianaSeenText:
-	text "Sorry about being"
-	line "away. Let's get on"
-	cont "with it!"
+	text "Sorry about being away. Let's"
+	line "get on with it!"
 	done
 
 SwimmerfDianaBeatenText:
-	text "I give up! You're"
-	line "the winner!"
+	text "I give up! You're the winner!"
 	done
 
 SwimmerfViolaSeenText:
-	text "Swimming isn't"
-	line "just about speed!"
+	text "Swimming isn't just about speed!"
 
-	para "It's also about"
-	line "beauty and grace!"
+	para "It's also about beauty"
+	line "and grace!"
 	done
 
 SwimmerfViolaBeatenText:
-	text "I lost"
-	line "beautifully…"
+	text "I lost beautifully…"
 	done
 
 SwimmerfBrianaSeenText:
-	text "Don't let my ele-"
-	line "gant swimming un-"
-	cont "nerve you."
+	text "Don't let my elegant swimming"
+	line "unnerve you."
 	done
 
 SwimmerfBrianaBeatenText:
-	text "Ooh, you calmly"
-	line "disposed of me…"
+	text "Ooh, you calmly disposed of me…"
 	done
 
 SailorParkerSeenText:
-	text "Alright! Come"
-	line "and get me!"
+	text "Alright! Come and get me!"
 	done
 
 SailorParkerBeatenText:
@@ -362,39 +326,34 @@ SailorParkerBeatenText:
 	done
 
 SailorEddieSeenText:
-	text "I've been relaxing"
-	line "poolside, so"
-	cont "I've got enough"
-	cont "strength!"
+	text "I've been relaxing poolside, so"
+	line "I've got enough strength!"
 	done
 
 SailorEddieBeatenText:
-	text "You can't win with"
-	line "strength alone."
+	text "You can't win with strength"
+	line "alone."
 	done
 
 
 CeruleanGymGuyWinText:
-	text "Hoo, you showed me"
-	line "how tough you are."
+	text "Hoo, you showed me how tough"
+	line "you are."
 
-	para "As always, that"
-	line "was one heck of a"
-	cont "great battle!"
+	para "As always, that was one heck of"
+	line "a great battle!"
 	done
 
 CeruleanGymFoundMachinePartText:
-	text "<PLAYER> found"
-	line "Machine Part!"
+	text "<PLAYER> found Machine Part!"
 	done
 
 CeruleanGymSomethingUnderwaterText:
-	text "There's something"
-	line "under the water…"
+	text "There's something under"
+	line "the water…"
 
-	para "Maybe that Rocket"
-	line "Grunt will talk?"
+	para "Maybe that Rocket Grunt"
+	line "will talk?"
 
-	para "Where did he run"
-	line "off to?"
+	para "Where did he run off to?"
 	done

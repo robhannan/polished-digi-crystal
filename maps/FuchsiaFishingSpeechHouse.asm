@@ -16,17 +16,13 @@ FuchsiaFishingSpeechHouse_MapScriptHeader:
 	object_event  2,  3, SPRITE_FISHING_GURU, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, PAL_NPC_BLUE, OBJECTTYPE_COMMAND, jumptextfaceplayer, FuchsiaCityFishingGuruText, -1
 
 FuchsiaCityFishingGuruText:
-	text "I'm the Fishing"
-	line "Guru's older"
-	cont "brother."
+	text "I'm the Fishing Guru's older"
+	line "brother."
 
-	para "I simply looove"
-	line "fishing!"
+	para "I simply looove fishing!"
 
-	para "If you like to"
-	line "fish too, you're"
+	para "If you like to fish too,"
 
-	para "welcome to try"
-	line "the pond in my"
-	cont "back yard!"
+	para "you're welcome to try the pond"
+	line "in my back yard!"
 	done

@@ -212,194 +212,144 @@ Route22Past_CelebiFloatsMovementData:
 	step_end
 
 Route22PastLyraWhereAreWeText:
-	text "Lyra: Where are"
-	line "we…?"
+	text "Lyra: Where are we…?"
 	done
 
 Route22PastLyraIlexForestDisappearedText:
-	text "Lyra: Ilex Forest"
-	line "has disappeared!"
+	text "Lyra: Ilex Forest has"
+	line "disappeared!"
 
-	para "…That's not it."
-	line "We've been trans-"
-	cont "ported somewhere"
-	cont "else…?"
+	para "…That's not it. We've been"
+	line "transported somewhere else…?"
 	done
 
 Route22PastLyraPokeGearText:
-	text "Lyra: <PLAYER>, my"
-	line "D-Terminal radio"
+	text "Lyra: <PLAYER>,"
 
-	para "said the date is"
-	line "from three years"
-	cont "ago!"
+	para "my D-Terminal radio said the"
+	line "date is from three years ago!"
 	done
 
 Route22PastLyraExplainsTimeTravelText:
-	text "Is that… am I"
-	line "looking at…"
-	cont "Hanglngmon?"
+	text "Is that… am I looking at…"
+	line "Hanglngmon?"
 
 	para "That explains it!"
-	line "Hanglngmon must"
-	cont "have used its"
-	cont "power to"
 
-	para "take us back in"
-	line "time!"
+	para "Hanglngmon must have used its"
+	line "power to take us back in time!"
 	done
 
 Route22PastLyraHearsSomeoneText:
-	text "<PLAYER>, I hear"
-	line "someone else."
+	text "<PLAYER>, I hear someone else."
 
-	para "Let's find out"
-	line "who it is!"
+	para "Let's find out who it is!"
 	done
 
 Route22PastRivalQuestionsGiovanniText:
-	text "<RIVAL>: You told"
-	line "me… you were the"
+	text "<RIVAL>: You told me…"
 
-	para "number one in the"
-	line "world!"
+	para "you were the number one in"
+	line "the world!"
 
-	para "Are you gonna"
-	line "quit?"
+	para "Are you gonna quit?"
 
-	para "What are you"
-	line "going to do now?"
+	para "What are you going to do now?"
 	done
 
 Route22PastGiovanniRivalArgumentText:
 	text "…… …… ……"
 
-	para "One must acknow-"
-	line "ledge one's defeat"
+	para "One must acknowledge one's"
+	line "defeat before he can move on…"
 
-	para "before he can move"
-	line "on…"
+	para "I will go solo… for now…"
 
-	para "I will go solo…"
-	line "for now…"
+	para "So that one day I will form a"
+	line "stronger organization!"
 
-	para "So that one day I"
-	line "will form a"
+	para "<RIVAL>: What aspect of you"
+	line "was number one?"
 
-	para "stronger organ-"
-	line "ization!"
-
-	para "<RIVAL>: What"
-	line "aspect of you was"
-	cont "number one?"
-
-	para "Gathering so many"
-	line "only to be"
-
-	para "defeated by a"
-	line "mere child!"
+	para "Gathering so many only to be"
+	line "defeated by a mere child!"
 
 	para "…… …… ……"
 
-	para "Putting together"
-	line "the potential of"
+	para "Putting together the potential"
+	line "of many is how you"
 
-	para "many is how you"
-	line "produce a huge"
-	cont "power…"
+	para "produce a huge power…"
 
-	para "That's what an"
-	line "organization is!"
+	para "That's what an organization is!"
 
-	para "I failed… to make"
-	line "the best use of"
+	para "I failed… to make the best use"
+	line "of my subordinates' potential…"
 
-	para "my subordinates'"
-	line "potential…"
+	para "But you shall witness one day"
+	line "the revival of me"
 
-	para "But you shall wit-"
-	line "ness one day the"
-
-	para "revival of me and"
-	line "my Team Rocket!"
+	para "and my Team Rocket!"
 	done
 
 Route22PastRivalProtestsText:
-	text "<RIVAL>: I don't"
-	line "understand you!"
+	text "<RIVAL>: I don't understand"
+	line "you!"
 
-	para "You don't make"
-	line "any sense!"
+	para "You don't make any sense!"
 	done
 
 Route22PastGiovanniGoodbyeText:
 	text "…… …… ……"
 
-	para "One day, you will"
-	line "understand."
+	para "One day, you will understand."
 	done
 
 Route22PastRivalRantText:
-	text "<RIVAL>: I don't"
-	line "want to understand"
-	cont "you!"
+	text "<RIVAL>: I don't want to"
+	line "understand you!"
 
-	para "I will never"
-	line "become someone"
-	cont "like you."
+	para "I will never become someone"
+	line "like you."
 
-	para "A coward when"
-	line "you're alone and"
+	para "A coward when you're alone and"
+	line "acting like a tyrant"
 
-	para "acting like a"
-	line "tyrant when you're"
+	para "when you're in front of"
+	line "other cowards!"
 
-	para "in front of other"
-	line "cowards!"
+	para "I will become strong!"
 
-	para "I will become"
-	line "strong!"
-
-	para "I will become a"
-	line "stronger man all"
-	cont "by myself!"
+	para "I will become a stronger man all"
+	line "by myself!"
 
 	para "All by myself!"
 	done
 
 Route22PastRivalInsultText:
-	text "<RIVAL>: …What are"
-	line "you staring at?"
+	text "<RIVAL>: …What are you"
+	line "staring at?"
 	done
 
 Route22PastLyraConclusionText:
-	text "Lyra: Who does he"
-	line "think he is?"
+	text "Lyra: Who does he think he is?"
 
-	para "That was"
-	line "unnecessary!"
+	para "That was unnecessary!"
 
-	para "But they were"
-	line "talking about the"
+	para "But they were talking about the"
+	line "revival of Team Rocket…"
 
-	para "revival of Team"
-	line "Rocket…"
+	para "Team Rocket was removed"
+	line "from Kanto"
 
-	para "Team Rocket was"
-	line "removed from Kanto"
+	para "by a child three years ago."
 
-	para "by a child three"
-	line "years ago."
-
-	para "So this really"
-	line "is the past!"
+	para "So this really is the past!"
 	done
 
 Route22PastLyraOhNoText:
 	text "Lyra: Oh no!"
-	line "It's happening"
-	cont "again…!"
+	line "It's happening again…!"
 
-	para "It's Hanglngmon's"
-	line "Time Travel!"
+	para "It's Hanglngmon's Time Travel!"
 	done

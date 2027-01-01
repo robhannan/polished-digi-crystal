@@ -270,9 +270,8 @@ BillsGrandpa:
 
 	text "Hm?"
 
-	para "That's not the"
-	line "#mon that I was"
-	cont "told about."
+	para "That's not the #mon that I"
+	line "was told about."
 	done
 
 BillsMom:
@@ -280,21 +279,16 @@ BillsMom:
 	iffalse_jumptextfaceplayer BillsMomText_AfterEcruteak
 	jumpthistextfaceplayer
 
-	text "Oh, you collect"
-	line "#mon? My son"
-	cont "Bill is an expert."
+	text "Oh, you collect #mon? My son"
+	line "Bill is an expert."
 
-	para "He just got called"
-	line "to the #mon"
+	para "He just got called to the"
+	line "#mon Center in Ecruteak City."
 
-	para "Center in Ecruteak"
-	line "City."
+	para "My husband went off to the"
+	line "Game Corner"
 
-	para "My husband went"
-	line "off to the Game"
-
-	para "Corner without"
-	line "being called…"
+	para "without being called…"
 	done
 
 BillsSister:
@@ -315,11 +309,8 @@ BillsSister:
 .GotBillsNumber:
 	jumpthisopenedtext
 
-	text "My big brother"
-	line "Bill made the PC"
-
-	para "#mon storage"
-	line "system."
+	text "My big brother Bill made the PC"
+	line "#mon storage system."
 	done
 
 .NoRoom:
@@ -328,40 +319,36 @@ BillsSister:
 .Refused:
 	jumpthisopenedtext
 
-	text "My brother made"
-	line "the PC #mon"
-	cont "storage system."
+	text "My brother made the PC #mon"
+	line "storage system."
 
-	para "I was going to"
-	line "give you Bill's"
-	cont "number…"
+	para "I was going to give you"
+	line "Bill's number…"
 	done
 
 BillsGrandpaIntroText:
-	text "Hm? You know Bill?"
-	line "He's my grandson."
+	text "Hm? You know Bill? He's"
+	line "my grandson."
 
-	para "He's in Kanto. He"
-	line "does something"
+	para "He's in Kanto."
 
-	para "with PCs, so I'm"
-	line "house-sitting."
+	para "He does something with PCs, so"
+	line "I'm house-sitting."
 	done
 
 BillsGrandpaAskToSeeMonText:
-	text "If you have that"
-	line "#mon, may I see"
-	cont "it, please?"
+	text "If you have that #mon, may I"
+	line "see it, please?"
 	done
 
 BillsGrandpaExcitedToSeeText:
-	text "You will show me?"
-	line "How good of you!"
+	text "You will show me? How good"
+	line "of you!"
 	done
 
 BillsGrandpaYouDontHaveItTextText:
-	text "You don't have it?"
-	line "That's too bad…"
+	text "You don't have it? That's"
+	line "too bad…"
 	done
 
 BillsGrandpaShownPokemonText:
@@ -370,174 +357,136 @@ BillsGrandpaShownPokemonText:
 	text_ram wStringBuffer3
 	text "?"
 
-	para "Isn't it cute!"
-	line "That's so kind of"
-	cont "you."
+	para "Isn't it cute! That's so kind"
+	line "of you."
 	done
 
 BillsGrandpaTokenOfAppreciationText:
 	text "Thanks!"
 
-	para "This is a token of"
-	line "my appreciation."
+	para "This is a token of my"
+	line "appreciation."
 	done
 
 BillsGrandpaComeAgainText:
-	text "Come visit again"
-	line "sometime."
+	text "Come visit again sometime."
 	done
 
 BillsGrandpaShownAllThePokemonText:
-	text "Thanks for showing"
-	line "me so many cute"
-	cont "#mon."
+	text "Thanks for showing me so many"
+	line "cute #mon."
 
-	para "I really enjoyed"
-	line "myself. I'm glad"
-
-	para "I've lived such a"
-	line "long life."
+	para "I really enjoyed myself. I'm glad"
+	line "I've lived such a long life."
 	done
 
 BillsGrandpaSnubbullText:
-	text "My grandson Bill"
-	line "told me about a"
+	text "My grandson Bill told me about"
+	line "a short,"
 
-	para "short, pink canine"
-	line "#mon with blue"
-	cont "polka dots."
+	para "pink canine #mon with blue"
+	line "polka dots."
 	done
 
 BillsGrandpaDemiveemonText:
-	text "Do you know of a"
-	line "#mon that has a"
+	text "Do you know of a #mon"
 
-	para "shell covered in"
-	line "red and blue"
-	cont "triangles?"
+	para "that has a shell covered in red"
+	line "and blue triangles?"
 
-	para "It's supposed to"
-	line "be a symbol of"
-	cont "good luck."
+	para "It's supposed to be a symbol of"
+	line "good luck."
 	done
 
 BillsGrandpaMurkrowText:
-	text "Do you know of a"
-	line "bird #mon that"
+	text "Do you know of a bird #mon"
 
-	para "has a crooked"
-	line "yellow beak and"
-	cont "black feathers?"
+	para "that has a crooked yellow beak"
+	line "and black feathers?"
 
-	para "I heard that it"
-	line "appears at night."
+	para "I heard that it appears at night."
 
-	para "I would quite"
-	line "like to see it."
+	para "I would quite like to see it."
 	done
 
 BillsGrandpaOddishText:
-	text "Ah, my grandson"
-	line "mentioned a round,"
+	text "Ah, my grandson mentioned"
+	line "a round,"
 
-	para "blue #mon that"
-	line "has leaves growing"
-	cont "on its head."
+	para "blue #mon that has leaves"
+	line "growing on its head."
 	done
 
 BillsGrandpaJigglypuffText:
-	text "Bill told me about"
-	line "a pink #mon"
+	text "Bill told me about a pink"
+	line "#mon"
 
-	para "with a hypnotic"
-	line "singing voice."
+	para "with a hypnotic singing voice."
 	done
 
 BillsGrandpaBellsproutText:
-	text "My grandson Bill"
-	line "mentioned a green"
+	text "My grandson Bill mentioned a"
+	line "green #mon"
 
-	para "#mon that walks"
-	line "on its roots."
+	para "that walks on its roots."
 	done
 
 BillsGrandpaStaryuText:
-	text "Do you know of a"
-	line "sea #mon that"
+	text "Do you know of a sea #mon"
 
-	para "has a red sphere"
-	line "in its body?"
+	para "that has a red sphere in"
+	line "its body?"
 
-	para "You know, the one"
-	line "that's shaped like"
-	cont "a star?"
+	para "You know, the one that's shaped"
+	line "like a star?"
 
-	para "I heard that it"
-	line "appears at night."
+	para "I heard that it appears at night."
 
-	para "I would surely"
-	line "like to see it."
+	para "I would surely like to see it."
 	done
 
 BillsGrandpaGrowlitheText:
-	text "Bill told me about"
-	line "a #mon that is"
+	text "Bill told me about a #mon"
+	line "that is very loyal to its trainer."
 
-	para "very loyal to its"
-	line "trainer."
-
-	para "It's supposed to"
-	line "Roar well."
+	para "It's supposed to Roar well."
 	done
 
 BillsGrandpaPichuText:
-	text "Do you know that"
-	line "hugely popular"
-	cont "#mon?"
+	text "Do you know that hugely"
+	line "popular #mon?"
 
-	para "The #mon that"
-	line "has a yellow body"
-	cont "and red cheeks."
+	para "The #mon that has a yellow"
+	line "body and red cheeks."
 
-	para "I would love to"
-	line "see what it looks"
-
-	para "like before it"
-	line "evolves."
+	para "I would love to see what it"
+	line "looks like before it evolves."
 	done
 
 
 BillsMomText_AfterEcruteak:
-	text "My husband was"
-	line "once known as a"
+	text "My husband was once known as"
+	line "a #Maniac."
 
-	para "#Maniac."
-	line "Bill must have"
+	para "Bill must have taken after"
+	line "his father."
 
-	para "taken after his"
-	line "father."
-
-	para "But now my husband"
-	line "won't work. He"
-
-	para "just goofs off"
-	line "all day long."
+	para "But now my husband won't work."
+	line "He just goofs off all day long."
 	done
 
 BillsSisterUsefulNumberText:
 	text "Are you a trainer?"
 
-	para "I've got a useful"
-	line "phone number for"
-	cont "you."
+	para "I've got a useful phone number"
+	line "for you."
 	done
 
 RecordedBillsNumberText:
-	text "<PLAYER> recorded"
-	line "Bill's number."
+	text "<PLAYER> recorded Bill's number."
 	done
 
 BillsSisterPhoneFullText:
-	text "You can't record"
-	line "any more numbers."
+	text "You can't record any more"
+	line "numbers."
 	done

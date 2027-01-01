@@ -31,65 +31,53 @@ SafariZoneWest_MapScriptHeader:
 GenericTrainerLassDuplica:
 	generictrainer LASS, DUPLICA, EVENT_BEAT_LASS_DUPLICA, LassDuplicaSeenText, LassDuplicaBeatenText
 
-	text "I'm really good at"
-	line "impressions!"
+	text "I'm really good at impressions!"
 
-	para "Someday I'll become"
-	line "a Fuchsia Gym"
-
-	para "Trainer and mimic"
-	line "Janine."
+	para "Someday I'll become a Fuchsia"
+	line "Gym Trainer and mimic Janine."
 	done
 
 GenericTrainerCamperAmos:
 	generictrainer CAMPER, AMOS, EVENT_BEAT_CAMPER_AMOS, CamperAmosSeenText, CamperAmosBeatenText
 
-	text "I'll search far"
-	line "and wide for new"
-	cont "#mon."
+	text "I'll search far and wide for"
+	line "new #mon."
 	done
 
 GenericTrainerTamerBrett:
 	generictrainer TAMER, BRETT, EVENT_BEAT_TAMER_BRETT, TamerBrettSeenText, TamerBrettBeatenText
 
-	text "You have to com-"
-	line "mand #mon with"
-	cont "confidence."
+	text "You have to command #mon"
+	line "with confidence."
 
-	para "Earning Badges can"
-	line "help with that."
+	para "Earning Badges can help"
+	line "with that."
 	done
 
 LassDuplicaSeenText:
-	text "To truly use"
-	line "Ditto, you must"
-	cont "know all #mon!"
+	text "To truly use Ditto, you must"
+	line "know all #mon!"
 	done
 
 LassDuplicaBeatenText:
-	text "I've got a lot"
-	line "to learn."
+	text "I've got a lot to learn."
 	done
 
 CamperAmosSeenText:
-	text "Plenty of #mon"
-	line "live in the Safari"
-	cont "Zone."
+	text "Plenty of #mon live in the"
+	line "Safari Zone."
 
-	para "I'm here to catch"
-	line "'em all!"
+	para "I'm here to catch 'em all!"
 	done
 
 CamperAmosBeatenText:
-	text "I lost 'cause I"
-	line "have to train"
-	cont "them!"
+	text "I lost 'cause I have to"
+	line "train them!"
 	done
 
 TamerBrettSeenText:
-	text "Do you know how to"
-	line "handle aggressive"
-	cont "#mon?"
+	text "Do you know how to handle"
+	line "aggressive #mon?"
 	done
 
 TamerBrettBeatenText:
@@ -108,13 +96,10 @@ SafariZoneWestRestHouseSignText:
 SafariZoneWestTrainerTips1SignText:
 	text "Trainer Tips"
 
-	para "Fire-type #mon"
-	line "cannot be burnt,"
+	para "Fire-type #mon cannot be"
+	line "burnt, Electric types can't be"
 
-	para "Electric types"
-	line "can't be paralyzed,"
-
-	para "and Ice types can't"
+	para "paralyzed, and Ice types can't"
 	line "be frozen solid."
 	done
 
@@ -122,8 +107,7 @@ SafariZoneWestTrainerTips2SignText:
 	text "Trainer Tips"
 
 	para "In a sandstorm,"
-	line "Rock-type #mon"
 
-	para "get a boost to"
-	line "their Sp.Def."
+	para "Rock-type #mon get a boost"
+	line "to their Sp.Def."
 	done

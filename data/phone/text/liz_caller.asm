@@ -1,14 +1,12 @@
 LizMonAlwaysWantsToNuzzleText:
-	text "Oh, you have to"
-	line "hear this."
+	text "Oh, you have to hear this."
 
 	para "My "
 	text_ram wStringBuffer4
 	text " is"
 	line "so adorable!"
 
-	para "It always wants to"
-	line "nuzzle me!"
+	para "It always wants to nuzzle me!"
 	done
 
 LizDefeatedMonText:
@@ -17,223 +15,179 @@ LizDefeatedMonText:
 	para "We beat a wild"
 	line ""
 	text_ram wStringBuffer4
-	text " with"
 
-	para "just one hit a"
-	line "little while ago."
+	para "with just one hit a little"
+	line "while ago."
 
-	para "We felt sorry for"
-	line "it, though."
+	para "We felt sorry for it, though."
 	done
 
 LizLostAMonText:
 	text "And, and! Uh…"
 
-	para "We just saw a"
-	line "really gorgeous"
-	cont ""
+	para "We just saw a really gorgeous"
+	line ""
 	text_ram wStringBuffer4
 	text "."
 
-	para "But I was on the"
-	line "phone, so it got"
+	para "But I was on the phone, so it"
+	line "got away."
 
-	para "away. It made us"
-	line "really angry!"
+	para "It made us really angry!"
 	done
 
 LizBattleRematchText:
-	text "Hi! Do you have"
-	line "some free time?"
+	text "Hi! Do you have some free time?"
 
-	para "I've got all sorts"
-	line "of time. If you're"
+	para "I've got all sorts of time."
 
-	para "free, would you"
-	line "like to battle?"
+	para "If you're free, would you like"
+	line "to battle?"
 
 	para "I'll be waiting on"
 	line ""
 	text_ram wStringBuffer5
 	text "."
 
-	para "Let me know when"
-	line "you get here!"
+	para "Let me know when you get here!"
 	done
 
 LizWrongNumberText:
-	text "Hi, Tania. How are"
-	line "you? This is Liz."
+	text "Hi, Tania. How are you? This"
+	line "is Liz."
 
-	para "I'm fine, but I'm"
-	line "bored silly!"
+	para "I'm fine, but I'm bored silly!"
 
-	para "Huh… Wrong number?"
-	line "Oops! Sorry!"
+	para "Huh… Wrong number? Oops!"
+	line "Sorry!"
 	done
 
 LizHangUpText:
-	text "OK, I'll call you"
-	line "later!"
+	text "OK, I'll call you later!"
 	done
 
 LizRuinsOfAlphGossipText:
 	text "Listen, listen!"
 
-	para "I was listening to"
-	line "the radio in the"
+	para "I was listening to the radio in"
+	line "the Ruins of Alph"
 
-	para "Ruins of Alph when"
-	line "an odd broadcast"
+	para "when an odd broadcast suddenly"
+	line "cut it on the regular show."
 
-	para "suddenly cut it on"
-	line "the regular show."
-
-	para "I wonder what it"
-	line "was. So strange!"
+	para "I wonder what it was. So"
+	line "strange!"
 	done
 
 LizFalknerGossipText:
 	text "Listen, listen!"
 
-	para "Don't you think"
-	line "Falkner of Violet"
+	para "Don't you think Falkner of Violet"
+	line "Gym is cool and handsome?"
 
-	para "Gym is cool and"
-	line "handsome?"
+	para "But they say his dad, who's out"
+	line "training on the road,"
 
-	para "But they say his"
-	line "dad, who's out"
-
-	para "training on the"
-	line "road, is even more"
-
-	para "cool and handsome"
+	para "is even more cool and handsome"
 	line "than Falkner."
 
-	para "I wish I could"
-	line "meet him!"
+	para "I wish I could meet him!"
 	done
 
 LizEarlGossipText:
 	text "Listen, listen!"
 
 	para "Do you know Earl,"
-	line "the teacher who"
 
-	para "runs the #mon"
-	line "Academy in Violet?"
+	para "the teacher who runs the"
+	line "#mon Academy in Violet?"
 
-	para "I saw him doing"
-	line "pirouettes while"
+	para "I saw him doing pirouettes while"
+	line "he was running."
 
-	para "he was running. It"
-	line "was wildly funny!"
+	para "It was wildly funny!"
 	done
 
 LizSurfPikachuGossipText:
 	text "Listen, listen!"
 
-	para "I collect #mon"
-	line "plush dolls."
+	para "I collect #mon plush dolls."
 
-	para "But I can't seem"
-	line "to get a hold of a"
+	para "But I can't seem to get a hold"
+	line "of a Surf Gatomon Doll."
 
-	para "Surf Gatomon Doll."
-	line "None of my friends"
+	para "None of my friends have it. It"
+	line "must be totally rare!"
 
-	para "have it. It must"
-	line "be totally rare!"
-
-	para "You could really"
-	line "brag about it if"
-	cont "you had one."
+	para "You could really brag about it if"
+	line "you had one."
 	done
 
 LizMooMooMilkGossipText:
 	text "Listen, listen!"
 
-	para "Do you know about"
-	line "Moomoo Milk?"
+	para "Do you know about Moomoo"
+	line "Milk?"
 
-	para "You can buy it at"
-	line "Moomoo Farm."
+	para "You can buy it at Moomoo Farm."
 
-	para "It's supposed to"
-	line "be good for health"
+	para "It's supposed to be good for"
+	line "health and beauty."
 
-	para "and beauty."
-	line "I really want to"
-
-	para "try some. I bet"
+	para "I really want to try some. I bet"
 	line "it's delicious!"
 	done
 
 LizSalonGossipText:
 	text "Listen, listen!"
 
-	para "There's a #mon"
-	line "Salon in Goldenrod"
+	para "There's a #mon Salon in"
+	line "Goldenrod that's run"
 
-	para "that's run by two"
-	line "brothers."
+	para "by two brothers."
 
-	para "The older brother"
-	line "is good, but the"
+	para "The older brother is good, but"
+	line "the younger one really isn't."
 
-	para "younger one really"
-	line "isn't."
+	para "But sometimes the younger one"
+	line "does a better job"
 
-	para "But sometimes the"
-	line "younger one does a"
+	para "than his brother."
 
-	para "better job than"
-	line "his brother."
+	para "Every time I go,"
 
-	para "Every time I go, I"
-	line "have a hard time"
-
-	para "trying to decide"
-	line "whom I should use…"
+	para "I have a hard time trying to"
+	line "decide whom I should use…"
 	done
 
 LizWhitneyGossipText:
 	text "Listen, listen!"
 
-	para "Goldenrod Gym's"
-	line "Whitney began"
+	para "Goldenrod Gym's Whitney began"
+	line "battling only a little while ago!"
 
-	para "battling only a"
-	line "little while ago!"
+	para "But the #mon League chose"
+	line "her as a Gym Leader!"
 
-	para "But the #mon"
-	line "League chose her"
-	cont "as a Gym Leader!"
-
-	para "I bet she must be"
-	line "totally talented."
+	para "I bet she must be totally"
+	line "talented."
 	done
 
 LizBugCatchingContestGossipText:
 	text "Listen, listen!"
 
-	para "Have you ever"
-	line "taken part in a"
+	para "Have you ever taken part in a"
+	line "Bug-Catching Contest"
 
-	para "Bug-Catching"
-	line "Contest at the"
-	cont "National Park?"
+	para "at the National Park?"
 
-	para "I did once, but"
-	line "all I could catch"
-	cont "was a Minomon."
+	para "I did once, but all I could catch"
+	line "was a Minomon."
 
 	para "But guess what!"
 
-	para "I won with that"
-	line "Minomon. Isn't"
-	cont "that great?"
+	para "I won with that Minomon. Isn't"
+	line "that great?"
 	done
 
 LizBeautifulMonGossipText:
@@ -244,11 +198,10 @@ LizBeautifulMonGossipText:
 	text_ram wStringBuffer4
 	text "!"
 
-	para "I wish I could"
-	line "become a beautiful"
-	cont ""
+	para "I wish I could become a"
+	line "beautiful "
 	text_ram wStringBuffer4
-	text " too."
+	cont "too."
 	done
 
 LizForgotGossipText:
@@ -256,8 +209,8 @@ LizForgotGossipText:
 
 	para "Uh… Um… Whoops!"
 
-	para "I forgot what I"
-	line "was going to say!"
+	para "I forgot what I was going"
+	line "to say!"
 	done
 
 LizFawningOverMonText:
@@ -268,38 +221,32 @@ LizFawningOverMonText:
 	text "…"
 	line "it… so pretty…"
 
-	para "and… giggle… so"
-	line "awesome… yes… but…"
+	para "and… giggle… so awesome…"
+	line "yes… but…"
 
-	para "very much… eeek!"
-	line "And… lovely…"
+	para "very much… eeek! And… lovely…"
 
-	para "Just ravishing…"
-	line "Oh, too much!"
+	para "Just ravishing… Oh, too much!"
 
-	para "…Hug it… sleeping…"
-	line "That's right…"
+	para "…Hug it… sleeping… That's"
+	line "right…"
 
-	para "pretty… sigh… So"
-	line "nice… Cute…"
+	para "pretty… sigh… So nice… Cute…"
 
-	para "…Oops! Look at the"
-	line "time! I chatted"
-	cont "too long!"
+	para "…Oops! Look at the time! I"
+	line "chatted too long!"
 
-	para "I'm sorry I took"
-	line "so much of your"
+	para "I'm sorry I took so much of"
+	line "your time!"
 
-	para "time!"
-	line "I love chatting!"
+	para "I love chatting!"
 	done
 
 LizReminderText:
-	text "I've got too much"
-	line "time on my hands!"
+	text "I've got too much time on"
+	line "my hands!"
 
-	para "Let's battle right"
-	line "away!"
+	para "Let's battle right away!"
 
 	para "I'll be waiting on"
 	line ""

@@ -45,36 +45,31 @@ VictoryRoadGateBadgeCheckScript:
 	end
 
 VictoryRoadGateOfficerText:
-	text "Only trainers who"
-	line "have proven them-"
-	cont "selves may pass."
+	text "Only trainers who have proven"
+	line "themselves may pass."
 
-	para "You took the Johto"
-	line "Gym challenge?"
+	para "You took the Johto Gym"
+	line "challenge?"
 
-	para "The guards ahead"
-	line "will check your"
-	cont "Badges."
+	para "The guards ahead will check"
+	line "your Badges."
 
 	para "Go on now."
 	done
 
 VictoryRoadGateLeftBlackBeltText:
-	text "This way leads to"
-	line "Mt.Silver."
+	text "This way leads to Mt.Silver."
 
-	para "You'll see scary-"
-	line "strong #mon out"
-	cont "there."
+	para "You'll see scary-strong #mon"
+	line "out there."
 	done
 
 VictoryRoadGateRightBlackBeltText:
-	text "Off to the #mon"
-	line "League, are you?"
+	text "Off to the #mon League,"
+	line "are you?"
 
-	para "The Elite Four are"
-	line "so strong it's"
+	para "The Elite Four are so strong"
+	line "it's scary,"
 
-	para "scary, and they're"
-	line "ready for you!"
+	para "and they're ready for you!"
 	done
