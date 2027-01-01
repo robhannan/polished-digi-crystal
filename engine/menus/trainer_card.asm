@@ -649,42 +649,42 @@ TrainerCard_JohtoBadgesOAM:
 
 	dw wJohtoBadges
 
-	; Zephyr Badge
+	; Zephyr Badge: Digimental of Love
 	db $68, $18, 0, 0, 0, 0
 	db $00, $20, $24, $20 | $80
 	db $00, $20, $24, $20 | $80
 
-	; Hive Badge
+	; Hive Badge: Digimental of Knowledge
 	db $68, $38, 1, 1, 1, 1
 	db $04, $20, $24, $20 | $80
 	db $04, $20, $24, $20 | $80
 
-	; Plain Badge
+	; Plain Badge: Digimental of Sincerity
 	db $68, $58, 2, 2, 2, 2
 	db $08, $20, $24, $20 | $80
 	db $08, $20, $24, $20 | $80
 
-	; Fog Badge
+	; Fog Badge: Digimental of Courage
 	db $68, $78, 3, 3, 3, 3
 	db $0c, $20, $24, $20 | $80
-	db $0c | $80, $20, $24, $20 | $80
+	db $0c, $20, $24, $20 | $80
 
-	; Mineral Badge
+	; Mineral Badge: Digimental of Friendship
 	db $80, $38, 4, 4, 4, 4
 	db $10, $20, $24, $20 | $80
 	db $10, $20, $24, $20 | $80
 
-	; Storm Badge
+	; Storm Badge: Digimental of Reliability
 	db $80, $18, 5, 5, 5, 5
 	db $14, $20, $24, $20 | $80
-	db $14 | $80, $20, $24, $20 | $80
+	db $14, $20, $24, $20 | $80
 
-	; Glacier Badge
+	; Glacier Badge: Digimental of Fate
 	db $80, $58, 6, 6, 6, 6
 	db $18, $20, $24, $20 | $80
 	db $18, $20, $24, $20 | $80
 
-	; Rising Badge
+	; Rising Badge: Digimental of Miracles
 	db $80, $78, 7, 7, 7, 7
 	db $1c, $20, $24, $20 | $80
 	db $1c, $20, $24, $20 | $80
@@ -698,45 +698,45 @@ TrainerCard_KantoBadgesOAM:
 
 	dw wKantoBadges
 
-	; Boulder Badge
+	; Boulder Badge: Crest of Love
 	db $80, $38, 0, 0, 0, 0
 	db $00, $20, $24, $20 | $80
 	db $00, $20, $24, $20 | $80
 
-	; Cascade Badge
+	; Cascade Badge: Crest of Reliability
 	db $68, $58, 1, 1, 1, 1
 	db $04, $20, $24, $20 | $80
 	db $04, $20, $24, $20 | $80
 
-	; Thunder Badge
+	; Thunder Badge: Crest of Knowledge
 	db $68, $18, 2, 2, 2, 2
 	db $08, $20, $24, $20 | $80
 	db $08, $20, $24, $20 | $80
 
-	; Rainbow Badge
-	db $68, $78, 6, 2, 1, 3
+	; Rainbow Badge: Crest of Sincerity
+	db $68, $78, 3, 3, 3, 3
 	db $0c, $20, $24, $20 | $80
 	db $0c, $20, $24, $20 | $80
 
-	; Soul Badge
+	; Marsh Badge: Crest of Hope
 	db $80, $18, 4, 4, 4, 4
 	db $10, $20, $24, $20 | $80
 	db $10, $20, $24, $20 | $80
 
-	; Marsh Badge
+	; Soul Badge: Crest of Light
 	db $68, $38, 5, 5, 5, 5
 	db $14, $20, $24, $20 | $80
 	db $14, $20, $24, $20 | $80
 
-	; Volcano Badge
+	; Volcano Badge: Crest of Friendship
 	db $80, $58, 6, 6, 6, 6
 	db $18, $20, $24, $20 | $80
 	db $18, $20, $24, $20 | $80
 
-	; Earth Badge
+	; Earth Badge: Crest of Courage
 	db $80, $78, 7, 7, 7, 7
 	db $1c, $20, $24, $20 | $80
-	db $1c | $80, $20, $24, $20 | $80
+	db $1c, $20, $24, $20 | $80
 
 CardBorderGFX:  INCBIN "gfx/trainer_card/border.2bpp.lzp"
 CardDividerGFX: INCBIN "gfx/trainer_card/divider.2bpp"

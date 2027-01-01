@@ -1,43 +1,43 @@
 if !DEF(MONOCHROME)
-; Boulder Badge
+; Crest of Love
 	RGB 31, 31, 31
-	RGB 23, 22, 22
-	RGB 14, 13, 13
+	RGB 29, 18, 27
+	RGB 20, 04, 17
 	RGB 00, 00, 00
-; Cascade Badge
+; Crest of Reliability
 	RGB 31, 31, 31
-	RGB 19, 31, 30
-	RGB 00, 23, 30
+	RGB 14, 27, 27
+	RGB 02, 13, 16
 	RGB 00, 00, 00
-; Thunder Badge
+; Crest of Knowledge
 	RGB 31, 31, 31
-	RGB 31, 26, 05
-	RGB 31, 11, 00
+	RGB 31, 13, 14
+	RGB 18, 01, 04
 	RGB 00, 00, 00
-; Rainbow Badge
+; Crest of Sincerity
 	RGB 31, 31, 31
-	RGB 31, 31, 14
-	RGB 00, 29, 07
+	RGB 22, 28, 10
+	RGB 07, 16, 03
 	RGB 00, 00, 00
-; Marsh Badge
+; Crest of Hope
 	RGB 31, 31, 31
-	RGB 31, 19, 30
-	RGB 31, 09, 30
+	RGB 31, 29, 10
+	RGB 22, 15, 01
 	RGB 00, 00, 00
-; Soul Badge
+; Crest of Light
 	RGB 31, 31, 31
-	RGB 31, 22, 04
-	RGB 19, 13, 01
+	RGB 31, 22, 28
+	RGB 26, 08, 19
 	RGB 00, 00, 00
-; Volcano Badge
+; Crest of Friendship
 	RGB 31, 31, 31
-	RGB 31, 17, 23
-	RGB 31, 00, 06
+	RGB 16, 22, 31
+	RGB 05, 08, 23
 	RGB 00, 00, 00
-; Earth Badge
+; Crest of Courage
 	RGB 31, 31, 31
-	RGB 19, 30, 12
-	RGB 00, 16, 06
+	RGB 31, 21, 08
+	RGB 25, 06, 02
 	RGB 00, 00, 00
 else
 rept 8
