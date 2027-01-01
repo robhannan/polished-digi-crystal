@@ -107,7 +107,7 @@ ValidPokemonLevels: ; for Wonder Trade
 	db  40,  63 ; Sabrleomon
 	db  54, 100 ; Mtlseadrmn
 	db  24,  47 ; Sukemon
-	db  12,  35 ; Coralmon
+	db  18,  35 ; Coralmon
 	db  26,  49 ; Gesomon
 	db  40,  63 ; Ladydvimon
 	db  40,  63 ; Myotismon
@@ -129,7 +129,7 @@ ValidPokemonLevels: ; for Wonder Trade
 	db  20,  46 ; Magmar
 	db  10, 100 ; Pinsir
 	db  20, 100 ; Tauros
-	db  12,  37 ; Swimmon
+	db  18,  37 ; Swimmon
 	db  20, 100 ; Gyarados
 	db  26,  49 ; Seadramon
 	db   1, 100 ; Ditto
