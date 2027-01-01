@@ -46,6 +46,7 @@ The evolution list is approved. The others have defaults.
 3. **Unassigned Pokémon.** *Default: leave them in place and decide later.*
 4. **Regional forms.** At least 35 target slots also have an alternate form (Alolan, Galarian, cosmetic Magikarp and so on). *Default: stop them appearing and give them the Digimon's data and art, so no old Pokémon shows up under a Digimon name.*
 5. **Shipped types.** The sheet makes Demiveemon and Veemon pure Dragon; the game has Normal/Dragon and Fairy/Flying. *Default: apply the sheet to all shipped Digimon.*
+6. **Another Water In-Training Digimon.** One might be needed. Bukamon is the only one, so it has seven evolutions, the most in the game (nothing else has more than five), and their conditions overlap. Crabmon, Swimmon, Coralmon, Otamamon and Gomamon evolve from nothing else. *Default: keep all seven on Bukamon until there is a second one to share them.*
 
 ## Waves
 
