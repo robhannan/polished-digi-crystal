@@ -82,7 +82,6 @@ TrainerCard_Quit:
 TrainerCard_Page1_LoadGFX:
 	call ClearSprites
 	call TrainerCardSetup_ClearBottomHalf
-	call ApplyTilemapInVBlank
 
 	ld a, CGB_TRAINER_CARD
 	call GetCGBLayout
@@ -115,7 +114,6 @@ TrainerCard_Page1_Joypad:
 TrainerCard_Page2_LoadGFX:
 	call ClearSprites
 	call TrainerCardSetup_ClearBottomHalf
-	call ApplyTilemapInVBlank
 
 	ld a, CGB_TRAINER_CARD_2
 	call GetCGBLayout
@@ -182,7 +180,6 @@ TrainerCard_Page2_Joypad:
 TrainerCard_Page3_LoadGFX:
 	call ClearSprites
 	call TrainerCardSetup_ClearBottomHalf
-	call ApplyTilemapInVBlank
 
 	ld a, CGB_TRAINER_CARD_3
 	call GetCGBLayout
@@ -299,12 +296,22 @@ TrainerCard_PrintBorder:
 
 TrainerCard_PrintTopHalfOfCard:
 	hlcoord 1, 2
-	ld de, .Top_Headings
+	ld de, .Top_Border
 	rst PlaceString
 
-	hlcoord 7, 2
-	ld de, wPlayerName
-	rst PlaceString
+	; The palettes come with the bank 1 attributes for these.
+	hlcoord 2, 2
+	ld de, .Name
+	lb bc, CARD_LABEL_TILE, 9
+	call PlaceMenuLabel
+	hlcoord 2, 3
+	ld de, .ID
+	ld c, 3
+	call PlaceMenuLabel
+	hlcoord 2, 6
+	ld de, .Money
+	ld c, 4
+	call PlaceMenuLabel
 
 	hlcoord 5, 3
 	ld de, wPlayerID
@@ -337,40 +344,49 @@ TrainerCard_PrintTopHalfOfCard:
 	ld de, wMoney
 	jmp PrintNum
 
-.Top_Headings:
-	db     '┌' - 4, "Name/<LNBRK>"
-	db     '┌' - 4, "<ID>№.<LNBRK>"
+.Top_Border:
+	db     '┌' - 4, "<LNBRK>"
+	db     '┌' - 4, "<LNBRK>"
 	db     '┌' - 3
 	ds 11, '┌' - 2
-	db     '┌' - 1, "<LNBRK>"
-	db     "<LNBRK>"
-	db     " Money@"
+	db     '┌' - 1, "@"
+
+.Name:  db "Name/<PLAYER>@"
+.ID:    db "<ID>№.@"
+.Money: db "Money@"
 
 TrainerCardSetup_ClearBottomHalf:
 	hlcoord 1, 10
 	lb bc, 7, 18
-	jmp ClearBox
+	call ClearBox
+	; including the labels, which have tiles in the other bank
+	hlcoord 1, 10, wAttrmap
+	lb bc, 7, 18
+	xor a
+	call FillBoxWithByte
+	jmp CopyTilemapAtOnce
 
 TrainerCard_Page1_PrintDexCaught_GameTime:
+	xor a
+	assert NO_BG_MAP_TRANSFER == 0
+	ldh [hBGMapMode], a
 	hlcoord 2, 10
-	ld de, .Dex_PlayTime_BP
-	rst PlaceString
+	ld de, .Labels
+	ld b, CARD_LABEL_TILE + 9 + 3 + 4
+	call PlaceMenuLabels
+	hlcoord 13, 16
+	ld de, .Badges
+	ld c, 4
+	call PlaceMenuLabel
 
 	hlcoord 18, 16
 	ld [hl], '▶'
 
-	ldh a, [hBGMapMode]
-	push af
-	xor a
-	assert NO_BG_MAP_TRANSFER == 0
-	ldh [hBGMapMode], a
 	farcall Pokedex_CountSeenOwn
 	ld de, wTempDexOwn
 	hlcoord 15, 10
 	lb bc, 2, 3
 	call PrintNum
-	pop af
-	ldh [hBGMapMode], a
 
 	ld de, wBattlePoints
 	hlcoord 13, 14
@@ -383,8 +399,7 @@ TrainerCard_Page1_PrintDexCaught_GameTime:
 	bit 0, a
 	jr nz, .have_pokedex
 	hlcoord 2, 10
-	lb bc, 1, 16
-	call ClearBox
+	call .ClearRow
 .have_pokedex
 	ld a, [wBattlePoints]
 	ld c, a
@@ -392,8 +407,7 @@ TrainerCard_Page1_PrintDexCaught_GameTime:
 	or c
 	jr nz, .have_bp
 	hlcoord 2, 14
-	lb bc, 1, 16
-	call ClearBox
+	call .ClearRow
 .have_bp
 
 ; trainer stars
@@ -404,17 +418,36 @@ TrainerCard_Page1_PrintDexCaught_GameTime:
 .star_loop
 	dec a
 	cp -1
-	ret z
+	jr z, .show
 	ld [hl], $28 ; no-optimize *hl++|*hl-- = N
 	inc hl
 	jr .star_loop
 
-.Dex_PlayTime_BP:
-	text "Digivice"
-	next "Play Time"
-	next "Battle Pts"
-	next "          Badges"
-	done
+.show
+	call CopyTilemapAtOnce
+	ld a, TRANSFER_TILEMAP
+	ldh [hBGMapMode], a
+	ret
+
+.ClearRow:
+	push hl
+	lb bc, 1, 16
+	call ClearBox
+	pop hl
+	ld bc, wAttrmap - wTilemap
+	add hl, bc
+	ld bc, 16
+	xor a
+	rst ByteFill
+	ret
+
+.Labels:
+	db 5, "Digivice@"
+	db 6, "Play Time@"
+	db 6, "Battle Pts@"
+	db 0
+.Badges:
+	db "Badges@"
 
 TrainerCard_Page1_PrintGameTime:
 	hlcoord 11, 12

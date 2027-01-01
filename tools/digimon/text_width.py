@@ -17,6 +17,7 @@ import argparse
 import re
 import subprocess
 from collections import Counter
+from pathlib import Path
 
 from PIL import Image
 
@@ -33,7 +34,7 @@ MOVE = 'Transcendent Sword'
 TYPED_LENGTH = 7  # the player, the rival and the trendy phrase
 WEEKDAY = 'Wednesday'
 NAMES = ('data/moves/names.asm', 'data/items/names.asm', 'data/items/key_names.asm',
-	'data/abilities/names.asm', 'data/maps/landmarks.asm')
+	'data/items/apricorn_names.asm', 'data/abilities/names.asm', 'data/maps/landmarks.asm')
 SPECIES = re.compile(r'Nickname|Species|MonOrItem')
 
 # Text shown on its own screen, or in a list or menu, instead of a message box
@@ -45,9 +46,30 @@ DEX_COLUMNS = 19  # for two lines in engine/pokemon/abilities.asm
 
 # Lists of the bag and shops, with the pixels that NARROW_LIST_NAME_TILES and NARROW_LIST_MOVE_CELLS have
 LISTS = (('data/items/names.asm', 112), ('data/items/key_names.asm', 112), ('data/items/exp_candy_names.asm', 112),
-	('data/moves/names.asm', 88))
+	('data/moves/names.asm', 88), ('data/items/wing_names.asm', 56), ('data/items/apricorn_names.asm', 72))
 PLANNED = {112: ('Digimental of Friendship', 'Digimental of Reliability', 'Digimental of Knowledge', 'Digimental of Sincerity'),
 	88: (MOVE,)}
+
+# Other strings in narrow cells: the file, how to find them, and how many cells they have or None if the string
+# comes with that. MENU is a list for PlaceMenuLabels.
+MENU = r'^\tdb (\d+), "([^"]*)@"'
+LABELS = (
+	('engine/menus/intro_menu.asm', MENU, None),
+	('engine/menus/trainer_card.asm', MENU, None),
+	('engine/items/item_effects.asm', MENU, None),
+	('engine/menus/main_menu.asm', r'^\tdb "([^"]*)@"', 7),
+	('engine/text/weekday.asm', r'db "([^"]*)@"', 6),
+	('engine/rtc/timeset.asm', r'^(?:NITE|MORN|DAY|EVE)_String: +db "([^"]*)@"', 4),
+	('engine/rtc/timeset.asm', r'^String_oclock:\n\tdb "([^"]*)@"', 4),
+	('engine/rtc/timeset.asm', r'^String_min:\n\tdb "([^"]*)@"', 2),
+	('engine/menus/naming_screen.asm', r'(?:NameString|PhraseString):\n\tdb "([^"]*)@"', 12),
+	('engine/menus/trainer_card.asm', r'^\.Name: +db "([^"]*)@"', 9),
+	('engine/menus/trainer_card.asm', r'^\.ID: +db "([^"]*)@"', 3),
+	('engine/menus/trainer_card.asm', r'^\.(?:Money: +|Badges:\n\t)db "([^"]*)@"', 4),
+)
+# Bank 1 tiles for those on top of maps, and the tilesets of the maps (None for all of them)
+MAP_TILES = (('NARROW_MAP_TILE', 15, None), ('NARROW_MAP_TILE_2', 9, None), ('NARROW_MAIL_TILE', 35, 'PC'),
+	('KURT_APRICORN_TILE', 54, 'TRADITIONAL_HOUSE'))
 
 # Texts where RAM only ever holds something shorter than a name
 SHORT = {
@@ -334,6 +356,41 @@ def check_labels(font):
 			read('constants/text_constants.asm'), re.M)[1])
 		if font.width(label) - 1 > cells * 8:
 			problems.append(f'{path}: {label} does not fit in {cells} cells')
+	for path, pattern, cells in LABELS:
+		labels = re.findall(pattern, read(path), re.M)
+		if not labels:
+			problems.append(f'{path}: no labels like {pattern}')
+		for label in labels:
+			room, label = (cells, label) if cells else (int(label[0]), label[1])
+			if font.width(label) - 1 > room * 8:
+				problems.append(f'{path}: {label} does not fit in {room} cells')
+
+
+def check_map_tiles():
+	"""No map may show the tiles that boxes on top of it use."""
+	constants, shown, has_pc = read('constants/text_constants.asm'), {}, set()
+	files, names = {}, []  # some maps look the same
+	for name, file in re.findall(r'^(\w+)_BlockData:|INCBIN "(maps/\w+\.ablk)', read('data/maps/blocks.asm'), re.M):
+		names += [name] if name else []
+		if file:
+			files.update(dict.fromkeys(names, file))
+			names = []
+	for name, tileset in re.findall(r'^\tmap (\w+), TILESET_(\w+)', read('data/maps/maps.asm'), re.M):
+		script = read(f'maps/{name}.asm')
+		blocks = set(Path(files[name]).read_bytes())
+		blocks |= {int(block, 16) for block in re.findall(r'changeblock .*, \$([0-9a-f]+)', script)}
+		layout = [Path(f'data/tilesets/{tileset.lower()}_{part}.bin').read_bytes() for part in ('metatiles', 'attributes')]
+		used = {block: {tile for tile, attr in zip(*(part[block * 16:block * 16 + 16] for part in layout)) if attr & 8}
+			for block in blocks}
+		if re.search(r'^\s*tilecoll .*\bPC\b', read(f'data/tilesets/{tileset.lower()}_collision.asm'), re.M):
+			has_pc.add(tileset)
+		shown.setdefault(tileset, {})[name] = set().union(*used.values())
+	for name, count, where in MAP_TILES:
+		first = int(re.search(rf'^DEF {name} +EQU \$(\w+)', constants, re.M)[1], 16)
+		for tileset in has_pc if where == 'PC' else [where] if where else shown:
+			for place, tiles in shown[tileset].items():
+				if tiles & set(range(first, first + count)):
+					problems.append(f'{place}: uses tiles from {name}')
 
 
 def wrap(chars, columns):
@@ -367,6 +424,7 @@ def find_problems(font, strict=False):
 	check_descriptions(font)
 	check_lists(font)
 	check_labels(font)
+	check_map_tiles()
 
 	widest = sorted(checker.done.items(), key=lambda item: (-item[1], item[0]))
 	for (path, number, text), width in widest:

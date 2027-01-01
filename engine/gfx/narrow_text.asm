@@ -404,9 +404,11 @@ _PlaceNarrowChar::
 .got_tile_count
 	push bc
 	push hl
+	ld a, [wNarrowTextEnabled]
+	cp NARROW_REDRAWN
 	ld a, [hl]
 	ld de, wNarrowTextTiles
-	call UploadNarrowTiles
+	call nz, UploadNarrowTiles
 	pop hl
 	pop bc
 	ld a, b
@@ -474,6 +476,10 @@ _RewindNarrowText::
 	ld a, h
 	ld [wNarrowTextPos + 1], a
 	call ResetNarrowLine
+	ld a, [wNarrowTextEnabled]
+	push af
+	ld a, NARROW_REDRAWN
+	ld [wNarrowTextEnabled], a
 	ld de, wNarrowTextLine + 1
 	ld a, c
 	and a
@@ -485,6 +491,8 @@ _RewindNarrowText::
 	dec c
 	jr nz, .redraw
 .redrawn
+	pop af
+	ld [wNarrowTextEnabled], a
 	pop bc
 
 	; Blank what remains of the removed characters.
@@ -1294,6 +1302,43 @@ FinishMenuString::
 	pop de
 	ret
 
+PlaceCenteredLabel::
+; Print string de, which has to be in RAM, in the middle of the c cells at hl, with
+; bank 1 tiles from b onwards.
+	call PlaceNarrowCellsInBank1
+	push hl
+	push bc
+	push de
+	call EnableNarrowCells
+	ld a, [wNarrowCellCount]
+	add a
+	add a
+	add a
+	inc a ; the last column of a letter is blank
+	ld b, a
+	pop de
+	push de
+.loop
+	ld a, [de]
+	inc de
+	cp '@'
+	jr z, .got_width
+	call GetNarrowCharWidth
+	ld c, a
+	ld a, b
+	sub c
+	ld b, a
+	jr .loop
+.got_width
+	srl b
+	ld a, b
+	ld [wNarrowCellX], a
+	pop de
+	rst PlaceString
+	pop bc
+	pop hl
+	jr FinishMenuString
+
 PlaceNarrowCells::
 ; Place c cells at hl, with tiles from b onwards. Advances b.
 	push hl
@@ -1312,6 +1357,16 @@ PlaceNarrowCells::
 InitNarrowListNames::
 ; Use the tiles from b onwards for a list with names in c slots. That has to be one
 ; more than can be on screen, so that a name which scrolls in has one to itself.
+	ld e, NARROW_LIST_NAME_TILES
+	jr _InitNarrowListNames
+
+InitNarrowListNamesInBank1::
+; The same for names of e cells each, with bank 1 tiles that don't go past $7f or $ff.
+	set 7, e
+_InitNarrowListNames:
+	ld a, e
+	ld [wNarrowListNameCells], a
+	res 7, e
 	ld a, c
 	ld [wNarrowListNameCount], a
 	ld hl, wNarrowListNames
@@ -1321,7 +1376,7 @@ InitNarrowListNames::
 	ld [hli], a
 	ld a, b
 	ld [hli], a
-	add NARROW_LIST_NAME_TILES
+	add e
 	ld b, a
 	dec c
 	jr nz, .loop
@@ -1373,7 +1428,7 @@ PlaceNarrowListName::
 	rst PlaceString
 	pop hl
 	pop bc
-	jr FinishMenuString
+	jmp FinishMenuString
 
 .found
 	dec hl
@@ -1391,8 +1446,12 @@ PlaceNarrowListName::
 	cp NARROW_LIST_MOVE
 	ld c, NARROW_LIST_MOVE_CELLS
 	jr z, PlaceNarrowCells
-	ld c, NARROW_LIST_NAME_TILES
-	jr PlaceNarrowCells
+	ld a, [wNarrowListNameCells]
+	ld c, a
+	res 7, c
+	add a
+	jmp nc, PlaceNarrowCells
+	jmp PlaceNarrowCellsInBank1
 
 .MoveToFront:
 ; Put entry deb first, and the c bytes before the one that ends at hl after it.
@@ -1434,7 +1493,15 @@ PlaceNarrowListName::
 	dw GetExpCandyName
 	dw GetTMHMName
 	dw GetMoveName
+	dw .GetMailAuthor
+	dw GetApricornName
 	assert_table_length NUM_NARROW_LIST_KINDS
+
+.GetMailAuthor:
+	ld a, e
+	farcall MailboxPC_GetMailAuthor
+	ld hl, wStringBuffer1
+	jmp CopyName2
 
 .cancel
 	ld hl, .CancelString

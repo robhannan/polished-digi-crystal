@@ -6,6 +6,7 @@ DEF MON_NAME_LENGTH    EQU 11
 DEF MOVE_NAME_LENGTH   EQU 13
 DEF ITEM_NAME_LENGTH   EQU 13
 DEF TRAINER_CLASS_NAME_LENGTH EQU 13
+DEF APRICORN_NAME_LENGTH EQU 16
 
 ; see home/text.asm
 DEF BORDER_WIDTH   EQU 2
@@ -26,6 +27,7 @@ DEF NARROW_PC_TEXT_TILE     EQU $45 ; to $68, in the block below $80
 	const_def 1
 	const NARROW_LETTERS ; draw every letter on the message box lines at once
 	const NARROW_CELLS   ; draw whole strings before showing them in narrow cells
+	const NARROW_REDRAWN ; go through letters that are already on the message box lines
 
 DEF NARROW_SUMMARY_TILE EQU $d1 ; to $f4, for descriptions on the summary screen
 
@@ -56,6 +58,29 @@ DEF PARTY_LABEL_TILE EQU PARTY_CANCEL_TILE + PARTY_CANCEL_CELLS ; to $47
 DEF MART_LABEL_TILE EQU $6d
 DEF MART_LABEL_TILES EQU 5
 
+; Bank 1 tiles that no map shows, for a box on top of the map along with a message.
+; The tiles in between are footprints on beaches.
+DEF NARROW_MAP_TILE    EQU $e1 ; to $ef
+DEF NARROW_MAP_TILE_2  EQU $f7 ; to $ff
+; The maps that have a PC leave these free too. The names of who sent mail go there.
+DEF NARROW_MAIL_TILE   EQU $80 ; to $a2
+DEF NARROW_MAIL_CELLS  EQU 7
+; So does Kurt's house, where the same tiles have the names of Apricorns.
+DEF KURT_APRICORN_TILE  EQU $80 ; to $b5, the last 9 for the quantity box
+DEF KURT_APRICORN_CELLS EQU 9
+DEF KURT_APRICORN_SLOTS EQU 5 ; one more than on screen
+
+; Screens of their own have all of bank 1 below $80 for labels, except that the main
+; menu comes back after the clock has been reset.
+DEF CARD_LABEL_TILE       EQU $00 ; to $24
+DEF CLOCK_LABEL_TILE      EQU $00 ; to $0f
+DEF MAIN_MENU_LABEL_TILE  EQU $00 ; to $2d
+DEF RESET_CLOCK_DAY_TILE  EQU $30 ; to $3b
+DEF MAIN_MENU_LABEL_CELLS EQU 7
+
+; For lists on top of the party.
+DEF PARTY_LIST_LABEL_TILE EQU $80 ; to $b0
+
 ; Kinds of names in wNarrowListNames
 	const_def
 	const NARROW_LIST_ITEM
@@ -63,6 +88,8 @@ DEF MART_LABEL_TILES EQU 5
 	const NARROW_LIST_EXP_CANDY
 	const NARROW_LIST_TMHM
 	const NARROW_LIST_MOVE
+	const NARROW_LIST_MAIL
+	const NARROW_LIST_APRICORN
 DEF NUM_NARROW_LIST_KINDS EQU const_value
 
 DEF NARROW_LINE_LENGTH      EQU TEXTBOX_INNERW * 8 / 3 ; most letters are at least 3 pixels wide

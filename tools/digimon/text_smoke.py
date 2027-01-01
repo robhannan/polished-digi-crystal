@@ -36,6 +36,7 @@ ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..')
 PER_ROW = 8
 SCREEN_COLS, BOX_TOP, LINES = 20, 12, (14, 16)
 SPACE = 0x7f
+BLANKS = SPACE, 0xf7  # empty cells in a box, and on a black screen
 SETTLE = 12  # frames the visible map may lag behind wTilemap
 PAGE = 10  # frames a box must stay the same to be put on the contact sheet
 SHOWN = 12  # errors printed for each scenario
@@ -285,7 +286,8 @@ class Smoke(Game):
 	def start_new_game(self):
 		self.fonts, self.record = Fonts(self), Record()
 		self.cells, self.drawing, self.names = {}, None, {}
-		self.wrong_cells, self.rows = {}, []
+		self.wrong_cells, self.rows, self.blanks = {}, [], []
+		self.on_card = False  # the trainer card has another border in the same tiles
 		for name, called in (('EnableNarrowCells', self.start_cells), ('PlaceNarrowCellChar', self.draw_cell_char),
 				('UploadNarrowCells', self.upload_cells), ('PlaceNarrowListName.got_name', self.rename),
 				('PlaceNarrowMoveList.got_name', self.rename), ('StartMenuString', self.rename),
@@ -353,8 +355,10 @@ class Smoke(Game):
 		for row in range(BOX_TOP, 18):
 			self.tiles[row], self.attrs[row] = self.visible(row)
 		tiles = self.tiles
+		self.check_blanks(record, screen)
+		self.blanks = [self.visible(row) for row in range(18)]
 		self.check_cells(record, screen)
-		self.box = (tiles[16][0], tiles[17][0], tiles[17][19]) == tuple(map(CODES.get, '│└┘'))
+		self.box = (tiles[16][0], tiles[17][0], tiles[17][19]) == tuple(map(CODES.get, '│└┘')) and not self.on_card
 		pixels = screen.ndarray[BOX_TOP * 8:, :, 1]
 		content = pixels.copy()
 		content[40:, 144:152] = 0  # the blinking arrow
@@ -458,9 +462,22 @@ class Smoke(Game):
 	def rename(self, _):
 		"""Put another name in a list, such as one that is longer than any the game has."""
 		buffer = self.sym['wStringBuffer1'][1]
-		text = self.fonts.string(self.boy.memory[buffer:buffer + 20]).split('@')[0]
+		codes = self.boy.memory[buffer:buffer + 20]
+		text = ''.join(CHARS.get(code, UNKNOWN) for code in codes).split('@')[0]
 		if text in self.names:
 			self.poke('wStringBuffer1', *encode(self.names[text] + '@'))
+
+	def check_blanks(self, record, screen):
+		"""The tiles for empty cells are only blank in bank 0, so labels can't leave the other bank behind."""
+		if self.boy.memory[0xff42] or self.boy.memory[0xff43]:
+			return
+		for row, (tiles, attrs) in enumerate(self.blanks):
+			if [tiles, attrs] != self.visible(row):
+				continue  # this may have changed since the pixels were drawn
+			for col, (tile, attr) in enumerate(zip(tiles, attrs)):
+				if tile in BLANKS and attr & 8 and tiles[col:col + 3] == [tile] * 3 and (1, tile) not in self.cells:
+					if numpy.ptp(screen.ndarray[row * 8:row * 8 + 8, col * 8:col * 8 + 8, 1]) > 60:
+						record.error('wrong bank', f'an empty cell at row {row} column {col}', screen.image)
 
 	def check_cells(self, record, screen):
 		memory = self.boy.memory
@@ -540,7 +557,9 @@ class Smoke(Game):
 		colors = screen.ndarray[BOX_TOP * 8:, :, :3].reshape(6, 8, SCREEN_COLS, 8, 3).max(axis=(1, 3))
 		# Sprites and icons can fill some cells, but not most of a row.
 		tinted = (colors < WHITE).any(axis=2)
-		rows = [row + BOX_TOP for row in range(6) if tinted[row].sum() > SCREEN_COLS // 2]
+		# The box with the time on the main menu is lower, on a black screen.
+		top = 2 if self.tiles[BOX_TOP][0] == CODES['<BLACK>'] and self.tiles[BOX_TOP + 2][0] == CODES['┌'] else 0
+		rows = [row + BOX_TOP for row in range(top, 6) if tinted[row].sum() > SCREEN_COLS // 2]
 		if rows:
 			record.error('box colour', f'rows {rows[0]} to {rows[-1]} have {tuple(map(int, colors[rows[0] - BOX_TOP, 10]))} '
 				'for a background', screen.image)
@@ -786,6 +805,39 @@ class Smoke(Game):
 		self.tick(30)
 		self.wait(lambda: self.boy.memory[0xff4a] >= HEIGHT, 900, 'the name of the place to go away')
 		self.tick(30)
+
+	def check_list(self, *wanted, numbers=()):
+		"""Each name takes one row, and its count or price is at the end of the row below."""
+		rows = self.screen_text()
+		self.snap(wanted[0])
+		for name in wanted:
+			shown = self.names.get(name, name)
+			row = next((row for row, text in enumerate(rows[:BOX_TOP]) if shown in text), None)
+			if row is None:
+				self.record.error('missing name', f'{shown!r} in {rows[:BOX_TOP]}', self.boy.screen.image)
+			elif name in numbers and not re.search(rf'\b{numbers[name]}$', rows[row + 1].rstrip(' ▼│┃')):
+				self.record.error('wrong number', f'{rows[row + 1]!r} below {shown!r}', self.boy.screen.image)
+
+	def reset(self):
+		"""Hold the four buttons for a soft reset, and go on to the main menu."""
+		seen, buttons = [], ('a', 'b', 'start', 'select')
+		self.boy.hook_register(*self.sym['MainMenu'], seen.append, 1)
+		for button in buttons:
+			self.boy.button_press(button)
+		self.tick(20)
+		for button in buttons:
+			self.boy.button_release(button)
+		self.wait(lambda: seen or self.press('start', after=40), what='the main menu')
+		self.boy.hook_deregister(*self.sym['MainMenu'])
+		self.tick(60)
+
+	def check_rows(self, wanted):
+		"""Each of these patterns should be on some row of the screen."""
+		rows = self.screen_text()
+		self.snap(wanted[0][:20])
+		for pattern in wanted:
+			if not any(re.search(pattern, row) for row in rows):
+				self.record.error('missing', f'{pattern!r} in {rows}', self.boy.screen.image)
 
 	def battle_menu(self, item):
 		self.mash(lambda: self.cursor_at('Fight') or self.cursor_at('Bag') or self.cursor_at('Run')
@@ -1055,18 +1107,9 @@ def bag(game):
 		'Kimeramon wants to learn Crunch!', 'forgot Leer.', 'Kimeramon learned Crunch!', 'What? Nyokomon is evolving!')
 
 
-def lists(game, names=lambda name: name):
+def lists(game):
 	"""Scrolling through the pockets of the bag and a shop, and using the menus on top of them."""
-	def check(*wanted):
-		"""Each name takes one row, and its count or price is at the end of the row below."""
-		rows = game.screen_text()
-		game.snap(wanted[0])
-		for name in wanted:
-			row = next((row for row, text in enumerate(rows[:12]) if names(name) in text), None)
-			if row is None:
-				game.record.error('missing name', f'{names(name)!r} in {rows[:12]}', game.boy.screen.image)
-			elif name in numbers and not re.search(rf'\b{numbers[name]}$', rows[row + 1].rstrip(' ▼')):
-				game.record.error('wrong number', f'{rows[row + 1]!r} below {names(name)!r}', game.boy.screen.image)
+	check = lambda *wanted: game.check_list(*wanted, numbers=numbers)
 	stock = 'Repel Nugget Leftovers Everstone TwistedSpoon Escape_Rope Metal_Coat Magnet'.replace('_', ' ')
 	stock = re.findall(r'Escape Rope|Metal Coat|\w+', stock)
 	numbers = {name: 11 * i + 1 for i, name in enumerate(stock)} | {'Potion': 3, 'Rare Candy': 5}
@@ -1160,7 +1203,422 @@ def long_lists(game):
 		'TwistedSpoon': 'Digimental of Honesty',
 		'Escape Rope': 'Digimental of Sincerity', 'Good Rod': 'Digimental of Light', 'Magnet': 'Digimental of Kindness', 'Potion': 'Digimental of Friendship',
 		'DynamicPunch': 'Transcendent Sword', 'Curse': 'Transcendent Sword'})
-	return lists(game, lambda name: game.names.get(name, name))
+	return lists(game)
+
+
+def item_pc(game):
+	"""The list of items in the PC: scrolling, withdrawing and tossing."""
+	stock = ['REPEL', 'NUGGET', 'LEFTOVERS', 'EVERSTONE', 'TWISTEDSPOON', 'ESCAPE_ROPE']
+	names = ['Repel', 'Nugget', 'Leftovers', 'Everstone', 'TwistedSpoon', 'Escape Rope']
+	numbers = {name: 11 * i + 9 for i, name in enumerate(names)}
+	check = lambda *wanted: game.check_list(*wanted, numbers=numbers)
+	game.fill('PCItems', *zip(stock, numbers.values()))
+	game.fill('Items')
+	game.script('opentext', game.special('Special_PlayersHousePC'), 'closetext')
+	game.mash(lambda: game.cursor_at('Withdraw Item'), what='the PC menu')
+	game.tick(30)
+	game.press('a', after=120)
+	check(*names[:4])
+	for _ in range(4):
+		game.press('down', after=12)
+	check(*names[1:5])
+	game.press('a', after=40)
+	check(*names[1:4])
+	game.press('up', 'up', after=10)
+	game.press('a', after=60)
+	game.mash(lambda: game.cursor_at(game.names.get('TwistedSpoon', 'TwistedSpoon')), what='the list')
+	numbers['TwistedSpoon'] -= 3
+	check(*names[1:5])
+	for _ in range(3):
+		game.press('down', after=4)
+	game.tick(20)
+	check(*names[3:6], 'Cancel')
+	for button in 'up', 'down', 'up':
+		game.boy.button_press(button)
+		game.tick(90)
+		game.boy.button_release(button)
+		game.tick(20)
+	check(*names[:4])
+	game.press('b', after=90)
+	game.choose('Toss Item')
+	game.tick(120)
+	check(*names[:4])
+	game.press('a', after=60)
+	game.press('a', after=60)
+	game.mash(lambda: game.cursor_at('Yes'), what='the question')
+	check(names[0])
+	game.press('a', after=60)
+	game.mash(lambda: game.cursor_at(game.names.get('Repel', 'Repel')), what='the list')
+	numbers['Repel'] -= 1
+	check(*names[:4])
+	game.press('b', after=90)
+	game.press('b', after=90)
+	game.wait(game.ended)
+	return 'How many do you want to withdraw?', 'Withdrew 3', 'Repels weak Digimon for 100 steps.'
+
+
+def long_item_pc(game):
+	"""The same, with the longest names that are planned."""
+	if 'PlaceNarrowListName.got_name' not in game.sym:
+		return ()
+	game.names.update({'Nugget': 'Digimental of Friendship', 'Leftovers': 'Digimental of Reliability',
+		'Everstone': 'Digimental of Knowledge', 'TwistedSpoon': 'Digimental of Sincerity', 'Escape Rope': 'Digimental of Light'})
+	return item_pc(game)[2:]
+
+
+def mailbox(game):
+	"""The list of who sent mail, on top of the map: scrolling, reading and deleting."""
+	names = ['Gennai', 'WWWWWWW', 'Mimi', 'Joe', 'Izzy', 'Sora']
+	(bank, where), (_, after) = game.sym['sMailbox1'], game.sym['sMailbox2']
+	author, kind = (game.sym[f'sMailbox1{name}'][1] - where for name in ('Author', 'Type'))
+	game.boy.memory[bank, where - 1] = len(names)
+	for i, name in enumerate(names):
+		mail = [0] * (after - where)
+		mail[:3] = encode('Hi@')
+		mail[author:author + len(name) + 1] = encode(name + '@')
+		mail[kind] = ITEMS['FLOWER_MAIL']
+		game.boy.memory[bank, where + i * len(mail):where + (i + 1) * len(mail)] = mail
+	game.fill('Items')
+	game.script('opentext', game.special('Special_PlayersHousePC'), 'closetext')
+	game.mash(lambda: game.cursor_at('Withdraw Item'), what='the PC menu')
+	game.choose('Mail Box')
+	game.tick(60)
+	game.check_list(*names[:4])
+	for _ in range(4):
+		game.press('down', after=12)
+	game.check_list(*names[1:5])
+	game.press('up', after=12)
+	game.press('a', after=30)
+	game.snap('menu')
+	game.press('a', after=120)
+	game.snap('mail')
+	game.press('b', after=150)
+	game.check_list(*names[1:5])
+	game.choose('Joe')
+	game.choose('Put in Bag')
+	game.mash(lambda: game.cursor_at('Yes'), what='the question')
+	game.press('a', after=30)
+	game.mash(lambda: game.cursor_at('Izzy'), what='the list')
+	game.check_list('WWWWWWW', 'Mimi', 'Izzy', 'Sora')
+	for _ in range(2):
+		game.press('down', after=12)
+	game.check_list('Mimi', 'Izzy', 'Sora', 'Cancel')
+	for _ in range(6):
+		if game.ended():
+			break
+		game.press('b', after=90)
+	game.wait(game.ended)
+	return 'What do you want to do?',
+
+
+def main_menu(game):
+	"""The box for saving, then a reset, the main menu and Continue."""
+	game.poke('wPlayerName', *encode('WwMmWwM@'))
+	game.poke('wStatusFlags', game.get('wStatusFlags') | 1)
+	game.press('start', after=60)
+	game.choose('Save')
+	game.wait('save the game?')
+	game.tick(40)
+	box = ['Player *WwMmWwM', 'Badges', 'Digivice', 'Time']
+	game.check_rows(box)
+	game.press('a')
+	game.mash('the game.', what='saving')
+	game.tick(30)
+	game.mash(lambda: not game.box, what='the box to close')
+	game.reset()
+	choices = ['Continue', 'New Game', 'Options', 'Music Player']
+	clock = ['day', r'(Morning|Day|Evening|Night) +\d+:\d\d']
+	game.check_rows(choices + clock)
+	game.press('a', after=150)
+	game.check_rows(box)
+	game.press('b', after=90)
+	game.check_rows(choices + clock)
+	game.choose('Options')
+	game.tick(90)
+	game.press('b', after=90)
+	game.check_rows(choices + clock)
+	game.press('a', after=150)
+	game.press('a', after=60)
+	game.mash(game.on_map, what='the map')
+	game.tick(200)
+	return 'Would you like to save the game?', 'saved the game.'
+
+
+COLORS = [r'Red +Blue', r'Yellow +Green', r'White +Black', 'Pink']
+
+
+def cases(game):
+	"""The lists of wings and candies on top of the party, and the Apricorn Box on top of the bag."""
+	game.add('KIMERAMON', 40)
+	game.poke('wKeyItems', ITEMS['WING_CASE'], ITEMS['CANDY_JAR'], ITEMS['APRICORN_BOX'], 0)
+	game.poke('wWingAmounts', *sum(([(111 * i) >> 8, 111 * i & 0xff] for i in range(6)), []))
+	game.poke('wCandyAmounts', 5, 14, 23, 32, 0)
+	game.poke('wApricorns', *range(11, 78, 11))
+	game.press('start', after=60)
+	game.choose('Bag')
+	game.tick(90)
+	for _ in range(8):
+		if any('Wing Case' in row for row in game.screen_text()):
+			break
+		game.press('right', after=60)
+	wings = ['Health Wing', 'Muscle Wing', 'Resist Wing', 'Genius Wing', 'Clever Wing', 'Swift Wing']
+	numbers = dict(zip(wings, (0, 111, 222, 444, 555, 333)))
+
+	game.use('Wing Case', 'Kimeramon')
+	game.tick(60)
+	game.check_list(*wings[:5], numbers=numbers)
+	game.check_rows(['Swift Wing', 'Cancel', r'Raises Health\.'])
+	game.press('a', after=30)
+	game.check_rows([r"You don't have any\."])
+	game.press('a', after=60)
+	game.choose('Kimeramon')
+	game.tick(60)
+	for stat in 'Attack', 'Defense', r'Sp\.Atk', r'Sp\.Def', 'Speed':
+		game.press('down', after=20)
+		game.check_rows([f'Raises {stat}'])
+	game.press('down', after=20)
+	game.check_rows([r"Don't use\."])
+	game.press('up', 'up', after=20)
+	game.press('a', after=40)
+	game.check_rows([r'Use how many\?'])
+	game.press('a')
+	game.mash(lambda: game.cursor_at('Yes'), what='the question')
+	game.press('a')
+	game.mash(lambda: game.cursor_at('Kimeramon'), what='the party')
+	game.choose('Kimeramon')
+	game.tick(60)
+	numbers['Clever Wing'] -= 1
+	game.check_list(*wings[:5], numbers=numbers)
+	game.back('Wing Case')
+
+	game.use('Candy Jar', 'Kimeramon')
+	game.tick(60)
+	game.check_rows(['XS', 'S +', 'M', 'L', 'XL', 'Cancel', r'Gives 100 Exp\.'])
+	for amount in 800, 3000, 10000, 30000:
+		game.press('down', after=20)
+		game.check_rows([rf'Gives {amount} Exp\.'])
+	game.press('a', after=30)
+	game.check_rows([r"You don't have any\."])
+	game.press('a', after=60)
+	game.choose('Kimeramon')
+	game.tick(60)
+	game.press('a', after=40)
+	game.check_rows([r'Use how many\?'])
+	game.press('a')
+	game.mash(lambda: game.cursor_at('Kimeramon'), what='the party')
+	game.back('Candy Jar')
+
+	game.choose('Apricorn Box')
+	game.choose('Use')
+	game.tick(60)
+	game.check_rows(COLORS + ['×11 +×22', '×33 +×44', '×55 +×66', '×77'])
+	game.back('Apricorn Box')
+	game.leave()
+	return '1 will be applied. Proceed?',
+
+
+def apricorns(game):
+	"""Choosing some for Kurt, then the box with all of them where tiles for footprints are needed."""
+	names = [f'{color} Apricorn' for color in ('Red', 'Blue', 'Yellow', 'Green', 'White', 'Black', 'Pink')]
+	game.poke('wApricorns', *range(11, 78, 11))
+	game.go('KURTS_HOUSE', 4, 5)
+	before = game.map_looks()
+	game.script('opentext', game.special('Special_SelectApricornForKurt'), 'closetext')
+	game.mash(lambda: game.cursor_at(names[0]), what='the list')
+	game.tick(30)
+	game.check_list(*names[:4])
+	for i, name in enumerate(names):
+		game.check_list(*names[max(0, i - 3):max(4, i + 1)])
+		game.press('a', after=30)
+		game.mash(lambda: any('×01' in row for row in game.screen_text()), what='the number')
+		game.check_rows([f'│{name} *│'])
+		game.press('up', after=12)
+		game.check_rows([f'│{name} *│', r'×02'])
+		game.press('b', after=30)
+		game.mash(lambda: game.cursor_at(name), what='the list')
+		game.press('down', after=12)
+	game.check_rows(['Cancel'])
+	game.press('a', after=30)
+	game.mash(game.ended, what='the map')
+	game.tick(30)
+	game.same_map(before, 'the list')
+	game.go('ROUTE_32_COAST', 17, 50)
+	before = game.map_looks()
+	game.script('opentext', ('callasm', game.sym['ApricornBox']), 'closetext')
+	game.tick(60)
+	game.check_rows(COLORS)
+	game.press('a')
+	game.mash(game.ended, what='the map')
+	game.tick(30)
+	game.same_map(before, 'the Apricorn Box')
+	game.press('start', after=60)
+	game.choose('Save')
+	game.wait('save the game?')
+	game.tick(40)
+	game.check_rows(['Player', 'Badges', 'Time'])
+	game.press('b', after=90)
+	game.press('b', after=90)
+	game.same_map(before, 'the save box')
+	game.go('PLAYERS_HOUSE_2F', *game.home)
+	return ()
+
+
+def fruit_trees(game):
+	"""Picking three, two, and one that is the last with room in the box."""
+	game.poke('wKeyItems', ITEMS['APRICORN_BOX'], 0)
+	game.poke('wApricorns', 0, 0, 0, 0, 0, 0, 98)
+	bank, start = game.sym['GetFruitTreeCount']
+	code = game.boy.memory[bank, start:start + 5]  # ld a, 3 / call RandomRange
+	if code[:3] != [0x3e, 3, 0xcd]:
+		raise Failure('GetFruitTreeCount has changed')
+	for x, count in (29, 3), (28, 2), (27, 3):
+		game.go('ROUTE_42', x, 17)
+		game.press('up', after=30)
+		if count == 2:  # once is enough, as the game's clock runs on a lot each time
+			before = game.map_looks()
+		game.boy.memory[bank, start:start + 5] = [0x3e, count - 1, 0, 0, 0]
+		game.press('a')
+		game.mash(lambda: not game.box, what='the message to close')
+		game.boy.memory[bank, start:start + 5] = code
+		game.tick(30)
+		if count == 2:
+			game.same_map(before, 'the tree')
+	game.go('PLAYERS_HOUSE_2F', *game.home)
+	return [text for name, count, some in (('Yellow', 'three', 's'), ('Green', 'two', 's'), ('Pink', 'a', '')) for text in (
+		f"Hey! It's {name} Apricorn!", f'Obtained {count}', f' {name} Apricorn{some}!', f'put the {name} Apricorn{some} in the Apricorn Box.')]
+
+
+def reset_clock(game):
+	"""The day and time have to be set again after the clock has been off for too long."""
+	game.press('start', after=60)
+	game.choose('Save')
+	game.mash('saved the game.', what='saving')
+	game.tick(30)
+	game.mash(lambda: not game.box, what='the box to close')
+	bank, flags = game.sym['sRTCStatusFlags']
+	game.boy.hook_register(*game.sym['CheckRTCStatus'], lambda _: game.boy.memory.__setitem__((bank, flags), 0x80), None)
+	try:
+		game.reset()
+		game.check_rows(['Continue', 'Music Player', 'Time not set'])
+		game.press('a', after=150)
+		game.check_rows(['Player', 'Badges', r'Time +\?\?\?'])
+		game.press('a', after=60)
+		game.mash('Cancel:', what='the time')
+		game.tick(60)
+		game.check_rows([r'day +\d+:\d\d [AP]M'])
+		for _ in range(8):
+			game.press('up', after=20)
+		game.press('right', after=20)
+		game.press('down', after=30)
+		game.check_rows([r'day +\d+:\d\d [AP]M'])
+		game.press('b', after=90)
+		game.check_rows(['Continue', 'Music Player', 'Time not set'])
+		game.press('a', after=150)
+		game.press('a', after=60)
+		game.mash('Cancel:', what='the time')
+		game.tick(60)
+		game.press('a')
+		game.mash(lambda: game.cursor_at('Yes'), what='the question')
+		game.press('a', after=60)
+	finally:
+		game.boy.hook_deregister(*game.sym['CheckRTCStatus'])
+		game.boy.memory[bank, flags] = 0
+	game.mash(game.on_map, what='the map')
+	game.tick(200)
+	return 'Please reset the time. Set with the Control Pad. Confirm: A Button Cancel: B Button Is this OK?',
+
+
+def clock(game):
+	"""Setting the day, then the time as in the introduction."""
+	game.script('opentext', game.special('Special_SetDayOfWeek'), 'closetext')
+	game.wait('What day is it?')
+	days = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday']
+	game.tick(30)
+	for day in days:
+		game.check_rows([day])
+		game.press('up', after=30)
+	for _ in range(4):
+		game.press('down', after=30)
+	game.press('a', after=30)
+	game.mash(lambda: game.cursor_at('Yes'), what='the question')
+	game.press('a')
+	game.wait(game.ended)
+	game.tick(30)
+	game.script(('callasm', game.sym['InitClock']), 'reloadmap')
+	game.mash('What time is it?')
+	game.tick(60)
+	game.check_rows(["Day +10 o'clock"])
+	for shown in "Day +9 o'clock", "Morning +8 o'clock":
+		game.press('down', after=30)
+		game.check_rows([shown])
+	for _ in range(12):
+		game.press('up', after=30)
+	game.check_rows(["Evening +8 o'clock"])
+	game.press('a', after=60)
+	game.wait('How many minutes?')
+	game.tick(30)
+	game.check_rows(['0 min.'])
+	game.press('down', after=30)
+	game.check_rows(['59 min.'])
+	game.press('a')
+	game.mash(lambda: game.cursor_at('Yes'), what='the question')
+	game.press('a')
+	game.mash(game.ended, what='the map')
+	return 'Wednesday, is it?', 'How many minutes?'
+
+
+def card(game):
+	"""The pages of the trainer card."""
+	game.poke('wPlayerName', *encode('WwMmWwM@'))
+	game.poke('wStatusFlags', game.get('wStatusFlags') | 1)
+	game.poke('wBattlePoints', 0x04, 0xd2)
+	game.press('start', after=60)
+	game.on_card = True
+	game.choose('WwMmWwM')
+	game.tick(120)
+	top = ['Name/ *WwMmWwM', r'№\. *\d{5}', 'Money +¥']
+	bottom = [r'Digivice +\d', r'Play Time +\d+[: ]\d\d', 'Battle Pts +1234', 'Badges *▶']
+	game.check_rows(top + bottom)
+	for page in range(2):
+		game.press('right', after=120)
+		game.check_rows(top)
+	game.press('left', after=120)
+	game.press('b', after=120)
+	game.poke('wStatusFlags', game.get('wStatusFlags') & ~1)
+	game.poke('wBattlePoints', 0, 0)
+	game.choose('WwMmWwM')
+	game.tick(120)
+	game.check_rows(top + bottom[1:2] + bottom[3:])
+	game.press('b', after=120)
+	game.on_card = False
+	game.leave()
+	return ()
+
+
+def naming(game):
+	"""The questions above the letters, and a Digimon with the longest name that is planned."""
+	for special, prompt in ('SpecialNameRival', "Rival's name?"), ('SpecialTrendyPhrase', "What's trendy?"):
+		game.script('opentext', game.special(special), 'closetext')
+		game.tick(150)
+		game.check_rows([prompt])
+		game.press('a', after=30)
+		game.check_rows([prompt])
+		game.press('start', after=40)
+		game.press('a')
+		game.wait(game.ended, what='the map')
+		game.tick(60)
+	game.names['Nyokomon'] = 'HerculesKabuterimon'
+	game.add('NYOKOMON', 1, Happiness=0)
+	game.poke('wPartyMon1IsEgg', game.get('wPartyMon1IsEgg') | 0x40)
+	game.script(('callasm', game.sym['OverworldHatchEgg']))
+	game.mash('nickname')
+	game.mash(lambda: game.cursor_at('Yes'), what='the question')
+	game.press('a', after=150)
+	game.check_rows([game.names['Nyokomon'], '/'])
+	game.press('start', after=40)
+	game.press('a')
+	game.wait(game.ended, 900, 'the map')
+	return 'nickname',
 
 
 def long_party(game):
@@ -1580,13 +2038,14 @@ def screens(game):
 	return 'Choose a Digimon.', 'Back on the map, safe and sound.',
 
 
-SCENARIOS = [intro, speeds, paragraphs, sign, yes_no, mart, items, phone, pokegear, pc, save, egg, bag, lists, long_lists, moves, party, long_party, summary, wild, win, faint, trainer, large_pictures, picture,
+SCENARIOS = [intro, speeds, paragraphs, sign, yes_no, mart, items, phone, pokegear, pc, save, egg, bag, lists, long_lists, item_pc, long_item_pc, mailbox, main_menu, reset_clock, clock, card, naming, cases, apricorns, fruit_trees, moves, party, long_party, summary, wild, win, faint, trainer, large_pictures, picture,
 	center, screens]
 
 
 def run(game, scenario, delay=0):
 	"""Play one scenario and check that the map is as it was."""
 	record = game.record = Record()
+	game.on_card = False
 	if scenario is intro:
 		record = game.record = game.intro
 	game.load()

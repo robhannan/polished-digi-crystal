@@ -307,6 +307,9 @@ ClearPCItemScreen:
 	hlcoord 0, 12
 	lb bc, 4, 18
 	call Textbox
+	; No part of the map is left on screen, and its tiles will be loaded again.
+	lb bc, $00, 5
+	farcall InitNarrowListNames
 	call ApplyAttrAndTilemapInVBlank
 	jmp SetDefaultBGPAndOBP ; load regular palettes?
 
@@ -588,11 +591,11 @@ PCItemsJoypad:
 	db 1 ; default option
 
 .MenuData2:
-	db %10110000
-	db 4, 8 ; rows/cols?
+	db %10110001
+	db 4, 10 ; rows/cols?
 	db 2 ; horizontal spacing?
 	dbw 0, wNumPCItems
-	dba PlaceMenuItemName
+	dba PlaceMenuNarrowItemName
 	dba PlaceMenuItemQuantity
 	dba UpdateItemDescription
 

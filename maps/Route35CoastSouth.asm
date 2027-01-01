@@ -51,8 +51,8 @@ GenericTrainerBird_keeperBryan:
 	para "Try catching them with Kurt's"
 	line "Fast Ball."
 
-	para "Whenever I find a Wht Apricorn,"
-	line "I take it to Kurt."
+	para "Whenever I find a White"
+	line "Apricorn, I take it to Kurt."
 
 	para "He turns it into a custom Ball."
 	done

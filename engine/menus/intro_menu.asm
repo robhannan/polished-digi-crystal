@@ -344,15 +344,16 @@ Continue:
 
 	call LoadStandardMenuHeader
 	call DisplaySaveInfoOnContinue
+	call CopyTilemapAtOnce
 	ld a, TRANSFER_TILEMAP
 	ldh [hBGMapMode], a
 	ld c, 20
 	call DelayFrames
 	call ConfirmContinue
-	jmp c, CloseWindow
+	jr c, .cancel
 	call WarnVBA
 	call Continue_CheckRTC_RestartClock
-	jmp c, CloseWindow
+	jr c, .cancel
 	call Continue_CheckEGO_ResetInitialOptions
 	call .PrepareMap
 	ld a, $8
@@ -368,6 +369,10 @@ Continue:
 	farcall JumpRoamMons
 	farcall ClockContinue ; time-related
 	jmp FinishContinueFunction
+
+.cancel
+	call ExitMenu
+	jmp BlackOutScreen
 
 .PrepareMap:
 	; Clear the request in WRAM. Until the rebuilt map is saved, a reset
@@ -414,6 +419,9 @@ Continue:
 	ld a, [wMapGroup]
 	cp GROUP_POKECENTER_2F
 	ret nz
+	push bc
+	call BlackOutScreen
+	pop bc
 	ld hl, .GoDownstairsText
 	bit STATUSFLAGS3_RELOCATED_RETURN_WARP_F, b
 	jmp z, PrintText
@@ -470,6 +478,7 @@ ConfirmContinue:
 WarnVBA:
 	farcall CheckVBA
 	ret z
+	call BlackOutScreen
 if !DEF(DEBUG)
 	ld hl, .WarnVBAText
 	jmp PrintText
@@ -541,14 +550,14 @@ DisplaySaveInfoOnSave:
 
 DisplayNormalContinueData:
 	call Continue_LoadMenuHeader
-	call Continue_DisplayBadgesDexPlayerName
+	call Continue_DisplayBadgesDex
 	call Continue_PrintGameTime
 	call LoadFrame
 	jmp UpdateSprites
 
 DisplayContinueDataWithRTCError:
 	call Continue_LoadMenuHeader
-	call Continue_DisplayBadgesDexPlayerName
+	call Continue_DisplayBadgesDex
 	call Continue_UnknownGameTime
 	call LoadFrame
 	jmp UpdateSprites
@@ -557,46 +566,54 @@ Continue_LoadMenuHeader:
 	xor a
 	assert NO_BG_MAP_TRANSFER == 0
 	ldh [hBGMapMode], a
-	ld hl, .MenuDataHeader_Dex
-	ld a, [wStatusFlags]
-	bit STATUSFLAGS_POKEDEX_F, a
-	jr nz, .pokedex_header
-	ld hl, .MenuDataHeader_NoDex
-
-.pokedex_header
+	ld hl, .MenuDataHeader
 	call _OffsetMenuDataHeader
 	call MenuBox
-	jmp PlaceVerticalMenuItems
+	call MenuBoxCoord2Tile
+	decoord 1, 2, 0
+	add hl, de
+	ld de, .Labels
+	ld b, NARROW_MAP_TILE
+	ld a, [wStatusFlags]
+	bit STATUSFLAGS_POKEDEX_F, a
+	jr nz, .pokedex
+	ld de, .Labels_NoDex
+.pokedex
+	call PlaceMenuLabels
+	call MenuBoxCoord2Tile
+	decoord 1, 8, 0
+	add hl, de
+	ld de, .Time
+	lb bc, NARROW_MAP_TILE_2, 3
+	call PlaceMenuLabel
+	call MenuBoxCoord2Tile
+	decoord 8, 2, 0
+	add hl, de
+	ld de, .Player
+	lb bc, NARROW_MAP_TILE_2 + 3, 6
+	jmp PlaceMenuLabel
 
-.MenuDataHeader_Dex:
+.MenuDataHeader:
 	db MENU_BACKUP_TILES
 	menu_coords 0, 0, 15, 9
-	dw .MenuData2_Dex
+	dw NULL
 	db 1 ; default option
 
-.MenuData2_Dex:
-	db $00 ; flags
-	db 4 ; items
-	db "Player@"
-	db "Badges@"
-	db "Digivice@"
+.Labels:
+	db 4, "Player@"
+	db 4, "Badges@"
+	db 5, "Digivice@"
+	db 0
+.Labels_NoDex:
+	db 4, "Player@"
+	db 4, "Badges@"
+	db 0
+.Time:
 	db "Time@"
+.Player:
+	db "<PLAYER>@"
 
-.MenuDataHeader_NoDex:
-	db MENU_BACKUP_TILES
-	menu_coords 0, 0, 15, 9
-	dw .MenuData2_NoDex
-	db 1 ; default option
-
-.MenuData2_NoDex:
-	db $00 ; flags
-	db 4 ; items
-	db "Player <PLAYER>@"
-	db "Badges@"
-	db " @"
-	db "Time@"
-
-Continue_DisplayBadgesDexPlayerName:
+Continue_DisplayBadgesDex:
 	call MenuBoxCoord2Tile
 	push hl
 	decoord 13, 4, 0
@@ -608,16 +625,7 @@ Continue_DisplayBadgesDexPlayerName:
 	add hl, de
 	call Continue_DisplayPokedexNumCaught
 	pop hl
-	push hl
-	decoord 8, 2, 0
-	add hl, de
-	ld de, .Player
-	rst PlaceString
-	pop hl
 	ret
-
-.Player:
-	db "<PLAYER>@"
 
 Continue_PrintGameTime:
 	decoord 9, 8, 0

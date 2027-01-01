@@ -351,7 +351,6 @@ INCLUDE "engine/pokemon/abilities.asm"
 
 SECTION "Crystal Features 2", ROMX
 
-INCLUDE "engine/events/kurt.asm"
 INCLUDE "engine/gfx/player_gfx.asm"
 INCLUDE "engine/events/unown_walls.asm"
 INCLUDE "engine/events/buena.asm"
@@ -380,6 +379,7 @@ INCLUDE "engine/pokegear/phone.asm"
 INCLUDE "engine/pokegear/pokegear.asm"
 INCLUDE "engine/events/fish.asm"
 INCLUDE "engine/games/slot_machine.asm"
+INCLUDE "engine/events/kurt.asm"
 
 
 SECTION "Phone Scripts", ROMX

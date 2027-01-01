@@ -8,14 +8,14 @@ MainMenu:
 	ld [wGameTimerPaused], a
 	call MainMenu_GetWhichMenu
 	ld [wWhichIndexSet], a
-	call MainMenu_PrintCurrentTimeAndDay
 	ld hl, .MenuDataHeader
 	call LoadMenuHeader
 	call MainMenuJoypadLoop
-	call CloseWindow
+	push af
+	call ExitMenu
+	call BlackOutScreen
+	pop af
 	ret c
-	ld a, '<BLACK>'
-	call FillTileMap
 	ld a, [wMenuSelection]
 	ld hl, .Jumptable
 	call JumpTable
@@ -31,7 +31,7 @@ MainMenu:
 	db $80 ; flags
 	db 0 ; items
 	dw MainMenuItems
-	dw PlaceMenuStrings
+	dw .PlaceString
 	dw .Strings
 
 .Strings:
@@ -40,6 +40,24 @@ MainMenu:
 	db "New Game+@"
 	db "Options@"
 	db "Music Player@"
+
+.PlaceString:
+	push de
+	ld a, [wMenuSelection]
+	ld bc, MAIN_MENU_LABEL_CELLS
+	ld hl, MAIN_MENU_LABEL_TILE
+	rst AddNTimes
+	ld b, l
+	push bc
+	ld hl, .Strings
+	ld a, [wMenuSelection]
+	call GetNthString
+	ld d, h
+	ld e, l
+	pop bc
+	ld c, MAIN_MENU_LABEL_CELLS
+	pop hl
+	jmp PlaceMenuLabel
 
 .Jumptable:
 	dw MainMenu_Continue
@@ -54,6 +72,7 @@ MainMenu:
 	const MAINMENU_ITEM_NEW_GAME_PLUS ; 2
 	const MAINMENU_ITEM_OPTION        ; 3
 	const MAINMENU_ITEM_MUSIC_PLAYER  ; 4
+DEF NUM_MAINMENU_ITEMS EQU const_value
 
 MainMenuItems:
 ; MAINMENU_MENU_NEW_GAME
@@ -103,8 +122,13 @@ MainMenu_GetWhichMenu:
 
 MainMenuJoypadLoop:
 	call SetUpMenu
-.loop
+	call MainMenu_PlaceTimeBox
 	call MainMenu_PrintCurrentTimeAndDay
+	call CopyTilemapAtOnce
+	ld a, TRANSFER_TILEMAP
+	ldh [hBGMapMode], a
+.loop
+	call MainMenu_UpdateTime
 	ld a, [w2DMenuFlags1]
 	set 5, a
 	ld [w2DMenuFlags1], a
@@ -124,26 +148,10 @@ MainMenuJoypadLoop:
 	scf
 	ret
 
-MainMenu_PrintCurrentTimeAndDay:
+MainMenu_PlaceTimeBox:
 	ld a, [wSaveFileExists]
 	and a
 	ret z
-	xor a
-	assert NO_BG_MAP_TRANSFER == 0
-	ldh [hBGMapMode], a
-	call .PlaceBox
-	ld hl, wOptions1
-	ld a, [hl]
-	push af
-	set NO_TEXT_SCROLL, [hl]
-	call .PlaceTime
-	pop af
-	ld [wOptions1], a
-	ld a, TRANSFER_TILEMAP
-	ldh [hBGMapMode], a
-	ret
-
-.PlaceBox:
 	call CheckRTCStatus
 	and $80
 	jmp nz, SpeechTextbox
@@ -151,7 +159,21 @@ MainMenu_PrintCurrentTimeAndDay:
 	lb bc, 2, 18
 	jmp Textbox
 
-.PlaceTime:
+MainMenu_UpdateTime:
+; Print the time again if it isn't the same minute anymore.
+	ld a, [wSaveFileExists]
+	and a
+	ret z
+	ldh a, [hMinutes]
+	push af
+	call MainMenu_GetTime
+	pop bc
+	ldh a, [hMinutes]
+	cp b
+	ret z
+	; fallthrough
+
+MainMenu_PrintCurrentTimeAndDay:
 	ld a, [wSaveFileExists]
 	and a
 	ret z
@@ -159,6 +181,32 @@ MainMenu_PrintCurrentTimeAndDay:
 	and $80
 	jr nz, .PrintTimeNotSet
 
+	call MainMenu_GetTime
+	call GetWeekday
+	ld d, a
+	hlcoord 1, 15
+	lb bc, MAIN_MENU_LABEL_TILE + MAIN_MENU_LABEL_CELLS * NUM_MAINMENU_ITEMS, 6
+	farcall PlaceNarrowWeekday
+	ldh a, [hHours]
+	ld c, a
+	hlcoord 1, 16
+	farcall PrintNarrowHour
+	ld a, ':'
+	ld [hli], a
+	ld de, hMinutes
+	lb bc, PRINTNUM_LEADINGZEROS | 1, 2
+	jmp PrintNum
+
+.PrintTimeNotSet:
+	hlcoord 1, 14
+	ld de, .TimeNotSet
+	lb bc, MAIN_MENU_LABEL_TILE + MAIN_MENU_LABEL_CELLS * NUM_MAINMENU_ITEMS, 7
+	jmp PlaceMenuLabel
+
+.TimeNotSet:
+	db "Time not set@"
+
+MainMenu_GetTime:
 ;; kroc - NoRTC patch
 ;; to get the main menu to show the correct time of the save,
 ;; we need to pull the backed-up RTC time from the save file
@@ -173,28 +221,7 @@ MainMenu_PrintCurrentTimeAndDay:
 	rst CopyBytes
 	call CloseSRAM
 .using_rtc
-
-	call UpdateTime
-	bccoord 1, 15
-	call TextCommand_DAY
-	decoord 4, 16
-	ldh a, [hHours]
-	ld c, a
-	farcall PrintHour
-	ld a, ':'
-	ld [hli], a
-	ld de, hMinutes
-	lb bc, PRINTNUM_LEADINGZEROS | 1, 2
-	jmp PrintNum
-
-.PrintTimeNotSet:
-	hlcoord 1, 14
-	ld de, .TimeNotSet
-	rst PlaceString
-	ret
-
-.TimeNotSet:
-	db "Time not set@"
+	jmp UpdateTime
 
 MainMenu_NewGame:
 	farjp NewGame

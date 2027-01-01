@@ -79,6 +79,7 @@ PickApricornScript:
 	readmem wCurFruit
 	giveapricorn ITEM_FROM_MEM, 3
 	iffalsefwd .try_two
+	pluralize wStringBuffer3
 	promptbutton
 	farwritetext _ObtainedThreeFruitText
 	callasm .ShowApricornIcon
@@ -87,6 +88,7 @@ PickApricornScript:
 	readmem wCurFruit
 	giveapricorn ITEM_FROM_MEM, 2
 	iffalsefwd .try_one
+	pluralize wStringBuffer3
 	promptbutton
 	farwritetext _ObtainedTwoFruitText
 	callasm .ShowApricornIcon

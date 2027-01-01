@@ -49,6 +49,7 @@ endc
 	hlcoord 10, 10
 	ld [hl], '▼'
 	call DisplayHourOClock
+	call CopyTilemapAtOnce
 	ld c, 10
 	call DelayFrames
 .SetHourLoop:
@@ -67,8 +68,8 @@ endc
 	ld [hl], '▲'
 	hlcoord 15, 10
 	ld [hl], '▼'
-	hlcoord 12, 9
 	call DisplayMinutesWithMinString
+	call CopyTilemapAtOnce
 	ld c, 10
 	call DelayFrames
 .SetMinutesLoop:
@@ -132,10 +133,6 @@ SetHour:
 	ld [hl], a
 
 .okay
-	hlcoord 2, 9
-	ld a, ' '
-	ld bc, 17
-	rst ByteFill
 	call DisplayHourOClock
 	call ApplyTilemapInVBlank
 	and a
@@ -146,19 +143,21 @@ SetHour:
 	ret
 
 DisplayHourOClock:
-	hlcoord 1, 9
-	push hl
 	ld a, [wInitHourBuffer]
 	ld [wStringBuffer2 + 1], a
 	ld c, a
-	ld e, l
-	ld d, h
-	call PrintHour
+	hlcoord 4, 9
+	; Don't change the tiles of the last hour while they are on screen.
+	and 1
+	ld b, CLOCK_LABEL_TILE
+	jr z, .got_tile
+	ld b, CLOCK_LABEL_TILE + 8
+.got_tile
+	call PrintNarrowHour
 	inc hl
 	ld de, String_oclock
-	rst PlaceString
-	pop hl
-	ret
+	ld c, 4
+	jmp PlaceMenuLabel
 
 SetMinutes:
 	ldh a, [hJoyPressed]
@@ -196,11 +195,6 @@ SetMinutes:
 	inc a
 	ld [hl], a
 .finish_dpad
-	hlcoord 12, 9
-	ld a, ' '
-	ld bc, 7
-	rst ByteFill
-	hlcoord 12, 9
 	call DisplayMinutesWithMinString
 	call ApplyTilemapInVBlank
 	and a
@@ -213,11 +207,13 @@ DisplayMinutesWithMinString:
 	ld de, wInitMinuteBuffer
 	ld a, [de]
 	ld [wStringBuffer2 + 2], a
-	call PrintTwoDigitNumberRightAlign
+	hlcoord 13, 9
+	lb bc, 1, 2
+	call PrintNum
 	inc hl
 	ld de, String_min
-	rst PlaceString
-	ret
+	lb bc, CLOCK_LABEL_TILE, 2
+	jmp PlaceMenuLabel
 
 PrintTwoDigitNumberRightAlign:
 	push hl
@@ -318,7 +314,6 @@ Special_SetDayOfWeek:
 	ld [hl], '▲'
 	hlcoord 14, 6
 	ld [hl], '▼'
-	hlcoord 10, 5
 	call .PlaceWeekdayString
 	call ApplyTilemap
 	ld c, 10
@@ -384,71 +379,30 @@ Special_SetDayOfWeek:
 	ld [hl], a
 
 .finish_dpad
-	xor a
-	assert NO_BG_MAP_TRANSFER == 0
-	ldh [hBGMapMode], a
-	hlcoord 10, 4
-	lb bc, 2, 9
-	call ClearBox
-	hlcoord 10, 5
 	call .PlaceWeekdayString
 	call ApplyTilemapInVBlank
 	and a
 	ret
 
 .PlaceWeekdayString:
-	push hl
 	ld a, [wTempDayOfWeek]
-	ld e, a
-	ld d, 0
-	ld hl, .WeekdayStrings
-	add hl, de
-	add hl, de
-	ld a, [hli]
-	ld d, [hl]
-	ld e, a
-	pop hl
-	rst PlaceString
-	ret
-
-.WeekdayStrings:
-	dw .Sunday
-	dw .Monday
-	dw .Tuesday
-	dw .Wednesday
-	dw .Thursday
-	dw .Friday
-	dw .Saturday
-	dw .Sunday
-
-.Sunday:    db " Sunday@"
-.Monday:    db " Monday@"
-.Tuesday:   db " Tuesday@"
-.Wednesday: db "Wednesday@"
-.Thursday:  db "Thursday@"
-.Friday:    db " Friday@"
-.Saturday:  db "Saturday@"
+	ld d, a
+	farcall CopyWeekdayString
+	hlcoord 11, 5
+	ld de, wStringBuffer3
+	; Don't change the tiles of the last one while they are on screen.
+	lb bc, NARROW_MAP_TILE, 7
+	ld a, [hl]
+	cp b
+	jr nz, .got_tile
+	ld b, NARROW_MAP_TILE + 7
+.got_tile
+	farjp PlaceCenteredLabel
 
 .WhatDayIsItText:
 	; What day is it?
 	text_farend _OakTimeWhatDayIsItText
 .ConfirmWeekdayText:
-	text_asm
-	ld a, [wTextboxFlags]
-	push af
-	xor a ; no delay
-	ld [wTextboxFlags], a
-	ld hl, wStringBuffer3
-	call .PlaceWeekdayString
-	ld a, '@'
-	ld [bc], a
-	pop af
-	ld [wTextboxFlags], a
-	bccoord 1, 14
-	ld hl, .IsIt
-	ret
-
-.IsIt:
 	text_ram wStringBuffer3
 	; , is it?
 	text_farend _OakTimeIsItText
@@ -548,6 +502,27 @@ PrintHour:
 	ld [wTextDecimalByte], a
 	ld de, wTextDecimalByte
 	jmp PrintTwoDigitNumberRightAlign
+
+PrintNarrowHour::
+; Print the time of day in four cells at hl, with bank 1 tiles from b onwards, and
+; then hour c. Advances b, and leaves hl after the number.
+	push bc
+	call GetTimeOfDayString
+	ld c, 4
+	call PlaceMenuLabel
+	ld d, b
+	pop bc
+	ld b, d
+	push bc
+	ld de, 5
+	add hl, de
+	call AdjustHourForAMorPM
+	ld [wTextDecimalByte], a
+	ld de, wTextDecimalByte
+	lb bc, 1, 2
+	call PrintNum
+	pop bc
+	ret
 
 PrintHourColonMinute:
 	ld a, [wInitHourBuffer]

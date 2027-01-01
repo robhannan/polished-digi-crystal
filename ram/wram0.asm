@@ -1547,3 +1547,4 @@ wNarrowDescriptionIsNew:: db ; whether the cells of a description aren't on scre
 ; were used last come first.
 wNarrowListNames:: ds MAX_NARROW_LIST_NAMES * NARROW_LIST_NAME_ENTRY
 wNarrowListNameCount:: db
+wNarrowListNameCells:: db ; how wide they are, and bit 7 if their tiles are in bank 1
