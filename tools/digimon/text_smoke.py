@@ -1369,6 +1369,17 @@ def open_start_menu(game, entries, first=2):
 	return rows
 
 
+def menu_pixels(game):
+	return game.boy.screen.ndarray[:, 80:, :3].copy()
+
+
+def same_menu(game, before, what):
+	"""Every entry has to be back, pixel for pixel."""
+	changed = (menu_pixels(game) != before).any(axis=(1, 2))
+	if changed.any():
+		game.record.error('menu changed', f'after {what}, from line {changed.argmax()}', game.boy.screen.image)
+
+
 def start_menu(game):
 	"""The menu on maps of every kind, with the boxes that go on top of it, and back from every screen."""
 	game.add('KIMERAMON', 40)
@@ -1382,12 +1393,15 @@ def start_menu(game):
 		for _ in START_MENU:
 			game.press('down', after=8)
 		game.point_at('Save', 'up')
+		game.tick(20)
+		before = menu_pixels(game)
 		game.switch('a', lambda: game.cursor_at('Yes'), 'opening the save box')
 		game.snap('save')
 		game.check_rows(['Player *WwMmWwM', 'Badges', 'Digivice', 'Time', 'save', 'the game'])
 		game.switch('b' if x % 2 else 'down', lambda: game.cursor_at('Save') or game.cursor_at('No'), 'answering')
 		if game.cursor_at('No'):
 			game.switch('a', lambda: game.cursor_at('Save'), 'refusing to save')
+		same_menu(game, before, 'refusing to save')
 		game.switch('b', lambda: not game.cursor_at(''), 'closing the menu')
 		game.tick(30)
 	game.go('PLAYERS_HOUSE_2F', *game.home)
@@ -1410,12 +1424,20 @@ def short_start_menu(game):
 	"""The entries move up when some are missing, which puts others between the save box and its message."""
 	def check(entries, first=2):
 		open_start_menu(game, entries, first)
-		game.choose('Quit' if 'Quit' in entries else 'Save', 'up')
-		game.mash(lambda: game.cursor_at('Yes'), what='the question')
-		game.tick(20)
-		game.snap(entries[0])
-		game.press('b', after=40)
-		game.check_rows(entries)
+		asking = 'Quit' if 'Quit' in entries else 'Save'
+		for answer in 'b', 'a':
+			game.point_at(asking, 'up')
+			game.tick(20)
+			before = menu_pixels(game)
+			game.press('a')
+			game.mash(lambda: game.cursor_at('Yes'), what='the question')
+			game.tick(20)
+			game.snap(entries[0])
+			if answer == 'a':
+				game.press('down', after=20)
+			game.switch(answer, lambda: game.cursor_at(asking), f'answering No to {asking}')
+			same_menu(game, before, asking)
+			game.check_rows(entries)
 		game.press('b', after=40)
 	game.poke('wPlayerName', *encode('WwMmWwM@'))
 	flags, contest = game.get('wStatusFlags'), game.get('wStatusFlags2')
