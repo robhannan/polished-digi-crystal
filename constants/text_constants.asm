@@ -66,8 +66,22 @@ DEF MART_LABEL_TILES EQU 5
 
 ; Bank 1 tiles that no map shows, for a box on top of the map along with a message.
 ; The tiles in between are footprints on beaches.
-DEF NARROW_MAP_TILE    EQU $e1 ; to $ef
+DEF NARROW_MAP_TILE    EQU $e1 ; to $f0
 DEF NARROW_MAP_TILE_2  EQU $f7 ; to $ff
+
+; The start menu shares them with the save box, which covers columns 0 to 15 of rows 0 to
+; 9, and the lines of the message below. Entries that are still in sight then have tiles
+; that neither of those draws in. Both boxes have the name of the player in the same ones.
+DEF START_MENU_LINE_TILE   EQU NARROW_TEXT_TILE ; to $cf, where the save box or a message go
+DEF START_MENU_GEAR_TILE   EQU $dd ; to $e2, the last 2 of which are beside the save box
+DEF START_MENU_ROW_10_TILE EQU $e1 ; to $e4, for a short entry between the save box and the message
+DEF SAVE_BOX_LABEL_TILE    EQU $e5 ; to $f0
+DEF SAVE_BOX_TIME_TILE     EQU NARROW_MAP_TILE_2 ; to $f9
+DEF PLAYER_NAME_TILE       EQU NARROW_MAP_TILE_2 + 3 ; to $ff
+DEF PLAYER_NAME_CELLS      EQU 6
+; During a contest there's no save box, but a message can come up below row 11.
+DEF CONTEST_MENU_TILE      EQU NARROW_MAP_TILE ; to $ee
+DEF CONTEST_QUIT_TILE      EQU NARROW_MAP_TILE_2 ; to $f9
 ; The maps that have a PC leave these free too. The names of who sent mail go there.
 DEF NARROW_MAIL_TILE   EQU $80 ; to $a2
 DEF NARROW_MAIL_CELLS  EQU 7

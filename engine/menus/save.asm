@@ -28,8 +28,7 @@ SaveMenu:
 	ret
 
 .refused
-	call ExitMenu
-	call CopyTilemapAtOnce
+	; The start menu needs the tiles of the message, and closes this.
 	scf
 	ret
 
