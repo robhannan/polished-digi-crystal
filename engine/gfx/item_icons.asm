@@ -188,6 +188,9 @@ PrintOverworldItemIcon:
 	inc a
 	ld [hli], a
 	inc a
+	; These cells shouldn't look like line tiles, which can only go in certain columns.
+	assert '▲' + 3 - (16 - TEXTBOX_INNERX) != NARROW_PIC_TEXT_TILE
+	assert '▲' + 3 - (16 - TEXTBOX_INNERX) != NARROW_PIC_TEXT_TILE + TEXTBOX_INNERW
 	hlcoord 16, 14
 	ld [hli], a
 	inc a

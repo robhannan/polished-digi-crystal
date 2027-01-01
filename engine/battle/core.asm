@@ -7878,7 +7878,14 @@ GetFrontpicOrGhostpic:
 
 .not_ghost_battle
 	ld de, vTiles2
+	; The pop-up of an ability uses the tiles of the last animation frames.
+	ld a, [wInAbility]
+	and a
+	jr nz, .still
 	farjp PrepareAnimatedFrontpic
+
+.still
+	farjp GetFrontpic
 
 GetFrontpic_DoAnim:
 	ldh a, [hBattleTurn]

@@ -1028,6 +1028,85 @@ def trainer(game):
 	return 'wants to battle!', "Prof.Oak's Digimon Talk! Please tune in next time!", 'for winning!'
 
 
+def large_pictures(game):
+	"""Magmortar and Clodsire, whose front pictures have the most animation tiles, while text is on screen."""
+	magmortar = MONS['MAGMORTAR']
+	speech = game.sym['InitialRadioText1'][1]
+	game.add('MAGMORTAR', 90, ['BITE', 'LEER'])
+	(bank, start), (_, end) = game.sym['wOTPartyMon1'], game.sym['wOTPartyMon2']
+
+	def change_party(_):
+		"""A team of Ditto, with Imposter, and a Magmortar that hides behind a Substitute."""
+		first = game.boy.memory[bank, start:end]
+		game.poke('wOTPartyCount', 2, MONS['DITTO'], magmortar & 0xff, 0xff)
+		game.poke('wOTPartyMon2', *first)
+		game.poke('wOTPartyMonNicknames', *encode('Ditto@@@@@@Magmortar@@'))
+		for slot, species, move, hp, ability in (1, MONS['DITTO'], 'LEER', 1, 0x60), (2, magmortar, 'SUBSTITUTE', 200, 0):
+			mon = f'wOTPartyMon{slot}'
+			game.poke(mon, species & 0xff)
+			game.poke(mon + 'Form', species >> 8 << 5 | 1)
+			game.poke(mon + 'Item', 0)
+			game.poke(mon + 'Ability', ability)
+			game.poke(mon + 'Moves', MOVES[move], 0, 0, 0)
+			game.poke(mon + 'PP', 20, 0, 0, 0)
+			game.poke(mon + 'HP', 0, hp, 0, 200)
+
+	options = game.get('wOptions1')
+	game.set('wOptions1', options & ~(1 << FLAGS['BATTLE_EFFECTS']))
+	game.boy.hook_register(*game.sym['BattleStartMessage'], change_party, None)
+	try:
+		game.script(('loadtrainer', TRAINERS['YOUNGSTER'], TRAINERS['JOEY2']), ('winlosstext', speech, speech),
+			'startbattle', 'reloadmapafterbattle')
+		for _ in range(12):
+			game.mash(lambda: game.ended() or game.cursor_at('Fight') or game.cursor_at('Yes'), what='the next turn')
+			if game.ended():
+				break
+			if game.cursor_at('Yes'):
+				game.press('b')
+			else:
+				first_turn = game.get('wOptions1') != options and 'Ditto fainted' in game.record.text()
+				if first_turn:
+					game.set('wOptions1', options)  # animations back on
+				game.attack('Leer' if first_turn else 'Bite')
+		game.wait(game.ended)
+	finally:
+		game.boy.hook_deregister(*game.sym['BattleStartMessage'])
+	game.set('wOptions1', options)
+	game.tick(60)
+
+	# The Digimon struggles in the ball and breaks free.
+	game.fill('Balls', ('POKE_BALL', 5))
+	game.fight('MAGMORTAR', 50, ['LEER'])
+	game.battle_menu('Bag')
+	game.tick(60)
+	for _ in range(4):
+		if game.cursor_at('Digi Ball'):
+			break
+		game.press('right', after=40)
+	game.poke('wEnemyMonCatchRate', 1)
+	game.use('Digi Ball')
+	game.battle_menu('Run')
+	game.mash(game.ended)
+	game.tick(60)
+
+	game.add('WOOPER', 19, ['TACKLE'])
+	game.poke('wPartyMon2Form', game.get('wPartyMon2Form') & ~0x1f | 5)  # Paldean form
+	game.fill('Medicine', ('RARE_CANDY', 2))
+	game.press('start', after=60)
+	game.choose('Bag')
+	game.tick(90)
+	for _ in range(4):
+		if game.cursor_at('Rare Candy'):
+			break
+		game.press('right', after=40)
+	game.use('Rare Candy', 'Wooper')
+	game.mash('evolved into')
+	game.back('Rare Candy')
+	game.leave()
+	return ('sent out Ditto!', 'Foe Ditto transformed into Magmortar!', 'sent out Magmortar!', 'made a substitute!',
+		'A wild Magmortar appeared!', 'Digimon', 'Your Wooper evolved into Clodsire!')
+
+
 def intro(game):
 	"""The options, the clock and the welcome, seen while starting the game."""
 	return ('Natures raise one stat but lower another by 10%.', 'What time is it? How many minutes? Whoa!',
@@ -1115,7 +1194,7 @@ def screens(game):
 	return 'Choose a Digimon.', 'Back on the map, safe and sound.',
 
 
-SCENARIOS = [intro, speeds, paragraphs, sign, yes_no, mart, items, phone, pokegear, pc, save, egg, bag, party, wild, win, faint, trainer, picture,
+SCENARIOS = [intro, speeds, paragraphs, sign, yes_no, mart, items, phone, pokegear, pc, save, egg, bag, party, wild, win, faint, trainer, large_pictures, picture,
 	center, screens]
 
 
