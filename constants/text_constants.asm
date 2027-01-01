@@ -138,6 +138,11 @@ DEF PARTY_LIST_LABEL_TILE EQU $80 ; to $b0
 DEF NARROW_SCREEN_TILE    EQU $80 ; to $bc
 DEF NARROW_PARTY_TILE     EQU $f5 ; to $ff
 
+; For choosing an action in battle. These are above the lines of messages, so nothing else
+; uses them while pictures move and messages are printed.
+DEF BATTLE_MENU_TILE  EQU NARROW_PIC_TEXT_TILE + TEXTBOX_INNERW * 2 ; to $ff
+DEF BATTLE_MENU_TILES EQU $100 - BATTLE_MENU_TILE
+
 ; Kinds of names in wNarrowListNames
 	const_def
 	const NARROW_LIST_ITEM
