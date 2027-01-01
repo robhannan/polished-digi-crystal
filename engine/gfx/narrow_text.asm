@@ -8,12 +8,11 @@ DEF NARROW_TILEMAP_TO_ATTRMAP EQUS "(wAttrmap - wTilemap)"
 
 GetNarrowTileBase:
 ; Return the first of the two sets of line tiles in a and b.
-; Battles keep Pokémon animation frames where the overworld's set would go, and
-; Bill's PC has its icons there.
-	ld a, [wNarrowTextInPC]
+; Battles and evolutions keep Pokémon animation frames where the overworld's set
+; would go, and Bill's PC has its icons there.
+	ld a, [wNarrowTextTile]
 	and a
-	ld b, NARROW_PC_TEXT_TILE
-	ld a, b
+	ld b, a
 	ret nz
 	ldh a, [rWBK]
 	push af
@@ -23,7 +22,7 @@ GetNarrowTileBase:
 	and a
 	ld b, NARROW_TEXT_TILE
 	jr z, .got_base
-	ld b, NARROW_BATTLE_TEXT_TILE
+	ld b, NARROW_PIC_TEXT_TILE
 .got_base
 	pop af
 	ldh [rWBK], a
@@ -670,18 +669,18 @@ _UpdateNarrowTextCells:
 	jr z, .line_tile
 	cp NARROW_TEXT_TILE + TEXTBOX_INNERW
 	jr z, .line_tile
-	cp NARROW_BATTLE_TEXT_TILE
+	cp NARROW_PIC_TEXT_TILE
 	jr z, .line_tile
-	cp NARROW_BATTLE_TEXT_TILE + TEXTBOX_INNERW
+	cp NARROW_PIC_TEXT_TILE + TEXTBOX_INNERW
 	jr z, .line_tile
 	cp NARROW_PC_TEXT_TILE
 	jr z, .maybe_pc_tile
 	cp NARROW_PC_TEXT_TILE + TEXTBOX_INNERW
 	jr nz, .not_line_tile
 .maybe_pc_tile
-	ld a, [wNarrowTextInPC]
-	and a
-	jr nz, .line_tile
+	ld a, [wNarrowTextTile]
+	cp NARROW_PC_TEXT_TILE
+	jr z, .line_tile
 .not_line_tile
 	ld a, [de]
 	and a
@@ -730,8 +729,8 @@ IsNarrowTextCell:
 	bit B_BG_BANK1, a
 	ret z
 	ld a, [hl]
-	sub NARROW_BATTLE_TEXT_TILE
-	cp NARROW_TEXT_TILE + TEXTBOX_INNERW * 2 - NARROW_BATTLE_TEXT_TILE
+	sub NARROW_TEXT_TILE
+	cp NARROW_PIC_TEXT_TILE + TEXTBOX_INNERW * 2 - NARROW_TEXT_TILE
 	ret
 
 SaveNarrowTextCells::

@@ -1510,7 +1510,7 @@ wInPokegear:: db ; whether message boxes use the Pokégear interface palette
 SECTION "Narrow Text", WRAM0
 
 wNarrowTextEnabled:: db ; whether PlaceString prints in the narrow font (see NARROW_* constants)
-wNarrowTextInPC:: db ; whether to use the line tiles for Bill's PC
+wNarrowTextTile:: db ; first line tile, or 0 to choose between battles and the overworld
 wNarrowTextCells:: db ; whether any line tiles are on screen
 wNarrowTextCellMap:: ds TEXTBOX_INNERW * 2 ; which cells of the text lines have them
 wNarrowTextHidden:: db ; whether instant text is waiting to be shown
