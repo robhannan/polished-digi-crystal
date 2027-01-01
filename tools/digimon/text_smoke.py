@@ -323,6 +323,12 @@ class Smoke(Game):
 		self.crashed, self.marks = [], []
 		self.tiles, self.attrs, self.box = [[]] * 18, [[]] * 18, False
 		self.commands_shown = -9  # the last frame with the command menu of a battle
+		self.breaks_free = False
+		bank, start = self.sym['GetPokeBallWobble.checkwobble']
+		compare = start + 4  # after ld b, [hl] and call Random
+		if self.boy.memory[bank, compare] != 0xb8:
+			raise RuntimeError('GetPokeBallWobble has changed')
+		self.boy.hook_register(bank, compare, self.wobble, None)
 		self.shown = []  # the cells on screen a frame ago
 		self.boy.hook_register(*self.sym['Crash'], self.crashed.append, 1)
 		frames = []
@@ -349,6 +355,7 @@ class Smoke(Game):
 		state.seek(0)
 		self.boy.load_state(state)
 		self.cells, self.wrong_cells, self.rows = {}, {}, []
+		self.breaks_free = False
 
 	def tick(self, frames=1):
 		for _ in range(frames):
@@ -893,6 +900,15 @@ class Smoke(Game):
 	def fill(self, pocket, *items):
 		"""Put (item, quantity) pairs in a pocket of the bag."""
 		self.poke(f'wNum{pocket}', len(items), *sum(((ITEMS[item], count) for item, count in items), ()), 0xff)
+
+	def break_free(self):
+		"""Let the next balls shake three times before the Digimon gets out. Even the lowest rate catches some."""
+		self.poke('wEnemyMonCatchRate', 1)
+		self.breaks_free = True
+
+	def wobble(self, _):
+		if self.breaks_free:
+			self.boy.register_file.A = 0 if self.boy.memory[self.sym['wThrownBallWobbleCount'][1]] < 3 else 255
 
 	def fight(self, species, level, moves, kind='BATTLETYPE_NORMAL'):
 		"""Start a wild battle against a Digimon with the given moves."""
@@ -2995,7 +3011,7 @@ def command_menus(game):
 		if game.cursor_at('Digi Ball'):
 			break
 		game.press('right', after=40)
-	game.poke('wEnemyMonCatchRate', 1)
+	game.break_free()
 	game.use('Digi Ball')
 	game.commands('after a ball', 'Bag')
 	game.battle_menu('Digimon')
@@ -3048,7 +3064,7 @@ def command_menus(game):
 				if first == 'Ball':
 					game.poke('wEnemyMonSpeed', 0, 0)  # or it may run away
 				game.press(*('up', 'left') if first == 'Ball' else ())
-				game.poke('wEnemyMonCatchRate', 1)
+				game.break_free()
 				game.press('a')
 				game.commands('after a ball', 'Ball')
 				if game.get(balls) != 19:
@@ -3125,7 +3141,7 @@ def large_pictures(game):
 		if game.cursor_at('Digi Ball'):
 			break
 		game.press('right', after=40)
-	game.poke('wEnemyMonCatchRate', 1)
+	game.break_free()
 	game.use('Digi Ball')
 	game.battle_menu('Run')
 	game.mash(game.ended)
