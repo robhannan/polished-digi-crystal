@@ -633,14 +633,19 @@ def check_move_screen(font):
 	for name, value in found:
 		sizes[name] = eval(value.replace('$', '0x').replace('MOVE_SCREEN_', ''), {}, sizes)
 	sets = [(sizes[name], count) for name, count in
-		(('TILE', 4 * sizes['CELLS']), ('TILE_2', 4 * sizes['CELLS']), ('NICKNAME_TILE', sizes['NICKNAME_CELLS']))]
+		(('TILE', 4 * sizes['CELLS']), ('TILE_2', 4 * sizes['CELLS']), ('NICKNAME_TILE', sizes['NICKNAME_CELLS']), ('PP_TILE', sizes['PP_CELLS']))]
 	for (first, count), (after, _) in zip(sets, [*sets[1:], (font.ids[' '], 1)]):
 		if first + count > after:
 			problems.append(f'move screen: the tiles from ${first:02x} overlap those from ${after:02x}')
+	if sizes['NAME_X'] + sizes['CELLS'] >= sizes['PP_X']:
+		problems.append('move screen: names can touch the PP beside them')
+	if sizes['PP_X'] + len('12/30') > 19:
+		problems.append('move screen: the PP is on top of the border')
 	moves = re.findall(r'^\tli "([^"@]*)', read('data/moves/names.asm'), re.M)
+	heading = re.search(r'^String_PP:\n\tdb "([^"@]*)@"', read('engine/pokemon/mon_menu.asm'), re.M)[1]
 	if len(moves) < 250:
 		problems.append('the names of the moves were not found')
-	for text, cells in [*((move, sizes['CELLS']) for move in [*moves, MOVE]), ('W' * 10, sizes['NICKNAME_CELLS'])]:
+	for text, cells in [*((move, sizes['CELLS']) for move in [*moves, MOVE]), ('W' * 10, sizes['NICKNAME_CELLS']), (heading, sizes['PP_CELLS'])]:
 		if font.width(text) - 1 > cells * 8:
 			problems.append(f'move screen: {text} does not fit in {cells} cells')
 

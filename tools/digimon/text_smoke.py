@@ -2320,14 +2320,24 @@ def summary_elsewhere(game):
 
 
 def check_moves(game, label, name, *wanted):
-	"""The moves that are listed, each with its PP on the next row."""
-	rows = game.screen_text()
+	"""The moves that are listed, each with its PP beside it, below one heading."""
+	rows, pixels = game.screen_text(), game.boy.screen.ndarray[:, :, 1] < 100
 	game.snap(label)
 	if name not in rows[1]:
 		game.record.error('missing name', f'{label}: {name} in {rows[1]!r}', game.boy.screen.image)
-	for row, (move, pp) in zip(range(3, 11, 2), wanted):
-		if f' {move} ' not in rows[row].replace('▶', ' ') or (f'{pp} ' not in rows[row + 1].replace('▼', ' ') if pp else '/' in rows[row + 1]):
-			game.record.error('wrong text', f'{label}: {rows[row]!r} and {rows[row + 1]!r} instead of {move} {pp}', game.boy.screen.image)
+	if read_at(game, 16, 128, 16) != 'PP' or sum(row.count('PP') for row in rows) != 1:
+		game.record.error('wrong text', f'{label}: not one heading in {rows}', game.boy.screen.image)
+	for i, (move, pp) in enumerate(wanted):
+		top = 24 + 16 * i
+		found = read_at(game, top, 16, 88), read_at(game, top, 112, 40, True)
+		if found != (move, pp.strip()):
+			game.record.error('wrong text', f'{label}: {found} instead of {move} {pp}', game.boy.screen.image)
+		if pp != '--' and pixels[top:top + 8, 112:120].any() != pp[0].isdigit():
+			game.record.error('wrong text', f'{label}: the PP of {move} is not in line', game.boy.screen.image)
+		if pixels[top:top + 8, 104:112].any():
+			game.record.error('wrong text', f'{label}: no gap between {move} and its PP', game.boy.screen.image)
+		if i < 3 and pixels[top + 8:top + 16, 16:152].any():
+			game.record.error('wrong text', f'{label}: something is below {move}', game.boy.screen.image)
 
 
 def move_screens(game):
@@ -2382,7 +2392,7 @@ def move_screens(game):
 	game.choose('Magmortar')
 	game.mash(lambda: game.cursor_at(LONG_MOVE), what='the moves to delete')
 	game.tick(30)
-	check_moves(game, 'to delete', 'Magmortar', (LONG_MOVE, ' 1/30'), ('Bite', ' 2/25'), ('-', ''), ('-', ''))
+	check_moves(game, 'to delete', 'Magmortar', (LONG_MOVE, ' 1/30'), ('Bite', ' 2/25'), ('-', '--'), ('-', '--'))
 	game.choose('Bite')
 	game.mash(lambda: game.cursor_at('Yes'), what='the question')
 	game.press('a')
