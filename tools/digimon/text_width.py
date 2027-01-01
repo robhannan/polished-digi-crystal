@@ -626,6 +626,25 @@ def check_summary(font, species):
 			problems.append(f'summary: no room for the level after {time + level}')
 
 
+def check_move_screen(font):
+	"""Moves, and the nickname above them, have room on the screen that lists them, each in tiles of their own."""
+	found = re.findall(r'^DEF MOVE_SCREEN_(\w+) +EQU +([^;\n]+)', read('constants/text_constants.asm'), re.M)
+	sizes = {}
+	for name, value in found:
+		sizes[name] = eval(value.replace('$', '0x').replace('MOVE_SCREEN_', ''), {}, sizes)
+	sets = [(sizes[name], count) for name, count in
+		(('TILE', 4 * sizes['CELLS']), ('TILE_2', 4 * sizes['CELLS']), ('NICKNAME_TILE', sizes['NICKNAME_CELLS']))]
+	for (first, count), (after, _) in zip(sets, [*sets[1:], (font.ids[' '], 1)]):
+		if first + count > after:
+			problems.append(f'move screen: the tiles from ${first:02x} overlap those from ${after:02x}')
+	moves = re.findall(r'^\tli "([^"@]*)', read('data/moves/names.asm'), re.M)
+	if len(moves) < 250:
+		problems.append('the names of the moves were not found')
+	for text, cells in [*((move, sizes['CELLS']) for move in [*moves, MOVE]), ('W' * 10, sizes['NICKNAME_CELLS'])]:
+		if font.width(text) - 1 > cells * 8:
+			problems.append(f'move screen: {text} does not fit in {cells} cells')
+
+
 def check_map_tiles():
 	"""No map may show the tiles that boxes on top of it use."""
 	constants, shown, has_pc, rooms = read('constants/text_constants.asm'), {}, set(), set()
@@ -691,6 +710,7 @@ def find_problems(font, strict=False):
 	check_start_menu(font)
 	check_menus(font)
 	check_summary(font, species)
+	check_move_screen(font)
 	check_map_tiles()
 
 	widest = sorted(checker.done.items(), key=lambda item: (-item[1], item[0]))
