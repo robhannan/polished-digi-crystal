@@ -4497,6 +4497,8 @@ BattleMenu_SafariBall:
 	ld a, $1
 	ld [wMenuCursorY], a
 	call ExitMenu
+	; After a ball the last message is still on screen, so take all of it away at once.
+	farcall CopyTextboxRowsWithoutTransfer
 	ld a, [wBattleType]
 	cp BATTLETYPE_SAFARI
 	call nz, UpdateBattleHUDs
