@@ -1509,7 +1509,7 @@ wInPokegear:: db ; whether message boxes use the Pokégear interface palette
 
 SECTION "Narrow Text", WRAM0
 
-wNarrowTextEnabled:: db ; whether PlaceString is printing to a message box
+wNarrowTextEnabled:: db ; whether PlaceString prints in the narrow font (see NARROW_* constants)
 wNarrowTextInPC:: db ; whether to use the line tiles for Bill's PC
 wNarrowTextCells:: db ; whether any line tiles are on screen
 wNarrowTextCellMap:: ds TEXTBOX_INNERW * 2 ; which cells of the text lines have them
@@ -1535,3 +1535,10 @@ wNarrowTextWrapRoom:: db ; pixels left while deciding that
 wNarrowTextSaved:: db
 wNarrowTextSavedSerial:: db
 wNarrowTextSavedCells:: ds TEXTBOX_INNERW * 2
+
+; The string that is being drawn for narrow cells
+wNarrowCellPos:: dw ; coordinates of the line being drawn
+wNarrowCellX:: db ; pixels from there to the next letter
+wNarrowCellOffset:: db ; where the tiles of this line start in wNarrowCellTiles
+wNarrowCellCount:: db ; how many cells a line may fill
+wNarrowDescriptionIsNew:: db ; whether the cells of a description aren't on screen yet

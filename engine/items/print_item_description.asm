@@ -4,7 +4,7 @@ PrintKeyItemDescription:
 	jr PrintDescription
 
 PrintItemDescription:
-; Print the description for item [wCurSpecies] at de.
+; Print the description for item [wCurSpecies] on the lines at de.
 	ld hl, ItemDescriptions
 	ld a, [wCurSpecies]
 PrintDescription:
@@ -18,8 +18,7 @@ PrintDescription:
 	ld d, [hl]
 	ld e, a
 	pop hl
-	rst PlaceString
-	ret
+	jmp PlaceNarrowDescription
 
 PrintExpCandyDescription:
 	ld hl, ExpCandyDescriptions

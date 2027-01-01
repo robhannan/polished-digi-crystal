@@ -22,6 +22,11 @@ DEF TEXTBOX_INNERY EQU TEXTBOX_Y + 2
 DEF NARROW_TEXT_TILE        EQU $bd ; to $e0
 DEF NARROW_BATTLE_TEXT_TILE EQU $af ; to $d2
 DEF NARROW_PC_TEXT_TILE     EQU $45 ; to $68, in the block below $80
+; wNarrowTextEnabled values
+	const_def 1
+	const NARROW_LETTERS ; draw every letter on the message box lines at once
+	const NARROW_CELLS   ; draw whole strings before showing them in narrow cells
+
 DEF NARROW_LINE_LENGTH      EQU TEXTBOX_INNERW * 8 / 3 ; most letters are at least 3 pixels wide
 
 ; see gfx/frames/*.png

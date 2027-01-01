@@ -184,6 +184,12 @@ ShowInstantText:
 	ret z
 	farjp _ShowInstantText
 
+PlaceNarrowDescription::
+; Print string de in the narrow font on two lines, of which the first is at hl.
+	farcall _StartNarrowDescription
+	rst PlaceString
+	farjp _FinishNarrowDescription
+
 PlaceNarrowString::
 ; PlaceString over a message box that has narrow text.
 	ld a, TRUE

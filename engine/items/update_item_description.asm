@@ -27,12 +27,10 @@ UpdateItemDescriptionAndBagQuantity:
 UpdateItemDescription:
 	ld a, [wMenuSelection]
 	ld [wCurSpecies], a
-	hlcoord 0, 12
-	lb bc, 4, SCREEN_WIDTH - 2
-	call Textbox
+	call StartDescriptionBox
 	ld a, [wMenuSelection]
 	cp -1
-	ret z
+	jmp z, ClearDescription
 	decoord 1, 14
 	farjp PrintItemDescription
 
@@ -68,12 +66,10 @@ UpdateExpCandyDescriptionAndBagQuantity:
 UpdateExpCandyDescription:
 	ld a, [wMenuSelection]
 	ld [wCurSpecies], a
-	hlcoord 0, 12
-	lb bc, 4, SCREEN_WIDTH - 2
-	call Textbox
+	call StartDescriptionBox
 	ld a, [wMenuSelection]
 	cp -1
-	ret z
+	jmp z, ClearDescription
 	decoord 1, 14
 	farjp PrintExpCandyDescription
 
@@ -95,12 +91,10 @@ UpdateTMHMDescriptionAndOwnership:
 UpdateTMHMDescription:
 	ld a, [wMenuSelection]
 	ld [wCurSpecies], a
-	hlcoord 0, 12
-	lb bc, 4, SCREEN_WIDTH - 2
-	call Textbox
+	call StartDescriptionBox
 	ld a, [wMenuSelection]
 	cp -1
-	ret z
+	jr z, ClearDescription
 	decoord 1, 14
 	farjp PrintTMHMDescription
 
@@ -110,12 +104,10 @@ UnownedTMString:
 	db "Unowned@"
 
 UpdateKeyItemDescription:
-	hlcoord 0, 12
-	lb bc, 4, SCREEN_WIDTH - 2
-	call Textbox
+	call StartDescriptionBox
 	ld a, [wMenuSelection]
 	and a
-	ret z
+	jr z, ClearDescription
 	decoord 1, 14
 	farjp PrintKeyItemDescription
 
@@ -140,3 +132,19 @@ GetExpCandyQuantity:
 	ld a, [hl]
 	ld [wItemCountLo], a
 	ret
+
+StartDescriptionBox:
+; Draw the box at the bottom, unless it still has the last description.
+	farcall CheckDescriptionBox
+	ret z
+	hlcoord TEXTBOX_X, TEXTBOX_Y
+	lb bc, TEXTBOX_INNERH, TEXTBOX_INNERW
+	jmp Textbox
+
+ClearDescription:
+	ld de, .EmptyString
+	hlcoord TEXTBOX_INNERX, TEXTBOX_INNERY
+	jmp PlaceNarrowDescription
+
+.EmptyString:
+	db "@"

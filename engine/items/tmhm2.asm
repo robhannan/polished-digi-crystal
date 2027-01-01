@@ -76,9 +76,7 @@ TMHM_JoypadLoop:
 	ret nz
 TMHM_ShowTMMoveDescription:
 	call TMHM_GetCurrentTMHM
-	hlcoord 0, 12
-	lb bc, 4, SCREEN_WIDTH - 2
-	call Textbox
+	farcall StartDescriptionBox
 	ld a, [wCurTMHM]
 	cp NUM_TMS + NUM_HMS + 1
 	jr nc, .Cancel
@@ -94,6 +92,7 @@ TMHM_ShowTMMoveDescription:
 	jr TMHM_JoypadLoop
 
 .Cancel:
+	farcall ClearDescription
 	farcall ClearTMHMIcon
 	jr TMHM_JoypadLoop
 
@@ -345,8 +344,7 @@ PrintMoveDesc:
 	ld d, h
 	ld e, l
 	pop hl
-	rst PlaceString
-	ret
+	jmp PlaceNarrowDescription
 
 ; input: a = move ID
 PrintMoveDescInBattle:

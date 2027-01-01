@@ -926,7 +926,7 @@ def bag(game):
 	game.mash('evolved into')
 	game.back('Rare Candy')
 	game.leave()
-	return ('Repels weak Digi- mon for 100 steps.', 'Kimeramon recovered', 'Kimeramon grew to level 44!',
+	return ('Repels weak Digimon for 100 steps.', 'Kimeramon recovered', 'Kimeramon grew to level 44!',
 		'Kimeramon wants to learn Crunch!', 'forgot Leer.', 'Kimeramon learned Crunch!', 'What? Nyokomon is evolving!')
 
 

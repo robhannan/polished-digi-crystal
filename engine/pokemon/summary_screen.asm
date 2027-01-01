@@ -288,7 +288,7 @@ SummaryScreen_InitMon:
 	lb bc, 5, 20
 	call ClearBox
 
-	farcall HDMATransferTileMapToWRAMBank3
+	call SummaryScreen_TransferTilemap
 
 	; Disable window rendering
 	ldh a, [rLCDC]
@@ -562,7 +562,7 @@ SummaryScreen_LoadPage:
 	call nz, SummaryScreen_PlaceFrontpic
 .frontpic_done
 	call SummaryScreen_SwitchPage
-	farcall HDMATransferTileMapToWRAMBank3
+	call SummaryScreen_TransferTilemap
 	ld a, 7 + 64
 	ldh [hWX], a
 	ld a, 16

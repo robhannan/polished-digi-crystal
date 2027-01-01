@@ -1614,7 +1614,7 @@ MoveScreen_ListMovesFast:
 	jr z, .not_swapping
 	hlcoord 1, 14
 	ld de, String_MoveSwap
-	rst PlaceString
+	call PlaceNarrowDescription
 	ld a, TRANSFER_TILEMAP
 	ldh [hBGMapMode], a
 	ret
