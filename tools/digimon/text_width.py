@@ -43,6 +43,10 @@ TYPED_LENGTH = 7  # the player, the rival and the trendy phrase
 WEEKDAY = 'Wednesday'
 NAMES = ('data/moves/names.asm', 'data/items/names.asm', 'data/items/key_names.asm',
 	'data/items/apricorn_names.asm', 'data/abilities/names.asm', 'data/maps/landmarks.asm')
+# The longest key items can't be held or named by anyone, so only these messages show them.
+PARTNER_ITEM = re.compile(r'(?:Digimental|Crest) of ')
+PARTNER_ITEM_TEXTS = {('_GainedItemText', 'wStringBuffer4'), ('_FoundItemText', 'wStringBuffer3'),
+	('_PutItemInPocketText', 'wStringBuffer1'), ('ElmPhoneEvoText_Item', 'wStringBuffer4')}
 SPECIES = re.compile(r'Nickname|Species|MonOrItem')
 
 # Text shown on its own screen, or in a list or menu, instead of a message box
@@ -165,8 +169,9 @@ def set_inserts(font):
 
 
 def all_names():
-	"""Every name that a string buffer could hold, apart from those of Digimon and people."""
-	return [name for path in NAMES for name in re.findall(r'\b(?:li|rawchar) "([^"@]+)', read(path))]
+	"""Every name that a string buffer could hold, apart from those of Digimon, people, and partner items."""
+	return [name for path in NAMES for name in re.findall(r'\b(?:li|rawchar) "([^"@]+)', read(path))
+		if not PARTNER_ITEM.match(name)]
 
 
 class Line:
@@ -188,7 +193,7 @@ class Line:
 class Checker:
 	def __init__(self, font, species, other):
 		self.font, self.species, self.other = font, species, other
-		self.files, self.labels, self.done = {}, {}, {}
+		self.files, self.labels, self.done, self.shown = {}, {}, {}, set()
 		# Endings that change the word instead of adding to it grow less
 		self.plural = max((new.removeprefix(old) for old, new in
 			re.findall(r'^\tplural "([^"]*)", *"([^"]*)"', read('data/text/plural_table.asm'), re.M)
@@ -250,6 +255,10 @@ class Checker:
 			if (scope, args[0]) in SHORT:
 				text = SHORT[scope, args[0]]
 				return self.font.inserts.get(text, text)
+			if (scope, args[0]) in PARTNER_ITEM_TEXTS:
+				self.shown.add((scope, args[0]))
+				names = re.findall(r'\bli "([^"]+)"', read('data/items/key_names.asm'))
+				return self.font.widest([*names, self.other])
 			return self.species if SPECIES.search(args[0]) else self.other
 		if name == 'text_decimal':
 			return '0' * int(args[2])
@@ -381,11 +390,14 @@ def check_evo_texts(font):
 	cells = int(re.search(r'^DEF EVO_TEXT_CELLS EQU (\d+)', read('engine/pokedex/evo.asm'), re.M)[1])
 	length = int(re.search(r'^DEF EVO_TEXT_LENGTH EQU (\d+)', read('constants/pokedex_constants.asm'), re.M)[1])
 	species = font.widest(re.findall(r'rawchar "([^"@]+)@*"', read('data/pokemon/names.asm')))
+	keys = re.findall(r'\bli "([^"]+)"', read('data/items/key_names.asm'))
+	items = {'.Name': font.widest([species, *keys]), '.UseCrest': font.widest([key for key in keys if key.startswith('Crest')])}
 	fill = {'EVOTEXT_LEVEL': '60', 'EVOTEXT_WINS': '100', 'EVOTEXT_NAME': species, 'EVOTEXT_MEMBER': species}
-	lines = re.findall(r'^\.\w+: db (.*@")$', read(path), re.M)
+	lines = re.findall(r'^(\.\w+): db (.*@")$', read(path), re.M)
 	if not lines:
 		problems.append(f'{path}: no texts found')
-	for line in lines:
+	for label, line in lines:
+		fill['EVOTEXT_NAME'] = items.get(label, species)
 		text = ''.join(quoted or fill[name] for quoted, name in re.findall(r'"([^"]*)"|(\w+)', line)).rstrip('@')
 		if font.width(text) - 1 > cells * 8 or len(text) >= length:
 			problems.append(f'{path}: {text} does not fit in {cells} cells')
@@ -723,6 +735,8 @@ def find_problems(font, strict=False):
 	for path in paths:
 		if not MENUS.search(path):
 			checker.run_file(path)
+	for scope, buffer in sorted(PARTNER_ITEM_TEXTS - checker.shown):
+		problems.append(f'{scope} no longer shows {buffer}, so update PARTNER_ITEM_TEXTS')
 	check_descriptions(font)
 	check_lists(font)
 	check_labels(font)

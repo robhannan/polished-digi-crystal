@@ -15,6 +15,7 @@
 #   L28 wins20     reach level 28 having taken part in 20 won battles
 #                  since hatching or last evolving; in tens, up to 150
 #   digimental Courage  use the Digimental of Courage
+#   crest Courage  use the Crest of Courage, which skips straight to a Mega
 #   dna Stingmon 40  fuse with Stingmon, both level 40 or higher; the first Digimon leads
 #   dna A+B+C 55     fuse with all three of them at once
 #   hold core      gain a level holding the core of the result, which only wild ones carry
@@ -44,19 +45,19 @@ Gummymon: L16 night > Renamon; L16 > Terriermon
 Kokomon: L16 neglect > Demidevimon; L16 > Lopmon
 
 ## Rookie
-Agumon: L28 neglect > Numemon; L28 friend > Meramon; L28 wins40 > Tyrannomon; L28 > Greymon
-Palmon: L32 neglect > Sukemon; L32 friend > Kiwimon; L32 night > Woodmon; L32 > Togemon
-Gomamon: L30 neglect > Numemon; L30 friend > Coelamon; L30 wins40 > Shellmon; L30 > Ikkakumon
+Agumon: crest Courage > Wargreymon; L28 neglect > Numemon; L28 friend > Meramon; L28 wins40 > Tyrannomon; L28 > Greymon
+Palmon: crest Sincerity > Rosemon; L32 neglect > Sukemon; L32 friend > Kiwimon; L32 night > Woodmon; L32 > Togemon
+Gomamon: crest Reliability > Vikemon; L30 neglect > Numemon; L30 friend > Coelamon; L30 wins40 > Shellmon; L30 > Ikkakumon
 Veemon: digimental Courage > Flamedramon; digimental Friendship > Raidramon; digimental Miracles > Magnamon; L30 atk > ExVeemon; L30 def > Veedramon
 Hawkmon: digimental Love > Halsemon; digimental Sincerity > Shurimon; L26 > Aquilamon
 Armadillomon: digimental Knowledge > Digmon; digimental Reliability > Submarimon; L26 > Ankylomon
-Patamon: digimental Hope > Pegasusmon; L28 neglect > Devimon; L28 > Angemon
-Salamon: digimental Light > Nefertimon; L26 friend > Angemon; L26 > Gatomon
+Patamon: crest Hope > Seraphimon; digimental Hope > Pegasusmon; L28 neglect > Devimon; L28 > Angemon
+Salamon: crest Light > Ophanimon; digimental Light > Nefertimon; L26 friend > Angemon; L26 > Gatomon
 Wormmon: digimental Courage > Shadramon; L26 night > Kuwagamon; L26 > Stingmon
 Guilmon: L28 neglect > Tyrannomon; L28 wins40 > Strikedramon; L28 > Growlmon
-Gabumon: L28 neglect > Numemon; L28 friend > Frigimon; L28 > Garurumon
-Tentomon: L26 friend > Waspmon; L26 night > Kuwagamon; L26 > Kabuterimon
-Biyomon: L26 friend > Aquilamon; L26 night > Kiwimon; L26 > Birdramon
+Gabumon: crest Friendship > Metalgarurumon; L28 neglect > Numemon; L28 friend > Frigimon; L28 > Garurumon
+Tentomon: crest Knowledge > HerculesKabuterimon; L26 friend > Waspmon; L26 night > Kuwagamon; L26 > Kabuterimon
+Biyomon: crest Love > Phoenixmon; L26 friend > Aquilamon; L26 night > Kiwimon; L26 > Birdramon
 Terriermon: digimental Fate > Rapidmon Armor; L28 friend > Endigomon; L28 > Gargomon
 Lopmon: L28 friend > Gargomon; L28 night > Wizardmon; L28 > Endigomon
 Renamon: L28 night > Garurumon; L28 > Kyubimon
@@ -85,9 +86,9 @@ Swimmon: digimental Reliability > Submarimon; L28 > Coelamon
 Coralmon: L26 night > Seadramon; L26 > Shellmon
 
 ## Champion
-Greymon: dna Devimon+Garurumon+Kabuterimon 40 > Kimeramon; L40 neglect > Skullgreymon; L40 wins60 > Megadramon; L40 > Metalgreymon
-Togemon: L40 night > Cherrymon; L40 > Lilymon
-Ikkakumon: L40 friend > Whamon; L40 > Zudomon
+Greymon: crest Courage > Wargreymon; dna Devimon+Garurumon+Kabuterimon 40 > Kimeramon; L40 neglect > Skullgreymon; L40 wins60 > Megadramon; L40 > Metalgreymon
+Togemon: crest Sincerity > Rosemon; L40 night > Cherrymon; L40 > Lilymon
+Ikkakumon: crest Reliability > Vikemon; L40 friend > Whamon; L40 > Zudomon
 ExVeemon: dna Stingmon 40 > Paildramon; L40 friend > MagnaAngemon; L40 > Aeroveedramon
 Stingmon: dna ExVeemon 40 > Dinobeemon; L40 friend > Megakabuterimon; L40 > Okuwamon
 Veedramon: L40 wins60 > Cyberdramon; L40 > Aeroveedramon
@@ -99,21 +100,21 @@ Shurimon: L40 night > Taomon; L40 > Lilymon
 Ankylomon: dna Angemon 40 > Shakkoumon; L40 neglect > Skullgreymon; L40 friend > MagnaAngemon; L40 > Triceramon
 Digmon: L40 friend > Megakabuterimon; L40 > Triceramon
 Submarimon: L40 wins60 > Megaseadramon; L40 > Whamon
-Angemon: dna Ankylomon 40 > Shakkoumon; L42 neglect > Myotismon; L42 friend > Angewomon; L42 > MagnaAngemon
+Angemon: crest Hope > Seraphimon; dna Ankylomon 40 > Shakkoumon; L42 neglect > Myotismon; L42 friend > Angewomon; L42 > MagnaAngemon
 Pegasusmon: L40 friend > Garudamon; L40 > MagnaAngemon
-Gatomon: dna Aquilamon 40 > Silphymon; L40 night > LadyDevimon; L40 > Angewomon
+Gatomon: crest Light > Ophanimon; dna Aquilamon 40 > Silphymon; L40 night > LadyDevimon; L40 > Angewomon
 Nefertimon: L40 friend > Taomon; L40 > Angewomon
 Shadramon: L40 night > Okuwamon; L40 > Garudamon
 Tyrannomon: L40 neglect > Skullgreymon; L40 wins60 > Megadramon; L40 > Metaltyranomon
 Growlmon: L40 neglect > Skullgreymon; L40 wins60 > Megadramon; L40 > Wargrowlmon
 Strikedramon: L40 friend > Weregarurumon; L40 > Cyberdramon
-Garurumon: dna Devimon+Greymon+Kabuterimon 40 > Kimeramon; L40 friend > Mammothmon; L40 > Weregarurumon
+Garurumon: crest Friendship > Metalgarurumon; dna Devimon+Greymon+Kabuterimon 40 > Kimeramon; L40 friend > Mammothmon; L40 > Weregarurumon
 Frigimon: L40 friend > Monzaemon; L40 > Mammothmon
-Kabuterimon: dna Devimon+Greymon+Garurumon 40 > Kimeramon; L40 neglect > Skullgreymon; L40 night > Cherrymon; L40 > Megakabuterimon
+Kabuterimon: crest Knowledge > HerculesKabuterimon; dna Devimon+Greymon+Garurumon 40 > Kimeramon; L40 neglect > Skullgreymon; L40 night > Cherrymon; L40 > Megakabuterimon
 Kuwagamon: L40 friend > Megakabuterimon; L40 night > Cherrymon; L40 > Okuwamon
 Waspmon: L40 night > Okuwamon; L40 > Megakabuterimon
 Honeybeemon: L40 friend > Lilymon; L40 > Okuwamon
-Birdramon: L40 friend > Parrotmon; L40 wins60 > Aeroveedramon; L40 > Garudamon
+Birdramon: crest Love > Phoenixmon; L40 friend > Parrotmon; L40 wins60 > Aeroveedramon; L40 > Garudamon
 Kiwimon: L40 friend > Lilymon; L40 > Garudamon
 Gargomon: L40 friend > Antylamon; L40 > Rapidmon
 Endigomon: L40 friend > Rapidmon; L40 > Antylamon
@@ -140,8 +141,8 @@ Seadramon: L40 friend > Whamon; L40 night > Marinekimeramon; L40 > Megaseadramon
 Gesomon: L40 wins60 > Megaseadramon; L40 > Marinekimeramon
 
 ## Ultimate
-Metalgreymon: L54 neglect > Machinedramon; L54 > Wargreymon
-Weregarurumon: L54 friend > Seraphimon; L54 > Metalgarurumon
+Metalgreymon: crest Courage > Wargreymon; L54 neglect > Machinedramon; L54 > Wargreymon
+Weregarurumon: crest Friendship > Metalgarurumon; L54 friend > Seraphimon; L54 > Metalgarurumon
 Skullgreymon: L54 neglect > Megidramon; L54 friend > Wargreymon; L54 > Machinedramon
 Kimeramon: dna Machinedramon 55 > Millenniummon; L54 > Machinedramon
 Paildramon: L52 friend > Ulforceveedramon; L52 > Imperialdramon DM
@@ -153,16 +154,16 @@ Cyberdramon: L54 friend > Wargreymon; L54 > Machinedramon
 Megadramon: L54 neglect > Megidramon; L54 > Machinedramon
 Wargrowlmon: L54 neglect > Megidramon; L54 > Gallantmon
 Metaltyranomon: L54 neglect > Megidramon; L54 friend > Wargreymon; L54 > Machinedramon
-Angewomon: L54 friend > Holydramon; L54 > Ophanimon
+Angewomon: crest Light > Ophanimon; L54 friend > Holydramon; L54 > Ophanimon
 LadyDevimon: L54 neglect > Apocalymon; L54 friend > Ophanimon; L54 > Rosemon
-MagnaAngemon: L54 friend > Holydramon; L54 > Seraphimon
+MagnaAngemon: crest Hope > Seraphimon; L54 friend > Holydramon; L54 > Seraphimon
 Myotismon: L54 night > Diaboromon; L54 > Apocalymon
 Phantomon: L54 night > Apocalymon; L54 > Diaboromon
-Garudamon: L54 friend > Valkyriemon; L54 > Phoenixmon
+Garudamon: crest Love > Phoenixmon; L54 friend > Valkyriemon; L54 > Phoenixmon
 Parrotmon: L54 friend > Seraphimon; L54 > Phoenixmon
-Megakabuterimon: L54 night > Grankuwagamon; L54 > HerculesKabuterimon
+Megakabuterimon: crest Knowledge > HerculesKabuterimon; L54 night > Grankuwagamon; L54 > HerculesKabuterimon
 Okuwamon: L54 friend > HerculesKabuterimon; L54 > Grankuwagamon
-Lilymon: L54 friend > Sakuyamon; L54 > Rosemon
+Lilymon: crest Sincerity > Rosemon; L54 friend > Sakuyamon; L54 > Rosemon
 Cherrymon: hold core > Ebonwumon; L54 night > Grankuwagamon; L54 > Rosemon
 Taomon: L54 friend > Phoenixmon; L54 > Sakuyamon
 Antylamon: hold core > Azulongmon; L54 friend > Ophanimon; L54 night > Diaboromon; L54 > Cherubimon
@@ -176,7 +177,7 @@ Monzaemon: L54 friend > Cherubimon; L54 > Metaletemon
 Saberleomon: hold core > Baihumon; L54 friend > Vikemon; L54 > Metalgarurumon
 Triceramon: hold core > Azulongmon; hold core > Ebonwumon; L54 wins100 > Wargreymon; L54 > Vikemon
 Mammothmon: L54 night > Metalgarurumon; L54 > Vikemon
-Zudomon: L54 friend > Plesiomon; L54 > Vikemon
+Zudomon: crest Reliability > Vikemon; L54 friend > Plesiomon; L54 > Vikemon
 Megaseadramon: L54 friend > Plesiomon; L54 > MetalSeadramon
 Whamon: L54 atk > MetalSeadramon; L54 def > Plesiomon
 Marinekimeramon: L54 friend > Plesiomon; L54 wins100 > Machinedramon; L54 > MetalSeadramon

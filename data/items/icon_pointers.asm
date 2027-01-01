@@ -295,6 +295,14 @@ KeyItemIconPointers:
 	dba KnowledgeDigimentalIcon
 	dba LightDigimentalIcon
 	dba FateDigimentalIcon
+	dba CourageCrestIcon
+	dba FriendshipCrestIcon
+	dba LoveCrestIcon
+	dba KnowledgeCrestIcon
+	dba SincerityCrestIcon
+	dba ReliabilityCrestIcon
+	dba HopeCrestIcon
+	dba LightCrestIcon
 	dba ShinyCharmIcon
 	dba OvalCharmIcon
 	dba CatchCharmIcon

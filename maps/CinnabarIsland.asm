@@ -45,7 +45,7 @@ CinnabarIslandBlue:
 
 	text "If you want to battle me,"
 
-	para "show me how many Kanto Badges"
+	para "show me how many Crests"
 	line "you've got."
 
 	para "Less than seven… You're not"

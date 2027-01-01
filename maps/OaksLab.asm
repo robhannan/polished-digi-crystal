@@ -364,7 +364,7 @@ OakOpenMtSilverText:
 
 OakNoKantoBadgesText:
 	text "Oak: Hmm? You're not collecting"
-	line "Kanto Gym Badges?"
+	line "the Crests of Kanto?"
 
 	para "The Gym Leaders in Kanto are"
 	line "as tough"
@@ -378,8 +378,8 @@ OakNoKantoBadgesText:
 OakNoEliteFourRematchText:
 	text "Oak: Wow! That's excellent!"
 
-	para "You collected the Badges of"
-	line "Gyms in Kanto. Well done!"
+	para "You collected the Crests of"
+	line "Kanto. Well done!"
 
 	para "Now you can challenge the Elite"
 	line "Four with their best #mon."
@@ -388,8 +388,8 @@ OakNoEliteFourRematchText:
 	done
 
 OakYesKantoBadgesText:
-	text "Oak: Ah, you're collecting Kanto"
-	line "Gym Badges."
+	text "Oak: Ah, you're collecting the"
+	line "Crests of Kanto."
 
 	para "I imagine that it's hard, but the"
 	line "experience is sure to help you."

@@ -252,7 +252,7 @@ VermilionCityBadgeGuyBattleEdgeText:
 
 	para "an edge in battle."
 
-	para "I'm sure the Kanto Gym Badges"
+	para "I'm sure the Crests of Kanto"
 	line "will help you."
 	done
 

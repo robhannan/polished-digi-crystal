@@ -1540,12 +1540,13 @@ def digimentals(game):
 	game.choose('Bag')
 	game.tick(90)
 	for _ in range(8):
-		if any('Courage' in row for row in game.screen_text()):
+		if any('Digimental' in row for row in game.screen_text()):
 			break
 		game.press('right', after=60)
-	game.check_list('Courage', 'Miracles', 'Hope')
+	game.check_list('Digimental of Courage', 'Digimental of Miracles', 'Digimental of Hope')
 	for item, name, result in (('Miracles', 'Flamedrmon', None), ('Courage', 'Agumon', None), ('Hope', 'Patamon', None),
 			('Courage', 'Wormmon', 'Shadramon'), ('Miracles', 'Veemon', 'Magnamon')):
+		item = f'Digimental of {item}'
 		game.press('up', 'up', 'up', after=10)
 		if result:
 			game.use(item)
@@ -1564,14 +1565,51 @@ def digimentals(game):
 	game.press('start', after=60)
 	game.choose('Bag')
 	game.tick(90)
-	game.use('Miracles', 'Veemon')
+	game.use('Digimental of Miracles', 'Veemon')
 	game.mash(lambda: game.record.text().count('evolved into Magnamon!') == 2, what='the second Magnamon')
-	game.back('Miracles')
+	game.back('Digimental of Miracles')
 	game.leave()
 	where = game.address('wKeyItems')
 	if [game.boy.memory[where[0], where[1] + i] for i in range(4)] != owned + [0]:
 		game.record.error('key items', 'a Digimental was used up')
 	return 'evolved into Shadramon!', 'evolved into Magnamon!'
+
+
+def crests(game):
+	"""Crests warp a Rookie, Champion or Ultimate straight to its Mega, and can be used again."""
+	game.add('AGUMON', 5)
+	game.add('GREYMON', 30)
+	game.add('MTLGREYMON', 45)
+	game.add('WARGREYMON', 60)
+	game.add('GOMAMON', 5)
+	game.poke('wKeyItems', ITEMS['DIGIMENTAL_COURAGE'], ITEMS['CREST_COURAGE'], ITEMS['CREST_RELIABILITY'], 0)
+	game.press('start', after=60)
+	game.choose('Bag')
+	game.tick(90)
+	for _ in range(8):
+		if any('Crest' in row for row in game.screen_text()):
+			break
+		game.press('right', after=60)
+	game.check_list('Digimental of Courage', 'Crest of Courage', 'Crest of Reliability')
+	done = 0
+	for name in 'Wargreymon', 'Agumon', 'Greymon', 'MtlGreymon', 'Gomamon':
+		crest = 'Crest of Reliability' if name == 'Gomamon' else 'Crest of Courage'
+		seen = game.record.text().count('any effect')
+		game.press('up', 'up', 'up', after=10)
+		game.use(crest, name)
+		if name == 'Wargreymon':
+			game.mash(lambda: game.record.text().count('any effect') > seen, what='no effect')
+		elif name == 'Gomamon':
+			game.mash('evolved into Vikemon!')
+		else:
+			done += 1
+			game.mash(lambda: game.record.text().count('evolved into Wargreymon!') == done, what=f'{name} to warp')
+		game.back(crest)
+	game.leave()
+	where = game.address('wKeyItems')
+	if 0 in [game.boy.memory[where[0], where[1] + i] for i in range(3)]:
+		game.record.error('key items', 'a crest was used up')
+	return 'evolved into Wargreymon!', 'evolved into Vikemon!'
 
 
 def lists(game):
@@ -2761,7 +2799,7 @@ def screens(game):
 	return 'Choose a Digimon.', 'Back on the map, safe and sound.',
 
 
-SCENARIOS = [intro, speeds, paragraphs, sign, yes_no, mart, items, phone, pokegear, pc, save, start_menu, short_start_menu, script_menus, pc_menus, submenus, yes_no_screens, egg, bag, digimentals, lists, long_lists, item_pc, long_item_pc, mailbox, main_menu, reset_clock, clock, card, naming, cases, apricorns, fruit_trees, moves, party, long_party, summary, summary_pages, summary_elsewhere, move_screens, wild, win, faint, trainer, large_pictures, picture,
+SCENARIOS = [intro, speeds, paragraphs, sign, yes_no, mart, items, phone, pokegear, pc, save, start_menu, short_start_menu, script_menus, pc_menus, submenus, yes_no_screens, egg, bag, digimentals, crests, lists, long_lists, item_pc, long_item_pc, mailbox, main_menu, reset_clock, clock, card, naming, cases, apricorns, fruit_trees, moves, party, long_party, summary, summary_pages, summary_elsewhere, move_screens, wild, win, faint, trainer, large_pictures, picture,
 	center, screens]
 
 

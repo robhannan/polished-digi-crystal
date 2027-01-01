@@ -282,7 +282,7 @@ wBattleKeyItemsPocketScrollPosition:: db
 
 wTMHMMoveNameBackup:: ds MOVE_NAME_LENGTH
 
-wStringBuffer1:: ds STRING_BUFFER_LENGTH + 5
+wStringBuffer1:: ds STRING_BUFFER_LENGTH
 wStringBuffer2:: ds STRING_BUFFER_LENGTH
 wStringBuffer3:: ds STRING_BUFFER_LENGTH
 
@@ -510,7 +510,7 @@ wOptionsMenuDescriptionState:: db
 wOptionsMenuLastSelection:: db
 wOptionsMenuIsInitial:: db
 
-	ds 22 ; unused
+	ds 5 ; unused
 
 wResurrectFossilScriptBank:: db
 wResurrectFossilScript:: dw
@@ -1418,7 +1418,7 @@ wTimerEventStartDay:: db
 
 wFruitTreeFlags:: flag_array NUM_FRUIT_TREES
 
-	ds 9 ; unused
+	ds 1 ; unused
 
 wHiddenGrottoContents::
 ; dbw content type, content id

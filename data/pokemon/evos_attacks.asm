@@ -176,6 +176,7 @@ EvosAttacks::
 	learnset 57, OUTRAGE
 
 	evos_attacks Garurumon
+	evo_data EVOLVE_ITEM, CREST_FRIENDSHIP, MTLGARURMN
 	evo_data EVOLVE_LEVEL_IF, 40, EVO_FRIENDLY, MAMMOTHMON
 	evo_data EVOLVE_LEVEL, 40, WRGARURMON
 	learnset 1, TACKLE
@@ -192,6 +193,7 @@ EvosAttacks::
 	learnset 57, ICICLE_CRASH
 
 	evos_attacks Wrgarurmon
+	evo_data EVOLVE_ITEM, CREST_FRIENDSHIP, MTLGARURMN
 	evo_data EVOLVE_LEVEL_IF, 54, EVO_FRIENDLY, SERAPHIMON
 	evo_data EVOLVE_LEVEL, 54, MTLGARURMN
 	learnset 1, SCRATCH
@@ -283,6 +285,7 @@ EvosAttacks::
 	learnset 32, IRON_TAIL
 
 	evos_attacks Tentomon
+	evo_data EVOLVE_ITEM, CREST_KNOWLEDGE, HKABUTRMON
 	evo_data EVOLVE_LEVEL_IF, 26, EVO_FRIENDLY, WASPMON
 	evo_data EVOLVE_LEVEL_IF, 26, EVO_NIGHT, KUWAGAMON
 	evo_data EVOLVE_LEVEL, 26, KABUTRIMON
@@ -298,6 +301,7 @@ EvosAttacks::
 	learnset 37, ROOST
 
 	evos_attacks Kabutrimon
+	evo_data EVOLVE_ITEM, CREST_KNOWLEDGE, HKABUTRMON
 	evo_data EVOLVE_LEVEL_IF, 40, EVO_NEGLECTED, SKLGREYMON
 	evo_data EVOLVE_LEVEL_IF, 40, EVO_NIGHT, CHERRYMON
 	evo_data EVOLVE_LEVEL, 40, MKABUTRMON
@@ -315,6 +319,7 @@ EvosAttacks::
 	learnset 57, MEGAHORN
 
 	evos_attacks Mkabutrmon
+	evo_data EVOLVE_ITEM, CREST_KNOWLEDGE, HKABUTRMON
 	evo_data EVOLVE_LEVEL_IF, 54, EVO_NIGHT, GKUWAGAMON
 	evo_data EVOLVE_LEVEL, 54, HKABUTRMON
 	learnset 1, TACKLE
@@ -331,6 +336,7 @@ EvosAttacks::
 	learnset 57, MEGAHORN
 
 	evos_attacks Angemon
+	evo_data EVOLVE_ITEM, CREST_HOPE, SERAPHIMON
 	evo_data EVOLVE_LEVEL_IF, 42, EVO_NEGLECTED, MYOTISMON
 	evo_data EVOLVE_LEVEL_IF, 42, EVO_FRIENDLY, ANGEWOMON
 	evo_data EVOLVE_LEVEL, 42, MGNANGEMON
@@ -394,6 +400,7 @@ EvosAttacks::
 	learnset 34, COUNTER ; Endeavor → egg move
 
 	evos_attacks GabumonPlain
+	evo_data EVOLVE_ITEM, CREST_FRIENDSHIP, MTLGARURMN
 	evo_data EVOLVE_LEVEL_IF, 28, EVO_NEGLECTED, NUMEMON
 	evo_data EVOLVE_LEVEL_IF, 28, EVO_FRIENDLY, FRIGIMON
 	evo_data EVOLVE_LEVEL, 28, GARURUMON
@@ -425,6 +432,7 @@ EvosAttacks::
 	learnset 32, HYPER_FANG
 
 	evos_attacks Patamon
+	evo_data EVOLVE_ITEM, CREST_HOPE, SERAPHIMON
 	evo_data EVOLVE_ITEM, DIGIMENTAL_HOPE, PEGASUSMON
 	evo_data EVOLVE_LEVEL_IF, 28, EVO_NEGLECTED, DEVIMON
 	evo_data EVOLVE_LEVEL, 28, ANGEMON
@@ -474,6 +482,7 @@ EvosAttacks::
 	learnset 57, CLOSE_COMBAT
 
 	evos_attacks Gatomon
+	evo_data EVOLVE_ITEM, CREST_LIGHT, OPHANIMON
 	evo_data EVOLVE_LEVEL_IF, 40, EVO_NIGHT, LADYDVIMON
 	evo_data EVOLVE_LEVEL, 40, ANGEWOMON
 	learnset 1, SCRATCH
@@ -490,6 +499,7 @@ EvosAttacks::
 	learnset 57, PLAY_ROUGH
 
 	evos_attacks AngewomonPlain
+	evo_data EVOLVE_ITEM, CREST_LIGHT, OPHANIMON
 	evo_data EVOLVE_LEVEL_IF, 54, EVO_FRIENDLY, HOLYDRAMON
 	evo_data EVOLVE_LEVEL, 54, OPHANIMON
 	learnset 1, GUST
@@ -628,6 +638,7 @@ EvosAttacks::
 	learnset 57, CLOSE_COMBAT
 
 	evos_attacks Mgnangemon
+	evo_data EVOLVE_ITEM, CREST_HOPE, SERAPHIMON
 	evo_data EVOLVE_LEVEL_IF, 54, EVO_FRIENDLY, HOLYDRAMON
 	evo_data EVOLVE_LEVEL, 54, SERAPHIMON
 	learnset 1, GUST
@@ -3092,6 +3103,7 @@ endc
 	learnset 32, GIGA_DRAIN
 
 	evos_attacks Palmon
+	evo_data EVOLVE_ITEM, CREST_SINCERITY, ROSEMON
 	evo_data EVOLVE_LEVEL_IF, 32, EVO_NEGLECTED, SUKEMON
 	evo_data EVOLVE_LEVEL_IF, 32, EVO_FRIENDLY, KIWIMON
 	evo_data EVOLVE_LEVEL_IF, 32, EVO_NIGHT, WOODMON
@@ -3109,6 +3121,7 @@ endc
 	learnset 43, SOLAR_BEAM
 
 	evos_attacks Togemon
+	evo_data EVOLVE_ITEM, CREST_SINCERITY, ROSEMON
 	evo_data EVOLVE_LEVEL_IF, 40, EVO_NIGHT, CHERRYMON
 	evo_data EVOLVE_LEVEL, 40, LILYMON
 	learnset 1, ABSORB
@@ -3141,6 +3154,7 @@ endc
 	learnset 32, FLAMETHROWER
 
 	evos_attacks Agumon
+	evo_data EVOLVE_ITEM, CREST_COURAGE, WARGREYMON
 	evo_data EVOLVE_LEVEL_IF, 28, EVO_NEGLECTED, NUMEMON
 	evo_data EVOLVE_LEVEL_IF, 28, EVO_FRIENDLY, MERAMON
 	evo_data EVOLVE_LEVEL_IF, 28, EVO_TEN_WINS * 4, TYRANNOMON
@@ -3159,6 +3173,7 @@ endc
 	learnset 49, FIRE_BLAST
 
 	evos_attacks GreymonPlain
+	evo_data EVOLVE_ITEM, CREST_COURAGE, WARGREYMON
 	evo_data EVOLVE_LEVEL_IF, 40, EVO_NEGLECTED, SKLGREYMON
 	evo_data EVOLVE_LEVEL_IF, 40, EVO_TEN_WINS * 6, MEGADRAMON
 	evo_data EVOLVE_LEVEL, 40, MTLGREYMON
@@ -3214,6 +3229,7 @@ endc
 	learnset 32, WATERFALL
 
 	evos_attacks Gomamon
+	evo_data EVOLVE_ITEM, CREST_RELIABILITY, VIKEMON
 	evo_data EVOLVE_LEVEL_IF, 30, EVO_NEGLECTED, NUMEMON
 	evo_data EVOLVE_LEVEL_IF, 30, EVO_FRIENDLY, COELAMON
 	evo_data EVOLVE_LEVEL_IF, 30, EVO_TEN_WINS * 4, SHELLMON
@@ -3232,6 +3248,7 @@ endc
 	learnset 49, HYDRO_PUMP
 
 	evos_attacks Ikkakumon
+	evo_data EVOLVE_ITEM, CREST_RELIABILITY, VIKEMON
 	evo_data EVOLVE_LEVEL_IF, 40, EVO_FRIENDLY, WHAMON
 	evo_data EVOLVE_LEVEL, 40, ZUDOMON
 	learnset 1, WATER_GUN
@@ -3262,6 +3279,7 @@ endc
 	learnset 32, DOUBLE_EDGE
 
 	evos_attacks Salamon
+	evo_data EVOLVE_ITEM, CREST_LIGHT, OPHANIMON
 	evo_data EVOLVE_ITEM, DIGIMENTAL_LIGHT, NEFERTIMON
 	evo_data EVOLVE_LEVEL_IF, 26, EVO_FRIENDLY, ANGEMON
 	evo_data EVOLVE_LEVEL, 26, GATOMON
@@ -3400,6 +3418,7 @@ endc
 	learnset 57, CLOSE_COMBAT
 
 	evos_attacks Zudomon
+	evo_data EVOLVE_ITEM, CREST_RELIABILITY, VIKEMON
 	evo_data EVOLVE_LEVEL_IF, 54, EVO_FRIENDLY, PLESIOMON
 	evo_data EVOLVE_LEVEL, 54, VIKEMON
 	learnset 1, WATER_GUN
@@ -3416,6 +3435,7 @@ endc
 	learnset 57, WATERFALL
 
 	evos_attacks Mtlgreymon
+	evo_data EVOLVE_ITEM, CREST_COURAGE, WARGREYMON
 	evo_data EVOLVE_LEVEL_IF, 54, EVO_NEGLECTED, MCHNDRAMON
 	evo_data EVOLVE_LEVEL, 54, WARGREYMON
 	learnset 1, SCRATCH
@@ -3449,6 +3469,7 @@ endc
 	learnset 64, THRASH
 
 	evos_attacks Lilymon
+	evo_data EVOLVE_ITEM, CREST_SINCERITY, ROSEMON
 	evo_data EVOLVE_LEVEL_IF, 54, EVO_FRIENDLY, SAKUYAMON
 	evo_data EVOLVE_LEVEL, 54, ROSEMON
 	learnset 1, ABSORB
@@ -3667,6 +3688,7 @@ endc
 	learnset 32, ENERGY_BALL
 
 	evos_attacks Biyomon
+	evo_data EVOLVE_ITEM, CREST_LOVE, PHOENIXMON
 	evo_data EVOLVE_LEVEL_IF, 26, EVO_FRIENDLY, AQUILAMON
 	evo_data EVOLVE_LEVEL_IF, 26, EVO_NIGHT, KIWIMON
 	evo_data EVOLVE_LEVEL, 26, BIRDRAMON
@@ -3683,6 +3705,7 @@ endc
 	learnset 43, HURRICANE
 
 	evos_attacks Birdramon
+	evo_data EVOLVE_ITEM, CREST_LOVE, PHOENIXMON
 	evo_data EVOLVE_LEVEL_IF, 40, EVO_FRIENDLY, PARROTMON
 	evo_data EVOLVE_LEVEL_IF, 40, EVO_TEN_WINS * 6, AEROVDRMON
 	evo_data EVOLVE_LEVEL, 40, GARUDAMON
@@ -3700,6 +3723,7 @@ endc
 	learnset 57, FIRE_BLAST
 
 	evos_attacks Garudamon
+	evo_data EVOLVE_ITEM, CREST_LOVE, PHOENIXMON
 	evo_data EVOLVE_LEVEL_IF, 54, EVO_FRIENDLY, VALKYRIMON
 	evo_data EVOLVE_LEVEL, 54, PHOENIXMON
 	learnset 1, PECK

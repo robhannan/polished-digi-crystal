@@ -167,7 +167,7 @@ GetName:
 	ld [wCurSpecies], a
 	add b
 	call GetNthString
-	ld bc, APRICORN_NAME_LENGTH ; the longest of all
+	ld bc, KEY_ITEM_NAME_LENGTH ; the longest of all
 	rst CopyBytes
 	pop af
 	rst Bankswitch

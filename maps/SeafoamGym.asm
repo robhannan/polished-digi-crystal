@@ -90,7 +90,8 @@ SeafoamGymBlaineScript:
 	setevent EVENT_BEAT_SUPER_NERD_WALDO
 	setevent EVENT_BEAT_SUPER_NERD_MERLE
 	opentext
-	givebadge VOLCANOBADGE, KANTO_REGION
+	setflag ENGINE_VOLCANOBADGE
+	verbosegivekeyitem CREST_FRIENDSHIP
 	callstd kantopostgymevents
 .FightDone:
 	checkevent EVENT_GOT_TM61_WILL_O_WISP
@@ -210,7 +211,7 @@ BlaineIntroText:
 	line "Gym Leader here in this cave."
 
 	para "If you can beat me, I'll give you"
-	line "a Badge."
+	line "a Crest."
 
 	para "Ha! You'd better have Burn Heal!"
 	done
@@ -219,8 +220,8 @@ BlaineWinLossText:
 	text "Blaine: Awesome. I've burned"
 	line "out…"
 
-	para "You've earned the Volcano"
-	line "Badge!"
+	para "You've earned the Crest of"
+	line "Friendship!"
 	done
 
 BlaineAfterBattleText:

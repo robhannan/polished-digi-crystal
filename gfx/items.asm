@@ -767,6 +767,30 @@ MysticTicketIcon:: INCBIN "gfx/items/mysticticket.2bpp.lzp"
 SECTION "OldSeaMapIcon", ROMX
 OldSeaMapIcon:: INCBIN "gfx/items/old_sea_map.2bpp.lzp"
 
+SECTION "CourageCrestIcon", ROMX
+CourageCrestIcon:: INCBIN "gfx/items/crest_courage.2bpp.lzp"
+
+SECTION "FriendshipCrestIcon", ROMX
+FriendshipCrestIcon:: INCBIN "gfx/items/crest_friendship.2bpp.lzp"
+
+SECTION "LoveCrestIcon", ROMX
+LoveCrestIcon:: INCBIN "gfx/items/crest_love.2bpp.lzp"
+
+SECTION "KnowledgeCrestIcon", ROMX
+KnowledgeCrestIcon:: INCBIN "gfx/items/crest_knowledge.2bpp.lzp"
+
+SECTION "SincerityCrestIcon", ROMX
+SincerityCrestIcon:: INCBIN "gfx/items/crest_sincerity.2bpp.lzp"
+
+SECTION "ReliabilityCrestIcon", ROMX
+ReliabilityCrestIcon:: INCBIN "gfx/items/crest_reliability.2bpp.lzp"
+
+SECTION "HopeCrestIcon", ROMX
+HopeCrestIcon:: INCBIN "gfx/items/crest_hope.2bpp.lzp"
+
+SECTION "LightCrestIcon", ROMX
+LightCrestIcon:: INCBIN "gfx/items/crest_light.2bpp.lzp"
+
 SECTION "ShinyCharmIcon", ROMX
 ShinyCharmIcon:: INCBIN "gfx/items/shiny_charm.2bpp.lzp"
 
