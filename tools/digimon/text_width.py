@@ -375,6 +375,22 @@ def check_labels(font):
 				problems.append(f'{path}: {label} does not fit in {room} cells')
 
 
+def check_evo_texts(font):
+	"""Both lines on the Evo page of the Digivice have room for the widest names."""
+	path = 'data/pokedex_evo.asm'
+	cells = int(re.search(r'^DEF EVO_TEXT_CELLS EQU (\d+)', read('engine/pokedex/evo.asm'), re.M)[1])
+	length = int(re.search(r'^DEF EVO_TEXT_LENGTH EQU (\d+)', read('constants/pokedex_constants.asm'), re.M)[1])
+	species = font.widest(re.findall(r'rawchar "([^"@]+)@*"', read('data/pokemon/names.asm')))
+	fill = {'EVOTEXT_LEVEL': '60', 'EVOTEXT_WINS': '100', 'EVOTEXT_NAME': species, 'EVOTEXT_MEMBER': species}
+	lines = re.findall(r'^\.\w+: db (.*@")$', read(path), re.M)
+	if not lines:
+		problems.append(f'{path}: no texts found')
+	for line in lines:
+		text = ''.join(quoted or fill[name] for quoted, name in re.findall(r'"([^"]*)"|(\w+)', line)).rstrip('@')
+		if font.width(text) - 1 > cells * 8 or len(text) >= length:
+			problems.append(f'{path}: {text} does not fit in {cells} cells')
+
+
 def check_yes_no(font):
 	"""Every style of the regular font has the same narrow words in place of some letters."""
 	constants = read('constants/text_constants.asm')
@@ -597,6 +613,7 @@ def find_problems(font, strict=False):
 	check_descriptions(font)
 	check_lists(font)
 	check_labels(font)
+	check_evo_texts(font)
 	check_yes_no(font)
 	check_lost_letters()
 	check_start_menu(font)

@@ -183,7 +183,7 @@ StackDexGraphics:
 	ldh [rVBK], a
 	ld de, wDex2bpp tile $40
 	ld hl, vTiles5 tile $00
-	ld c, $3d
+	ld c, $40
 	call Get2bpp
 
 	; area
@@ -225,7 +225,7 @@ StackDexGraphics:
 
 	ld hl, PokedexObjLZ
 	ld de, vTiles0
-	lb bc, BANK(PokedexObjLZ), 30
+	lb bc, BANK(PokedexObjLZ), 32
 	call DecompressRequest2bpp
 
 	; Gender symbols
@@ -372,10 +372,13 @@ Pokedex_RefreshOAM:
 	lb de, 1, 34 ; length, OAM index
 	xor a ; attributes
 	call Pokedex_WriteOAMFromHL
-	; The list has the number on a dark strip, so print it in white there.
+	; The list and Evo page have the number on a dark strip, so print it in white there.
 	ld d, 5
 	ld a, [wPokedex_DisplayMode]
 	and a ; cp DEXDISP_MAIN
+	jr z, .white_number
+	cp DEXDISP_EVO
+.white_number
 	ld a, 4
 	jr z, .got_number_pal
 	xor a
@@ -417,13 +420,19 @@ Pokedex_RefreshOAM:
 	jr z, .pop_hl_indicator_oam
 
 	; Bio
-	ld b, $42
+	ld b, 49
 	ld d, 2
 	call Pokedex_WriteOAM
 
 	; Stats
-	ld b, $5b
+	ld b, 74
 	ld d, 3
+	call Pokedex_WriteOAM
+
+	; Evo
+	ld b, 109
+	ld d, 2
+	ld l, $1e
 	call Pokedex_WriteOAM
 
 .pop_hl_indicator_oam
@@ -490,6 +499,8 @@ Pokedex_RefreshOAM:
 	jr z, .search
 	cp DEXDISP_AREA
 	jmp z, Pokedex_GetAreaOAM
+	cp DEXDISP_EVO
+	jr z, .evo
 	and a ; cp DEXDISP_MAIN
 	jr z, Pokedex_GetMainOAM
 	ret
@@ -519,6 +530,19 @@ Pokedex_RefreshOAM:
 	dec a
 	jr nz, .search_loop
 	ret
+
+.evo
+	call Pokedex_GetStageOAM
+	ld a, [wPokedex_EvoState]
+	and a
+	ret z
+	ld a, [wPokedex_EvoSpecies]
+	ld c, a
+	ld a, [wPokedex_EvoForm]
+	ld b, a
+	lb hl, 96, 0 ; y, palette
+	ld e, 26 ; OAM index
+	jmp Pokedex_WriteStageOAM
 
 Pokedex_WriteOAMSingleTile:
 ; Writes a line of sprites, all with the same tile ID.
@@ -642,16 +666,27 @@ Pokedex_GetMainOAM:
 	ld a, 1
 	ld [hli], a
 
-	; Stage, right-aligned on the top strip
+	; fallthrough
+Pokedex_GetStageOAM:
+; Write the stage of a caught Digimon, right-aligned on the top strip.
 	ld a, [wPokedexOAM_IsCaught]
 	and a
 	ret z
 	call Pokedex_GetCursorSpecies
+	lb hl, 16, 4 ; y, palette
+	ld e, 30 ; OAM index
+	; fallthrough
+Pokedex_WriteStageOAM:
+; Write the stage of species c, form b at y position h, in palette l, from OAM sprite e.
+	push hl
+	push de
 	call GetNationalDexNumber
 	ld hl, DigimonStages - 1
 	add hl, bc
 	ld a, BANK(DigimonStages)
 	call GetFarByte
+	pop de
+	pop hl
 	cp NUM_STAGES
 	ret nc ; STAGE_NONE
 	assert STAGE_LABEL_WIDTH == 4
@@ -662,10 +697,14 @@ Pokedex_GetMainOAM:
 	jr c, .got_stage_tile
 	add STAGE_TILE_2 - (STAGE_TILE_1 + NUM_STAGES_1 * STAGE_LABEL_WIDTH)
 .got_stage_tile
-	ld l, a
-	ld h, OAM_BANK1 | 4
-	lb bc, 133, 16 ; xy
-	lb de, STAGE_LABEL_WIDTH, 30 ; length, OAM index
+	ld d, a
+	ld b, 133 ; x
+	ld c, h
+	ld a, l
+	or OAM_BANK1
+	ld h, a
+	ld l, d
+	ld d, STAGE_LABEL_WIDTH
 	jmp Pokedex_WriteOAM
 
 Pokedex_UnsafeSetHBlankFunction:
@@ -1075,6 +1114,16 @@ PVB_UpdateDexMap::
 
 	; done with time-critical activities
 
+	; The Evo page isn't scrolled like the others.
+	ld a, [wPokedex_DisplayMode]
+	cp DEXDISP_EVO
+	ld a, 4
+	jr nz, .got_scy
+	xor a
+.got_scy
+	ldh [hSCY], a
+	ldh [rSCY], a
+
 	ld a, [wPokedex_DisplayMode]
 	cp DEXDISP_AREA
 	jr nz, .no_area
@@ -1206,7 +1255,8 @@ PVB_UpdateDexMap::
 DexDisplayOAMData:
 ; botmenu cursor x, indicator y, indicator x, indicator offset, indicator length
 	db   0, 145, 100, $0b, 6 ; DEXDISP_SEARCH
-	db  32,  93,  31, $05, 6 ; DEXDISP_DESC
-	db  62,  52, 132, $12, 4 ; DEXDISP_BIO
-	db  87,   0,   0,   0, 0 ; DEXDISP_STATS
-	db 122,   0              ; DEXDISP_AREA (last index can be < 6 bytes)
+	db  16,  93,  31, $05, 6 ; DEXDISP_DESC
+	db  44,  52, 132, $12, 4 ; DEXDISP_BIO
+	db  69,   0,   0,   0, 0 ; DEXDISP_STATS
+	db 104,   0,   0,   0, 0 ; DEXDISP_EVO
+	db 129,   0              ; DEXDISP_AREA (last index can be < 6 bytes)
