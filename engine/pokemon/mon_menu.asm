@@ -1492,7 +1492,12 @@ SetUpMoveScreenBG:
 	hlcoord 5, 1
 	farcall PlaceNarrowCellsInBank1
 	farcall FinishMenuString
-	hlcoord 15, 1
+	ld de, String_PP
+	hlcoord MOVE_SCREEN_PP_X + 2, 2
+	lb bc, MOVE_SCREEN_PP_TILE, MOVE_SCREEN_PP_CELLS
+	call PlaceMenuLabel
+	; The level is beside the longest nickname, to have only the border above the heading.
+	hlcoord 13, 1
 	call PrintLevel
 	call SetDefaultBGPAndOBP
 	hlcoord 16, 0
@@ -1506,15 +1511,18 @@ MoveScreen_ListMoves:
 	assert NO_BG_MAP_TRANSFER == 0
 	ldh [hBGMapMode], a
 	; Use the tiles that aren't on screen.
-	lda_coord 2, 3
+	lda_coord MOVE_SCREEN_NAME_X, 3
 	cp MOVE_SCREEN_TILE
 	ld a, MOVE_SCREEN_TILE
 	jr nz, .got_tile
 	ld a, MOVE_SCREEN_TILE_2
 .got_tile
 	push af
-	hlcoord 1, 2
-	lb bc, 14, 18
+	; The heading of the PP column stays, but there may be an arrow beside it.
+	hlcoord 18, 2
+	ld [hl], ' '
+	hlcoord 1, 3
+	lb bc, 13, 18
 	call ClearBox
 	xor a
 	ld hl, wMoveScreenMoves
@@ -1527,7 +1535,7 @@ MoveScreen_ListMoves:
 	rst CopyBytes
 	pop bc ; b = first tile
 	ld c, MOVE_SCREEN_CELLS
-	hlcoord 2, 3
+	hlcoord MOVE_SCREEN_NAME_X, 3
 	xor a
 .name_loop
 	push af
@@ -1541,9 +1549,6 @@ MoveScreen_ListMoves:
 	and a
 	jr z, .got_name
 	ld [wNamedObjectIndex], a
-	pop af
-	push af
-	ld [wNumMoves], a ; for ListMovePP
 	push hl
 	push bc
 	call GetMoveName
@@ -1611,8 +1616,19 @@ MoveScreen_ListMoves:
 
 .got_pp
 	; Now we have things set up correctly
-	hlcoord 10, 4
-	farcall ListMovePP
+	hlcoord MOVE_SCREEN_PP_X, 3
+	ld de, SCREEN_WIDTH * 2 - 1
+	ld c, NUM_MOVES
+	ld a, '-'
+.dash_loop
+	; The numbers of a move replace these.
+	ld [hli], a
+	ld [hl], a
+	add hl, de
+	dec c
+	jr nz, .dash_loop
+	hlcoord MOVE_SCREEN_PP_X, 3
+	farcall ListMovePPNumbers
 	hlcoord 1, 12, wAttrmap
 	ld bc, 6
 	xor a
@@ -1769,6 +1785,9 @@ MoveScreen_ListMovesFast:
 
 String_NoMove:
 	db "-@"
+
+String_PP:
+	db "PP@"
 
 String_na:
 	db "---@"

@@ -479,6 +479,9 @@ ListMovePP:
 	inc hl
 	inc hl
 	inc hl
+	; fallthrough
+ListMovePPNumbers:
+; Print the current and maximum PP of each move in wTempMonMoves, from hl downwards.
 	ld d, h
 	ld e, l
 	ld hl, wTempMonMoves
