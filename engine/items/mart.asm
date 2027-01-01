@@ -1157,13 +1157,13 @@ Text_AdventurerMart_CostsThisMuch:
 	text_farend _MartFinalPriceText
 MenuDataHeader_Buy:
 	db MENU_BACKUP_TILES
-	menu_coords 6, 3, 19, 11
+	menu_coords NARROW_LIST_X, 3, 19, 11
 	dw .menudata2
 	db 1 ; default option
 
 .menudata2
 	db $31 ; pointers
-	db 4, 8 ; rows, columns
+	db 4, 9 ; rows, columns
 	db 1 ; horizontal spacing
 	dbw 0, wCurMart
 	dba PlaceMenuNarrowItemName
@@ -1172,13 +1172,13 @@ MenuDataHeader_Buy:
 
 MenuDataHeader_ExpCandyBuy:
 	db MENU_BACKUP_TILES
-	menu_coords 6, 3, 19, 11
+	menu_coords NARROW_LIST_X, 3, 19, 11
 	dw .menudata2
 	db 1 ; default option
 
 .menudata2
 	db $31 ; pointers
-	db 4, 8 ; rows, columns
+	db 4, 9 ; rows, columns
 	db 1 ; horizontal spacing
 	dbw 0, wCurMart
 	dba PlaceMenuExpCandyName
@@ -1187,13 +1187,13 @@ MenuDataHeader_ExpCandyBuy:
 
 TMMenuDataHeader_Buy:
 	db MENU_BACKUP_TILES
-	menu_coords 6, 3, 19, 11
+	menu_coords NARROW_LIST_X, 3, 19, 11
 	dw .menudata2
 	db 1 ; default option
 
 .menudata2
 	db $31 ; pointers
-	db 4, 8 ; rows, columns
+	db 4, 9 ; rows, columns
 	db 1 ; horizontal spacing
 	dbw 0, wCurMart
 	dba PlaceMenuTMHMName
@@ -1212,37 +1212,17 @@ MartMenu_PrintBCDPrices:
 	ld bc, SCREEN_WIDTH - 4
 	add hl, bc
 	ld c, PRINTNUM_LEADINGZEROS | PRINTNUM_MONEY | 3
-	; A price that is short enough leaves room for the second row of a name.
-	push hl
-	ld a, [hli]
-	ld b, [hl]
-	push af
-	push bc
-	call PrintBCDNumber
-	pop bc
-	pop af
-	pop hl
-	call .RestoreCell
-	ld a, b
-.RestoreCell:
-	ld c, a
-	ld a, [hl]
-	cp ' '
-	jr nz, .not_blank
-	ld [hl], c
-.not_blank
-	inc hl
-	ret
+	jmp PrintBCDNumber
 
 BlueCardMenuDataHeader_Buy:
 	db MENU_BACKUP_TILES
-	menu_coords 6, 3, 19, 11
+	menu_coords NARROW_LIST_X, 3, 19, 11
 	dw .menudata2
 	db 1 ; default option
 
 .menudata2
 	db $31 ; pointers
-	db 4, 8 ; rows, columns
+	db 4, 9 ; rows, columns
 	db 1 ; horizontal spacing
 	dbw 0, wCurMart
 	dba PlaceMenuNarrowItemName
@@ -1264,13 +1244,13 @@ BlueCardMenuDataHeader_Buy:
 
 BTMenuDataHeader_Buy:
 	db MENU_BACKUP_TILES
-	menu_coords 6, 3, 19, 11
+	menu_coords NARROW_LIST_X, 3, 19, 11
 	dw .menudata2
 	db 1 ; default option
 
 .menudata2
 	db $31 ; pointers
-	db 4, 8 ; rows, columns
+	db 4, 9 ; rows, columns
 	db 1 ; horizontal spacing
 	dbw 0, wCurMart
 	dba PlaceMenuNarrowItemName

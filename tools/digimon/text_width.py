@@ -8,8 +8,8 @@ The game only prints a `wrap` as a space when what follows it fits on the line,
 so the text between two of them is checked as if it had a line of its own.
 Descriptions of items, moves and abilities get two lines. Those of abilities also
 have to fit in the regular font, which the Pokédex still uses. Names in the bag
-and in shops get a row, or two if they break at their last space. The longest
-names that are planned are checked along with those in the game.
+and in shops get one row, and those of moves come after the number of a TM. The
+longest names that are planned are checked along with those in the game.
 Exits 1 on any problem.
 """
 
@@ -43,10 +43,11 @@ MENUS = re.compile(r'data/pokemon/dex_entries|data/options/'
 DESCRIPTIONS = 'data/{}/descriptions.asm'
 DEX_COLUMNS = 19  # for two lines in engine/pokemon/abilities.asm
 
-# Rows of NARROW_LIST_NAME_* cells in the lists of the bag and shops
-LISTS = ('data/items/names.asm', 'data/items/key_names.asm', 'data/items/exp_candy_names.asm', 'data/moves/names.asm')
-LIST_ROW, LIST_ROWS = 12 * 8, (8 * 8, 6 * 8)
-PLANNED = (MOVE, 'Digimental of Friendship', 'Digimental of Reliability', 'Digimental of Knowledge', 'Digimental of Sincerity')
+# Lists of the bag and shops, with the pixels that NARROW_LIST_NAME_TILES and NARROW_LIST_MOVE_CELLS have
+LISTS = (('data/items/names.asm', 112), ('data/items/key_names.asm', 112), ('data/items/exp_candy_names.asm', 112),
+	('data/moves/names.asm', 88))
+PLANNED = {112: ('Digimental of Friendship', 'Digimental of Reliability', 'Digimental of Knowledge', 'Digimental of Sincerity'),
+	88: (MOVE,)}
 
 # Texts where RAM only ever holds something shorter than a name
 SHORT = {
@@ -316,13 +317,10 @@ def check_descriptions(font):
 
 
 def check_lists(font):
-	names = [(path, name) for path in LISTS for name in re.findall(r'^\tli "([^"]*)"', read(path), re.M)]
-	for path, name in names + [('planned', name) for name in PLANNED]:
-		# The last column of a letter is blank.
-		if font.width(name) - 1 > LIST_ROW:
-			rows = name.rpartition(' ')[::2]
-			if any(font.width(row) - 1 > width for row, width in zip(rows, LIST_ROWS)) or not rows[0]:
-				problems.append(f'{path}: {name} does not fit in a list')
+	names = [(path, name, room) for path, room in LISTS for name in re.findall(r'^\tli "([^"]*)"', read(path), re.M)]
+	for path, name, room in names + [('planned', name, room) for room in PLANNED for name in PLANNED[room]]:
+		if font.width(name) > room:
+			problems.append(f'{path}: {name} is {font.width(name)} pixels wide, but lists have {room}')
 
 
 def check_labels(font):

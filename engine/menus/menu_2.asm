@@ -1,11 +1,11 @@
 PlaceMenuKeyItemName:
-; places a star near the name if registered
+; If it's registered, show how below the end of the name, where other items have a count.
 	push hl
 	push de
-	dec de
-	dec de
-	ld a, ' '
-	ld [de], a
+	ld hl, SCREEN_WIDTH + NARROW_LIST_NAME_TILES - 1
+	add hl, de
+	ld d, h
+	ld e, l
 	ld a, [wMenuSelection]
 	push bc
 	and a

@@ -17,7 +17,7 @@ TMHM_PocketLoop:
 	call TMHM_DisplayPocketItems
 	ld a, 2
 	ld [w2DMenuCursorInitY], a
-	ld a, 7
+	ld a, NARROW_LIST_X
 	ld [w2DMenuCursorInitX], a
 	ld a, 1
 	ld [w2DMenuNumCols], a
@@ -232,13 +232,10 @@ TMHM_DisplayPocketItems:
 
 .NotTMHM:
 	call TMHMPocket_GetCurrentLineCoord
-	inc hl
-	inc hl
-	inc hl
 	jr TMHM_PlaceCancel
 
 TMHMPocket_GetCurrentLineCoord:
-	hlcoord 5, 0
+	hlcoord NARROW_LIST_X + 1, 0
 	ld bc, 2 * SCREEN_WIDTH
 	ld a, 6
 	sub d
@@ -269,10 +266,10 @@ TMHM_GetCurrentPocketPosition:
 	ret
 
 Tutorial_TMHMPocket:
-	hlcoord 9, 3
+	hlcoord NARROW_LIST_X + 1, 3
 TMHM_PlaceCancel:
 	push de
-	lb de, NARROW_LIST_MOVE, -1
+	lb de, NARROW_LIST_ITEM, -1
 	farcall PlaceNarrowListName
 	pop de
 	ret

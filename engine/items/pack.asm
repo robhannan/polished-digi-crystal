@@ -1181,13 +1181,13 @@ PocketMenuDataHeaders:
 
 ItemsPocketMenuDataHeader:
 	db MENU_BACKUP_TILES
-	menu_coords 7, 1, 19, 11
+	menu_coords NARROW_LIST_X, 1, 19, 11
 	dw .MenuData2
 	db 1 ; default option
 
 .MenuData2:
 	db $ef ; flags
-	db 5, 8 ; rows, columns
+	db 5, 10 ; rows, columns
 	db SCROLLINGMENU_ITEMS_QUANTITY ; item format
 	dbw 0, wNumItems
 	dba PlaceMenuNarrowItemName
@@ -1196,13 +1196,13 @@ ItemsPocketMenuDataHeader:
 
 MedicinePocketMenuDataHeader:
 	db MENU_BACKUP_TILES
-	menu_coords 7, 1, 19, 11
+	menu_coords NARROW_LIST_X, 1, 19, 11
 	dw .MenuData2
 	db 1 ; default option
 
 .MenuData2:
 	db $ef ; flags
-	db 5, 8 ; rows, columns
+	db 5, 10 ; rows, columns
 	db SCROLLINGMENU_ITEMS_QUANTITY ; item format
 	dbw 0, wNumMedicine
 	dba PlaceMenuNarrowItemName
@@ -1211,13 +1211,13 @@ MedicinePocketMenuDataHeader:
 
 BallsPocketMenuDataHeader:
 	db MENU_BACKUP_TILES
-	menu_coords 7, 1, 19, 11
+	menu_coords NARROW_LIST_X, 1, 19, 11
 	dw .MenuData2
 	db 1 ; default option
 
 .MenuData2:
 	db $ef ; flags
-	db 5, 8 ; rows, columns
+	db 5, 10 ; rows, columns
 	db SCROLLINGMENU_ITEMS_QUANTITY ; item format
 	dbw 0, wNumBalls
 	dba PlaceMenuNarrowItemName
@@ -1226,13 +1226,13 @@ BallsPocketMenuDataHeader:
 
 BerriesPocketMenuDataHeader:
 	db MENU_BACKUP_TILES
-	menu_coords 7, 1, 19, 11
+	menu_coords NARROW_LIST_X, 1, 19, 11
 	dw .MenuData2
 	db 1 ; default option
 
 .MenuData2:
 	db $ef ; flags
-	db 5, 8 ; rows, columns
+	db 5, 10 ; rows, columns
 	db SCROLLINGMENU_ITEMS_QUANTITY ; item format
 	dbw 0, wNumBerries
 	dba PlaceMenuNarrowItemName
@@ -1241,13 +1241,13 @@ BerriesPocketMenuDataHeader:
 
 KeyItemsPocketMenuDataHeader:
 	db MENU_BACKUP_TILES
-	menu_coords 7, 1, 19, 11
+	menu_coords NARROW_LIST_X, 1, 19, 11
 	dw .MenuData2
 	db 1 ; default option
 
 .MenuData2:
 	db $ed ; flags, special workaround for registered item symbols
-	db 5, 8 ; rows, columns
+	db 5, 10 ; rows, columns
 	db SCROLLINGMENU_ITEMS_KEY ; item format
 	dbw 0, wKeyItems
 	dba PlaceMenuKeyItemName
@@ -1262,13 +1262,13 @@ PC_Mart_PocketMenuDataHeaders:
 
 PC_Mart_ItemsPocketMenuDataHeader:
 	db MENU_BACKUP_TILES
-	menu_coords 7, 1, 19, 11
+	menu_coords NARROW_LIST_X, 1, 19, 11
 	dw .MenuData2
 	db 1 ; default option
 
 .MenuData2:
 	db $2f ; flags
-	db 5, 8 ; rows, columns
+	db 5, 10 ; rows, columns
 	db SCROLLINGMENU_ITEMS_QUANTITY ; item format
 	dbw 0, wNumItems
 	dba PlaceMenuNarrowItemName
@@ -1277,13 +1277,13 @@ PC_Mart_ItemsPocketMenuDataHeader:
 
 PC_Mart_MedicinePocketMenuDataHeader:
 	db MENU_BACKUP_TILES
-	menu_coords 7, 1, 19, 11
+	menu_coords NARROW_LIST_X, 1, 19, 11
 	dw .MenuData2
 	db 1 ; default option
 
 .MenuData2:
 	db $2f ; flags
-	db 5, 8 ; rows, columns
+	db 5, 10 ; rows, columns
 	db SCROLLINGMENU_ITEMS_QUANTITY ; item format
 	dbw 0, wNumMedicine
 	dba PlaceMenuNarrowItemName
@@ -1292,13 +1292,13 @@ PC_Mart_MedicinePocketMenuDataHeader:
 
 PC_Mart_BallsPocketMenuDataHeader:
 	db MENU_BACKUP_TILES
-	menu_coords 7, 1, 19, 11
+	menu_coords NARROW_LIST_X, 1, 19, 11
 	dw .MenuData2
 	db 1 ; default option
 
 .MenuData2:
 	db $2f ; flags
-	db 5, 8 ; rows, columns
+	db 5, 10 ; rows, columns
 	db SCROLLINGMENU_ITEMS_QUANTITY ; item format
 	dbw 0, wNumBalls
 	dba PlaceMenuNarrowItemName
@@ -1307,13 +1307,13 @@ PC_Mart_BallsPocketMenuDataHeader:
 
 PC_Mart_BerriesPocketMenuDataHeader:
 	db MENU_BACKUP_TILES
-	menu_coords 7, 1, 19, 11
+	menu_coords NARROW_LIST_X, 1, 19, 11
 	dw .MenuData2
 	db 1 ; default option
 
 .MenuData2:
 	db $2f ; flags
-	db 5, 8 ; rows, columns
+	db 5, 10 ; rows, columns
 	db SCROLLINGMENU_ITEMS_QUANTITY ; item format
 	dbw 0, wNumBerries
 	dba PlaceMenuNarrowItemName
@@ -1322,13 +1322,13 @@ PC_Mart_BerriesPocketMenuDataHeader:
 
 PC_Mart_KeyItemsPocketMenuDataHeader:
 	db MENU_BACKUP_TILES
-	menu_coords 7, 1, 19, 11
+	menu_coords NARROW_LIST_X, 1, 19, 11
 	dw .MenuData2
 	db 1 ; default option
 
 .MenuData2:
 	db $2f ; flags
-	db 5, 8 ; rows, columns
+	db 5, 10 ; rows, columns
 	db SCROLLINGMENU_ITEMS_KEY ; item format
 	dbw 0, wKeyItems
 	dba PlaceMenuKeyItemName
@@ -1343,13 +1343,13 @@ Tutorial_PocketMenuDataHeaders:
 
 Tutorial_ItemsPocketMenuDataHeader:
 	db MENU_BACKUP_TILES
-	menu_coords 7, 1, 19, 11
+	menu_coords NARROW_LIST_X, 1, 19, 11
 	dw .MenuData2
 	db 1 ; default option
 
 .MenuData2:
 	db $2f ; flags
-	db 5, 8 ; rows, columns
+	db 5, 10 ; rows, columns
 	db SCROLLINGMENU_ITEMS_QUANTITY ; item format
 	dbw 0, wDudeNumItems
 	dba PlaceMenuNarrowItemName
@@ -1358,13 +1358,13 @@ Tutorial_ItemsPocketMenuDataHeader:
 
 Tutorial_MedicinePocketMenuDataHeader:
 	db MENU_BACKUP_TILES
-	menu_coords 7, 1, 19, 11
+	menu_coords NARROW_LIST_X, 1, 19, 11
 	dw .MenuData2
 	db 1 ; default option
 
 .MenuData2:
 	db $2f ; flags
-	db 5, 8 ; rows, columns
+	db 5, 10 ; rows, columns
 	db SCROLLINGMENU_ITEMS_QUANTITY ; item format
 	dbw 0, wDudeNumMedicine
 	dba PlaceMenuNarrowItemName
@@ -1373,13 +1373,13 @@ Tutorial_MedicinePocketMenuDataHeader:
 
 Tutorial_BallsPocketMenuDataHeader:
 	db MENU_BACKUP_TILES
-	menu_coords 7, 1, 19, 11
+	menu_coords NARROW_LIST_X, 1, 19, 11
 	dw .MenuData2
 	db 1 ; default option
 
 .MenuData2:
 	db $2f ; flags
-	db 5, 8 ; rows, columns
+	db 5, 10 ; rows, columns
 	db SCROLLINGMENU_ITEMS_QUANTITY ; item format
 	dbw 0, wDudeNumBalls
 	dba PlaceMenuNarrowItemName

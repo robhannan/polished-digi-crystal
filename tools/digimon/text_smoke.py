@@ -287,7 +287,7 @@ class Smoke(Game):
 		self.cells, self.drawing, self.names = {}, None, {}
 		self.wrong_cells, self.rows = {}, []
 		for name, called in (('EnableNarrowCells', self.start_cells), ('PlaceNarrowCellChar', self.draw_cell_char),
-				('UploadNarrowCells', self.upload_cells), ('PlaceNarrowListName.WrapName', self.rename),
+				('UploadNarrowCells', self.upload_cells), ('PlaceNarrowListName.got_name', self.rename),
 				('PlaceNarrowMoveList.got_name', self.rename), ('StartMenuString', self.rename),
 				('UploadNarrowTiles', self.upload_line), ('BlankNarrowTiles', self.upload_line), ('DisableLCD', self.forget_cells)):
 			if name in self.sym:
@@ -1049,23 +1049,26 @@ def bag(game):
 
 
 def lists(game, names=lambda name: name):
-	"""Scrolling through the pockets of the bag and a shop."""
+	"""Scrolling through the pockets of the bag and a shop, and using the menus on top of them."""
 	def check(*wanted):
-		text = ' '.join(' '.join(game.screen_text()[1:12]).split())
+		"""Each name takes one row, and its count or price is at the end of the row below."""
+		rows = game.screen_text()
 		game.snap(wanted[0])
-		for name in map(names, wanted):
-			start = -1
-			for word in name.split():
-				start = text.find(word, start + 1)
-				if start < 0:
-					game.record.error('missing name', f'{name!r} in {text!r}', game.boy.screen.image)
-					break
+		for name in wanted:
+			row = next((row for row, text in enumerate(rows[:12]) if names(name) in text), None)
+			if row is None:
+				game.record.error('missing name', f'{names(name)!r} in {rows[:12]}', game.boy.screen.image)
+			elif name in numbers and not re.search(rf'\b{numbers[name]}$', rows[row + 1].rstrip(' ▼')):
+				game.record.error('wrong number', f'{rows[row + 1]!r} below {names(name)!r}', game.boy.screen.image)
 	stock = 'Repel Nugget Leftovers Everstone TwistedSpoon Escape_Rope Metal_Coat Magnet'.replace('_', ' ')
 	stock = re.findall(r'Escape Rope|Metal Coat|\w+', stock)
+	numbers = {name: 11 * i + 1 for i, name in enumerate(stock)} | {'Potion': 3, 'Rare Candy': 5}
 	game.fill('Items', *((re.sub('(?<=[a-z])(?=S)| ', '', name).upper().replace('ESCAPEROPE', 'ESCAPE_ROPE')
 		.replace('METALCOAT', 'METAL_COAT'), 11 * i + 1) for i, name in enumerate(stock)))
 	game.fill('Medicine', ('POTION', 3), ('RARE_CANDY', 5))
 	game.poke('wTMsHMs', *[0xff] * 9)
+	game.poke('wKeyItems', 1, 2, 3, 4, 5, 0)
+	game.poke('wRegisteredItems', 1, 3)
 	game.poke('wMoney', 0x05, 0, 0)
 	game.press('start', after=60)
 	game.choose('Bag')
@@ -1077,6 +1080,12 @@ def lists(game, names=lambda name: name):
 	game.press('a', after=30)
 	game.snap('menu')
 	game.press('b', after=30)
+	check(*stock[1:6])
+	game.press('a', after=30)
+	game.choose('Toss')
+	game.tick(40)
+	game.snap('toss')
+	game.press('b', after=40)
 	check(*stock[1:6])
 	for _ in range(5):
 		game.press('down', after=4)
@@ -1100,7 +1109,10 @@ def lists(game, names=lambda name: name):
 	for _ in range(9):
 		game.press('down', after=12)
 	game.snap('TMs')
+	game.press('right', 'right', after=60)
+	check('Bicycle', 'Old Rod', 'Good Rod', 'Super Rod', 'Itemfinder')
 	game.leave()
+	numbers['Potion'] = 200
 	game.script('opentext', ('pokemart', 0, MARTS['MART_CHERRYGROVE_DEX']), 'closetext')
 	game.wait('help you?')
 	game.tick(60)
@@ -1113,20 +1125,33 @@ def lists(game, names=lambda name: name):
 	for _ in range(8):
 		game.press('up', after=10)
 	check('Digi Ball', 'Heal Ball', 'Potion', 'Antidote')
+	game.press('down', after=20)
+	game.press('down', after=20)
+	game.press('a', after=60)
+	check('Digi Ball', 'Heal Ball', 'Potion')
 	for _ in range(6):
 		game.press('b', after=60)
 		if game.cursor_at('Buy'):
 			break
+	numbers['Potion'] = 3
+	game.choose('Sell')
+	game.tick(90)
+	check(*stock[:5])
+	game.press('a', after=60)
+	check(*stock[:4])
+	game.press('b', after=90)
+	check(*stock[:5])
 	game.mash(game.on_map, what='the shop to close', button='b')
 	return 'Repels weak Digimon for 100 steps.', 'Use for escaping from caves, etc.'
 
 
 def long_lists(game):
 	"""The same, with the longest names that are planned."""
-	if 'PlaceNarrowListName.WrapName' not in game.sym:
+	if 'PlaceNarrowListName.got_name' not in game.sym:
 		return ()
 	game.names.update({'Repel': 'Digimental of Friendship', 'Leftovers': 'Digimental of Reliability', 'Everstone': 'Digimental of Knowledge',
-		'Escape Rope': 'Digimental of Sincerity', 'Magnet': 'Digimental of Kindness', 'Potion': 'Digimental of Friendship',
+		'TwistedSpoon': 'Digimental of Honesty',
+		'Escape Rope': 'Digimental of Sincerity', 'Good Rod': 'Digimental of Light', 'Magnet': 'Digimental of Kindness', 'Potion': 'Digimental of Friendship',
 		'DynamicPunch': 'Transcendent Sword', 'Curse': 'Transcendent Sword'})
 	return lists(game, lambda name: game.names.get(name, name))
 

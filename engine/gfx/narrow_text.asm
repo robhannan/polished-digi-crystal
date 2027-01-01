@@ -1272,7 +1272,6 @@ PlaceNarrowListName::
 	ld c, 0
 .find
 	ld a, [hli]
-	res NARROW_LIST_WRAPPED_F, a
 	cp d
 	jr nz, .next
 	ld a, [hl]
@@ -1297,17 +1296,18 @@ PlaceNarrowListName::
 	push bc
 	push de
 	call .GetName
-	call .WrapName
+.got_name
 	pop de
 	pop bc
 	pop hl
 	call .PlaceCells
+	push bc
 	push hl
 	call EnableNarrowCells
 	ld de, wStringBuffer1
 	rst PlaceString
 	pop hl
-	ld c, NARROW_LIST_NAME_TILES
+	pop bc
 	jr FinishMenuString
 
 .found
@@ -1321,22 +1321,13 @@ PlaceNarrowListName::
 	; fallthrough
 
 .PlaceCells:
-; Place cells for the first name, with tiles from b onwards, and return in
-; c how many go in its first row.
+; Place cells for the first name, with tiles from b onwards, and return how many in c.
 	ld a, [wNarrowListNames]
-	bit NARROW_LIST_WRAPPED_F, a
-	ld c, NARROW_LIST_NAME_ROW_CELLS
+	cp NARROW_LIST_MOVE
+	ld c, NARROW_LIST_MOVE_CELLS
 	jr z, PlaceNarrowCells
-	ld c, NARROW_LIST_NAME_WRAPPED_CELLS
-	call PlaceNarrowCells
-	push hl
-	ld de, SCREEN_WIDTH
-	add hl, de
-	ld c, NARROW_LIST_NAME_TILES - NARROW_LIST_NAME_WRAPPED_CELLS
-	call PlaceNarrowCells
-	pop hl
-	ld c, NARROW_LIST_NAME_WRAPPED_CELLS
-	ret
+	ld c, NARROW_LIST_NAME_TILES
+	jr PlaceNarrowCells
 
 .MoveToFront:
 ; Put entry deb first, and the c bytes before the one that ends at hl after it.
@@ -1390,38 +1381,6 @@ PlaceNarrowListName::
 .CancelString:
 	db "Cancel@"
 .CancelStringEnd:
-
-.WrapName:
-; If the name doesn't fit in a row, break it at the last space.
-	ld hl, wStringBuffer1
-	lb bc, 0, 0 ; b = pixels so far, c = offset + 1 of the last space
-.letter
-	ld a, [hli]
-	cp '@'
-	jr z, .measured
-	cp ' '
-	jr nz, .not_space
-	ld c, l
-.not_space
-	call GetNarrowCharWidth
-	add b
-	ld b, a
-	jr .letter
-.measured
-	ld a, b
-	cp NARROW_LIST_NAME_ROW_CELLS * TILE_WIDTH + 2
-	ret c
-	ld a, c
-	and a
-	ret z
-	assert HIGH(wStringBuffer1) == HIGH(wStringBuffer1 + 32)
-	ld h, HIGH(wStringBuffer1)
-	ld l, c
-	dec hl
-	ld [hl], '<LNBRK>'
-	ld hl, wNarrowListNames
-	set NARROW_LIST_WRAPPED_F, [hl]
-	ret
 
 PlaceNarrowMoveList::
 ; List the moves in wListMoves_MoveIndicesBuffer on four rows at hl, in a box that

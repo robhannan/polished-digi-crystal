@@ -27,11 +27,11 @@ DEF NARROW_PC_TEXT_TILE     EQU $45 ; to $68, in the block below $80
 	const NARROW_LETTERS ; draw every letter on the message box lines at once
 	const NARROW_CELLS   ; draw whole strings before showing them in narrow cells
 
-; Names in lists are drawn in slots of this many tiles. Those that don't fit in a
-; row go on in the one below, which also has a number on the right side.
-DEF NARROW_LIST_NAME_ROW_CELLS EQU 12
-DEF NARROW_LIST_NAME_WRAPPED_CELLS EQU 8
-DEF NARROW_LIST_NAME_TILES EQU NARROW_LIST_NAME_WRAPPED_CELLS + 6
+; The cursor of a list is right beside the picture, and names go from there to the
+; edge of the screen.
+DEF NARROW_LIST_X EQU 5
+DEF NARROW_LIST_NAME_TILES EQU SCREEN_WIDTH - NARROW_LIST_X - 1
+DEF NARROW_LIST_MOVE_CELLS EQU NARROW_LIST_NAME_TILES - 3 ; these come after a number
 DEF NARROW_LIST_NAME_ENTRY EQU 3 ; size of an entry of wNarrowListNames
 DEF MAX_NARROW_LIST_NAMES EQU 6 ; one more than the longest list has on screen
 
@@ -61,7 +61,6 @@ DEF MART_LABEL_TILES EQU 5
 	const NARROW_LIST_TMHM
 	const NARROW_LIST_MOVE
 DEF NUM_NARROW_LIST_KINDS EQU const_value
-DEF NARROW_LIST_WRAPPED_F EQU 7 ; the name takes two rows
 
 DEF NARROW_LINE_LENGTH      EQU TEXTBOX_INNERW * 8 / 3 ; most letters are at least 3 pixels wide
 
