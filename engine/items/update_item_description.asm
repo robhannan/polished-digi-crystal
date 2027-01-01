@@ -1,13 +1,10 @@
 UpdateItemDescriptionAndBagQuantity:
-	hlcoord 1, 1
-	lb bc, 1, 8
-	call ClearBox
+	call ClearMartLabel
 	ld a, [wMenuSelection]
 	cp -1
 	jr z, UpdateItemDescription
-	hlcoord 1, 1
 	ld de, BagString
-	rst PlaceString
+	call PlaceMartLabel
 	ld a, [wMenuSelection]
 	call GetQuantityInBag
 	hlcoord 5, 1
@@ -35,18 +32,28 @@ UpdateItemDescription:
 	farjp PrintItemDescription
 
 BagString:
-	db "Bag @"
+	db "Bag@"
 
-UpdateExpCandyDescriptionAndBagQuantity:
+ClearMartLabel:
 	hlcoord 1, 1
 	lb bc, 1, 8
-	call ClearBox
+	jmp ClearBox
+
+PlaceMartLabel:
+; Print string de in the box at the top left.
+	hlcoord 1, 1
+	lb bc, MART_LABEL_TILE, MART_LABEL_TILES
+	farcall PlaceNarrowCells
+	ld c, MART_LABEL_TILES
+	jmp PlaceMenuString
+
+UpdateExpCandyDescriptionAndBagQuantity:
+	call ClearMartLabel
 	ld a, [wMenuSelection]
 	cp -1
 	jr z, UpdateExpCandyDescription
-	hlcoord 1, 1
 	ld de, BagString
-	rst PlaceString
+	call PlaceMartLabel
 	ld a, [wMenuSelection]
 	call GetExpCandyQuantity
 	hlcoord 5, 1
@@ -74,9 +81,7 @@ UpdateExpCandyDescription:
 	farjp PrintExpCandyDescription
 
 UpdateTMHMDescriptionAndOwnership:
-	hlcoord 1, 1
-	lb bc, 1, 8
-	call ClearBox
+	call ClearMartLabel
 	ld a, [wMenuSelection]
 	cp -1
 	jr z, UpdateTMHMDescription
@@ -86,8 +91,7 @@ UpdateTMHMDescriptionAndOwnership:
 	jr c, .GotString
 	ld de, UnownedTMString
 .GotString
-	hlcoord 1, 1
-	rst PlaceString
+	call PlaceMartLabel
 UpdateTMHMDescription:
 	ld a, [wMenuSelection]
 	ld [wCurSpecies], a

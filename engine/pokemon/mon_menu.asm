@@ -200,6 +200,7 @@ GiveTakePartyMonItem:
 	call ClearPalettes
 	call .GiveItem
 	call ClearPalettes
+	call DelayFrame ; the names of items use the same tiles
 	call LoadFontsBattleExtra
 	call ExitMenu
 	xor a

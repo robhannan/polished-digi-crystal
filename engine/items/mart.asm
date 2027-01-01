@@ -508,6 +508,9 @@ BuyMenu_InitGFX:
 	ld de, vTiles2 tile $01
 	lb bc, BANK(PackInterfaceGFX), 38
 	call DecompressRequest2bpp
+	lb bc, $27, 5
+	assert $27 + 5 * NARROW_LIST_NAME_TILES <= MART_LABEL_TILE
+	farcall InitNarrowListNames
 ; This is where the items themselves will be listed.
 ;	hlcoord 5, 3
 ;	lb bc, 9, 15
@@ -1159,11 +1162,11 @@ MenuDataHeader_Buy:
 	db 1 ; default option
 
 .menudata2
-	db $30 ; pointers
+	db $31 ; pointers
 	db 4, 8 ; rows, columns
 	db 1 ; horizontal spacing
 	dbw 0, wCurMart
-	dba PlaceMenuItemName
+	dba PlaceMenuNarrowItemName
 	dba MartMenu_PrintBCDPrices
 	dba UpdateItemIconAndDescriptionAndBagQuantity
 
@@ -1174,7 +1177,7 @@ MenuDataHeader_ExpCandyBuy:
 	db 1 ; default option
 
 .menudata2
-	db $30 ; pointers
+	db $31 ; pointers
 	db 4, 8 ; rows, columns
 	db 1 ; horizontal spacing
 	dbw 0, wCurMart
@@ -1189,7 +1192,7 @@ TMMenuDataHeader_Buy:
 	db 1 ; default option
 
 .menudata2
-	db $30 ; pointers
+	db $31 ; pointers
 	db 4, 8 ; rows, columns
 	db 1 ; horizontal spacing
 	dbw 0, wCurMart
@@ -1209,7 +1212,27 @@ MartMenu_PrintBCDPrices:
 	ld bc, SCREEN_WIDTH - 4
 	add hl, bc
 	ld c, PRINTNUM_LEADINGZEROS | PRINTNUM_MONEY | 3
-	jmp PrintBCDNumber
+	; A price that is short enough leaves room for the second row of a name.
+	push hl
+	ld a, [hli]
+	ld b, [hl]
+	push af
+	push bc
+	call PrintBCDNumber
+	pop bc
+	pop af
+	pop hl
+	call .RestoreCell
+	ld a, b
+.RestoreCell:
+	ld c, a
+	ld a, [hl]
+	cp ' '
+	jr nz, .not_blank
+	ld [hl], c
+.not_blank
+	inc hl
+	ret
 
 BlueCardMenuDataHeader_Buy:
 	db MENU_BACKUP_TILES
@@ -1218,11 +1241,11 @@ BlueCardMenuDataHeader_Buy:
 	db 1 ; default option
 
 .menudata2
-	db $30 ; pointers
+	db $31 ; pointers
 	db 4, 8 ; rows, columns
 	db 1 ; horizontal spacing
 	dbw 0, wCurMart
-	dba PlaceMenuItemName
+	dba PlaceMenuNarrowItemName
 	dba .PrintPointCosts
 	dba UpdateItemIconAndDescriptionAndBagQuantity
 
@@ -1246,11 +1269,11 @@ BTMenuDataHeader_Buy:
 	db 1 ; default option
 
 .menudata2
-	db $30 ; pointers
+	db $31 ; pointers
 	db 4, 8 ; rows, columns
 	db 1 ; horizontal spacing
 	dbw 0, wCurMart
-	dba PlaceMenuItemName
+	dba PlaceMenuNarrowItemName
 	dba .PrintPointCosts
 	dba UpdateItemIconAndDescriptionAndBagQuantity
 

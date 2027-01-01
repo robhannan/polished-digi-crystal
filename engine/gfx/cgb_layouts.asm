@@ -851,6 +851,7 @@ endr
 	ldcoord_a 7, 10, wAttrmap
 	hlcoord 0, 2, wAttrmap
 	lb bc, 5, 5
+	ld a, $1 | BG_BANK1
 	call FillBoxWithByte
 
 	hlcoord 1, 8, wAttrmap

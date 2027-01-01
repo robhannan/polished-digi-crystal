@@ -1542,3 +1542,8 @@ wNarrowCellX:: db ; pixels from there to the next letter
 wNarrowCellOffset:: db ; where the tiles of this line start in wNarrowCellTiles
 wNarrowCellCount:: db ; how many cells a line may fill
 wNarrowDescriptionIsNew:: db ; whether the cells of a description aren't on screen yet
+
+; Names that have been drawn for a list: kind, index, first tile. The ones that
+; were used last come first.
+wNarrowListNames:: ds MAX_NARROW_LIST_NAMES * NARROW_LIST_NAME_ENTRY
+wNarrowListNameCount:: db

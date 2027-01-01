@@ -1209,3 +1209,218 @@ UpdateNarrowDescriptionCells::
 	jr nz, .loop
 	pop hl
 	ret
+
+StartMenuString::
+; Draw the next string for c cells at hl.
+	push de
+	push bc
+	call EnableNarrowCells
+	jr FinishMenuString.popped
+
+FinishMenuString::
+; Show the string in the c cells at hl, which already have their tiles.
+	push de
+	push bc
+	xor a
+	ld [wNarrowTextEnabled], a
+	push hl
+	call UploadNarrowCells
+	pop hl
+.popped
+	pop bc
+	pop de
+	ret
+
+PlaceNarrowCells::
+; Place c cells at hl, with tiles from b onwards. Advances b.
+	push hl
+	push bc
+	ld a, b
+.loop
+	ld [hli], a
+	inc a
+	dec c
+	jr nz, .loop
+	pop bc
+	ld b, a
+	pop hl
+	ret
+
+InitNarrowListNames::
+; Use the tiles from b onwards for a list with names in c slots. That has to be one
+; more than can be on screen, so that a name which scrolls in has one to itself.
+	ld a, c
+	ld [wNarrowListNameCount], a
+	ld hl, wNarrowListNames
+.loop
+	ld a, -1
+	ld [hli], a
+	ld [hli], a
+	ld a, b
+	ld [hli], a
+	add NARROW_LIST_NAME_TILES
+	ld b, a
+	dec c
+	jr nz, .loop
+	ret
+
+PlaceNarrowListName::
+; Place the name with index e (or -1 for "Cancel") of kind d at hl in a list. It's
+; only drawn if that hasn't been done since it was last on screen.
+	push hl
+	ld hl, wNarrowListNames
+	ld a, [wNarrowListNameCount]
+	ld b, a
+	ld c, 0
+.find
+	ld a, [hli]
+	res NARROW_LIST_WRAPPED_F, a
+	cp d
+	jr nz, .next
+	ld a, [hl]
+	cp e
+	jr z, .found
+.next
+	inc hl
+	inc hl
+	ld a, c
+	add NARROW_LIST_NAME_ENTRY
+	ld c, a
+	dec b
+	jr nz, .find
+
+	; Replace the name that hasn't been used for the longest time.
+	dec hl
+	ld b, [hl]
+	ld a, c
+	sub NARROW_LIST_NAME_ENTRY
+	ld c, a
+	call .MoveToFront
+	push bc
+	push de
+	call .GetName
+	call .WrapName
+	pop de
+	pop bc
+	pop hl
+	call .PlaceCells
+	push hl
+	call EnableNarrowCells
+	ld de, wStringBuffer1
+	rst PlaceString
+	pop hl
+	ld c, NARROW_LIST_NAME_TILES
+	jr FinishMenuString
+
+.found
+	dec hl
+	ld d, [hl]
+	inc hl
+	inc hl
+	ld b, [hl]
+	call .MoveToFront
+	pop hl
+	; fallthrough
+
+.PlaceCells:
+; Place cells for the first name, with tiles from b onwards, and return in
+; c how many go in its first row.
+	ld a, [wNarrowListNames]
+	bit NARROW_LIST_WRAPPED_F, a
+	ld c, NARROW_LIST_NAME_ROW_CELLS
+	jr z, PlaceNarrowCells
+	ld c, NARROW_LIST_NAME_WRAPPED_CELLS
+	call PlaceNarrowCells
+	push hl
+	ld de, SCREEN_WIDTH
+	add hl, de
+	ld c, NARROW_LIST_NAME_TILES - NARROW_LIST_NAME_WRAPPED_CELLS
+	call PlaceNarrowCells
+	pop hl
+	ld c, NARROW_LIST_NAME_WRAPPED_CELLS
+	ret
+
+.MoveToFront:
+; Put entry deb first, and the c bytes before the one that ends at hl after it.
+	ld a, c
+	and a
+	jr z, .moved
+.move
+	dec hl
+	dec hl
+	dec hl
+	ld a, [hli]
+	inc hl
+	inc hl
+	ld [hld], a
+	dec c
+	jr nz, .move
+.moved
+	ld a, b
+	ld [hld], a
+	ld a, e
+	ld [hld], a
+	ld [hl], d
+	ret
+
+.GetName:
+; Get name e of kind d in wStringBuffer1.
+	ld a, e
+	inc a
+	jr z, .cancel
+	dec a
+	ld [wNamedObjectIndex], a
+	ld a, d
+	call StackJumpTable
+
+.Jumptable:
+	table_width 2
+	dw GetItemName
+	dw GetKeyItemName
+	dw GetExpCandyName
+	dw GetTMHMName
+	dw GetMoveName
+	assert_table_length NUM_NARROW_LIST_KINDS
+
+.cancel
+	ld hl, .CancelString
+	ld de, wStringBuffer1
+	ld bc, .CancelStringEnd - .CancelString
+	rst CopyBytes
+	ret
+
+.CancelString:
+	db "Cancel@"
+.CancelStringEnd:
+
+.WrapName:
+; If the name doesn't fit in a row, break it at the last space.
+	ld hl, wStringBuffer1
+	lb bc, 0, 0 ; b = pixels so far, c = offset + 1 of the last space
+.letter
+	ld a, [hli]
+	cp '@'
+	jr z, .measured
+	cp ' '
+	jr nz, .not_space
+	ld c, l
+.not_space
+	call GetNarrowCharWidth
+	add b
+	ld b, a
+	jr .letter
+.measured
+	ld a, b
+	cp NARROW_LIST_NAME_ROW_CELLS * TILE_WIDTH + 2
+	ret c
+	ld a, c
+	and a
+	ret z
+	assert HIGH(wStringBuffer1) == HIGH(wStringBuffer1 + 32)
+	ld h, HIGH(wStringBuffer1)
+	ld l, c
+	dec hl
+	ld [hl], '<LNBRK>'
+	ld hl, wNarrowListNames
+	set NARROW_LIST_WRAPPED_F, [hl]
+	ret

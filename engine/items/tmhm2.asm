@@ -216,14 +216,13 @@ TMHM_DisplayPocketItems:
 .okay
 	farcall GetTMHMMove
 	ld a, [wTempTMHM]
-	ld [wPutativeTMHMMove], a
-	call GetMoveName
+	ld e, a
 	pop hl
-	ld bc, 3
-	add hl, bc
-	push hl
-	rst PlaceString
-	pop hl
+	inc hl
+	inc hl
+	inc hl
+	ld d, NARROW_LIST_MOVE
+	farcall PlaceNarrowListName
 	pop bc
 	pop de
 	pop hl
@@ -236,11 +235,7 @@ TMHM_DisplayPocketItems:
 	inc hl
 	inc hl
 	inc hl
-	push de
-	ld de, TMHM_String_Cancel
-	rst PlaceString
-	pop de
-	ret
+	jr TMHM_PlaceCancel
 
 TMHMPocket_GetCurrentLineCoord:
 	hlcoord 5, 0
@@ -254,9 +249,6 @@ TMHMPocket_GetCurrentLineCoord:
 	dec e
 	jr nz, .loop
 	ret
-
-TMHM_String_Cancel:
-	db "Cancel@"
 
 TMHM_GetCurrentPocketPosition:
 	ld a, [wTMHMPocketScrollPosition]
@@ -278,9 +270,10 @@ TMHM_GetCurrentPocketPosition:
 
 Tutorial_TMHMPocket:
 	hlcoord 9, 3
+TMHM_PlaceCancel:
 	push de
-	ld de, TMHM_String_Cancel
-	rst PlaceString
+	lb de, NARROW_LIST_MOVE, -1
+	farcall PlaceNarrowListName
 	pop de
 	ret
 

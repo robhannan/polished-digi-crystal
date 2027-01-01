@@ -10,6 +10,10 @@ the screen does not catch up with wTilemap and wAttrmap, letters share tiles
 with the map or sprites, the box isn't white, expected text is missing, the map
 looks different afterwards, or the game hangs or crashes. It works on ROMs with either font.
 
+Strings that the narrow font puts in a menu are checked too, wherever they are on
+screen: each has to read as what the game printed, without garbled or missing
+letters, letters left over from another string, or several palettes.
+
 For each scenario OUTDIR gets a contact sheet, with bad frames labelled in red,
 and the text that was read, so two ROMs can be compared with diff. --part 1/2
 runs half of the scenarios, so parts can run side by side.
@@ -279,6 +283,13 @@ class Smoke(Game):
 
 	def start_new_game(self):
 		self.fonts, self.record = Fonts(self), Record()
+		self.cells, self.drawing, self.names = {}, None, {}
+		self.wrong_cells, self.rows = {}, []
+		for name, called in (('EnableNarrowCells', self.start_cells), ('PlaceNarrowCellChar', self.draw_cell_char),
+				('UploadNarrowCells', self.upload_cells), ('PlaceNarrowListName.WrapName', self.rename),
+				('UploadNarrowTiles', self.upload_line), ('BlankNarrowTiles', self.upload_line), ('DisableLCD', self.forget_cells)):
+			if name in self.sym:
+				self.boy.hook_register(*self.sym[name], called, None)
 		self.crashed, self.marks = [], []
 		self.tiles, self.attrs, self.box = [[]] * 18, [[]] * 18, False
 		self.boy.hook_register(*self.sym['Crash'], self.crashed.append, 1)
@@ -305,6 +316,7 @@ class Smoke(Game):
 		state = state or self.state
 		state.seek(0)
 		self.boy.load_state(state)
+		self.wrong_cells, self.rows = {}, []
 
 	def tick(self, frames=1):
 		for _ in range(frames):
@@ -339,6 +351,7 @@ class Smoke(Game):
 		for row in range(BOX_TOP, 18):
 			self.tiles[row], self.attrs[row] = self.visible(row)
 		tiles = self.tiles
+		self.check_cells(record, screen)
 		self.box = (tiles[16][0], tiles[17][0], tiles[17][19]) == tuple(map(CODES.get, '│└┘'))
 		pixels = screen.ndarray[BOX_TOP * 8:, :, 1]
 		content = pixels.copy()
@@ -399,6 +412,83 @@ class Smoke(Game):
 		for row in LINES:
 			record.follow(row, rows.get(row, ''), screen.image)
 		record.settle_lines(rows)
+
+	# Strings in narrow cells. The game's own calls tell what they should say.
+
+	def start_cells(self, _):
+		self.drawing = [self.boy.register_file.C, []]
+
+	def draw_cell_char(self, _):
+		registers = self.boy.register_file
+		line = self.drawing[1]
+		if not line or line[-1][0] != registers.HL:
+			line.append([registers.HL, []])
+		line[-1][1].append(registers.E)
+
+	def upload_cells(self, _):
+		"""Remember which tiles have which letters, and forget older ones in the same place."""
+		where, count = self.boy.register_file.HL, self.boy.register_file.C
+		width, lines = self.drawing
+		first = self.boy.memory[where]
+		bank = self.boy.memory[where + self.sym['wAttrmap'][1] - self.sym['wTilemap'][1]] >> 3 & 1
+		self.forget_cells(bank, first, count)
+		for start in range(0, count, width):
+			codes = lines.pop(0)[1] if lines else []
+			text = ''.join(self.fonts.string(codes).split())
+			self.cells[bank, first + start] = min(width, count - start), text, self.record.frames
+
+	def forget_cells(self, bank=None, first=0, count=0):
+		for key in [key for key in self.cells if bank is None
+				or key[0] == bank and key[1] < first + count and first < key[1] + self.cells[key][0]]:
+			del self.cells[key]
+
+	def upload_line(self, _):
+		"""A message is going to use these tiles."""
+		self.forget_cells(1, self.boy.register_file.A, self.boy.register_file.C)
+
+	def rename(self, _):
+		"""Put another name in a list, such as one that is longer than any the game has."""
+		buffer = self.sym['wStringBuffer1'][1]
+		text = self.fonts.string(self.boy.memory[buffer:buffer + 20]).split('@')[0]
+		if text in self.names:
+			self.poke('wStringBuffer1', *encode(self.names[text] + '@'))
+
+	def check_cells(self, record, screen):
+		memory = self.boy.memory
+		if not self.cells or memory[0xff42] % 8 or memory[0xff43] % 8:
+			return
+		pixels, oam = screen.ndarray[:, :, :3], memory[0xfe00:0xfea0]
+		size = 16 if memory[0xff40] & 4 else 8
+		found, before, self.rows = {}, self.rows, [self.visible(row) for row in range(18)]
+		for row, (tiles, attrs) in enumerate(self.rows):
+			if before[row:row + 1] != [[tiles, attrs]]:
+				continue  # this may have changed since the pixels were drawn
+			for col, (tile, attr) in enumerate(zip(tiles, attrs)):
+				width, text, since = self.cells.get((attr >> 3 & 1, tile), (99, '', 0))
+				if not text or col + width > SCREEN_COLS or tiles[col:col + width] != list(range(tile, tile + width)):
+					continue
+				if any(row * 8 - size < y - 16 < row * 8 + 8 and col * 8 - 8 < x - 8 < (col + width) * 8
+						for y, x in zip(oam[::4], oam[1::4])):
+					continue
+				box = pixels[row * 8:row * 8 + 8, col * 8:(col + width) * 8]
+				light = box[:, :, 1]
+				paper = light.max()
+				if paper < 150 or paper - light.min() < 120:
+					continue  # the screen is fading
+				if len({attr & 7 for attr in attrs[col:col + width]}) > 1:
+					record.error('palettes', f'{text!r} at row {row} column {col}', screen.image)
+				ink = numpy.packbits(light < paper - 60, axis=0, bitorder='little').tobytes()
+				codes = self.fonts.read_narrow(ink) if any(ink) else []
+				if codes is None:
+					record.error('garbled cells', f'row {row} column {col} should read {text!r}', screen.image)
+					continue
+				shown = ''.join(self.fonts.string(codes).split())
+				record.count('strings in menus')
+				if shown != text:
+					found[row, col] = self.wrong_cells.get((row, col), 0) + 1
+					if found[row, col] > FLASH:
+						record.error('wrong cells', f'row {row} column {col} reads {shown!r} instead of {text!r}', screen.image)
+		self.wrong_cells = found
 
 	def covered_rows(self):
 		"""Text rows with a sprite in front, which would spoil the reading."""
@@ -471,8 +561,22 @@ class Smoke(Game):
 		"""The whole screen as 18 strings, for finding a menu cursor."""
 		pixels, text = self.boy.screen.ndarray[:, :, 1], []
 		for row in range(18):
-			line = numpy.packbits(pixels[row * 8:row * 8 + 8] < 100, axis=0, bitorder='little')
-			text.append(self.fonts.read(line.tobytes(), tuple(attr >> 3 & 1 for attr in self.visible(row)[1]))[0])
+			line = numpy.packbits(pixels[row * 8:row * 8 + 8] < 100, axis=0, bitorder='little').tobytes()
+			tiles, attrs = self.visible(row)
+			# The narrow font is in tiles that follow each other, and the regular one has its own.
+			runs = [None if tile >= SPACE and not attr & 8 else (tile - col, attr & 8)
+				for col, (tile, attr) in enumerate(zip(tiles, attrs))]
+			words, start = '', 0
+			for col in range(1, SCREEN_COLS + 1):
+				if col < SCREEN_COLS and runs[col] == runs[start]:
+					continue
+				cells = line[start * 8:col * 8]
+				codes = self.fonts.read_fixed(cells) if runs[start] is None else self.fonts.read_narrow(cells) if any(cells) else []
+				if codes is None:
+					codes = self.fonts.read_partial(cells) or [None]
+				words += self.fonts.string(codes, False)
+				start = col
+			text.append(words.rstrip())
 		return text
 
 	# Driving the game
@@ -930,6 +1034,89 @@ def bag(game):
 		'Kimeramon wants to learn Crunch!', 'forgot Leer.', 'Kimeramon learned Crunch!', 'What? Nyokomon is evolving!')
 
 
+def lists(game, names=lambda name: name):
+	"""Scrolling through the pockets of the bag and a shop."""
+	def check(*wanted):
+		text = ' '.join(' '.join(game.screen_text()[1:12]).split())
+		game.snap(wanted[0])
+		for name in map(names, wanted):
+			start = -1
+			for word in name.split():
+				start = text.find(word, start + 1)
+				if start < 0:
+					game.record.error('missing name', f'{name!r} in {text!r}', game.boy.screen.image)
+					break
+	stock = 'Repel Nugget Leftovers Everstone TwistedSpoon Escape_Rope Metal_Coat Magnet'.replace('_', ' ')
+	stock = re.findall(r'Escape Rope|Metal Coat|\w+', stock)
+	game.fill('Items', *((re.sub('(?<=[a-z])(?=S)| ', '', name).upper().replace('ESCAPEROPE', 'ESCAPE_ROPE')
+		.replace('METALCOAT', 'METAL_COAT'), 11 * i + 1) for i, name in enumerate(stock)))
+	game.fill('Medicine', ('POTION', 3), ('RARE_CANDY', 5))
+	game.poke('wTMsHMs', *[0xff] * 9)
+	game.poke('wMoney', 0x05, 0, 0)
+	game.press('start', after=60)
+	game.choose('Bag')
+	game.tick(90)
+	check(*stock[:5])
+	for _ in range(5):
+		game.press('down', after=12)
+	check(*stock[1:6])
+	game.press('a', after=30)
+	game.snap('menu')
+	game.press('b', after=30)
+	check(*stock[1:6])
+	for _ in range(5):
+		game.press('down', after=4)
+	game.tick(20)
+	check(*stock[4:8], 'Cancel')
+	for button in 'up', 'down', 'up':
+		game.boy.button_press(button)
+		game.tick(120)
+		game.boy.button_release(button)
+		game.tick(20)
+	check(*stock[:5])
+	for buttons in ('right',) * 7, ('left',) * 7:
+		for button in buttons:
+			game.press(button, after=8)
+		game.tick(40)
+	check(*stock[:5])
+	game.press('right', after=60)
+	check('Potion', 'Rare Candy', 'Cancel')
+	game.press('right', 'right', after=60)
+	check('DynamicPunch', 'Dragon Claw')
+	for _ in range(9):
+		game.press('down', after=12)
+	game.snap('TMs')
+	game.leave()
+	game.script('opentext', ('pokemart', 0, MARTS['MART_CHERRYGROVE_DEX']), 'closetext')
+	game.wait('help you?')
+	game.tick(60)
+	game.choose('Buy')
+	game.tick(90)
+	check('Digi Ball', 'Heal Ball', 'Potion', 'Antidote')
+	for _ in range(8):
+		game.press('down', after=10)
+	check('Cancel')
+	for _ in range(8):
+		game.press('up', after=10)
+	check('Digi Ball', 'Heal Ball', 'Potion', 'Antidote')
+	for _ in range(6):
+		game.press('b', after=60)
+		if game.cursor_at('Buy'):
+			break
+	game.mash(game.on_map, what='the shop to close', button='b')
+	return 'Repels weak Digimon for 100 steps.', 'Use for escaping from caves, etc.'
+
+
+def long_lists(game):
+	"""The same, with the longest names that are planned."""
+	if 'PlaceNarrowListName.WrapName' not in game.sym:
+		return ()
+	game.names.update({'Repel': 'Digimental of Friendship', 'Leftovers': 'Digimental of Reliability', 'Everstone': 'Digimental of Knowledge',
+		'Escape Rope': 'Digimental of Sincerity', 'Magnet': 'Digimental of Kindness', 'Potion': 'Digimental of Friendship',
+		'DynamicPunch': 'Transcendent Sword', 'Curse': 'Transcendent Sword'})
+	return lists(game, lambda name: game.names.get(name, name))
+
+
 def party(game):
 	"""Giving and taking an item, and swapping one for another."""
 	game.add('KIMERAMON')
@@ -1115,7 +1302,7 @@ def screens(game):
 	return 'Choose a Digimon.', 'Back on the map, safe and sound.',
 
 
-SCENARIOS = [intro, speeds, paragraphs, sign, yes_no, mart, items, phone, pokegear, pc, save, egg, bag, party, wild, win, faint, trainer, picture,
+SCENARIOS = [intro, speeds, paragraphs, sign, yes_no, mart, items, phone, pokegear, pc, save, egg, bag, lists, long_lists, party, wild, win, faint, trainer, picture,
 	center, screens]
 
 
@@ -1129,6 +1316,8 @@ def run(game, scenario, delay=0):
 	game.crashed.clear()
 	game.free = game.mark + 1
 	game.snap('start')
+	game.names.clear()
+	game.cells.clear()
 	before, walk = game.map_looks(), game.walk_looks()
 	expected = ()
 	try:

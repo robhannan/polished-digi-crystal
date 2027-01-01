@@ -999,9 +999,16 @@ DrawPackGFX:
 	ld a, [hli]
 	ld h, [hl]
 	ld l, a
+	ldh a, [rVBK]
+	push af
+	ld a, 1
+	ldh [rVBK], a
 	ld de, vTiles2 tile $28
 	lb bc, BANK("Pack Graphics"), 25
-	jmp DecompressRequest2bpp
+	call DecompressRequest2bpp
+	pop af
+	ldh [rVBK], a
+	ret
 
 INCLUDE "data/player/pack_gfx.asm"
 
@@ -1099,6 +1106,10 @@ Pack_InitGFX:
 	ld de, vTiles2 tile $01
 	lb bc, BANK(PackInterfaceGFX), 39
 	call DecompressRequest2bpp
+	; The pack itself is in bank 1, to have room for the list.
+	lb bc, $28, 6
+	assert $28 + 6 * NARROW_LIST_NAME_TILES <= $80
+	farcall InitNarrowListNames
 ; This is where the items themselves will be listed.
 	hlcoord 5, 1
 	lb bc, 11, 15
@@ -1175,11 +1186,11 @@ ItemsPocketMenuDataHeader:
 	db 1 ; default option
 
 .MenuData2:
-	db $ee ; flags
+	db $ef ; flags
 	db 5, 8 ; rows, columns
 	db SCROLLINGMENU_ITEMS_QUANTITY ; item format
 	dbw 0, wNumItems
-	dba PlaceMenuItemName
+	dba PlaceMenuNarrowItemName
 	dba PlaceMenuItemQuantity
 	dba UpdateItemIconAndDescription
 
@@ -1190,11 +1201,11 @@ MedicinePocketMenuDataHeader:
 	db 1 ; default option
 
 .MenuData2:
-	db $ee ; flags
+	db $ef ; flags
 	db 5, 8 ; rows, columns
 	db SCROLLINGMENU_ITEMS_QUANTITY ; item format
 	dbw 0, wNumMedicine
-	dba PlaceMenuItemName
+	dba PlaceMenuNarrowItemName
 	dba PlaceMenuItemQuantity
 	dba UpdateItemIconAndDescription
 
@@ -1205,11 +1216,11 @@ BallsPocketMenuDataHeader:
 	db 1 ; default option
 
 .MenuData2:
-	db $ee ; flags
+	db $ef ; flags
 	db 5, 8 ; rows, columns
 	db SCROLLINGMENU_ITEMS_QUANTITY ; item format
 	dbw 0, wNumBalls
-	dba PlaceMenuItemName
+	dba PlaceMenuNarrowItemName
 	dba PlaceMenuItemQuantity
 	dba UpdateItemIconAndDescription
 
@@ -1220,11 +1231,11 @@ BerriesPocketMenuDataHeader:
 	db 1 ; default option
 
 .MenuData2:
-	db $ee ; flags
+	db $ef ; flags
 	db 5, 8 ; rows, columns
 	db SCROLLINGMENU_ITEMS_QUANTITY ; item format
 	dbw 0, wNumBerries
-	dba PlaceMenuItemName
+	dba PlaceMenuNarrowItemName
 	dba PlaceMenuItemQuantity
 	dba UpdateItemIconAndDescription
 
@@ -1256,11 +1267,11 @@ PC_Mart_ItemsPocketMenuDataHeader:
 	db 1 ; default option
 
 .MenuData2:
-	db $2e ; flags
+	db $2f ; flags
 	db 5, 8 ; rows, columns
 	db SCROLLINGMENU_ITEMS_QUANTITY ; item format
 	dbw 0, wNumItems
-	dba PlaceMenuItemName
+	dba PlaceMenuNarrowItemName
 	dba PlaceMenuItemQuantity
 	dba UpdateItemIconAndDescription
 
@@ -1271,11 +1282,11 @@ PC_Mart_MedicinePocketMenuDataHeader:
 	db 1 ; default option
 
 .MenuData2:
-	db $2e ; flags
+	db $2f ; flags
 	db 5, 8 ; rows, columns
 	db SCROLLINGMENU_ITEMS_QUANTITY ; item format
 	dbw 0, wNumMedicine
-	dba PlaceMenuItemName
+	dba PlaceMenuNarrowItemName
 	dba PlaceMenuItemQuantity
 	dba UpdateItemIconAndDescription
 
@@ -1286,11 +1297,11 @@ PC_Mart_BallsPocketMenuDataHeader:
 	db 1 ; default option
 
 .MenuData2:
-	db $2e ; flags
+	db $2f ; flags
 	db 5, 8 ; rows, columns
 	db SCROLLINGMENU_ITEMS_QUANTITY ; item format
 	dbw 0, wNumBalls
-	dba PlaceMenuItemName
+	dba PlaceMenuNarrowItemName
 	dba PlaceMenuItemQuantity
 	dba UpdateItemIconAndDescription
 
@@ -1301,11 +1312,11 @@ PC_Mart_BerriesPocketMenuDataHeader:
 	db 1 ; default option
 
 .MenuData2:
-	db $2e ; flags
+	db $2f ; flags
 	db 5, 8 ; rows, columns
 	db SCROLLINGMENU_ITEMS_QUANTITY ; item format
 	dbw 0, wNumBerries
-	dba PlaceMenuItemName
+	dba PlaceMenuNarrowItemName
 	dba PlaceMenuItemQuantity
 	dba UpdateItemIconAndDescription
 
@@ -1316,7 +1327,7 @@ PC_Mart_KeyItemsPocketMenuDataHeader:
 	db 1 ; default option
 
 .MenuData2:
-	db $2e ; flags
+	db $2f ; flags
 	db 5, 8 ; rows, columns
 	db SCROLLINGMENU_ITEMS_KEY ; item format
 	dbw 0, wKeyItems
@@ -1337,11 +1348,11 @@ Tutorial_ItemsPocketMenuDataHeader:
 	db 1 ; default option
 
 .MenuData2:
-	db $2e ; flags
+	db $2f ; flags
 	db 5, 8 ; rows, columns
 	db SCROLLINGMENU_ITEMS_QUANTITY ; item format
 	dbw 0, wDudeNumItems
-	dba PlaceMenuItemName
+	dba PlaceMenuNarrowItemName
 	dba PlaceMenuItemQuantity
 	dba UpdateItemIconAndDescription
 
@@ -1352,11 +1363,11 @@ Tutorial_MedicinePocketMenuDataHeader:
 	db 1 ; default option
 
 .MenuData2:
-	db $2e ; flags
+	db $2f ; flags
 	db 5, 8 ; rows, columns
 	db SCROLLINGMENU_ITEMS_QUANTITY ; item format
 	dbw 0, wDudeNumMedicine
-	dba PlaceMenuItemName
+	dba PlaceMenuNarrowItemName
 	dba PlaceMenuItemQuantity
 	dba UpdateItemIconAndDescription
 
@@ -1367,11 +1378,11 @@ Tutorial_BallsPocketMenuDataHeader:
 	db 1 ; default option
 
 .MenuData2:
-	db $2e ; flags
+	db $2f ; flags
 	db 5, 8 ; rows, columns
 	db SCROLLINGMENU_ITEMS_QUANTITY ; item format
 	dbw 0, wDudeNumBalls
-	dba PlaceMenuItemName
+	dba PlaceMenuNarrowItemName
 	dba PlaceMenuItemQuantity
 	dba UpdateItemIconAndDescription
 

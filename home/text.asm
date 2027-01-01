@@ -184,6 +184,17 @@ ShowInstantText:
 	ret z
 	farjp _ShowInstantText
 
+PlaceMenuString::
+; Print string de in the narrow font in the c cells at hl. Their tiles have to be in
+; the tilemap already, and the attributes tell which bank those are in.
+	farcall StartMenuString
+	push hl
+	push bc
+	rst PlaceString
+	pop bc
+	pop hl
+	farjp FinishMenuString
+
 PlaceNarrowDescription::
 ; Print string de in the narrow font on two lines, of which the first is at hl.
 	farcall _StartNarrowDescription
