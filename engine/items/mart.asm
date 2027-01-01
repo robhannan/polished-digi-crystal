@@ -243,6 +243,8 @@ StandardMart:
 .TopMenu:
 	ld hl, MenuDataHeader_BuySell
 	call CopyMenuHeader
+	ld a, MENU_TILES_MAP
+	ld [wMenuTileSet], a
 	call VerticalMenu
 	jr c, .quit
 	ld a, [wMenuCursorY]

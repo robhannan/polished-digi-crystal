@@ -9,6 +9,7 @@
 	const STARTMENUITEM_EXIT     ; 6
 	const STARTMENUITEM_POKEGEAR ; 7
 	const STARTMENUITEM_QUIT     ; 8
+DEF NUM_STARTMENUITEMS EQU const_value
 
 StartMenu::
 
@@ -135,7 +136,10 @@ StartMenu::
 	call ClearBGPalettes
 	call ExitMenu
 	call ReloadTilesetAndPalettes
+	call .SetUpMenuItems
 	call DrawVariableLengthMenuBox
+	call GetMenuIndexSet
+	call RunMenuItemPrintingFunction
 	call .DrawBugContestStatus
 	call UpdateSprites
 	call FinishExitMenu
@@ -161,6 +165,7 @@ StartMenu::
 	dw .Items
 
 .Items:
+	table_width 4
 	dw StartMenu_Pokedex,  .PokedexString
 	dw StartMenu_Pokemon,  .PartyString
 	dw StartMenu_Pack,     .PackString
@@ -170,15 +175,30 @@ StartMenu::
 	dw StartMenu_Exit,     .ExitString
 	dw StartMenu_Pokegear, .PokegearString
 	dw StartMenu_Quit,     .QuitString
+	assert_table_length NUM_STARTMENUITEMS
 
-.PokedexString:  db "D-Vice@" ; "Digivice" is a tile too long
+; how many cells each of them has, and their tiles without and with a contest
+.Cells:
+	table_width 3
+	db 4, START_MENU_LINE_TILE,      CONTEST_MENU_TILE
+	db 4, START_MENU_LINE_TILE + 4,  CONTEST_MENU_TILE + 4
+	db 2, START_MENU_LINE_TILE + 8,  START_MENU_LINE_TILE + 8
+	db PLAYER_NAME_CELLS, PLAYER_NAME_TILE, PLAYER_NAME_TILE
+	db 3, START_MENU_LINE_TILE + 10, START_MENU_LINE_TILE + 10
+	db 4, START_MENU_LINE_TILE + 13, START_MENU_LINE_TILE + 13
+	db 2, START_MENU_LINE_TILE + 17, START_MENU_LINE_TILE + 17
+	db 6, START_MENU_GEAR_TILE,      CONTEST_MENU_TILE + 8
+	db 3, START_MENU_LINE_TILE + 10, CONTEST_QUIT_TILE
+	assert_table_length NUM_STARTMENUITEMS
+
+.PokedexString:  db "Digivice@"
 .PartyString:    db "#mon@"
 .PackString:     db "Bag@"
 .StatusString:   db "<PLAYER>@"
 .SaveString:     db "Save@"
 .OptionString:   db "Options@"
 .ExitString:     db "Exit@"
-.PokegearString: db "D-Term@" ; short for "D-Terminal"
+.PokegearString: db "D-Terminal@"
 .QuitString:     db "Quit@"
 
 .OpenMenu:
@@ -189,14 +209,62 @@ StartMenu::
 .MenuString:
 	push de
 	ld a, [wMenuSelection]
+	ld hl, .Cells
+	ld bc, 3
+	rst AddNTimes
+	ld a, [hli]
+	ld c, a
+	ld a, [wStatusFlags2]
+	bit STATUSFLAGS2_BUG_CONTEST_TIMER_F, a
+	jr z, .got_tile
+	inc hl
+.got_tile
+	ld b, [hl]
+	; Row 10 stays in sight above a message, so short entries need other tiles there.
+	ld a, e
+	cp LOW(wTilemap + 10 * SCREEN_WIDTH + 12)
+	jr nz, .got_place
+	ld a, [wMenuSelection]
+	cp STARTMENUITEM_SAVE
+	jr c, .got_place
+	cp STARTMENUITEM_POKEGEAR
+	call c, .GetRow10Tile
+.got_place
+	push bc
+	ld a, [wMenuSelection]
 	call .GetMenuItemPointer
+	pop bc
 	inc hl
 	inc hl
 	ld a, [hli]
 	ld d, [hl]
 	ld e, a
 	pop hl
-	rst PlaceString
+	jmp PlaceMenuLabel
+
+.GetRow10Tile:
+; One of the entries above is missing then, so its tiles or those of its label are left.
+	ld a, [wStatusFlags]
+	bit STATUSFLAGS_POKEDEX_F, a
+	jr z, .no_pokedex_label
+	ld a, [wLinkMode]
+	and a
+	jr nz, .no_pokedex_label
+	ld a, [wStatusFlags2]
+	bit STATUSFLAGS2_BUG_CONTEST_TIMER_F, a
+	jr nz, .contest
+	; With the D-Terminal too, only the party can be missing, and everyone gets that before
+	; the Digivice. No other tiles would be left for that.
+	ld a, [wPokegearFlags]
+	bit POKEGEAR_OBTAINED_F, a
+	ret nz
+	ld b, START_MENU_ROW_10_TILE
+	ret
+.contest
+	ld b, CONTEST_MENU_TILE + 8
+	ret
+.no_pokedex_label
+	ld b, SAVE_BOX_LABEL_TILE + 8
 	ret
 
 .GetMenuItemPointer:
@@ -299,22 +367,30 @@ endr
 	ret z
 	farjp StartMenu_PrintBugContestStatus
 
+StartMenu_CloseSubmenu:
+	ld hl, StartMenu_DrawEntries
+	jmp CloseSubmenuWithMenu
+
+StartMenu_DrawEntries:
+	call StartMenu.SetUpMenuItems
+	call CopyMenuData2
+	call GetMenuIndexSet
+	jmp RunMenuItemPrintingFunction
+
 StartMenu_Exit:
 	ld a, 1
 	ret
 
 StartMenu_Quit:
 	ld hl, .EndTheContestText
-	call StartMenuYesNo
-	jr c, .DontEndContest
+	call MenuTextbox
+	call YesNoBox
+	jr c, StartMenu_CloseMessage
+	call ExitMenu
 	ld a, BANK(BugCatchingContestReturnToGateScript)
 	ld hl, BugCatchingContestReturnToGateScript
 	call FarQueueScript
 	ld a, 4
-	ret
-
-.DontEndContest:
-	xor a
 	ret
 
 .EndTheContestText:
@@ -323,12 +399,20 @@ StartMenu_Save:
 	call ClearSprites
 	call BufferScreen
 	farcall SaveMenu
-	jr nc, .saved
-	xor a
-	ret
-
-.saved
 	ld a, 1
+	ret nc
+	; fallthrough
+
+StartMenu_CloseMessage:
+; Some entries have the tiles of the message on top of them, so take its text off the
+; screen before they are drawn.
+	call ClearSpeechBox
+	farcall CopyTextboxRowsWithoutTransfer
+	call ExitMenu
+	call StartMenu_DrawEntries
+	ld b, MAPS_COPY_USE_CUR_PAL_SETTING
+	call SafeCopyTilemapAtOnce
+	xor a
 	ret
 
 StartMenu_Option:
@@ -340,7 +424,7 @@ StartMenu_Option:
 StartMenu_Status:
 	call FadeToMenu
 	farcall TrainerCard
-	call CloseSubmenu
+	call StartMenu_CloseSubmenu
 	xor a
 	ret
 
@@ -350,7 +434,7 @@ StartMenu_Pokedex:
 	jr z, .empty
 	call FadeToMenu
 	farcall Pokedex
-	call CloseSubmenu
+	call StartMenu_CloseSubmenu
 .empty
 	xor a
 	ret
@@ -362,7 +446,7 @@ StartMenu_Pokegear:
 	ld a, [wDefaultSpawnpoint]
 	and a
 	jr nz, _ExitStartMenuAndDoScript
-	call CloseSubmenu
+	call StartMenu_CloseSubmenu
 	call ApplyTilemapInVBlank
 	call SetDefaultBGPAndOBP
 	call DelayFrame
@@ -375,7 +459,7 @@ StartMenu_Pack:
 	ld a, [wPackUsedItem]
 	and a
 	jr nz, _ExitStartMenuAndDoScript
-	call CloseSubmenu
+	call StartMenu_CloseSubmenu
 	xor a
 	ret
 
@@ -427,7 +511,7 @@ StartMenu_Pokemon:
 	dec a ; 3?
 	jr z, .menu
 .return
-	call CloseSubmenu
+	call StartMenu_CloseSubmenu
 	xor a
 	ret
 

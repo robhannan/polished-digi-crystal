@@ -23,6 +23,12 @@ DEF TEXTBOX_INNERY EQU TEXTBOX_Y + 2
 DEF NARROW_TEXT_TILE        EQU $bd ; to $e0
 DEF NARROW_PIC_TEXT_TILE    EQU $d1 ; to $f4, above the animation frames of any Pokémon
 DEF NARROW_PC_TEXT_TILE     EQU $45 ; to $68, in the block below $80
+
+; The regular font has "Yes" and "No" from the narrow one as tiles, in place of letters that
+; only dialogue uses ("íó¿¡"). They need no tiles of their own on any screen that has the font.
+DEF YES_TILE EQU $cc ; to $cd
+DEF NO_TILE  EQU $ce ; to $cf
+
 ; wNarrowTextEnabled values
 	const_def 1
 	const NARROW_LETTERS ; draw every letter on the message box lines at once
@@ -60,11 +66,45 @@ DEF MART_LABEL_TILES EQU 5
 
 ; Bank 1 tiles that no map shows, for a box on top of the map along with a message.
 ; The tiles in between are footprints on beaches.
-DEF NARROW_MAP_TILE    EQU $e1 ; to $ef
+DEF NARROW_MAP_TILE    EQU $e1 ; to $f0
 DEF NARROW_MAP_TILE_2  EQU $f7 ; to $ff
+
+; The start menu shares them with the save box, which covers columns 0 to 15 of rows 0 to
+; 9, and the lines of the message below. Entries that are still in sight then have tiles
+; that neither of those draws in. Both boxes have the name of the player in the same ones.
+DEF START_MENU_LINE_TILE   EQU NARROW_TEXT_TILE ; to $cf, where the save box or a message go
+DEF START_MENU_GEAR_TILE   EQU $dd ; to $e2, the last 2 of which are beside the save box
+DEF START_MENU_ROW_10_TILE EQU $e1 ; to $e4, for a short entry between the save box and the message
+DEF SAVE_BOX_LABEL_TILE    EQU $e5 ; to $f0
+DEF SAVE_BOX_TIME_TILE     EQU NARROW_MAP_TILE_2 ; to $f9
+DEF PLAYER_NAME_TILE       EQU NARROW_MAP_TILE_2 + 3 ; to $ff
+DEF PLAYER_NAME_CELLS      EQU 6
+; During a contest there's no save box, but a message can come up below row 11.
+DEF CONTEST_MENU_TILE      EQU NARROW_MAP_TILE ; to $ee
+DEF CONTEST_QUIT_TILE      EQU NARROW_MAP_TILE_2 ; to $f9
+; Rooms and gates leave these free too.
+DEF NARROW_ROOM_TILE   EQU $8b ; to $bc
+
+; wMenuTileSet values. A menu with one of them has its entries in the narrow font, with
+; bank 1 tiles from there (see NarrowMenuTiles).
+	const_def 1
+	const MENU_TILES_MAP       ; on top of a map, along with a message
+	const MENU_TILES_ROOM      ; on top of a room, which leaves more tiles free
+	const MENU_TILES_PC        ; on maps that have a PC
+	const MENU_TILES_PLAYER_PC ; on the same maps, behind other menus
+	const MENU_TILES_SCREEN    ; over the party or the bag
+	const MENU_TILES_PARTY     ; over the party, right after one of those
+; The same entries are still on screen, but not in those tiles anymore.
+DEF MENU_TILES_ONLY_F EQU 7
+DEF NUM_MENU_TILE_SETS EQU const_value - 1
+DEF MENU_ITEM_LENGTH EQU SCREEN_WIDTH - 2
+
 ; The maps that have a PC leave these free too. The names of who sent mail go there.
 DEF NARROW_MAIL_TILE   EQU $80 ; to $a2
 DEF NARROW_MAIL_CELLS  EQU 7
+DEF NARROW_PC_TILE     EQU $a3 ; to $bc
+	assert NARROW_PC_TILE == NARROW_MAIL_TILE + 5 * NARROW_MAIL_CELLS
+DEF NARROW_PC_TILE_2   EQU $70 ; to $7e
 ; So does Kurt's house, where the same tiles have the names of Apricorns.
 DEF KURT_APRICORN_TILE  EQU $80 ; to $b5, the last 9 for the quantity box
 DEF KURT_APRICORN_CELLS EQU 9
@@ -80,6 +120,9 @@ DEF MAIN_MENU_LABEL_CELLS EQU 7
 
 ; For lists on top of the party.
 DEF PARTY_LIST_LABEL_TILE EQU $80 ; to $b0
+; For menus on top of the party or the bag.
+DEF NARROW_SCREEN_TILE    EQU $80 ; to $bc
+DEF NARROW_PARTY_TILE     EQU $f5 ; to $ff
 
 ; Kinds of names in wNarrowListNames
 	const_def

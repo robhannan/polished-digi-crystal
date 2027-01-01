@@ -118,8 +118,10 @@ Pack:
 PackBuildMenu:
 	push de
 	call LoadMenuHeader
+	ld a, MENU_TILES_SCREEN
+	ld [wMenuTileSet], a
 	call VerticalMenu
-	call ExitMenu
+	call CloseNarrowMenu
 	pop hl
 	ret c
 PackMenuJump:
@@ -155,8 +157,10 @@ PackJumptable_SortMenu:
 .got_sort_menu
 	push de
 	call LoadMenuHeader
+	ld a, MENU_TILES_SCREEN
+	ld [wMenuTileSet], a
 	call VerticalMenu
-	call ExitMenu
+	call CloseNarrowMenu
 	jr nc, .no_quit
 	ld a, 3
 	ld [wMenuCursorY], a

@@ -573,7 +573,7 @@ Continue_LoadMenuHeader:
 	decoord 1, 2, 0
 	add hl, de
 	ld de, .Labels
-	ld b, NARROW_MAP_TILE
+	ld b, SAVE_BOX_LABEL_TILE
 	ld a, [wStatusFlags]
 	bit STATUSFLAGS_POKEDEX_F, a
 	jr nz, .pokedex
@@ -584,13 +584,13 @@ Continue_LoadMenuHeader:
 	decoord 1, 8, 0
 	add hl, de
 	ld de, .Time
-	lb bc, NARROW_MAP_TILE_2, 3
+	lb bc, SAVE_BOX_TIME_TILE, 3
 	call PlaceMenuLabel
 	call MenuBoxCoord2Tile
 	decoord 8, 2, 0
 	add hl, de
 	ld de, .Player
-	lb bc, NARROW_MAP_TILE_2 + 3, 6
+	lb bc, PLAYER_NAME_TILE, PLAYER_NAME_CELLS
 	jmp PlaceMenuLabel
 
 .MenuDataHeader:
@@ -602,7 +602,7 @@ Continue_LoadMenuHeader:
 .Labels:
 	db 4, "Player@"
 	db 4, "Badges@"
-	db 5, "Digivice@"
+	db 4, "Digivice@"
 	db 0
 .Labels_NoDex:
 	db 4, "Player@"

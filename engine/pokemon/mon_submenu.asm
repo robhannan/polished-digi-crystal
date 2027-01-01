@@ -9,14 +9,17 @@ MonSubmenu:
 	ld hl, .MenuDataHeader
 	call LoadMenuHeader
 	call .GetTopCoord
+	ld a, MENU_TILES_SCREEN
+	ld [wMenuTileSet], a
 	call PopulateMonMenu
+	call ShowNarrowMenu
 
 	ld a, TRANSFER_TILEMAP
 	ldh [hBGMapMode], a
 	call MonMenuLoop
 	ld [wMenuSelection], a
 
-	jmp ExitMenu
+	jmp CloseNarrowMenu
 
 .MenuDataHeader:
 	db MENU_BACKUP_TILES
@@ -75,12 +78,12 @@ PopulateMonMenu:
 	ld a, [de]
 	inc de
 	cp -1
-	ret z
+	jmp z, ClearMenuTileSet
 	push de
 	push hl
 	call GetMonMenuString
 	pop hl
-	rst PlaceString
+	call PlaceMenuItem
 	ld bc, $28 ; 40
 	add hl, bc
 	pop de
