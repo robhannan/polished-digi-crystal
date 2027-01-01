@@ -106,7 +106,7 @@ EggSpeciesMovesPointers::
 	dw PagumonEggSpeciesMoves           ; Sabrleomon
 	dw BukamonEggSpeciesMoves           ; Mtlseadrmn
 	dw KoromonEggSpeciesMoves           ; Sukemon
-	dw CoralmonEggSpeciesMoves          ; Coralmon
+	dw BukamonEggSpeciesMoves           ; Coralmon
 	dw BukamonEggSpeciesMoves           ; Gesomon
 	dw NyaromonEggSpeciesMoves          ; Ladydvimon
 	dw KokomonEggSpeciesMoves           ; Myotismon

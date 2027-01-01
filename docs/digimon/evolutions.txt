@@ -29,7 +29,7 @@ Kuramon: L7 neglect > Pagumon; L7 > Tsumemon
 ## In-Training
 Koromon: L14 neglect > Chuumon; L14 friend > Guilmon; L14 wins20 > Betamon; L14 night > Candlemon; L14 > Agumon
 Tanemon: L16 neglect > Mushroommon; L16 friend > Lalamon; L16 night > Floramon; L16 > Palmon
-Bukamon: L18 neglect > Gizamon; L18 friend night > Swimmon; L18 friend > Betamon; L18 wins20 > Crabmon; L18 night > Otamamon; L18 > Gomamon
+Bukamon: L18 neglect > Gizamon; L18 friend night > Swimmon; L18 friend wins20 > Coralmon; L18 friend > Betamon; L18 wins20 > Crabmon; L18 night > Otamamon; L18 > Gomamon
 Tokomon: L14 neglect > Kunemon; L14 friend > Armadillomon; L14 night > Tapirmon; L14 > Patamon
 Tsunomon: L14 neglect > Goblimon; L14 friend > Elecmon; L14 > Gabumon
 Motimon: L14 friend > Fanbeemon; L14 wins20 > Gotsumon; L14 night > Hagurumon; L14 > Tentomon
