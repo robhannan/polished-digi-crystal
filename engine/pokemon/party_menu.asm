@@ -514,6 +514,13 @@ LoadPartyMenuGFX:
 	ld de, vTiles2 tile $00
 	lb bc, BANK(GFX_StatusIcons), 8 * 2
 	call DecompressRequest2bpp
+	; Names are in bank 1, and menus on top of them don't change that. Every other
+	; row has names, so those menus only have their frames and spaces there.
+	ld a, 1
+	ldh [rVBK], a
+	call LoadFrame
+	xor a
+	ldh [rVBK], a
 	farcall InitPartyMenuPalettes
 	jmp ClearSpriteAnims2
 
@@ -587,16 +594,16 @@ PlacePartyNicknames:
 	call GetNickname
 	pop hl
 	pop af ; which one
-	assert PARTY_LENGTH == 6 && PARTY_NAME_CELLS == 10
-	add a
+	assert PARTY_NAME_CELLS == 12
 	ld b, a
 	add a
-	add a
 	add b
+	add a
+	add a
 	add PARTY_NAME_TILE
 	ld b, a
 	ld c, PARTY_NAME_CELLS
-	farcall PlaceNarrowCells
+	farcall PlaceNarrowCellsInBank1
 	call PlaceMenuString
 	pop hl
 	ld de, 2 * SCREEN_WIDTH
@@ -679,34 +686,18 @@ PlacePartyHPBar:
 
 ; print digits
 	pop bc
-	hlcoord 13, 1
 .loop2
 	push bc
-	push hl
 	call PartyMenuCheckEgg
 	jr nz, .skip2
-	push hl
 	ld a, b
-	ld bc, PARTYMON_STRUCT_LENGTH
 	ld hl, wPartyMon1HP
-	rst AddNTimes
-	ld e, l
+	call GetPartyLocation
 	ld d, h
-	pop hl
-	push de
-	lb bc, 2, 3
-	call PrintNum
-	pop de
-	ld a, '/'
-	ld [hli], a
-	inc de
-	inc de
-	lb bc, 2, 3
-	call PrintNum
+	ld e, l
+	ld a, b
+	farcall PlacePartyMonHP
 .skip2
-	pop hl
-	ld de, 2 * SCREEN_WIDTH
-	add hl, de
 	pop bc
 	inc b
 	dec c
@@ -1130,10 +1121,10 @@ PlacePartyMonBattleTower:
 	party_label PARTY_LABEL_TILE + 10, 4, "Second@"
 
 .Third
-	party_label PARTY_LABEL_TILE_2, 3, "Third@"
+	party_label PARTY_LABEL_TILE + 14, 3, "Third@"
 
 .LastFoe
-	party_label PARTY_LABEL_TILE_2 + 3, 5, "Last foe@"
+	party_label PARTY_LABEL_TILE + 17, 5, "Last foe@"
 
 PartyMenuCheckEgg:
 	push hl

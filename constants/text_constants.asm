@@ -40,14 +40,15 @@ DEF MAX_NARROW_LIST_NAMES EQU 6 ; one more than the longest list has on screen
 DEF NARROW_MOVE_TILE EQU $41 ; to $6c
 DEF NARROW_MOVE_CELLS EQU 11
 
-; For the party menu. Names end where the HP starts, and "Cancel" can come after
-; any number of them. The labels beside them are in engine/pokemon/party_menu.asm.
-DEF PARTY_NAME_TILE EQU $10 ; to $4b
-DEF PARTY_NAME_CELLS EQU 10
-DEF PARTY_CANCEL_TILE EQU PARTY_NAME_TILE + 6 * PARTY_NAME_CELLS
+; For the party menu. Names are in bank 1 and end where the HP starts, and "Cancel"
+; can come after any number of them. The labels are in engine/pokemon/party_menu.asm.
+DEF PARTY_NAME_TILE EQU $10 ; to $57
+DEF PARTY_NAME_CELLS EQU 12
+DEF PARTY_HP_TILE EQU $10 ; to $2d
+DEF PARTY_HP_CELLS EQU 5
+DEF PARTY_CANCEL_TILE EQU PARTY_HP_TILE + 6 * PARTY_HP_CELLS
 DEF PARTY_CANCEL_CELLS EQU 4
-DEF PARTY_LABEL_TILE EQU PARTY_CANCEL_TILE + PARTY_CANCEL_CELLS ; to $5e
-DEF PARTY_LABEL_TILE_2 EQU $6f ; for labels that are never there along with HP bars
+DEF PARTY_LABEL_TILE EQU PARTY_CANCEL_TILE + PARTY_CANCEL_CELLS ; to $47
 
 ; For the label at the top of a shop
 DEF MART_LABEL_TILE EQU $6d

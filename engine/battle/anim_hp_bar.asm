@@ -196,11 +196,9 @@ HPBarAnim_UpdateHPRemaining:
 	and a
 	ret z
 
-	ld de, SCREEN_WIDTH + 2
+	ld de, SCREEN_WIDTH + 1
 	dec a
-	jr nz, .update_hp_number
-	dec de
-.update_hp_number
+	jr nz, .party_menu
 	push hl
 	add hl, de
 	ld a, ' '
@@ -215,6 +213,26 @@ HPBarAnim_UpdateHPRemaining:
 	ld de, wStringBuffer2
 	lb bc, 2, 3
 	call PrintNum
+	pop hl
+	ret
+
+.party_menu
+	push hl
+	; From little-endian max HP and HP to big-endian HP and max HP
+	ld hl, wStringBuffer2 + 11
+	ld de, wCurHPAnimMaxHP
+	ld b, 4
+.copy
+	ld a, [de]
+	inc de
+	ld [hld], a
+	dec b
+	jr nz, .copy
+	inc hl
+	ld d, h
+	ld e, l
+	ld a, [wCurPartyMon]
+	farcall PlacePartyMonHP
 	pop hl
 	ret
 

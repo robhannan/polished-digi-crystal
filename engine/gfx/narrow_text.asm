@@ -1221,6 +1221,17 @@ FinishMenuString::
 	push bc
 	xor a
 	ld [wNarrowTextEnabled], a
+	; A prompt may be on screen already, so don't change its tiles while it is drawn.
+	ld a, l
+	cp LOW(wTilemap + (TEXTBOX_INNERY + 2) * SCREEN_WIDTH + TEXTBOX_INNERX)
+	jr nz, .not_drawn
+.wait
+	ldh a, [rLY]
+	cp (TEXTBOX_INNERY + 2) * TILE_WIDTH - TEXTBOX_INNERW - 1
+	jr c, .not_drawn
+	cp (TEXTBOX_INNERY + 3) * TILE_WIDTH
+	jr c, .wait
+.not_drawn
 	push hl
 	call UploadNarrowCells
 	pop hl
@@ -1475,7 +1486,7 @@ CloseNarrowMoveList::
 	ldh [hBGMapMode], a
 	ret
 
-PlaceNarrowCellsInBank1:
+PlaceNarrowCellsInBank1::
 ; Place c cells at hl, with bank 1 tiles from b onwards.
 	push hl
 	push de
@@ -1489,6 +1500,80 @@ PlaceNarrowCellsInBank1:
 	dec c
 	jr nz, .loop
 	jmp PopBCDEHL
+
+DEF NARROW_DIGIT_WIDTH EQU 5
+DEF NARROW_SLASH_WIDTH EQU 4
+
+PlacePartyMonHP::
+; Print the HP and max HP at de, which are both big-endian, for party slot a.
+; The string buffers can have a name for the message that comes next.
+	push af
+	add sp, -8
+	ld hl, sp + 0
+	push hl
+	push de
+	ld a, ' '
+	ld bc, STRLEN("nnn/nnn")
+	rst ByteFill
+	ld [hl], '@'
+	pop de
+	pop hl
+	push hl
+	push de
+	lb bc, 2, 3
+	call PrintNum
+	pop de
+	ld a, '/'
+	ld [hli], a
+	inc de
+	inc de
+	lb bc, 2, 3
+	call PrintNum
+	pop de ; string
+	ld hl, sp + 9
+	ld a, [hl] ; party slot
+	push af
+	hlcoord SCREEN_WIDTH - PARTY_HP_CELLS, 1
+	ld bc, 2 * SCREEN_WIDTH
+	rst AddNTimes
+	pop af
+	assert PARTY_HP_CELLS == 5
+	ld b, a
+	add a
+	add a
+	add b
+	add PARTY_HP_TILE
+	ld b, a
+	ld c, PARTY_HP_CELLS
+	call PlaceNarrowCells
+	call StartMenuString
+	; Spaces are narrower than digits, so every character gets a position of its
+	; own to line the numbers up.
+	ld a, PARTY_HP_CELLS * TILE_WIDTH - 6 * NARROW_DIGIT_WIDTH - NARROW_SLASH_WIDTH
+.loop
+	ld [wNarrowCellX], a
+	ld b, a
+	ld a, [de]
+	inc de
+	cp '@'
+	jr z, .done
+	ld c, NARROW_DIGIT_WIDTH
+	cp '/'
+	jr nz, .got_width
+	ld c, NARROW_SLASH_WIDTH
+.got_width
+	cp ' '
+	call nz, _PlaceNarrowChar
+	ld a, b
+	add c
+	jr .loop
+
+.done
+	ld c, PARTY_HP_CELLS
+	call FinishMenuString
+	add sp, 8
+	pop af
+	ret
 
 PlaceNarrowPrompt::
 ; Place cells for a single line of text in the box at the bottom, which can be

@@ -499,8 +499,9 @@ class Smoke(Game):
 				shown = ''.join(self.fonts.string(codes).split())
 				record.count('strings in menus')
 				if shown != text:
-					found[row, col] = self.wrong_cells.get((row, col), 0) + 1
-					if found[row, col] > FLASH:
+					# HP that go up or down can change on every frame.
+					found[row, col, text] = self.wrong_cells.get((row, col, text), 0) + 1
+					if found[row, col, text] > FLASH:
 						record.error('wrong cells', f'row {row} column {col} reads {shown!r} instead of {text!r}', screen.image)
 		self.wrong_cells = found
 
@@ -1157,23 +1158,29 @@ def long_lists(game):
 
 
 def long_party(game):
-	"""Names as long as they will be, and the labels beside them."""
+	"""Names as long as they will be, and the HP and labels beside them."""
+	def check(**hp):
+		"""Look for the names and HP of the numbered Digimon."""
+		rows = game.screen_text()
+		for number, wanted in hp.items():
+			name = game.names[number[1:]]
+			if not any(re.search(rf'{name} .*{wanted}$', re.sub("(?<=/) +", "", row)) for row in rows):
+				game.record.error('missing name', f'{name} {wanted} in {rows}', game.boy.screen.image)
 	if 'PlacePartyLabel' not in game.sym:
 		return ()
-	for number, (species, name) in enumerate((('KIMERAMON', 'Imperialdramon FM'), ('NYOKOMON', 'Imperialdramon DM'),
-			('KIMERAMON', 'ShogunGekomon'), ('NYOKOMON', 'MetalGarurumon'), ('KIMERAMON', 'WWWWWWWWWW'), ('NYOKOMON', 'Tanemon'))):
-		game.add(species, 12 + number)
+	for number, (species, name) in enumerate((('KIMERAMON', 'HerculesKabuterimon'), ('NYOKOMON', 'Moon=Millenniummon'),
+			('KIMERAMON', 'ShogunGekomon'), ('NYOKOMON', 'Imperialdramon FM'), ('KIMERAMON', 'W' * 16), ('NYOKOMON', 'Tanemon'))):
+		game.add(species, 100 if number < 4 else 12 + number)
 		game.poke(f'wPartyMon{number + 1}Nickname', *encode(str(number) + '@'))
 		game.names[str(number)] = name
-	game.names['4'] = '4'
+	for number, hp in (1, (0, 9)), (3, (0, 88)), (6, (0, 0)):
+		game.poke(f'wPartyMon{number}HP', *hp)
 	game.poke('wTMsHMs', *[0xff] * 9)
-	game.fill('Medicine', ('POTION', 5))
+	game.fill('Medicine', ('HYPER_POTION', 5))
 	game.press('start', after=60)
 	game.choose('Digimon')
 	game.tick(90)
-	for i in 0, 1, 2, 3, 5:
-		if not any(game.names[str(i)] in row for row in game.screen_text()):
-			game.record.error('missing name', game.names[str(i)], game.boy.screen.image)
+	check(_0=r' 9/\d{3}', _1=r'(\d{3})/\1', _2=r' 88/\d{3}', _3=r'(\d{3})/\1', _5=r'0/\d\d')
 	game.press('a', after=30)
 	game.choose('Switch')
 	game.tick(30)
@@ -1183,10 +1190,16 @@ def long_party(game):
 	game.snap('switched')
 	if 'ShogunGekomon' not in game.screen_text()[1]:
 		game.record.error('missing name', 'after switching', game.boy.screen.image)
+	check(_0=r' 9/\d{3}', _1=r'(\d{3})/\1', _2=r' 88/\d{3}', _3=r'(\d{3})/\1', _5=r'0/\d\d')
 	game.press('b', after=90)
 	game.choose('Bag')
 	game.tick(90)
-	for _ in range(3):
+	game.press('right', after=60)
+	game.use('Hyper Potion', 'HerculesKabuterimon')
+	game.mash('recovered')
+	check(_0=r'129/\d{3}', _1=r'(\d{3})/\1')
+	game.back('Hyper Potion')
+	for _ in range(2):
 		game.press('right', after=60)
 	game.press('a', after=30)
 	game.choose('Use')
@@ -1197,7 +1210,27 @@ def long_party(game):
 		game.record.error('missing name', 'Able', game.boy.screen.image)
 	game.press('b', after=90)
 	game.leave()
-	return 'Choose a Digimon.', 'Move to where?', 'Teach which'
+	game.tick(60)
+
+	# The same in a battle
+	game.fight('NYOKOMON', 5, ['GROWL'])
+	game.battle_menu('PkMn')
+	game.tick(90)
+	check(_0=r'129/\d{3}', _1=r'(\d{3})/\1', _2=r' 88/\d{3}')
+	game.press('down', after=20)
+	game.press('a', after=30)
+	game.snap('battle')
+	game.press('b', after=30)
+	game.press('b', after=90)
+	game.battle_menu('Bag')
+	game.tick(90)
+	if not game.cursor_at('Hyper Potion'):
+		game.press('right', after=60)
+	game.use('Hyper Potion', 'ShogunGekomon')
+	game.mash('recovered')
+	game.battle_menu('Run')
+	game.mash(game.ended)
+	return 'Choose a Digimon.', 'Move to where?', 'Teach which Digimon?', 'Use on which Digimon?'
 
 
 def moves(game):

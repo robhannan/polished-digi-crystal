@@ -492,7 +492,7 @@ ApplyPartyMenuHPPals:
 	dec a
 	jr .loop
 .done
-	lb bc, 2, 8
+	lb bc, 1, 8
 	ld a, e
 	jmp FillBoxWithByte
 
