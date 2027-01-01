@@ -1473,9 +1473,25 @@ SetUpMoveScreenBG:
 	hlcoord 2, 0
 	lb bc, 2, 3
 	call ClearBox
-	ld de, wTempMonNickname
+	; The cells of names have their attributes before their tiles.
+	farcall SummaryScreen_LoadTextboxSpaceGFX
 	hlcoord 5, 1
+	ld c, MOVE_SCREEN_NICKNAME_CELLS
+	farcall StartMenuString
+	ld de, wTempMonNickname
 	rst PlaceString
+	; The border goes on right after the last letter.
+	ld a, [wNarrowCellX]
+	add TILE_WIDTH - 2
+	rrca
+	rrca
+	rrca
+	and %11111
+	ld c, a
+	ld b, MOVE_SCREEN_NICKNAME_TILE
+	hlcoord 5, 1
+	farcall PlaceNarrowCellsInBank1
+	farcall FinishMenuString
 	hlcoord 15, 1
 	call PrintLevel
 	call SetDefaultBGPAndOBP
@@ -1486,12 +1502,21 @@ SetUpMoveScreenBG:
 MoveScreen_ListMoves:
 	ld c, 2
 	call DelayFrames
+	xor a
+	assert NO_BG_MAP_TRANSFER == 0
+	ldh [hBGMapMode], a
+	; Use the tiles that aren't on screen.
+	lda_coord 2, 3
+	cp MOVE_SCREEN_TILE
+	ld a, MOVE_SCREEN_TILE
+	jr nz, .got_tile
+	ld a, MOVE_SCREEN_TILE_2
+.got_tile
+	push af
 	hlcoord 1, 2
 	lb bc, 14, 18
 	call ClearBox
 	xor a
-	assert NO_BG_MAP_TRANSFER == 0
-	ldh [hBGMapMode], a
 	ld hl, wMoveScreenMoves
 	ld b, a
 	ld a, [wMoveScreenOffset]
@@ -1500,10 +1525,40 @@ MoveScreen_ListMoves:
 	ld de, wListMoves_MoveIndicesBuffer
 	ld bc, NUM_MOVES
 	rst CopyBytes
-	ld a, SCREEN_WIDTH * 2 ; move list spacing
-	ld [wListMovesLineSpacing], a
+	pop bc ; b = first tile
+	ld c, MOVE_SCREEN_CELLS
 	hlcoord 2, 3
-	farcall ListMoves
+	xor a
+.name_loop
+	push af
+	add LOW(wListMoves_MoveIndicesBuffer)
+	ld e, a
+	adc HIGH(wListMoves_MoveIndicesBuffer)
+	sub e
+	ld d, a
+	ld a, [de]
+	ld de, String_NoMove
+	and a
+	jr z, .got_name
+	ld [wNamedObjectIndex], a
+	pop af
+	push af
+	ld [wNumMoves], a ; for ListMovePP
+	push hl
+	push bc
+	call GetMoveName
+	pop bc
+	pop hl
+.got_name
+	call PlaceMenuLabel
+	ld de, SCREEN_WIDTH * 2 ; move list spacing
+	add hl, de
+	pop af
+	inc a
+	cp NUM_MOVES
+	jr nz, .name_loop
+	ld a, SCREEN_WIDTH * 2
+	ld [wListMovesLineSpacing], a
 
 	; Get PP -- either current PP, or default PP for the move
 	ld a, [wMoveScreenMode]
@@ -1711,6 +1766,9 @@ MoveScreen_ListMovesFast:
 	ld a, TRANSFER_TILEMAP
 	ldh [hBGMapMode], a
 	ret
+
+String_NoMove:
+	db "-@"
 
 String_na:
 	db "---@"

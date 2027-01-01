@@ -116,6 +116,15 @@ DEF MAIN_MENU_LABEL_TILE  EQU $00 ; to $2d
 DEF RESET_CLOCK_DAY_TILE  EQU $30 ; to $3b
 DEF MAIN_MENU_LABEL_CELLS EQU 7
 
+; For the screen that lists the moves of a Digimon. Names stay on screen until the ones that
+; replace them have been drawn, so there are two sets of tiles for them.
+DEF MOVE_SCREEN_CELLS          EQU 11
+DEF MOVE_SCREEN_TILE           EQU $00 ; to $2b
+DEF MOVE_SCREEN_TILE_2         EQU MOVE_SCREEN_TILE + 4 * MOVE_SCREEN_CELLS ; to $57
+DEF MOVE_SCREEN_NICKNAME_TILE  EQU MOVE_SCREEN_TILE_2 + 4 * MOVE_SCREEN_CELLS ; to $5f
+DEF MOVE_SCREEN_NICKNAME_CELLS EQU 8
+	assert MOVE_SCREEN_NICKNAME_TILE + MOVE_SCREEN_NICKNAME_CELLS <= ' ' ; this one has to be blank
+
 ; For lists on top of the party.
 DEF PARTY_LIST_LABEL_TILE EQU $80 ; to $b0
 ; For menus on top of the party or the bag.
