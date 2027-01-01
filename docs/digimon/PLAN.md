@@ -116,7 +116,11 @@ Split by line, so each evolution family has one owner. Each worker edits only `b
 
 ## Pull requests
 
-One concern per pull request, each buildable and titled with gitmoji. Waves 0 and 1 are a stack, each based on the one before:
+One concern per pull request, each buildable and titled with gitmoji.
+
+A pull request with visible changes shows one or two pictures of them in its description, preferably GIFs recorded in the emulator. To host them, commit them on the branch, link to them by that commit (`raw.githubusercontent.com/.../<commit>/...`), and remove them in the next commit, so a squash merge keeps them out of `main`.
+
+Waves 0 and 1 are a stack, each based on the one before:
 
 1. 📝 plan and roster
 2. 🔧 tools
