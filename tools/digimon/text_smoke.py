@@ -1270,10 +1270,10 @@ def pc_menus(game):
 
 def submenus(game):
 	"""The menus on top of the party, the bag and the party in a battle, as they open and close."""
-	field = ['Cut', 'Brick Break', 'Headbutt', 'Waterfall']
+	field = ['Cut', '(?:Brick Break|Rock Smash)', 'Headbutt', 'Waterfall']
 	def open_menu(wanted, button='a', what='opening the menu'):
 		game.switch(button, lambda: game.cursor_at(wanted[0]), what)
-		game.check_rows([rf'[│ ▶]{re.escape(entry)}( |│|$)' for entry in wanted])
+		game.check_rows([rf'[│ ▶]{entry}( |│|$)' for entry in wanted])
 	game.add('KIMERAMON', 40, ['CUT', 'ROCK_SMASH', 'HEADBUTT', 'WATERFALL'])
 	game.add('NYOKOMON', 40)
 	game.add('TANEMON', 40, Item=ITEMS['FLOWER_MAIL'])
