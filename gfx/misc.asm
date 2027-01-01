@@ -302,6 +302,7 @@ PokedexTileLZ::     INCBIN "gfx/pokedex/pokedex.2bpp.lzp"
 PokedexSlowpokeLZ:: INCBIN "gfx/pokedex/slowpoke.2bpp.lzp"
 QuestionMarkLZ::    INCBIN "gfx/pokedex/question_mark.2bpp.lzp"
 PokedexObjLZ::      INCBIN "gfx/pokedex/oam.2bpp.lzp"
+PokedexStageGFX::   INCBIN "gfx/pokedex/stages.1bpp"
 
 
 SECTION "Pokedex Tilemaps", ROMX

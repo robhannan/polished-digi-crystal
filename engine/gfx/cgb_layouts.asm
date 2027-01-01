@@ -386,11 +386,14 @@ _CGB_Pokedex_PrepareOnly:
 	ld c, 2 palettes
 	call LoadPalettes
 	ld de, wOBPals1 + 2
-	ld c, 4 palettes - 2
+	ld c, 5 palettes - 2
 	jmp LoadPalettes
 
 PokedexPals:
 INCLUDE "gfx/pokedex/pokedex.pal"
+
+PokedexStripPal:
+INCLUDE "gfx/pokedex/main_strip.pal"
 
 _CGB_SlotMachine:
 	ld hl, SlotMachinePals

@@ -803,21 +803,21 @@ SpriteAnimOAMData:
 .OAMData_DexCursor:
 	db 12
 	; top
-	dsprite  0,  0,  0,  0, $01, $0
-	dsprite  0,  0,  1,  0, $02, $0
-	dsprite  0,  0,  2,  0, $02, $0
-	dsprite  0,  0,  3, -1, $01, $0 | OAM_XFLIP
+	dsprite  0,  0,  0,  0, $01, $4
+	dsprite  0,  0,  1,  0, $02, $4
+	dsprite  0,  0,  2,  0, $02, $4
+	dsprite  0,  0,  3, -1, $01, $4 | OAM_XFLIP
 	; right
-	dsprite  1,  0,  3, -1, $03, $0 | OAM_XFLIP
-	dsprite  2,  0,  3, -1, $03, $0 | OAM_XFLIP
+	dsprite  1,  0,  3, -1, $03, $4 | OAM_XFLIP
+	dsprite  2,  0,  3, -1, $03, $4 | OAM_XFLIP
 	; bottom
-	dsprite  3,  0,  3, -1, $02, $0
-	dsprite  3,  0,  2,  0, $02, $0
-	dsprite  3,  0,  1,  0, $02, $0
-	dsprite  3,  0,  0,  0, $02, $0
+	dsprite  3,  0,  3, -1, $02, $4
+	dsprite  3,  0,  2,  0, $02, $4
+	dsprite  3,  0,  1,  0, $02, $4
+	dsprite  3,  0,  0,  0, $02, $4
 	; left
-	dsprite  2,  0,  0,  0, $03, $0
-	dsprite  1,  0,  0,  0, $03, $0
+	dsprite  2,  0,  0,  0, $03, $4
+	dsprite  1,  0,  0,  0, $03, $4
 
 .OAMData_DexUnownCursor:
 	db 4
