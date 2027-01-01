@@ -115,6 +115,15 @@ class Fonts:
 		for i in reversed(range(count)):
 			self.narrow[self.columns(glyphs[i * 8:i * 8 + 8])[:widths[i]]] = SPACE + i
 		self.widths = sorted(set(widths), reverse=True)
+		# These words are only read if they look as they do in the narrow font.
+		drawn = {code: columns for columns, code in self.narrow.items()}
+		for chars, word in YES_NO.items():
+			if CODES[chars[0]] not in self.fixed.values() or 'PlaceNarrowMenuItem' not in game.sym:
+				continue
+			line = b''.join(drawn[CODES[char]] for char in word).ljust(len(chars) * 8, b'\0')
+			for i, char in enumerate(chars):
+				self.fixed = {columns: code for columns, code in self.fixed.items() if code != CODES[char]}
+				self.fixed[line[i * 8:i * 8 + 8]] = CODES[char]
 
 	@staticmethod
 	def columns(rows):
