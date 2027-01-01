@@ -1320,6 +1320,16 @@ PlaceNarrowCells::
 InitNarrowListNames::
 ; Use the tiles from b onwards for a list with names in c slots. That has to be one
 ; more than can be on screen, so that a name which scrolls in has one to itself.
+	ld e, NARROW_LIST_NAME_TILES
+	jr _InitNarrowListNames
+
+InitNarrowListNamesInBank1::
+; The same for names of e cells each, with bank 1 tiles that don't go past $7f or $ff.
+	set 7, e
+_InitNarrowListNames:
+	ld a, e
+	ld [wNarrowListNameCells], a
+	res 7, e
 	ld a, c
 	ld [wNarrowListNameCount], a
 	ld hl, wNarrowListNames
@@ -1329,7 +1339,7 @@ InitNarrowListNames::
 	ld [hli], a
 	ld a, b
 	ld [hli], a
-	add NARROW_LIST_NAME_TILES
+	add e
 	ld b, a
 	dec c
 	jr nz, .loop
@@ -1381,7 +1391,7 @@ PlaceNarrowListName::
 	rst PlaceString
 	pop hl
 	pop bc
-	jr FinishMenuString
+	jmp FinishMenuString
 
 .found
 	dec hl
@@ -1399,8 +1409,12 @@ PlaceNarrowListName::
 	cp NARROW_LIST_MOVE
 	ld c, NARROW_LIST_MOVE_CELLS
 	jr z, PlaceNarrowCells
-	ld c, NARROW_LIST_NAME_TILES
-	jr PlaceNarrowCells
+	ld a, [wNarrowListNameCells]
+	ld c, a
+	res 7, c
+	add a
+	jmp nc, PlaceNarrowCells
+	jmp PlaceNarrowCellsInBank1
 
 .MoveToFront:
 ; Put entry deb first, and the c bytes before the one that ends at hl after it.
@@ -1442,7 +1456,14 @@ PlaceNarrowListName::
 	dw GetExpCandyName
 	dw GetTMHMName
 	dw GetMoveName
+	dw .GetMailAuthor
 	assert_table_length NUM_NARROW_LIST_KINDS
+
+.GetMailAuthor:
+	ld a, e
+	farcall MailboxPC_GetMailAuthor
+	ld hl, wStringBuffer1
+	jmp CopyName2
 
 .cancel
 	ld hl, .CancelString

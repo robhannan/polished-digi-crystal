@@ -330,18 +330,24 @@ MailboxPC_GetMailAuthor:
 	ret
 
 MailboxPC_PrintMailAuthor:
-	push de
+	ld h, d
+	ld l, e
+	ld d, NARROW_LIST_MAIL
 	ld a, [wMenuSelection]
-	call MailboxPC_GetMailAuthor
-	pop hl
-	rst PlaceString
-	ret
+	ld e, a
+	farjp PlaceNarrowListName
+
+MailboxPC_InitNames:
+	lb bc, NARROW_MAIL_TILE, 5
+	ld e, NARROW_MAIL_CELLS
+	farjp InitNarrowListNamesInBank1
 
 MailboxPC:
 	xor a
 	ld [wCurMessageScrollPosition], a
 	ld a, 1
 	ld [wCurMessageIndex], a
+	call MailboxPC_InitNames
 .loop
 	call InitMail
 	ld hl, .TopMenuDataHeader
@@ -419,7 +425,13 @@ MailboxPC:
 	ld b, a
 	call DeleteMailFromPC
 	ld hl, .PutAwayText
-	jmp MenuTextboxBackup
+	call MenuTextboxBackup
+	; The mail after it has other numbers now, so take the old names off the screen.
+	ld hl, .TopMenuDataHeader
+	call CopyMenuHeader
+	call InitScrollingMenu
+	call ApplyTilemap
+	jmp MailboxPC_InitNames
 
 .PutAwayText:
 	text_farend ClearedMailPutAwayText
@@ -498,7 +510,7 @@ MailboxPC:
 	db 1 ; default option
 
 .TopMenuData2:
-	db %00010000 ; flags
+	db %00010001 ; flags
 	db 4, 0 ; rows/columns?
 	db 1 ; horizontal spacing?
 	dbw 0, wMailboxCount ; text pointer

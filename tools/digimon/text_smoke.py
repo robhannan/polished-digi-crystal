@@ -787,6 +787,18 @@ class Smoke(Game):
 		self.wait(lambda: self.boy.memory[0xff4a] >= HEIGHT, 900, 'the name of the place to go away')
 		self.tick(30)
 
+	def check_list(self, *wanted, numbers=()):
+		"""Each name takes one row, and its count or price is at the end of the row below."""
+		rows = self.screen_text()
+		self.snap(wanted[0])
+		for name in wanted:
+			shown = self.names.get(name, name)
+			row = next((row for row, text in enumerate(rows[:BOX_TOP]) if shown in text), None)
+			if row is None:
+				self.record.error('missing name', f'{shown!r} in {rows[:BOX_TOP]}', self.boy.screen.image)
+			elif name in numbers and not re.search(rf'\b{numbers[name]}$', rows[row + 1].rstrip(' ▼│┃')):
+				self.record.error('wrong number', f'{rows[row + 1]!r} below {shown!r}', self.boy.screen.image)
+
 	def battle_menu(self, item):
 		self.mash(lambda: self.cursor_at('Fight') or self.cursor_at('Bag') or self.cursor_at('Run')
 			or self.cursor_at('<PK>'), what='the battle menu')
@@ -1055,18 +1067,9 @@ def bag(game):
 		'Kimeramon wants to learn Crunch!', 'forgot Leer.', 'Kimeramon learned Crunch!', 'What? Nyokomon is evolving!')
 
 
-def lists(game, names=lambda name: name):
+def lists(game):
 	"""Scrolling through the pockets of the bag and a shop, and using the menus on top of them."""
-	def check(*wanted):
-		"""Each name takes one row, and its count or price is at the end of the row below."""
-		rows = game.screen_text()
-		game.snap(wanted[0])
-		for name in wanted:
-			row = next((row for row, text in enumerate(rows[:12]) if names(name) in text), None)
-			if row is None:
-				game.record.error('missing name', f'{names(name)!r} in {rows[:12]}', game.boy.screen.image)
-			elif name in numbers and not re.search(rf'\b{numbers[name]}$', rows[row + 1].rstrip(' ▼')):
-				game.record.error('wrong number', f'{rows[row + 1]!r} below {names(name)!r}', game.boy.screen.image)
+	check = lambda *wanted: game.check_list(*wanted, numbers=numbers)
 	stock = 'Repel Nugget Leftovers Everstone TwistedSpoon Escape_Rope Metal_Coat Magnet'.replace('_', ' ')
 	stock = re.findall(r'Escape Rope|Metal Coat|\w+', stock)
 	numbers = {name: 11 * i + 1 for i, name in enumerate(stock)} | {'Potion': 3, 'Rare Candy': 5}
@@ -1160,7 +1163,112 @@ def long_lists(game):
 		'TwistedSpoon': 'Digimental of Honesty',
 		'Escape Rope': 'Digimental of Sincerity', 'Good Rod': 'Digimental of Light', 'Magnet': 'Digimental of Kindness', 'Potion': 'Digimental of Friendship',
 		'DynamicPunch': 'Transcendent Sword', 'Curse': 'Transcendent Sword'})
-	return lists(game, lambda name: game.names.get(name, name))
+	return lists(game)
+
+
+def item_pc(game):
+	"""The list of items in the PC: scrolling, withdrawing and tossing."""
+	stock = ['REPEL', 'NUGGET', 'LEFTOVERS', 'EVERSTONE', 'TWISTEDSPOON', 'ESCAPE_ROPE']
+	names = ['Repel', 'Nugget', 'Leftovers', 'Everstone', 'TwistedSpoon', 'Escape Rope']
+	numbers = {name: 11 * i + 9 for i, name in enumerate(names)}
+	check = lambda *wanted: game.check_list(*wanted, numbers=numbers)
+	game.fill('PCItems', *zip(stock, numbers.values()))
+	game.fill('Items')
+	game.script('opentext', game.special('Special_PlayersHousePC'), 'closetext')
+	game.mash(lambda: game.cursor_at('Withdraw Item'), what='the PC menu')
+	game.tick(30)
+	game.press('a', after=120)
+	check(*names[:4])
+	for _ in range(4):
+		game.press('down', after=12)
+	check(*names[1:5])
+	game.press('a', after=40)
+	check(*names[1:4])
+	game.press('up', 'up', after=10)
+	game.press('a', after=60)
+	game.mash(lambda: game.cursor_at(game.names.get('TwistedSpoon', 'TwistedSpoon')), what='the list')
+	numbers['TwistedSpoon'] -= 3
+	check(*names[1:5])
+	for _ in range(3):
+		game.press('down', after=4)
+	game.tick(20)
+	check(*names[3:6], 'Cancel')
+	for button in 'up', 'down', 'up':
+		game.boy.button_press(button)
+		game.tick(90)
+		game.boy.button_release(button)
+		game.tick(20)
+	check(*names[:4])
+	game.press('b', after=90)
+	game.choose('Toss Item')
+	game.tick(120)
+	check(*names[:4])
+	game.press('a', after=60)
+	game.press('a', after=60)
+	game.mash(lambda: game.cursor_at('Yes'), what='the question')
+	check(names[0])
+	game.press('a', after=60)
+	game.mash(lambda: game.cursor_at(game.names.get('Repel', 'Repel')), what='the list')
+	numbers['Repel'] -= 1
+	check(*names[:4])
+	game.press('b', after=90)
+	game.press('b', after=90)
+	game.wait(game.ended)
+	return 'How many do you want to withdraw?', 'Withdrew 3', 'Repels weak Digimon for 100 steps.'
+
+
+def long_item_pc(game):
+	"""The same, with the longest names that are planned."""
+	if 'PlaceNarrowListName.got_name' not in game.sym:
+		return ()
+	game.names.update({'Nugget': 'Digimental of Friendship', 'Leftovers': 'Digimental of Reliability',
+		'Everstone': 'Digimental of Knowledge', 'TwistedSpoon': 'Digimental of Sincerity', 'Escape Rope': 'Digimental of Light'})
+	return item_pc(game)[2:]
+
+
+def mailbox(game):
+	"""The list of who sent mail, on top of the map: scrolling, reading and deleting."""
+	names = ['Gennai', 'WWWWWWW', 'Mimi', 'Joe', 'Izzy', 'Sora']
+	(bank, where), (_, after) = game.sym['sMailbox1'], game.sym['sMailbox2']
+	author, kind = (game.sym[f'sMailbox1{name}'][1] - where for name in ('Author', 'Type'))
+	game.boy.memory[bank, where - 1] = len(names)
+	for i, name in enumerate(names):
+		mail = [0] * (after - where)
+		mail[:3] = encode('Hi@')
+		mail[author:author + len(name) + 1] = encode(name + '@')
+		mail[kind] = ITEMS['FLOWER_MAIL']
+		game.boy.memory[bank, where + i * len(mail):where + (i + 1) * len(mail)] = mail
+	game.fill('Items')
+	game.script('opentext', game.special('Special_PlayersHousePC'), 'closetext')
+	game.mash(lambda: game.cursor_at('Withdraw Item'), what='the PC menu')
+	game.choose('Mail Box')
+	game.tick(60)
+	game.check_list(*names[:4])
+	for _ in range(4):
+		game.press('down', after=12)
+	game.check_list(*names[1:5])
+	game.press('up', after=12)
+	game.press('a', after=30)
+	game.snap('menu')
+	game.press('a', after=120)
+	game.snap('mail')
+	game.press('b', after=150)
+	game.check_list(*names[1:5])
+	game.choose('Joe')
+	game.choose('Put in Bag')
+	game.mash(lambda: game.cursor_at('Yes'), what='the question')
+	game.press('a', after=30)
+	game.mash(lambda: game.cursor_at('Izzy'), what='the list')
+	game.check_list('WWWWWWW', 'Mimi', 'Izzy', 'Sora')
+	for _ in range(2):
+		game.press('down', after=12)
+	game.check_list('Mimi', 'Izzy', 'Sora', 'Cancel')
+	for _ in range(6):
+		if game.ended():
+			break
+		game.press('b', after=90)
+	game.wait(game.ended)
+	return 'What do you want to do?',
 
 
 def long_party(game):
@@ -1580,7 +1688,7 @@ def screens(game):
 	return 'Choose a Digimon.', 'Back on the map, safe and sound.',
 
 
-SCENARIOS = [intro, speeds, paragraphs, sign, yes_no, mart, items, phone, pokegear, pc, save, egg, bag, lists, long_lists, moves, party, long_party, summary, wild, win, faint, trainer, large_pictures, picture,
+SCENARIOS = [intro, speeds, paragraphs, sign, yes_no, mart, items, phone, pokegear, pc, save, egg, bag, lists, long_lists, item_pc, long_item_pc, mailbox, moves, party, long_party, summary, wild, win, faint, trainer, large_pictures, picture,
 	center, screens]
 
 

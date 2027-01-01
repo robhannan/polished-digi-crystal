@@ -195,6 +195,15 @@ PlaceMenuString::
 	pop hl
 	farjp FinishMenuString
 
+PlaceMenuLabel::
+; Do the same with c tiles of bank 1, from b onwards. Advances b.
+	farcall PlaceNarrowCellsInBank1
+	call PlaceMenuString
+	ld a, b
+	add c
+	ld b, a
+	ret
+
 PlaceNarrowDescription::
 ; Print string de in the narrow font on two lines, of which the first is at hl.
 	farcall _StartNarrowDescription

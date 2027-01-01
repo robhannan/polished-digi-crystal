@@ -78,20 +78,6 @@ PlaceMenuNarrowName:
 	ld e, a
 	farjp PlaceNarrowListName
 
-PlaceMenuItemName:
-; for lists on top of a map, which don't have tiles for the narrow font
-	push de
-	ld de, ScrollingMenu_CancelString ; found in scrolling_menu.asm
-	ld a, [wMenuSelection]
-	cp CANCEL
-	jr z, .got_string
-	ld [wNamedObjectIndex], a
-	call GetItemName
-.got_string
-	pop hl
-	rst PlaceString
-	ret
-
 PlaceMenuApricornQuantity:
 	ld a, [wMenuSelection]
 	ld [wCurItem], a

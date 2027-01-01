@@ -57,6 +57,14 @@ DEF PARTY_LABEL_TILE EQU PARTY_CANCEL_TILE + PARTY_CANCEL_CELLS ; to $47
 DEF MART_LABEL_TILE EQU $6d
 DEF MART_LABEL_TILES EQU 5
 
+; Bank 1 tiles that no map shows, for a box on top of the map along with a message.
+; The tiles in between are footprints on beaches.
+DEF NARROW_MAP_TILE    EQU $e1 ; to $ef
+DEF NARROW_MAP_TILE_2  EQU $f7 ; to $ff
+; The maps that have a PC leave these free too. The names of who sent mail go there.
+DEF NARROW_MAIL_TILE   EQU $80 ; to $a2
+DEF NARROW_MAIL_CELLS  EQU 7
+
 ; Kinds of names in wNarrowListNames
 	const_def
 	const NARROW_LIST_ITEM
@@ -64,6 +72,7 @@ DEF MART_LABEL_TILES EQU 5
 	const NARROW_LIST_EXP_CANDY
 	const NARROW_LIST_TMHM
 	const NARROW_LIST_MOVE
+	const NARROW_LIST_MAIL
 DEF NUM_NARROW_LIST_KINDS EQU const_value
 
 DEF NARROW_LINE_LENGTH      EQU TEXTBOX_INNERW * 8 / 3 ; most letters are at least 3 pixels wide
