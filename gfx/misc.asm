@@ -102,6 +102,14 @@ SECTION "Town Map Graphics", ROMX
 TownMapGFX:: INCBIN "gfx/town_map/town_map.2bpp.lzp"
 
 
+SECTION "Pokegear Graphics", ROMX
+
+PokegearGFX::      INCBIN "gfx/pokegear/pokegear.2bpp.lzp"
+PokegearTabsGFX::  INCBIN "gfx/pokegear/tabs.2bpp.lzp"
+PokegearDialGFX::  INCBIN "gfx/pokegear/dial.2bpp.lzp"
+PokegearFrameGFX:: INCBIN "gfx/pokegear/frame.2bpp"
+
+
 SECTION "Pack Graphics", ROMX
 
 PackM0GFX:: INCBIN "gfx/pack/pack_m0.2bpp.lzp"

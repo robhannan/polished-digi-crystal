@@ -1,13 +1,3 @@
-; Pokégear cards
-	const_def
-	const POKEGEARCARD_CLOCK ; 0
-	const POKEGEARCARD_MAP   ; 1
-	const POKEGEARCARD_PHONE ; 2
-	const POKEGEARCARD_RADIO ; 3
-DEF NUM_POKEGEAR_CARDS EQU const_value
-
-DEF PHONE_DISPLAY_HEIGHT EQU 4
-
 ; PokegearJumptable.Jumptable indexes
 	const_def
 	const POKEGEARSTATE_CLOCKINIT       ; 0
@@ -64,6 +54,8 @@ PokeGear:
 	pop af
 	ld [wOptions1], a
 	call ClearBGPalettes
+	call LoadStandardFont
+	call LoadFrame
 	xor a ; LOW(vBGMap0)
 	ldh [hBGMapAddress], a
 	ld [wInPokegear], a
@@ -85,11 +77,11 @@ PokeGear:
 	ldh [hWX], a
 	call Pokegear_LoadGFX
 	call ClearSpriteAnims
-	call InitPokegearModeIndicatorArrow
 	ld a, 8
 	call SkipMusic
 	ld a, LCDC_DEFAULT
 	ldh [rLCDC], a
+	call LoadPokegearFrame
 	call TownMap_InitCursorAndPlayerIconPositions
 	xor a
 	ld [wJumptableIndex], a ; POKEGEARSTATE_CLOCKINIT
@@ -102,6 +94,8 @@ PokeGear:
 	ld [wPokegearRadioChannelAddr], a
 	ld [wPokegearRadioChannelAddr + 1], a
 	ld [wDefaultSpawnpoint], a
+	dec a
+	ld [wPokegearClockLabels], a
 	call InitPokegearTilemap
 	ld a, CGB_POKEGEAR_PALS
 	call GetCGBLayout
@@ -115,10 +109,7 @@ Pokegear_LoadGFX:
 	ld de, vTiles2
 	ld a, BANK(TownMapGFX)
 	call FarDecompressToDE
-	ld hl, PokegearGFX
-	ld de, vTiles2 tile $50
-	ld a, BANK(PokegearGFX)
-	call Decompress
+	call LoadPokegearScreenGFX
 	ld hl, PokegearSpritesGFX
 	ld de, vTiles0
 	ld a, BANK(PokegearSpritesGFX)
@@ -173,23 +164,6 @@ INCBIN "gfx/town_map/fast_ship.2bpp.lzp"
 SinjohRuinsArrowGFX:
 INCBIN "gfx/town_map/arrow.2bpp.lzp"
 
-InitPokegearModeIndicatorArrow:
-	depixel 4, 2, 4, 0
-	ld a, SPRITE_ANIM_INDEX_POKEGEAR_MODE_ARROW
-	call InitSpriteAnimStruct
-	ld hl, SPRITEANIMSTRUCT_TILE_ID
-	add hl, bc
-	ld [hl], $0
-	ret
-
-AnimatePokegearModeIndicatorArrow:
-	ld a, [wPokegearCard]
-	swap a ; x coord = card id * $10
-	ld hl, SPRITEANIMSTRUCT_XOFFSET
-	add hl, bc
-	ld [hl], a
-	ret
-
 TownMap_InitCursorAndPlayerIconPositions:
 	call GetCurrentLandmark
 	ld [wPokegearMapPlayerIconLandmark], a
@@ -200,36 +174,30 @@ InitPokegearTilemap:
 	xor a
 	assert NO_BG_MAP_TRANSFER == 0
 	ldh [hBGMapMode], a
-	hlcoord 0, 0
-	ld bc, wTilemapEnd - wTilemap
-	ld a, '<BLACK>'
-	rst ByteFill
+	ld hl, .Pages
+	call .CallForCard
+	call PlacePokegearPageTabs
+	call .ShowPage
+	; The last page is gone, so its tiles are free for the labels of this one.
+	xor a
+	assert NO_BG_MAP_TRANSFER == 0
+	ldh [hBGMapMode], a
+	ld hl, .Labels
+	call .CallForCard
+	jmp ShowPokegearChanges
+
+.CallForCard:
 	ld a, [wPokegearCard]
-	and $3
 	add a
 	ld e, a
 	ld d, 0
-	ld hl, .Jumptable
 	add hl, de
 	ld a, [hli]
 	ld h, [hl]
 	ld l, a
-	call _hl_
-	call Pokegear_FinishTilemap
-	call TownMapPals
-	ld a, [wPokegearCard]
-	cp POKEGEARCARD_MAP
-	jr nz, .not_town_map
-	ld a, [wJumptableIndex]
-	cp 3 ; Johto
-	call z, TownMapJohtoFlips
-	ld a, [wJumptableIndex]
-	cp 5 ; Kanto
-	call z, TownMapKantoFlips
-	ld a, [wJumptableIndex]
-	cp 7 ; Orange
-	call z, TownMapOrangeFlips
-.not_town_map
+	jp hl
+
+.ShowPage:
 	ld a, [wPokegearMapRegion]
 	and a
 	jr nz, .transition
@@ -254,7 +222,7 @@ InitPokegearTilemap:
 	and 1
 	xor 1
 	ld [wPokegearMapRegion], a
-	ret
+	jmp DelayFrame
 
 .UpdateBGMap:
 	ld a, TRANSFER_ATTRMAP
@@ -263,118 +231,39 @@ InitPokegearTilemap:
 	call DelayFrames
 	jmp ApplyTilemapInVBlank
 
-.Jumptable:
-	dw .Clock
-	dw .Map
+.Pages:
+	dw PlaceClockPage
+	dw PokegearMap
 	dw .Phone
 	dw .Radio
 
-.Clock:
-	ld hl, ClockTilemapRLE
-	call Pokegear_LoadTilemapRLE
-	hlcoord 12, 1
-	ld de, .switch
-	rst PlaceString
-	hlcoord 0, 12
-	lb bc, 4, 18
-	call Textbox
-	jmp Pokegear_UpdateClock
-
-.switch
-	db " Switch▶@"
-
-.Map:
-	call PokegearMap
-	ld a, $07
-	ld bc, 18
-	hlcoord 1, 2
-	rst ByteFill
-	hlcoord 0, 2
-	ld [hl], $06
-	hlcoord 19, 2
-	ld [hl], $17
-	ld a, [wPokegearMapCursorLandmark]
-	jmp PokegearMap_UpdateLandmarkName
-
-.Radio:
-	ld hl, RadioTilemapRLE
-	call Pokegear_LoadTilemapRLE
-	hlcoord 0, 12
-	lb bc, 4, 18
-	jmp Textbox
+.Labels:
+	dw .ClockLabels
+	dw .PlaceName
+	dw PokegearPhone_PlaceLabels
+	dw PlaceRadioLabels
 
 .Phone:
-	ld hl, PhoneTilemapRLE
-	call Pokegear_LoadTilemapRLE
-	hlcoord 0, 12
-	lb bc, 4, 18
-	call Textbox
-	call .PlacePhoneBars
-	jmp PokegearPhone_UpdateDisplayList
+	call PlacePhonePage
+	jmp PlacePokegearTextbox
 
-.PlacePhoneBars:
-	hlcoord 17, 1
-	ld a, $68
-	ld [hli], a
-	inc a
-	ld [hl], a
-	hlcoord 17, 2
-	inc a
-	ld [hli], a
-	call GetMapPhoneService
-	and a
-	ret nz
-	hlcoord 18, 2
-	ld [hl], $6b
-	ret
+.Radio:
+	call PlaceRadioPage
+	jmp PlacePokegearTextbox
 
-Pokegear_FinishTilemap:
-	hlcoord 0, 0
-	ld bc, $8
-	ld a, '<BLACK>'
-	rst ByteFill
-	hlcoord 0, 1
-	ld bc, $8
-	ld a, '<BLACK>'
-	rst ByteFill
-	ld de, wPokegearFlags
-	ld a, [de]
-	bit POKEGEAR_MAP_CARD_F, a
-	call nz, .PlaceMapIcon
-	ld a, [de]
-	bit POKEGEAR_PHONE_CARD_F, a
-	call nz, .PlacePhoneIcon
-	ld a, [de]
-	bit POKEGEAR_RADIO_CARD_F, a
-	call nz, .PlaceRadioIcon
-	hlcoord 0, 0
-	ld a, $56
-	jr .PlacePokegearCardIcon
+.ClockLabels:
+	ld a, -1
+	ld [wPokegearClockLabels], a
+	jmp PlaceClockLabels
 
-.PlaceMapIcon:
-	hlcoord 2, 0
-	ld a, $50
-	jr .PlacePokegearCardIcon
+.PlaceName:
+	ld a, [wPokegearMapCursorLandmark]
+	jmp UpdateLandmarkName
 
-.PlacePhoneIcon:
-	hlcoord 4, 0
-	ld a, $54
-	jr .PlacePokegearCardIcon
-
-.PlaceRadioIcon:
-	hlcoord 6, 0
-	ld a, $52
-.PlacePokegearCardIcon:
-	ld [hli], a
-	inc a
-	ld [hld], a
-	ld bc, $14
-	add hl, bc
-	add $f
-	ld [hli], a
-	inc a
-	ld [hld], a
-	ret
+ShowPokegearChanges:
+; Show new tiles and their attributes at the same time.
+	ld b, MAPS_COPY_USE_CUR_PAL_SETTING
+	jmp SafeCopyTilemapAtOnce
 
 PokegearJumptable:
 	call StandardStackJumpTable
@@ -398,8 +287,6 @@ PokegearJumptable:
 
 PokegearClock_Init:
 	call InitPokegearTilemap
-	ld hl, PokegearText_PressAnyButtonToExit
-	call PrintText
 	ld hl, wJumptableIndex
 	inc [hl]
 	jmp ExitPokegearRadio_HandleMusic
@@ -446,43 +333,13 @@ PokegearClock_Joypad:
 	xor a
 	assert NO_BG_MAP_TRANSFER == 0
 	ldh [hBGMapMode], a
-	call Pokegear_UpdateClock
+	call PlaceClockDigits
+	call PlaceClockLabels
+	call nz, ShowPokegearChanges
 	ld a, TRANSFER_TILEMAP
 	ldh [hBGMapMode], a
 	ret
 
-Pokegear_UpdateClock:
-	hlcoord 3, 4
-	lb bc, 7, 14
-	call ClearBox
-	ldh a, [hHours]
-	ld b, a
-	ldh a, [hMinutes]
-	ld c, a
-	ld a, [wOptions2]
-	bit CLOCK_FORMAT, a
-	decoord 6, 9
-	jr z, .h12
-	decoord 8, 9
-.h12
-	call PrintHoursMins
-	ld hl, TimeOfDayStrings
-	ld a, [wTimeOfDay]
-	ld b, 0
-	ld c, a
-	add hl, bc
-	ld c, [hl]
-	add hl, bc
-	ld d, h
-	ld e, l
-	hlcoord 6, 7
-	rst PlaceString
-	ld hl, .DayText
-	bccoord 6, 5
-	jmp PlaceWholeStringInBoxAtOnce
-
-.DayText:
-	text_farend _GearTodayText
 PokegearMap_CheckRegion:
 	ld a, [wPokegearMapPlayerIconLandmark]
 	cp SHAMOUTI_LANDMARK
@@ -622,7 +479,7 @@ PokegearMap_ContinueMap:
 
 .done_dpad
 	ld a, [wPokegearMapCursorLandmark]
-	call PokegearMap_UpdateLandmarkName
+	call UpdateLandmarkName
 	ld a, [wPokegearMapCursorObjectPointer]
 	ld c, a
 	ld a, [wPokegearMapCursorObjectPointer + 1]
@@ -692,58 +549,45 @@ PokegearMap_InitPlayerIcon:
 PokegearMap_InitCursor:
 	push af
 	depixel 0, 0
-	ld a, SPRITE_ANIM_INDEX_POKEGEAR_MODE_ARROW
+	ld a, SPRITE_ANIM_INDEX_TOWN_MAP_CURSOR
 	call InitSpriteAnimStruct
 	ld hl, SPRITEANIMSTRUCT_TILE_ID
 	add hl, bc
 	ld [hl], $4
-	ld hl, SPRITEANIMSTRUCT_ANIM_SEQ_ID
-	add hl, bc
-	ld [hl], SPRITE_ANIM_SEQ_NULL
 	pop af
 	push bc
 	call PokegearMap_UpdateCursorPosition
 	pop bc
 	ret
 
-TownMap_UpdateLandmarkName:
-	hlcoord 0, 0
-	jr _UpdateLandmarkName
-
-PokegearMap_UpdateLandmarkName:
-	hlcoord 8, 0
+UpdateLandmarkName:
+; Print the name of landmark a above the map.
+	hlcoord 3, 2
+	lb bc, GEAR_LABEL_TILE, PLACE_NAME_CELLS
 	; fallthrough
-_UpdateLandmarkName:
+
+PlaceLandmarkName:
 	push hl
-	push af
-	lb bc, 2, 12
-	call ClearBox
-	pop af
+	push bc
 	ld e, a
-	push de
 	farcall GetLandmarkName
-	pop de
-	pop hl
-	ld a, $44 ; up/down arrow
-	ld [hli], a
-	push hl
+	; It's all on one line here
 	ld hl, wStringBuffer1
-	ld d, h
-	ld e, l
 .loop
 	ld a, [hl]
 	cp '@'
-	jr z, .end
+	jr z, .done
 	cp '¯'
-	jr z, .line_break
+	jr nz, .next
+	ld [hl], ' '
+.next
 	inc hl
 	jr .loop
-.line_break
-	ld [hl], '<LNBRK>'
-.end
+.done
+	pop bc
 	pop hl
-	rst PlaceString
-	ret
+	ld de, wStringBuffer1
+	jmp PlaceMenuLabel
 
 PokegearMap_UpdateCursorPosition:
 	push bc
@@ -776,12 +620,12 @@ TownMap_GetOrangeLandmarkLimits:
 
 PokegearRadio_Init:
 	call InitPokegearTilemap
-	depixel 4, 10, 4, 4
+	depixel 7, 3, 4, 5
 	ld a, SPRITE_ANIM_INDEX_RADIO_TUNING_KNOB
 	call InitSpriteAnimStruct
 	ld hl, SPRITEANIMSTRUCT_TILE_ID
 	add hl, bc
-	ld [hl], $8
+	ld [hl], $0
 	call UpdateRadioStation
 	ld hl, wJumptableIndex
 	inc [hl]
@@ -834,13 +678,12 @@ Pokegear_SwitchPage:
 	ld [wJumptableIndex], a
 	ld a, b
 	ld [wPokegearCard], a
-	ld hl, wSpriteAnim2
-	ld bc, wSpriteAnimationStructsEnd - wSpriteAnim2
+	ld hl, wSpriteAnim1
+	ld bc, wSpriteAnimationStructsEnd - wSpriteAnim1
 	xor a
 	rst ByteFill
-	ld a, 2
 	ld [wSpriteAnimCount], a
-	ret
+	jmp ClearSprites
 
 ExitPokegearRadio_HandleMusic:
 	ld a, [wPokegearRadioMusicPlaying]
@@ -858,30 +701,18 @@ ExitPokegearRadio_HandleMusic:
 	ld [wPokegearRadioMusicPlaying], a
 	ret
 
-Pokegear_LoadTilemapRLE:
-	; Format: repeat count, tile ID
-	; Terminated with $ff
-	decoord 0, 0
-	jmp CopyRLE
-
 PokegearText_WhomToCall:
 	; Whom do you want to call?
 	text_farend _PokegearAskWhoCallText
-PokegearText_PressAnyButtonToExit:
-	; Press any button to exit.
-	text_farend _PokegearPressButtonText
 PokegearText_DeleteStoredNumber:
 	; Delete this stored phone number?
 	text_farend _PokegearAskDeleteText
 PokegearSpritesGFX:
+if DEF(MONOCHROME)
+INCBIN "gfx/pokegear/pokegear_sprites_mono.2bpp.lzp"
+else
 INCBIN "gfx/pokegear/pokegear_sprites.2bpp.lzp"
-
-RadioTilemapRLE:
-INCBIN "gfx/pokegear/radio.tilemap.rle"
-PhoneTilemapRLE:
-INCBIN "gfx/pokegear/phone.tilemap.rle"
-ClockTilemapRLE:
-INCBIN "gfx/pokegear/clock.tilemap.rle"
+endc
 
 ; called from engine/sprite_anims.asm
 
@@ -889,7 +720,11 @@ AnimateTuningKnob:
 	push bc
 	call .TuningKnob
 	pop bc
+	; The dial has three pixels for every two steps.
 	ld a, [wRadioTuningKnob]
+	ld e, a
+	srl a
+	add e
 	ld hl, SPRITEANIMSTRUCT_XOFFSET
 	add hl, bc
 	ld [hl], a
@@ -948,8 +783,9 @@ UpdateRadioStation:
 	xor a
 	assert NO_BG_MAP_TRANSFER == 0
 	ldh [hBGMapMode], a
-	hlcoord 2, 9
-	rst PlaceString
+	hlcoord STATION_NAME_X, STATION_NAME_Y
+	lb bc, STATION_NAME_TILE, STATION_NAME_CELLS
+	call PlaceMenuLabel
 	ld a, TRANSFER_TILEMAP
 	ldh [hBGMapMode], a
 	ret
@@ -1158,14 +994,12 @@ NoRadioName:
 	xor a
 	assert NO_BG_MAP_TRANSFER == 0
 	ldh [hBGMapMode], a
-	hlcoord 1, 8
-	lb bc, 3, 18
+	hlcoord STATION_NAME_X, STATION_NAME_Y
+	lb bc, 1, STATION_NAME_CELLS
 	call ClearBox
-	hlcoord 0, 12
-	ld bc, $412
-	jmp Textbox
+	jmp SpeechTextbox
 
-OaksPkmnTalkName:     db "Oak's <PK><MN> Talk@"
+OaksPkmnTalkName:     db "Oak's #mon Talk@"
 PokemonMusicName:     db "#mon Music@"
 LuckyChannelName:     db "Lucky Channel@"
 UnknownStationName:   db "?????@"
@@ -1299,7 +1133,7 @@ _TownMap:
 
 .next
 	ld a, [wTownMapCursorLandmark]
-	call TownMap_UpdateLandmarkName
+	call UpdateLandmarkName
 	ld a, [wTownMapCursorObjectPointer]
 	ld c, a
 	ld a, [wTownMapCursorObjectPointer + 1]
@@ -1311,28 +1145,9 @@ _TownMap:
 
 .InitTilemap:
 	call PokegearMap
-	ld a, $06
-	hlcoord 12, 0
-	ld [hl], a
-	hlcoord 12, 1
-	ld [hl], $16
-	hlcoord 0, 2
-	ld [hli], a
-	inc a
-	ld bc, NAME_LENGTH
-	hlcoord 1, 2
-	rst ByteFill
-	ld [hl], $27
+	call PlaceTownMapTab
 	ld a, [wTownMapCursorLandmark]
-	call TownMap_UpdateLandmarkName
-	call TownMapPals
-
-	ld a, [wTownMapPlayerIconLandmark]
-	cp SHAMOUTI_LANDMARK
-	jmp nc, TownMapOrangeFlips
-	cp KANTO_LANDMARK
-	jmp nc, TownMapKantoFlips
-	jmp TownMapJohtoFlips
+	jmp UpdateLandmarkName
 
 TownMap_InitFlyPossible:
 	lb de, FLY, HM_FLY
@@ -1456,13 +1271,30 @@ LoadStation_PokemonChannel:
 	jmp LoadStation_OaksPokemonTalk
 
 PokegearMap:
-	call LoadTownMapGFX
 	ld a, [wPokegearMapPlayerIconLandmark]
 	cp SHAMOUTI_LANDMARK
-	jmp nc, FillOrangeMap
+	jr nc, PlaceOrangeMap
 	cp KANTO_LANDMARK
-	jmp nc, FillKantoMap
-	jmp FillJohtoMap
+	jr nc, PlaceKantoMap
+	; fallthrough
+
+PlaceJohtoMap:
+	call FillJohtoMap
+	call TownMapPals
+	call TownMapJohtoFlips
+	jmp PlaceTownMapFrame
+
+PlaceKantoMap:
+	call FillKantoMap
+	call TownMapPals
+	call TownMapKantoFlips
+	jmp PlaceTownMapFrame
+
+PlaceOrangeMap:
+	call FillOrangeMap
+	call TownMapPals
+	call TownMapOrangeFlips
+	jmp PlaceTownMapFrame
 
 _FlyMap:
 	call ClearBGPalettes
@@ -1476,7 +1308,14 @@ _FlyMap:
 	assert NO_BG_MAP_TRANSFER == 0
 	ldh [hBGMapMode], a
 	call ClearSpriteAnims
-	call LoadTownMapGFX
+	call DisableLCD
+	ld hl, TownMapGFX
+	ld de, vTiles2
+	ld a, BANK(TownMapGFX)
+	call FarDecompressToDE
+	call LoadPokegearScreenGFX
+	ld a, LCDC_DEFAULT
+	ldh [rLCDC], a
 	call FlyMap
 	ld a, CGB_FLY_MAP
 	call GetCGBLayout
@@ -1564,60 +1403,20 @@ FlyMapScroll:
 	call CheckIfVisitedFlypoint
 	jr z, .ScrollPrev
 .Finally:
-	call TownMapBubble
-	call ApplyTilemapInVBlank
-	xor a
-	assert NO_BG_MAP_TRANSFER == 0
-	ldh [hBGMapMode], a
-	ret
+	jmp UpdateFlyMapPlace
 
-TownMapBubble:
-; Draw the bubble containing the location text in the town map HUD
-
-; Top-left corner
-	hlcoord 1, 0
-	ld a, $40
-	ld [hli], a
-; Top row
-	ld bc, 16
-	ld a, ' '
-	rst ByteFill
-; Top-right corner
-	ld [hl], $41
-	hlcoord 1, 1
-
-; Middle row
-	ld bc, 18
-	ld a, ' '
-	rst ByteFill
-
-; Bottom-left corner
-	hlcoord 1, 2
-	ld a, $42
-	ld [hli], a
-; Bottom row
-	ld bc, 16
-	ld a, ' '
-	rst ByteFill
-; Bottom-right corner
-	ld [hl], $43
-
-; Print "Where?"
-	hlcoord 2, 0
+PlaceFlyMapLabels:
+; Say where the cursor is, above the map.
+	call PlaceTownMapTab
+	hlcoord 2, 2
+	lb bc, GEAR_LABEL_TILE, 4
 	ld de, .Where
-	rst PlaceString
-; Print the name of the default flypoint
-	call .Name
-; Up/down arrows
-	hlcoord 18, 1
-	ld [hl], $44
-	ret
+	call PlaceMenuLabel
+	jr UpdateFlyMapPlace
 
-.Where:
-	db "Where?@"
+.Where: db "Where?@"
 
-.Name:
-; We need the map location of the default flypoint
+UpdateFlyMapPlace:
 	ld a, [wTownMapPlayerIconLandmark]
 	ld l, a
 	ld h, 0
@@ -1625,19 +1424,9 @@ TownMapBubble:
 	ld de, Flypoints
 	add hl, de
 	ld a, [hl]
-	cp POKEMON_LEAGUE
-	ld de, .PokemonLeagueFlyName ; special case to fit in 16 chars
-	jr z, .PlaceName
-	ld e, [hl]
-	farcall GetLandmarkName
-	ld de, wStringBuffer1
-.PlaceName:
-	hlcoord 2, 1
-	rst PlaceString
-	ret
-
-.PokemonLeagueFlyName:
-	rawchar "Digimon League@"
+	hlcoord 7, 2
+	lb bc, GEAR_LABEL_TILE + 4, PLACE_NAME_CELLS
+	jmp PlaceLandmarkName
 
 GetMapCursorCoordinates:
 	ld a, [wTownMapPlayerIconLandmark]
@@ -1705,10 +1494,7 @@ FlyMap:
 	ld a, FLY_MT_SILVER
 	ld [wEndFlypoint], a
 ; Fill out the map
-	call FillJohtoMap
-	call TownMapBubble
-	call TownMapPals
-	call TownMapJohtoFlips
+	call PlaceJohtoMap
 	call .MapHud
 	pop af
 	jmp TownMapPlayerIcon
@@ -1724,10 +1510,7 @@ FlyMap:
 	ld a, FLY_NAVEL
 	ld [wEndFlypoint], a
 ; Fill out the map
-	call FillOrangeMap
-	call TownMapBubble
-	call TownMapPals
-	call TownMapOrangeFlips
+	call PlaceOrangeMap
 	call .MapHud
 	pop af
 	jmp TownMapPlayerIcon
@@ -1773,10 +1556,7 @@ FlyMap:
 .SetKantoDefault:
 	ld [wTownMapPlayerIconLandmark], a
 ; Fill out the map
-	call FillKantoMap
-	call TownMapBubble
-	call TownMapPals
-	call TownMapKantoFlips
+	call PlaceKantoMap
 	call .MapHud
 	pop af
 	jmp TownMapPlayerIcon
@@ -1792,12 +1572,10 @@ FlyMap:
 ; ..and end at Silver Cave
 	ld a, FLY_MT_SILVER
 	ld [wEndFlypoint], a
-	call FillJohtoMap
+	call PlaceJohtoMap
 	pop af
-	call TownMapBubble
-	call TownMapPals
-	call TownMapJohtoFlips
 .MapHud:
+	call PlaceFlyMapLabels
 	hlbgcoord 0, 0 ; BG Map 0
 	call TownMapBGUpdate
 	call TownMapMon
@@ -1882,7 +1660,7 @@ TownMapPals:
 .loop
 	ld a, [hli]
 	push hl
-	cp $40 ; tiles after TownMapGFX use palette 0
+	cp $40 ; tiles after those of the map use palette 0
 	jr nc, .pal0
 	call GetNextTownMapTilePalette
 	jr .update
@@ -1934,10 +1712,10 @@ MACRO townmappals
 		shift 2
 	endr
 ENDM
-	townmappals 2, 2, 2, 3, 3, 6, 1, 1, 4, 4, 4, 5, 6, 7, 7, 6
-	townmappals 2, 2, 2, 3, 3, 6, 1, 1, 4, 4, 4, 6, 4, 4, 1, 1
-	townmappals 2, 2, 2, 6, 6, 6, 1, 1, 4, 4, 4, 7, 2, 4, 1, 1
-	townmappals 2, 2, 2, 2, 4, 4, 6, 0, 0, 0, 0, 0, 0, 0, 0, 0
+	townmappals 2, 2, 2, 3, 3, 5, 0, 0, 4, 4, 4, 5, 5, 7, 7, 5
+	townmappals 2, 2, 2, 3, 3, 5, 0, 0, 4, 4, 4, 5, 4, 4, 1, 1
+	townmappals 2, 2, 2, 5, 5, 5, 0, 0, 4, 4, 4, 7, 2, 4, 1, 1
+	townmappals 2, 2, 2, 2, 4, 4, 5, 0, 0, 0, 0, 0, 0, 0, 0, 0
 
 TownMapJohtoFlips:
 	decoord 0, 0, JohtoMap
@@ -2038,12 +1816,6 @@ InitializePokegearPlayerIcon:
 .PlayerSpriteAnims:
 INCLUDE "data/player/sprite_anims.asm"
 
-LoadTownMapGFX:
-	ld de, vTiles2
-	ld hl, TownMapGFX
-	lb bc, BANK(TownMapGFX), $45
-	jmp DecompressRequest2bpp
-
 JohtoMap:
 INCBIN "gfx/town_map/johto.bin"
 
@@ -2052,6 +1824,3 @@ INCBIN "gfx/town_map/kanto.bin"
 
 OrangeMap:
 INCBIN "gfx/town_map/orange.bin"
-
-PokegearGFX:
-INCBIN "gfx/pokegear/pokegear.2bpp.lzp"

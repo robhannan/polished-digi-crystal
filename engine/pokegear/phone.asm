@@ -68,11 +68,6 @@ PokegearPhone_Joypad:
 	and a
 	ret z
 	ld [wPokegearPhoneSelectedPerson], a
-	hlcoord 1, 4
-	ld a, [wPokegearPhoneCursorPosition]
-	ld bc, 20 * 2
-	rst AddNTimes
-	ld [hl], '▷'
 	call PokegearPhoneContactSubmenu
 	jr c, .quit_submenu
 	ld hl, wJumptableIndex
@@ -111,7 +106,6 @@ PokegearPhone_MakePhoneCall:
 	set NO_TEXT_SCROLL, [hl]
 	ld a, $1
 	ldh [hInMenu], a
-	call PokegearPhone_UpdateCursor
 	ld hl, wJumptableIndex
 	inc [hl]
 	ret
@@ -165,6 +159,7 @@ PokegearPhone_GetDPad:
 	and a
 	ret z
 	dec [hl]
+	xor a
 	jr .done_joypad_update_page
 
 .down
@@ -176,7 +171,7 @@ PokegearPhone_GetDPad:
 	cp b
 	ret nc
 	ld a, [hl]
-	cp $3
+	cp PHONE_LIST_ROWS - 1
 	jr nc, .scroll_page_down
 	inc [hl]
 	jr .done_joypad_same_page
@@ -184,11 +179,12 @@ PokegearPhone_GetDPad:
 .scroll_page_down
 	ld hl, wPokegearPhoneScrollPosition
 	ld a, [wNumSetBits]
-	sub 4
+	sub PHONE_LIST_ROWS
 	ret c
 	cp [hl]
 	ret z
 	inc [hl]
+	ld a, PHONE_LIST_ROWS - 1
 	jr .done_joypad_update_page
 
 .done_joypad_same_page
@@ -196,69 +192,135 @@ PokegearPhone_GetDPad:
 	assert NO_BG_MAP_TRANSFER == 0
 	ldh [hBGMapMode], a
 	call PokegearPhone_UpdateCursor
-	jmp ApplyTilemapInVBlank
+	jmp ShowPokegearChanges
 
 .done_joypad_update_page
+	push af
 	xor a
 	assert NO_BG_MAP_TRANSFER == 0
 	ldh [hBGMapMode], a
+	pop af
 	call PokegearPhone_UpdateDisplayList
-	jmp ApplyTilemapInVBlank
+	jmp ShowPokegearChanges
+
+PokegearPhone_PlaceLabels:
+	hlcoord PHONE_NAME_X, 2
+	lb bc, PHONE_HEADING_TILE, PHONE_HEADING_CELLS
+	ld de, .Contacts
+	call PlaceMenuLabel
+	ld a, PHONE_DRAW_EVERYTHING
+	jr PokegearPhone_UpdateDisplayList
+
+.Contacts: db "Contacts@"
 
 PokegearPhone_UpdateDisplayList:
-	hlcoord 1, 3
-	ld b, 9
-	ld a, ' '
+; Place the page again. Only the contact on row a is drawn, as the others already have been,
+; unless a says otherwise.
+	ld [wPokegearPhoneDrawRow], a
+	call PlacePhonePage
+	hlcoord PHONE_NAME_X, 2
+	lb bc, PHONE_HEADING_TILE, PHONE_HEADING_CELLS
+	farcall PlaceNarrowCellsInBank1
+	xor a
+.loop
+	ld [wPokegearPhoneLoadNameBuffer], a
+	call .PlaceContact
+	ld a, [wPokegearPhoneLoadNameBuffer]
+	inc a
+	cp PHONE_LIST_ROWS
+	jr nz, .loop
+
+	; Arrows, if there are more contacts
+	ld a, [wPokegearPhoneScrollPosition]
+	ld b, a
+	and a
+	jr z, .no_up_arrow
+	ld a, GEAR_UP_TILE
+	ldcoord_a 14, 2
+.no_up_arrow
+	ld a, [wPokegearPhoneMaxContact]
+	sub b
+	cp PHONE_LIST_ROWS
+	jr c, PokegearPhone_UpdateCursor
+	ld a, GEAR_DOWN_TILE
+	ldcoord_a 15, 2
+	; fallthrough
+
+PokegearPhone_UpdateCursor:
+; Highlight the selected row.
+	hlcoord PHONE_NAME_X, PHONE_LIST_Y, wAttrmap
+	ld a, [wPokegearPhoneCursorPosition]
+	ld e, a
+	ld d, PHONE_LIST_ROWS
 .row
-	ld c, 18
-.col
+	ld b, PAL_GEAR
+	ld a, e
+	and a
+	jr nz, .got_palette
+	ld b, PAL_GEAR_INVERTED
+.got_palette
+	ld c, SCREEN_WIDTH - 2
+.cell
+	ld a, [hl]
+	and ~BG_PALETTE
+	or b
 	ld [hli], a
 	dec c
-	jr nz, .col
+	jr nz, .cell
 	inc hl
 	inc hl
-	dec b
+	dec e
+	dec d
 	jr nz, .row
-	ld a, [wPokegearPhoneScrollPosition]
+	ret
+
+PokegearPhone_UpdateDisplayList.PlaceContact:
+	ld hl, wPokegearPhoneScrollPosition
+	ld a, [wPokegearPhoneLoadNameBuffer]
+	add [hl]
 	ld e, a
-	xor a
-	ld [wPokegearPhoneLoadNameBuffer], a
-.loop
 	push de
 	call PokegearPhone_GetCellNumberFromE
-	ld d, c
-	hlcoord 2, 4
-	ld a, [wPokegearPhoneLoadNameBuffer]
-	ld bc, 2 * SCREEN_WIDTH
-	rst AddNTimes
-	ld b, d
-	ld d, h
-	ld e, l
-	call GetCallerClassAndName
 	pop de
-	inc e
-	ld hl, wPokegearPhoneLoadNameBuffer
-	inc [hl]
-	ld a, [hl]
-	cp 4 ; 4 entries fit on the screen
-	jr c, .loop
-	; fallthrough
-PokegearPhone_UpdateCursor:
-	ld a, ' '
-	hlcoord 1, 4
-	ld [hl], a
-	hlcoord 1, 6
-	ld [hl], a
-	hlcoord 1, 8
-	ld [hl], a
-	hlcoord 1, 10
-	ld [hl], a
-	hlcoord 1, 4
-	ld a, [wPokegearPhoneCursorPosition]
-	ld bc, 2 * SCREEN_WIDTH
+	ld a, c
+	and a
+	ret z
+
+	hlcoord PHONE_NAME_X, PHONE_LIST_Y
+	ld a, [wPokegearPhoneLoadNameBuffer]
+	push bc
+	ld bc, SCREEN_WIDTH
 	rst AddNTimes
-	ld [hl], '▶'
-	ret
+	pop bc
+
+	; b = first tile of the slot
+	ld a, e
+	and PHONE_LIST_SLOTS - 1
+	assert PHONE_LIST_SLOTS == 8 && PHONE_SLOT_TILES == 14 && GEAR_LABEL_TILE == 0
+	ld b, a
+	add a
+	add a
+	add a
+	sub b
+	add a
+	ld b, a
+
+	ld a, [wPokegearPhoneDrawRow]
+	cp PHONE_DRAW_EVERYTHING
+	jmp z, PlaceCallerNameAndClass
+	ld e, a
+	ld a, [wPokegearPhoneLoadNameBuffer]
+	cp e
+	jmp z, PlaceCallerNameAndClass
+	ld c, PHONE_NAME_CELLS
+	farcall PlaceNarrowCellsInBank1
+	ld de, PHONE_CLASS_X - PHONE_NAME_X
+	add hl, de
+	ld a, b
+	add PHONE_NAME_CELLS
+	ld b, a
+	ld c, PHONE_CLASS_CELLS
+	farjp PlaceNarrowCellsInBank1
 
 PokegearPhone_DeletePhoneNumber:
 	call PokegearPhone_GetCellNumber
@@ -270,12 +332,21 @@ PokegearPhone_DeletePhoneNumber:
 	dec [hl]
 	ld a, [wPokegearPhoneScrollPosition]
 	and a
-	ret z
-	add 3 ; assume cursor position is at the bottom for this calculation
+	jr z, .not_scrolled
+	add PHONE_LIST_ROWS - 1 ; assume cursor position is at the bottom for this calculation
 	cp [hl]
 	ret c
-	sub 4
+	sub PHONE_LIST_ROWS
 	ld [wPokegearPhoneScrollPosition], a
+	ret
+
+.not_scrolled
+; Don't stay below the last contact.
+	ld hl, wPokegearPhoneCursorPosition
+	ld a, [wPokegearPhoneMaxContact]
+	cp [hl]
+	ret nc
+	ld [hl], a
 	ret
 
 PokegearPhone_GetCellNumber:
@@ -347,12 +418,17 @@ PokegearPhoneContactSubmenu:
 	pop de
 	pop hl
 	inc hl
-	rst PlaceString
+	ld b, PHONE_SUBMENU_TILE
+	call PlaceMenuLabels
 	pop de
 	xor a
 	ld [wPokegearPhoneSubmenuCursor], a
 	call .UpdateCursor
-	call ApplyTilemapInVBlank
+	push de
+	call ShowPokegearChanges
+	pop de
+	ld a, TRANSFER_TILEMAP
+	ldh [hBGMapMode], a
 .loop
 	push de
 	call JoyTextDelay
@@ -394,7 +470,9 @@ PokegearPhoneContactSubmenu:
 	xor a
 	assert NO_BG_MAP_TRANSFER == 0
 	ldh [hBGMapMode], a
+	ld a, PHONE_DRAW_NOTHING
 	call PokegearPhone_UpdateDisplayList
+	call ShowPokegearChanges
 	ld a, TRANSFER_TILEMAP
 	ldh [hBGMapMode], a
 	pop hl
@@ -415,16 +493,16 @@ PokegearPhoneContactSubmenu:
 	call MenuTextbox
 	call YesNoBox
 	call ExitMenu
-	jr c, .CancelDelete
+	jr c, .Cancel
 	call PokegearPhone_DeletePhoneNumber
 	xor a
 	assert NO_BG_MAP_TRANSFER == 0
 	ldh [hBGMapMode], a
+	ld a, PHONE_DRAW_EVERYTHING
 	call PokegearPhone_UpdateDisplayList
+	call ShowPokegearChanges
 	ld hl, PokegearText_WhomToCall
 	call PrintText
-	call ApplyTilemapInVBlank
-.CancelDelete:
 	scf
 	ret
 
@@ -461,10 +539,10 @@ PokegearPhoneContactSubmenu:
 .CallDeleteCancelStrings:
 	dwcoord 10, 6
 	db 3
-	text "Call"
-	next "Delete"
-	next "Cancel"
-	done
+	db 3, "Call@"
+	db 4, "Delete@"
+	db 4, "Cancel@"
+	db 0
 
 .CallDeleteCancelJumptable:
 	dw .Call
@@ -474,9 +552,9 @@ PokegearPhoneContactSubmenu:
 .CallCancelStrings:
 	dwcoord 10, 8
 	db 2
-	text "Call"
-	next "Cancel"
-	done
+	db 3, "Call@"
+	db 4, "Cancel@"
+	db 0
 
 .CallCancelJumptable:
 	dw .Call
