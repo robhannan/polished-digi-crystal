@@ -30,6 +30,20 @@ GetNarrowTileBase:
 	ld a, b
 	ret
 
+GetDescriptionTileBase:
+; Return the first of the two sets of tiles for a description at hl in a and b.
+; Only the summary screen has those at rows 15 and 17. The picture beside them keeps
+; moving, so their tiles have to come after the animation frames of any Pokémon.
+	ld a, l
+	cp LOW(wTilemap + 15 * SCREEN_WIDTH + 1)
+	jr z, .summary
+	cp LOW(wTilemap + 17 * SCREEN_WIDTH + 1)
+	jr nz, GetNarrowTileBase
+.summary
+	ld a, NARROW_SUMMARY_TILE
+	ld b, a
+	ret
+
 _StartNarrowText::
 ; Prepare both lines of the message box for narrow text. If they already are,
 ; then this is a continuation, and what they show is kept.
@@ -1069,7 +1083,7 @@ _StartNarrowDescription::
 	ld a, FALSE ; no-optimize a = 0
 	jr z, .got_cells
 	push hl
-	call GetNarrowTileBase
+	call GetDescriptionTileBase
 	call PlaceNarrowTileRow
 	pop hl
 	push hl
@@ -1103,6 +1117,9 @@ _FinishNarrowDescription::
 	add hl, de
 .got_first_line
 	push hl
+	call GetDescriptionTileBase
+	cp NARROW_SUMMARY_TILE
+	jr z, .summary
 	; The text that this replaces might still be on screen. Copying a tile takes a
 	; scanline, so finish that before the lines are drawn, or start after them.
 .wait
@@ -1114,6 +1131,7 @@ _FinishNarrowDescription::
 .not_drawn
 	ld c, TEXTBOX_INNERW * 2
 	call UploadNarrowCells
+.uploaded
 	pop hl
 	ld a, [wNarrowDescriptionIsNew]
 	and a
@@ -1125,6 +1143,43 @@ _FinishNarrowDescription::
 	farcall CopyTextboxRowsWithoutTransfer
 .done
 	jmp PopBCDEHL
+
+.summary
+; The summary screen needs its LCD interrupts on time, but copying tiles delays them.
+; The last ones before the text are at scanlines 91 and 127, which isn't enough time
+; for every tile, so copy the last 16 during VBlank, just before that.
+.wait_vblank
+	ldh a, [rLY]
+	cp 17 * TILE_WIDTH
+	jr c, .wait_vblank
+	ld a, NARROW_SUMMARY_TILE + TEXTBOX_INNERW * 2 - 16
+	ld de, wNarrowCellTiles + (TEXTBOX_INNERW * 2 - 16) * TILE_1BPP_SIZE
+	ld c, 16
+	call .UploadSummaryTiles
+.wait_interrupts
+	ldh a, [rLY]
+	cp 92
+	jr c, .wait_interrupts
+	cp 127 - (TEXTBOX_INNERW * 2 - 16) - 4
+	jr nc, .wait_interrupts
+	ld a, NARROW_SUMMARY_TILE
+	ld de, wNarrowCellTiles
+	ld c, TEXTBOX_INNERW * 2 - 16
+	call .UploadSummaryTiles
+	jr .uploaded
+
+.UploadSummaryTiles:
+	ld b, a
+	ldh a, [rWBK]
+	push af
+	ld a, BANK(wNarrowCellTiles)
+	ldh [rWBK], a
+	ld a, b
+	ld b, 1
+	call UploadNarrowTilesToBank
+	pop af
+	ldh [rWBK], a
+	ret
 
 CheckDescriptionBox::
 ; Return z if there is a message box with cells for a description.
@@ -1140,7 +1195,7 @@ CheckNarrowDescription:
 ; Return z if both lines at hl have the cells of a description.
 	push hl
 	push bc
-	call GetNarrowTileBase
+	call GetDescriptionTileBase
 	call .Row
 	ld bc, SCREEN_WIDTH * 2 - TEXTBOX_INNERW
 	add hl, bc
@@ -1177,7 +1232,7 @@ UpdateNarrowDescriptionCells::
 	add hl, de
 .Row:
 	push hl
-	call GetNarrowTileBase
+	call GetDescriptionTileBase
 	cp [hl]
 	jr z, .check
 	add TEXTBOX_INNERW

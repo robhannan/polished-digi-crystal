@@ -27,6 +27,8 @@ DEF NARROW_PC_TEXT_TILE     EQU $45 ; to $68, in the block below $80
 	const NARROW_LETTERS ; draw every letter on the message box lines at once
 	const NARROW_CELLS   ; draw whole strings before showing them in narrow cells
 
+DEF NARROW_SUMMARY_TILE EQU $d1 ; to $f4, for descriptions on the summary screen
+
 ; The cursor of a list is right beside the picture, and names go from there to the
 ; edge of the screen.
 DEF NARROW_LIST_X EQU 5

@@ -1233,6 +1233,27 @@ def long_party(game):
 	return 'Choose a Digimon.', 'Move to where?', 'Teach which Digimon?', 'Use on which Digimon?'
 
 
+def summary(game):
+	"""Descriptions beside the pictures with the most tiles, which keep moving."""
+	for species in 'MAGMORTAR', 'CLODSIRE':
+		game.add(species, 50, ['TACKLE', 'BITE'], Item=ITEMS['LEFTOVERS'])
+	game.press('start', after=60)
+	game.choose('Digimon')
+	game.tick(90)
+	game.press('a', after=40)
+	game.choose('Summary')
+	game.tick(60)
+	for button in 'right', 'down', 'up', 'right', 'down', 'up', 'left':
+		game.press(button, after=100)
+		game.snap(button)
+		if not re.search('foe|battle', ' '.join(game.screen_text()[14:])):
+			game.record.error('missing name', 'a description', game.boy.screen.image)
+	for _ in range(3):
+		game.press('b', after=90)
+	game.leave()
+	return ()
+
+
 def moves(game):
 	"""The move list: with long names, other orders, messages and empty rows, and on top of another menu."""
 	game.names.update({'Scratch': 'Transcendent Sword', 'Gust': 'Transcendent Sword'})
@@ -1469,7 +1490,7 @@ def screens(game):
 	return 'Choose a Digimon.', 'Back on the map, safe and sound.',
 
 
-SCENARIOS = [intro, speeds, paragraphs, sign, yes_no, mart, items, phone, pokegear, pc, save, egg, bag, lists, long_lists, moves, party, long_party, wild, win, faint, trainer, picture,
+SCENARIOS = [intro, speeds, paragraphs, sign, yes_no, mart, items, phone, pokegear, pc, save, egg, bag, lists, long_lists, moves, party, long_party, summary, wild, win, faint, trainer, picture,
 	center, screens]
 
 
