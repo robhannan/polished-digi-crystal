@@ -2,7 +2,7 @@ if !DEF(MONOCHROME)
 	; BG0: main areas
 	RGB 31, 31, 31
 	RGB 23, 23, 23
-	RGB 26, 10, 06
+	RGB 09, 13, 18
 	RGB 00, 00, 00
 
 	; BG1: blue areas
@@ -23,10 +23,10 @@ if !DEF(MONOCHROME)
 	RGB 04, 17, 31 ; male
 	RGB 31, 26, 00 ; EV yield
 
-	; OB0: cursor + balls
+	; OB0: caught icons
 	; RGB 31, 31, 31
 	RGB 31, 31, 31
-	RGB 26, 10, 06
+	RGB 09, 13, 18
 	RGB 00, 00, 00
 
 	; OB1: scrollbar
@@ -41,11 +41,17 @@ if !DEF(MONOCHROME)
 	RGB 31, 29, 05 ; nest highlight coloring
 	RGB 00, 00, 00
 
-	; OB3: nests
+	; OB3: nests + slowpoke
 	RGB 31, 31, 31
 	RGB 31, 31, 31
 	RGB 26, 10, 06
 	RGB 00, 00, 00
+
+	; OB4: list cursor + text on the list's top strip
+	RGB 31, 31, 31
+	RGB 31, 31, 31
+	RGB 30, 17, 03
+	RGB 31, 31, 31
 else
 	; BG0
 	MONOCHROME_RGB_FOUR
@@ -88,4 +94,10 @@ else
 	RGB_MONOCHROME_WHITE
 	RGB_MONOCHROME_LIGHT
 	RGB_MONOCHROME_BLACK
+
+	; OB4
+	RGB_MONOCHROME_WHITE
+	RGB_MONOCHROME_WHITE
+	RGB_MONOCHROME_DARK
+	RGB_MONOCHROME_WHITE
 endc

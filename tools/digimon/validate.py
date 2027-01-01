@@ -94,6 +94,19 @@ def check_species_data(roster):
 				f'{field}: {name} does not match the roster')
 
 
+def check_stages(roster, species):
+	"""The stages that the Digivice shows are those of the roster."""
+	names = ['FRESH', 'IN_TRAINING', 'ROOKIE', 'CHAMPION', 'ULTIMATE', 'MEGA', 'ULTRA']
+	stages = {species[int(row['id'], 16)]: names[int(row['stage'][0])] for row in roster}
+	table = re.findall(r'^\tdb STAGE_(\w+) +; (\w+)$', read('data/pokemon/stages.asm'), re.M)
+	order = [name for i, name in sorted(species.items()) if i and name in {name for _, name in table}]
+	check([name for _, name in table] == order, 'stages.asm: species are missing or out of order')
+	for stage, name in table:
+		check(stage == stages.get(name, 'NONE'), f'stages.asm: {name} has stage {stage}')
+	for name in stages.keys() - set(order):
+		check(False, f'stages.asm: {name} is missing')
+
+
 def check_art():
 	for path in tracked('gfx/pokemon'):
 		if path.endswith('/back.png'):
@@ -116,6 +129,7 @@ if __name__ == '__main__':
 	for problem in encounters.find_problems(roster, evolutions.load_evolutions()):
 		check(False, problem)
 	check_species_data(roster)
+	check_stages(roster, species)
 	check_art()
 	for problem in problems:
 		print(problem)
