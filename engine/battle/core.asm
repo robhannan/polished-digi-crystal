@@ -4976,6 +4976,13 @@ CheckAmuletCoin:
 	ret
 
 MoveSelectionScreen:
+	call _MoveSelectionScreen
+	push af
+	farcall CloseNarrowMoveList
+	pop af
+	ret
+
+_MoveSelectionScreen:
 	; Maybe reset wPlayerSelectedMove if the move has disappeared
 	; (possible if we learned a new move and replaced the old)
 	ld a, [wMoveSelectionMenuType]
@@ -5039,9 +5046,7 @@ MoveSelectionScreen:
 	jr nz, .got_start_coord
 	hlcoord 6, 17 - NUM_MOVES - 4
 .got_start_coord
-	ld a, SCREEN_WIDTH
-	ld [wListMovesLineSpacing], a
-	farcall ListMoves
+	farcall PlaceNarrowMoveList
 
 	ld a, [wMoveSelectionMenuType]
 	dec a
@@ -5159,6 +5164,7 @@ MoveSelectionScreen:
 
 	; Lock in the used move as last move
 	call SetPlayerTurn
+	farcall CloseNarrowMoveList
 	call LoadTempTileMapToTileMap
 	ld a, CGB_BATTLE_COLORS
 	call GetCGBLayout
@@ -5220,7 +5226,7 @@ MoveSelectionScreen:
 	ld c, 2
 	call DelayFrames
 	call LoadWeatherIconSprite
-	jmp MoveSelectionScreen
+	jmp _MoveSelectionScreen
 
 .pressed_up
 	ld a, [wMenuCursorY]
@@ -5250,12 +5256,12 @@ MoveSelectionScreen:
 	call SwapBattleMoves
 	xor a
 	ld [wMoveSwapBuffer], a
-	jmp MoveSelectionScreen
+	jmp _MoveSelectionScreen
 
 .start_swap
 	ld a, [wMenuCursorY]
 	ld [wMoveSwapBuffer], a
-	jmp MoveSelectionScreen
+	jmp _MoveSelectionScreen
 
 .struggle
 	call ClearSprites

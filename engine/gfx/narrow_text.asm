@@ -1424,3 +1424,111 @@ PlaceNarrowListName::
 	ld hl, wNarrowListNames
 	set NARROW_LIST_WRAPPED_F, [hl]
 	ret
+
+PlaceNarrowMoveList::
+; List the moves in wListMoves_MoveIndicesBuffer on four rows at hl, in a box that
+; has just been drawn, and put it on screen. Expects [hBGMapMode] to be off.
+	; The box has replaced any message, so its lines don't need their attributes.
+	call CheckNarrowTextCells
+	push hl
+	ld de, wListMoves_MoveIndicesBuffer
+	lb bc, NARROW_MOVE_TILE, 0
+.loop
+	push bc
+	push de
+	push hl
+	ld a, [de]
+	ld de, .NoMove
+	and a
+	jr z, .got_name
+	ld [wNamedObjectIndex], a
+	ld a, c
+	ld [wNumMoves], a
+	push bc
+	call GetMoveName
+	pop bc
+.got_name
+	ld c, NARROW_MOVE_CELLS
+	call PlaceNarrowCellsInBank1
+	push bc
+	push hl
+	call EnableNarrowCells
+	rst PlaceString
+	pop hl
+	pop bc
+	; These tiles might already be on screen, if the order of the moves has changed.
+.wait
+	ldh a, [rLY]
+	cp (17 - NUM_MOVES * 2) * TILE_WIDTH - NARROW_MOVE_CELLS - 1
+	jr c, .not_drawn
+	cp 17 * TILE_WIDTH
+	jr c, .wait
+.not_drawn
+	call FinishMenuString
+	pop hl
+	ld de, SCREEN_WIDTH
+	add hl, de
+	pop de
+	inc de
+	pop bc
+	ld a, b
+	add NARROW_MOVE_CELLS
+	ld b, a
+	inc c
+	ld a, c
+	cp NUM_MOVES
+	jr nz, .loop
+	pop hl
+	ld a, l
+	cp LOW(wTilemap + (17 - NUM_MOVES) * SCREEN_WIDTH + 6)
+	jr z, .in_message_box
+	ld b, 0
+	jmp SafeCopyTilemapAtOnce
+.in_message_box
+	farjp CopyTextboxRowsAtOnce
+
+.NoMove:
+	db "-@"
+
+CloseNarrowMoveList::
+; Bring back what was in the message box before the above, along with its attributes.
+	hlcoord 6, 17 - NUM_MOVES, wAttrmap
+	bit B_BG_BANK1, [hl]
+	ret z
+	ldh a, [hBGMapMode]
+	push af
+	xor a
+	assert NO_BG_MAP_TRANSFER == 0
+	ldh [hBGMapMode], a
+	ld b, NUM_MOVES
+.row
+	ld c, NARROW_MOVE_CELLS
+.cell
+	res B_BG_BANK1, [hl]
+	inc hl
+	dec c
+	jr nz, .cell
+	ld de, SCREEN_WIDTH - NARROW_MOVE_CELLS
+	add hl, de
+	dec b
+	jr nz, .row
+	call LoadTempTileMapToTileMap
+	farcall CopyTextboxRowsAtOnce
+	pop af
+	ldh [hBGMapMode], a
+	ret
+
+PlaceNarrowCellsInBank1:
+; Place c cells at hl, with bank 1 tiles from b onwards.
+	push hl
+	push de
+	push bc
+	call PlaceNarrowCells
+	ld de, NARROW_TILEMAP_TO_ATTRMAP
+	add hl, de
+.loop
+	set B_BG_BANK1, [hl]
+	inc hl
+	dec c
+	jr nz, .loop
+	jmp PopBCDEHL

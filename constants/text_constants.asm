@@ -35,6 +35,11 @@ DEF NARROW_LIST_NAME_TILES EQU NARROW_LIST_NAME_WRAPPED_CELLS + 6
 DEF NARROW_LIST_NAME_ENTRY EQU 3 ; size of an entry of wNarrowListNames
 DEF MAX_NARROW_LIST_NAMES EQU 6 ; one more than the longest list has on screen
 
+; For the names of four moves during a battle, or when using an item on one of them.
+; These are bank 1 tiles that moving pictures have while they play.
+DEF NARROW_MOVE_TILE EQU $41 ; to $6c
+DEF NARROW_MOVE_CELLS EQU 11
+
 ; For the label at the top of a shop
 DEF MART_LABEL_TILE EQU $6d
 DEF MART_LABEL_TILES EQU 5

@@ -287,6 +287,7 @@ class Smoke(Game):
 		self.wrong_cells, self.rows = {}, []
 		for name, called in (('EnableNarrowCells', self.start_cells), ('PlaceNarrowCellChar', self.draw_cell_char),
 				('UploadNarrowCells', self.upload_cells), ('PlaceNarrowListName.WrapName', self.rename),
+				('PlaceNarrowMoveList.got_name', self.rename),
 				('UploadNarrowTiles', self.upload_line), ('BlankNarrowTiles', self.upload_line), ('DisableLCD', self.forget_cells)):
 			if name in self.sym:
 				self.boy.hook_register(*self.sym[name], called, None)
@@ -1117,6 +1118,57 @@ def long_lists(game):
 	return lists(game, lambda name: game.names.get(name, name))
 
 
+def moves(game):
+	"""The move list: with long names, other orders, messages and empty rows, and on top of another menu."""
+	game.names.update({'Scratch': 'Transcendent Sword', 'Gust': 'Transcendent Sword'})
+	game.add('KIMERAMON', 43, ['SCRATCH', 'LEER', 'BITE', 'GUST'])
+	game.add('NYOKOMON', 20, ['ABSORB', 'GROWL'])
+	game.fill('Medicine', ('ETHER', 5))
+	game.fight('KIMERAMON', 5, ['LEER'])
+	name = lambda move: game.names.get(move, move) if 'PlaceNarrowMoveList' in game.sym else move
+	game.battle_menu('Fight')
+	game.tick(30)
+	for move in name('Scratch'), 'Leer', 'Bite', name('Gust'), name('Scratch'):
+		if not game.cursor_at(move):
+			game.record.error('missing name', move, game.boy.screen.image)
+		game.press('down', after=10)
+	game.press('select', after=20)
+	game.press('down', after=10)
+	game.press('select', after=20)
+	game.snap('swapped')
+	game.press('start', after=60)
+	game.press('a', after=30)
+	game.press('b', after=30)
+	game.snap('closed')
+	game.battle_menu('PkMn')
+	game.tick(60)
+	game.choose('Nyokomon')
+	game.choose('Switch')
+	game.battle_menu('Fight')
+	game.tick(30)
+	if not game.cursor_at('Absorb'):
+		game.record.error('missing name', 'Absorb', game.boy.screen.image)
+	game.snap('two moves')
+	game.press('b', after=30)
+	game.battle_menu('Bag')
+	game.tick(60)
+	game.press('right', after=60)
+	game.use('Ether', 'Kimeramon')
+	game.mash(lambda: game.cursor_at(name('Scratch')) or game.cursor_at('Bite') or game.cursor_at('Leer'), what='the move list')
+	game.tick(30)
+	game.snap('ether')
+	game.press('b', after=90)
+	game.snap('back')
+	game.press('b', after=90)
+	game.press('b', after=90)
+	game.battle_menu('Fight')
+	game.tick(30)
+	game.choose('Absorb')
+	game.battle_menu('Run')
+	game.mash(game.on_map, what='the map')
+	return 'Nyokomon used Absorb!', 'of which move?'
+
+
 def party(game):
 	"""Giving and taking an item, and swapping one for another."""
 	game.add('KIMERAMON')
@@ -1302,7 +1354,7 @@ def screens(game):
 	return 'Choose a Digimon.', 'Back on the map, safe and sound.',
 
 
-SCENARIOS = [intro, speeds, paragraphs, sign, yes_no, mart, items, phone, pokegear, pc, save, egg, bag, lists, long_lists, party, wild, win, faint, trainer, picture,
+SCENARIOS = [intro, speeds, paragraphs, sign, yes_no, mart, items, phone, pokegear, pc, save, egg, bag, lists, long_lists, moves, party, wild, win, faint, trainer, picture,
 	center, screens]
 
 
