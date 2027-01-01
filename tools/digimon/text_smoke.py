@@ -1540,12 +1540,13 @@ def digimentals(game):
 	game.choose('Bag')
 	game.tick(90)
 	for _ in range(8):
-		if any('Courage' in row for row in game.screen_text()):
+		if any('Digimental' in row for row in game.screen_text()):
 			break
 		game.press('right', after=60)
-	game.check_list('Courage', 'Miracles', 'Hope')
+	game.check_list('Digimental of Courage', 'Digimental of Miracles', 'Digimental of Hope')
 	for item, name, result in (('Miracles', 'Flamedrmon', None), ('Courage', 'Agumon', None), ('Hope', 'Patamon', None),
 			('Courage', 'Wormmon', 'Shadramon'), ('Miracles', 'Veemon', 'Magnamon')):
+		item = f'Digimental of {item}'
 		game.press('up', 'up', 'up', after=10)
 		if result:
 			game.use(item)
@@ -1564,9 +1565,9 @@ def digimentals(game):
 	game.press('start', after=60)
 	game.choose('Bag')
 	game.tick(90)
-	game.use('Miracles', 'Veemon')
+	game.use('Digimental of Miracles', 'Veemon')
 	game.mash(lambda: game.record.text().count('evolved into Magnamon!') == 2, what='the second Magnamon')
-	game.back('Miracles')
+	game.back('Digimental of Miracles')
 	game.leave()
 	where = game.address('wKeyItems')
 	if [game.boy.memory[where[0], where[1] + i] for i in range(4)] != owned + [0]:
@@ -1586,13 +1587,13 @@ def crests(game):
 	game.choose('Bag')
 	game.tick(90)
 	for _ in range(8):
-		if any('Courage Crest' in row for row in game.screen_text()):
+		if any('Crest' in row for row in game.screen_text()):
 			break
 		game.press('right', after=60)
-	game.check_list('Courage', 'Courage Crest', 'Reliability Crest')
+	game.check_list('Digimental of Courage', 'Crest of Courage', 'Crest of Reliability')
 	done = 0
 	for name in 'Wargreymon', 'Agumon', 'Greymon', 'MtlGreymon', 'Gomamon':
-		crest = 'Reliability Crest' if name == 'Gomamon' else 'Courage Crest'
+		crest = 'Crest of Reliability' if name == 'Gomamon' else 'Crest of Courage'
 		seen = game.record.text().count('any effect')
 		game.press('up', 'up', 'up', after=10)
 		game.use(crest, name)

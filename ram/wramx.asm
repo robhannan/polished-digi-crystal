@@ -282,7 +282,7 @@ wBattleKeyItemsPocketScrollPosition:: db
 
 wTMHMMoveNameBackup:: ds MOVE_NAME_LENGTH
 
-wStringBuffer1:: ds STRING_BUFFER_LENGTH + 5
+wStringBuffer1:: ds STRING_BUFFER_LENGTH
 wStringBuffer2:: ds STRING_BUFFER_LENGTH
 wStringBuffer3:: ds STRING_BUFFER_LENGTH
 
@@ -510,7 +510,7 @@ wOptionsMenuDescriptionState:: db
 wOptionsMenuLastSelection:: db
 wOptionsMenuIsInitial:: db
 
-	ds 22 ; unused
+	ds 5 ; unused
 
 wResurrectFossilScriptBank:: db
 wResurrectFossilScript:: dw

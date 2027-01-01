@@ -51,7 +51,7 @@ Pokedex_EvoTexts:
 .FriendlyWins: db "with high friendship, ", EVOTEXT_WINS, " wins.@"
 .AttackAbove: db "with Attack above Defense.@"
 .AttackNotAbove: db "with Attack not above Defense.@"
-.UseItem: db "Use the Digimental of@"
+.UseItem: db "Use the@"
 .UseCrest: db "Use the ", EVOTEXT_NAME, "@"
 .CrestWarp: db "to warp straight to it.@"
 .TradeHolding: db "Trade it while it holds:@"
