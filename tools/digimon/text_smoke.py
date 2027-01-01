@@ -295,7 +295,8 @@ class Smoke(Game):
 		for name, called in (('EnableNarrowCells', self.start_cells), ('PlaceNarrowCellChar', self.draw_cell_char),
 				('UploadNarrowCells', self.upload_cells), ('PlaceNarrowListName.got_name', self.rename),
 				('PlaceNarrowMoveList.got_name', self.rename), ('StartMenuString', self.rename),
-				('UploadNarrowTiles', self.upload_line), ('BlankNarrowTiles', self.upload_line), ('DisableLCD', self.forget_cells)):
+				('UploadNarrowTiles', self.upload_line), ('BlankNarrowTiles', self.upload_line), ('DisableLCD', self.forget_cells),
+				('InitBattleDisplay', self.forget_cells)):
 			if name in self.sym:
 				self.boy.hook_register(*self.sym[name], called, None)
 		self.crashed, self.marks = [], []
@@ -713,10 +714,14 @@ class Smoke(Game):
 
 	def choose(self, item, button='down', tries=12):
 		"""Move a menu cursor to an item, however the menu is ordered."""
+		self.point_at(item, button, tries)
+		self.tick(12)
+		self.press('a')
+
+	def point_at(self, item, button='down', tries=12):
 		for _ in range(tries):
 			if self.cursor_at(item):
-				self.tick(12)
-				return self.press('a')
+				return
 			self.press(button, after=10)
 		self.snap(f'no {item}')
 		raise Failure(f'no {item!r} in the menu')
@@ -877,6 +882,38 @@ class Smoke(Game):
 	def back(self, item):
 		self.mash(lambda: self.cursor_at(item), what=f'the menu with {item}', button='b')
 
+	def switch(self, button, done, what, limit=240):
+		"""Press a button that changes one screen into another, which may not show parts of both at a time."""
+		def cells():
+			pixels = self.boy.screen.ndarray[:, :, :3].reshape(18, 8, SCREEN_COLS, 8, 3).transpose(0, 2, 1, 3, 4)
+			return pixels.reshape(18, SCREEN_COLS, -1).copy()
+		def sprites():
+			covered, oam = numpy.zeros((18, SCREEN_COLS), bool), self.boy.memory[0xfe00:0xfea0]
+			for y, x in zip(oam[::4], oam[1::4]):
+				if 0 < y < 160 and 0 < x < 168:
+					covered[max(0, (y - 16) // 8):(y + 7) // 8, max(0, (x - 8) // 8):(x + 7) // 8] = True
+			return covered
+		old, seen = cells(), []
+		covered = sprites()
+		self.hit(button)
+		for _ in range(limit):
+			self.tick()
+			if not seen or (seen[-1][0] != (now := cells())).any():
+				seen.append((cells(), sprites(), self.boy.screen.image.convert('RGB').copy()))
+			if done():
+				break
+		else:
+			raise Failure(f'still waiting for {what} after {limit} frames')
+		self.tick(20)
+		new = cells()
+		differ = (old != new).any(axis=2) & ~covered & ~sprites()
+		for frame, hidden, image in seen:
+			usable = differ & ~hidden
+			left, right = ((frame == other).all(axis=2) & usable for other in (old, new))
+			if min(left.sum(), right.sum()) > 30:
+				self.record.error('half-drawn screen', f'{left.sum()} cells of the old and {right.sum()} of the new one '
+					f'while {what}', image)
+
 	def leave(self):
 		"""Back out of every menu to the map."""
 		for _ in range(8):
@@ -899,6 +936,10 @@ FLAGS = read_constants('constants/ram_constants.asm')
 # Scenarios. Each starts in the player's room, ends back on the map, and
 # returns text that must have been shown.
 
+# Maps with each kind of tiles: towns, a beach, caves, woods, halls, shops and houses, some of them crowded
+START_PLACES = (('NEW_BARK_TOWN', 8, 9), ('OLIVINE_CITY', 20, 20), ('GOLDENROD_CITY', 15, 20), ('VIOLET_CITY', 20, 20),
+	('CELADON_CITY', 15, 15), ('UNION_CAVE_1F', 10, 10), ('ILEX_FOREST', 10, 20), ('GOLDENROD_GAME_CORNER', 10, 8),
+	('CHERRYGROVE_POKECENTER_1F', 5, 6), ('GOLDENROD_DEPT_STORE_1F', 8, 5), ('SAFFRON_CITY', 18, 20), ('SPROUT_TOWER_1F', 7, 12))
 SPEED_TEXT = 'Growlmon fired off', 'a great big ember.'
 
 
@@ -1067,6 +1108,86 @@ def save(game):
 	game.tick(30)
 	game.mash(lambda: not game.box, what='the box to close')
 	return 'Would you like to save the game?', 'saved the game.'
+
+
+START_MENU = ['Digivice', 'Digimon', 'Bag', 'D-Terminal', 'WwMmWwM', 'Save', 'Options', 'Exit']
+
+
+def open_start_menu(game, entries, first=2):
+	game.switch('start', lambda: game.cursor_at(''), 'opening the menu')
+	rows = game.screen_text()
+	shown = [rows[row].rstrip(' │').split('│')[-1].strip(' ▶') for row in range(first, first + 2 * len(entries), 2)]
+	if shown != entries:
+		game.record.error('wrong entries', f'{shown} instead of {entries}', game.boy.screen.image)
+	return rows
+
+
+def start_menu(game):
+	"""The menu on maps of every kind, with the boxes that go on top of it, and back from every screen."""
+	game.add('KIMERAMON', 40)
+	game.set('wStatusFlags', game.get('wStatusFlags') | 1)
+	game.poke('wPokegearFlags', 0xff)
+	game.poke('wPlayerName', *encode('WwMmWwM@'))
+	for place, x, y in START_PLACES:
+		game.go(place, x, y)
+		open_start_menu(game, START_MENU)
+		game.snap(place)
+		for _ in START_MENU:
+			game.press('down', after=8)
+		game.point_at('Save', 'up')
+		game.switch('a', lambda: game.cursor_at('Yes'), 'opening the save box')
+		game.snap('save')
+		game.check_rows(['Player *WwMmWwM', 'Badges', 'Digivice', 'Time', 'save', 'the game'])
+		game.switch('b' if x % 2 else 'down', lambda: game.cursor_at('Save') or game.cursor_at('No'), 'answering')
+		if game.cursor_at('No'):
+			game.switch('a', lambda: game.cursor_at('Save'), 'refusing to save')
+		game.switch('b', lambda: not game.cursor_at(''), 'closing the menu')
+		game.tick(30)
+	game.go('PLAYERS_HOUSE_2F', *game.home)
+	open_start_menu(game, START_MENU)
+	for entry in START_MENU[:5] + START_MENU[6:7]:
+		game.point_at(entry)
+		game.on_card = entry == START_MENU[4]
+		game.press('a', after=150)
+		for _ in range(4):
+			if game.cursor_at(entry) and 'Exit' in ' '.join(game.screen_text()):
+				break
+			game.press('b', after=150)
+		game.on_card = False
+		game.check_rows(START_MENU)
+	game.press('b', after=40)
+	return 'Would you like to save the game?',
+
+
+def short_start_menu(game):
+	"""The entries move up when some are missing, which puts others between the save box and its message."""
+	def check(entries, first=2):
+		open_start_menu(game, entries, first)
+		game.choose('Quit' if 'Quit' in entries else 'Save', 'up')
+		game.mash(lambda: game.cursor_at('Yes'), what='the question')
+		game.tick(20)
+		game.snap(entries[0])
+		game.press('b', after=40)
+		game.check_rows(entries)
+		game.press('b', after=40)
+	game.poke('wPlayerName', *encode('WwMmWwM@'))
+	flags, contest = game.get('wStatusFlags'), game.get('wStatusFlags2')
+	rest = START_MENU[4:]
+	for pokedex, party, gear in (0, 0, 0), (0, 0, 1), (0, 1, 0), (0, 1, 1), (1, 1, 0), (1, 1, 1):
+		if party and not game.get('wPartyCount'):
+			game.add('KIMERAMON', 40)
+		game.set('wStatusFlags', flags & ~1 | pokedex)
+		game.poke('wPokegearFlags', 0xff if gear else 0)
+		front = START_MENU[:1] * pokedex + START_MENU[1:2] * party
+		gear = START_MENU[3:4] * gear
+		check(front + ['Bag'] + gear + rest)
+		if party:
+			game.script(('callasm', game.sym['StartBugContestTimer']))
+			game.wait(game.ended)
+			game.set('wStatusFlags2', contest | 4)
+			check(front + gear + ['WwMmWwM', 'Quit', 'Options', 'Exit'], 4)
+			game.set('wStatusFlags2', contest)
+	return 'Would you like to save the game?',
 
 
 def egg(game):
@@ -2042,7 +2163,7 @@ def screens(game):
 	return 'Choose a Digimon.', 'Back on the map, safe and sound.',
 
 
-SCENARIOS = [intro, speeds, paragraphs, sign, yes_no, mart, items, phone, pokegear, pc, save, egg, bag, lists, long_lists, item_pc, long_item_pc, mailbox, main_menu, reset_clock, clock, card, naming, cases, apricorns, fruit_trees, moves, party, long_party, summary, wild, win, faint, trainer, large_pictures, picture,
+SCENARIOS = [intro, speeds, paragraphs, sign, yes_no, mart, items, phone, pokegear, pc, save, start_menu, short_start_menu, egg, bag, lists, long_lists, item_pc, long_item_pc, mailbox, main_menu, reset_clock, clock, card, naming, cases, apricorns, fruit_trees, moves, party, long_party, summary, wild, win, faint, trainer, large_pictures, picture,
 	center, screens]
 
 

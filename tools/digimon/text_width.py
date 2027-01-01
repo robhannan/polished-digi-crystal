@@ -17,6 +17,7 @@ import argparse
 import re
 import subprocess
 from collections import Counter
+from itertools import product
 from pathlib import Path
 
 from PIL import Image
@@ -27,6 +28,8 @@ CHARMAP = 'constants/charmap.asm'
 NGRAMS = 'data/text/ngrams.asm'
 # In the order that engine/gfx/vwf.asm joins them, starting from the space
 FONT = ('gfx/font/space.png', 'gfx/font/vwf.png')
+REGULAR_FONTS = [f'gfx/font/{name}.png' for name in
+	('normal', 'narrow', 'bold', 'italic', 'serif', 'chicago', 'micr', 'unown')]
 MAX_WIDTH = 144
 
 # The widest things that can fill a gap in a message
@@ -68,7 +71,7 @@ LABELS = (
 	('engine/menus/trainer_card.asm', r'^\.(?:Money: +|Badges:\n\t)db "([^"]*)@"', 4),
 )
 # Bank 1 tiles for those on top of maps, and the tilesets of the maps (None for all of them)
-MAP_TILES = (('NARROW_MAP_TILE', 15, None), ('NARROW_MAP_TILE_2', 9, None), ('NARROW_MAIL_TILE', 35, 'PC'),
+MAP_TILES = (('NARROW_TEXT_TILE', 36, None), ('NARROW_MAP_TILE', 16, None), ('NARROW_MAP_TILE_2', 9, None), ('NARROW_MAIL_TILE', 35, 'PC'),
 	('KURT_APRICORN_TILE', 54, 'TRADITIONAL_HOUSE'))
 
 # Texts where RAM only ever holds something shorter than a name
@@ -366,6 +369,78 @@ def check_labels(font):
 				problems.append(f'{path}: {label} does not fit in {room} cells')
 
 
+def check_yes_no(font):
+	"""Every style of the regular font has the same narrow words in place of some letters."""
+	constants = read('constants/text_constants.asm')
+	with Image.open(FONT[1]) as image:
+		letters = image.convert('L')
+	for word in 'Yes', 'No':
+		first = int(re.search(rf'^DEF {word.upper()}_TILE +EQU \$(\w+)', constants, re.M)[1], 16) - 0x80
+		wanted, x = Image.new('L', (16, 8), 255), 0
+		for char in word:
+			i, width = font.ids[char] - 0x80, font.width(char)
+			wanted.paste(letters.crop((i % 16 * 8, i // 16 * 8, i % 16 * 8 + width, i // 16 * 8 + 8)), (x, 0))
+			x += width
+		wanted = wanted.point(lambda shade: 0 if shade == 0 else 255)
+		for path in REGULAR_FONTS:
+			with Image.open(path) as image:
+				shown = image.convert('L').crop((first % 16 * 8, first // 16 * 8, first % 16 * 8 + 16, first // 16 * 8 + 8))
+			if shown.tobytes() != wanted.tobytes():
+				problems.append(f'{path}: {word!r} is not as in {FONT[1]}')
+
+
+def check_start_menu(font):
+	"""Whatever the player has, the start menu can't share tiles with the save box or a message on top of it."""
+	constants, menu = read('constants/text_constants.asm'), read('engine/menus/start_menu.asm')
+	values = {}
+	for name, value in re.findall(r'^DEF (\w+) +EQU ([^;\n]+)', constants, re.M):
+		try:
+			values[name] = eval(value.replace('$', '0x'), {}, values)
+		except (NameError, SyntaxError):
+			pass
+	items = re.findall(r'^\tconst STARTMENUITEM_(\w+)', menu, re.M)
+	strings = re.findall(r'^\tdw StartMenu_\w+, +\.(\w+)', menu, re.M)
+	cells = [[eval(value, {}, values) for value in row.split(',')]
+		for row in re.search(r'^\.Cells:\n\ttable_width 3\n((?:\tdb .*\n)+)', menu, re.M)[1].replace('\tdb ', '').splitlines()]
+	if not len(items) == len(strings) == len(cells):
+		problems.append('engine/menus/start_menu.asm: the entries do not match their cells')
+		return
+	room = {}
+	for item, string, row in zip(items, strings, cells):
+		text = re.search(rf'^\.{string}: +db "([^"@]*)@"', menu, re.M)[1]
+		room[item] = row
+		if font.width(text) - 1 > row[0] * 8:
+			problems.append(f'engine/menus/start_menu.asm: {text} does not fit in {row[0]} cells')
+	line = range(values['NARROW_TEXT_TILE'], values['NARROW_TEXT_TILE'] + 36)
+	labels, time = values['SAVE_BOX_LABEL_TILE'], values['SAVE_BOX_TIME_TILE']
+	allowed = {*range(values['NARROW_TEXT_TILE'], values['NARROW_MAP_TILE'] + 16),
+		*range(values['NARROW_MAP_TILE_2'], values['NARROW_MAP_TILE_2'] + 9)}
+	for mode, pokedex, party, gear in product(('map', 'link', 'contest'), *[(False, True)] * 3):
+		if not party and (pokedex or mode != 'map'):
+			continue
+		shown = ['POKEDEX'] * pokedex + ['POKEMON'] * party + ['PACK'] * (mode == 'map') + ['POKEGEAR'] * gear + ['STATUS']
+		shown += {'map': ['SAVE'], 'link': [], 'contest': ['QUIT']}[mode] + ['OPTION', 'EXIT']
+		where = {}  # the place of every tile
+		for row, item in zip(range(4 if mode == 'contest' else 2, 18, 2), shown):
+			count, *first = room[item]
+			first = first[mode == 'contest']
+			if row == 10 and item in ('SAVE', 'OPTION', 'EXIT'):
+				first = (values['CONTEST_MENU_TILE'] + 8 if mode == 'contest' else
+					labels + 8 if mode == 'link' or not pokedex else values['START_MENU_ROW_10_TILE'])
+			for i in range(count):
+				if first + i in where or first + i not in allowed:
+					problems.append(f'start menu: {item} has a tile that is taken, in {mode} with {shown}')
+				where[first + i] = row, 12 + i, item
+			if row in (14, 16) and first - 11 in (values['NARROW_TEXT_TILE'] + i for i in (0, 18, 20, 38)):
+				problems.append(f'start menu: {item} looks like part of a message')
+		if mode == 'link':
+			continue
+		box = {*range(labels, labels + (12 if pokedex else 8)), *range(time, time + 3)} if mode == 'map' else set()
+		for tile, (row, col, item) in where.items():
+			if row < 12 and not (mode == 'map' and row < 10 and col < 16) and (tile in line or tile in box):
+				problems.append(f'start menu: {item} is in sight, but its tiles are used again, in {mode} with {shown}')
+
+
 def check_map_tiles():
 	"""No map may show the tiles that boxes on top of it use."""
 	constants, shown, has_pc = read('constants/text_constants.asm'), {}, set()
@@ -424,6 +499,8 @@ def find_problems(font, strict=False):
 	check_descriptions(font)
 	check_lists(font)
 	check_labels(font)
+	check_yes_no(font)
+	check_start_menu(font)
 	check_map_tiles()
 
 	widest = sorted(checker.done.items(), key=lambda item: (-item[1], item[0]))
