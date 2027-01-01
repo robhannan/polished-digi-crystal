@@ -261,7 +261,10 @@ gfx/pokedex/pokedex.2bpp: gfx/pokedex/pokedex0.2bpp gfx/pokedex/pokedex1.2bpp gf
 gfx/pokedex/question_mark.2bpp: RGBGFXFLAGS += -Z
 
 gfx/pokegear/pokegear.2bpp: tools/gfx += --trim-whitespace
+gfx/pokegear/tabs.2bpp: tools/gfx += --trim-whitespace
+gfx/pokegear/dial.2bpp: tools/gfx += --trim-whitespace
 gfx/pokegear/pokegear_sprites.2bpp: tools/gfx += --trim-whitespace
+gfx/pokegear/pokegear_sprites_mono.2bpp: tools/gfx += --trim-whitespace
 
 gfx/pokemon/%/back.2bpp: RGBGFXFLAGS += -Z
 

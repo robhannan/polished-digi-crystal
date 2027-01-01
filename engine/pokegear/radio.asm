@@ -1102,8 +1102,9 @@ BuenasPassword1:
 	assert NO_BG_MAP_TRANSFER == 0
 	ldh [hBGMapMode], a
 	ld de, BuenasPasswordChannelName
-	hlcoord 2, 9
-	rst PlaceString
+	hlcoord STATION_NAME_X, STATION_NAME_Y
+	lb bc, STATION_NAME_TILE, STATION_NAME_CELLS
+	call PlaceMenuLabel
 	pop af
 	ldh [hBGMapMode], a
 	ld hl, BuenaRadioText1

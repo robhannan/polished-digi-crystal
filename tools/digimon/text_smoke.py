@@ -44,6 +44,9 @@ SHOWN = 12  # errors printed for each scenario
 FLASH = 4  # text that jumps into view for this long or less is a glitch
 STEADY = 4  # frames a box must stay the same for its background to be checked, since screens fade
 WHITE = 248  # the brightest that a color gets
+LCD = re.search(r'RGB (\d+), (\d+), (\d+)', Path('gfx/pokegear/pokegear.pal').read_text()).groups()  # the background in the D-Terminal
+# Tiles in the corner and on the side of the message box there, and the palette of a selected row
+LCD_CORNER, LCD_SIDE, LCD_INVERTED = 0x4a, 0x46, 6
 # The regular font has these words where it would have letters for Spanish dialogue.
 YES_NO = {'íó': 'Yes', '¿¡': 'No'}
 UNKNOWN, GARBLED = '\u25a1', '\u2588'
@@ -367,7 +370,7 @@ class Smoke(Game):
 		if self.crashed:
 			raise Failure('the game crashed')
 		rows = {}
-		before = self.attrs
+		before, last = self.attrs, [row or [None] for row in self.tiles]
 		self.tiles, self.attrs = [None] * 18, [None] * 18
 		for row in range(BOX_TOP, 18):
 			self.tiles[row], self.attrs[row] = self.visible(row)
@@ -376,6 +379,8 @@ class Smoke(Game):
 		self.blanks = [self.visible(row) for row in range(18)]
 		self.check_cells(record, screen)
 		self.box = (tiles[16][0], tiles[17][0], tiles[17][19]) == tuple(map(CODES.get, '│└┘')) and not self.on_card
+		on_lcd = self.get('wInPokegear')
+		self.box |= bool(on_lcd) and tiles[BOX_TOP][0] == LCD_CORNER == last[BOX_TOP][0]  # pages appear a frame after their tiles
 		pixels = screen.ndarray[BOX_TOP * 8:, :, 1]
 		content = pixels.copy()
 		content[40:, 144:152] = 0  # the blinking arrow
@@ -385,7 +390,7 @@ class Smoke(Game):
 		paper = pixels[32:40, 8:152].max()
 		# While the screen shakes the lines cannot be read, so wait for it to stop.
 		edge = numpy.packbits(pixels[40:48, :8] < 80, axis=0, bitorder='little').tobytes()
-		shaken = self.box and paper > 200 and self.fonts.fixed.get(edge) != CODES['└']
+		shaken = self.box and not on_lcd and paper > 200 and self.fonts.fixed.get(edge) != CODES['└']
 		record.shaken = record.shaken + 1 if shaken else 0
 		if shaken:
 			record.count('frames with the box moved')
@@ -395,7 +400,7 @@ class Smoke(Game):
 		if self.box and paper > 200 and pixels.min() < 80:
 			covered = self.covered_rows()
 			for row in range(16, 12, -1):
-				if tiles[row][0] != CODES['│']:
+				if tiles[row][0] != (LCD_SIDE if on_lcd else CODES['│']):
 					break
 				if row in covered | record.covered:
 					record.count('lines hidden by a sprite')
@@ -415,7 +420,7 @@ class Smoke(Game):
 					record.count('half a letter shown')
 				else:
 					record.half[row] = 0
-				if font in ('fixed', 'narrow') and UNKNOWN not in text and line[line != paper].max() > 80:
+				if font in ('fixed', 'narrow') and UNKNOWN not in text and line[line != paper].max() > (100 if on_lcd else 80):
 					record.error('text colour', f'row {row} reads {text!r}', screen.image)
 				if font == 'garbled' or leaks(text) or record.half[row] > 3:
 					record.error('garbled', f'row {row} reads {text!r}', screen.image)
@@ -519,6 +524,8 @@ class Smoke(Game):
 				top = row * 8 - (4 if scrolled and row == 17 else 0)
 				box = pixels[top:top + 8, col * 8:(col + width) * 8]
 				light = box[:, :, 1]
+				if attr & 7 == LCD_INVERTED and self.get('wInPokegear'):
+					light = 255 - light
 				paper = light.max()
 				if paper < 150 or paper - light.min() < 120:
 					continue  # the screen is fading
@@ -574,6 +581,8 @@ class Smoke(Game):
 		colors = screen.ndarray[BOX_TOP * 8:, :, :3].reshape(6, 8, SCREEN_COLS, 8, 3).max(axis=(1, 3))
 		# Sprites and icons can fill some cells, but not most of a row.
 		tinted = (colors < WHITE).any(axis=2)
+		if self.get('wInPokegear'):
+			tinted &= (colors >> 3 != numpy.array(LCD, int)).any(axis=2)
 		# The box with the time on the main menu is lower, on a black screen.
 		top = 2 if self.tiles[BOX_TOP][0] == CODES['<BLACK>'] and self.tiles[BOX_TOP + 2][0] == CODES['┌'] else 0
 		rows = [row + BOX_TOP for row in range(top, 6) if tinted[row].sum() > SCREEN_COLS // 2]
@@ -1092,17 +1101,20 @@ def pokegear(game):
 	game.poke('wPokegearFlags', 0xff)
 	game.press('start', after=60)
 	game.press('down', 'down', 'a')
-	game.wait('exit.')
+	game.wait(lambda: 'exit.' in game.screen_text()[16], what='the clock')
 	game.tick(30)
 	game.snap('clock')
+	game.check_rows([r'(Sun|Mon|Tues|Wednes|Thurs|Fri|Satur)day.*(Morning|Day|Evening|Night)', r'Press any button to exit\.'])
 	# Jack can only be added now, or he might call first.
 	game.poke('wPhoneList', 1 << PHONE['PHONE_MOM'] - 1 | 1 << PHONE['PHONE_SCHOOLBOY_JACK'] - 1)
 	game.press('right', after=120)
 	game.snap('map')
+	game.check_rows([r'New Bark Town'])
 	game.press('right')
 	game.wait('to call?')
 	game.tick(30)
 	game.snap('phone')
+	game.check_rows([r'Contacts', r'Jack.*Schoolboy'])
 	game.press('down')
 	game.press('a', after=60)
 	game.snap('phone menu')
@@ -1123,8 +1135,9 @@ def pokegear(game):
 		game.press('up', after=6)
 	game.tick(900)
 	game.snap('station')
+	game.check_rows([r'Station.*Tune', r"On air.*Oak's Digimon Talk"])
 	game.leave()
-	return 'Press any button to exit.', 'Whom do you want to call?', 'Click!',
+	return 'Whom do you want to call?', 'Click!',
 
 
 def pc(game):

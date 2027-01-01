@@ -360,68 +360,101 @@ RingTwice_StartCall:
 	call Phone_CallerTextbox
 	call Phone_Wait20Frames
 Phone_CallerTextboxWithName:
-	ld a, [wCurCaller]
-	ld b, a
-	push bc
 	call Phone_CallerTextbox
 	hlcoord 1, 1
-	ld a, '<PHONE>'
-	ld [hli], a
-	inc hl
-	ld d, h
-	ld e, l
-	pop bc
-GetCallerClassAndName:
-	ld h, d
-	ld l, e
-	ld a, b
-	call GetCallerTrainerClass
-	ld a, c
+	ld [hl], '<PHONE>'
+	hlcoord 3, 1
+	ld a, [wCurCaller]
+	ld c, a
 	and a
-	jr z, .NotTrainer
-	ld [wNamedObjectIndex], a
-	push hl
+	ld de, .NoCaller
+	jr z, .place_string
 	push bc
-	farcall GetTrainerName
-	pop bc
-	pop hl
-	push hl
-	push bc
+	call GetCallerName
 	rst PlaceString
 	ld a, ':'
 	ld [bc], a
 	pop bc
-	pop hl
-	ld de, SCREEN_WIDTH + 3
-	add hl, de
-	call GetTrainerClassName
+	call GetCallerClass
+	hlcoord 4, 2 ; "Digimon Trainer" just fits
+.place_string
 	rst PlaceString
 	ret
 
-.NotTrainer:
+.NoCaller: db "----------@"
+
+PlaceCallerNameAndClass:
+; Print who contact c is at hl, for the list in the D-Terminal, with bank 1 tiles from b onwards.
+	push bc
+	call GetCallerName
+	ld c, PHONE_NAME_CELLS
+	call PlaceMenuLabel
 	ld a, b
-	and a
-	jr z, .Blank
+	pop bc
+	push af
+	call GetCallerClass
+	pop bc
+	push de
+	ld de, PHONE_CLASS_X - PHONE_NAME_X
+	add hl, de
+	pop de
+	ld c, PHONE_CLASS_CELLS
+	jmp PlaceMenuLabel
+
+GetCallerName:
+; Return the name of contact c in de. Preserves hl and b.
 	push hl
+	push bc
+	call GetNonTrainerCallerName
+	jr z, .done
+	farcall GetTrainerName
+	ld de, wStringBuffer1
+.done
+	pop bc
+	pop hl
+	ret
+
+GetCallerClass:
+; Return the class of contact c in de. Preserves hl and b.
+	push hl
+	push bc
+	call GetNonTrainerCallerName
+	jr z, .find_class
+	call GetTrainerClassName
+	jr .done
+
+.find_class
+	ld a, [de]
+	inc de
+	cp '@'
+	jr nz, .find_class
+.done
+	pop bc
+	pop hl
+	ret
+
+GetNonTrainerCallerName:
+; If contact c isn't a trainer, return z and its name in de.
+; Otherwise, return nz, the trainer in bc, and its class in wNamedObjectIndex.
+	ld a, c
+	call GetCallerTrainerClass
+	ld a, c
+	and a
+	jr z, .not_trainer
+	ld [wNamedObjectIndex], a
+	ret
+
+.not_trainer
 	ld c, b
 	ld b, 0
 	ld hl, NonTrainerCallerNames
 	add hl, bc
 	add hl, bc
 	ld a, [hli]
-	ld e, a
 	ld d, [hl]
-	pop hl
-	rst PlaceString
+	ld e, a
+	xor a
 	ret
-
-.Blank:
-	ld de, .filler
-	rst PlaceString
-	ret
-
-.filler
-	db "----------@"
 
 Phone_NoSignal:
 	ld de, SFX_NO_SIGNAL

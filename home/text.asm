@@ -69,6 +69,11 @@ BlackOutScreen::
 
 SpeechTextbox::
 ; Standard textbox.
+	ld a, [wInPokegear]
+	and a
+	jr z, .normal
+	farjp PlacePokegearTextbox
+.normal
 	hlcoord TEXTBOX_X, TEXTBOX_Y
 	lb bc, TEXTBOX_INNERH, TEXTBOX_INNERW
 Textbox::

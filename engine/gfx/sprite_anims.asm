@@ -17,7 +17,6 @@ DoAnimFrame:
 	dw AnimSeq_SlotsGolem         ; SPRITE_ANIM_SEQ_SLOTS_GOLEM
 	dw AnimSeq_SlotsChansey       ; SPRITE_ANIM_SEQ_SLOTS_CHANSEY
 	dw AnimSeq_SlotsChanseyEgg    ; SPRITE_ANIM_SEQ_SLOTS_EGG
-	dw AnimSeq_PokegearArrow      ; SPRITE_ANIM_SEQ_POKEGEAR_MODE_ARROW
 	dw AnimSeq_TradePokeBall      ; SPRITE_ANIM_SEQ_TRADE_POKE_BALL
 	dw AnimSeq_TradeTubeBulge     ; SPRITE_ANIM_SEQ_TRADE_TUBE_BULGE
 	dw AnimSeq_TrademonInTube     ; SPRITE_ANIM_SEQ_TRADEMON_IN_TUBE
@@ -163,9 +162,6 @@ AnimSeq_SlotsChanseyEgg:
 	add hl, bc
 	ld [hl], a
 	ret
-
-AnimSeq_PokegearArrow:
-	farjp AnimatePokegearModeIndicatorArrow
 
 AnimSeq_TradePokeBall:
 	ld hl, SPRITEANIMSTRUCT_JUMPTABLE_INDEX

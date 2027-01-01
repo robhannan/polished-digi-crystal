@@ -347,21 +347,9 @@ _CGB_FlyMap:
 
 _CGB_PokegearPals:
 	ld hl, PokegearPals
-	ld de, wBGPals1 palette 1
-	ld c, 7 palettes
+	ld de, wBGPals1
+	ld c, 8 palettes
 	call LoadPalettes
-
-	ld a, [wPlayerGender]
-	add a ; * 2
-	add a ; * 4
-	add a ; * 8
-	add LOW(PokegearInterfacePals)
-	ld l, a
-	adc HIGH(PokegearInterfacePals)
-	sub l
-	ld h, a
-	ld de, wBGPals1 palette 0
-	call LoadOnePalette
 
 	call ApplyPals
 	ld a, $1
@@ -370,8 +358,6 @@ _CGB_PokegearPals:
 
 PokegearPals:
 INCLUDE "gfx/pokegear/pokegear.pal"
-
-INCLUDE "data/player/pokegear_pals.asm"
 
 _CGB_Pokedex:
 	call _CGB_Pokedex_PrepareOnly

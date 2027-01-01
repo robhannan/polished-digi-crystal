@@ -17,8 +17,11 @@ ApplyTilemap::
 ; Tell VBlank to update BG Map
 	ld a, TRANSFER_TILEMAP
 	ldh [hBGMapMode], a
+	; The Pokégear has no map sprites, but menus open over its bank 1 tiles.
+	ld a, [wInPokegear]
+	ld b, a
 	ld a, [wSpriteUpdatesEnabled]
-	and a
+	or b
 	ld b, MAPS_COPY_USE_CUR_PAL_SETTING
 	jr nz, SafeCopyTilemapAtOnce
 	ld b, MAPS_COPY_USE_CUR_PAL_SETTING | MAPS_COPY_NO_ATTRS

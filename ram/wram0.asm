@@ -739,6 +739,8 @@ wPokegearRadioMusicPlaying:: db
 wPokegearNumberBuffer:: db
 wPokegearMapCursorSpawnpoint:: db
 wPokegearPhoneMaxContact:: db
+wPokegearPhoneDrawRow:: db ; which contact has to be drawn (see PHONE_DRAW_* constants)
+wPokegearClockLabels:: db ; the weekday, time of day, and half of the day on screen
 
 
 SECTION UNION "Misc 404", WRAM0

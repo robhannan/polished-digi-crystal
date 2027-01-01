@@ -3669,11 +3669,6 @@ _CardFlipDarnText::
 	text "Darn…"
 	done
 
-SECTION "_GearTodayText", ROMX
-_GearTodayText::
-	text_today
-	text_end
-
 SECTION "_GearEllipseText", ROMX
 _GearEllipseText::
 	text "……"
@@ -3687,11 +3682,6 @@ _GearOutOfServiceText::
 SECTION "_PokegearAskWhoCallText", ROMX
 _PokegearAskWhoCallText::
 	text "Whom do you want to call?"
-	done
-
-SECTION "_PokegearPressButtonText", ROMX
-_PokegearPressButtonText::
-	text "Press any button to exit."
 	done
 
 SECTION "_PokegearAskDeleteText", ROMX

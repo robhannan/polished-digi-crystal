@@ -77,6 +77,11 @@ LABELS = (
 	('engine/menus/naming_screen.asm', r'(?:NameString|PhraseString):\n\tdb "([^"]*)@"', 12),
 	('engine/menus/trainer_card.asm', r'^\.Name: +db "([^"]*)@"', 9),
 	('engine/menus/trainer_card.asm', r'^\.ID: +db "([^"]*)@"', 3),
+	('engine/pokegear/phone.asm', MENU, None),
+	('engine/pokegear/pokegear.asm', r'Name: +db "([^"]*)@"', 13),
+	('data/maps/landmarks.asm', r'Name: +rawchar "([^"]*)@"', 12),
+	('data/phone/non_trainer_names.asm', r'^\.(?!bikeshop)\w+: +db "([^"]*)@"', 5),
+	('data/phone/non_trainer_names.asm', r'^\.\w+: +db "[^"]*@", "([^"]*)@"', 9),
 	('engine/menus/trainer_card.asm', r'^\.(?:Money: +|Badges:\n\t)db "([^"]*)@"', 4),
 )
 # Bank 1 tiles for those on top of maps, and the tilesets of the maps (None for all of them)

@@ -376,8 +376,8 @@ SpriteAnimOAMData:
 .OAMData_RadioTuningKnob:
 	db 3
 	dsprite -2,  4, -1,  4, $00, $0
-	dsprite -1,  4, -1,  4, $00, $0
-	dsprite  0,  4, -1,  4, $00, $0
+	dsprite -1,  4, -1,  4, $01, $0
+	dsprite  0,  4, -1,  4, $01, $0
 
 .OAMData_CutTree2:
 	db 4
