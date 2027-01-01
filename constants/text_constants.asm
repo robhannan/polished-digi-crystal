@@ -26,6 +26,7 @@ DEF NARROW_PC_TEXT_TILE     EQU $45 ; to $68, in the block below $80
 	const_def 1
 	const NARROW_LETTERS ; draw every letter on the message box lines at once
 	const NARROW_CELLS   ; draw whole strings before showing them in narrow cells
+	const NARROW_REDRAWN ; go through letters that are already on the message box lines
 
 DEF NARROW_SUMMARY_TILE EQU $d1 ; to $f4, for descriptions on the summary screen
 

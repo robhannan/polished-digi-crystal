@@ -404,9 +404,11 @@ _PlaceNarrowChar::
 .got_tile_count
 	push bc
 	push hl
+	ld a, [wNarrowTextEnabled]
+	cp NARROW_REDRAWN
 	ld a, [hl]
 	ld de, wNarrowTextTiles
-	call UploadNarrowTiles
+	call nz, UploadNarrowTiles
 	pop hl
 	pop bc
 	ld a, b
@@ -474,6 +476,10 @@ _RewindNarrowText::
 	ld a, h
 	ld [wNarrowTextPos + 1], a
 	call ResetNarrowLine
+	ld a, [wNarrowTextEnabled]
+	push af
+	ld a, NARROW_REDRAWN
+	ld [wNarrowTextEnabled], a
 	ld de, wNarrowTextLine + 1
 	ld a, c
 	and a
@@ -485,6 +491,8 @@ _RewindNarrowText::
 	dec c
 	jr nz, .redraw
 .redrawn
+	pop af
+	ld [wNarrowTextEnabled], a
 	pop bc
 
 	; Blank what remains of the removed characters.
