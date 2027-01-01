@@ -1,4 +1,4 @@
-DEF OPTIONS_SHARED_VALUE_OFFSET EQU 9
+DEF OPTIONS_MENU_ROWS EQU 5
 
 ; Edge tile graphics shared by both menus
 OptionsShared_LoadEdgeTiles:
@@ -34,6 +34,7 @@ OptionsShared_RunLoop:
 	ld [wMenuScrollPosition], a
 
 	call OptionsShared_DrawEdges
+	call OptionsShared_DrawOptions
 
 	ld a, 1
 	ld [wMenuCursorY], a
@@ -171,10 +172,143 @@ OptionsShared_DispatchLookupDescription:
 	ld [wOptionsMenuDescriptionState], a
 	ret
 
+; Draw the names and values of all options, before any of them are on screen.
+OptionsShared_DrawOptions:
+	call CopyMenuData2
+	; Cells with names are always in bank 1, even when they are empty.
+	hlcoord OPTIONS_NAME_X, 1, wAttrmap
+	ld b, OPTIONS_MENU_ROWS
+.row
+	push bc
+	call OptionsShared_GetNameTiles
+.cell
+	set B_BG_BANK1, [hl]
+	inc hl
+	dec c
+	jr nz, .cell
+	call OptionsShared_GetNameTiles
+	ld a, 2 * SCREEN_WIDTH
+	sub c
+	ld c, a
+	ld b, 0
+	add hl, bc
+	pop bc
+	dec b
+	jr nz, .row
+
+	ld a, TRUE
+	ld [wOptionsMenuDrawValues], a
+	ld a, [wOptionsMenuIsInitial]
+	and a
+	ld a, NUM_INITIAL_MENU_OPTIONS
+	jr nz, .option
+	ld a, NUM_OPTIONS
+.option
+	ld [wMenuSelection], a
+	decoord OPTIONS_NAME_X, 1
+	call OptionsShared_PlaceOptionName
+	call OptionsShared_LookupName
+	call PlaceMenuString
+	call .PlaceValue
+	ld a, [wMenuSelection]
+	inc a ; -1?
+	jr z, .done
+	dec a
+	dec a
+	jr nz, .option
+	dec a
+	jr .option
+
+.done
+	xor a ; FALSE
+	ld [wOptionsMenuDrawValues], a
+	ld [wMenuSelection], a
+	call ClearWholeMenuBox
+
+	; Show the first page along with the attributes of its cells.
+	hlcoord OPTIONS_NAME_X, 1
+.page
+	push hl
+	ld hl, wMenuSelection
+	inc [hl]
+	ld a, [hl]
+	pop hl
+	cp OPTIONS_MENU_ROWS + 1
+	jmp z, ShowNarrowMenu
+	push hl
+	ld d, h
+	ld e, l
+	call OptionsShared_PlaceOptionName
+	call .PlaceValue
+	pop hl
+	ld bc, 2 * SCREEN_WIDTH
+	add hl, bc
+	jr .page
+
+.PlaceValue:
+	ld a, [wMenuData_ScrollingMenuWidth]
+	ld e, a
+	ld d, 0
+	add hl, de
+	ld d, h
+	ld e, l
+	jr OptionsShared_PlaceOptionValue
+
+; Return the first tile of the name of [wMenuSelection] in b, and how many it has in c.
+OptionsShared_GetNameTiles:
+	lb bc, OPTIONS_NAME_TILE, OPTIONS_NAME_CELLS
+	ld a, [wOptionsMenuIsInitial]
+	and a
+	jr z, .got_cells
+	lb bc, OPTIONS_NAME_TILE, INITIAL_OPTIONS_NAME_CELLS
+.got_cells
+	ld a, [wMenuSelection]
+	inc a ; "Done" comes before the others
+	jr z, .got_index
+	dec a
+.got_index
+	call SimpleMultiply
+	add b
+	; Names that don't end before the blank tile come after it, because other screens use it in
+	; bank 1 as well. It also isn't next to tile $80 in VRAM.
+	assert OPTIONS_NAME_TILE + (NUM_OPTIONS + 1) * OPTIONS_NAME_CELLS <= ' '
+	assert INITIAL_OPTIONS_NAME_TILE_2 % INITIAL_OPTIONS_NAME_CELLS == 0
+	assert INITIAL_OPTIONS_NAME_TILE_2 + INITIAL_OPTIONS_NAME_CELLS > ' '
+	assert $80 + (NUM_INITIAL_MENU_OPTIONS + 1) * INITIAL_OPTIONS_NAME_CELLS - INITIAL_OPTIONS_NAME_TILE_2 <= NARROW_TEXT_TILE
+	cp INITIAL_OPTIONS_NAME_TILE_2
+	jr c, .got_tile
+	add $80 - INITIAL_OPTIONS_NAME_TILE_2
+.got_tile
+	ld b, a
+	ret
+
 ; Shared PlaceOptionName callback for ScrollingMenu.
-; Dispatches on wOptionsMenuIsInitial to select the correct name table.
+; The name has been drawn already, so place its cells at de. Returns hl = de.
 OptionsShared_PlaceOptionName:
-	push de
+	ld h, d
+	ld l, e
+	call OptionsShared_GetNameTiles
+	; fallthrough
+
+; Place c cells at hl, with tiles from b onwards.
+OptionsShared_PlaceCells:
+	push hl
+	push bc
+.loop
+	ld a, b
+	ld [hli], a
+	inc b
+	dec c
+	jr nz, .loop
+	pop bc
+	pop hl
+	ret
+
+; Return the name of [wMenuSelection] in de.
+; Dispatches on wOptionsMenuIsInitial to select the correct name table.
+OptionsShared_LookupName:
+	push hl
+	push bc
 	ld a, [wOptionsMenuIsInitial]
 	and a
 	ld hl, InitialOptionNames - 2 * 2
@@ -183,8 +317,8 @@ OptionsShared_PlaceOptionName:
 .lookup
 	ld de, .Done
 	call OptionsShared_LookupString
+	pop bc
 	pop hl
-	rst PlaceString
 	ret
 
 .Done:
@@ -212,8 +346,8 @@ OptionsShared_PlaceOptionValue:
 	ld a, [wMenuSelection]
 	inc a ; -1?
 	ret z
-	ld hl, SCREEN_WIDTH
-	add hl, de
+	ld h, d
+	ld l, e
 	call OptionsShared_StartValue
 	ldh a, [hJoyPressed]
 	push af
@@ -247,7 +381,7 @@ OptionsShared_SimpleAdvanceDescription:
 	ld a, [wOptionsMenuDescriptionState]
 	cp OPTDESCSTATE_DONE
 	call z, OptionsShared_DispatchLookupDescription
-	jr OptionsShared_PlaceDescriptionTextInstantly
+	jmp OptionsShared_PlaceDescriptionTextInstantly
 
 OptionsShared_SetSelectionFromCursor:
 	ld a, [wMenuCursorY]
@@ -303,7 +437,9 @@ OptionsShared_SetValueCoordFromCursor:
 	ld a, [wMenuCursorY]
 	dec a
 	rst AddNTimes
-	ld bc, SCREEN_WIDTH + OPTIONS_SHARED_VALUE_OFFSET
+	ld a, [wMenuData_ScrollingMenuWidth]
+	ld c, a
+	ld b, 0
 	add hl, bc
 	; fallthrough
 OptionsShared_StartValue:
@@ -311,10 +447,6 @@ OptionsShared_StartValue:
 	ld [wOptionsMenuValueCoord], a
 	ld a, h
 	ld [wOptionsMenuValueCoord + 1], a
-	; Place ":" prefix immediately before the value.
-	dec hl
-	ld a, ':'
-	ld [hli], a
 	ret
 
 OptionsShared_GetValueCoord:
@@ -324,9 +456,50 @@ OptionsShared_GetValueCoord:
 	ld l, a
 	ret
 
-OptionsShared_PlaceStringAtValueCoord:
+; Show string de as the value, in the regular font.
+OptionsShared_PlaceRegularStringAtValueCoord:
 	call OptionsShared_GetValueCoord
 	rst PlaceString
+	and a
+	ret
+
+; Show string de as the value, and draw it if it is new.
+OptionsShared_PlaceStringAtValueCoord:
+	call OptionsShared_GetValueCoord
+	ld c, OPTIONS_VALUE_CELLS
+	ld a, [wOptionsMenuIsInitial]
+	and a
+	jr z, .got_cells
+	ld c, INITIAL_OPTIONS_VALUE_CELLS
+.got_cells
+	ld a, [wMenuSelection]
+	dec a
+	call SimpleMultiply
+	add OPTIONS_VALUE_TILE
+	ld b, a
+	call OptionsShared_PlaceCells
+	ldh a, [hJoyPressed]
+	and PAD_LEFT | PAD_RIGHT
+	jr nz, .changed
+	ld a, [wOptionsMenuDrawValues]
+	and a
+	call nz, PlaceMenuString
+	and a
+	ret
+
+.changed
+	farcall StartMenuString
+	push hl
+	push bc
+	rst PlaceString
+	pop bc
+	pop hl
+	; The last value is on screen in the same tiles, so wait until it has been drawn.
+.wait
+	ldh a, [rLY]
+	cp (OPTIONS_MENU_ROWS * 2) * TILE_WIDTH
+	jr c, .wait
+	farcall FinishMenuString
 	and a
 	ret
 

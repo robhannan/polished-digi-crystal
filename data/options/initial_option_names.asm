@@ -18,7 +18,7 @@ InitialOptionNames:
 .Abilities:
 	db "Abilities@"
 .PSS:
-	db "Phys/Spcl split@"
+	db "Physical/Special split@"
 .EVs:
 	db "EV gain@"
 .Experience:
@@ -30,7 +30,7 @@ InitialOptionNames:
 .PerfectStats:
 	db "Perfect stats@"
 .TradedMon:
-	db "Traded <PK><MN> obey@"
+	db "Traded Digimon obey@"
 .EvolveInBattle:
 	db "Evolve in battle@"
 .ColorVariation:

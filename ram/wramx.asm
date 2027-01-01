@@ -509,8 +509,9 @@ wOptionsMenuDescriptionAddr:: dw
 wOptionsMenuDescriptionState:: db
 wOptionsMenuLastSelection:: db
 wOptionsMenuIsInitial:: db
+wOptionsMenuDrawValues:: db ; or else their tiles are ready
 
-	ds 5 ; unused
+	ds 4 ; unused
 
 wResurrectFossilScriptBank:: db
 wResurrectFossilScript:: dw

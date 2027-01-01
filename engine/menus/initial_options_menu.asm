@@ -92,7 +92,7 @@ MenuDataHeader_InitialOptions:
 
 .MenuData2:
 	db SCROLLINGMENU_CALL_FUNCTION1_CANCEL | SCROLLINGMENU_ENABLE_LEFT | SCROLLINGMENU_ENABLE_RIGHT | SCROLLINGMENU_DISPLAY_ARROWS | SCROLLINGMENU_ENABLE_FUNCTION3 | SCROLLINGMENU_ENABLE_START ; flags
-	db 5, OPTIONS_SHARED_VALUE_OFFSET ; rows, columns
+	db OPTIONS_MENU_ROWS, INITIAL_OPTIONS_VALUE_X - OPTIONS_NAME_X ; rows, columns
 	db SCROLLINGMENU_ITEMS_NORMAL ; horizontal spacing
 	dba InitialOptionsMenuItems ; text pointer
 	dba OptionsShared_PlaceOptionName
@@ -199,7 +199,7 @@ InitialOptions_EVs:
 	jr c, .Display
 	rrca
 	ld de, .ModernString
-	jr c, .Display
+	jmp c, OptionsShared_PlaceRegularStringAtValueCoord
 	ld de, NoString
 .Display:
 	jmp OptionsShared_PlaceStringAtValueCoord
@@ -391,4 +391,4 @@ INCLUDE "data/options/initial_options_descriptions.asm"
 YesString:
 	db "Yes@"
 NoString:
-	db "No @"
+	db "No@"
