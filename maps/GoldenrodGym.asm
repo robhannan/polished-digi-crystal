@@ -70,7 +70,7 @@ GoldenrodGymWhitneyScript:
 .GotPlainBadge:
 	writetext WhitneyPlainBadgeText
 	promptbutton
-	verbosegiveitem DIGIMENTAL_SINCERITY, iffalse_endtext
+	verbosegivekeyitem DIGIMENTAL_SINCERITY
 	writetext WhitneyPlainBadgeText2
 	promptbutton
 	verbosegivetmhm TM_ATTRACT

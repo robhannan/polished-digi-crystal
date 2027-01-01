@@ -41,7 +41,7 @@ OlivineGymJasmineScript:
 	iftrue_jumpopenedtext Jasmine_GoodLuck
 	writetext Jasmine_BadgeSpeech
 	promptbutton
-	verbosegiveitem DIGIMENTAL_FRIENDSHIP, iffalse_endtext
+	verbosegivekeyitem DIGIMENTAL_FRIENDSHIP
 	writetext Jasmine_BadgeSpeech2
 	promptbutton
 	verbosegivetmhm TM_IRON_TAIL

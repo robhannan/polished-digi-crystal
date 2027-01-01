@@ -74,7 +74,7 @@ AzaleaGymBugsyScript:
 .GiveRewards:
 	writetext .BadgeText
 	promptbutton
-	verbosegiveitem DIGIMENTAL_KNOWLEDGE, iffalse_endtext
+	verbosegivekeyitem DIGIMENTAL_KNOWLEDGE
 	writetext .DigimentalText
 	promptbutton
 	verbosegivetmhm TM_U_TURN

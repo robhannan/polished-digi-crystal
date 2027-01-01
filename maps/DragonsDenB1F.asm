@@ -79,13 +79,7 @@ DragonsDenB1FClairTrigger:
 	promptbutton
 	writetext ClairMiraclesText
 	promptbutton
-	verbosegiveitem DIGIMENTAL_MIRACLES, iffalsefwd .NoRoom
-	setevent EVENT_GOT_DIGIMENTAL_OF_MIRACLES
-	sjumpfwd .GaveMiracles
-.NoRoom:
-	writetext .NoRoomText
-	promptbutton
-.GaveMiracles:
+	verbosegivekeyitem DIGIMENTAL_MIRACLES
 	writetext ClairPokemonLeagueDirectionsText ; in BlackthornGym1F.asm
 	waitbutton
 	closetext
@@ -114,11 +108,6 @@ DragonsDenB1FClairTrigger:
 .DescribeDragonPulseText:
 	text "That contains Dragon Pulse. It's"
 	line "one of Paildramon's favorites!"
-	done
-
-.NoRoomText:
-	text "Your Bag's full? I'll hold on to"
-	line "it. Come see me at the Gym!"
 	done
 
 .WalksToYouMovement:

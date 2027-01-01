@@ -1418,7 +1418,7 @@ wTimerEventStartDay:: db
 
 wFruitTreeFlags:: flag_array NUM_FRUIT_TREES
 
-	ds 19 ; unused
+	ds 9 ; unused
 
 wHiddenGrottoContents::
 ; dbw content type, content id

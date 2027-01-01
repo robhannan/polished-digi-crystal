@@ -99,15 +99,6 @@ endr
 	giveitems_unsafe MAX_REPEL, 99
 	giveitems_unsafe ESCAPE_ROPE, 99
 	giveitems_unsafe ABILITY_CAP, 99
-	giveitems_unsafe DIGIMENTAL_SINCERITY, 99
-	giveitems_unsafe DIGIMENTAL_COURAGE, 99
-	giveitems_unsafe DIGIMENTAL_RELIABILITY, 99
-	giveitems_unsafe DIGIMENTAL_FRIENDSHIP, 99
-	giveitems_unsafe DIGIMENTAL_MIRACLES, 99
-	giveitems_unsafe DIGIMENTAL_LOVE, 99
-	giveitems_unsafe DIGIMENTAL_HOPE, 99
-	giveitems_unsafe DIGIMENTAL_KNOWLEDGE, 99
-	giveitems_unsafe DIGIMENTAL_LIGHT, 99
 	giveitems_unsafe ODD_SOUVENIR, 99
 	giveitems_unsafe EXP_SHARE, 99
 	giveitems_unsafe LEFTOVERS, 99

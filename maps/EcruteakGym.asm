@@ -105,7 +105,7 @@ EcruteakGymMortyScript:
 	setevent EVENT_BEAT_MEDIUM_GRACE
 	writetext MortyText_FogBadgeSpeech
 	promptbutton
-	verbosegiveitem DIGIMENTAL_COURAGE, iffalse_endtext
+	verbosegivekeyitem DIGIMENTAL_COURAGE
 	writetext MortyText_FogBadgeSpeech2
 	promptbutton
 	verbosegivetmhm TM_SHADOW_BALL

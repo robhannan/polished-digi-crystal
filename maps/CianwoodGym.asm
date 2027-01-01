@@ -158,7 +158,7 @@ CianwoodGymChuckScript:
 	setevent EVENT_BEAT_BLACKBELT_LUNG
 	writetext ChuckExplainBadgeText
 	promptbutton
-	verbosegiveitem DIGIMENTAL_RELIABILITY, iffalse_endtext
+	verbosegivekeyitem DIGIMENTAL_RELIABILITY
 	writetext ChuckExplainBadgeText2
 	promptbutton
 	verbosegivetmhm TM_DYNAMICPUNCH

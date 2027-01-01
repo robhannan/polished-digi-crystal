@@ -63,7 +63,7 @@ VioletGymFalknerScript:
 	specialphonecall SPECIALCALL_ASSISTANT
 	writetext FalknerZephyrBadgeText
 	promptbutton
-	verbosegiveitem DIGIMENTAL_LOVE, iffalse_endtext
+	verbosegivekeyitem DIGIMENTAL_LOVE
 	writetext FalknerZephyrBadgeText2
 	promptbutton
 	verbosegivetmhm TM_ROOST

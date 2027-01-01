@@ -71,7 +71,7 @@ ProfIvyScript:
 	iftruefwd .GotItem
 	writetext .ThanksText
 	promptbutton
-	verbosegiveitem DIGIMENTAL_LOVE, iffalse_endtext
+	verbosegiveitem STAR_PIECE, iffalse_endtext
 	setevent EVENT_GOT_MOON_STONE_FROM_IVY
 .GotItem:
 	checkevent EVENT_BEAT_PROF_IVY

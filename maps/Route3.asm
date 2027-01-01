@@ -12,7 +12,7 @@ Route3_MapScriptHeader:
 
 	def_bg_events
 	bg_event 63, 19, BGEVENT_JUMPTEXT, Route3MtMoonSquareSignText
-	bg_event 11, 21, BGEVENT_ITEM + DIGIMENTAL_LOVE, EVENT_ROUTE_3_HIDDEN_MOON_STONE
+	bg_event 11, 21, BGEVENT_ITEM + STAR_PIECE, EVENT_ROUTE_3_HIDDEN_MOON_STONE
 	bg_event  8, 19, BGEVENT_JUMPTEXT, Route3MeteoriteText
 	bg_event  8, 21, BGEVENT_JUMPTEXT, Route3MeteoriteText
 	bg_event  9, 21, BGEVENT_JUMPTEXT, Route3MeteoriteText

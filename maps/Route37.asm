@@ -40,25 +40,23 @@ SunnyCallback:
 	endcallback
 
 Route37TKScript:
-	checkevent EVENT_GOT_DIGIMENTAL_OF_HOPE
+	checkkeyitem DIGIMENTAL_HOPE
 	iftrue_jumptextfaceplayer Route37TKAfterText
 	faceplayer
 	opentext
 	writetext Route37TKText
 	promptbutton
-	verbosegiveitem DIGIMENTAL_HOPE, iffalse_endtext
-	setevent EVENT_GOT_DIGIMENTAL_OF_HOPE
+	verbosegivekeyitem DIGIMENTAL_HOPE
 	jumpopenedtext Route37TKAfterText
 
 Route37KariScript:
-	checkevent EVENT_GOT_DIGIMENTAL_OF_LIGHT
+	checkkeyitem DIGIMENTAL_LIGHT
 	iftrue_jumptextfaceplayer Route37KariAfterText
 	faceplayer
 	opentext
 	writetext Route37KariText
 	promptbutton
-	verbosegiveitem DIGIMENTAL_LIGHT, iffalse_endtext
-	setevent EVENT_GOT_DIGIMENTAL_OF_LIGHT
+	verbosegivekeyitem DIGIMENTAL_LIGHT
 	jumpopenedtext Route37KariAfterText
 
 Route37TKText:

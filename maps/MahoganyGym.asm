@@ -57,7 +57,7 @@ MahoganyGymPryceScript:
 	setevent EVENT_BEAT_BOARDER_DOUGLAS
 	writetext PryceText_GlacierBadgeSpeech
 	promptbutton
-	verbosegiveitem DIGIMENTAL_FATE, iffalse_endtext
+	verbosegivekeyitem DIGIMENTAL_FATE
 	writetext PryceText_GlacierBadgeSpeech2
 	promptbutton
 	verbosegivetmhm TM_AVALANCHE

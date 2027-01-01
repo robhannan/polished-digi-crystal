@@ -77,6 +77,7 @@ DoKeyItemEffect::
 	dw SquirtBottle       ; KEYITEMEFFECT_SQUIRTBOTTLE
 	dw CardKey            ; KEYITEMEFFECT_CARD_KEY
 	dw BasementKey        ; KEYITEMEFFECT_BASEMENT_KEY
+	dw Digimental         ; KEYITEMEFFECT_DIGIMENTAL
 	assert_table_length NUM_KEY_ITEM_EFFECTS
 
 PokeBallEffect:
@@ -559,36 +560,57 @@ Text_AskNicknameNewlyCaughtMon:
 ReturnToBattle_UseBall:
 	farjp _ReturnToBattle_UseBall
 
+Digimental:
+; Key items share wCurItem, so the evolution code sees which one was used.
+	ld a, EVOLVE_ITEM
+	jr InduceEvolutionWithItem
+
 EvoStoneEffect:
-	ld b, PARTYMENUACTION_EVO_STONE
-	call UseItem_SelectMon
-	jmp c, ItemNotUsed_ExitMenu
-
-	ld a, MON_ITEM
-	call GetPartyParamLocationAndValue
-	cp EVERSTONE
-	jmp z, WontHaveAnyEffectMessage
-
-.force_evolution
-	ld a, PARTYMENUACTION_CHOOSE_POKEMON
-	ld [wPartyMenuActionText], a
-
 	; Linking Cord forces a trade evolution.
 	ld a, [wCurItem]
 	cp LINKING_CORD
 	ld a, EVOLVE_TRADE
-	jr z, InduceEvolutionWithItem
+	jr z, .got_method
 	ld a, EVOLVE_ITEM
-	; fallthrough
+.got_method
+	call InduceEvolutionWithItem
+	ret z
+	jmp UseDisposableItem
+
 InduceEvolutionWithItem:
+; Lets the player choose a mon to evolve by method a. Returns nz if it tried to.
+	push af
+	ld b, PARTYMENUACTION_EVO_STONE
+	call UseItem_SelectMon
+	jr c, .cancel
+
+	ld a, MON_ITEM
+	call GetPartyParamLocationAndValue
+	cp EVERSTONE
+	jr z, .no_effect
+
+	ld a, PARTYMENUACTION_CHOOSE_POKEMON
+	ld [wPartyMenuActionText], a
+
+	pop af
 	ld [wForceEvolution], a
 	farcall EvolvePokemon
 
 	ld a, [wMonTriedToEvolve]
 	and a
-	jmp nz, UseDisposableItem
+	ret nz
+	push af
 .no_effect
-	jmp WontHaveAnyEffectMessage
+	pop af
+	call WontHaveAnyEffectMessage
+	xor a
+	ret
+
+.cancel
+	pop af
+	call ItemNotUsed_ExitMenu
+	xor a
+	ret
 
 LowerEVBerry:
 	ld b, PARTYMENUACTION_HEALING_ITEM

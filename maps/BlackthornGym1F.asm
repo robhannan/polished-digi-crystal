@@ -55,7 +55,7 @@ BlackthornGymStatue:
 
 BlackthornGymClairScript:
 	checkflag ENGINE_RISINGBADGE
-	iftruefwd .HasBadge
+	iftrue_jumptextfaceplayer ClairPokemonLeagueDirectionsText
 	checkevent EVENT_BEAT_CLAIR
 	iftrue_jumptextfaceplayer .TooMuchToExpectText
 	showtextfaceplayer .IntroText
@@ -74,20 +74,6 @@ BlackthornGymClairScript:
 	setevent EVENT_BLACKTHORN_CITY_GRAMPS_BLOCKS_DRAGONS_DEN
 	clearevent EVENT_BLACKTHORN_CITY_GRAMPS_NOT_BLOCKING_DRAGONS_DEN
 	end
-
-.HasBadge:
-	; Davis gives the Digimental in Dragon's Den, unless the Bag was full.
-	checkevent EVENT_GOT_TM59_DRAGON_PULSE
-	iffalse_jumptextfaceplayer ClairPokemonLeagueDirectionsText
-	checkevent EVENT_GOT_DIGIMENTAL_OF_MIRACLES
-	iftrue_jumptextfaceplayer ClairPokemonLeagueDirectionsText
-	faceplayer
-	opentext
-	writetext ClairMiraclesText ; in DragonsDenB1F.asm
-	promptbutton
-	verbosegiveitem DIGIMENTAL_MIRACLES, iffalse_endtext
-	setevent EVENT_GOT_DIGIMENTAL_OF_MIRACLES
-	jumpopenedtext ClairPokemonLeagueDirectionsText
 
 .IntroText:
 	text "Yo! I'm Davis, the best Gym"
