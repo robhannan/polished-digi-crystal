@@ -651,43 +651,43 @@ TrainerCard_JohtoBadgesOAM:
 
 	; Zephyr Badge: Digimental of Love
 	db $68, $18, 0, 0, 0, 0
-	db $00, $20, $24, $20 | $80
-	db $00, $20, $24, $20 | $80
+	db $00, $20, $24, $28
+	db $00, $20, $24, $28
 
 	; Hive Badge: Digimental of Knowledge
 	db $68, $38, 1, 1, 1, 1
-	db $04, $20, $24, $20 | $80
-	db $04, $20, $24, $20 | $80
+	db $04, $20, $24, $28
+	db $04, $20, $24, $28
 
 	; Plain Badge: Digimental of Sincerity
 	db $68, $58, 2, 2, 2, 2
-	db $08, $20, $24, $20 | $80
-	db $08, $20, $24, $20 | $80
+	db $08, $20, $24, $28
+	db $08, $20, $24, $28
 
 	; Fog Badge: Digimental of Courage
 	db $68, $78, 3, 3, 3, 3
-	db $0c, $20, $24, $20 | $80
-	db $0c, $20, $24, $20 | $80
+	db $0c, $20, $24, $28
+	db $0c, $20, $24, $28
 
 	; Mineral Badge: Digimental of Friendship
 	db $80, $38, 4, 4, 4, 4
-	db $10, $20, $24, $20 | $80
-	db $10, $20, $24, $20 | $80
+	db $10, $20, $24, $28
+	db $10, $20, $24, $28
 
 	; Storm Badge: Digimental of Reliability
 	db $80, $18, 5, 5, 5, 5
-	db $14, $20, $24, $20 | $80
-	db $14, $20, $24, $20 | $80
+	db $14, $20, $24, $28
+	db $14, $20, $24, $28
 
 	; Glacier Badge: Digimental of Fate
 	db $80, $58, 6, 6, 6, 6
-	db $18, $20, $24, $20 | $80
-	db $18, $20, $24, $20 | $80
+	db $18, $20, $24, $28
+	db $18, $20, $24, $28
 
 	; Rising Badge: Digimental of Miracles
 	db $80, $78, 7, 7, 7, 7
-	db $1c, $20, $24, $20 | $80
-	db $1c, $20, $24, $20 | $80
+	db $1c, $20, $24, $28
+	db $1c, $20, $24, $28
 
 TrainerCard_KantoBadgesOAM:
 ; Template OAM data for each badge on the trainer card.
