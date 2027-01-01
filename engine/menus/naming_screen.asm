@@ -52,7 +52,7 @@ NamingScreen:
 	ld a, LCDC_DEFAULT
 	ldh [rLCDC], a
 	call .GetNamingScreenSetup
-	call ApplyTilemapInVBlank
+	call ApplyAttrAndTilemapInVBlank
 	call WaitTop
 	call SetDefaultBGPAndOBP
 	jmp NamingScreen_InitNameEntry
@@ -75,8 +75,7 @@ NamingScreen:
 	ld [wTempIconSpecies], a
 	farcall LoadNamingScreenMonMini
 	call GetPartyPokemonName
-	hlcoord 5, 2
-	rst PlaceString
+	call .PlacePrompt
 	hlcoord 5, 4
 	ld [hl], '/'
 	farcall GetGender
@@ -126,10 +125,14 @@ NamingScreen:
 	call .LoadSprite
 	ld de, .TrendyPhraseString
 .PlaceNameAndStoreSpriteIconParams:
-	hlcoord 5, 2
-	rst PlaceString
+	call .PlacePrompt
 	ld a, PLAYER_NAME_LENGTH - 1
 	jr .StoreParamsForShortName
+
+.PlacePrompt:
+	hlcoord 5, 2
+	lb bc, NARROW_MAP_TILE, 12
+	jmp PlaceMenuLabel
 
 .Box:
 	ld de, vTiles0 tile $00
@@ -146,9 +149,8 @@ NamingScreen:
 	ld hl, SPRITEANIMSTRUCT_FRAMESET_ID
 	add hl, bc
 	ld [hl], SPRITE_ANIM_FRAMESET_NULL
-	hlcoord 5, 2
 	ld de, .BoxNameString
-	rst PlaceString
+	call .PlacePrompt
 	jr .StoreBoxIconParams
 
 .LoadSprite:
