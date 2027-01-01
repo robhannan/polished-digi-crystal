@@ -57,6 +57,12 @@ BlackOutScreen::
 	ld bc, SCREEN_AREA
 	ld a, '<BLACK>'
 	rst ByteFill
+	; Labels had tiles in the other bank.
+	hlcoord 0, 0, wAttrmap
+	ld bc, SCREEN_AREA
+	xor a
+	rst ByteFill
+	call CopyTilemapAtOnce
 	ld a, TRANSFER_TILEMAP
 	ldh [hBGMapMode], a
 	ret
@@ -203,6 +209,23 @@ PlaceMenuLabel::
 	add c
 	ld b, a
 	ret
+
+PlaceMenuLabels::
+; Print a list of labels at de on every other row from hl. Each one starts with how
+; many cells it has. Bank 1 tiles from b onwards are used for them.
+.loop
+	ld a, [de]
+	and a
+	ret z
+	ld c, a
+	inc de
+	call PlaceMenuLabel
+	inc de
+	push bc
+	ld bc, SCREEN_WIDTH * 2
+	add hl, bc
+	pop bc
+	jr .loop
 
 PlaceNarrowDescription::
 ; Print string de in the narrow font on two lines, of which the first is at hl.

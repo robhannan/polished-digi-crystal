@@ -65,6 +65,14 @@ DEF NARROW_MAP_TILE_2  EQU $f7 ; to $ff
 DEF NARROW_MAIL_TILE   EQU $80 ; to $a2
 DEF NARROW_MAIL_CELLS  EQU 7
 
+; Screens of their own have all of bank 1 below $80 for labels, except that the main
+; menu comes back after the clock has been reset.
+DEF CARD_LABEL_TILE       EQU $00 ; to $24
+DEF CLOCK_LABEL_TILE      EQU $00 ; to $0f
+DEF MAIN_MENU_LABEL_TILE  EQU $00 ; to $2d
+DEF RESET_CLOCK_DAY_TILE  EQU $30 ; to $3b
+DEF MAIN_MENU_LABEL_CELLS EQU 7
+
 ; Kinds of names in wNarrowListNames
 	const_def
 	const NARROW_LIST_ITEM

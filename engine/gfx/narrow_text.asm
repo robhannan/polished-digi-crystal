@@ -1302,6 +1302,43 @@ FinishMenuString::
 	pop de
 	ret
 
+PlaceCenteredLabel::
+; Print string de, which has to be in RAM, in the middle of the c cells at hl, with
+; bank 1 tiles from b onwards.
+	call PlaceNarrowCellsInBank1
+	push hl
+	push bc
+	push de
+	call EnableNarrowCells
+	ld a, [wNarrowCellCount]
+	add a
+	add a
+	add a
+	inc a ; the last column of a letter is blank
+	ld b, a
+	pop de
+	push de
+.loop
+	ld a, [de]
+	inc de
+	cp '@'
+	jr z, .got_width
+	call GetNarrowCharWidth
+	ld c, a
+	ld a, b
+	sub c
+	ld b, a
+	jr .loop
+.got_width
+	srl b
+	ld a, b
+	ld [wNarrowCellX], a
+	pop de
+	rst PlaceString
+	pop bc
+	pop hl
+	jr FinishMenuString
+
 PlaceNarrowCells::
 ; Place c cells at hl, with tiles from b onwards. Advances b.
 	push hl

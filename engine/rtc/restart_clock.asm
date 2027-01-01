@@ -29,15 +29,15 @@ endr
 
 RestartClock:
 ; If we're here, we had an RTC overflow.
+	call LoadStandardMenuHeader
+	call BlackOutScreen
 	ld hl, .Text_ClockTimeMayBeWrong
 	call PrintText
 	ld hl, wOptions1
 	ld a, [hl]
 	push af
 	set NO_TEXT_SCROLL, [hl]
-	call LoadStandardMenuHeader
-	ld a, '<BLACK>'
-	call FillTileMap
+	call BlackOutScreen
 	ld hl, .Text_SetWithControlPad
 	call PrintText
 	call .SetClock
@@ -67,13 +67,17 @@ RestartClock:
 	ld [wRestartClockHour], a
 	ldh a, [hMinutes]
 	ld [wRestartClockMin], a
+	hlcoord 0, 5
+	lb bc, 5, 18
+	call Textbox
+	call .PrintTime
+	call CopyTilemapAtOnce
 
 .loop
 	call .joy_loop
 	jr nc, .loop
 	and a
 	ret nz
-	call .PrintTime
 	ld hl, .Text_IsThisOK
 	call PrintText
 	call YesNoBox
@@ -87,7 +91,6 @@ RestartClock:
 	xor a
 	ld [wStringBuffer2 + 3], a
 	call InitTime
-	call .PrintTime
 	ld hl, .Text_ClockReset
 	call PrintText
 	call WaitPressAorB_BlinkCursor
@@ -106,10 +109,6 @@ RestartClock:
 	text_farend _ClockHasResetText
 .joy_loop
 	call JoyTextDelay_ForcehJoyDown
-	ld c, a
-	push af
-	call .PrintTime
-	pop af
 	bit 0, a
 	jr nz, .press_A
 	bit 1, a
@@ -175,16 +174,23 @@ RestartClock:
 	ld [hl], $1
 
 .done_scroll
+	call .PrintTime
+	call ApplyTilemapInVBlank
 	xor a
 	ret
 
 .PrintTime:
-	hlcoord 0, 5
-	lb bc, 5, 18
-	call Textbox
-	bccoord 1, 8
 	ld a, [wRestartClockDay]
-	call PrintDayOfWeek
+	ld d, a
+	hlcoord 1, 8
+	; Don't change the tiles of the last day while they are on screen.
+	lb bc, RESET_CLOCK_DAY_TILE, 6
+	ld a, [hl]
+	cp b
+	jr nz, .got_tile
+	ld b, RESET_CLOCK_DAY_TILE + 6
+.got_tile
+	farcall PlaceNarrowWeekday
 	ld a, [wRestartClockHour]
 	ld b, a
 	ld a, [wRestartClockMin]
