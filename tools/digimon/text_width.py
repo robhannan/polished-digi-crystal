@@ -50,7 +50,7 @@ PARTNER_ITEM_TEXTS = {('_GainedItemText', 'wStringBuffer4'), ('_FoundItemText', 
 SPECIES = re.compile(r'Nickname|Species|MonOrItem')
 
 # Text shown on its own screen, or in a list or menu, instead of a message box
-MENUS = re.compile(r'data/pokemon/dex_entries|data/options/'
+MENUS = re.compile(r'data/pokemon/dex_entries'
 	r'|engine/pokemon/summary/|data/credits_strings|engine/movie/bsod')
 
 DESCRIPTIONS = 'data/{}/descriptions.asm'
@@ -248,6 +248,7 @@ class Checker:
 			if wrapped and kind != 'wrap':
 				problems.append(f'{path}:{number}: `{kind}` after a `wrap` in the same paragraph')
 			lines = [Line(path, number, '', kind == 'wrap', wrapped or kind == 'wrap')]
+		args = re.sub(r'STRFMT\(("[^"]*")[^"]*\)', lambda m: m[1].replace('%d', '000'), args)
 		text = ''.join(QUOTED.findall(ARGS.match(args)[0]))
 		text = re.sub(r'\{d:(\w+)\}', lambda m: self.constant(m[1]), text)
 		first, *rest = BREAK.split(self.font.expand(text))

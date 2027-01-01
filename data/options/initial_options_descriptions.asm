@@ -16,156 +16,114 @@ InitialOptionDescriptions:
 	assert_table_length NUM_INITIAL_MENU_OPTIONS
 
 .Natures:
-	text "Natures raise one"
-	line "stat but lower"
-	cont "another by 10%."
+	text "Natures raise one stat but"
+	line "lower another by 10%."
 
-	para "Introduced in"
-	line "Gen 3."
+	para "Introduced in Gen 3."
 	prompt
 
 .Abilities:
-	text "Abilities may have"
-	line "effects inside"
+	text "Abilities may have effects"
+	line "inside and outside of battle."
 
-	para "and outside of"
-	line "battle."
-
-	para "Introduced in"
-	line "Gen 3."
+	para "Introduced in Gen 3."
 	prompt
 
 .PSS:
-	text "Moves are physical"
-	line "or special inde-"
-	cont "pendently of type."
+	text "Moves are physical or special"
+	line "independently of type."
 
-	para "Introduced in"
-	line "Gen 4."
+	para "Introduced in Gen 4."
 	prompt
 
 .EVs:
 	assert MODERN_MAX_EV % 4 == 0
-	text "EVs boost stats by"
-	line STRFMT("up to %d points,", MODERN_MAX_EV / 4) ; 252 / 4 == 63
-	cont "one per 4 EVs."
+	text STRFMT("EVs boost stats by up to %d", MODERN_MAX_EV / 4) ; 252 / 4 == 63
+	line "points, one per 4 EVs."
 
-	para "You can choose to"
-	line "allow maxing every"
+	para "You can choose to allow maxing"
+	line "every stat to {d:MODERN_MAX_EV} EVs, like stat"
 
-	para "stat to {d:MODERN_MAX_EV} EVs,"
-	line "like stat exp did,"
-
-	para "or limit them to"
+	para "experience did, or limit them to"
 	line "a total of {d:MODERN_EV_LIMIT}."
 
-	para "Replaced stat exp-"
-	line "erience in Gen 3."
+	para "Replaced stat experience in"
+	line "Gen 3."
 	prompt
 
 .Experience:
-	text "The old experience"
-	line "gain formula, in"
+	text "The old experience gain formula,"
+	line "in Gen 1 to Gen 4, was"
+	cont "unscaled."
 
-	para "Gen 1 to Gen 4,"
-	line "was unscaled."
+	para "The new one, in Gen 5 and"
+	line "reintroduced in Gen 7, gives"
 
-	para "The new one, in"
-	line "Gen 5 and reintro-"
-	cont "duced in Gen 7,"
+	para "more experience by defeating"
+	line "higher-leveled foes, and less"
+	cont "from lower-leveled ones."
 
-	para "gives more Exp. by"
-	line "defeating higher-"
-	cont "leveled foes,"
+	para "Experience gain can also be"
+	line "turned off for a challenge, but"
 
-	para "and less from low-"
-	line "er leveled ones."
-
-	para "Exp. gain can also"
-	line "be turned off for"
-	cont "a challenge, but"
-
-	para "Exp.Candy and Rare"
-	line "Candy will still"
-	cont "work if you do so."
+	para "Exp.Candy and Rare Candy will"
+	line "still work if you do so."
 	prompt
 
 .AffectionBonus:
-	text "Your #mon will"
-	line "gain benefits in"
-	cont "battle when they"
+	text "Your #mon will gain benefits"
+	line "in battle when they are close"
+	cont "friends with you."
 
-	para "are close friends"
-	line "with you."
-
-	para "Introduced in"
-	line "Gen 6."
+	para "Introduced in Gen 6."
 	prompt
 
 .RTC:
-	text "Use the Real-Time"
-	line "Clock function to"
-	cont "track the time."
-
-	para "If your cartridge"
-	line "or emulator does"
-	cont "not support RTC,"
-
 	assert 24 % NO_RTC_SPEEDUP == 0
-	para "disable this to"
-	line "make each in-game"
-	cont STRFMT("day last %d hours.", 24 / NO_RTC_SPEEDUP) ; 24 / 6 == 4
+	text "Use the Real-Time Clock"
+	line "function to track the time."
+
+	para "If your cartridge or emulator"
+	line "does not support RTC, disable"
+
+	para "this to make each in-game day"
+	line STRFMT("last %d hours.", 24 / NO_RTC_SPEEDUP) ; 24 / 6 == 4
 	prompt
 
 .PerfectIVs:
-	text "Stats are calcu-"
-	line "lated as if IVs"
-
-	para "were perfect 15s,"
-	line "for your #mon"
-	cont "and opponents'."
+	text "Stats are calculated as if IVs"
+	line "were perfect 15s, for your"
+	cont "#mon and opponents'."
 	prompt
 
 .TradedMon:
-	text "Traded #mon"
-	line "will obey you and"
-	cont "can be nicknamed,"
+	text "Traded #mon will obey you"
+	line "and can be nicknamed, but"
 
-	para "but Exp.Points"
-	line "won't be boosted."
+	para "Experience Points won't be"
+	line "boosted."
 	prompt
 
 .EvolveInBattle:
-	text "Your #mon can"
-	line "evolve during"
-	cont "trainer battles."
+	text "Your #mon can evolve during"
+	line "trainer battles."
 
-	para "Inspired by anime"
-	line "battles."
+	para "Inspired by anime battles."
 	prompt
 
 .ColorVariation:
-	text "Individual #-"
-	line "mon, both regular"
-	cont "and shiny, will"
+	text "Individual #mon, both regular"
+	line "and shiny, will have their colors"
+	cont "subtly varied."
 
-	para "have their colors"
-	line "subtly varied."
+	para "The variation is pseudorandom,"
+	line "not correlated with stat quality."
 
-	para "The variation is"
-	line "pseudorandom, not"
-
-	para "correlated with"
-	line "stat quality."
-
-	para "Inspired by"
-	line "Stadium's color"
-
-	para "variation based"
-	line "on nicknames."
+	para "Inspired by Stadium's color"
+	line "variation based on nicknames."
 	prompt
 
 InitialOptionsDoneDescription:
-	text "Save your choices"
-	line "and play the game!"
+	text "Save your choices and play the"
+	line "game!"
 	prompt
