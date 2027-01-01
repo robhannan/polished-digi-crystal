@@ -26,6 +26,7 @@ import functools
 import io
 import os
 import re
+from pathlib import Path
 
 import numpy
 from PIL import Image, ImageDraw
@@ -301,6 +302,7 @@ class Smoke(Game):
 				self.boy.hook_register(*self.sym[name], called, None)
 		self.crashed, self.marks = [], []
 		self.tiles, self.attrs, self.box = [[]] * 18, [[]] * 18, False
+		self.shown = []  # the cells on screen a frame ago
 		self.boy.hook_register(*self.sym['Crash'], self.crashed.append, 1)
 		frames = []
 		self.boy.hook_register(*self.sym['HandleMap'], frames.append, None)
@@ -571,10 +573,18 @@ class Smoke(Game):
 
 	def check_mirrored(self, record, screen):
 		"""Attributes left over from another screen show as flipped letters."""
-		cells = [(row, tile) for row in range(BOX_TOP) for tile, attr in zip(*self.visible(row))
-			if attr & 0x68 in (0x20, 0x40, 0x60) and CODES['A'] <= tile <= CODES['9']]
+		def drawn(row, col, tile, attr):
+			# The picture may be older than an unfinished copy, or newer, so look at that too.
+			lines = numpy.array(self.boy.memory[0, 0x8000 + tile * 16:0x8010 + tile * 16], numpy.uint8).reshape(8, 2)
+			letter = numpy.unpackbits(lines[:, 0] & lines[:, 1]).reshape(8, 8)
+			flipped = letter[::-1 if attr & 0x40 else 1, ::-1 if attr & 0x20 else 1]
+			ink = screen.ndarray[row * 8:row * 8 + 8, col * 8:col * 8 + 8, 1] < 100
+			return (flipped != letter).any() and (flipped == ink).all()
+		before, self.shown = self.shown, [self.visible(row) for row in range(BOX_TOP)]
+		cells = {(row, col) for shown in (before, self.shown) for row, cells in enumerate(shown) for col, (tile, attr) in enumerate(zip(*cells))
+			if attr & 0x68 in (0x20, 0x40, 0x60) and CODES['A'] <= tile <= CODES['9'] and drawn(row, col, tile, attr)}
 		if cells:
-			record.error('mirrored letters', f'{len(cells)} cells, first on row {cells[0][0]}', screen.image)
+			record.error('mirrored letters', f'{len(cells)} cells, first on row {min(cells)[0]}', screen.image)
 
 	def compare_tiles(self, record, screen):
 		"""Nothing else on screen may use the tiles that letters are drawn into."""
@@ -582,10 +592,16 @@ class Smoke(Game):
 			if attr & 8 and tile >= 0x80}
 		if not letters:
 			return
+		memory = self.boy.memory
+		maps = [numpy.array(memory[bank, where:where + SCREEN_COLS * BOX_TOP]).reshape(BOX_TOP, SCREEN_COLS)
+			for bank, where in (self.sym['wTilemap'], self.sym['wAttrmap'])]
 		others = set()
 		for row in range(BOX_TOP):
-			others |= {tile for tile, attr in zip(*self.visible(row)) if attr & 8}
-		memory = self.boy.memory
+			# An unfinished copy has cells with an old tile and a new attribute, which are never shown.
+			before = list(zip(*self.shown[row])) if self.shown else None
+			for col, cell in enumerate(zip(*self.visible(row))):
+				if cell[1] & 8 and (not before or cell == before[col] or cell == (maps[0][row, col], maps[1][row, col])):
+					others.add(cell[0])
 		tall = memory[0xff40] & 4
 		sprites = set()
 		oam = memory[0xfe00:0xfea0]
@@ -684,10 +700,10 @@ class Smoke(Game):
 			data += encode('<' + line.upper() + '>') if isinstance(line, str) else encode(TEXT[line[0]]) + encode(line[1])
 		return self.write(data)
 
-	def script(self, *commands):
+	def script(self, *commands, mark=None):
 		"""Run commands like ('writetext', address) on the map, then mark the end."""
 		data = []
-		for command in commands + (('callasm', (self.bank, self.mark)), 'end'):
+		for command in commands + (('callasm', mark or (self.bank, self.mark)), 'end'):
 			name, *values = (command,) if isinstance(command, str) else command
 			data.append(COMMANDS[name])
 			for value in values:
@@ -914,6 +930,25 @@ class Smoke(Game):
 				self.record.error('half-drawn screen', f'{left.sum()} cells of the old and {right.sum()} of the new one '
 					f'while {what}', image)
 
+	def menu_looks(self):
+		"""The menu without its cursor, above the message box."""
+		return [re.sub('[▶▷]', ' ', row) for row in self.screen_text()[:BOX_TOP]]
+
+	def visit(self, entry, label=None):
+		"""Open the screen behind an entry and go back, which has to show the same menu as before."""
+		self.point_at(entry)
+		before = self.menu_looks()
+		self.press('a', after=30)
+		self.mash(lambda: self.menu_looks() != before, what=f'{entry} to open')
+		self.tick(150)
+		self.snap(label or entry)
+		for _ in range(12):
+			if self.menu_looks() == before:
+				return
+			self.press('b', after=150)
+		self.record.error('missing', f'the menu is not the same after {entry}: {before} then {self.menu_looks()}', self.boy.screen.image)
+		raise Failure(f'no way back from {entry}')
+
 	def leave(self):
 		"""Back out of every menu to the map."""
 		for _ in range(8):
@@ -928,6 +963,7 @@ MONS = read_constants('constants/pokemon_constants.asm')
 MOVES = read_constants('constants/move_constants.asm')
 ITEMS = read_constants('constants/item_constants.asm')
 TRAINERS = read_constants('constants/trainer_constants.asm')
+EVENTS = read_constants('constants/event_flags.asm')
 MARTS = read_constants('constants/mart_constants.asm')
 PHONE = read_constants('constants/phone_constants.asm')
 FLAGS = read_constants('constants/ram_constants.asm')
@@ -1108,6 +1144,217 @@ def save(game):
 	game.tick(30)
 	game.mash(lambda: not game.box, what='the box to close')
 	return 'Would you like to save the game?', 'saved the game.'
+
+
+def script_menus(game):
+	"""Every menu that a map script opens, on its own map."""
+	maps = dict(re.findall(r'^\tmap_attributes (\w+), (\w+),', Path(ROOT, 'data/maps/attributes.asm').read_text(), re.M))
+	maps = {**{f'maps/{name}.asm': (name, place) for name, place in maps.items()},
+		'engine/events/fossils.asm': ('PewterMuseumOfScience1F', 'PEWTER_MUSEUM_OF_SCIENCE_1F'),
+		'engine/events/std_scripts.asm': ('GoldenrodDeptStore6F', 'GOLDENROD_DEPT_STORE_6F')}
+	shown = 0
+	game.poke('wCoins', 9999 >> 8, 9999 & 0xff)
+	for path, (name, place) in maps.items():
+		source, label, menus = Path(ROOT, path).read_text(), '', []
+		if not re.search(r'^\tverticalmenu$', source, re.M):
+			continue
+		for line in source.splitlines():
+			if found := re.match(r'(\w+):', line):
+				label = found[1]
+			elif found := re.match(r'\tloadmenu (\.?\w+)', line):
+				menus.append(label + found[1] if found[1][0] == '.' else found[1])
+		x, y = re.search(r'^\twarp_event +(\d+), +(\d+),', Path(ROOT, f'maps/{name}.asm').read_text(), re.M).groups()
+		game.go(place, int(x), int(y))
+		for menu in dict.fromkeys(menus):
+			owner, _, local = menu.partition('.')
+			found = re.search(rf'^{owner}:', source, re.M)
+			if menu not in game.sym or not found:
+				continue  # only in other versions, or shared with another map
+			data = source[found.start():]
+			data = data[data.index(f'\n.{local}:') if local else 0:]
+			count, rest = re.search(r'^\tdb (\d+)(?: +; items)?\n(.*)', data, re.M | re.S).groups()
+			items = re.findall(r'^\tdb "([^"]*)@"', rest, re.M)[:int(count)]
+			names = [re.split('  |{', item)[0] for item in items]
+			# Scripts find their menus in their own bank.
+			bank, free, ours = game.bank, game.free, game.sym[menu][0]
+			kept = bytes(game.boy.memory[ours, 0x7f00:0x7f80])
+			game.bank, game.free = ours, 0x7f00
+			try:
+				text = game.text(('text', 'Which one would'), ('line', 'you like, Gennai?'), 'done')
+				game.script('opentext', ('writetext', text), ('loadmenu', game.sym[menu][1]), 'verticalmenu', 'closewindow', 'closetext',
+					mark=(bank, game.mark))
+				game.wait(lambda: game.cursor_at(''), 600, f'{menu}')
+				game.tick(20)
+				game.snap(menu[-20:])
+				rows = game.screen_text()
+				for item in names:
+					row = next((row for row, text in enumerate(rows) if re.search(rf'[│ ▶]{re.escape(item)}( |│|$)', text)), None)
+					if row is None:
+						game.record.error('missing', f'{item!r} of {menu} in {rows}', game.boy.screen.image)
+					elif item[0] not in ' ×0123456789' and not any(attr & 8 for attr in game.visible(row)[1]):
+						game.record.error('wide entry', f'{item!r} of {menu}', game.boy.screen.image)
+				game.press(*['down'] * (len(items) - 1), after=8)
+				game.press('a')
+				game.wait(game.ended, 600, 'the menu to close')
+			finally:
+				game.boy.memory[ours, 0x7f00:0x7f80] = list(kept)
+				game.bank, game.free = bank, free
+			shown += 1
+	if shown < 30:
+		game.record.error('missing', f'only {shown} menus found')
+	game.go('PLAYERS_HOUSE_2F', *game.home)
+	return 'Which one would you like, Gennai?',
+
+
+def pc_menus(game):
+	"""The menus of both PCs, which are drawn again after every other screen."""
+	def entries(*wanted):
+		game.tick(30)
+		game.check_rows([rf'[│ ▶]{re.escape(entry)}( |│|$)' for entry in wanted])
+	game.poke('wPlayerName', *encode('WwMmWwM@'))
+	for event in 'EVENT_DECO_BED_1', 'EVENT_DECO_CARPET_1', 'EVENT_DECO_PLANT_1':
+		if event in EVENTS:
+			flag = EVENTS[event]
+			bank, where = game.address('wEventFlags')
+			game.boy.memory[bank, where + flag // 8] |= 1 << flag % 8
+	game.fill('Items', ('REPEL', 2), ('NUGGET', 5))
+	game.add('KIMERAMON', 40)
+	game.set('wHallOfFameCount', 1)
+	game.set('wStatusFlags', game.get('wStatusFlags') | 1)
+	add_mail(game, ['Gennai', 'WWWWWWW', 'Mimi'])
+	game.go('CHERRYGROVE_POKECENTER_1F', 5, 6)
+	game.script('opentext', ('callasm', game.sym['PokemonCenterPC']), 'closetext')
+	game.mash(lambda: game.cursor_at('Bill'), what='the PC menu')
+	top = ["Bill's PC", "WwMmWwM's PC", "Prof.Oak's PC", 'Hall of Fame', 'Turn Off']
+	entries(*top)
+	for entry in top[0], top[3]:
+		game.visit(entry)
+	game.choose(top[1])
+	game.mash(lambda: game.cursor_at('Withdraw Item'), what="the player's PC")
+	own = ['Withdraw Item', 'Deposit Item', 'Toss Item', 'Mail Box']
+	entries(*own, 'Log Off')
+	for entry in own[1], own[3], own[1]:
+		game.visit(entry)
+	game.point_at('Mail Box', 'up')
+	game.choose('Mail Box')
+	game.tick(60)
+	game.press('a', after=30)
+	mail = ['Read Mail', 'Put in Bag', 'Attach Mail', 'Cancel']
+	entries(*mail)
+	for entry in 'Read Mail', 'Attach Mail':
+		game.point_at(entry)
+		game.press('a', after=150)
+		game.press('b', after=150)
+		game.check_rows(['Gennai'])
+		game.press('a', after=30)
+		entries(*mail)
+	game.press('b', after=60)
+	game.press('b', after=60)
+	entries(*own, 'Log Off')
+	game.press('b')
+	game.wait(lambda: game.cursor_at('Bill') or game.cursor_at('WwMmWwM'), what='the PC menu')
+	entries(*top)
+	game.press('b')
+	game.mash(game.ended)
+	# The one at home
+	game.go('PLAYERS_HOUSE_2F', *game.home)
+	game.script('opentext', game.special('Special_PlayersHousePC'), 'closetext')
+	game.mash(lambda: game.cursor_at('Withdraw Item'), what='the PC menu')
+	entries(*own, 'Decoration', 'Turn Off')
+	game.visit('Decoration')
+	entries(*own, 'Decoration', 'Turn Off')
+	game.press('b')
+	game.mash(game.ended)
+	return 'What do you want to do?',
+
+
+def submenus(game):
+	"""The menus on top of the party, the bag and the party in a battle, as they open and close."""
+	field = ['Cut', 'Brick Break', 'Headbutt', 'Waterfall']
+	def open_menu(wanted, button='a', what='opening the menu'):
+		game.switch(button, lambda: game.cursor_at(wanted[0]), what)
+		game.check_rows([rf'[│ ▶]{re.escape(entry)}( |│|$)' for entry in wanted])
+	game.add('KIMERAMON', 40, ['CUT', 'ROCK_SMASH', 'HEADBUTT', 'WATERFALL'])
+	game.add('NYOKOMON', 40)
+	game.add('NYOKOMON', 40, Item=ITEMS['FLOWER_MAIL'])
+	game.fill('Items', ('REPEL', 2), ('NUGGET', 5))
+	game.press('start', after=60)
+	game.choose('Digimon')
+	game.tick(90)
+	closed = lambda: not any(map(game.cursor_at, ('Cut', 'Summary', 'Cancel', 'Give', 'Item', 'Quit', 'Swap', 'Use', 'By Type')))
+	open_menu(field + ['Summary', 'Switch', 'Item', 'Cancel'])
+	game.switch('b', closed, 'closing the menu')
+	open_menu(field)
+	game.point_at('Item', 'up')
+	open_menu(['Give', 'Take', 'Swap'])
+	game.press('down', 'down')
+	game.switch('b', closed, 'closing the item menu')
+	game.point_at('Nyokomon')
+	open_menu(['Summary', 'Switch', 'Item', 'Cancel'])
+	game.switch('b', closed, 'closing the short menu')
+	game.press('down')
+	open_menu(['Summary', 'Switch', 'Mail', 'Cancel'])
+	game.point_at('Mail')
+	open_menu(['Read', 'Take', 'Quit'])
+	game.switch('b', closed, 'closing the mail menu')
+	game.press('b', after=120)
+	game.point_at('Bag')
+	game.press('a', after=120)
+	open_menu(['Use', 'Give', 'Toss', 'Quit'])
+	game.switch('b', closed, 'closing the item menu')
+	open_menu(['By Type', 'By Name', 'Quit'], 'start')
+	game.switch('b', closed, 'closing the sorting menu')
+	game.leave()
+	game.tick(60)
+	game.fight('NYOKOMON', 5, ['GROWL'])
+	game.battle_menu('PkMn')
+	game.tick(120)
+	for button in 'b', 'down':
+		open_menu(['Switch', 'Summary', 'Cancel'])
+		if button == 'down':
+			game.press('down', 'down')
+			button = 'a'
+		game.switch(button, closed, 'closing the menu in a battle')
+	game.visit('Kimeramon', 'again')
+	game.press('b', after=90)
+	game.battle_menu('Run')
+	game.mash(game.ended)
+	return 'Choose a Digimon.',
+
+
+def yes_no_screens(game):
+	"""Yes and No on screens that load tiles of their own."""
+	def ask(what, button=None, limit=3000):
+		if button:
+			game.press(button)
+		game.mash(lambda: game.cursor_at('Yes'), limit, what)
+		game.tick(20)
+		game.check_rows(['▶Yes', ' No'])
+		game.switch('down', lambda: game.cursor_at('No'), f'moving the cursor {what}')
+	game.add('KIMERAMON', 40)
+	game.poke('wCoins', 0, 100)
+	game.poke('wKeyItems', ITEMS['COIN_CASE'], 0)
+	for name in 'Special_CardFlip', 'Special_SlotMachine':
+		game.script('opentext', game.special(name), 'closetext')
+		if name == 'Special_SlotMachine':
+			game.wait(lambda: 'How many' in game.record.text() or 'Bet' in game.record.text(), 900, 'the slots')
+			game.tick(30)
+			game.snap('slots')
+			for _ in range(400):
+				if game.cursor_at('Yes'):
+					break
+				game.press('a', after=12)
+		ask(name)
+		game.press('a')
+		game.wait(game.ended, 900, 'the game to close')
+		game.tick(60)
+	game.script('opentext', ('callasm', game.sym['_BillsPC']), 'closetext')
+	game.tick(200)
+	game.snap('box')
+	ask('the box', 'b')
+	game.press('a', after=60)
+	game.mash(game.ended)
+	return 'Play with three coins?', 'Play again?', 'Continue Box operations?'
 
 
 START_MENU = ['Digivice', 'Digimon', 'Bag', 'D-Terminal', 'WwMmWwM', 'Save', 'Options', 'Exit']
@@ -1391,9 +1638,7 @@ def long_item_pc(game):
 	return item_pc(game)[2:]
 
 
-def mailbox(game):
-	"""The list of who sent mail, on top of the map: scrolling, reading and deleting."""
-	names = ['Gennai', 'WWWWWWW', 'Mimi', 'Joe', 'Izzy', 'Sora']
+def add_mail(game, names):
 	(bank, where), (_, after) = game.sym['sMailbox1'], game.sym['sMailbox2']
 	author, kind = (game.sym[f'sMailbox1{name}'][1] - where for name in ('Author', 'Type'))
 	game.boy.memory[bank, where - 1] = len(names)
@@ -1403,6 +1648,12 @@ def mailbox(game):
 		mail[author:author + len(name) + 1] = encode(name + '@')
 		mail[kind] = ITEMS['FLOWER_MAIL']
 		game.boy.memory[bank, where + i * len(mail):where + (i + 1) * len(mail)] = mail
+
+
+def mailbox(game):
+	"""The list of who sent mail, on top of the map: scrolling, reading and deleting."""
+	names = ['Gennai', 'WWWWWWW', 'Mimi', 'Joe', 'Izzy', 'Sora']
+	add_mail(game, names)
 	game.fill('Items')
 	game.script('opentext', game.special('Special_PlayersHousePC'), 'closetext')
 	game.mash(lambda: game.cursor_at('Withdraw Item'), what='the PC menu')
@@ -2163,7 +2414,7 @@ def screens(game):
 	return 'Choose a Digimon.', 'Back on the map, safe and sound.',
 
 
-SCENARIOS = [intro, speeds, paragraphs, sign, yes_no, mart, items, phone, pokegear, pc, save, start_menu, short_start_menu, egg, bag, lists, long_lists, item_pc, long_item_pc, mailbox, main_menu, reset_clock, clock, card, naming, cases, apricorns, fruit_trees, moves, party, long_party, summary, wild, win, faint, trainer, large_pictures, picture,
+SCENARIOS = [intro, speeds, paragraphs, sign, yes_no, mart, items, phone, pokegear, pc, save, start_menu, short_start_menu, script_menus, pc_menus, submenus, yes_no_screens, egg, bag, lists, long_lists, item_pc, long_item_pc, mailbox, main_menu, reset_clock, clock, card, naming, cases, apricorns, fruit_trees, moves, party, long_party, summary, wild, win, faint, trainer, large_pictures, picture,
 	center, screens]
 
 

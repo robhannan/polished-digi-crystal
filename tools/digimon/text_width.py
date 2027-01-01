@@ -472,7 +472,7 @@ def check_menus(font):
 				problems.append(f'{where}: no tiles left for {name!r} in a menu with {", ".join(items)}')
 
 	rooms = set(re.findall(r'^\tmap (\w+), \w+, (?:INDOOR|GATE),', read('data/maps/maps.asm'), re.M))
-	menus = r'\tdb (\d+) ; items\n((?:\t;.*\n|\tdb "[^"]*@".*\n)+)'
+	menus = r'\tdb (\d+)(?: ; items)?\n((?:\t;.*\n|\tdb "[^"]*@".*\n)+)'
 	for path in [*sorted(str(path) for path in Path('maps').glob('*.asm')), *MENU_FILES]:
 		text = re.sub(r'^\.(\w+)Strings:$', '', read(path), flags=re.M)
 		found = re.findall(menus, text)
