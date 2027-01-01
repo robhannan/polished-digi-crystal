@@ -23,6 +23,12 @@ DEF TEXTBOX_INNERY EQU TEXTBOX_Y + 2
 DEF NARROW_TEXT_TILE        EQU $bd ; to $e0
 DEF NARROW_PIC_TEXT_TILE    EQU $d1 ; to $f4, above the animation frames of any Pokémon
 DEF NARROW_PC_TEXT_TILE     EQU $45 ; to $68, in the block below $80
+
+; The regular font has "Yes" and "No" from the narrow one as tiles, in place of letters that
+; only dialogue uses ("íó¿¡"). They need no tiles of their own on any screen that has the font.
+DEF YES_TILE EQU $cc ; to $cd
+DEF NO_TILE  EQU $ce ; to $cf
+
 ; wNarrowTextEnabled values
 	const_def 1
 	const NARROW_LETTERS ; draw every letter on the message box lines at once

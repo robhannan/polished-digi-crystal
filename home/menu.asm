@@ -381,10 +381,8 @@ YesNoMenuDataHeader::
 .MenuData2:
 	db STATICMENU_CURSOR | STATICMENU_NO_TOP_SPACING ; flags
 	db 2
-YesString::
-	db "Yes@"
-NoString::
-	db "No @"
+	db YES_TILE, YES_TILE + 1, "@"
+	db NO_TILE, NO_TILE + 1, "@"
 
 NoYesMenuDataHeader::
 	db MENU_BACKUP_TILES
@@ -395,8 +393,8 @@ NoYesMenuDataHeader::
 .MenuData2:
 	db STATICMENU_CURSOR | STATICMENU_NO_TOP_SPACING ; flags
 	db 2
-	db "No@"
-	db "Yes@"
+	db NO_TILE, NO_TILE + 1, "@"
+	db YES_TILE, YES_TILE + 1, "@"
 
 OffsetMenuDataHeader::
 	call _OffsetMenuDataHeader

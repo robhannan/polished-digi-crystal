@@ -345,8 +345,8 @@ BT_ConfirmPartySelection:
 .YesNoMenuData:
 	db $c0 ; flags
 	db 2 ; items
-	db "Yes@"
-	db "No@"
+	db YES_TILE, YES_TILE + 1, "@"
+	db NO_TILE, NO_TILE + 1, "@"
 
 BT_DisplayMenu:
 	call CopyMenuHeader

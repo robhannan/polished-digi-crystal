@@ -387,3 +387,8 @@ InitialOptions_ColorVariation:
 	jmp OptionsShared_PlaceStringAtValueCoord
 
 INCLUDE "data/options/initial_options_descriptions.asm"
+
+YesString:
+	db "Yes@"
+NoString:
+	db "No @"

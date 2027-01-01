@@ -43,6 +43,8 @@ SHOWN = 12  # errors printed for each scenario
 FLASH = 4  # text that jumps into view for this long or less is a glitch
 STEADY = 4  # frames a box must stay the same for its background to be checked, since screens fade
 WHITE = 248  # the brightest that a color gets
+# The regular font has these words where it would have letters for Spanish dialogue.
+YES_NO = {'íó': 'Yes', '¿¡': 'No'}
 UNKNOWN, GARBLED = '\u25a1', '\u2588'
 
 
@@ -195,6 +197,8 @@ class Fonts:
 	@staticmethod
 	def string(codes, strip=True):
 		text = ''.join(UNKNOWN if code is None else CHARS[code] for code in codes)
+		for tiles, word in YES_NO.items():
+			text = text.replace(tiles, word)
 		return text.rstrip() if strip else text
 
 
