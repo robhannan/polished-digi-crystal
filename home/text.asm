@@ -385,9 +385,7 @@ ContText::
 	ld a, [wLinkMode]
 	or a
 	call z, UnloadBlinkingCursor
-	call TextScroll
-	call TextScroll
-	farcall _NextNarrowTextLine
+	call ScrollTextLine
 	hlcoord TEXTBOX_INNERX, TEXTBOX_INNERY + 2
 	pop de
 	jmp NextChar
@@ -611,6 +609,12 @@ INCLUDE "data/text/plural_table.asm"
 
 TextScroll::
 	farjp _TextScroll
+
+ScrollTextLine::
+; Move the bottom line of a message up to the top one.
+	call TextScroll
+	call TextScroll
+	farjp _NextNarrowTextLine
 
 Text_WaitBGMap::
 	call ShowInstantText

@@ -366,9 +366,7 @@ OptionsShared_PlaceDescriptionText:
 	dec a
 	jr nz, .noScroll
 	call Text_WaitBGMap
-	call TextScroll
-	call TextScroll
-	farcall _NextNarrowTextLine
+	call ScrollTextLine
 .noScroll
 
 	ld hl, wOptionsMenuDescriptionAddr
