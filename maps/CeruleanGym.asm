@@ -109,27 +109,28 @@ GenericTrainerSwimmerfViola:
 	text "Swimming is good for both"
 	line "beauty and health!"
 
-	para "Just look at Misty, you'll see."
+	para "Even Joe says so, and he's"
+	line "going to be a doctor."
 	done
 
 GenericTrainerSwimmerfBriana:
 	generictrainer SWIMMERF, BRIANA, EVENT_BEAT_SWIMMERF_BRIANA, SwimmerfBrianaSeenText, SwimmerfBrianaBeatenText
 
-	text "Don't be too smug about"
-	line "beating me."
+	text "Don't be too smug about beating"
+	line "me."
 
-	para "Misty will destroy you if you"
-	line "get complacent."
+	para "Joe may look nervous, but he"
+	line "never gives up on anyone."
 	done
 
 GenericTrainerSailorParker:
 	generictrainer SAILOR, PARKER, EVENT_BEAT_SAILOR_PARKER, SailorParkerSeenText, SailorParkerBeatenText
 
-	text "Misty has gotten much better in"
+	text "Joe has gotten much braver in"
 	line "the past few years."
 
 	para "Don't let your guard down, or"
-	line "you'll be crushed!"
+	line "you'll be swept away!"
 	done
 
 GenericTrainerSailorEddie:
@@ -147,8 +148,18 @@ CeruleanGymGuyScript:
 
 	text "Yo! Champ in making!"
 
-	para "Since Misty was away, I went"
-	line "out for some fun too. He-he-he."
+	para "Since Joe was away, I went out"
+	line "for some fun too. He-he-he."
+
+	para "Joe's partners are mostly"
+	line "Water-types, but his best one is"
+
+	para "made of Ice and Steel."
+
+	para "Use Electric and Grass on the"
+	line "rest, and save Fire or Fighting"
+
+	para "for that one!"
 	done
 
 CeruleanGymHiddenMachinePart:
@@ -172,7 +183,7 @@ CeruleanGymStatue1:
 	jumpthistext
 
 	text "Sorry, I'll be out for a while."
-	line "Misty, Gym Leader"
+	line "Joe, Gym Leader"
 	done
 
 CeruleanGymStatue2:
@@ -180,7 +191,7 @@ CeruleanGymStatue2:
 	iffalsefwd CeruleanGymStatue
 	jumpthistext
 
-	text "Since Misty's out, we'll be away"
+	text "Since Joe's out, we'll be away"
 	line "too. Gym Trainers"
 	done
 
@@ -252,41 +263,53 @@ CeruleanGymGruntByeText:
 
 
 MistyIntroText:
-	text "Misty: I was expecting you,"
-	line "you pest!"
+	text "Joe: Ah! You're here already?"
 
-	para "You may have a lot of Johto"
-	line "Gym Badges,"
+	para "Sorry about running off before."
+	line "I'm Joe, the Leader of the"
 
-	para "but you'd better not take me"
-	line "too lightly."
+	para "Cerulean Gym."
 
-	para "My Water-type #mon"
-	line "are tough!"
+	para "I have an exam tomorrow, my"
+	line "allergies are acting up, and now"
+
+	para "a battle…"
+
+	para "But I made a promise to"
+	line "everyone who comes here."
+
+	para "When people are counting on me,"
+	line "I don't run. Let's go, Gomamon!"
 	done
 
 MistyWinLossText:
-	text "Misty: You really are good…"
-
-	para "I'll admit that you are skilled…"
+	text "Joe: Whew… You're very good."
+	line "Nobody is hurt, right?"
 
 	para "Here you go. It's the Crest of"
 	line "Reliability."
 	done
 
 MistyGiveTMText:
-	text "Misty: Here's another memento"
-	line "from this battle. Take it!"
+	text "Joe: With that Crest, Gomamon"
+	line "and its kin can Warp Digivolve"
+
+	para "to Vikemon."
+
+	para "Take this as well. I packed a"
+	line "spare. I always do!"
 	done
 
 
 MistyFightDoneText:
-	text "Misty: Are there many strong"
-	line "trainers in Johto? Like you,"
-	cont "I mean."
+	text "Joe: I passed my exam! Only"
+	line "just, but still!"
 
-	para "I'm going to travel one day, so I"
-	line "can battle some skilled trainers."
+	para "I'm going to be a doctor for"
+	line "#mon."
+
+	para "If one of your partners ever"
+	line "needs help, you can rely on me."
 	done
 
 SwimmerfDianaSeenText:

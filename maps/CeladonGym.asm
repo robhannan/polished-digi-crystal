@@ -53,14 +53,13 @@ CeladonGymErikaScript:
 	setevent EVENT_GOT_TM19_GIGA_DRAIN
 	jumpthisopenedtext
 
-	text "It is Giga Drain."
+	text "It's Giga Drain!"
 
-	para "It is a wonderful move"
+	para "It drains half the damage it"
+	line "does to heal your #mon."
 
-	para "that drains half the damage it"
-	line "inflicts to heal your #mon."
-
-	para "Please use it if it pleases you…"
+	para "It's like a spa day in the middle"
+	line "of a battle!"
 	done
 
 GenericTrainerLassMichelle:
@@ -79,8 +78,8 @@ GenericTrainerPicnickerTanya:
 GenericTrainerBeautyJulia:
 	generictrainer BEAUTY, JULIA, EVENT_BEAT_BEAUTY_JULIA, BeautyJuliaSeenText, BeautyJuliaBeatenText
 
-	text "How do I go about becoming"
-	line "ladylike like Erika?"
+	text "How do I go about becoming as"
+	line "stylish as Mimi?"
 	done
 
 GenericTrainerAroma_ladyDahlia:
@@ -89,20 +88,20 @@ GenericTrainerAroma_ladyDahlia:
 	text "Ogremon releases a foul"
 	line "fragrance,"
 
-	para "but Erika knows how to turn it"
-	line "into a sweet perfume."
+	para "but Mimi told it so to its face."
+	line "It takes baths now!"
 	done
 
 GenericTrainerTwinsJoandzoe1:
 	generictrainer TWINS, JOANDZOE1, EVENT_BEAT_TWINS_JO_AND_ZOE, TwinsJoandzoe1SeenText, TwinsJoandzoe1BeatenText
 
-	text "Erika will get you back for us!"
+	text "Mimi will get you back for us!"
 	done
 
 GenericTrainerTwinsJoandzoe2:
 	generictrainer TWINS, JOANDZOE2, EVENT_BEAT_TWINS_JO_AND_ZOE, TwinsJoandzoe2SeenText, TwinsJoandzoe2BeatenText
 
-	text "Erika is much, much stronger!"
+	text "Mimi is much, much stronger!"
 	done
 
 CeladonGymStatue:
@@ -114,52 +113,51 @@ CeladonGymStatue:
 	jumpstd gymstatue2
 
 ErikaBeforeBattleText:
-	text "Erika: Hello…"
+	text "Mimi: Hi there! Welcome to my"
+	line "Gym! Isn't it pretty?"
 
-	para "Lovely weather, isn't it?"
-	line "It's so pleasant…"
+	para "I'm Mimi, the Leader of the"
+	line "Celadon Gym."
 
-	para "…I'm afraid I may doze off…"
+	para "You came all the way from"
+	line "Johto? Wow! Your shoes must"
 
-	para "My name is Erika. I am the"
-	line "Leader of Celadon Gym."
+	para "be ruined!"
 
-	para "…Oh? All the way from Johto,"
-	line "you say? How nice…"
+	para "I'll be honest with you. I hate"
+	line "getting dirty, and I hate losing"
 
-	para "Oh. I'm sorry, I didn't realize"
-	line "that you wished to challenge me."
+	para "even more."
 
-	para "Very well, but I shall not lose."
+	para "So Palmon and I are going to"
+	line "win this, OK?"
 	done
 
 ErikaBeatenText:
-	text "Erika: Oh!"
-	line "I concede defeat…"
+	text "Mimi: Aww, no fair! I really"
+	line "wanted to win!"
 
-	para "You are remarkably strong…"
-
-	para "I shall give you the Crest of"
-	line "Sincerity…"
+	para "But you were great. I mean it!"
+	line "You get the Crest of Sincerity."
 	done
 
 ErikaExplainTMText:
-	text "Erika: That was a delightful"
-	line "match."
+	text "Mimi: With that Crest, Palmon"
+	line "and its kin can Warp Digivolve"
 
-	para "I felt inspired. Please, I wish"
-	line "you to have this TM."
+	para "to Rosemon."
+
+	para "Isn't that the prettiest thing"
+	line "ever? Oh, and have this TM too!"
 	done
 
 
 ErikaAfterBattleText:
-	text "Erika: Losing leaves a"
-	line "bitter aftertaste…"
+	text "Mimi: I cried a little after you"
+	line "left. But then I felt better!"
 
-	para "But knowing that there are"
-	line "strong trainers spurs me"
-
-	para "to do better…"
+	para "You should always say how you"
+	line "feel. That's my secret."
 	done
 
 LassMichelleSeenText:
@@ -200,7 +198,7 @@ Aroma_ladyDahliaBeatenText:
 
 TwinsJoandzoe1SeenText:
 	text "We'll show you #mon moves"
-	line "that Erika taught us!"
+	line "that Mimi taught us!"
 	done
 
 TwinsJoandzoe1BeatenText:
@@ -208,7 +206,7 @@ TwinsJoandzoe1BeatenText:
 	done
 
 TwinsJoandzoe2SeenText:
-	text "We're going to protect Erika!"
+	text "We're going to protect Mimi!"
 	done
 
 TwinsJoandzoe2BeatenText:

@@ -232,9 +232,9 @@ SaffronCitySignText:
 
 SaffronGymSignText:
 	text "Saffron City #mon Gym"
-	line "Leader: Sabrina"
+	line "Leader: Kari"
 
-	para "The Mistress of Psychic #mon!"
+	para "The Light in the Darkness!"
 	done
 
 FightingDojoSignText:

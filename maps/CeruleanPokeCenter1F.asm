@@ -24,12 +24,13 @@ PokemonJournalMistyScript:
 
 	text "#mon Journal"
 
-	para "Special Feature: Leader Misty!"
+	para "Special Feature: Leader Joe!"
 
-	para "Misty is said to worship Lorelei,"
+	para "Joe is said to carry a bag of"
+	line "first-aid supplies"
 
-	para "a former member of the"
-	line "Elite Four."
+	para "everywhere he goes, just in"
+	line "case."
 	done
 
 CeruleanPokeCenter1FGymGuyScript:

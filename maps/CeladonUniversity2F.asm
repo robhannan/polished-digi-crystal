@@ -127,10 +127,11 @@ CeladonUniversity2FLassText:
 	text "In addition to being the Celadon"
 	line "Gym Leader,"
 
-	para "Erika was top of her class here"
-	line "at the university."
+	para "Mimi is the best cook at the"
+	line "university."
 
-	para "I wish I was as cool as her."
+	para "I wish I was as confident as"
+	line "her."
 	done
 
 CeladonUniversity2FYoungster2Text:

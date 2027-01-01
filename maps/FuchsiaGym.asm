@@ -181,10 +181,14 @@ FuchsiaGymGuyScript:
 	line "around you."
 
 	para "The trainers all look like the"
-	line "Leader, Janine."
+	line "Leader, T.K."
 
-	para "Which of them is the real"
-	line "Janine?"
+	para "Which of them is the real T.K.?"
+
+	para "His partners are mostly"
+	line "Psychic-types. Ghost and"
+
+	para "Dark-type moves will help!"
 	done
 
 FuchsiaGymStatue:
@@ -212,43 +216,55 @@ Movement_NinjaSpin:
 	step_end
 
 JanineText_DisappointYou:
-	text "Fufufufu…"
+	text "I'm the real T.K.! Honest!"
 
-	para "I'm sorry to disappoint you…"
+	para "Everyone here used to train"
+	line "with Koga, so they love"
 
-	para "I'm only joking!"
+	para "disguises."
 
-	para "I'm the real deal!"
+	para "Now they all dress up as me. It"
+	line "was funny for the first week."
 
-	para "Janine of Fuchsia Gym,"
-	line "that's me!"
+	para "I lost a partner once, when I"
+	line "was little. I never gave up on"
+
+	para "seeing him again."
+
+	para "That's why I don't give up in"
+	line "battle, either. Ready, Patamon?"
 	done
 
 JanineText_ToughOne:
-	text "Janine: You're a tough one. You"
-	line "definitely won…"
+	text "T.K.: You never lost hope for a"
+	line "second, did you?"
 
-	para "Here's the Crest of Hope."
-	line "Take it."
+	para "You've earned the Crest of"
+	line "Hope."
 	done
 
 JanineText_ToxicSpeech:
-	text "Janine: You're so tough! I have"
-	line "a special gift!"
+	text "T.K.: With that Crest, Patamon"
+	line "and its kin can Warp Digivolve"
+
+	para "to Seraphimon."
+
+	para "Koga's old students wanted you"
+	line "to have this, too."
 	done
 
 JanineText_ApplyMyself:
-	text "Janine: I'm going to really apply"
-	line "myself and improve my skills."
+	text "T.K.: My brother Matt runs a Gym"
+	line "too, out in the Seafoam Islands."
 
-	para "I want to become better than"
-	line "both Father and you!"
+	para "Don't tell him I said so, but he's"
+	line "really tough!"
 	done
 
 LassAmandaBeforeText:
 	text "Fufufu!"
 
-	para "I'm Janine, the Gym Leader!"
+	para "I'm T.K., the Gym Leader!"
 
 	para "No, I'm not! Gotcha, sucker!"
 	done
@@ -277,7 +293,7 @@ LassLindaAfterText:
 	done
 
 PicnickerCindyBeforeText:
-	text "I'm Janine!"
+	text "I'm T.K.!"
 
 	para "How did you know I was real?"
 
@@ -297,7 +313,7 @@ CamperBarryBeforeText:
 	text "Wahahaha!"
 
 	para "You betcha!"
-	line "I'm Janine!"
+	line "I'm T.K.!"
 	done
 
 CamperBarryBeatenText:

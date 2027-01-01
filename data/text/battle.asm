@@ -1677,41 +1677,43 @@ ChampionFinalPkmnText:
 	prompt
 
 BrockFinalPkmnText:
-	text "Ah ha ha! It itches!"
+	text "It's all right. I'm right here with"
+	line "you!"
 	prompt
 
 MistyFinalPkmnText:
-	text "Hmm… You're pretty good…"
+	text "I'm scared too, but everyone is"
+	line "counting on us!"
 	prompt
 
 LtSurgeFinalPkmnText:
-	text "It's not over yet. It's"
-	line "just getting started!"
+	text "One partner left? Then it's time"
+	line "for plan B!"
 	prompt
 
 ErikaFinalPkmnText:
-	text "Don't go easy on me. Give"
-	line "me everything you've got!"
+	text "Hey! Don't you dare mess up my"
+	line "partner's hair!"
 	prompt
 
 JanineFinalPkmnText:
-	text "You've got a great"
-	line "battle technique!"
+	text "It isn't over. There's always"
+	line "hope!"
 	prompt
 
 SabrinaFinalPkmnText:
-	text "What will happen after"
-	line "this? I already know."
+	text "Even a small light can push back"
+	line "the darkness!"
 	prompt
 
 BlaineFinalPkmnText:
-	text "I'll show you the"
-	line "spirit of my cave Gym!"
+	text "We're not finished. My friends"
+	line "wouldn't be, either!"
 	prompt
 
 BlueFinalPkmnText:
-	text "Heh heh heh… You're unprepared"
-	line "for this. We'll knock you down!"
+	text "This is where it gets good!"
+	line "Show them your courage!"
 	prompt
 
 RedFinalPkmnText: ; text > text

@@ -90,13 +90,13 @@ WonderTradeOTNames1:
 	rawchar "Amanita" ; $57
 	rawchar "Cassius" ; $58
 	rawchar "Molayne" ; $59
-	rawchar "Brock@@" ; $5a
-	rawchar "Misty@@" ; $5b
-	rawchar "Surge@@" ; $5c
-	rawchar "Erika@@" ; $5d
-	rawchar "Janine@" ; $5e
-	rawchar "Sabrina" ; $5f
-	rawchar "Blaine@" ; $60
+	rawchar "Sora@@@" ; $5a
+	rawchar "Joe@@@@" ; $5b
+	rawchar "Izzy@@@" ; $5c
+	rawchar "Mimi@@@" ; $5d
+	rawchar "T.K.@@@" ; $5e
+	rawchar "Kari@@@" ; $5f
+	rawchar "Matt@@@" ; $60
 	rawchar "Giovani" ; $61
 	rawchar "Lorelei" ; $62
 	rawchar "Bruno@@" ; $63

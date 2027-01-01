@@ -373,9 +373,9 @@ VermilionCitySignText:
 
 VermilionGymSignText:
 	text "Vermilion City #mon Gym"
-	line "Leader: Lt.Surge"
+	line "Leader: Izzy"
 
-	para "The Lightning American"
+	para "The Curious Computer Whiz"
 	done
 
 PokemonFanClubSignText:

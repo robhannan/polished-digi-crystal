@@ -26,6 +26,6 @@ MountMoonB1FPokefanmText:
 	text "I'm excavating for fossils here"
 	line "under Mt.Moon."
 
-	para "Sometimes Brock of Pewter Gym"
-	line "lends me a hand."
+	para "Sometimes Sora of Pewter Gym"
+	line "brings me lunch."
 	done

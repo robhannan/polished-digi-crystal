@@ -63,58 +63,55 @@ CinnabarIslandBlue:
 	end
 
 CinnabarIslandBlueText:
-	text "Who are you?"
+	text "Hey there!"
 
 if !DEF(DEBUG)
-	para "Well, it's plain to see that"
-	line "you're a trainer…"
+	para "You're a trainer, right? I can"
+	line "tell."
 
-	para "My name's Blue."
+	para "I'm Tai. I lead the Viridian Gym."
 
-	para "I was once the Champion,"
+	para "I came to see my friend Matt,"
+	line "but his Gym is under all that"
 
-	para "although it was for only a"
-	line "short time…"
-
-	para "That meddling Red did me in…"
-
-	para "Anyway, what do you want?"
-
-	para "You want to challenge me"
-	line "or something?"
-
-	para "…I hate to say it, but I'm not in"
-	line "the mood for a battle now."
-
-	para "Take a good look around you…"
+	para "rock…"
 
 	para "A volcano erupts, and just like"
 	line "that, a whole town disappears."
 
-	para "We can go on winning and losing"
-	line "in #mon. But if nature"
+	para "When I was a kid, I thought I"
+	line "could beat anything if I just"
 
-	para "so much as twitches, we can"
-	line "lose in a second."
+	para "charged in."
+
+	para "I pushed Agumon too hard once."
+	line "He turned into SkullGreymon,"
+
+	para "and I got scared."
+
+	para "That wasn't courage. That was"
+	line "just me being reckless."
 
 	para "…"
 
-	para "That's the way it is…"
+	para "Sorry! That got heavy. I'm not in"
+	line "the mood for a battle right now."
 
 	para "But, anyway, I'm still a trainer."
 endc
 	done
 
 CinnabarIslandBlueBattleText:
-	text "If I see a strong opponent, it"
-	line "makes me want to battle."
+	text "When I see a strong opponent, I"
+	line "can't help wanting to battle!"
 	done
 
 CinnabarIslandBlueReadyText:
 	text "If you want to battle me, come"
 	line "to the Viridian Gym."
 
-	para "I'll take you on then."
+	para "Agumon and I will take you on"
+	line "there!"
 	done
 
 
@@ -124,7 +121,7 @@ CinnabarIslandGymSignText:
 	para "“Cinnabar Gym has relocated to"
 	line "Seafoam Islands.”"
 
-	para "-- Blaine"
+	para "-- Matt"
 	done
 
 CinnabarIslandSignText:

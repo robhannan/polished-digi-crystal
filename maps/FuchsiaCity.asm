@@ -83,10 +83,10 @@ FuchsiaCityYoungsterText:
 	done
 
 FuchsiaCityPokefanMText:
-	text "Koga's daughter succeeded him"
+	text "T.K. took over as the Gym"
+	line "Leader after Koga joined the"
 
-	para "as the Gym Leader after he"
-	line "joined the Elite Four."
+	para "Elite Four."
 	done
 
 FuchsiaCityTeacherText:
@@ -118,9 +118,9 @@ FuchsiaCitySignText:
 
 FuchsiaGymSignText:
 	text "Fuchsia City #mon Gym"
-	line "Leader: Janine"
+	line "Leader: T.K."
 
-	para "The Poisonous Ninja Master"
+	para "The Boy Who Never Loses Hope"
 	done
 
 FuchsiaZooSignText:

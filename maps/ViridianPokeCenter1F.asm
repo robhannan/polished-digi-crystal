@@ -25,12 +25,13 @@ PokemonJournalBlueScript:
 
 	text "#mon Journal"
 
-	para "Special Feature: Leader Blue!"
+	para "Special Feature: Leader Tai!"
 
-	para "Blue supposedly visits his"
-	line "cherished #mon every year"
+	para "Tai was known for his goggles"
+	line "as a child."
 
-	para "in the House of Souls."
+	para "He is said to have given them"
+	line "to Davis of the Blackthorn Gym."
 	done
 
 ViridianPokeCenter1FCooltrainermScript:
@@ -55,7 +56,7 @@ ViridianPokeCenter1FCooltrainerfText:
 	text "I heard that the Gym in"
 	line "Cinnabar is gone."
 
-	para "I wonder what became of Blaine,"
+	para "I wonder what became of Matt,"
 	line "the Gym Leader."
 	done
 

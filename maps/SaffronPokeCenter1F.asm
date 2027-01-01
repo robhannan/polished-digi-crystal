@@ -25,13 +25,13 @@ PokemonJournalSabrinaScript:
 
 	text "#mon Journal"
 
-	para "Special Feature: Leader Sabrina!"
+	para "Special Feature: Leader Kari!"
 
-	para "People say that Sabrina"
-	line "can communicate"
+	para "Kari is rarely seen without her"
+	line "camera."
 
-	para "with her #mon during battle"
-	line "without speaking."
+	para "She says she wants to be a"
+	line "teacher one day."
 	done
 
 SaffronPokeCenter1FFisherScript:

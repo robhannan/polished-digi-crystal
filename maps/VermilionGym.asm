@@ -90,38 +90,44 @@ VermilionGymSurgeScript:
 	jumpthisopenedtext
 
 	text "That TM contains Wild Charge."
-	line "Use it to go like lightning!"
+
+	para "It's powerful, but the user"
+	line "takes some of the damage. Plan"
+
+	para "for that!"
 	done
 
 GenericTrainerGentlemanGregory:
 	generictrainer GENTLEMAN, GREGORY, EVENT_BEAT_GENTLEMAN_GREGORY, GentlemanGregorySeenText, GentlemanGregoryBeatenText
 
-	text "When I was still in the army, Lt."
-	line "Surge saved my life."
+	text "I used to be hopeless with"
+	line "computers. Izzy fixed mine and"
+
+	para "taught me how to use it."
 	done
 
 GenericTrainerGuitaristmVincent:
 	generictrainer GUITARISTM, VINCENT, EVENT_BEAT_GUITARISTM_VINCENT, GuitaristmVincentSeenText, GuitaristmVincentBeatenText
 
-	text "Lt.Surge is protected by"
-	line "electric fences"
+	text "Izzy built the electric fences"
+	line "himself."
 
-	para "so you won't underestimate"
-	line "his strength!"
+	para "He says a good puzzle tells you"
+	line "a lot about a person!"
 	done
 
 GenericTrainerJugglerHorton:
 	generictrainer JUGGLER, HORTON, EVENT_BEAT_JUGGLER_HORTON, JugglerHortonSeenText, JugglerHortonBeatenText
 
 	text "Don't get too comfortable about"
-	line "beating me… Lt.Surge is tough."
+	line "beating me… Izzy is brilliant."
 	done
 
 GenericTrainerGuitaristfJanet:
 	generictrainer GUITARISTF, JANET, EVENT_BEAT_GUITARISTF_JANET, GuitaristfJanetSeenText, GuitaristfJanetBeatenText
 
-	text "Lt.Surge hid both switches for"
-	line "the electric fences in the trash."
+	text "Izzy hid both switches for the"
+	line "electric fences in the trash."
 	done
 
 VermilionGymGuyScript:
@@ -131,14 +137,21 @@ VermilionGymGuyScript:
 
 	text "Yo! Champ in making!"
 
-	para "Lt.Surge is very cautious. He"
-	line "has traps set all over the Gym."
+	para "Izzy is the brains of his group."
+	line "He has traps set all over the"
+
+	para "Gym."
 
 	para "But you're good at Gym puzzles"
 	line "by now, aren't you?"
 
-	para "You'll have no problem getting"
-	line "to Lt.Surge."
+	para "His partners are Bug, Electric"
+	line "and Steel-types."
+
+	para "Fire will serve you well, and the"
+	line "Ground-type shuts down"
+
+	para "electricity!"
 	done
 
 VermilionGymTrashCanScript:
@@ -193,60 +206,68 @@ VermilionGymStatue:
 	jumpstd gymstatue2
 
 LtSurgeIntroText:
-	text "Surge: Hey, you little tyke!"
+	text "Izzy: Oh! One moment, let me"
+	line "save this."
 
-	para "I have to hand it to you."
+	para "Sorry. I'm Izzy. You must be the"
+	line "trainer from Johto."
 
-	para "It may not be very smart to"
-	line "challenge me, but it takes guts!"
+	para "I've been reading about your"
+	line "battles. Your results are"
 
-	para "When it comes to electric"
-	line "#mon, I'm number one!"
+	para "fascinating!"
 
-	para "I've never lost on the"
-	line "battlefield."
+	para "Reading only gets you so far,"
+	line "though. Some things you have to"
 
-	para "I'll zap you just like I did my"
-	line "enemies in war!"
+	para "see for yourself."
+
+	para "Tentomon and I have a theory"
+	line "about you. Shall we test it?"
 	done
 
 LtSurgeWinLossText:
-	text "Surge: Arrrgh!"
-	line "You are strong!"
+	text "Izzy: Incredible! That's not what"
+	line "my data said at all!"
 
-	para "OK, kid. You get the Crest of"
-	line "Knowledge!"
+	para "You've earned the Crest of"
+	line "Knowledge."
 	done
 
 LtSurgeThunderBadgeText:
-	text "Surge: Consider it proof that"
-	line "you defeated me."
+	text "Izzy: That Crest used to be"
+	line "mine. It answers to curiosity."
 
-	para "You wear it proudly, hear?"
+	para "With it, Tentomon and its kin"
+	line "can Warp Digivolve to"
 
-	para "And here's a great TM for you!"
+	para "HerculesKabuterimon."
+
+	para "Here, this TM should interest"
+	line "you too."
 	done
 
 
 LtSurgeFightDoneText:
-	text "Surge: Hey, kid! Still slugging"
-	line "and chugging away?"
+	text "Izzy: I've rewritten my theory"
+	line "about you four times now."
 
-	para "My #mon and I are still at it!"
+	para "I keep having to add more"
+	line "pages!"
 	done
 
 GentlemanGregorySeenText:
-	text "You're here to defeat Lt.Surge?"
+	text "You're here to defeat Izzy?"
 
 	para "Not if I can help it!"
 	done
 
 GentlemanGregoryBeatenText:
-	text "Sorry I failed you, Lt.Surge, sir!"
+	text "Sorry, Izzy! I miscalculated!"
 	done
 
 GuitaristmVincentSeenText:
-	text "Lt.Surge recognized my potential"
+	text "Izzy recognized my potential"
 	line "with Electric #mon."
 
 	para "Think you can beat me?"

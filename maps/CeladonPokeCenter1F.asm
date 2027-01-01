@@ -26,13 +26,14 @@ PokemonJournalErikaScript:
 
 	text "#mon Journal"
 
-	para "Special Feature: Leader Erika!"
+	para "Special Feature: Leader Mimi!"
 
-	para "Rumor has it that if you peek"
-	line "into Celadon Gym,"
+	para "Mimi is said to love cooking."
 
-	para "you can often see Erika"
-	line "snoozing."
+	para "Her favorite dish has"
+	line "strawberries, natto and whipped"
+
+	para "cream."
 	done
 
 CeladonPokeCenter1FPharmacistText:
@@ -47,16 +48,16 @@ CeladonPokeCenter1FPharmacistText:
 	done
 
 CeladonPokeCenter1FCooltrainerfText:
-	text "Erika is a master of grass"
+	text "Mimi is a master of Grass"
 	line "#mon."
 
-	para "She'll make you pay if you don't"
-	line "watch yourself."
+	para "She'll tell you exactly what she"
+	line "thinks of your battling!"
 	done
 
 CeladonPokeCenter1FLassText:
-	text "Erika isn't just a Gym Leader."
+	text "Mimi isn't just a Gym Leader."
 
-	para "She also lectures at the"
+	para "She also teaches cooking at the"
 	line "university."
 	done
