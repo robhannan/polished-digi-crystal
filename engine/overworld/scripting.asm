@@ -558,6 +558,15 @@ Script_closepokepic:
 	farjp ClosePokepic
 
 Script_verticalmenu:
+	ld a, [wEnvironment]
+	assert GATE == INDOOR + 1
+	sub INDOOR
+	cp GATE - INDOOR + 1
+	; a = carry ? MENU_TILES_ROOM : MENU_TILES_MAP
+	assert MENU_TILES_ROOM == MENU_TILES_MAP + 1
+	ld a, MENU_TILES_MAP
+	adc 0
+	ld [wMenuTileSet], a
 	ldh a, [hScriptBank]
 	ld hl, VerticalMenu
 	call FarCall_hl

@@ -18,6 +18,8 @@ _PlayerDecorationMenu:
 	ld a, [wCurDecorationCategory]
 	ld [wMenuCursorBuffer], a
 	call .FindCategoriesWithOwnedDecos
+	ld a, MENU_TILES_PC
+	ld [wMenuTileSet], a
 	call DoNthMenu
 	ld a, [wMenuCursorY]
 	ld [wCurDecorationCategory], a
@@ -848,6 +850,8 @@ WhichSidePutAwayText:
 DecoAction_AskWhichSide:
 	call MenuTextbox
 	ld hl, WhichSideMenuHeader
+	ld a, MENU_TILES_MAP
+	ld [wMenuTileSet], a
 	call GetMenu2
 	call ExitMenu
 	call CopyMenuData2

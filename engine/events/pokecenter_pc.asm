@@ -14,21 +14,18 @@ PokemonCenterPC:
 	ldh [hBGMapMode], a
 	call .ChooseWhichPCListToUse
 	ld [wWhichIndexSet], a
+	ld a, MENU_TILES_PC
+	ld [wMenuTileSet], a
 	call DoNthMenu
 	jr c, .shutdown
 	ld a, [wMenuSelection]
 	ld hl, .JumpTable
 	call MenuJumptable
 	jr c, .shutdown
+	call PokemonCenterPC_DrawTiles
 	; The menu's text has been replaced by other messages.
-	ld hl, wOptions1
-	ld a, [hl]
-	push af
-	set NO_TEXT_SCROLL, [hl]
 	ld hl, PokeCenterPCText_AccessWhosePC
-	call PrintTextNoBox
-	pop af
-	ld [wOptions1], a
+	call PC_PrintQuestion
 	jr .loop
 
 .shutdown
@@ -92,6 +89,40 @@ PokemonCenterPC:
 	ld a, $2
 	ret
 
+PokemonCenterPC_DrawTiles::
+; Draw the entries again in the tiles that they have on screen.
+	ld hl, PokemonCenterPC.TopMenu
+	call CopyMenuHeader
+	call PokemonCenterPC.ChooseWhichPCListToUse
+	ld [wWhichIndexSet], a
+	ld a, MENU_TILES_PC | 1 << MENU_TILES_ONLY_F
+	jr PC_DrawTiles
+
+PlayersPC_DrawTiles::
+	ld hl, PlayersPCMenuData
+	call CopyMenuHeader
+	ld a, MENU_TILES_PLAYER_PC | 1 << MENU_TILES_ONLY_F
+	call PC_DrawTiles
+	; The other screen may have had text in the same place.
+	ld hl, PlayersPCAskWhatDoText
+	; fallthrough
+
+PC_PrintQuestion:
+	ld a, [wOptions1]
+	push af
+	set NO_TEXT_SCROLL, a
+	ld [wOptions1], a
+	call PrintTextNoBox
+	pop af
+	ld [wOptions1], a
+	ret
+
+PC_DrawTiles:
+	ld [wMenuTileSet], a
+	call CopyMenuData2
+	call GetMenuIndexSet
+	jmp RunMenuItemPrintingFunction
+
 PC_CheckPartyForPokemon:
 	ld a, [wPartyCount]
 	and a
@@ -135,7 +166,8 @@ HallOfFamePC:
 	call PC_PlayChoosePCSound
 	call FadeToMenu
 	farcall _HallOfFamePC
-	call CloseSubmenu
+	ld hl, PokemonCenterPC_DrawTiles
+	call CloseSubmenuWithMenu
 	and a
 	ret
 
@@ -208,6 +240,8 @@ _PlayersPC:
 	call LoadMenuHeader
 .loop
 	call UpdateTimePals
+	ld a, MENU_TILES_PLAYER_PC
+	ld [wMenuTileSet], a
 	call DoNthMenu
 	jr c, .turn_off
 	call MenuJumptable
@@ -323,7 +357,7 @@ PlayerWithdrawItemMenu:
 	jr .loop
 
 .quit
-	call CloseSubmenu
+	call PlayersPC_CloseSubmenu
 	xor a
 	ret
 
@@ -366,6 +400,10 @@ PlayerWithdrawItemMenu:
 	text_farend _PlayersPCWithdrewItemsText
 .NoRoomText:
 	text_farend _PlayersPCNoRoomWithdrawText
+PlayersPC_CloseSubmenu:
+	ld hl, PlayersPC_DrawTiles
+	jmp CloseSubmenuWithMenu
+
 PlayerTossItemMenu:
 	call LoadStandardMenuHeader
 	call ClearPCItemScreen
@@ -377,7 +415,7 @@ PlayerTossItemMenu:
 	jr .loop
 
 .quit
-	call CloseSubmenu
+	call PlayersPC_CloseSubmenu
 	xor a
 	ret
 
@@ -410,7 +448,7 @@ PlayerDepositItemMenu:
 	jr .loop
 
 .close
-	call CloseSubmenu
+	call PlayersPC_CloseSubmenu
 
 .nope
 	xor a

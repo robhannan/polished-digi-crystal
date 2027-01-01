@@ -90,6 +90,8 @@ Special_BankOfMom:
 	call LoadStandardMenuHeader
 	ld hl, BankOfMom_MenuHeader
 	call CopyMenuHeader
+	ld a, MENU_TILES_MAP
+	ld [wMenuTileSet], a
 	call VerticalMenu
 	call CloseWindow
 	jr c, .cancel

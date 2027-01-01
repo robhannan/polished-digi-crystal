@@ -63,7 +63,11 @@ _BillsPC:
 	ldh [hMapAnims], a
 	pop af
 	ld [wOptions1], a
-	jmp CloseSubmenu
+	ld hl, .DrawTiles
+	jmp CloseSubmenuWithMenu
+
+.DrawTiles:
+	farjp PokemonCenterPC_DrawTiles
 
 .CheckCanUsePC:
 	ld a, [wPartyCount]

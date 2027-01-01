@@ -77,7 +77,7 @@ _StartNarrowText::
 	and a
 	jr z, .cleared
 	push bc
-	farcall CopyTextboxRowsAtOnce
+	call CopyTextboxRowsAtOnce
 	pop bc
 .cleared
 	ld a, b
@@ -187,7 +187,7 @@ _ShowInstantText::
 	assert NO_BG_MAP_TRANSFER == 0
 	ldh [hBGMapMode], a
 	call UpdateNarrowTextCells
-	farcall CopyTextboxRowsAtOnce
+	call CopyTextboxRowsAtOnce
 	ld a, [wNarrowTextMapMode]
 	ldh [hBGMapMode], a
 	jmp PopBCDEHL
@@ -197,7 +197,7 @@ ShowNarrowTextRows:
 	ld [wNarrowTextPos], a
 	ld [wNarrowTextPos + 1], a
 	call UpdateNarrowTextCells
-	farjp CopyTextboxRowsAtOnce
+	jmp CopyTextboxRowsAtOnce
 
 BlankNarrowTiles:
 ; Blank c line tiles from a onwards.
@@ -620,7 +620,7 @@ ClearBottomRadioLine::
 	ld a, [wNarrowTextCells]
 	and a
 	ret z
-	farcall CopyTextboxRowsWithoutTransfer
+	call CopyTextboxRowsWithoutTransfer
 	jmp _NextNarrowTextLine
 
 CheckNarrowTextCells::
@@ -642,7 +642,7 @@ KeepNarrowTextCells::
 	ld a, TRUE
 	call _UpdateNarrowTextCells
 	; If the box has changed instead, then its tiles have to change at once too.
-	farjp CopyTextboxRowsWithoutTransfer
+	jmp CopyTextboxRowsWithoutTransfer
 
 _UpdateNarrowTextCells:
 	push hl
@@ -1146,8 +1146,7 @@ _FinishNarrowDescription::
 	; Cells in a message box have to appear along with their attributes.
 	ld a, l
 	cp LOW(wTilemap + TEXTBOX_INNERY * SCREEN_WIDTH + TEXTBOX_INNERX)
-	jr nz, .done
-	farcall CopyTextboxRowsWithoutTransfer
+	call z, CopyTextboxRowsWithoutTransfer
 .done
 	jmp PopBCDEHL
 
@@ -1302,6 +1301,112 @@ FinishMenuString::
 	pop de
 	ret
 
+PlaceNarrowMenuItem::
+; Print wMenuItemName at hl with tiles from the set that [wMenuTileSet] gives, and return
+; carry. If it starts with a number, or there are no tiles left, then do nothing.
+	ld a, [wMenuItemName]
+	cp ' '
+	ret z
+	cp '×' ; digits come after it
+	ret nc
+	push hl
+	push de
+	push bc
+	ld c, TEXTBOX_INNERW
+	call EnableNarrowCells
+	push hl
+	ld de, wMenuItemName
+	rst PlaceString
+	xor a
+	ld [wNarrowTextEnabled], a
+	; The last column of a letter is blank.
+	ld a, [wNarrowCellX]
+	add TILE_WIDTH - 2
+	rrca
+	rrca
+	rrca
+	and %11111
+	ld c, a
+	call .GetTiles
+	pop hl
+	jr nc, .done
+	ld a, [wMenuTileSet]
+	bit MENU_TILES_ONLY_F, a
+	jr nz, .only_tiles
+	call PlaceNarrowCellsInBank1
+	call UploadNarrowCells
+	; These can be where a message was, so don't let it take their attributes. Cells
+	; that still have its tiles will be found again.
+	ld hl, wNarrowTextCellMap
+	ld bc, TEXTBOX_INNERW * 2
+	xor a
+	rst ByteFill
+.narrow
+	scf
+.done
+	jmp PopBCDEHL
+
+.only_tiles
+	ldh a, [rWBK]
+	push af
+	ld a, BANK(wNarrowCellTiles)
+	ldh [rWBK], a
+	ld a, b
+	ld b, 1
+	ld de, wNarrowCellTiles
+	call UploadNarrowTilesToBank
+	pop af
+	ldh [rWBK], a
+	jr .narrow
+
+.GetTiles:
+; Return the first of c tiles in b, and carry if there are that many.
+	ld a, [wMenuTileSet]
+	and ~(1 << MENU_TILES_ONLY_F)
+	dec a
+	add a
+	add a
+	ld e, a
+	ld d, 0
+	ld hl, NarrowMenuTiles
+	add hl, de
+	ld de, wMenuTilesUsed
+	call .TryRange
+	ret c
+	inc de
+.TryRange:
+	ld a, [hli]
+	ld b, a
+	ld a, [de]
+	add c
+	cp [hl]
+	jr c, .fits
+	jr z, .fits
+	inc hl
+	and a
+	ret
+
+.fits
+	push af
+	ld a, [de]
+	add b
+	ld b, a
+	pop af
+	ld [de], a
+	scf
+	ret
+
+NarrowMenuTiles:
+; two ranges for each set: first tile, how many
+	table_width 4
+	db NARROW_MAP_TILE,    16, NARROW_MAP_TILE_2, 9
+	db NARROW_ROOM_TILE,   50, 0, 0
+	db NARROW_MAIL_TILE,   35, 0, 0
+	db NARROW_PC_TILE,     26, NARROW_PC_TILE_2, 15
+	db NARROW_SCREEN_TILE, 61, 0, 0
+	db NARROW_PARTY_TILE,  11, 0, 0
+	assert_table_length NUM_MENU_TILE_SETS
+
 PlaceCenteredLabel::
 ; Print string de, which has to be in RAM, in the middle of the c cells at hl, with
 ; bank 1 tiles from b onwards.
@@ -1337,7 +1442,7 @@ PlaceCenteredLabel::
 	rst PlaceString
 	pop bc
 	pop hl
-	jr FinishMenuString
+	jmp FinishMenuString
 
 PlaceNarrowCells::
 ; Place c cells at hl, with tiles from b onwards. Advances b.
@@ -1574,7 +1679,7 @@ PlaceNarrowMoveList::
 	ld b, 0
 	jmp SafeCopyTilemapAtOnce
 .in_message_box
-	farjp CopyTextboxRowsAtOnce
+	jmp CopyTextboxRowsAtOnce
 
 .NoMove:
 	db "-@"
@@ -1602,7 +1707,7 @@ CloseNarrowMoveList::
 	dec b
 	jr nz, .row
 	call LoadTempTileMapToTileMap
-	farcall CopyTextboxRowsAtOnce
+	call CopyTextboxRowsAtOnce
 	pop af
 	ldh [hBGMapMode], a
 	ret
@@ -1720,7 +1825,7 @@ PlaceNarrowPrompt::
 	call BlankNarrowTiles
 	pop bc
 	push bc
-	farcall CopyTextboxRowsAtOnce
+	call CopyTextboxRowsAtOnce
 	pop bc
 .done
 	hlcoord TEXTBOX_INNERX, TEXTBOX_INNERY + 2

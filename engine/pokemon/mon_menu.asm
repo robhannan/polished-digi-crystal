@@ -180,8 +180,10 @@ GiveTakePartyMonItem:
 	call PlaceMenuString
 	ld hl, GiveTakeItemMenuData
 	call LoadMenuHeader
+	ld a, MENU_TILES_PARTY
+	ld [wMenuTileSet], a
 	call VerticalMenu
-	call ExitMenu
+	call CloseNarrowMenu
 	jr c, .cancel
 
 	call GetCurNickname
@@ -614,8 +616,10 @@ MonMailAction:
 ; Show the READ/TAKE/QUIT menu.
 	ld hl, .MenuDataHeader
 	call LoadMenuHeader
+	ld a, MENU_TILES_PARTY
+	ld [wMenuTileSet], a
 	call VerticalMenu
-	call ExitMenu
+	call CloseNarrowMenu
 
 ; Interpret the menu.
 	ld a, $3
