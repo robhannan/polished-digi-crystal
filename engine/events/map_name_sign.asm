@@ -2,6 +2,10 @@ DEF POPUP_MAP_NAME_START  EQU $e0
 DEF POPUP_MAP_NAME_SIZE   EQU 18
 DEF POPUP_MAP_FRAME_START EQU $f3
 DEF POPUP_MAP_FRAME_SPACE EQU $fb
+; The logo is on the left of a mail sign, and as high as the sign
+DEF POPUP_MAIL_LOGO_START EQU $d7
+DEF POPUP_MAIL_LOGO_WIDTH EQU 3
+DEF POPUP_MAIL_NAME_SIZE  EQU POPUP_MAP_NAME_SIZE - POPUP_MAIL_LOGO_WIDTH - 1
 
 ; wLandmarkSignTimer
 DEF MAPSIGNSTAGE_1_SLIDEOLD EQU $74
@@ -241,6 +245,14 @@ LoadMapNameSignGFX:
 	ld de, vTiles0 tile POPUP_MAP_FRAME_START
 	lb bc, BANK("Map Name Sign Graphics"), 8
 	call DecompressRequest2bpp
+	ld a, [wMailSignSender]
+	and a
+	jr z, .no_logo
+	ld hl, MailSignLogoGFX
+	ld de, vTiles0 tile POPUP_MAIL_LOGO_START
+	lb bc, BANK("Map Name Sign Graphics"), POPUP_MAIL_LOGO_WIDTH * 3
+	call DecompressRequest2bpp
+.no_logo
 	; clear landmark name area
 	ld hl, vTiles0 tile POPUP_MAP_NAME_START
 	ld e, POPUP_MAP_NAME_SIZE
@@ -256,8 +268,11 @@ LoadMapNameSignGFX:
 	jr nz, .clear_loop
 	; wStringBuffer1 = what the sign says
 	call .GetSignText
+	ld a, [wMailSignSender]
+	and a
+	jmp nz, .mail_text
 	; c = length of landmark name
-	ld c, 0
+	ld c, a ; 0
 	push hl
 	ld hl, wStringBuffer1
 .length_loop
@@ -289,6 +304,7 @@ LoadMapNameSignGFX:
 	cp '@'
 	jr nz, .continue
 
+.load_palette
 	; copy sign palette for PAL_BG_TEXT
 	ld hl, SignPals
 	ld bc, 1 palettes
@@ -350,6 +366,43 @@ LoadMapNameSignGFX:
 	pop hl
 	jr .loop
 
+.mail_text
+	; Draw the text once to get its width, and then in the middle.
+	xor a
+	call .DrawMailText
+	ld a, [wNarrowCellX]
+	cpl
+	add POPUP_MAIL_NAME_SIZE * TILE_WIDTH + 2 ; the last column of a letter is blank
+	srl a
+	call .DrawMailText
+	ldh a, [rWBK]
+	push af
+	ld a, BANK(wNarrowCellTiles)
+	ldh [rWBK], a
+	ld a, TRUE
+	ldh [hRequestOpaque1bpp], a
+	ld hl, vTiles0 tile (POPUP_MAP_NAME_START + POPUP_MAP_NAME_SIZE - POPUP_MAIL_NAME_SIZE)
+	ld de, wNarrowCellTiles
+	lb bc, BANK(@), POPUP_MAIL_NAME_SIZE
+	call GetMaybeOpaque1bpp
+	pop af
+	ldh [rWBK], a
+	jr .load_palette
+
+.DrawMailText:
+; Draw wStringBuffer1 in the narrow font, starting a pixels into wNarrowCellTiles.
+	push af
+	hlcoord 0, 0 ; only tells the lines of a string apart
+	ld c, POPUP_MAIL_NAME_SIZE
+	farcall EnableNarrowCells
+	pop af
+	ld [wNarrowCellX], a
+	ld de, wStringBuffer1
+	rst PlaceString
+	xor a
+	ld [wNarrowTextEnabled], a
+	ret
+
 .GetSign:
 	ld a, [wMailSignSender]
 	and a
@@ -369,12 +422,10 @@ LoadMapNameSignGFX:
 .mail
 	ld c, a
 	farcall CopyCallerName
-	ld hl, .MailFrom
+	ld hl, .NewMailFrom
 	ld de, wStringBuffer1
 	call .CopyString
 	ld hl, wStringBuffer2
-	call .CopyString
-	ld hl, .MailEnd
 .CopyString:
 	ld a, [hli]
 	ld [de], a
@@ -383,9 +434,7 @@ LoadMapNameSignGFX:
 	inc de
 	jr .CopyString
 
-; These fit with a name of seven letters.
-.MailFrom: db "Mail from @"
-.MailEnd:  db "!@"
+.NewMailFrom: db "New mail from @"
 
 INCLUDE "data/maps/map_name_signs.asm"
 
@@ -447,6 +496,24 @@ InitMapNameFrame:
 	; bottom right
 	dec a ; $f8
 	ld [hl], a
+; PlaceMailLogo
+	ld a, [wMailSignSender]
+	and a
+	ret z
+	hlcoord 1, 0
+	ld a, POPUP_MAIL_LOGO_START
+	ld b, 3
+.logo_row
+	ld c, POPUP_MAIL_LOGO_WIDTH
+.logo_tile
+	ld [hli], a
+	inc a
+	dec c
+	jr nz, .logo_tile
+	ld de, SCREEN_WIDTH - POPUP_MAIL_LOGO_WIDTH
+	add hl, de
+	dec b
+	jr nz, .logo_row
 	ret
 
 .FillTopBottom:

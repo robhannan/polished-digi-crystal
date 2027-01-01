@@ -224,7 +224,38 @@ PlacePokegearPage:
 PlaceClockPage:
 	ld hl, PokegearClockTilemap
 	call PlacePokegearPage
+	hlcoord 17, 16
+	lb bc, 1, 2
+	ld e, GEAR_SMALL_LOGO_TILE
+	call PlacePokegearLogo
 	jmp PlaceClockDigits
+
+PlacePokegearLogo:
+; Place b rows of c tiles at hl, counting up from tile e. Their colors are in the palette
+; for what is selected.
+	push bc
+	push hl
+.tile
+	ld a, e
+	inc e
+	ld [hl], a
+	push hl
+	push bc
+	ld bc, wAttrmap - wTilemap
+	add hl, bc
+	ld [hl], BG_BANK1 | PAL_GEAR_INVERTED
+	pop bc
+	pop hl
+	inc hl
+	dec c
+	jr nz, .tile
+	pop hl
+	ld bc, SCREEN_WIDTH
+	add hl, bc
+	pop bc
+	dec b
+	jr nz, PlacePokegearLogo
+	ret
 
 PlacePhonePage:
 	ld hl, PokegearPhoneTilemap

@@ -47,6 +47,7 @@ WHITE = 248  # the brightest that a color gets
 LCD = re.search(r'RGB (\d+), (\d+), (\d+)', Path('gfx/pokegear/pokegear.pal').read_text()).groups()  # the background in the D-Terminal
 # Tiles in the corner and on the side of the message box there, and the palette of a selected row
 LCD_CORNER, LCD_SIDE, LCD_INVERTED = 0x4a, 0x46, 6
+LCD_LOGO = {14: [0xa6, 0xa7, 0xa8], 15: [0xa9, 0xaa, 0xab]}  # in bank 1, on columns 16 to 18 of the message box
 # The regular font has these words where it would have letters for Spanish dialogue.
 YES_NO = {'íó': 'Yes', '¿¡': 'No'}
 UNKNOWN, GARBLED = '\u25a1', '\u2588'
@@ -364,6 +365,10 @@ class Smoke(Game):
 			both.append((cells + cells)[x:x + SCREEN_COLS])
 		return both
 
+	@staticmethod
+	def has_logo(row, tiles, attrs):
+		return attrs is not None and list(tiles[16:19]) == LCD_LOGO.get(row) and all(attr == 8 | LCD_INVERTED for attr in attrs[16:19])
+
 	def look(self):
 		record, memory, screen = self.record, self.boy.memory, self.boy.screen
 		record.frames += 1
@@ -407,6 +412,9 @@ class Smoke(Game):
 					rows[row] = record.now[row][0] if row in LINES else ''
 					continue
 				line = pixels[(row - BOX_TOP) * 8:(row - BOX_TOP) * 8 + 8, 8:152]
+				if on_lcd and any(maps[row] and self.has_logo(row, maps[row], attrs[row]) for maps, attrs in ((tiles, self.attrs), (last, before))):
+					line = line.copy()
+					line[:, 15 * 8:] = paper
 				ink = numpy.packbits(line != paper, axis=0, bitorder='little')
 				banks = tuple(attr >> 3 & 1 for attr in self.attrs[row][1:19])
 				text, font = self.fonts.read(ink.tobytes(), banks)

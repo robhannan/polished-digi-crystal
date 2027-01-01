@@ -30,10 +30,10 @@ if !DEF(MONOCHROME)
 	RGB 20, 27, 26
 	RGB 06, 12, 14
 	RGB 03, 05, 07
-; the screen, for what is selected
+; the screen, for what is selected and the logo
 	RGB 06, 12, 14
 	RGB 15, 23, 24
-	RGB 03, 05, 07
+	RGB 07, 20, 23
 	RGB 22, 29, 29
 ; decorations
 	RGB 06, 12, 14
