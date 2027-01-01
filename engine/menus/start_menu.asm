@@ -368,15 +368,8 @@ endr
 	farjp StartMenu_PrintBugContestStatus
 
 StartMenu_CloseSubmenu:
-; Like CloseSubmenu, but draw the entries again before they fade in.
-	farcall ClearSavedObjPals
-	farcall DisableDynPalUpdates
-	call ClearBGPalettes
-	call ReloadTilesetAndPalettes
-	call UpdateSprites
-	call ExitMenu
-	call StartMenu_DrawEntries
-	jmp FinishExitMenu
+	ld hl, StartMenu_DrawEntries
+	jmp CloseSubmenuWithMenu
 
 StartMenu_DrawEntries:
 	call StartMenu.SetUpMenuItems

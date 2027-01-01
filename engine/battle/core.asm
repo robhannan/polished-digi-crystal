@@ -4543,7 +4543,6 @@ BattleMenuPKMN_Loop:
 	farcall FreezeMonIcons
 	call .GetMenu
 	jr c, .Cancel
-	call PlaceHollowCursor
 	ld a, [wMenuCursorY]
 	dec a ; SWITCH
 	jmp z, TryPlayerSwitch
@@ -4574,15 +4573,17 @@ BattleMenuPKMN_Loop:
 	jmp BattleMenu
 
 .GetMenu:
-	ld hl, .MenuHeader
-	call CopyMenuHeader
 	xor a
 	assert NO_BG_MAP_TRANSFER == 0
 	ldh [hBGMapMode], a
+	ld hl, .MenuHeader
+	call LoadMenuHeader
 	call MenuBox
 	call UpdateSprites
+	ld a, MENU_TILES_SCREEN
+	ld [wMenuTileSet], a
 	call PlaceVerticalMenuItems
-	call ApplyTilemapInVBlank
+	call ShowNarrowMenu
 	call CopyMenuData2
 	ld a, [wMenuDataFlags]
 	bit 7, a
@@ -4599,14 +4600,14 @@ BattleMenuPKMN_Loop:
 
 .set_carry
 	scf
-	ret
+	jmp CloseNarrowMenu
 
 .clear_carry
 	and a
-	ret
+	jmp CloseNarrowMenu
 
 .MenuHeader:
-	db $00 ; flags
+	db MENU_BACKUP_TILES
 	menu_coords 10, 11, 19, 17
 	dw .MenuData
 	db 1 ; default option

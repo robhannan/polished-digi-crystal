@@ -345,7 +345,6 @@ INCLUDE "engine/battle/text.asm"
 SECTION "bank21", ROMX
 
 INCLUDE "engine/events/halloffame.asm"
-INCLUDE "engine/gfx/copy_tilemap_at_once.asm"
 INCLUDE "engine/pokemon/abilities.asm"
 
 
@@ -719,6 +718,7 @@ SECTION "VWF", ROMX
 
 INCLUDE "engine/gfx/vwf.asm"
 INCLUDE "engine/gfx/narrow_text.asm"
+INCLUDE "engine/gfx/copy_tilemap_at_once.asm"
 
 
 SECTION "Dynamic Pals System", ROMX

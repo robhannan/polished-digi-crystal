@@ -20,6 +20,20 @@ ExitMenu::
 	pop af
 	ret
 
+CloseNarrowMenu::
+; Like ExitMenu, but take the menu off the screen. Preserves af.
+	push af
+	call ExitMenu
+	call ShowNarrowMenu
+	pop af
+	ret
+
+ShowNarrowMenu::
+; Bank 1 tiles need their attributes, which ApplyTilemap leaves out on screens without
+; map sprites.
+	ld b, MAPS_COPY_USE_CUR_PAL_SETTING
+	jmp SafeCopyTilemapAtOnce
+
 GetTileBackupMenuBoxDims::
 	call GetMenuBoxDims
 	ld a, [wMenuFlags]
@@ -106,13 +120,14 @@ PlaceVerticalMenuItems::
 	ld b, a
 .loop
 	push bc
-	rst PlaceString
+	call PlaceMenuItem
 	inc de
 	ld bc, 2 * SCREEN_WIDTH
 	add hl, bc
 	pop bc
 	dec b
 	jr nz, .loop
+	call ClearMenuTileSet
 
 	ld a, [wMenuDataFlags]
 	bit 4, a
@@ -248,8 +263,17 @@ VerticalMenu::
 	ldh [hBGMapMode], a
 	call MenuBox
 	call UpdateSprites
+	ld a, [wMenuTileSet]
+	push af
 	call PlaceVerticalMenuItems
+	pop af
+	and a
+	jr nz, .narrow
 	call ApplyTilemap
+	jr .shown
+.narrow
+	call ShowNarrowMenu
+.shown
 	ld a, [wMenuDataFlags]
 	bit 7, a
 	jr z, .cancel
@@ -500,7 +524,7 @@ RunMenuItemPrintingFunction::
 	inc de
 	ld a, [de]
 	cp -1
-	ret z
+	jr z, ClearMenuTileSet
 	ld [wMenuSelection], a
 	push de
 	push hl
@@ -513,6 +537,58 @@ RunMenuItemPrintingFunction::
 	add hl, de
 	pop de
 	jr .loop
+
+ClearMenuTileSet::
+	xor a
+	ld hl, wMenuTileSet
+	ld [hli], a
+	assert wMenuTileSet + 1 == wMenuTilesUsed
+	ld [hli], a
+	ld [hl], a
+	ret
+
+PlaceMenuItem::
+; Like PlaceString, but if [wMenuTileSet] isn't 0, then the name is in the narrow font.
+; What comes after two spaces, such as a price, stays as it is.
+	ld a, [wMenuTileSet]
+	and a
+	jr z, .regular
+	push de
+	push hl
+	ld hl, wMenuItemName
+	ld c, -1
+.loop
+	inc c
+	ld a, [de]
+	ld [hli], a
+	inc de
+	cp '@'
+	jr z, .got_name
+	cp ' '
+	jr nz, .loop
+	ld a, [de]
+	cp ' '
+	jr nz, .loop
+	dec hl
+	ld [hl], '@'
+.got_name
+	dec de
+	pop hl
+	farcall PlaceNarrowMenuItem
+	jr c, .narrow
+	pop de
+.regular
+	rst PlaceString
+	ret
+
+.narrow
+	add sp, 2
+	push hl
+	ld b, 0
+	add hl, bc
+	rst PlaceString
+	pop hl
+	ret
 
 InitMenuCursorAndButtonPermissions::
 	call InitVerticalMenuCursor
@@ -599,8 +675,7 @@ PlaceMenuStrings::
 	ld d, h
 	ld e, l
 	pop hl
-	rst PlaceString
-	ret
+	jmp PlaceMenuItem
 
 PlaceNthMenuStrings::
 	push de
@@ -612,8 +687,7 @@ PlaceNthMenuStrings::
 	ld d, [hl]
 	ld e, a
 	pop hl
-	rst PlaceString
-	ret
+	jmp PlaceMenuItem
 
 MenuJumptable::
 	ld a, [wMenuSelection]

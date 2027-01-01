@@ -1543,6 +1543,11 @@ wNarrowCellOffset:: db ; where the tiles of this line start in wNarrowCellTiles
 wNarrowCellCount:: db ; how many cells a line may fill
 wNarrowDescriptionIsNew:: db ; whether the cells of a description aren't on screen yet
 
+; The next menu has its entries in the narrow font, if this isn't 0
+wMenuTileSet:: db
+wMenuTilesUsed:: ds 2 ; in both ranges of that set
+wMenuItemName:: ds MENU_ITEM_LENGTH + 1
+
 ; Names that have been drawn for a list: kind, index, first tile. The ones that
 ; were used last come first.
 wNarrowListNames:: ds MAX_NARROW_LIST_NAMES * NARROW_LIST_NAME_ENTRY

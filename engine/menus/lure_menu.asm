@@ -35,6 +35,8 @@ SetUpLureMenu:
 	ld [wWhichIndexSet], a
 	ld hl, .LureMenu
 	call LoadMenuHeader
+	ld a, MENU_TILES_MAP
+	ld [wMenuTileSet], a
 	call DoNthMenu
 	jr nc, .continue
 	xor a

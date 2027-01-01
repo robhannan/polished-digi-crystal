@@ -16,12 +16,18 @@ DisableSpriteUpdates::
 	ret
 
 CloseSubmenu::
+	ld hl, DoNothing
+CloseSubmenuWithMenu::
+; Go back to a menu with tiles that the map doesn't load, which hl has to draw again.
+	push hl
 	farcall ClearSavedObjPals
 	farcall DisableDynPalUpdates
 	call ClearBGPalettes
 	call ReloadTilesetAndPalettes
 	call UpdateSprites
 	call ExitMenu
+	pop hl
+	call _hl_
 	jr FinishExitMenu
 
 ExitAllMenus::

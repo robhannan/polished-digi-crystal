@@ -10,7 +10,7 @@ _SafeCopyTilemapAtOnce::
 	ldh [hBGMapMode], a
 	ldh [hMapAnims], a
 	; This takes a while, so VBlank must not copy tiles without their attributes.
-	farcall UpdateNarrowTextCells
+	call UpdateNarrowTextCells
 
 	ld a, b
 	and %11
@@ -77,7 +77,7 @@ def NB_ROWS_BOTH_MAPS equ 3
 	ldh [hMapAnims], a
 	pop af
 	ldh [hBGMapMode], a
-	farjp CheckNarrowTextCells
+	jmp CheckNarrowTextCells
 
 VBlankSafeCopyTilemapAtOnce::
 	ldh a, [hSCX]
@@ -263,7 +263,7 @@ CopyTextboxAttributesInHBlank:
 	ret
 
 CopyTextboxRowsWithoutTransfer::
-	farcall UpdateNarrowTextCells
+	call UpdateNarrowTextCells
 	ldh a, [hBGMapMode]
 	push af
 	xor a

@@ -381,6 +381,8 @@ MailboxPC:
 .Submenu:
 	ld hl, .SubMenuDataHeader
 	call LoadMenuHeader
+	ld a, MENU_TILES_MAP
+	ld [wMenuTileSet], a
 	call VerticalMenu
 	call ExitMenu
 	ret c
@@ -400,7 +402,14 @@ MailboxPC:
 	dec a
 	ld b, a
 	call ReadMailMessage
-	jmp CloseSubmenu
+	; fallthrough
+
+.CloseSubmenu:
+	ld hl, .DrawTiles
+	jmp CloseSubmenuWithMenu
+
+.DrawTiles:
+	farjp PlayersPC_DrawTiles
 
 .PutInPack:
 	ld hl, .MessageLostText
@@ -495,7 +504,7 @@ MailboxPC:
 	call PrintText
 
 .exit2
-	jmp CloseSubmenu
+	jmp .CloseSubmenu
 
 .HoldingMailText:
 	text_farend MailAlreadyHoldingItemText

@@ -11,6 +11,8 @@ SpecialBuenasPassword:
 	add $2
 	ld [wMenuBorderRightCoord], a
 	call PushWindow
+	ld a, MENU_TILES_MAP
+	ld [wMenuTileSet], a
 	call DoNthMenu ; menu
 	farcall Buena_ExitMenu
 	ld b, $0
@@ -56,5 +58,4 @@ SpecialBuenasPassword:
 	ld c, a
 	farcall GetBuenasPassword
 	pop hl
-	rst PlaceString
-	ret
+	jmp PlaceMenuItem

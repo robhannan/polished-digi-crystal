@@ -82,9 +82,29 @@ DEF PLAYER_NAME_CELLS      EQU 6
 ; During a contest there's no save box, but a message can come up below row 11.
 DEF CONTEST_MENU_TILE      EQU NARROW_MAP_TILE ; to $ee
 DEF CONTEST_QUIT_TILE      EQU NARROW_MAP_TILE_2 ; to $f9
+; Rooms and gates leave these free too.
+DEF NARROW_ROOM_TILE   EQU $8b ; to $bc
+
+; wMenuTileSet values. A menu with one of them has its entries in the narrow font, with
+; bank 1 tiles from there (see NarrowMenuTiles).
+	const_def 1
+	const MENU_TILES_MAP       ; on top of a map, along with a message
+	const MENU_TILES_ROOM      ; on top of a room, which leaves more tiles free
+	const MENU_TILES_PC        ; on maps that have a PC
+	const MENU_TILES_PLAYER_PC ; on the same maps, behind other menus
+	const MENU_TILES_SCREEN    ; over the party or the bag
+	const MENU_TILES_PARTY     ; over the party, right after one of those
+; The same entries are still on screen, but not in those tiles anymore.
+DEF MENU_TILES_ONLY_F EQU 7
+DEF NUM_MENU_TILE_SETS EQU const_value - 1
+DEF MENU_ITEM_LENGTH EQU SCREEN_WIDTH - 2
+
 ; The maps that have a PC leave these free too. The names of who sent mail go there.
 DEF NARROW_MAIL_TILE   EQU $80 ; to $a2
 DEF NARROW_MAIL_CELLS  EQU 7
+DEF NARROW_PC_TILE     EQU $a3 ; to $bc
+	assert NARROW_PC_TILE == NARROW_MAIL_TILE + 5 * NARROW_MAIL_CELLS
+DEF NARROW_PC_TILE_2   EQU $70 ; to $7e
 ; So does Kurt's house, where the same tiles have the names of Apricorns.
 DEF KURT_APRICORN_TILE  EQU $80 ; to $b5, the last 9 for the quantity box
 DEF KURT_APRICORN_CELLS EQU 9
@@ -100,6 +120,9 @@ DEF MAIN_MENU_LABEL_CELLS EQU 7
 
 ; For lists on top of the party.
 DEF PARTY_LIST_LABEL_TILE EQU $80 ; to $b0
+; For menus on top of the party or the bag.
+DEF NARROW_SCREEN_TILE    EQU $80 ; to $bc
+DEF NARROW_PARTY_TILE     EQU $f5 ; to $ff
 
 ; Kinds of names in wNarrowListNames
 	const_def
