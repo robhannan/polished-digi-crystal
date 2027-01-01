@@ -607,6 +607,18 @@ wPokedex_PendingHBlankFunction:: dw
 UNION
 wPokedex_UnownCursor: db
 NEXTU
+wPokedex_EvoCursor:: db
+wPokedex_EvoCount:: db
+wPokedex_EvoState:: db ; of the selected route: 0 = not seen, 1 = seen, 2 = caught
+; The route being handled
+wPokedex_EvoKey:: db ; see data/pokedex_evo.asm
+wPokedex_EvoLevel:: db ; or item, move, landmark
+wPokedex_EvoParam:: db
+wPokedex_EvoSpecies:: db
+wPokedex_EvoForm:: db
+wPokedex_EvoMember:: dw ; where to find the next partner in a DNA group
+wPokedex_EvoText:: ds EVO_TEXT_LENGTH
+NEXTU
 wPokedex_Pals::
 wPokedex_Row1::
 wPokedex_Row1Tile: db ; Sprite offset for dex minis col 2-4

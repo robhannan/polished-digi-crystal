@@ -392,6 +392,9 @@ _CGB_Pokedex_PrepareOnly:
 PokedexPals:
 INCLUDE "gfx/pokedex/pokedex.pal"
 
+PokedexEvoPals:
+INCLUDE "gfx/pokedex/evo.pal"
+
 PokedexStripPal:
 INCLUDE "gfx/pokedex/main_strip.pal"
 

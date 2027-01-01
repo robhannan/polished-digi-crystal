@@ -1395,11 +1395,11 @@ endr
 	ldh [rWBK], a
 	ld b, 0
 	call Pokedex_SetTilemap
-	hldexcoord 2, 18
+	hldexcoord 1, 18
 	ld a, $16
 	ld [hli], a
 	ld a, '<BLACK>'
-	ld b, 15
+	ld b, 17
 .botmenu_loop
 	ld [hli], a
 	dec b
@@ -1407,7 +1407,7 @@ endr
 	ld [hl], $16
 	; "Area" uses tiles $29-$2b in bank 1
 	ld a, $29
-	hldexcoord 15, 18
+	hldexcoord 16, 18
 	ld [hli], a
 	inc a
 	ld [hli], a
@@ -1415,13 +1415,13 @@ endr
 	ld [hl], a
 	; "Info" uses tiles $2c-$2e in bank 0
 	inc a
-	hldexcoord 4, 18
+	hldexcoord 2, 18
 	ld [hli], a
 	inc a
 	ld [hli], a
 	inc a
 	ld [hl], a
-	hldexcoord 15, 18, wDexAttrmap
+	hldexcoord 16, 18, wDexAttrmap
 	set B_OAM_BANK1, [hl]
 	inc hl
 	set B_OAM_BANK1, [hl]
@@ -1994,7 +1994,7 @@ _Pokedex_Stats:
 	rrca
 	jr c, .pressed_start
 	rrca
-	jmp c, Pokedex_Area
+	jmp c, Pokedex_Evo
 	rrca
 	jmp c, Pokedex_Bio
 	rrca

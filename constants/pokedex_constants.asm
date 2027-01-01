@@ -9,6 +9,7 @@ DEF DEXDISP_SPRITEANIM_OK EQU const_value ; Display modes with sprite anim curso
 	const DEXDISP_DESC
 	const DEXDISP_BIO
 	const DEXDISP_STATS
+	const DEXDISP_EVO
 	const DEXDISP_AREA
 
 	const_def
@@ -70,6 +71,9 @@ DEF DEXAREA_TYPE_MASK    EQU %00001111
 DEF DEXAREA_UNKNOWN_F EQU 7 ; literally "Area Unknown", not pret "unknown meaning"
 
 DEF DEXLIST_WIDTH EQU 5
+
+DEF EVO_ROWS EQU 5 ; evolutions on a page
+DEF EVO_TEXT_LENGTH EQU 40
 
 DEF POKEDEX_SCROLLTILE_TOP EQU $75
 DEF POKEDEX_SCROLLTILE_BAR EQU $76
