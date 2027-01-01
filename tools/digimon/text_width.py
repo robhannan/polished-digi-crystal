@@ -692,6 +692,73 @@ def check_move_screen(font):
 			problems.append(f'move screen: {text} does not fit in {cells} cells')
 
 
+def read_numbers():
+	"""The numbers in the constants for text."""
+	values = {'TEXTBOX_INNERW': 18}
+	for name, value in re.findall(r'^DEF (\w+) +EQU ([^;\n]+)', read('constants/text_constants.asm'), re.M):
+		try:
+			values[name] = eval(value.replace('$', '0x'), {}, values)
+		except (NameError, SyntaxError):
+			pass
+	return values
+
+
+def check_battle_menu(font):
+	"""The words in the command menus of battles have tiles that no message has, and don't touch what is next to them."""
+	path, numbers = 'engine/battle/menu.asm', read_numbers()
+	menus = re.findall(r'^\tbattle_menu_words (\d+), (\d+), (.+)', read(path), re.M)
+	if len(menus) != 3:
+		problems.append(f'{path}: {len(menus)} menus instead of 3')
+	first, count = numbers['BATTLE_MENU_TILE'], numbers['BATTLE_MENU_TILES']
+	if first < numbers['NARROW_PIC_TEXT_TILE'] + 36 or first < numbers['NARROW_TEXT_TILE'] + 36 or first + count > 0x100:
+		problems.append(f'{path}: messages use the tiles of the menu')
+	for left, right, words in menus:
+		words = QUOTED.findall(words)
+		cells = [-(-(font.width(word) - 1) // 8) for word in words]
+		if sum(cells) > count:
+			problems.append(f'{path}: {sum(cells)} tiles for {words}, but there are {count}')
+		for i, (word, width) in enumerate(zip(words, cells)):
+			# The cursor is in front of the second column, and a count of three cells comes after the balls.
+			if int((left, right)[i % 2]) + width + 3 * (word == 'Ball') > (19, int(right) - 1)[i % 2 == 0]:
+				problems.append(f'{path}: {word} is too long')
+
+
+def check_options(font):
+	"""Names and values of options have room in their cells, and no two of them have the same tiles."""
+	numbers, edge = read_numbers(), 3
+	for names, menu, kind in (('option_names', 'options_menu', ''), ('initial_option_names', 'initial_options_menu', 'INITIAL_')):
+		size = lambda name: numbers[f'{kind}OPTIONS_{name}']
+		names = re.findall(r'^\tdb "([^"]*)@"', read(f'data/options/{names}.asm'), re.M)
+		text = read(f'engine/menus/{menu}.asm')
+		count = int(re.search(r'^DEF NUM_\w*OPTIONS EQU (\d+)', text, re.M)[1])
+		if len(names) != count:
+			problems.append(f'{menu}: {len(names)} names for {count} options')
+		for name in [*names, 'Done']:
+			if font.width(name) - 1 > size('NAME_CELLS') * 8:
+				problems.append(f'{menu}: {name} does not fit in {size("NAME_CELLS")} cells')
+		# Other screens have empty cells in bank 1 too.
+		tiles = [numbers['OPTIONS_NAME_TILE'] + i * size('NAME_CELLS') for i in range(count + 1)]
+		tiles = [first + (0x80 - numbers['INITIAL_OPTIONS_NAME_TILE_2']) * (first >= numbers['INITIAL_OPTIONS_NAME_TILE_2']) for first in tiles]
+		tiles = [tile for first in tiles for tile in range(first, first + size('NAME_CELLS'))]
+		if max(tiles) >= numbers['NARROW_TEXT_TILE'] or font.ids[' '] in tiles or len({*tiles}) < len(tiles):
+			problems.append(f'{menu}: the names use tiles of the description, or the blank one')
+		if numbers['OPTIONS_VALUE_TILE'] < edge or numbers['OPTIONS_VALUE_TILE'] + count * size('VALUE_CELLS') > font.ids[' ']:
+			problems.append(f'{menu}: the values use tiles of something else')
+		if numbers['OPTIONS_NAME_X'] + size('NAME_CELLS') >= size('VALUE_X') or size('VALUE_X') + size('VALUE_CELLS') > 19:
+			problems.append(f'{menu}: names, values and the edge touch each other')
+		regular = re.search(r'^Options_Typeface:\n.*?(?=^\w)', text, re.M | re.S)
+		regular = regular[0] if regular else ''
+		values = re.findall(r'^\tdb "([^"{]*)@"', text.replace(regular, '') if regular else text, re.M)
+		if len(values) < 5:
+			problems.append(f'{menu}: the values were not found')
+		for value in values:
+			if font.width(value) - 1 > size('VALUE_CELLS') * 8:
+				problems.append(f'{menu}: {value} does not fit in {size("VALUE_CELLS")} cells')
+		styles = re.findall(r'^\tdb "([^"]*)@"', regular, re.M)
+		if regular and (len(styles) != len(REGULAR_FONTS) or {len(style) for style in styles} != {19 - size('VALUE_X')}):
+			problems.append(f'{menu}: the styles of the font have to fill their cells')
+
+
 def check_map_tiles():
 	"""No map may show the tiles that boxes on top of it use."""
 	constants, shown, has_pc, rooms = read('constants/text_constants.asm'), {}, set(), set()
@@ -761,6 +828,8 @@ def find_problems(font, strict=False):
 	check_menus(font)
 	check_summary(font, species)
 	check_move_screen(font)
+	check_battle_menu(font)
+	check_options(font)
 	check_map_tiles()
 
 	widest = sorted(checker.done.items(), key=lambda item: (-item[1], item[0]))

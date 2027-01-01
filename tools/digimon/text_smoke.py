@@ -50,6 +50,10 @@ LCD_CORNER, LCD_SIDE, LCD_INVERTED = 0x4a, 0x46, 6
 LCD_LOGO = {14: [0xa6, 0xa7, 0xa8], 15: [0xa9, 0xaa, 0xab]}  # in bank 1, on columns 16 to 18 of the message box
 # The regular font has these words where it would have letters for Spanish dialogue.
 YES_NO = {'íó': 'Yes', '¿¡': 'No'}
+# The left border of the command menu of a battle, its first and second column, and its words
+COMMANDS_NORMAL = 8, 10, 15, ('Fight', 'Digimon', 'Bag', 'Run')
+COMMANDS_CONTEST = 5, 7, 15, ('Fight', 'Digimon', 'Ball', 'Run')
+COMMANDS_SAFARI = 4, 6, 14, ('Ball', 'Bait', 'Rock', 'Run')
 UNKNOWN, GARBLED = '\u25a1', '\u2588'
 
 
@@ -107,14 +111,16 @@ def encode(string):
 class Fonts:
 	"""Reads text back from pixels, in either font, using the ROM's glyphs."""
 
-	def __init__(self, game):
+	def __init__(self, game, style='Normal', frame=0):
 		read = lambda name, size, skip=0: bytes(game.boy.memory[game.sym[name][0],
 			game.sym[name][1] + skip:game.sym[name][1] + skip + size])
 		count = 0x100 - SPACE
-		tiles = read('FontTiles', 114 * 8) + read('FontCommon', 6 * 8) + read('Frames', 8 * 8)
+		tiles = read('Font' + style, 114 * 8) + read('FontCommon', 6 * 8) + read('Frames', 8 * 8, frame * 8 * 8)
+		self.glyphs = [self.columns(tiles[i * 8:i * 8 + 8]) for i in range(128)]
 		self.fixed = {self.columns(tiles[i * 8:i * 8 + 8]): 0x80 + i for i in reversed(range(128))}
 		self.fixed[bytes(8)] = SPACE
 		widths, glyphs = read('VWFWidths', count), read('VWFCharacterGFX', count * 8)
+		self.advance = {SPACE + i: width for i, width in enumerate(widths)}
 		self.narrow = {}
 		for i in reversed(range(count)):
 			self.narrow[self.columns(glyphs[i * 8:i * 8 + 8])[:widths[i]]] = SPACE + i
@@ -122,7 +128,7 @@ class Fonts:
 		# These words are only read if they look as they do in the narrow font.
 		drawn = {code: columns for columns, code in self.narrow.items()}
 		for chars, word in YES_NO.items():
-			if CODES[chars[0]] not in self.fixed.values() or 'PlaceNarrowMenuItem' not in game.sym:
+			if style != 'Normal' or CODES[chars[0]] not in self.fixed.values() or 'PlaceNarrowMenuItem' not in game.sym:
 				continue
 			line = b''.join(drawn[CODES[char]] for char in word).ljust(len(chars) * 8, b'\0')
 			for i, char in enumerate(chars):
@@ -316,6 +322,7 @@ class Smoke(Game):
 				self.boy.hook_register(*self.sym[name], called, None)
 		self.crashed, self.marks = [], []
 		self.tiles, self.attrs, self.box = [[]] * 18, [[]] * 18, False
+		self.commands_shown = -9  # the last frame with the command menu of a battle
 		self.shown = []  # the cells on screen a frame ago
 		self.boy.hook_register(*self.sym['Crash'], self.crashed.append, 1)
 		frames = []
@@ -383,6 +390,7 @@ class Smoke(Game):
 		self.check_blanks(record, screen)
 		self.blanks = [self.visible(row) for row in range(18)]
 		self.check_cells(record, screen)
+		self.check_commands(record, screen)
 		self.box = (tiles[16][0], tiles[17][0], tiles[17][19]) == tuple(map(CODES.get, '│└┘')) and not self.on_card
 		on_lcd = self.get('wInPokegear')
 		self.box |= bool(on_lcd) and tiles[BOX_TOP][0] == LCD_CORNER == last[BOX_TOP][0]  # pages appear a frame after their tiles
@@ -553,6 +561,52 @@ class Smoke(Game):
 					if found[row, col, text] > FLASH:
 						record.error('wrong cells', f'row {row} column {col} reads {shown!r} instead of {text!r}', screen.image)
 		self.wrong_cells = found
+
+	def check_commands(self, record, screen):
+		"""Every frame with the command menu of a battle has all of its words, and nothing else in the box."""
+		if not self.get('wBattleMode'):
+			return
+		kind = self.get('wBattleType')
+		safari, contest = kind == FLAGS['BATTLETYPE_SAFARI'], kind == FLAGS['BATTLETYPE_CONTEST']
+		left, *columns, words = COMMANDS_SAFARI if safari else COMMANDS_CONTEST if contest else COMMANDS_NORMAL
+		ink = screen.ndarray[:, :, 1] < 100
+		glyph = lambda row, col: self.fonts.fixed.get(numpy.packbits(ink[row * 8:row * 8 + 8, col * 8:col * 8 + 8],
+			axis=0, bitorder='little').tobytes())
+		if [glyph(row, col) for row in (12, 17) for col in (left, 19)] != [CODES[char] for char in '┌┐└┘']:
+			return
+		record.count('frames with the command menu')
+		rest, found = ink.copy(), []
+		for i, word in enumerate(words):
+			row, col = 14 + i // 2 * 2, columns[i % 2]
+			width = -(-(sum(self.fonts.advance[CODES[char]] for char in word) - 1) // 8)
+			cells = slice(row * 8, row * 8 + 8), slice(col * 8, (col + width) * 8)
+			codes = self.fonts.read_narrow(numpy.packbits(ink[cells], axis=0, bitorder='little').tobytes()) if ink[cells].any() else []
+			found.append(None if codes is None else self.fonts.string(codes, False))
+			rest[cells] = False
+			if glyph(row, col - 1) in (CODES['▶'], CODES['▷']):
+				rest[row * 8:row * 8 + 8, col * 8 - 8:col * 8] = False
+			if word == 'Ball':
+				count = '×%02d' % self.get('wSafariBallsRemaining' if safari else 'wParkBallsRemaining')
+				shown = [glyph(row, col + width + j) for j in range(3)]
+				if shown != encode(count):
+					record.error('command menu', f'{self.fonts.string([code or SPACE for code in shown])!r} instead of {count!r}', screen.image)
+				rest[row * 8:row * 8 + 8, (col + width) * 8:(col + width + 3) * 8] = False
+		if found != [*words]:
+			record.error('command menu', f'{found} instead of {words}', screen.image)
+		if rest[13 * 8:17 * 8, left * 8 + 8:19 * 8].any():
+			record.error('command menu', 'there is something between the words', screen.image)
+		box = screen.ndarray[13 * 8:17 * 8, left * 8 + 8:19 * 8, :3].reshape(-1, 3)
+		if len(numpy.unique(box, axis=0)) > 2 or box.max(axis=0).min() < WHITE:
+			record.error('command menu', 'the box has other colours', screen.image)
+		self.commands_shown = record.frames
+
+	def commands(self, label, cursor='Fight'):
+		"""Go on to the command menu, which has to come up with the cursor on an entry."""
+		self.mash(lambda: self.record.frames - self.commands_shown < 2 and self.cursor_at(cursor), what=f'the command menu {label}')
+		self.tick(30)
+		self.snap(label)
+		if self.record.frames != self.commands_shown:
+			self.record.error('command menu', f'it went away {label}', self.boy.screen.image)
 
 	def covered_rows(self):
 		"""Text rows with a sprite in front, which would spoil the reading."""
@@ -840,16 +894,19 @@ class Smoke(Game):
 		"""Put (item, quantity) pairs in a pocket of the bag."""
 		self.poke(f'wNum{pocket}', len(items), *sum(((ITEMS[item], count) for item, count in items), ()), 0xff)
 
-	def fight(self, species, level, moves):
+	def fight(self, species, level, moves, kind='BATTLETYPE_NORMAL'):
 		"""Start a wild battle against a Digimon with the given moves."""
 		species = MONS[species]
 		for name, value in (('wOtherTrainerClass', 0), ('wTempWildMonSpecies', species & 0xff),
-				('wWildMonForm', species >> 8 << 5 | 1), ('wCurPartyLevel', level), ('wBattleType', 0)):
+				('wWildMonForm', species >> 8 << 5 | 1), ('wCurPartyLevel', level), ('wBattleType', FLAGS[kind])):
 			self.set(name, value)
-		self.script('randomwildmon', 'startbattle', 'reloadmapafterbattle')
+		self.script('randomwildmon', ('loadmem', self.sym['wBattleType'][1], FLAGS[kind]), 'startbattle', 'reloadmapafterbattle')
 		self.wait(lambda: self.get('wEnemyMonLevel') == level, 900, 'the battle')
-		self.poke('wEnemyMonMoves', *([MOVES[move] for move in moves] + [0] * 4)[:4])
+		self.teach_enemy(moves)
 
+	def teach_enemy(self, moves):
+		self.poke('wEnemyMonMoves', *([MOVES[move] for move in moves] + [0] * 4)[:4])
+		self.poke('wEnemyMonPP', *([20] * len(moves) + [0] * 4)[:4])
 
 	def go(self, place, x, y):
 		self.script(('warp', *MAPS[place], x, y))
@@ -893,8 +950,8 @@ class Smoke(Game):
 
 	def battle_menu(self, item):
 		self.mash(lambda: self.cursor_at('Fight') or self.cursor_at('Bag') or self.cursor_at('Run')
-			or self.cursor_at('<PK>'), what='the battle menu')
-		self.press('up', 'left', *{'Fight': (), 'PkMn': ('right',), 'Bag': ('down',), 'Run': ('down', 'right')}[item], after=6)
+			or self.cursor_at('Digimon'), what='the battle menu')
+		self.press('up', 'left', *{'Fight': (), 'Digimon': ('right',), 'Bag': ('down',), 'Run': ('down', 'right')}[item], after=6)
 		self.press('a')
 
 	def attack(self, move):
@@ -993,7 +1050,7 @@ TRAINERS = read_constants('constants/trainer_constants.asm')
 EVENTS = read_constants('constants/event_flags.asm')
 MARTS = read_constants('constants/mart_constants.asm')
 PHONE = read_constants('constants/phone_constants.asm')
-FLAGS = read_constants('constants/ram_constants.asm')
+FLAGS = {**read_constants('constants/ram_constants.asm'), **read_constants('constants/battle_constants.asm')}
 
 
 # Scenarios. Each starts in the player's room, ends back on the map, and
@@ -1376,7 +1433,7 @@ def submenus(game):
 	game.wait(game.ended)
 	game.tick(60)
 	game.fight('NYOKOMON', 5, ['GROWL'])
-	game.battle_menu('PkMn')
+	game.battle_menu('Digimon')
 	game.tick(120)
 	for button in 'b', 'down':
 		open_menu(['Switch', 'Summary', 'Cancel'])
@@ -1887,6 +1944,10 @@ def main_menu(game):
 	game.check_rows(choices + clock)
 	game.choose('Options')
 	game.tick(90)
+	menu = main_options(game)
+	menu.check('from the main menu')
+	for button in 'right', 'left':
+		menu.change(button)
 	game.press('b', after=90)
 	game.check_rows(choices + clock)
 	game.press('a', after=150)
@@ -2147,6 +2208,221 @@ def card(game):
 	return ()
 
 
+# Every option, and its values in the order that Right goes through them
+OPTIONS = (('Text Speed', ('Slow', 'Medium', 'Fast', 'Instant')), ('Text Autoscroll', ('None', 'Start', 'B', 'A or B')),
+	('Frame', ()), ('Typeface', ('Normal', 'Narrow', 'Bold', 'Italic', 'Serif', 'Chicago', 'MICR', 'Unown')),
+	('Keyboard', ('ABCDEF', 'QWERTY')), ('Sound', ('Mono', 'Stereo')), ('Battle Effects', ('Off', 'On')),
+	('Battle Style', ('Set', 'Switch', 'Predict')), ('Nicknames', ('Ask', 'Always', 'Never')),
+	('Running Shoes', ('Off', 'On')), ('Turning Speed', ('Slow', 'Fast')), ('Clock Format', ('12-hour', '24-hour')),
+	('Digivice Units', ('Imperial', 'Metric')))
+INITIAL_OPTIONS = (('Natures', ('No', 'Yes')), ('Abilities', ('No', 'Yes')), ('Physical/Special split', ('No', 'Yes')),
+	('EV gain', ('No', 'All', '510')), ('Experience gain', ('Old', 'New', 'No')), ('Affection bonus', ('No', 'Yes')),
+	('Real-time clock', ('No', 'Yes')), ('Perfect stats', ('No', 'Yes')), ('Traded Digimon obey', ('No', 'Yes')),
+	('Evolve in battle', ('No', 'Yes')), ('Color variation', ('No', 'Yes')))
+
+
+class OptionsMenu:
+	"""Goes through an options menu, and knows what it should look like."""
+
+	def __init__(self, game, options, values, value_x):
+		self.game, self.options, self.now, self.x = game, options, [*values], value_x
+		self.scroll, self.cursor = 0, 0
+		self.frames = sum(bool(re.fullmatch(r'FRAME_\d+', name)) for name in FLAGS)
+
+	def values(self, option):
+		return self.options[option][1] or [f'{i + 1}' for i in range(self.frames)]
+
+	def regular(self, option):
+		name, value = self.options[option][0], self.values(option)[self.now[option]]
+		return name in ('Frame', 'Typeface') or value == '510'
+
+	def check(self, label):
+		"""The whole page, with nothing else between its names and values."""
+		game = self.game
+		game.snap(label)
+		rest = game.boy.screen.ndarray[:96, 8:152, 1] < 100
+		def error(text):
+			game.record.error('options', f'{label}: {text}', game.boy.screen.image)
+		def clear(row, col, width):
+			rest[row * 8:row * 8 + 8, (col - 1) * 8:(col - 1 + width) * 8] = False
+		for i in range(5):
+			option, top = self.scroll + i, (1 + 2 * i) * 8
+			name = self.options[option][0] if option < len(self.options) else 'Done'
+			width = self.x - 3
+			found = read_at(game, top, 16, width * 8)
+			if found != name:
+				error(f'{found!r} instead of {name!r}')
+			clear(1 + 2 * i, 2, width)
+			if option < len(self.options):
+				value = self.values(option)[self.now[option]]
+				width = len(value) if self.regular(option) else 19 - self.x
+				if self.regular(option):
+					line = numpy.packbits(game.boy.screen.ndarray[top:top + 8, self.x * 8:(self.x + width) * 8, 1] < 100, axis=0, bitorder='little').tobytes()
+					fits = line == b''.join(game.fonts.glyphs[code - 0x80] for code in encode(value))
+				else:
+					found = read_at(game, top, self.x * 8, width * 8)
+					fits = found == value
+				if not fits:
+					error(f'the value of {name} is not {value!r}' + ('' if self.regular(option) else f' but {found!r}'))
+				clear(1 + 2 * i, self.x, width)
+		if [i for i in range(5) if rest[8 + 16 * i:16 + 16 * i, :8].any()] != [self.cursor]:
+			error('the cursor is somewhere else')
+		clear(1 + 2 * self.cursor, 1, 1)
+		if rest[:8, 136:].any() != (self.scroll > 0) or rest[88:, 136:].any() != (self.scroll + 5 <= len(self.options)):
+			error('the wrong arrows')
+		rest[:8, 136:] = rest[88:, 136:] = False
+		if rest.any():
+			error('there is something else')
+		colours = game.boy.screen.ndarray[:96, 16:152, :3].reshape(-1, 3)
+		if len(numpy.unique(colours, axis=0)) > 2 or colours.max(axis=0).min() < WHITE:
+			error('other colours')
+
+	def press(self, button, label, between=lambda frame: False):
+		"""Every frame has to show the list as it was or as it will be, apart from the cursor and arrows."""
+		game, seen = self.game, []
+		def look():
+			pixels = game.boy.screen.ndarray[:96, :, :3].copy()
+			pixels[:, 8:16] = pixels[:8] = pixels[88:] = 0
+			return pixels
+		old = look()
+		game.hit(button)
+		for _ in range(24):
+			game.tick()
+			seen.append((look(), game.boy.screen.image.copy()))
+		new = seen[-1][0]
+		for now, image in seen:
+			if (now != old).any() and (now != new).any() and not between(now == new):
+				game.record.error('half-drawn options', label, image)
+		return (old != new).any()
+
+	def down(self):
+		if self.cursor < 4:
+			self.cursor += 1
+		else:
+			self.scroll += 1
+		option = self.scroll + self.cursor
+		name = self.options[option][0] if option < len(self.options) else 'Done'
+		self.press('down', f'on the way to {name}')
+		self.check(name)
+
+	def up(self):
+		if self.cursor:
+			self.cursor -= 1
+		else:
+			self.scroll -= 1
+		self.press('up', 'on the way up')
+		self.check('up')
+
+	def change(self, button, after=lambda value: None):
+		"""Go to the next value, which may only change what is in its own place."""
+		option = self.scroll + self.cursor
+		name, values = self.options[option][0], self.values(option)
+		self.now[option] = (self.now[option] + (1 if button == 'right' else -1)) % len(values)
+		value = values[self.now[option]]
+		own = numpy.zeros((96, 160), bool)
+		for i in range(5):
+			if self.scroll + i == option or name == 'Typeface' and self.scroll + i < len(self.options) and self.regular(self.scroll + i):
+				own[8 + 16 * i:16 + 16 * i, self.x * 8:] = True
+		# The font is loaded right after its name has been printed.
+		self.press(button, f'{name}: {value}', lambda same: name == 'Typeface' and same.all(axis=2)[~own].all())
+		after(value)
+		self.check(f'{name}: {value}')
+
+	def change_all(self, after=lambda value: None):
+		for button in 'right', 'left':
+			for _ in self.values(self.scroll + self.cursor):
+				self.change(button, after)
+
+
+def main_options(game):
+	"""The options menu as it should be with the options of now."""
+	first, second, third = (game.get(name) for name in ('wOptions1', 'wOptions2', 'wOptions3'))
+	bit = lambda options, name: options >> FLAGS[name] & 1
+	either = lambda options, one, two: 1 if bit(options, one) else 2 if bit(options, two) else 0
+	return OptionsMenu(game, OPTIONS, [first & 3, (first & 12) >> 2,
+		game.get('wTextboxFrame'), second & 7, bit(third, 'QWERTY_KEYBOARD_F'), bit(first, 'STEREO'),
+		bit(first, 'BATTLE_EFFECTS'), either(second, 'BATTLE_SWITCH', 'BATTLE_PREDICT'),
+		either(third, 'NICKNAMES_ALWAYS', 'NICKNAMES_NEVER'), bit(second, 'RUNNING_SHOES'),
+		bit(first, 'TURNING_SPEED'), bit(second, 'CLOCK_FORMAT'), bit(second, 'POKEDEX_UNITS')], 12)
+
+
+def options(game):
+	"""Every option with every value, in both directions, while the style of the font and the frame change."""
+	names = 'wOptions1', 'wOptions2', 'wOptions3', 'wTextboxFrame'
+	game.press('start', after=60)
+	game.choose('Options')
+	game.tick(90)
+	before = [game.get(name) for name in names]
+	menu = main_options(game)
+	menu.check('Options')
+	style = frame = 0
+
+	def load(value):
+		"""Read the screen in the font and frame that should be there by now."""
+		nonlocal style, frame
+		name = OPTIONS[menu.scroll + menu.cursor][0]
+		style, frame = menu.now[3] if name == 'Typeface' else style, menu.now[2] if name == 'Frame' else frame
+		game.fonts = Fonts(game, OPTIONS[3][1][style], frame)
+		pixels = game.boy.screen.ndarray[96:104, :8, 1] < 100
+		if numpy.packbits(pixels, axis=0, bitorder='little').tobytes() != game.fonts.glyphs[CODES['┌'] - 0x80]:
+			game.record.error('options', f'another frame than {frame + 1}', game.boy.screen.image)
+
+	try:
+		for option, (name, _) in enumerate(OPTIONS):
+			menu.change_all(load if name in ('Frame', 'Typeface') else lambda value: None)
+			if name == 'Text Speed':  # its description shows the speed
+				game.press('a', after=90)
+				menu.check('description')
+			menu.down()
+		if [game.get(name) for name in names] != before:
+			game.record.error('options', 'they are not the same after all changes', game.boy.screen.image)
+		# Names and values stay with each other on the way back, when some have changed.
+		for _ in range(6):
+			menu.up()
+			menu.change('right')
+		for _ in range(6):
+			menu.up()
+		for _ in range(6):
+			menu.down()
+			menu.change('left') if 7 <= menu.scroll + menu.cursor < 13 else None
+	finally:
+		game.fonts = Fonts(game)
+	for name, value in zip(names, before):
+		game.set(name, value)
+	game.press('b', after=90)
+	game.leave()
+	return ('How fast text is displayed.', 'The font used for ordinary text.', 'Digivice height and weight units:',
+		'Save options and exit the menu.')
+
+
+def initial_options(game):
+	"""The options of a new game, which come before anything else."""
+	game.reset()
+	game.choose('New Game')
+	game.mash('Natures raise one stat', what='the options')
+	game.tick(60)
+	first, second = game.get('wInitialOptions'), game.get('wInitialOptions2')
+	bit = lambda options, name: options >> FLAGS[name] & 1
+	evs = second & 3
+	menu = OptionsMenu(game, INITIAL_OPTIONS, [bit(first, 'NATURES_OPT'), bit(first, 'ABILITIES_OPT'), bit(first, 'PSS_OPT'),
+		evs, 2 if bit(second, 'NO_EXP_OPT') else bit(first, 'SCALED_EXP_OPT'), bit(first, 'AFFECTION_OPT'),
+		bit(second, 'RTC_OPT'), bit(first, 'PERFECT_IVS_OPT'), bit(first, 'TRADED_AS_OT_OPT'),
+		bit(second, 'EVOLVE_IN_BATTLE_OPT'), bit(first, 'COLOR_VARY_OPT')], 15)
+	menu.check('New Game')
+	for option in range(len(INITIAL_OPTIONS)):
+		menu.change_all()
+		menu.down()
+	if (game.get('wInitialOptions') ^ first | game.get('wInitialOptions2') ^ second) & ~(1 << FLAGS['RESET_INIT_OPTS']):
+		game.record.error('options', 'they are not the same after all changes', game.boy.screen.image)
+	for _ in range(11):
+		menu.up()
+		menu.change('right')
+	game.press('start')
+	game.mash('What time is it?', what='the clock')
+	game.load()
+	return ('Please choose how you want to play Polished Crystal.', 'Experience gain', 'independently of type.')[:1]
+
+
 def naming(game):
 	"""The questions above the letters, and a Digimon with the longest name that is planned."""
 	for special, prompt in ('SpecialNameRival', "Rival's name?"), ('SpecialTrendyPhrase', "What's trendy?"):
@@ -2230,7 +2506,7 @@ def long_party(game):
 
 	# The same in a battle
 	game.fight('NYOKOMON', 5, ['GROWL'])
-	game.battle_menu('PkMn')
+	game.battle_menu('Digimon')
 	game.tick(90)
 	check(_0=r'129/\d{3}', _1=r'(\d{3})/\1', _2=r' 88/\d{3}')
 	game.press('down', after=20)
@@ -2409,7 +2685,7 @@ def summary_elsewhere(game):
 	game.tick(90)
 	game.press('b', after=90)
 	battle = game.screen_text()[:4]
-	game.battle_menu('PkMn')
+	game.battle_menu('Digimon')
 	game.tick(90)
 	party = game.screen_text()[:BOX_TOP]
 	game.press('a', after=40)
@@ -2549,7 +2825,7 @@ def moves(game):
 	game.press('a', after=30)
 	game.press('b', after=30)
 	game.snap('closed')
-	game.battle_menu('PkMn')
+	game.battle_menu('Digimon')
 	game.tick(60)
 	game.choose('Nyokomon')
 	game.choose('Switch')
@@ -2611,7 +2887,7 @@ def wild(game):
 	game.fill('Balls', ('MASTER_BALL', 5))
 	game.fight('KIMERAMON', 30, ['LEER', 'GROWL'])
 	game.attack('Growl')
-	game.battle_menu('PkMn')
+	game.battle_menu('Digimon')
 	game.tick(60)
 	game.choose('Nyokomon')
 	game.choose('Switch')
@@ -2674,6 +2950,124 @@ def trainer(game):
 			game.attack('Bite')
 	game.wait(game.ended)
 	return 'wants to battle!', "Prof.Oak's Digimon Talk! Please tune in next time!", 'for winning!'
+
+
+def command_menus(game):
+	"""The command menu after everything that can use its tiles, and in each kind of battle that has another one."""
+	game.add('KIMERAMON', 43, ['GROWL', 'TACKLE', 'TRANSFORM', 'BITE'], Exp=tuple((5 * 44 ** 3 // 4 - 1).to_bytes(3, 'big')))
+	game.add('NYOKOMON', 20, ['ABSORB', 'GROWL'])
+	game.fill('Balls', ('POKE_BALL', 5))
+	game.fill('Medicine', ('POTION', 5))
+	game.fight('MAGMORTAR', 60, ['GROWL'])
+	game.commands('at the start')
+	for button, item in ('right', 'Digimon'), ('down', 'Run'), ('left', 'Bag'), ('up', 'Fight'):
+		game.press(button)
+		if not game.cursor_at(item):
+			game.record.error('command menu', f'the cursor is not at {item}', game.boy.screen.image)
+	for _ in range(2):
+		game.press('a', after=30)
+		game.press('b', after=0)
+		game.commands('after the move list')
+	game.attack('Growl')
+	game.commands('after an animation')
+	game.battle_menu('Digimon')
+	game.tick(90)
+	game.choose('Kimeramon')
+	game.choose('Summary')
+	game.tick(120)
+	game.press('right', after=60)
+	game.back('Kimeramon')
+	game.press('b', after=30)
+	game.commands('after the summary', 'Digimon')
+	game.battle_menu('Digimon')
+	game.tick(90)
+	game.choose('Nyokomon')
+	game.choose('Switch')
+	game.commands('after switching')
+	game.battle_menu('Bag')
+	game.tick(60)
+	game.snap('bag')
+	game.press('b', after=60)
+	game.commands('after the bag', 'Bag')
+	game.battle_menu('Bag')
+	game.tick(60)
+	for _ in range(4):
+		if game.cursor_at('Digi Ball'):
+			break
+		game.press('right', after=40)
+	game.poke('wEnemyMonCatchRate', 1)
+	game.use('Digi Ball')
+	game.commands('after a ball', 'Bag')
+	game.battle_menu('Digimon')
+	game.tick(90)
+	game.choose('Kimeramon')
+	game.choose('Switch')
+	game.commands('after switching back')
+	game.attack('Transform')
+	game.commands('after transforming')
+	game.battle_menu('Run')
+	game.mash(game.ended)
+	game.tick(60)
+
+	# The next Digimon of a trainer comes after a level and a new move.
+	(bank, start), (_, end) = game.sym['wOTPartyMon1'], game.sym['wOTPartyMon2']
+	speech = game.sym['InitialRadioText1'][1]
+
+	def change_party(_):
+		game.poke('wOTPartyMon2', *game.boy.memory[bank, start:end])
+		game.poke('wOTPartyCount', 2, *[game.boy.memory[bank, start]] * 2, 0xff)
+		names = game.address('wOTPartyMonNicknames')
+		game.poke('wOTPartyMonNicknames', *game.boy.memory[names[0], names[1]:names[1] + 11] * 2)
+
+	game.boy.hook_register(*game.sym['BattleStartMessage'], change_party, None)
+	try:
+		game.script(('loadtrainer', TRAINERS['YOUNGSTER'], TRAINERS['JOEY2']), ('winlosstext', speech, speech),
+			'startbattle', 'reloadmapafterbattle')
+		game.commands('against a trainer')
+		game.attack('Bite')
+		game.mash('Should it forget')
+		game.forget('Growl')
+		game.commands('after a level')
+		game.attack('Bite')
+		game.wait(lambda: game.ended() or game.press('a', after=30), 9000, 'the end')
+	finally:
+		game.boy.hook_deregister(*game.sym['BattleStartMessage'])
+	game.tick(60)
+
+	for kind, balls in ('BATTLETYPE_SAFARI', 'wSafariBallsRemaining'), ('BATTLETYPE_CONTEST', 'wParkBallsRemaining'):
+		first = COMMANDS_SAFARI[3][0] if kind == 'BATTLETYPE_SAFARI' else 'Fight'
+		for count in 20, 10:
+			game.set(balls, count)
+			game.fight('CLODSIRE', 60, ['GROWL'], kind)
+			game.commands(f'{kind} {count}', first)
+			for button in 'right', 'down', 'left':
+				game.press(button)
+				game.snap(button)
+			if count == 20:
+				game.teach_enemy(['GROWL'])
+				if first == 'Ball':
+					game.poke('wEnemyMonSpeed', 0, 0)  # or it may run away
+				game.press(*('up', 'left') if first == 'Ball' else ())
+				game.poke('wEnemyMonCatchRate', 1)
+				game.press('a')
+				game.commands('after a ball', 'Ball')
+				if game.get(balls) != 19:
+					game.record.error('command menu', f'{game.get(balls)} balls left', game.boy.screen.image)
+			game.press('down', 'right')
+			game.press('a')
+			game.mash(game.ended)
+			game.tick(60)
+	return 'Kimeramon transformed into Magmortar!', 'Kimeramon grew to level 44!'
+
+
+def tutorial(game):
+	"""Lyra catches a Digimon, and picks the commands herself."""
+	game.add('KIMERAMON')
+	game.script(('loadwildmon', MONS['WORMMON'], 1, 5), ('catchtutorial', FLAGS['BATTLETYPE_TUTORIAL']))
+	game.wait(game.ended, 6000, 'the catch')
+	if not game.record.counts.get('frames with the command menu'):
+		game.record.error('command menu', 'it never came up')
+	return 'was caught!',
 
 
 def large_pictures(game):
@@ -2842,7 +3236,7 @@ def screens(game):
 	return 'Choose a Digimon.', 'Back on the map, safe and sound.',
 
 
-SCENARIOS = [intro, speeds, paragraphs, sign, yes_no, mart, items, phone, pokegear, pc, save, start_menu, short_start_menu, script_menus, pc_menus, submenus, yes_no_screens, egg, bag, digimentals, crests, lists, long_lists, item_pc, long_item_pc, mailbox, main_menu, reset_clock, clock, card, naming, cases, apricorns, fruit_trees, moves, party, long_party, summary, summary_pages, summary_elsewhere, move_screens, wild, win, faint, trainer, large_pictures, picture,
+SCENARIOS = [intro, speeds, paragraphs, sign, yes_no, mart, items, phone, pokegear, pc, save, start_menu, short_start_menu, script_menus, pc_menus, submenus, yes_no_screens, egg, bag, digimentals, crests, lists, long_lists, item_pc, long_item_pc, mailbox, main_menu, options, initial_options, reset_clock, clock, card, naming, cases, apricorns, fruit_trees, moves, party, long_party, summary, summary_pages, summary_elsewhere, move_screens, wild, win, faint, trainer, command_menus, tutorial, large_pictures, picture,
 	center, screens]
 
 
