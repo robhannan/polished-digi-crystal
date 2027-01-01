@@ -208,7 +208,13 @@ endr
 	ld de, wBGPals1 color 1
 	farcall LoadOneColor
 	farcall LoadOneColor
-	call SetDefaultBGPAndOBP
+	; These change along with the icon.
+	ld hl, wBGPals1
+	ld de, wBGPals2
+	ld bc, 8 palettes
+	rst CopyBytes
+	ld hl, wSummaryScreenNewText
+	set SUMMARY_NEW_COLORS_F, [hl]
 
 	pop af
 	ldh [rWBK], a
@@ -393,6 +399,8 @@ SummaryScreen_MoveInfoJoypad:
 	farcall UpdateStorageBoxMonFromTemp
 	call SummaryScreen_GreenPage.PrintMoves
 	call SummaryScreen_InitLayout.ApplySummaryPalettes
+	ld hl, wSummaryScreenNewText
+	set SUMMARY_NEW_COLORS_F, [hl] ; of the types
 	call SummaryScreen_SwitchPage
 	ld de, SFX_SWITCH_POKEMON
 	call PlaySFX

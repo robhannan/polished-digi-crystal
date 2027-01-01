@@ -963,6 +963,14 @@ SummaryScreen_StartTransfer:
 	ldh a, [rLY]
 	cp SCREEN_HEIGHT_PX
 	jr nz, .wait
+	ld hl, wSummaryScreenNewText
+	bit SUMMARY_NEW_COLORS_F, [hl]
+	jr z, .got_colors
+	res SUMMARY_NEW_COLORS_F, [hl]
+	; The handler that is waiting copies them.
+	ld a, TRUE
+	ldh [hCGBPalUpdate], a
+.got_colors
 	xor a
 	ldh [rVBK], a
 	assert BANK(wScratchTileMap) == BANK(wSummaryScreenTiles)
