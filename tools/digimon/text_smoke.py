@@ -302,6 +302,7 @@ class Smoke(Game):
 		self.cells, self.drawing, self.names = {}, None, {}
 		self.wrong_cells, self.rows, self.blanks = {}, [], []
 		self.on_card = False  # the trainer card has another border in the same tiles
+		self.on_pc = False  # Bill's PC has pictures in the tiles of blanks
 		for name, called in (('EnableNarrowCells', self.start_cells), ('PlaceNarrowCellChar', self.draw_cell_char),
 				('UploadNarrowCells', self.upload_cells), ('PlaceNarrowListName.got_name', self.rename),
 				('PlaceNarrowMoveList.got_name', self.rename), ('StartMenuString', self.rename),
@@ -485,7 +486,7 @@ class Smoke(Game):
 
 	def check_blanks(self, record, screen):
 		"""The tiles for empty cells are only blank in bank 0, so labels can't leave the other bank behind."""
-		if self.boy.memory[0xff42] or self.boy.memory[0xff43]:
+		if self.boy.memory[0xff42] or self.boy.memory[0xff43] or self.on_pc:
 			return
 		for row, (tiles, attrs) in enumerate(self.blanks):
 			if [tiles, attrs] != self.visible(row):
@@ -1416,7 +1417,7 @@ def start_menu(game):
 		open_start_menu(game, START_MENU)
 		game.snap(place)
 		for _ in START_MENU:
-			game.press('down', after=8)
+			game.press('down', after=20)
 		game.point_at('Save', 'up')
 		game.tick(20)
 		before = menu_pixels(game)
@@ -2193,6 +2194,258 @@ def summary(game):
 	return ()
 
 
+LONG_MOVE, LONG_ITEM, LONG_SPECIES = 'Transcendent Sword', 'Digimental of Friendship', 'HerculesKabuterimon'
+# The parts of the summary screen without its frame: the one on the right, and the one below
+PANELS = (slice(16, 91), slice(67, 159)), (slice(104, 142), slice(2, 158))
+STATS = (16, 64, 24, 'HP'), (36, 64, 40, 'Attack'), (48, 64, 40, 'Defense'), (60, 64, 40, 'Sp.Atk'), (72, 64, 40, 'Sp.Def'), (84, 64, 40, 'Speed')
+
+
+def read_at(game, top, left, width, regular=False):
+	"""Text anywhere on the screen, or None if it can't be read."""
+	pixels = game.boy.screen.ndarray[top:top + 8, left:left + width, 1] < 100
+	line = numpy.packbits(pixels, axis=0, bitorder='little').tobytes()
+	codes = game.fonts.read_fixed(line) if regular else game.fonts.read_narrow(line) if any(line) else []
+	return None if codes is None else game.fonts.string(codes, False).strip()
+
+
+def check_page(game, label, *wanted):
+	"""Each text is given as its top, left and width, what it says, and True if it is in the regular font."""
+	game.snap(label)
+	for top, left, width, text, *regular in wanted:
+		found = read_at(game, top, left, width, *regular)
+		if found != text:
+			game.record.error('wrong text', f'{label}: {found!r} instead of {text!r} at {left}, {top}', game.boy.screen.image)
+
+
+def turn_page(game, button, label, *wanted):
+	"""Every frame has to show each panel as it was, as it will be, or without anything in it."""
+	def panels():
+		return [game.boy.screen.ndarray[panel][:, :, :3].copy() for panel in PANELS]
+	old, seen = panels(), []
+	game.hit(button)
+	for _ in range(60):
+		game.tick()
+		now = panels()
+		if not seen or any((a != b).any() for a, b in zip(seen[-1][0], now)):
+			seen.append((now, game.boy.screen.image.copy()))
+	game.tick(40)
+	check_page(game, label, *wanted)
+	new = panels()
+	for frame, image in seen:
+		for name, was, now, will in zip(('side', 'bottom'), old, frame, new):
+			if (now != was).any() and (now != will).any() and now[:, :, 1].min() < 100:
+				game.record.error('half-drawn screen', f'the {name} panel, before {label}', image)
+
+
+def summary_pages(game):
+	"""Every text on every page, with the longest names, and every frame while the page changes."""
+	vital_spirit, water_absorb = ('Prevents it from falling asleep.',), ('Restores HP if hit by Water', 'moves.')
+	leftovers, no_item = ('Restores HP during battle.', '(Hold)'), ('', '')
+	for name in 'Cut', 'Bite':
+		game.names[name] = LONG_MOVE
+	game.names.update({'Leftovers': LONG_ITEM, 'Magmortar': LONG_SPECIES})
+	w, morning, night = 'W' * 10, 1 << 5, 3 << 5
+	# The best of the values that differ here, and its remainder, pick the character.
+	game.add('MAGMORTAR', 50, ['CUT', 'HEADBUTT', 'BITE', 'SURF'], Item=ITEMS['LEFTOVERS'], Personality=3 << 5, PP=(1, 2, 3, 4),
+		DVs=(0xf0, 0, 0), CaughtData=(morning | 1, 0xff, read_constants('constants/landmark_constants.asm')['CELADON_UNIVERSITY']), ID=(0x30, 0x39))
+	game.poke('wPartyMon1Nickname', *encode(w + '@'))
+	game.poke('wPartyMon1OT', *encode(w[:7] + '@'))
+	game.add('CLODSIRE', 100, ['TACKLE'], Personality=2 << 5, PP=5, DVs=(0, 0, 0xf0), CaughtData=(night | 1, 98, 1))
+	game.poke('wPartyMon2Nickname', *encode('Nick@'))
+	game.add('NYOKOMON', 1, Happiness=3)
+	game.poke('wPartyMon3IsEgg', game.get('wPartyMon3IsEgg') | 0x40)
+
+	pink = ((16, 64, 16, 'No.'), (32, 64, 96, w), (44, 64, 96, f'/{LONG_SPECIES}'), (72, 64, 96, f'OT/ {w[:7]}'), (84, 64, 40, 'ID No.'),
+		(84, 104, 40, '12345', True), (104, 8, 56, 'Exp. Points'), (120, 8, 56, 'Level Up'))
+	pink_2 = ((16, 64, 16, 'No.'), (32, 64, 96, 'Nick'), (44, 64, 96, '/Clodsire'), (84, 64, 40, 'ID No.'), (104, 8, 56, 'Exp. Points'))
+	ability = lambda name, lines: [(104, 8, 120, name)] + [(top, 8, 144, line) for top, line in zip((120, 132), lines)]
+	blue, blue_2 = (*STATS, *ability('Vital Spirit', vital_spirit)), (*STATS, *ability('Water Absorb', water_absorb))
+	def moves(*names):
+		return [(16 + 20 * i, 64, 96, name) for i, (name, _) in enumerate(names)] + [
+			(24 + 20 * i, 120, 16, f'{pp:2}'.strip(), True) for i, (_, pp) in enumerate(names) if pp]
+	first = (LONG_MOVE, 1), ('Headbutt', 2), (LONG_MOVE, 3), ('Surf', 4)
+	green = (*moves(*first), *ability(LONG_ITEM, leftovers))
+	green_2 = (*moves(('Tackle', 5), ('-', 0), ('-', 0), ('-', 0)), *ability('No held item', no_item))
+	orange = ((16, 64, 88, 'Nature/'), (28, 72, 88, 'Hardy'), (48, 64, 88, 'Character/'), (60, 72, 88, 'Takes plenty of'), (72, 72, 88, 'siestas'),
+		(112, 8, 144, 'Morning from an Egg'), (132, 8, 144, 'Celadon University'))
+	orange_2 = ((28, 72, 88, 'Hardy'), (60, 72, 88, 'Mischievous'), (72, 72, 88, ''), (112, 8, 40, 'Night at'), (112, 56, 16, '98', True),
+		(132, 8, 144, 'New Bark Town'))
+	egg = ((16, 64, 96, 'No. ???'), (32, 64, 96, 'Egg'), (72, 64, 96, 'OT/ ?????'), (84, 64, 96, 'ID No. ?????'),
+		(104, 8, 144, "It's making sounds inside."), (116, 8, 144, "It's going to hatch soon!"))
+
+	game.press('start', after=60)
+	game.choose('Digimon')
+	game.tick(90)
+	party = game.screen_text()
+	font = bytes(game.boy.memory[0, 0x8800:0x9000])
+	game.press('a', after=40)
+	game.choose('Summary')
+	game.tick(300)  # until the picture stops moving, which can take turns with the page
+	check_page(game, 'pink', *pink)
+	for button, label, wanted in (('right', 'blue', blue), ('right', 'green', green), ('right', 'orange', orange), ('right', 'pink again', pink),
+			('down', 'pink 2', pink_2), ('right', 'blue 2', blue_2), ('right', 'green 2', green_2), ('right', 'orange 2', orange_2),
+			('up', 'orange 1', orange), ('left', 'green 1', green), ('down', 'green 2', green_2), ('left', 'blue 2', blue_2), ('up', 'blue 1', blue),
+			('left', 'pink 1', pink), ('down', 'pink 2', pink_2), ('down', 'egg', egg), ('up', 'pink after the egg', pink_2), ('up', 'pink', pink)):
+		turn_page(game, button, label, *wanted)
+
+	# The details of each move, and moving one
+	game.press('right', after=60)
+	game.press('right', after=60)
+	turn_page(game, 'a', 'details', *moves(*first), (120, 8, 144, 'Cuts using claws, scythes, etc.'))
+	turn_page(game, 'down', 'details 2', *moves(*first))
+	game.press('a', after=30)
+	turn_page(game, 'down', 'details 3', *moves(*first))
+	turn_page(game, 'down', 'details 4', *moves(*first))
+	swapped = (LONG_MOVE, 1), ('Surf', 4), (LONG_MOVE, 3), ('Headbutt', 2)
+	turn_page(game, 'a', 'swapped', *moves(*swapped))
+	turn_page(game, 'b', 'item again', *moves(*swapped), *ability(LONG_ITEM, leftovers))
+	game.press('b', after=150)
+	if game.screen_text() != party:
+		game.record.error('missing', f'the party is not the same: {game.screen_text()}', game.boy.screen.image)
+	if bytes(game.boy.memory[0, 0x8800:0x9000]) != font:
+		game.record.error('missing', 'the regular font has not come back', game.boy.screen.image)
+	game.leave()
+	return ()
+
+
+def summary_elsewhere(game):
+	"""The summary during a battle and from Bill's PC, which both have to look the same after it."""
+	game.add('MAGMORTAR', 50, ['CUT', 'HEADBUTT', 'BITE', 'SURF'], Personality=3 << 5)
+	game.add('CLODSIRE', 50, ['TACKLE'], Personality=2 << 5)
+	def visit(before, what):
+		game.choose('Summary')
+		game.tick(300)
+		check_page(game, what, (32, 64, 96, 'Magmortar'), (104, 8, 56, 'Exp. Points'))
+		turn_page(game, 'right', f'{what}, blue', *STATS, (104, 8, 120, 'Vital Spirit'))
+		turn_page(game, 'right', f'{what}, green', (16, 64, 96, 'Cut'), (76, 64, 96, 'Surf'), (104, 8, 120, 'No held item'))
+		turn_page(game, 'down', f'{what}, next', (16, 64, 96, 'Tackle'), (36, 64, 96, '-'))
+		turn_page(game, 'up', f'{what}, back', (16, 64, 96, 'Cut'), (76, 64, 96, 'Surf'))
+		game.press('b', after=150)
+		if game.screen_text()[:BOX_TOP] != before:
+			game.record.error('missing', f'{what} is not the same: {game.screen_text()} after {before}', game.boy.screen.image)
+	game.fight('NYOKOMON', 5, ['GROWL'])
+	game.battle_menu('Bag')  # which comes back to the same text as later
+	game.tick(90)
+	game.press('b', after=90)
+	battle = game.screen_text()[:4]
+	game.battle_menu('PkMn')
+	game.tick(90)
+	party = game.screen_text()[:BOX_TOP]
+	game.press('a', after=40)
+	visit(party, 'the party in battle')
+	game.press('b', after=120)
+	game.snap('battle')
+	if game.screen_text()[:4] != battle:
+		game.record.error('missing', f'the battle is not the same: {game.screen_text()}', game.boy.screen.image)
+	game.battle_menu('Run')
+	game.mash(game.ended)
+	game.tick(60)
+
+	game.script('opentext', ('callasm', game.sym['PokemonCenterPC']), 'closetext')
+	game.mash(lambda: game.cursor_at('Bill'), what='the list of PCs')
+	game.press('a', after=60)
+	game.on_pc = True
+	game.mash(lambda: not game.box, what="Bill's PC")
+	game.tick(200)
+	game.press('down', 'left', 'down', 'right', after=60)
+	game.tick(120)
+	pc = game.screen_text()[:BOX_TOP]
+	game.press('a', after=60)
+	visit(pc, "Bill's PC")
+	for _ in range(6):
+		if game.ended():
+			break
+		game.press('b', after=90)
+		if game.cursor_at('Yes'):
+			game.press('down', after=10)
+			game.press('a', after=90)
+	game.wait(game.ended, what='the map')
+	game.on_pc = False
+	return 'Choose a Digimon.',
+
+
+def check_moves(game, label, name, *wanted):
+	"""The moves that are listed, each with its PP beside it, below one heading."""
+	rows, pixels = game.screen_text(), game.boy.screen.ndarray[:, :, 1] < 100
+	game.snap(label)
+	if name not in rows[1]:
+		game.record.error('missing name', f'{label}: {name} in {rows[1]!r}', game.boy.screen.image)
+	if read_at(game, 16, 128, 16) != 'PP' or sum(row.count('PP') for row in rows) != 1:
+		game.record.error('wrong text', f'{label}: not one heading in {rows}', game.boy.screen.image)
+	for i, (move, pp) in enumerate(wanted):
+		top = 24 + 16 * i
+		found = read_at(game, top, 16, 88), read_at(game, top, 112, 40, True)
+		if found != (move, pp.strip()):
+			game.record.error('wrong text', f'{label}: {found} instead of {move} {pp}', game.boy.screen.image)
+		if pp != '--' and pixels[top:top + 8, 112:120].any() != pp[0].isdigit():
+			game.record.error('wrong text', f'{label}: the PP of {move} is not in line', game.boy.screen.image)
+		if pixels[top:top + 8, 104:112].any():
+			game.record.error('wrong text', f'{label}: no gap between {move} and its PP', game.boy.screen.image)
+		if i < 3 and pixels[top + 8:top + 16, 16:152].any():
+			game.record.error('wrong text', f'{label}: something is below {move}', game.boy.screen.image)
+
+
+def move_screens(game):
+	"""Picking a move to learn again, to forget for another one, and to delete."""
+	for name in 'Cut', 'Leer', 'Dragon Rage':
+		game.names[name] = LONG_MOVE
+	game.add('KIMERAMON', 40, ['CUT', 'SURF', 'HEADBUTT', 'WATERFALL'], PP=(1, 2, 3, 4))
+	game.add('MAGMORTAR', 50, ['CUT', 'BITE'], PP=(1, 2))
+	known = (LONG_MOVE, ' 1/30'), ('Surf', ' 2/15'), ('Headbutt', ' 3/15'), ('Waterfall', ' 4/15')
+	old = ('Scratch', '35/35'), (LONG_MOVE, '30/30'), (LONG_MOVE, '10/10'), ('Bite', '25/25')
+	game.script('opentext', ('setval', 0), game.special('Special_MoveTutor'), 'closetext')
+	game.wait(lambda: game.cursor_at('Kimeramon'), what='the party')
+	game.tick(30)
+	party = game.screen_text()[:BOX_TOP]
+	game.press('a')
+	game.wait(lambda: game.cursor_at('Scratch'), what='the moves to learn')
+	game.tick(20)
+	check_moves(game, 'to learn', 'Kimeramon', *old)
+	for _ in range(4):
+		game.press('down', after=20)
+	game.tick(20)
+	check_moves(game, 'further down', 'Kimeramon', *old[1:])
+	game.press('up', 'up', 'up', 'up', after=20)
+	game.tick(20)
+	check_moves(game, 'back up', 'Kimeramon', *old)
+	game.press('down', after=20)
+	game.press('a')
+	game.mash(lambda: game.cursor_at('Yes'), what='the question')
+	game.press('a')
+	game.mash(lambda: game.cursor_at(LONG_MOVE), what='the moves to forget')
+	game.tick(30)
+	check_moves(game, 'to forget', 'Kimeramon', *known)
+	for _ in range(4):
+		game.press('down', after=20)
+	game.tick(20)
+	check_moves(game, 'the new one', 'Kimeramon', *known[1:], (LONG_MOVE, '30/30'))
+	game.press('b', after=8)
+	game.mash(lambda: game.cursor_at('Yes'), what='the question')
+	game.press('a')
+	game.mash(lambda: game.cursor_at('Kimeramon') or game.ended(), what='the end')
+	game.tick(60)
+	if not game.ended():
+		if game.screen_text()[:BOX_TOP] != party:
+			game.record.error('missing', f'the party is not the same: {game.screen_text()}', game.boy.screen.image)
+		game.press('b')
+		game.wait(game.ended, what='the map')
+	game.tick(60)
+
+	game.script('opentext', game.special('MoveDeletion'), 'waitbutton', 'closetext')
+	game.mash(lambda: game.cursor_at('Kimeramon'), what='the party')
+	game.tick(30)
+	game.choose('Magmortar')
+	game.mash(lambda: game.cursor_at(LONG_MOVE), what='the moves to delete')
+	game.tick(30)
+	check_moves(game, 'to delete', 'Magmortar', (LONG_MOVE, ' 1/30'), ('Bite', ' 2/25'), ('-', '--'), ('-', '--'))
+	game.choose('Bite')
+	game.mash(lambda: game.cursor_at('Yes'), what='the question')
+	game.press('a')
+	game.mash(game.ended)
+	game.names.clear()
+	return 'Which move should be forgotten?', 'make it forget Bite?', 'did not learn Leer.'
+
+
 def moves(game):
 	"""The move list: with long names, other orders, messages and empty rows, and on top of another menu."""
 	game.names.update({'Scratch': 'Transcendent Sword', 'Gust': 'Transcendent Sword'})
@@ -2508,14 +2761,14 @@ def screens(game):
 	return 'Choose a Digimon.', 'Back on the map, safe and sound.',
 
 
-SCENARIOS = [intro, speeds, paragraphs, sign, yes_no, mart, items, phone, pokegear, pc, save, start_menu, short_start_menu, script_menus, pc_menus, submenus, yes_no_screens, egg, bag, digimentals, lists, long_lists, item_pc, long_item_pc, mailbox, main_menu, reset_clock, clock, card, naming, cases, apricorns, fruit_trees, moves, party, long_party, summary, wild, win, faint, trainer, large_pictures, picture,
+SCENARIOS = [intro, speeds, paragraphs, sign, yes_no, mart, items, phone, pokegear, pc, save, start_menu, short_start_menu, script_menus, pc_menus, submenus, yes_no_screens, egg, bag, digimentals, lists, long_lists, item_pc, long_item_pc, mailbox, main_menu, reset_clock, clock, card, naming, cases, apricorns, fruit_trees, moves, party, long_party, summary, summary_pages, summary_elsewhere, move_screens, wild, win, faint, trainer, large_pictures, picture,
 	center, screens]
 
 
 def run(game, scenario, delay=0):
 	"""Play one scenario and check that the map is as it was."""
 	record = game.record = Record()
-	game.on_card = False
+	game.on_card = game.on_pc = False
 	if scenario is intro:
 		record = game.record = game.intro
 	game.load()

@@ -35,8 +35,6 @@ DEF NO_TILE  EQU $ce ; to $cf
 	const NARROW_CELLS   ; draw whole strings before showing them in narrow cells
 	const NARROW_REDRAWN ; go through letters that are already on the message box lines
 
-DEF NARROW_SUMMARY_TILE EQU $d1 ; to $f4, for descriptions on the summary screen
-
 ; The cursor of a list is right beside the picture, and names go from there to the
 ; edge of the screen.
 DEF NARROW_LIST_X EQU 5
@@ -117,6 +115,21 @@ DEF CLOCK_LABEL_TILE      EQU $00 ; to $0f
 DEF MAIN_MENU_LABEL_TILE  EQU $00 ; to $2d
 DEF RESET_CLOCK_DAY_TILE  EQU $30 ; to $3b
 DEF MAIN_MENU_LABEL_CELLS EQU 7
+
+; For the screen that lists the moves of a Digimon. Names stay on screen until the ones that
+; replace them have been drawn, so there are two sets of tiles for them.
+DEF MOVE_SCREEN_CELLS          EQU 11
+DEF MOVE_SCREEN_TILE           EQU $00 ; to $2b
+DEF MOVE_SCREEN_TILE_2         EQU MOVE_SCREEN_TILE + 4 * MOVE_SCREEN_CELLS ; to $57
+DEF MOVE_SCREEN_NICKNAME_TILE  EQU MOVE_SCREEN_TILE_2 + 4 * MOVE_SCREEN_CELLS ; to $5f
+DEF MOVE_SCREEN_NICKNAME_CELLS EQU 8
+DEF MOVE_SCREEN_PP_TILE        EQU MOVE_SCREEN_NICKNAME_TILE + MOVE_SCREEN_NICKNAME_CELLS ; to $61
+DEF MOVE_SCREEN_PP_CELLS       EQU 2
+	assert MOVE_SCREEN_PP_TILE + MOVE_SCREEN_PP_CELLS <= ' ' ; this one has to be blank
+; Columns. The numbers go up to the border, and have a free cell between them and the names.
+DEF MOVE_SCREEN_NAME_X         EQU 2
+DEF MOVE_SCREEN_PP_X           EQU 14
+	assert MOVE_SCREEN_NAME_X + MOVE_SCREEN_CELLS < MOVE_SCREEN_PP_X
 
 ; For lists on top of the party.
 DEF PARTY_LIST_LABEL_TILE EQU $80 ; to $b0

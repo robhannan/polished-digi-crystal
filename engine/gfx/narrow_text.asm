@@ -31,15 +31,14 @@ GetNarrowTileBase:
 
 GetDescriptionTileBase:
 ; Return the first of the two sets of tiles for a description at hl in a and b.
-; Only the summary screen has those at rows 15 and 17. The picture beside them keeps
-; moving, so their tiles have to come after the animation frames of any Pokémon.
+; Only the summary screen has those at rows 15 and 17.
 	ld a, l
 	cp LOW(wTilemap + 15 * SCREEN_WIDTH + 1)
 	jr z, .summary
 	cp LOW(wTilemap + 17 * SCREEN_WIDTH + 1)
 	jr nz, GetNarrowTileBase
 .summary
-	ld a, NARROW_SUMMARY_TILE
+	ld a, SUMMARY_TILE_DESCRIPTION
 	ld b, a
 	ret
 
@@ -1125,7 +1124,7 @@ _FinishNarrowDescription::
 .got_first_line
 	push hl
 	call GetDescriptionTileBase
-	cp NARROW_SUMMARY_TILE
+	cp SUMMARY_TILE_DESCRIPTION
 	jr z, .summary
 	; The text that this replaces might still be on screen. Copying a tile takes a
 	; scanline, so finish that before the lines are drawn, or start after them.
@@ -1151,41 +1150,75 @@ _FinishNarrowDescription::
 	jmp PopBCDEHL
 
 .summary
-; The summary screen needs its LCD interrupts on time, but copying tiles delays them.
-; The last ones before the text are at scanlines 91 and 127, which isn't enough time
-; for every tile, so copy the last 16 during VBlank, just before that.
-.wait_vblank
-	ldh a, [rLY]
-	cp 17 * TILE_WIDTH
-	jr c, .wait_vblank
-	ld a, NARROW_SUMMARY_TILE + TEXTBOX_INNERW * 2 - 16
-	ld de, wNarrowCellTiles + (TEXTBOX_INNERW * 2 - 16) * TILE_1BPP_SIZE
-	ld c, 16
-	call .UploadSummaryTiles
-.wait_interrupts
-	ldh a, [rLY]
-	cp 92
-	jr c, .wait_interrupts
-	cp 127 - (TEXTBOX_INNERW * 2 - 16) - 4
-	jr nc, .wait_interrupts
-	ld a, NARROW_SUMMARY_TILE
-	ld de, wNarrowCellTiles
-	ld c, TEXTBOX_INNERW * 2 - 16
-	call .UploadSummaryTiles
-	jr .uploaded
+	lb bc, SUMMARY_TILE_DESCRIPTION, SUMMARY_CELLS_DESCRIPTION
+	call FinishSummaryString
+	; The tiles are in bank 0 there, where no other text needs letters.
+	pop hl
+	ld de, NARROW_TILEMAP_TO_ATTRMAP
+	add hl, de
+	call .ResetBank
+	ld de, SCREEN_WIDTH * 2 - TEXTBOX_INNERW
+	add hl, de
+	call .ResetBank
+	jr .done
 
-.UploadSummaryTiles:
-	ld b, a
+.ResetBank:
+	ld c, TEXTBOX_INNERW
+.reset_bank
+	res B_BG_BANK1, [hl]
+	inc hl
+	dec c
+	jr nz, .reset_bank
+	ret
+
+FinishSummaryString::
+; Keep what has been drawn for c cells with tiles from b onwards in wSummaryScreenTiles
+; until the summary screen replaces the last page.
+	push hl
+	push de
+	push bc
+	xor a
+	ld [wNarrowTextEnabled], a
+	ld hl, wSummaryScreenNewText
+	ld a, b
+	cp SUMMARY_TILE_SIDE_TEXT
+	jr c, .bottom
+	set SUMMARY_NEW_SIDE_TEXT_F, [hl]
+	jr .got_panel
+.bottom
+	set SUMMARY_NEW_TEXT_F, [hl]
+.got_panel
+	; hl = wSummaryScreenTiles + (b - $80) * TILE_SIZE
+	swap a
+	ld l, a
+	and $f
+	ld h, a
+	xor l
+	ld l, a
+	ld a, h
+	assert LOW(wSummaryScreenTiles) == 0
+	add HIGH(wSummaryScreenTiles) - 8
+	ld h, a
 	ldh a, [rWBK]
 	push af
-	ld a, BANK(wNarrowCellTiles)
+	ld a, BANK(wSummaryScreenTiles)
+	assert BANK(wSummaryScreenTiles) == BANK(wNarrowCellTiles)
 	ldh [rWBK], a
-	ld a, b
-	ld b, 1
-	call UploadNarrowTilesToBank
+	ld de, wNarrowCellTiles
+.tile
+	ld b, TILE_1BPP_SIZE
+.row
+	ld a, [de]
+	inc de
+	ld [hli], a
+	ld [hli], a
+	dec b
+	jr nz, .row
+	dec c
+	jr nz, .tile
 	pop af
 	ldh [rWBK], a
-	ret
+	jmp PopBCDEHL
 
 CheckDescriptionBox::
 ; Return z if there is a message box with cells for a description.
@@ -1229,44 +1262,6 @@ CheckNarrowDescription:
 
 .no
 	or 1
-	ret
-
-UpdateNarrowDescriptionCells::
-; Give both lines at hl the attributes that go with their tiles.
-	call .Row
-	ld de, SCREEN_WIDTH * 2
-	add hl, de
-.Row:
-	push hl
-	call GetDescriptionTileBase
-	cp [hl]
-	jr z, .check
-	add TEXTBOX_INNERW
-.check
-	ld c, TEXTBOX_INNERW
-.check_loop
-	cp [hl]
-	ld b, 0
-	jr nz, .got_bank
-	inc hl
-	inc a
-	dec c
-	jr nz, .check_loop
-	ld b, BG_BANK1
-.got_bank
-	pop hl
-	push hl
-	ld de, NARROW_TILEMAP_TO_ATTRMAP
-	add hl, de
-	ld c, TEXTBOX_INNERW
-.loop
-	ld a, [hl]
-	and ~BG_BANK1
-	or b
-	ld [hli], a
-	dec c
-	jr nz, .loop
-	pop hl
 	ret
 
 StartMenuString::

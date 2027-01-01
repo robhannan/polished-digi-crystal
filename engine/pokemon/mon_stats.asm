@@ -79,13 +79,6 @@ PrintTempMonStats:
 ; Print wTempMon's stats at hl, with spacing bc.
 	push bc
 	push hl
-	ld de, MostStatNames
-	rst PlaceString
-	pop hl
-	pop bc
-
-	push bc
-	push hl
 	push hl
 	ld a, [wTempMonNature]
 	ld b, a
@@ -120,9 +113,8 @@ endr
 	ret
 
 AllStatNames:
-	db   "Health<NEXT>"
-MostStatNames:
-	db   "Attack"
+	db   "Health"
+	next "Attack"
 	next "Defense"
 	next "Sp.Atk"
 	next "Sp.Def"
@@ -487,6 +479,9 @@ ListMovePP:
 	inc hl
 	inc hl
 	inc hl
+	; fallthrough
+ListMovePPNumbers:
+; Print the current and maximum PP of each move in wTempMonMoves, from hl downwards.
 	ld d, h
 	ld e, l
 	ld hl, wTempMonMoves
@@ -970,51 +965,4 @@ GetStatusConditionIndex:
 	inc a ; 2
 .psn
 	inc a ; 1
-	ret
-
-ListMoves:
-; List moves at hl, spaced every [wListMovesLineSpacing] tiles.
-	ld de, wListMoves_MoveIndicesBuffer
-	ld b, $0
-.moves_loop
-	ld a, [de]
-	inc de
-	and a
-	jr z, .no_more_moves
-	push de
-	push hl
-	push bc
-	ld [wNamedObjectIndex], a
-	call GetMoveName
-	rst PlaceString
-	pop bc
-	ld a, b
-	ld [wNumMoves], a
-	inc b
-	pop hl
-	push bc
-	ld a, [wListMovesLineSpacing]
-	ld c, a
-	ld b, 0
-	add hl, bc
-	pop bc
-	pop de
-	ld a, b
-	cp NUM_MOVES
-	ret z
-	jr .moves_loop
-
-.no_more_moves
-	ld a, b
-.nonmove_loop
-	push af
-	ld [hl], '-'
-	ld a, [wListMovesLineSpacing]
-	ld c, a
-	ld b, 0
-	add hl, bc
-	pop af
-	inc a
-	cp NUM_MOVES
-	jr nz, .nonmove_loop
 	ret

@@ -375,6 +375,22 @@ def check_labels(font):
 				problems.append(f'{path}: {label} does not fit in {room} cells')
 
 
+def check_evo_texts(font):
+	"""Both lines on the Evo page of the Digivice have room for the widest names."""
+	path = 'data/pokedex_evo.asm'
+	cells = int(re.search(r'^DEF EVO_TEXT_CELLS EQU (\d+)', read('engine/pokedex/evo.asm'), re.M)[1])
+	length = int(re.search(r'^DEF EVO_TEXT_LENGTH EQU (\d+)', read('constants/pokedex_constants.asm'), re.M)[1])
+	species = font.widest(re.findall(r'rawchar "([^"@]+)@*"', read('data/pokemon/names.asm')))
+	fill = {'EVOTEXT_LEVEL': '60', 'EVOTEXT_WINS': '100', 'EVOTEXT_NAME': species, 'EVOTEXT_MEMBER': species}
+	lines = re.findall(r'^\.\w+: db (.*@")$', read(path), re.M)
+	if not lines:
+		problems.append(f'{path}: no texts found')
+	for line in lines:
+		text = ''.join(quoted or fill[name] for quoted, name in re.findall(r'"([^"]*)"|(\w+)', line)).rstrip('@')
+		if font.width(text) - 1 > cells * 8 or len(text) >= length:
+			problems.append(f'{path}: {text} does not fit in {cells} cells')
+
+
 def check_yes_no(font):
 	"""Every style of the regular font has the same narrow words in place of some letters."""
 	constants = read('constants/text_constants.asm')
@@ -537,6 +553,119 @@ def check_menus(font):
 	check('the party', 'SCREEN', field[:4] + ['Summary', 'Switch', 'Item', 'DNA'])
 
 
+def check_summary(font, species):
+	"""Every text on the summary screen has room in its cells, and those of a page are all different tiles."""
+	path, folder = 'constants/summary_constants.asm', 'engine/pokemon/summary/'
+	constants = {'TEXTBOX_INNERW': 18, 'NUM_MOVES': 4}
+	value = lambda text: eval(re.sub(r'\$(?=[0-9A-Fa-f])', '0x', text), {}, constants)
+	pages, page, used = [], None, 0
+	for line in read(path).splitlines():
+		if match := re.match(r'DEF (SUMMARY_\w+) +EQU +([^;%]+)$', line.split(' ;')[0]):
+			constants[match[1]] = value(match[2])
+		elif match := re.match(r'\trsset ([^;]+)', line):
+			start = '_RS' not in match[1]
+			constants['_RS'] = value(match[1])
+			if start:
+				page = {}
+				pages.append((constants['_RS'], page))
+		elif match := re.match(r'\tsummary_cells (\w+), (.+)', line):
+			constants[f'SUMMARY_CELLS_{match[1]}'] = page[match[1]] = value(match[2])
+			constants[f'SUMMARY_TILE_{match[1]}'] = constants['_RS']
+			constants['_RS'] += page[match[1]]
+		elif match := re.match(r'\tend_summary_page (.+)', line):
+			used += 1
+			if constants['_RS'] > value(match[1]) or constants['_RS'] > 0x100:
+				problems.append(f'{path}: too much text on the page with {", ".join(page)}')
+	if used != len(pages) or not pages:
+		problems.append(f'{path}: {len(pages)} pages start, but {used} end')
+	cells = {name: count for _, page in pages for name, count in page.items()}
+	files = {name: read(f'{folder}{name}_page.asm') for name in ('pink', 'blue', 'green', 'orange', 'egg')}
+	# No letter may be left that isn't in one of these, because the text has taken its tile.
+	taken = range(constants['SUMMARY_TILE_TEXT'], constants['SUMMARY_TILE_TEXT'] + constants['SUMMARY_TEXT_TILES'])
+	for name, text in [*files.items(), ('screen', read('engine/pokemon/summary_screen.asm'))]:
+		for char in re.findall(r"'([^']+)'", re.sub(r';.*', '', text)):
+			if font.ids.get(char, 0) in taken:
+				problems.append(f'summary, {name}: {char!r} is no longer in the font')
+
+	def strings(page, label):
+		found = re.search(rf'^\.{label}:?\n?((?:\t(?:db|next1?)? *"[^"]*"\n)+|\tdb +"[^"]*"\n)', files[page], re.M)
+		if not found:
+			problems.append(f'summary, {page}: no string {label}')
+			return ['']
+		return [string.rstrip('@') for string in QUOTED.findall(found[1])]
+
+	names = lambda path, start='li': re.findall(rf'^(?:\w+: +)?\t? *{start} +"([^"@]*)@?"', read(path), re.M)
+	one = lambda page, label: strings(page, label)[0]
+	nickname = 'W' * 10
+	natures = re.findall(r'^\.\w+: +db "([\w-]+)@"', read('data/natures.asm'), re.M)
+	character = re.findall(r'"([^"]*?)@?"', read('data/characteristics.asm'))
+	landmarks = re.findall(r'rawchar "([^"@]*)@"', read('data/maps/landmarks.asm'))
+	times = re.findall(r'^(?:NITE|MORN|DAY|EVE)_String: +db "([^"]*)@"', read('engine/rtc/timeset.asm'), re.M)
+	level = one('orange', 'str_level')
+	texts = {
+		'NUMBER_LABEL': [one('pink', 'NumberStr')],
+		'NICKNAME': [nickname],
+		'SPECIES': [one('pink', 'SpeciesStr') + species],
+		'OT': [one('pink', 'OTStr') + nickname, one('pink', 'Rental_OT')],
+		'ID_LABEL': [one('pink', 'IDStr')],
+		'EXP_LABEL': [one('pink', 'ExpPointStr')],
+		'LEVEL_UP_LABEL': [one('pink', 'LevelUpStr')],
+		'TO_LABEL': [one('pink', 'ToStr')],
+		'HP_LABEL': [one('blue', 'HPString')],
+		'STAT_LABELS': strings('blue', 'StatStrings'),
+		'NAME': [*names('data/abilities/names.asm', 'rawchar'), *names('data/items/names.asm'), *PLANNED[112], one('green', 'NoHeldItemString')],
+		'MOVES': [*names('data/moves/names.asm'), MOVE, one('green', 'NoMoveString')],
+		'NATURE_LABEL': [one('orange', 'NatureString')],
+		'NATURE': natures,
+		'CHARACTER_LABEL': [one('orange', 'CharacterString')],
+		'CHARACTER': character,
+		'MET': [time + how for time in times for how in (one('orange', 'str_hatched'), one('orange', 'str_traded'))],
+		'LOCATION': [*landmarks, one('orange', 'battle_factory'), one('orange', 'event')],
+		'EGG_NUMBER': [one('egg', 'NoString')],
+		'EGG_NAME': [one('egg', 'EggString')],
+		'EGG_OT': [one('egg', 'OTString')],
+		'EGG_ID': [one('egg', 'IDString')],
+		'EGG_STATUS': [line for label in ('Soon', 'Close', 'MoreTime', 'ALotMoreTime') for line in strings('egg', f'{label}String')],
+	}
+	for name in cells.keys() ^ {*texts, 'DESCRIPTION'}:
+		problems.append(f'{path}: {name} is not checked, or has no cells')
+	if min(len(character), len(landmarks), len(names('data/abilities/names.asm', 'rawchar'))) < 30 or len(natures) != 26 or len(times) != 4:
+		problems.append('the names on the summary screen were not found')
+	if len(texts['STAT_LABELS']) != 5 or len(texts['EGG_STATUS']) != 8:
+		problems.append('the labels on the summary screen were not found')
+	for name, found in texts.items():
+		for text in found:
+			if font.width(text) - 1 > cells.get(name, 0) * 8:
+				problems.append(f'summary: {text} does not fit in the {cells.get(name)} cells of {name}')
+	for time in times:  # then the level in the regular font
+		if -(-font.width(time + level) // 8) + 4 > cells['MET']:
+			problems.append(f'summary: no room for the level after {time + level}')
+
+
+def check_move_screen(font):
+	"""Moves, and the nickname above them, have room on the screen that lists them, each in tiles of their own."""
+	found = re.findall(r'^DEF MOVE_SCREEN_(\w+) +EQU +([^;\n]+)', read('constants/text_constants.asm'), re.M)
+	sizes = {}
+	for name, value in found:
+		sizes[name] = eval(value.replace('$', '0x').replace('MOVE_SCREEN_', ''), {}, sizes)
+	sets = [(sizes[name], count) for name, count in
+		(('TILE', 4 * sizes['CELLS']), ('TILE_2', 4 * sizes['CELLS']), ('NICKNAME_TILE', sizes['NICKNAME_CELLS']), ('PP_TILE', sizes['PP_CELLS']))]
+	for (first, count), (after, _) in zip(sets, [*sets[1:], (font.ids[' '], 1)]):
+		if first + count > after:
+			problems.append(f'move screen: the tiles from ${first:02x} overlap those from ${after:02x}')
+	if sizes['NAME_X'] + sizes['CELLS'] >= sizes['PP_X']:
+		problems.append('move screen: names can touch the PP beside them')
+	if sizes['PP_X'] + len('12/30') > 19:
+		problems.append('move screen: the PP is on top of the border')
+	moves = re.findall(r'^\tli "([^"@]*)', read('data/moves/names.asm'), re.M)
+	heading = re.search(r'^String_PP:\n\tdb "([^"@]*)@"', read('engine/pokemon/mon_menu.asm'), re.M)[1]
+	if len(moves) < 250:
+		problems.append('the names of the moves were not found')
+	for text, cells in [*((move, sizes['CELLS']) for move in [*moves, MOVE]), ('W' * 10, sizes['NICKNAME_CELLS']), (heading, sizes['PP_CELLS'])]:
+		if font.width(text) - 1 > cells * 8:
+			problems.append(f'move screen: {text} does not fit in {cells} cells')
+
+
 def check_map_tiles():
 	"""No map may show the tiles that boxes on top of it use."""
 	constants, shown, has_pc, rooms = read('constants/text_constants.asm'), {}, set(), set()
@@ -597,10 +726,13 @@ def find_problems(font, strict=False):
 	check_descriptions(font)
 	check_lists(font)
 	check_labels(font)
+	check_evo_texts(font)
 	check_yes_no(font)
 	check_lost_letters()
 	check_start_menu(font)
 	check_menus(font)
+	check_summary(font, species)
+	check_move_screen(font)
 	check_map_tiles()
 
 	widest = sorted(checker.done.items(), key=lambda item: (-item[1], item[0]))

@@ -210,6 +210,7 @@ SECTION "Pokedex", ROMX
 INCLUDE "engine/pokedex/area.asm"
 INCLUDE "engine/pokedex/lcd.asm"
 INCLUDE "engine/pokedex/pokedex.asm"
+INCLUDE "engine/pokedex/evo.asm"
 INCLUDE "engine/pokedex/unown_dex.asm"
 
 

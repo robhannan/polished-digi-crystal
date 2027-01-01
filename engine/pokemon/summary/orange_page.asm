@@ -1,8 +1,7 @@
 SummaryScreen_OrangePage:
 	ld a, SUMMARY_TILE_OAM_MET_TITLE
 	call SummaryScreen_UpdateTabTitle
-	call .TN_PrintToD
-	call .TN_PrintLV
+	call .TN_PrintMet
 	call .TN_PrintLocation
 	ld a, [wTextboxFlags]
 	set USE_BG_MAP_WIDTH_F, a
@@ -20,15 +19,23 @@ SummaryScreen_OrangePage:
 .PlaceNatureInfo:
 	ld de, .NatureString
 	hlbgcoord 0, 0, wSummaryScreenWindowBuffer
-	rst PlaceString
+	summary_text NATURE_LABEL
+	call SummaryScreen_PlaceText
 	ld de, .CharacterString
 	hlbgcoord 0, 2, wSummaryScreenWindowBuffer
-	rst PlaceString
+	summary_text CHARACTER_LABEL
+	call SummaryScreen_PlaceText
+	hlbgcoord 1, 1, wSummaryScreenWindowBuffer
+	summary_text NATURE
+	call SummaryScreen_StartText
+	push hl
 	ld a, [wTempMonNature]
 	ld b, a
 	call GetNature
-	hlbgcoord 1, 1, wSummaryScreenWindowBuffer
+	pop hl
 	farcall PrintNature
+	summary_text NATURE
+	call SummaryScreen_FinishText
 
 	ld hl, .OrangePalettes
 	ld bc, 1 palettes
@@ -49,11 +56,6 @@ INCLUDE "gfx/stats/orange_page.pal"
 .CharacterString:
 	db "Character/@"
 
-.TN_PrintToD:
-	hlcoord 1, 14
-	ld a, [wTempMonCaughtTime]
-	farjp PlaceCaughtTimeOfDayString
-
 .TN_PrintLocation:
 	farcall BT_InRentalMode
 	ld de, .battle_factory
@@ -69,22 +71,52 @@ INCLUDE "gfx/stats/orange_page.pal"
 	ld de, wStringBuffer1
 .print
 	hlcoord 1, 17
-	rst PlaceString
-	ret
+	summary_text LOCATION
+	jmp SummaryScreen_PlaceText
 
 .battle_factory
 	db "Battle Factory@"
 
 .event
-	db "Event #mon@"
+	db "Event Digimon@"
 
-.TN_PrintLV:
+.TN_PrintMet:
+	hlcoord 1, 14
+	summary_text MET
+	call SummaryScreen_StartText
+	push bc
+	push hl
+	ld a, [wTempMonCaughtTime]
+	farcall PlaceCaughtTimeOfDayString
+	pop hl
+	push hl
+	call .PrintHow
+	pop hl
+	pop bc
+	call SummaryScreen_FinishText
 	ld a, [wTempMonCaughtLevel]
-; inherit coordinate from TN_PrintToD
-	ld h, b
-	ld l, c
-	inc hl
-;	hlcoord = 11, 9
+	and a
+	ret z
+	inc a
+	ret z
+	; The level goes in the next cells, in the regular font.
+	ld a, [wNarrowCellX]
+	add TILE_WIDTH - 1
+	rrca
+	rrca
+	rrca
+	and %11111
+	ld c, a
+	ld b, 0
+	add hl, bc
+	ld a, '<LV>'
+	ld [hli], a
+	ld de, wSummaryCaughtLevel
+	lb bc, PRINTNUM_LEFTALIGN | 1, 3
+	jmp PrintNum
+
+.PrintHow:
+	ld a, [wTempMonCaughtLevel]
 	inc a
 	jr z, .hatched
 	dec a
@@ -92,12 +124,7 @@ INCLUDE "gfx/stats/orange_page.pal"
 	ld [wSummaryCaughtLevel], a
 	ld de, .str_level
 	rst PlaceString
-	ld h, b
-	ld l, c
-;	hlcoord = 15, 9
-	ld de, wSummaryCaughtLevel
-	lb bc, PRINTNUM_LEFTALIGN | 1, 3
-	jmp PrintNum
+	ret
 .hatched
 	ld de, .str_hatched
 	rst PlaceString
@@ -108,13 +135,13 @@ INCLUDE "gfx/stats/orange_page.pal"
 	ret
 
 .str_level
-	db "at <LV>@"
+	db " at @"
 
 .str_hatched
-	db "from Egg@"
+	db " from an Egg@"
 
 .str_traded
-	db "by trade@"
+	db " by trade@"
 
 .TN_PrintCharacteristics:
 	; b = value of best DV, c = index of best DV
@@ -201,8 +228,15 @@ INCLUDE "gfx/stats/orange_page.pal"
 	ld a, [hli]
 	ld d, [hl]
 	ld e, a
+	; Place the second line first, so that the strings start on the other one.
+	hlbgcoord 1, 4, wSummaryScreenWindowBuffer
+	lb bc, SUMMARY_TILE_CHARACTER + SUMMARY_CELLS_CHARACTER, SUMMARY_CELLS_CHARACTER
+	call SummaryScreen_StartText
 	hlbgcoord 1, 3, wSummaryScreenWindowBuffer
+	summary_text CHARACTER
+	call SummaryScreen_StartText
 	rst PlaceString
-	ret
+	lb bc, SUMMARY_TILE_CHARACTER, 2 * SUMMARY_CELLS_CHARACTER
+	jmp SummaryScreen_FinishText
 
 INCLUDE "data/characteristics.asm"

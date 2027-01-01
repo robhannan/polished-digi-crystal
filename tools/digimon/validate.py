@@ -107,6 +107,29 @@ def check_stages(roster, species):
 		check(False, f'stages.asm: {name} is missing')
 
 
+def check_evo_texts():
+	"""The Digivice has a text for every way to evolve."""
+	texts = {re.sub(r'\s', '', key) for key in re.findall(r'^\tevo_text ([^,]+),', read('data/pokedex_evo.asm'), re.M)}
+	conditions = ['EVO_FRIENDLY', 'EVO_NEGLECTED', 'EVO_DAY', 'EVO_NIGHT', 'EVO_TEN_WINS']
+	routes = re.findall(r'^\tevo_data (\w+), *([^,\n]+), *([^,\n]+)(?:, *(\w+))?', read('data/pokemon/evos_attacks.asm'), re.M)
+	check(routes, 'evos_attacks.asm: no evolutions found')
+	for i, (method, value, condition, result) in enumerate(routes):
+		key = method
+		if method == 'EVOLVE_LEVEL_IF':
+			key = '+'.join(['EVOTEXT_IF'] + [name for name in conditions if name in condition])
+		elif method == 'EVOLVE_HAPPINESS':
+			key = f'EVOTEXT_HAPPINESS+{value}'
+		elif method == 'EVOLVE_STAT' and condition == 'ATK_EQ_DEF':
+			# The Digivice leaves these out
+			check(routes[i - 1] == (method, value, 'ATK_LT_DEF', result), f'evos_attacks.asm: {result} needs ATK_LT_DEF before ATK_EQ_DEF')
+			continue
+		elif method == 'EVOLVE_STAT':
+			key = f'EVOTEXT_STAT+{condition}'
+		elif method == 'EVOLVE_ITEM':
+			check(value.startswith('DIGIMENTAL_'), f'pokedex_evo.asm: {value} is not a Digimental')
+		check(key in texts, f'pokedex_evo.asm: no text for {method}, {value}, {condition}')
+
+
 def check_art():
 	for path in tracked('gfx/pokemon'):
 		if path.endswith('/back.png'):
@@ -130,6 +153,7 @@ if __name__ == '__main__':
 		check(False, problem)
 	check_species_data(roster)
 	check_stages(roster, species)
+	check_evo_texts()
 	check_art()
 	for problem in problems:
 		print(problem)

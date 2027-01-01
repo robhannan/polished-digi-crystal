@@ -205,7 +205,7 @@ _Pokedex_Area:
 	ld a, [wPokedexOAM_IsCaught]
 	and a
 	jr z, .pressed_right
-	ld hl, Pokedex_Stats
+	ld hl, Pokedex_Evo
 .switch_dex_screen
 	; Restore previous palettes.
 	push hl

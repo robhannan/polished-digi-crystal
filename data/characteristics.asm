@@ -33,133 +33,74 @@ Characteristics:
 	assert_table_length NUM_STATS * 5
 
 .Chara_HP0:
-	text  "Loves to"
-	next1 "eat"
-	done
+	db   "Loves to eat@"
 .Chara_HP1:
-	text  "Takes"
-	next1 "plenty of"
-	next1 "siestas"
-	done
+	db   "Takes plenty of"
+	next1 "siestas@"
 .Chara_HP2:
-	text  "Nods off"
-	next1 "a lot"
-	done
+	db   "Nods off a lot@"
 .Chara_HP3:
-	text  "Scatters"
-	next1 "things"
-	next1 "often"
-	done
+	db   "Scatters things"
+	next1 "often@"
 .Chara_HP4:
-	text  "Likes to"
-	next1 "relax"
-	done
+	db   "Likes to relax@"
 
 .Chara_Atk0:
-	text  "Proud of"
-	next1 "its power"
-	done
+	db   "Proud of its power@"
 .Chara_Atk1:
-	text  "Likes to"
-	next1 "thrash"
-	next1 "about"
-	done
+	db   "Likes to thrash"
+	next1 "about@"
 .Chara_Atk2:
-	text  "A little"
-	next1 "quick"
-	next1 "tempered"
-	done
+	db   "A little quick"
+	next1 "tempered@"
 .Chara_Atk3:
-	text  "Likes to"
-	next1 "fight"
-	done
+	db   "Likes to fight@"
 .Chara_Atk4:
-	text  "Quick"
-	next1 "tempered"
-	done
+	db   "Quick tempered@"
 
 .Chara_Def0:
-	text  "Sturdy"
-	next1 "body"
-	done
+	db   "Sturdy body@"
 .Chara_Def1:
-	text  "Capable of"
-	next1 "taking"
-	next1 "hits"
-	done
+	db   "Capable of taking"
+	next1 "hits@"
 .Chara_Def2:
-	text  "Highly"
-	next1 "persistent"
-	done
+	db   "Highly persistent@"
 .Chara_Def3:
-	text  "Good"
-	next1 "endurance"
-	done
+	db   "Good endurance@"
 .Chara_Def4:
-	text  "Good"
-	next1 "persever-"
-	next1 "ance"
-	done
+	db   "Good perseverance@"
 
 .Chara_SAt0:
-	text  "Highly"
-	next1 "curious"
-	done
+	db   "Highly curious@"
 .Chara_SAt1:
-	text  "Mischiev-"
-	next1 "ous"
-	done
+	db   "Mischievous@"
 .Chara_SAt2:
-	text  "Thoroughly"
-	next1 "cunning"
-	done
+	db   "Thoroughly cunning@"
 .Chara_SAt3:
-	text  "Often lost"
-	next1 "in thought"
-	done
+	db   "Often lost in"
+	next1 "thought@"
 .Chara_SAt4:
-	text  "Very"
-	next1 "finicky"
-	done
+	db   "Very finicky@"
 
 .Chara_SDf0:
-	text  "Strong"
-	next1 "willed"
-	done
+	db   "Strong willed@"
 .Chara_SDf1:
-	text  "Somewhat"
-	next1 "vain"
-	done
+	db   "Somewhat vain@"
 .Chara_SDf2:
-	text  "Strongly"
-	next1 "defiant"
-	done
+	db   "Strongly defiant@"
 .Chara_SDf3:
-	text  "Hates to"
-	next1 "lose"
-	done
+	db   "Hates to lose@"
 .Chara_SDf4:
-	text  "Somewhat"
-	next1 "stubborn"
-	done
+	db   "Somewhat stubborn@"
 
 .Chara_Spe0:
-	text  "Likes to"
-	next1 "run"
-	done
+	db   "Likes to run@"
 .Chara_Spe1:
-	text  "Alert to"
-	next1 "sounds"
-	done
+	db   "Alert to sounds@"
 .Chara_Spe2:
-	text  "Impetuous"
-	next1 "and silly"
-	done
+	db   "Impetuous and silly@"
 .Chara_Spe3:
-	text  "Somewhat"
-	next1 "of a clown"
-	done
+	db   "Somewhat of a"
+	next1 "clown@"
 .Chara_Spe4:
-	text  "Quick to"
-	next1 "flee"
-	done
+	db   "Quick to flee@"

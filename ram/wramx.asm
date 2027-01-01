@@ -1941,6 +1941,9 @@ NEXTU
 wScratchTileMap:: ds TILEMAP_AREA
 wScratchAttrMap:: ds TILEMAP_AREA
 NEXTU
+	ds TILEMAP_AREA
+wSummaryScreenTiles:: ds $80 tiles ; for tiles $80 to $ff of either bank
+NEXTU
 wAbilityTiles:: ds 22 tiles
 ; + 1 to include the "'s"
 wAbilityPkmn:: ds MON_NAME_LENGTH + 1
