@@ -479,6 +479,14 @@ def check_menus(font):
 	sets = re.findall(r'^\tconst MENU_TILES_(\w+)', constants, re.M)
 	table = re.search(r'^NarrowMenuTiles:\n(?:;.*\n)?\ttable_width 4\n((?:\tdb .*\n)+)', read('engine/gfx/narrow_text.asm'), re.M)[1]
 	room = {name: [int(size) for size in row.split(',')[1::2]] for name, row in zip(sets, table.splitlines())}
+	tiles = {name: int(value, 16) for name, value in re.findall(r'^DEF (NARROW_\w+TILE\w*) +EQU \$(\w+)', constants, re.M)}
+	line = {*range(tiles['NARROW_TEXT_TILE'], tiles['NARROW_TEXT_TILE'] + 36)}
+	for name, row in zip(sets, table.splitlines()):
+		used = []
+		for first, size in re.findall(r'(\w+), +(\d+)', row.removeprefix('\tdb ')):
+			used += range(tiles.get(first, 0), tiles.get(first, 0) + int(size))
+		if line & {*used} or len(used) != len({*used}) or max(used) > 0xff:
+			problems.append(f'the tiles of MENU_TILES_{name} are taken')
 
 	def check(where, kind, items):
 		used = [0, 0]
