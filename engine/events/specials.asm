@@ -143,10 +143,10 @@ BugContestJudging:
 	ret
 
 .FirstPlacePrizes:
-	db DIGIMENTAL_LIGHT ; morn
-	db DIGIMENTAL_HOPE   ; day
-	db DIGIMENTAL_KNOWLEDGE  ; eve
-	db DIGIMENTAL_LOVE  ; nite
+	db BRIGHTPOWDER ; morn
+	db FAIRYFEATHER   ; day
+	db TWISTEDSPOON  ; eve
+	db STAR_PIECE  ; nite
 
 MapRadio:
 	ldh a, [hScriptVar]

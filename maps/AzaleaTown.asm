@@ -235,10 +235,9 @@ KurtsHouseSignText:
 
 AzaleaGymSignText:
 	text "Azalea Town #mon Gym"
-	line "Leader: Bugsy"
+	line "Leader: Cody"
 
-	para "The Walking"
-	line "Bug #mon Encyclopedia"
+	para "The Young Master of Kendo"
 	done
 
 SlowpokeWellSignText:

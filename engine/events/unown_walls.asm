@@ -22,28 +22,10 @@ SpecialOmanyteChamber:
 	ret nz
 
 	ld a, DIGIMENTAL_RELIABILITY
-	ld [wCurItem], a
-	ld hl, wNumItems
-	call CheckItem
-	jr c, .open
+	ld [wCurKeyItem], a
+	call CheckKeyItem
+	ret nc
 
-	ld a, [wPartyCount]
-	ld b, a
-	inc b
-.loop
-	dec b
-	ret z
-	ld a, b
-	dec a
-	ld [wCurPartyMon], a
-	push bc
-	ld a, MON_ITEM
-	call GetPartyParamLocationAndValue
-	pop bc
-	cp DIGIMENTAL_RELIABILITY
-	jr nz, .loop
-
-.open
 	eventflagset EVENT_WALL_OPENED_IN_OMANYTE_CHAMBER
 	ret
 

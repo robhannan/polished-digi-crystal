@@ -105,6 +105,9 @@ EcruteakGymMortyScript:
 	setevent EVENT_BEAT_MEDIUM_GRACE
 	writetext MortyText_FogBadgeSpeech
 	promptbutton
+	verbosegivekeyitem DIGIMENTAL_COURAGE
+	writetext MortyText_FogBadgeSpeech2
+	promptbutton
 	verbosegivetmhm TM_SHADOW_BALL
 	setevent EVENT_GOT_TM30_SHADOW_BALL
 	jumpthisopenedtext
@@ -194,63 +197,64 @@ EcruteakGymPlayerSlowStepDownMovement:
 	step_end
 
 MortyIntroText:
-	text "Good of you to have come."
+	text "So you found your way through"
+	line "the dark."
 
-	para "Here in Ecruteak, #mon have"
-	line "been revered."
+	para "I'm Ken. People used to call me a"
+	line "genius."
 
-	para "It's said that a rainbow-colored"
-	line "#mon will come down"
+	para "I believed them. I treated"
+	line "#mon like pieces in a game,"
 
-	para "to appear before a truly"
-	line "powerful trainer."
+	para "and I hurt the one who cared"
+	line "about me most."
 
-	para "I believed that tale, so I have"
-	line "secretly trained here all my life."
+	para "Wormmon forgave me. I'm still"
+	line "working on forgiving myself."
 
-	para "As a result, I can now see what"
-	line "others cannot."
+	para "That's why I battle beside my"
+	line "#mon now, and never above"
 
-	para "Just a bit more…"
+	para "them."
 
-	para "With a little more, I could see a"
-	line "future in which I meet"
-
-	para "the #mon of rainbow colors."
-
-	para "You're going to help me reach"
-	line "that level!"
+	para "Show me how you battle!"
 	done
 
 MortyWinLossText:
-	text "I'm not good enough yet…"
+	text "You and your #mon trust each"
+	line "other. I could feel it."
 
-	para "All right. This Badge is yours."
+	para "This Badge is yours."
+	done
+
+MortyText_FogBadgeSpeech2:
+	text "The Digimental of Courage. With"
+	line "it, a Veemon becomes"
+
+	para "Flamedramon, and a Wormmon"
+	line "becomes Shadramon."
+
+	para "It took me a long time to earn"
+	line "that word. Take this as well."
 	done
 
 MortyText_FogBadgeSpeech:
-	text "By having the Fog Badge,"
-	line "#mon up to <LV>50 will obey you."
+	text "With the Fog Badge, #mon up"
+	line "to <LV>50 will obey you."
 
-	para "Also,"
-
-	para "#mon that know Surf will be"
-	line "able to use that move anytime."
+	para "Also, #mon that know Surf"
+	line "will be able to use it anytime."
 
 	para "I want you to have this too."
 	done
 
 
 MortyFightDoneText:
-	text "I see…"
+	text "Kindness isn't weakness."
+	line "Wormmon taught me that."
 
-	para "Your journey has taken you to"
-	line "faraway places."
-
-	para "And you have witnessed much"
-	line "more than I."
-
-	para "I envy you for that…"
+	para "Look after your partners. They"
+	line "would do anything for you."
 	done
 
 SageJeffreySeenText:
@@ -305,7 +309,7 @@ EcruteakGymGuyWinText:
 	done
 
 EcruteakGymClosedText:
-	text "Morty, the Gym Leader,"
+	text "Ken, the Gym Leader,"
 	line "is absent."
 
 	para "Sorry, but you'll have to leave."

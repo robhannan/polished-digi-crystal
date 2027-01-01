@@ -25,7 +25,7 @@ DarkCaveVioletEntrance_MapScriptHeader:
 	smashrock_event 27, 6
 	smashrock_event  7, 14
 	smashrock_event 36, 31
-	itemball_event 36, 22, DIGIMENTAL_KNOWLEDGE, 1, EVENT_DARK_CAVE_VIOLET_ENTRANCE_DUSK_STONE
+	itemball_event 36, 22, NUGGET, 1, EVENT_DARK_CAVE_VIOLET_ENTRANCE_DUSK_STONE
 	itemball_event 35,  9, HYPER_POTION, 1, EVENT_DARK_CAVE_VIOLET_ENTRANCE_HYPER_POTION
 	itemball_event 30, 28, DIRE_HIT, 1, EVENT_DARK_CAVE_VIOLET_ENTRANCE_DIRE_HIT
 
@@ -121,12 +121,11 @@ DarkCaveVioletEntranceMovementData_FalknerLeave:
 	step_end
 
 DarkCaveVioletEntranceFalknerAttackText:
-	text "Falkner: Use Wing Attack,"
-	line "Angemon!"
+	text "Yolei: Let's go, Hawkmon! Peck!"
 	done
 
 DarkCaveVioletEntranceFalknerReturnText:
-	text "Good job, Angemon."
+	text "Good job, Hawkmon!"
 	done
 
 DarkCaveVioletEntranceFalknerIntroText:
@@ -139,25 +138,24 @@ DarkCaveVioletEntranceFalknerDarkIntroText:
 	prompt
 
 DarkCaveVioletEntranceFalknerExplanationText:
-	text "I'm Falkner, the Violet #mon"
-	line "Gym Leader."
+	text "I'm Yolei, the Leader of the"
+	line "Violet Gym."
 
-	para "I don't explore caves for fun,"
-	line "but that Monzaemon"
+	para "Caves aren't my idea of fun, but"
+	line "that Monzaemon was attacking"
 
-	para "was attacking trainers too weak"
-	line "to defend themselves."
+	para "trainers who couldn't fight back."
 
-	para "As a Gym Leader, it's my job to"
-	line "handle this sort of situation."
+	para "Somebody had to do something!"
 
 	para "So you're here to earn a Badge?"
+	line "Then meet me at the Violet"
 
-	para "Then meet me at the Violet Gym."
+	para "Gym!"
 	done
 
 DarkCaveVioletEntranceFalknerDarknessText:
-	text "Falkner: Is someone there?"
+	text "Yolei: Is someone there?"
 
 	para "Don't come any closer!"
 
@@ -166,7 +164,7 @@ DarkCaveVioletEntranceFalknerDarknessText:
 	done
 
 DarkCaveVioletEntranceFalknerProgressAnywayText:
-	text "Falkner: Is someone there?"
+	text "Yolei: Is someone there?"
 
 	para "It's reckless to explore Dark"
 	line "Cave without any light!"

@@ -158,6 +158,9 @@ CianwoodGymChuckScript:
 	setevent EVENT_BEAT_BLACKBELT_LUNG
 	writetext ChuckExplainBadgeText
 	promptbutton
+	verbosegivekeyitem DIGIMENTAL_RELIABILITY
+	writetext ChuckExplainBadgeText2
+	promptbutton
 	verbosegivetmhm TM_DYNAMICPUNCH
 	setevent EVENT_GOT_TM01_DYNAMICPUNCH
 	jumpthisopenedtext
@@ -219,66 +222,73 @@ CianwoodGymMovement_ChuckChucksBoulder:
 	step_end
 
 ChuckIntroText1:
-	text "WARRGH!"
+	text "Whoa, hey! What happened to"
+	line "the waterfall?"
 
-	para "The water pounding right onto"
-	line "my head…"
+	para "Seadramon and I were in the"
+	line "middle of a training session,"
 
-	para "Why did you stop the waterfall?"
+	para "dude!"
 
-	para "You just spoiled my training!"
+	para "I'm Michael. I'm from New York,"
+	line "but there's no water like"
 
-	para "Let me tell you, I'm tough!"
+	para "Cianwood's."
 
-	para "My #mon will crush stones"
-	line "and shatter bones!"
+	para "Want to see what we can do?"
 
 	para "Watch this!"
 	done
 
 ChuckIntroText2:
-	text "Chuck: Urggh!"
-	line "…"
+	text "Michael: Ready…"
 
-	para "Oooarrgh!"
+	para "Batter up!"
 	done
 
 ChuckIntroText3:
-	text "There! Scared now, are you?"
+	text "Home run!"
 
-	para "What?"
+	para "What? That was baseball, not"
+	line "battling?"
 
-	para "It has nothing to do with"
-	line "#mon? That's true!"
-
-	para "Come on. We shall do battle!"
+	para "Ha! OK, you got me. Let's play"
+	line "ball for real!"
 	done
 
 ChuckLossText:
-	text "Wha? Huh?"
-	line "I lost?"
+	text "No way! Struck out!"
 
-	para "How about that! You're worthy"
-	line "of the Storm Badge!"
+	para "You're major league material."
+	line "The Storm Badge is yours!"
+	done
+
+ChuckExplainBadgeText2:
+	text "That's the Digimental of"
+	line "Reliability. It turns an"
+
+	para "Armadillomon or a Swimmon into"
+	line "Submarimon!"
+
+	para "And one more thing for the"
+	line "road!"
 	done
 
 ChuckExplainBadgeText:
 	text "The Storm Badge lets your"
-	line "#mon Fly to any city"
+	line "#mon Fly to any city or town"
 
-	para "or town you've already been to."
+	para "you've already been to."
 
 	para "Here, take this too!"
 	done
 
 ChuckAfterText:
-	text "WAHAHAH! I enjoyed battling"
-	line "you!"
+	text "That was awesome! I loved"
+	line "every inning."
 
-	para "But a loss is a loss!"
-
-	para "From now on, I'm going to train"
-	line "24 hours a day!"
+	para "Next time Seadramon and I will"
+	line "knock it out of the park!"
 	done
 
 BlackbeltYoshiSeenText:

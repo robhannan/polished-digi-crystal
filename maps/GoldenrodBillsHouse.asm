@@ -185,7 +185,7 @@ BillsGrandpa:
 	checkevent EVENT_GOT_LEAF_STONE_FROM_BILLS_GRANDPA
 	iftrue .GotLeafStone
 	scall .ReceiveItem
-	verbosegiveitem DIGIMENTAL_SINCERITY, iffalse_endtext
+	verbosegiveitem MIRACLE_SEED, iffalse_endtext
 	setevent EVENT_GOT_LEAF_STONE_FROM_BILLS_GRANDPA
 	setevent EVENT_TEMPORARY_UNTIL_MAP_RELOAD_1
 	endtext
@@ -194,7 +194,7 @@ BillsGrandpa:
 	checkevent EVENT_GOT_WATER_STONE_FROM_BILLS_GRANDPA
 	iftrue .GotWaterStone
 	scall .ReceiveItem
-	verbosegiveitem DIGIMENTAL_RELIABILITY, iffalse_endtext
+	verbosegiveitem MYSTIC_WATER, iffalse_endtext
 	setevent EVENT_GOT_WATER_STONE_FROM_BILLS_GRANDPA
 	setevent EVENT_TEMPORARY_UNTIL_MAP_RELOAD_1
 	endtext
@@ -203,7 +203,7 @@ BillsGrandpa:
 	checkevent EVENT_GOT_FIRE_STONE_FROM_BILLS_GRANDPA
 	iftrue .GotFireStone
 	scall .ReceiveItem
-	verbosegiveitem DIGIMENTAL_COURAGE, iffalse_endtext
+	verbosegiveitem CHARCOAL, iffalse_endtext
 	setevent EVENT_GOT_FIRE_STONE_FROM_BILLS_GRANDPA
 	setevent EVENT_TEMPORARY_UNTIL_MAP_RELOAD_1
 	endtext
@@ -212,7 +212,7 @@ BillsGrandpa:
 	checkevent EVENT_GOT_THUNDERSTONE_FROM_BILLS_GRANDPA
 	iftrue .GotThunderstone
 	scall .ReceiveItem
-	verbosegiveitem DIGIMENTAL_FRIENDSHIP, iffalse_endtext
+	verbosegiveitem MAGNET, iffalse_endtext
 	setevent EVENT_GOT_THUNDERSTONE_FROM_BILLS_GRANDPA
 	setevent EVENT_TEMPORARY_UNTIL_MAP_RELOAD_1
 	endtext
@@ -221,7 +221,7 @@ BillsGrandpa:
 	checkevent EVENT_GOT_MOON_STONE_FROM_BILLS_GRANDPA
 	iftrue .GotMoonStone
 	scall .ReceiveItem
-	verbosegiveitem DIGIMENTAL_LOVE, iffalse_endtext
+	verbosegiveitem STAR_PIECE, iffalse_endtext
 	setevent EVENT_GOT_MOON_STONE_FROM_BILLS_GRANDPA
 	setevent EVENT_TEMPORARY_UNTIL_MAP_RELOAD_1
 	endtext
@@ -230,7 +230,7 @@ BillsGrandpa:
 	checkevent EVENT_GOT_SUN_STONE_FROM_BILLS_GRANDPA
 	iftrue .GotSunStone
 	scall .ReceiveItem
-	verbosegiveitem DIGIMENTAL_HOPE, iffalse_endtext
+	verbosegiveitem FAIRYFEATHER, iffalse_endtext
 	setevent EVENT_GOT_SUN_STONE_FROM_BILLS_GRANDPA
 	setevent EVENT_TEMPORARY_UNTIL_MAP_RELOAD_1
 	endtext
@@ -239,14 +239,14 @@ BillsGrandpa:
 	checkevent EVENT_GOT_DUSK_STONE_FROM_BILLS_GRANDPA
 	iftrue .GotDuskStone
 	scall .ReceiveItem
-	verbosegiveitem DIGIMENTAL_KNOWLEDGE, iffalse_endtext
+	verbosegiveitem TWISTEDSPOON, iffalse_endtext
 	setevent EVENT_GOT_DUSK_STONE_FROM_BILLS_GRANDPA
 	setevent EVENT_TEMPORARY_UNTIL_MAP_RELOAD_1
 	endtext
 
 .ShowedDemiveemon:
 	scall .ReceiveItem
-	verbosegiveitem DIGIMENTAL_LIGHT, iffalse_endtext
+	verbosegiveitem BRIGHTPOWDER, iffalse_endtext
 	setevent EVENT_GOT_SHINY_STONE_FROM_BILLS_GRANDPA
 	endtext
 

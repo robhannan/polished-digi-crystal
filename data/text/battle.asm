@@ -1611,41 +1611,43 @@ EunaFinalPkmnText:
 	prompt
 
 FalknerFinalPkmnText:
-	text "The wind is finally with us!"
+	text "We can still do this! Girl power!"
 	prompt
 
 BugsyFinalPkmnText:
-	text "Even though it's my last"
-	line "#mon, Bug #mon are tough!"
+	text "I will see this through to the"
+	line "very end!"
 	prompt
 
 WhitneyFinalPkmnText:
-	text "H-hey! Just one left? But…"
+	text "Oh la la! Only one left?"
 
-	para "I ain't losin', you hear?"
+	para "A flower is strongest when it"
+	line "blooms alone!"
 	prompt
 
 MortyFinalPkmnText:
-	text "I still believe we can do it!"
+	text "I won't give up on my partners,"
+	line "ever again!"
 	prompt
 
 ChuckFinalPkmnText:
-	text "We haven't lost yet!"
+	text "Bottom of the ninth, two outs!"
+	line "Swing for the fences!"
 	prompt
 
 JasmineFinalPkmnText:
-	text "Well-tempered steel will"
-	line "hang on to the very last!"
+	text "I've come back from worse than"
+	line "this!"
 	prompt
 
 PryceFinalPkmnText:
-	text "Humph… You are"
-	line "quite the Trainer."
+	text "Last one? No sweat. Momentai!"
 	prompt
 
 ClairFinalPkmnText:
-	text "One last #mon? This is"
-	line "where the real fight begins!"
+	text "Down to one? That's when we do"
+	line "our best work!"
 	prompt
 
 WillFinalPkmnText:

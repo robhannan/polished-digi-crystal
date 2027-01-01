@@ -193,10 +193,10 @@ DragonShrineElder1Script:
 	iftrue_jumptextfaceplayer DragonShrineSilverIsInTrainingText
 	jumpthistextfaceplayer
 
-	text "Clair appears to have learned"
+	text "Davis appears to have learned"
 	line "an invaluable lesson from you."
 
-	para "I thank you as her grandfather."
+	para "I thank you for it."
 	done
 
 .GiveDratini:
@@ -342,12 +342,12 @@ DragonShrineClairWalkOutMovement:
 DragonShrineElderGreetingText:
 	text "Hm… Good to see you here."
 
-	para "No need to explain why"
-	line "you came."
+	para "No need to explain why you"
+	line "came."
 
-	para "Clair sent you here, didn't she?"
+	para "Davis sent you here, didn't he?"
 
-	para "That girl is a handful…"
+	para "That boy is a handful…"
 
 	para "I am sorry, but I must test you."
 
@@ -398,23 +398,23 @@ DragonShrinePassedTestText:
 	done
 
 DragonShrineMustIInformLanceText:
-	text "Clair!"
+	text "Davis!"
 
 	para "This child is impeccable, in skill"
 	line "and spirit!"
 
-	para "Admit defeat and confer the"
+	para "You made a promise. Confer the"
 	line "Rising Badge!"
 
-	para "…Or must I inform Lance"
-	line "of this?"
+	para "…Or must I inform Lance of"
+	line "this?"
 	done
 
 DragonShrineElderScoldsClairText:
-	text "Clair…"
+	text "Davis…"
 
-	para "Reflect upon what it is that you"
-	line "lack and this child has."
+	para "Reflect upon what you can learn"
+	line "from this child."
 	done
 
 DragonShrineComeAgainText:
@@ -450,8 +450,8 @@ DragonShrineSilverIsInTrainingText:
 	text "A boy close to your age is in"
 	line "training here."
 
-	para "He is much like Clair when she"
-	line "was younger."
+	para "He is much like Davis was,"
+	line "before he learned to listen."
 
 	para "It is a little worrisome…"
 	done
@@ -489,10 +489,8 @@ DragonShrineElder3Text:
 DragonShrineClairYouPassedText:
 	text "So how did it go?"
 
-	para "I guess there's no point"
-	line "in asking."
-
-	para "You did fail?"
+	para "Don't feel bad if you messed up!"
+	line "It took me three tries."
 
 	para "………………………………"
 
@@ -500,23 +498,21 @@ DragonShrineClairYouPassedText:
 	done
 
 DragonShrineClairThatCantBeText:
-	text "That can't be!"
+	text "On your first try?"
 	done
 
 DragonShrineClairYoureLyingText:
-	text "You're lying!"
-
-	para "Even I haven't been approved!"
+	text "No way! Are you pulling my leg?"
 	done
 
 DragonShrineIUnderstandText:
-	text "I-I understand…"
+	text "OK, OK! I was going to!"
 	done
 
 DragonShrineHereRisingBadgeText:
-	text "Here, this is the Rising Badge…"
+	text "Here it is, the Rising Badge!"
 
-	para "Hurry up! Take it!"
+	para "Go on, take it! You've earned it."
 	done
 
 DragonShrineRisingBadgeExplanationText:

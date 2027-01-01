@@ -442,7 +442,7 @@ Route31YoungsterText:
 	line "Dark Cave."
 
 	para "I'm going to raise it to take"
-	line "on Falkner."
+	line "on Yolei."
 
 	para "He's the leader of Violet"
 	line "City's Gym."

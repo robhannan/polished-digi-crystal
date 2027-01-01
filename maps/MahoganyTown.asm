@@ -183,8 +183,7 @@ MahoganyTownSouvenirShopSignText1:
 
 MahoganyGymSignText:
 	text "Mahogany Town #mon Gym"
-	line "Leader: Pryce"
+	line "Leader: Willis"
 
-	para "The Teacher of"
-	line "Winter's Harshness"
+	para "The Boy with Twin Partners"
 	done

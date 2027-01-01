@@ -205,7 +205,7 @@ Route39CowgirlAnnieScript:
 	para "and you're done clearing"
 	line "these routes."
 
-	para "Now then, my team beat Morty,"
+	para "Now then, my team beat Ken,"
 	line "and I reckon we can beat you."
 
 	para "What do you say?"

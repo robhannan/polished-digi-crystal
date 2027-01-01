@@ -186,8 +186,10 @@ endc
 	done
 
 CianwoodCityLassText:
-	text "Chuck, the Gym Leader, spars"
-	line "with his fighting #mon."
+	text "Michael, the Gym Leader, trains"
+	line "in the waterfall with his"
+
+	para "Seadramon."
 	done
 
 CianwoodCityRocketText:
@@ -277,10 +279,9 @@ CianwoodCitySignText:
 
 CianwoodGymSignText:
 	text "Cianwood City #mon Gym"
+	line "Leader: Michael"
 
-	para "Leader: Chuck"
-
-	para "His Roaring Fists Do the Talking"
+	para "The Slugger of the Seas"
 	done
 
 CianwoodPharmacySignText:

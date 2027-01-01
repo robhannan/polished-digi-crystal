@@ -301,7 +301,7 @@ TrainerSchoolboyAlan1:
 
 .GiveFireStone:
 	callstd giftm
-	verbosegiveitem DIGIMENTAL_COURAGE, iffalsefwd .BagFull
+	verbosegiveitem CHARCOAL, iffalsefwd .BagFull
 	clearflag ENGINE_ALAN_HAS_FIRE_STONE
 	setevent EVENT_ALAN_GAVE_FIRE_STONE
 	jumpstd numberacceptedm

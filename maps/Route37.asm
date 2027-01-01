@@ -19,6 +19,8 @@ Route37_MapScriptHeader:
 	object_event 14, 11, SPRITE_PSYCHIC, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, 0, OBJECTTYPE_GENERICTRAINER, 3, GenericTrainerPsychicGreg, -1
 	object_event  4,  6, SPRITE_BEAUTY, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, 0, OBJECTTYPE_GENERICTRAINER, 3, GenericTrainerBeautyCallie, -1
 	object_event  9,  6, SPRITE_BEAUTY, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, PAL_NPC_DARK_BLUE, OBJECTTYPE_TRAINER, 3, TrainerBeautyCassandra, -1
+	object_event 10,  1, SPRITE_CAMPER, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, Route37TKScript, -1
+	object_event 11,  1, SPRITE_PICNICKER, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, Route37KariScript, -1
 	fruittree_event 13,  5, FRUITTREE_ROUTE_37_1, RED_APRICORN, PAL_NPC_RED
 	fruittree_event 16,  5, FRUITTREE_ROUTE_37_2, BLU_APRICORN, PAL_NPC_BLUE
 	fruittree_event 15,  7, FRUITTREE_ROUTE_37_3, BLK_APRICORN, PAL_NPC_BLACK
@@ -36,6 +38,72 @@ SunnyCallback:
 .SunnyAppears:
 	appear ROUTE37_SUNNY
 	endcallback
+
+Route37TKScript:
+	checkkeyitem DIGIMENTAL_HOPE
+	iftrue_jumptextfaceplayer Route37TKAfterText
+	faceplayer
+	opentext
+	writetext Route37TKText
+	promptbutton
+	verbosegivekeyitem DIGIMENTAL_HOPE
+	jumpopenedtext Route37TKAfterText
+
+Route37KariScript:
+	checkkeyitem DIGIMENTAL_LIGHT
+	iftrue_jumptextfaceplayer Route37KariAfterText
+	faceplayer
+	opentext
+	writetext Route37KariText
+	promptbutton
+	verbosegivekeyitem DIGIMENTAL_LIGHT
+	jumpopenedtext Route37KariAfterText
+
+Route37TKText:
+	text "T.K.: Hey! You're the trainer"
+	line "who's been beating all the Gyms,"
+
+	para "right?"
+
+	para "I'm T.K., and this is Kari. We're"
+	line "visiting our friends in Johto."
+
+	para "I have a spare one of these."
+	line "Never lose hope, OK?"
+	done
+
+Route37TKAfterText:
+	text "T.K.: The Digimental of Hope"
+	line "turns a Patamon into"
+
+	para "Pegasusmon."
+
+	para "I run a Gym in Kanto. Come and"
+	line "battle me someday!"
+	done
+
+Route37KariText:
+	text "Kari: Ken's Gym in Ecruteak is so"
+	line "dark that you can't see the"
+
+	para "floor."
+
+	para "He isn't scary, though. He's one"
+	line "of our friends."
+
+	para "Here, take a little light with"
+	line "you."
+	done
+
+Route37KariAfterText:
+	text "Kari: The Digimental of Light"
+	line "turns a Salamon into Nefertimon."
+
+	para "My brother Tai is a Gym Leader"
+	line "in Kanto too. I hope you get to"
+
+	para "meet him!"
+	done
 
 GenericTrainerTwinsToriandtil1:
 	generictrainer TWINS, ANNANDANNE1, EVENT_BEAT_TWINS_ANN_AND_ANNE, TwinsToriandtil1SeenText, TwinsToriandtil1BeatenText

@@ -400,8 +400,8 @@ CheckHowToEvolve:
 	jmp nz, .next
 
 	ld a, [wForceEvolution]
-	and a
-	jmp z, .next
+	cp EVOLVE_ITEM
+	jmp nz, .next
 	ld a, [wLinkMode]
 	and a
 	jmp nz, .next
@@ -1059,7 +1059,7 @@ GetEvolutionData:
 	ld [wStringBuffer4], a
 	ld a, [hli] ; evolution method
 	cp EVOLVE_ITEM
-	jr z, .get_item_name
+	jr z, .get_key_item_name
 	cp EVOLVE_TRADE
 	jr z, .get_trade_item
 	cp EVOLVE_HOLDING
@@ -1087,6 +1087,12 @@ GetEvolutionData:
 	ld a, [hl] ; parameter 1 (item)
 	ld [wNamedObjectIndex], a
 	call GetItemName
+	jr .copy_string
+
+.get_key_item_name:
+	ld a, [hl] ; parameter 1 (key item)
+	ld [wNamedObjectIndex], a
+	call GetKeyItemName
 	jr .copy_string
 
 .get_landmark_name:

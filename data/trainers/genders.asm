@@ -7,14 +7,14 @@ BTTrainerClassGenders:
 	dbit FEMALE_BIT ; CARRIE
 	dbit MALE_BIT   ; JACKY
 	dbit FEMALE_BIT ; EUNA
-	dbit MALE_BIT   ; FALKNER
-	dbit FEMALE_BIT ; BUGSY
+	dbit FEMALE_BIT ; FALKNER
+	dbit MALE_BIT   ; BUGSY
 	dbit FEMALE_BIT ; WHITNEY
 	dbit MALE_BIT   ; MORTY
 	dbit MALE_BIT   ; CHUCK
-	dbit FEMALE_BIT ; JASMINE
+	dbit MALE_BIT   ; JASMINE
 	dbit MALE_BIT   ; PRYCE
-	dbit FEMALE_BIT ; CLAIR
+	dbit MALE_BIT   ; CLAIR
 	dbit FEMALE_BIT ; WILL
 	dbit MALE_BIT   ; KOGA
 	dbit MALE_BIT   ; BRUNO

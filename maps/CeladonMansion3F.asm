@@ -184,7 +184,7 @@ GameFreakProgrammerText:
 GameFreakCharacterDesignerText:
 	text "Isn't Lyra adorable?"
 
-	para "Jasmine's pretty too."
+	para "Ryo's so cool, too."
 
 	para "Oh, I love them!"
 	done

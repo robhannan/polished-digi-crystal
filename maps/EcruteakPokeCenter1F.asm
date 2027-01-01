@@ -30,19 +30,15 @@ PokemonJournalMortyScript:
 
 	text "#mon Journal"
 
-	para "Special Feature: Leader Morty!"
+	para "Special Feature: Leader Ken!"
 
-	para "Morty claims to have once seen"
-	line "Entei. He says:"
+	para "Ken was famous as a boy"
+	line "genius."
 
-	para "“It was amazing. Entei looked"
-	line "me in the eyes."
+	para "Now he spends his free time"
+	line "caring for #mon that were"
 
-	para "I'll never forget its eyes. It"
-	line "was like it could see right"
-
-	para "through me, down into the"
-	line "depths of my heart…”"
+	para "hurt or abandoned."
 	done
 
 EcruteakPokeCenter1FBillScript:
@@ -233,7 +229,7 @@ EcruteakPokeCenter1FLassScript:
 	done
 
 EcruteakPokeCenter1FCooltrainerFText:
-	text "Morty, the Gym Leader, is"
+	text "Ken, the Gym Leader, is"
 	line "soooo cool."
 
 	para "His #mon are really"

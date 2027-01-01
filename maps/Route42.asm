@@ -237,7 +237,7 @@ FisherTully1Script:
 
 .HasWaterStone:
 	scall .Gift
-	verbosegiveitem DIGIMENTAL_RELIABILITY, iffalsefwd .NoRoom
+	verbosegiveitem MYSTIC_WATER, iffalsefwd .NoRoom
 	clearflag ENGINE_TULLY_HAS_WATER_STONE
 	setevent EVENT_TULLY_GAVE_WATER_STONE
 	sjumpfwd .NumberAccepted

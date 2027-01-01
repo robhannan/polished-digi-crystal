@@ -110,15 +110,6 @@ ItemIconPointers:
 	dba GuardSpecIcon
 	dba AbilityCapIcon
 	dba AbilityPatchIcon
-	dba SincerityDigimentalIcon
-	dba CourageDigimentalIcon
-	dba ReliabilityDigimentalIcon
-	dba FriendshipDigimentalIcon
-	dba MiraclesDigimentalIcon
-	dba LoveDigimentalIcon
-	dba HopeDigimentalIcon
-	dba KnowledgeDigimentalIcon
-	dba LightDigimentalIcon
 	dba EverstoneIcon
 	dba ExpShareIcon
 	dba SilkScarfIcon
@@ -222,7 +213,6 @@ ItemIconPointers:
 	dba MagmarizerIcon
 	dba RazorFangIcon
 	dba DigicoreIcon
-	dba FateDigimentalIcon
 	dba OddSouvenirIcon
 	dba LinkingCordIcon
 	dba SilverLeafIcon
@@ -295,6 +285,16 @@ KeyItemIconPointers:
 	dba HarshLureIcon
 	dba PotentLureIcon
 	dba MalignLureIcon
+	dba SincerityDigimentalIcon
+	dba CourageDigimentalIcon
+	dba ReliabilityDigimentalIcon
+	dba FriendshipDigimentalIcon
+	dba MiraclesDigimentalIcon
+	dba LoveDigimentalIcon
+	dba HopeDigimentalIcon
+	dba KnowledgeDigimentalIcon
+	dba LightDigimentalIcon
+	dba FateDigimentalIcon
 	dba ShinyCharmIcon
 	dba OvalCharmIcon
 	dba CatchCharmIcon

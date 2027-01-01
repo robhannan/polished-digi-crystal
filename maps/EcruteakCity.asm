@@ -187,9 +187,9 @@ EcruteakCitySign:
 
 EcruteakGymSign:
 	text "Ecruteak City #mon Gym"
-	line "Leader: Morty"
+	line "Leader: Ken"
 
-	para "The Mystic Seer of the Future"
+	para "The Gentle Genius"
 	done
 
 EcruteakCityAdvancedTips:

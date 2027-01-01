@@ -210,10 +210,12 @@ ElmPhoneScript_EvolutionMethodsTable:
 	farwritetext ElmPhoneEvoText_MimeJr
 	end
 .EvolveUrsaring:
-	getitemname DIGIMENTAL_LOVE, STRING_BUFFER_4
+	getstring .DigimentalOfLove, STRING_BUFFER_4
 	farwritetext ElmPhoneEvoText_Item
 	farwritetext ElmPhoneEvoText_AncientSinnoh
 	end
+.DigimentalOfLove:
+	db "Digimental of Love@"
 .EvolveStantler:
 	farwritetext ElmPhoneEvoText_Stantler
 	farwritetext ElmPhoneEvoText_AncientSinnoh

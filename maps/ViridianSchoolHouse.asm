@@ -95,11 +95,13 @@ PokemonJournalKiyoScript:
 
 	text "#mon Journal"
 
-	para "Special Feature: Karate"
-	line "King Kiyo!"
+	para "Special Feature: Karate King"
+	line "Kiyo!"
 
-	para "Kiyo is said to have studied"
-	line "under Chuck of Cianwood City."
+	para "Kiyo is said to have studied in"
+	line "the mountains near Cianwood"
+
+	para "City."
 
 	para "He is rumored to still be"
 	line "training somewhere in Johto."
