@@ -594,6 +594,12 @@ class Smoke(Game):
 			text.append(words.rstrip())
 		return text
 
+	def narrow_line(self, top):
+		"""Narrow text at a height that doesn't have to match a row of tiles."""
+		pixels = self.boy.screen.ndarray[top:top + 8, 8:WIDTH - 8, 1] < 100
+		codes = self.fonts.read_narrow(numpy.packbits(pixels, axis=0, bitorder='little').tobytes())
+		return self.fonts.string(codes, False).strip() if codes else ''
+
 	# Driving the game
 
 	def snap(self, label):
@@ -1235,19 +1241,24 @@ def long_party(game):
 
 def summary(game):
 	"""Descriptions beside the pictures with the most tiles, which keep moving."""
-	for species in 'MAGMORTAR', 'CLODSIRE':
-		game.add(species, 50, ['TACKLE', 'BITE'], Item=ITEMS['LEFTOVERS'])
+	# The first byte of the personality picks the ability, which is random otherwise.
+	vital_spirit, water_absorb = 'Prevents it from falling asleep.', 'Restores HP if hit by Water|moves.'
+	leftovers = 'Restores HP during battle.|(Hold)'
+	for species, ability in ('MAGMORTAR', 3), ('CLODSIRE', 2):
+		game.add(species, 50, ['TACKLE', 'BITE'], Item=ITEMS['LEFTOVERS'], Personality=ability << 5)
 	game.press('start', after=60)
 	game.choose('Digimon')
 	game.tick(90)
 	game.press('a', after=40)
 	game.choose('Summary')
 	game.tick(60)
-	for button in 'right', 'down', 'up', 'right', 'down', 'up', 'left':
+	for button, description in (('right', vital_spirit), ('down', water_absorb), ('up', vital_spirit),
+			('right', leftovers), ('down', leftovers), ('up', leftovers), ('left', vital_spirit)):
 		game.press(button, after=100)
 		game.snap(button)
-		if not re.search('foe|battle', ' '.join(game.screen_text()[14:])):
-			game.record.error('missing name', 'a description', game.boy.screen.image)
+		# The second line is drawn 12 pixels below the first.
+		if '|'.join(filter(None, map(game.narrow_line, (15 * 8, 15 * 8 + 12)))) != description:
+			game.record.error('missing name', description, game.boy.screen.image)
 	for _ in range(3):
 		game.press('b', after=90)
 	game.leave()
