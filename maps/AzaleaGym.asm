@@ -246,19 +246,19 @@ GenericTrainerTwinsAmyandmimi1:
 GenericTrainerTwinsAmyandmimi2:
 	generictrainer TWINS, AMYANDMIMI2, EVENT_BEAT_TWINS_AMY_AND_MAY, .SeenText, TrainerTwinsAmyandmimiBeatenText
 
-	text "Mimi: Our bug #mon lost!"
+	text "May: Our bug #mon lost!"
 
 	para "Oh, what a shame."
 	done
 
 .SeenText:
-	text "Mimi: You want to see"
+	text "May: You want to see"
 	line "the Leader?"
 	cont "We come first!"
 	done
 
 TrainerTwinsAmyandmimiBeatenText:
-	text "Amy & Mimi: Oh, double"
+	text "Amy & May: Oh, double"
 	line "goodness!"
 	done
 

@@ -22,8 +22,9 @@ PewterSnoozeSpeechHouseGrampsText:
 	done
 
 PewterSnoozeSpeechHouseGrannyText:
-	text "Brock is the oldest of ten kids."
+	text "Sora looks after everyone in"
+	line "this town."
 
-	para "I don't know how his parents"
-	line "coped!"
+	para "I do hope somebody is looking"
+	line "after her, too!"
 	done

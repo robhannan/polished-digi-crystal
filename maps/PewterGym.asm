@@ -55,10 +55,10 @@ GenericTrainerCamperJerry:
 	generictrainer CAMPER, JERRY, EVENT_BEAT_CAMPER_JERRY, CamperJerrySeenText, CamperJerryBeatenText
 
 	text "Hey, you! Trainer from Johto!"
-	line "Brock is tough."
+	line "Sora is tough."
 
-	para "He'll punish you if you don't"
-	line "take him seriously."
+	para "She's kind to everyone, but she"
+	line "won't go easy on you!"
 	done
 
 GenericTrainerHikerEdwin:
@@ -78,10 +78,13 @@ PewterGymGuyScript:
 	para "Are you battling the Gym"
 	line "Leaders of Kanto?"
 
-	para "They're strong and dedicated"
-	line "people,"
+	para "The trainers here use rocks,"
+	line "but Sora took over, and her"
 
-	para "just like Johto's Gym Leaders."
+	para "partners fly."
+
+	para "So use the Rock-type against"
+	line "them! Electric and Ice work too."
 	done
 
 PewterGymStatue:
@@ -93,53 +96,58 @@ PewterGymStatue:
 	jumpstd gymstatue2
 
 BrockIntroText:
-	text "Brock: Wow, it's not often that"
-	line "we get a challenger from Johto."
+	text "Sora: Wow, you came all the way"
+	line "from Johto? You must be tired!"
 
-	para "I'm Brock, the Pewter Gym"
-	line "Leader."
+	para "Have you eaten? Are your"
+	line "#mon OK? …Sorry. I worry"
 
-	para "I'm an expert on Rock-type"
-	line "#mon."
+	para "about everyone."
 
-	para "My #mon are impervious to"
-	line "most physical attacks."
+	para "I'm Sora, the Leader of the"
+	line "Pewter Gym."
 
-	para "You'll have a hard time"
-	line "inflicting any damage."
+	para "My partners are all graceful,"
+	line "but don't think that means we're"
 
-	para "Come on!"
+	para "soft."
+
+	para "We fight for the ones we love."
+	line "Let's go, Biyomon!"
 	done
 
 BrockWinLossText:
-	text "Brock: Your #mon's powerful"
-	line "attacks overcame my rock-hard"
-	cont "defense…"
+	text "Sora: That was beautiful. I can"
+	line "tell how much your partners"
 
-	para "You're stronger than I"
-	line "expected…"
+	para "love you."
 
-	para "Go ahead--take this Crest."
+	para "Go ahead, take the Crest of"
+	line "Love."
 	done
 
 BrockBoulderBadgeText:
-	text "Brock: <PLAYER>, thanks."
+	text "Sora: <PLAYER>, thank you."
 
-	para "I enjoyed battling you, even"
-	line "though I am a bit upset."
+	para "With that Crest, Biyomon and its"
+	line "kin can Warp Digivolve to"
+
+	para "Phoenixmon."
 
 	para "I'll give you the TM for Rock"
-	line "Slide, too."
+	line "Slide, too. Look out for it if you"
+
+	para "like to fly!"
 	done
 
 BrockFightDoneText:
-	text "Brock: The world is huge."
+	text "Sora: I used to think I didn't"
+	line "know what love was."
 
-	para "There are still many strong"
-	line "trainers like you."
+	para "It turned out I was giving it to"
+	line "everyone all along."
 
-	para "Just wait and see. I'm going to"
-	line "become a lot stronger too."
+	para "Take care of yourself, OK?"
 	done
 
 CamperJerrySeenText:

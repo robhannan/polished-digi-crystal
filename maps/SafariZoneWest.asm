@@ -34,7 +34,7 @@ GenericTrainerLassDuplica:
 	text "I'm really good at impressions!"
 
 	para "Someday I'll become a Fuchsia"
-	line "Gym Trainer and mimic Janine."
+	line "Gym Trainer and mimic T.K."
 	done
 
 GenericTrainerCamperAmos:

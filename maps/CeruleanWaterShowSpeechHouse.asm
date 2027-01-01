@@ -16,10 +16,13 @@ CeruleanWaterShowSpeechHouse_MapScriptHeader:
 	object_event  6,  3, SPRITE_POKEMANIAC, SPRITEMOVEDATA_WALK_UP_DOWN, 1, 0, -1, PAL_NPC_BROWN, OBJECTTYPE_COMMAND, jumptextfaceplayer, CeruleanWaterShowSpeechHouseSuperNerdText, -1
 
 CeruleanWaterShowSpeechHouseCooltrainerMText:
-	text "Misty sometimes performs in"
-	line "water shows at her Gym."
+	text "I help Joe study. He also"
+	line "teaches first aid at his Gym's"
 
-	para "They're a sight to behold!"
+	para "pool."
+
+	para "He faints at the sight of blood,"
+	line "but he's getting better!"
 	done
 
 CeruleanWaterShowSpeechHouseSuperNerdText:

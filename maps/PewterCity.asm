@@ -208,9 +208,9 @@ PewterCitySignText:
 
 PewterGymSignText:
 	text "Pewter City #mon Gym"
-	line "Leader: Brock"
+	line "Leader: Sora"
 
-	para "The Rock Solid #mon Trainer"
+	para "The Heart of the Team"
 	done
 
 PewterMuseumOfScienceSignText:

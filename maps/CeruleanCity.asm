@@ -177,7 +177,7 @@ CeruleanCityCooltrainerFText3: ; text > text
 
 CeruleanCityFisherText:
 	text "I'm a huge fan of Cerulean"
-	line "Gym's Misty."
+	line "Gym's Joe."
 	done
 
 CeruleanCityFisherRocketTipText:
@@ -223,9 +223,9 @@ CeruleanCitySignText:
 
 CeruleanGymSignText:
 	text "Cerulean City #mon Gym"
-	line "Leader: Misty"
+	line "Leader: Joe"
 
-	para "The Tomboyish Mermaid"
+	para "The Most Reliable Man in Town"
 	done
 
 CeruleanBikeShopSignText:

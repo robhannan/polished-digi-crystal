@@ -26,12 +26,13 @@ PokemonJournalBrockScript:
 
 	text "#mon Journal"
 
-	para "Special Feature: Leader Brock!"
+	para "Special Feature: Leader Sora!"
 
-	para "Brock rarely laughs,"
+	para "Sora was a star soccer player"
+	line "as a child."
 
-	para "but is said to be unable to stop"
-	line "if he starts."
+	para "Now she studies flower"
+	line "arranging with her mother."
 	done
 
 PewterJigglypuffText:

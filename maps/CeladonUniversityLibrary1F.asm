@@ -135,10 +135,8 @@ CeladonUniversityLibrary1FBookshelf1Text:
 	text "Huh? Someone left an old"
 	line "photograph in this book."
 
-	para "Erika and a man with a gentle"
-	line "smile are posing"
-
-	para "happily alongside a Goblimon."
+	para "Mimi and her friends are posing"
+	line "happily alongside a Goblimon."
 	done
 
 CeladonUniversityLibrary1FBookshelf2Text:

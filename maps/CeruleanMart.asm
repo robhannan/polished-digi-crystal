@@ -25,9 +25,8 @@ CeruleanMart_CooltrainerMText:
 	done
 
 CeruleanMart_CooltrainerFText:
-	text "Misty is about the only person"
-	line "in town"
+	text "Joe is about the only person in"
+	line "town who can beat the trainers"
 
-	para "who can beat the trainers at"
-	line "Cerulean Cape."
+	para "at Cerulean Cape."
 	done

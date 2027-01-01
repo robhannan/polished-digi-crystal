@@ -239,7 +239,7 @@ PokemonJournalProfIvyScript:
 	para "Special Feature: #mon"
 	line "Prof.Ivy!"
 
-	para "Philena Ivy worked with Brock"
+	para "Philena Ivy worked with Sora"
 	line "of Pewter City"
 
 	para "to study a shiny Armdilomon's"

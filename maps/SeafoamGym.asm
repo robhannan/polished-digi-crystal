@@ -33,7 +33,7 @@ GenericTrainerScientistLowell:
 GenericTrainerScientistDennett:
 	generictrainer SCIENTIST, DENNETT, EVENT_BEAT_SCIENTIST_DENNETT, ScientistDennettSeenText, ScientistDennettBeatenText
 
-	text "Together with Blaine, we will"
+	text "Together with Matt, we will"
 	line "rebuild our Gym!"
 	done
 
@@ -102,16 +102,16 @@ SeafoamGymBlaineScript:
 	setevent EVENT_GOT_TM61_WILL_O_WISP
 	jumpthisopenedtext
 
-	text "It's called Will-O-Wisp!"
+	text "It's called Will-O-Wisp. It"
+	line "weakens your foe by inflicting a"
 
-	para "It weakens your foe by"
-	line "inflicting a burn."
+	para "burn."
 
-	para "I did lose this time, but I'm"
-	line "going to win next time."
+	para "It's about all that was left of"
+	line "my old Gym."
 
-	para "When I rebuild my Cinnabar Gym,"
-	line "we'll have to have a rematch."
+	para "When I rebuild it, we'll have a"
+	line "rematch."
 	done
 
 SeafoamGymGuyScript:
@@ -146,13 +146,12 @@ ScientistLowellBeatenText:
 	done
 
 ScientistDennettSeenText:
-	text "Blaine may have lost his Gym,"
-	line "but he never gives up!"
+	text "Matt may have lost his Gym, but"
+	line "he never gave up on us!"
 	done
 
 ScientistDennettBeatenText:
-	text "Blaine's perseverance motivates"
-	line "me!"
+	text "Matt's friendship motivates me!"
 	done
 
 SupernerdCarySeenText:
@@ -195,42 +194,52 @@ SupernerdMerleBeatenText:
 	done
 
 BlaineIntroText:
-	text "Blaine: Waaah!"
+	text "Matt: …You found me. Not many"
+	line "people come down here."
 
-	para "My Gym in Cinnabar burned"
-	line "down."
+	para "I'm Matt. My Gym was on"
+	line "Cinnabar Island, until the"
 
-	para "My fire-breathing #mon and I"
-	line "are homeless"
+	para "volcano buried it."
 
-	para "because of the volcano."
+	para "This cave is cold, dark and"
+	line "quiet. Gabumon and I like it just"
 
-	para "Waaah!"
+	para "fine."
 
-	para "But I'm back in business as a"
-	line "Gym Leader here in this cave."
+	para "I used to think I was better off"
+	line "alone. I was wrong."
 
-	para "If you can beat me, I'll give you"
-	line "a Crest."
+	para "My friends taught me that, and"
+	line "I won't let them down."
 
-	para "Ha! You'd better have Burn Heal!"
+	para "Show me what you and your"
+	line "partners have!"
 	done
 
 BlaineWinLossText:
-	text "Blaine: Awesome. I've burned"
-	line "out…"
+	text "Matt: Heh… I see it now. None of"
+	line "you fight alone."
 
 	para "You've earned the Crest of"
-	line "Friendship!"
+	line "Friendship."
 	done
 
 BlaineAfterBattleText:
-	text "Here, I'll give you this, too."
+	text "Matt: With that Crest, Gabumon"
+	line "and its kin can Warp Digivolve"
+
+	para "to MetalGarurumon."
+
+	para "Here. You can have this, too."
 	done
 
 BlaineFightDoneText:
-	text "Blaine: My fire #mon will be"
-	line "even stronger. Just you watch!"
+	text "Matt: If you see T.K. in Fuchsia,"
+	line "tell him his big brother says hi."
+
+	para "And if you see Tai… tell him I'm"
+	line "still stronger."
 	done
 
 SeafoamGymGuyWinText2:

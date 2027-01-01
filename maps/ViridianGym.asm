@@ -58,32 +58,24 @@ ViridianGymBlueScript:
 	para "It's not only for Rock-type"
 	line "#mon, got it?"
 
-	para "…"
-
-	para "All right, I was wrong. You're"
-	line "the real deal."
-
-	para "You are a good trainer."
-
 	para "With eight Crests from Kanto,"
+	line "you can challenge the Elite Four"
 
-	para "you can challenge the Elite"
-	line "Four again."
+	para "again."
 
 	para "They won't go easy on a trainer"
 	line "who beat two regions."
 
 	para "You can practice with me at the"
-	line "Fighting Dojo"
+	line "Fighting Dojo in Saffron City on"
 
-	para "in Saffron City on Mondays."
+	para "Wednesdays."
 
 	para "All of the Gym Leaders show up"
 	line "there to train."
 
-	para "I'm going to beat you someday."
-
-	para "Don't you forget it!"
+	para "We'll be ready for you, so don't"
+	line "slack off!"
 	done
 
 ViridianGymGuyScript:
@@ -96,12 +88,16 @@ ViridianGymGuyScript:
 	para "How's it going? Looks like"
 	line "you're on a roll."
 
-	para "The Gym Leader is a guy"
+	para "Tai leads this Gym, and he's the"
+	line "leader of all his friends, too."
 
-	para "who battled the Champion three"
-	line "years ago."
+	para "He's no pushover. His partners"
+	line "are Dragon, Fire and"
 
-	para "He's no pushover."
+	para "Steel-types."
+
+	para "Water and Ground-type moves"
+	line "will serve you well."
 
 	para "Give it everything you've got!"
 	done
@@ -159,50 +155,56 @@ ViridianGymStatue:
 	jumpstd gymstatue2
 
 LeaderBlueBeforeText:
-	text "Blue: Yo! Finally got here, huh?"
+	text "Tai: Hey! You finally made it!"
 
 	para "I wasn't in the mood at"
-	line "Cinnabar,"
+	line "Cinnabar, but now I'm fired up!"
 
-	para "but now I'm ready to battle you."
+	para "You beat all of my friends to"
+	line "get here. Every single one!"
 
-	para "…"
+	para "That means it's up to me and"
+	line "Agumon."
 
-	para "You're telling me you conquered"
-	line "all the Gyms in Johto?"
+	para "I used to think courage meant"
+	line "charging in without thinking."
 
-	para "Heh! Johto's Gyms must be"
-	line "pretty pathetic then."
+	para "Now I know better. Courage is"
+	line "what you do when you're scared,"
 
-	para "Hey, don't worry about it."
+	para "because someone needs you to."
 
-	para "I'll know if you are good or not"
-	line "by battling you right now."
-
-	para "Ready, Johto Champ?"
+	para "Ready, <PLAYER>? Let's go!"
 	done
 
 LeaderBlueWinText:
-	text "Blue: What?"
+	text "Tai: Whoa! You got us!"
 
-	para "How the heck did I lose to you?"
+	para "Ha! That was the best battle"
+	line "I've had in years!"
 
-	para "…"
-
-	para "Tch, all right… Here, take this--"
-	line "it's the Crest of Courage."
+	para "Here, you've earned this. It's"
+	line "the Crest of Courage."
 	done
 
 LeaderBlueAfterText:
-	text "Blue: Here! Take this as well!"
+	text "Tai: With that Crest, Agumon"
+	line "and its kin can Warp Digivolve"
+
+	para "to WarGreymon."
+
+	para "Here! Take this as well!"
 	done
 
 
 LeaderBlueEpilogueText:
-	text "Blue: Listen, you."
+	text "Tai: Agumon is hungry again. He"
+	line "says battling you is hard work!"
 
-	para "You'd better not lose until I"
-	line "beat you. Got it?"
+	para "Come and find us at the"
+	line "Fighting Dojo. We want a"
+
+	para "rematch!"
 	done
 
 

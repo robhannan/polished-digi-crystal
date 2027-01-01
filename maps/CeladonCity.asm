@@ -259,9 +259,9 @@ CeladonCitySignText:
 
 CeladonGymSignText:
 	text "Celadon City #mon Gym"
-	line "Leader: Erika"
+	line "Leader: Mimi"
 
-	para "The Nature-Loving Princess"
+	para "The Princess of Honesty"
 	done
 
 CeladonUniversitySignText:

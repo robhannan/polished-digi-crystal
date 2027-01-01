@@ -104,7 +104,6 @@ GOES_ON = tuple(line.split('/') for line in """
 	Communication/Center--or
 	#Maniac/I can tell
 	Cycling/Road without
-	Lt./Surge saved
 	WHEN I/ROAR!
 	Bug-Catching/Contest at
 """.strip().splitlines())

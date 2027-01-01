@@ -366,65 +366,62 @@ FightingDojoRematch3Script:
 	rematch_script Agatha, AGATHA, 3
 
 BrockText_Greeting:
-	text "I like Rock-type #mon best."
+	text "Hi, <PLAYER>! Are you eating"
+	line "properly? Good!"
 
-	para "They're solid and rough, yet"
-	line "brittle at the same time."
-
-	para "You'll see how much stronger my"
-	line "rock #mon have become!"
+	para "Then I don't have to hold back!"
 	done
 
 MistyText_Greeting:
-	text "I've heard a lot of good things"
-	line "about you since our last battle."
+	text "Oh, it's you, <PLAYER>! I've"
+	line "checked my bag twice, so I'm"
 
-	para "Let me test how good you are!"
+	para "ready."
+
+	para "Let's have a safe battle!"
 	done
 
 SurgeText_Greeting:
-	text "I can feel great electric"
-	line "power around"
+	text "<PLAYER>! Perfect timing. I've"
+	line "been running simulations."
 
-	para "the Magnet Train station!"
-
-	para "I'm psyched for an electrifying"
-	line "battle!"
+	para "You win most of them. Let's see"
+	line "if they're right!"
 	done
 
 ErikaText_Greeting:
-	text "Good to see you again!"
+	text "Hi, <PLAYER>! This place could"
+	line "really use some flowers."
 
-	para "How are you?"
-
-	para "This place doesn't really suit"
-	line "me, but…"
-
-	para "let's ignore that and battle!"
+	para "Oh well! Let's battle!"
 	done
 
 JanineText_Greeting:
-	text "I can't use my ninja technique,"
-	line "but I won't let you win!"
+	text "No disguises today, <PLAYER>."
+	line "It's really me!"
+
+	para "Let's have a good one!"
 	done
 
 SabrinaText_Greeting:
-	text "I knew you'd come battle"
-	line "me again."
+	text "I'm so glad to see you,"
+	line "<PLAYER>."
 
-	para "I had a feeling."
+	para "Your partners look well. Shall"
+	line "we?"
 	done
 
 BlaineText_Greeting:
-	text "My Gym is still gone, so let's"
-	line "hold our rematch right here!"
+	text "My Gym still isn't rebuilt, so"
+	line "let's settle this here."
 	done
 
 BlueText_Greeting:
-	text "Good! You're here too."
+	text "<PLAYER>! Agumon and I have"
+	line "been waiting for you!"
 
-	para "Thanks for coming to lose"
-	line "to me!"
+	para "We learned a new trick with"
+	line "Matt and Gabumon. Check it out!"
 	done
 
 FalknerText_Greeting:
@@ -544,46 +541,41 @@ YellowText_Greeting:
 	done
 
 BrockText_WinLoss:
-	text "I've lost again…"
-
-	para "You aren't adventuring around"
-	line "for nothing!"
+	text "You've grown so much. I'm proud"
+	line "of all of you!"
 	done
 
 MistyText_WinLoss:
-	text "Wow! You're getting stronger by"
-	line "the battle!"
+	text "I did everything I could. You're"
+	line "just that good!"
 	done
 
 SurgeText_WinLoss:
-	text "You're very strong!"
-
-	para "But I'll repay my debt someday!"
+	text "Prodigious! The simulation was"
+	line "right. I need a new plan!"
 	done
 
 ErikaText_WinLoss:
-	text "You have grown even stronger…"
+	text "You're so strong, it isn't even"
+	line "annoying anymore!"
 	done
 
 JanineText_WinLoss:
-	text "I lost today, but I'll win"
-	line "next time!"
+	text "I lost today, but I haven't lost"
+	line "hope!"
 	done
 
 SabrinaText_WinLoss:
-	text "I know… we will meet again"
-	line "sometime."
+	text "You shine brighter every time."
 	done
 
 BlaineText_WinLoss:
-	text "Waaah! I've burned out again!"
+	text "Not bad. Same time next week?"
 	done
 
 BlueText_WinLoss:
-	text "Just as I expected!"
-
-	para "No wonder you've become"
-	line "the Champion…"
+	text "Ha! You even beat Omnimon! No"
+	line "wonder you're the Champion!"
 	done
 
 FalknerText_WinLoss:
@@ -680,27 +672,27 @@ FightingDojoScheduleQuestionText:
 	done
 
 FightingDojoScheduleSundayText:
-	text "Sunday: Ryo, Erika, Sabrina"
+	text "Sunday: Ryo, Mimi, Kari"
 	done
 
 FightingDojoScheduleMondayText:
-	text "Monday: Yolei, Janine, ???"
+	text "Monday: Yolei, T.K., ???"
 	done
 
 FightingDojoScheduleMondayWalkerText:
-	text "Monday: Yolei, Janine, Walker"
+	text "Monday: Yolei, T.K., Walker"
 	done
 
 FightingDojoScheduleTuesdayText:
-	text "Tuesday: Willis, Blaine, ???"
+	text "Tuesday: Willis, Matt, ???"
 	done
 
 FightingDojoScheduleTuesdayLoreleiText:
-	text "Tuesday: Willis, Blaine, Lorelei"
+	text "Tuesday: Willis, Matt, Lorelei"
 	done
 
 FightingDojoScheduleWednesdayText:
-	text "Wednesday: Brock, Misty, Blue"
+	text "Wednesday: Sora, Joe, Tai"
 	done
 
 FightingDojoScheduleThursdayText:
@@ -712,9 +704,9 @@ FightingDojoScheduleThursdayPalmerText:
 	done
 
 FightingDojoScheduleFridayText:
-	text "Friday: Lt.Surge, ???, Davis"
+	text "Friday: Izzy, ???, Davis"
 	done
 
 FightingDojoScheduleFridayYellowText:
-	text "Friday: Lt.Surge, Yellow, Davis"
+	text "Friday: Izzy, Yellow, Davis"
 	done

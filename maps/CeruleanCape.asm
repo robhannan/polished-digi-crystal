@@ -50,7 +50,7 @@ CeruleanCapeFlyPoint:
 	endcallback
 
 CeruleanCapeDateInterruptedTrigger1:
-	showemote EMOTE_HEART, CERULEANCAPE_MISTY, 15
+	showemote EMOTE_QUESTION, CERULEANCAPE_MISTY, 15
 	pause 30
 	showemote EMOTE_SHOCK, CERULEANCAPE_BOYFRIEND, 10
 	turnobject CERULEANCAPE_MISTY, DOWN
@@ -66,7 +66,7 @@ CeruleanCapeDateInterruptedTrigger1:
 	sjumpfwd CeruleanCapeDateFinishScript
 
 CeruleanCapeDateInterruptedTrigger2:
-	showemote EMOTE_HEART, CERULEANCAPE_MISTY, 15
+	showemote EMOTE_QUESTION, CERULEANCAPE_MISTY, 15
 	pause 30
 	showemote EMOTE_SHOCK, CERULEANCAPE_BOYFRIEND, 10
 	turnobject CERULEANCAPE_MISTY, DOWN
@@ -89,7 +89,7 @@ CeruleanCapeDateFinishScript:
 	end
 
 CeruleanCapeDateInterruptedTrigger3:
-	showemote EMOTE_HEART, CERULEANCAPE_MISTY, 15
+	showemote EMOTE_QUESTION, CERULEANCAPE_MISTY, 15
 	pause 30
 	turnobject CERULEANCAPE_BOYFRIEND, DOWN
 	showemote EMOTE_SHOCK, CERULEANCAPE_BOYFRIEND, 10
@@ -375,28 +375,29 @@ Route25MistyLeavesMovement:
 	step_end
 
 Route25MistyDateText:
-	text "Misty: Aww! Why did you have to"
-	line "show up and bug us now?"
+	text "Joe: Waaah! You scared me!"
+	line "Don't sneak up on people like"
 
-	para "Do you know what they call"
-	line "people like you?"
+	para "that!"
 
-	para "Pests! You heard me right, pest!"
+	para "My friend was quizzing me for"
+	line "my medical exam. It's so quiet"
+
+	para "out here…"
 
 	para "…"
 
 	para "…Oh? Those Badges you have…"
 	line "Are they Johto Gym Badges?"
 
-	para "If you have eight, you must"
-	line "be good."
+	para "You have all eight? Oh, no."
+	line "That means you're here for me."
 
-	para "OK, then. Come to Cerulean Gym."
+	para "OK. Studying can wait. Please"
+	line "come to the Cerulean Gym."
 
-	para "I'll be happy to take you on."
-
-	para "I'm Misty, the Gym Leader"
-	line "in Cerulean."
+	para "I'm Joe, the Gym Leader there. I"
+	line "won't let you down!"
 	done
 
 BillsHouseSignText:

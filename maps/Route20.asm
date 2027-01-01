@@ -240,7 +240,7 @@ CinnabarGymSignText:
 	para "…What does this notice say?"
 
 	para "Cinnabar Gym"
-	line "Leader: Blaine"
+	line "Leader: Matt"
 	done
 
 SeafoamIslandsSignText:

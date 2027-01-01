@@ -97,10 +97,10 @@ GenericTrainerAromaLadyHeather:
 	generictrainer AROMA_LADY, HEATHER, EVENT_BEAT_AROMA_LADY_HEATHER, .SeenText, .BeatenText
 
 	text "I studied flower arranging with"
-	line "Erika at Celadon University."
+	line "Sora in Pewter City."
 
 	para "She praised this island for its"
-	line "local fauna."
+	line "flowers."
 	done
 
 .SeenText:

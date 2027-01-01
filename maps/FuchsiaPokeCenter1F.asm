@@ -28,12 +28,12 @@ PokemonJournalJanineScript:
 
 	text "#mon Journal"
 
-	para "Special Feature: Leader Janine!"
+	para "Special Feature: Leader T.K.!"
 
-	para "Janine was said to be a fan of"
-	line "the #mon zoo in Fuchsia City"
+	para "T.K. is said to be writing a book"
 
-	para "as a child."
+	para "about the adventures he had as"
+	line "a child."
 	done
 
 JanineImpersonatorScript:
@@ -50,11 +50,11 @@ JanineImpersonatorScript:
 	end
 
 .Text1:
-	text "I'm Janine! Hocus-pocus… Poof!"
+	text "I'm T.K.! Hocus-pocus… Poof!"
 	done
 
 .Text2:
-	text "See? I look just like her now!"
+	text "See? I look just like him now!"
 	done
 
 .SpinMovement:

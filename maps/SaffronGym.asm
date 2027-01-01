@@ -91,8 +91,10 @@ SaffronGymSabrinaScript:
 
 	para "It may lower the target's Sp.Def."
 
-	para "You will become a celebrated"
-	line "and beloved Champion!"
+	para "Be kind to your partners, and"
+	line "they will always find their way"
+
+	para "back to you."
 	done
 
 GenericTrainerMediumDoris:
@@ -105,8 +107,8 @@ GenericTrainerMediumDoris:
 GenericTrainerPsychicLeon:
 	generictrainer PSYCHIC_T, LEON, EVENT_BEAT_PSYCHIC_LEON, PsychicLeonSeenText, PsychicLeonBeatenText
 
-	text "Sabrina's power is greater"
-	line "than mine!"
+	text "Kari doesn't read minds. She just"
+	line "listens. I should try that."
 	done
 
 GenericTrainerPsychicJared:
@@ -115,7 +117,7 @@ GenericTrainerPsychicJared:
 	text "Karate King, the master of the"
 	line "Fighting Dojo,"
 
-	para "was just destroyed by Sabrina."
+	para "was just defeated by Kari."
 	done
 
 GenericTrainerHexManiacLuna:
@@ -156,15 +158,19 @@ SaffronGymGuyScript:
 
 	text "Yo, Champ in making!"
 
-	para "A trainer as skilled as you"
-	line "doesn't need to be told"
+	para "Don't let Kari's gentle smile fool"
+	line "you. Her angels hit hard!"
 
-	para "how to deal with Psychic-type"
-	line "#mon, right?"
+	para "Most of them are Psychic and"
+	line "Flying-types."
+
+	para "Electric, Ice, Ghost and"
+	line "Dark-type moves will get"
+
+	para "through to them."
 
 	para "I expect great things from you!"
-
-	para "Good luck!"
+	line "Good luck!"
 	done
 
 SaffronGymStatue:
@@ -176,54 +182,50 @@ SaffronGymStatue:
 	jumpstd gymstatue2
 
 SabrinaIntroText:
-	text "Sabrina: I knew you were"
-	line "coming…"
+	text "Kari: Hi! I had a feeling you"
+	line "would come today."
 
-	para "Three years ago I had a vision"
-	line "of your arrival."
+	para "I'm Kari, the Leader of the"
+	line "Saffron Gym."
 
-	para "You're after my Crest."
+	para "I don't really like fighting. I"
+	line "hate to see anyone get hurt."
 
-	para "I don't enjoy battling, but it's"
-	line "my duty as a Leader"
+	para "But there are times when you"
+	line "have to stand up for what"
 
-	para "to give a Crest to anyone who"
-	line "has proven themselves worthy."
+	para "matters."
 
-	para "Since you wish it, I will show"
-	line "you my psychic powers!"
+	para "So we'll give you our very best."
+	line "Are you ready?"
 	done
 
 SabrinaWinLossText:
-	text "Sabrina: Your power…"
+	text "Kari: You and your partners"
+	line "shine so brightly…"
 
-	para "It far exceeds what I foresaw…"
-
-	para "Maybe it isn't possible to fully"
-	line "predict what the future holds…"
-
-	para "OK, you win. You earned the"
-	line "Crest of Light."
+	para "You've earned the Crest of"
+	line "Light."
 	done
 
 SabrinaMarshBadgeText:
-	text "Sabrina: I failed to accurately"
-	line "predict your power."
+	text "Kari: With that Crest, Salamon"
+	line "and its kin can Warp Digivolve"
 
-	para "That means your power is"
-	line "beyond my psychic ability."
+	para "to Ophanimon."
 
-	para "You deserve this TM, too!"
+	para "Its light is strongest when"
+	line "things look darkest."
+
+	para "Please take this TM, too!"
 	done
 
 SabrinaFightDoneText:
-	text "Sabrina: Your love for"
-	line "your #mon"
+	text "Kari: I took a picture of your"
+	line "team during our battle."
 
-	para "overwhelmed my psychic power…"
-
-	para "The power of love, I think, is"
-	line "also a kind of psychic power…"
+	para "Everyone looks so happy! I'm"
+	line "going to put it up on my wall."
 	done
 
 MediumDorisSeenText:
