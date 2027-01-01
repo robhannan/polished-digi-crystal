@@ -4497,6 +4497,8 @@ BattleMenu_SafariBall:
 	ld a, $1
 	ld [wMenuCursorY], a
 	call ExitMenu
+	; After a ball the last message is still on screen, so take all of it away at once.
+	farcall CopyTextboxRowsWithoutTransfer
 	ld a, [wBattleType]
 	cp BATTLETYPE_SAFARI
 	call nz, UpdateBattleHUDs
@@ -7876,7 +7878,14 @@ GetFrontpicOrGhostpic:
 
 .not_ghost_battle
 	ld de, vTiles2
+	; The pop-up of an ability uses the tiles of the last animation frames.
+	ld a, [wInAbility]
+	and a
+	jr nz, .still
 	farjp PrepareAnimatedFrontpic
+
+.still
+	farjp GetFrontpic
 
 GetFrontpic_DoAnim:
 	ldh a, [hBattleTurn]

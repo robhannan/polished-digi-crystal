@@ -555,6 +555,9 @@ endr
 	jmp .loop
 
 TryToEvolve:
+	; The new picture's animation frames can reach the usual line tiles.
+	ld a, NARROW_PIC_TEXT_TILE
+	ld [wNarrowTextTile], a
 	ld hl, Text_WhatEvolving
 	call PrintText
 
@@ -575,6 +578,8 @@ TryToEvolve:
 	farcall EvolutionAnimation
 
 	push af
+	xor a
+	ld [wNarrowTextTile], a
 	call ClearSprites
 	pop af
 	ret c
