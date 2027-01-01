@@ -169,12 +169,12 @@ BT_SwapRentals:
 	farjp BT_SetRentalOT
 
 .MustSwapBetweenTeams:
-	text "You must trade <PK><MN>"
+	text "You must trade #mon"
 	line "between the teams!"
 	prompt
 
 .TradeWhichPKMN:
-	db "Trade which <PK><MN>?@"
+	db "Trade which #mon?@"
 
 BT_PartySelect:
 	ld a, PARTYMENUACTION_BATTLE_TOWER
@@ -1343,22 +1343,22 @@ PartyMenuStrings:
 ChooseAMonString:
 	db "Choose a #mon.@"
 UseOnWhichPKMNString:
-	db "Use on which <PK><MN>?@"
+	db "Use on which #mon?@"
 WhichPKMNString:
-	db "Which <PK><MN>?@"
+	db "Which #mon?@"
 TeachWhichPKMNString:
-	db "Teach which <PK><MN>?@"
+	db "Teach which #mon?@"
 TutorWhichPKMNString:
-	db "Tutor which <PK><MN>?@"
+	db "Tutor which #mon?@"
 Choose3MonString:
-	db "Choose 3 battle <PK><MN>@"
+	db "Choose 3 battle #mon@"
 MoveToWhereString:
 	db "Move to where?@"
 ToWhichPKMNString:
-	db "To which <PK><MN>?@"
+	db "To which #mon?@"
 
 YouHaveNoPKMNString:
-	db "You have no <PK><MN>!@"
+	db "You have no #mon!@"
 
 PrintPartyMenuActionText:
 	ld a, [wCurPartyMon]
