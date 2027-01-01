@@ -325,6 +325,19 @@ def check_lists(font):
 				problems.append(f'{path}: {name} does not fit in a list')
 
 
+def check_labels(font):
+	"""Labels in the party menu say how many cells they have."""
+	path = 'engine/pokemon/party_menu.asm'
+	labels = re.findall(r'^\tparty_label [^,]+, ([^,]+), "([^"]*)@"', read(path), re.M)
+	if not labels:
+		problems.append(f'{path}: no labels found')
+	for cells, label in labels:
+		cells = int(cells) if cells.isdigit() else int(re.search(rf'^DEF {cells} EQU (\d+)',
+			read('constants/text_constants.asm'), re.M)[1])
+		if font.width(label) - 1 > cells * 8:
+			problems.append(f'{path}: {label} does not fit in {cells} cells')
+
+
 def wrap(chars, columns):
 	"""Count the lines that characters take when they break after spaces and hyphens."""
 	lines, used, word = 1, 0, 0
@@ -355,6 +368,7 @@ def find_problems(font, strict=False):
 			checker.run_file(path)
 	check_descriptions(font)
 	check_lists(font)
+	check_labels(font)
 
 	widest = sorted(checker.done.items(), key=lambda item: (-item[1], item[0]))
 	for (path, number, text), width in widest:

@@ -176,8 +176,8 @@ GiveTakePartyMonItem:
 	call GetItemName
 	ld de, wStringBuffer1
 .not_holding_anything
-	hlcoord 1, 16
-	rst PlaceString
+	farcall PlaceNarrowPrompt
+	call PlaceMenuString
 	ld hl, GiveTakeItemMenuData
 	call LoadMenuHeader
 	call VerticalMenu

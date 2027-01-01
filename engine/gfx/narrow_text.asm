@@ -1532,3 +1532,34 @@ PlaceNarrowCellsInBank1:
 	dec c
 	jr nz, .loop
 	jmp PopBCDEHL
+
+PlaceNarrowPrompt::
+; Place cells for a single line of text in the box at the bottom, which can be
+; lower than a message box, and return them in hl and c for PlaceMenuString.
+	push de
+	ld a, [wNarrowTextCells]
+	push af
+	call GetNarrowTileBase
+	add TEXTBOX_INNERW
+	ld b, a
+	ld c, TEXTBOX_INNERW
+	hlcoord TEXTBOX_INNERX, TEXTBOX_INNERY + 2
+	call PlaceNarrowCellsInBank1
+	ld hl, wNarrowTextSerial
+	inc [hl]
+	call UpdateNarrowTextCells
+	; If another message is on screen, then don't let this one show up inside it.
+	pop af
+	and a
+	jr z, .done
+	push bc
+	ld a, b
+	call BlankNarrowTiles
+	pop bc
+	push bc
+	farcall CopyTextboxRowsAtOnce
+	pop bc
+.done
+	hlcoord TEXTBOX_INNERX, TEXTBOX_INNERY + 2
+	pop de
+	ret

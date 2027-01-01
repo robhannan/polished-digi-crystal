@@ -181,7 +181,8 @@ class Fonts:
 				if banks[start]:
 					cells = line[start * 8:x * 8]
 					part = self.read_narrow(cells)
-					font = 'mixed' if part is not None and font != 'partial' else 'partial'
+					# A menu on top of the line can hide half of a letter.
+					font = 'mixed' if (part is not None or x < len(banks)) and font != 'partial' else 'partial'
 					if part is None:
 						part = self.read_partial(cells)
 					text += GARBLED if part is None else self.string(part, False)
@@ -287,7 +288,7 @@ class Smoke(Game):
 		self.wrong_cells, self.rows = {}, []
 		for name, called in (('EnableNarrowCells', self.start_cells), ('PlaceNarrowCellChar', self.draw_cell_char),
 				('UploadNarrowCells', self.upload_cells), ('PlaceNarrowListName.WrapName', self.rename),
-				('PlaceNarrowMoveList.got_name', self.rename),
+				('PlaceNarrowMoveList.got_name', self.rename), ('StartMenuString', self.rename),
 				('UploadNarrowTiles', self.upload_line), ('BlankNarrowTiles', self.upload_line), ('DisableLCD', self.forget_cells)):
 			if name in self.sym:
 				self.boy.hook_register(*self.sym[name], called, None)
@@ -317,7 +318,7 @@ class Smoke(Game):
 		state = state or self.state
 		state.seek(0)
 		self.boy.load_state(state)
-		self.wrong_cells, self.rows = {}, []
+		self.cells, self.wrong_cells, self.rows = {}, {}, []
 
 	def tick(self, frames=1):
 		for _ in range(frames):
@@ -476,7 +477,8 @@ class Smoke(Game):
 				paper = light.max()
 				if paper < 150 or paper - light.min() < 120:
 					continue  # the screen is fading
-				if len({attr & 7 for attr in attrs[col:col + width]}) > 1:
+				ink = light == light.min()
+				if numpy.ptp(box[ink], axis=0).max() > 8 or numpy.ptp(box[light > paper - 8], axis=0).max() > 8:
 					record.error('palettes', f'{text!r} at row {row} column {col}', screen.image)
 				ink = numpy.packbits(light < paper - 60, axis=0, bitorder='little').tobytes()
 				codes = self.fonts.read_narrow(ink) if any(ink) else []
@@ -1118,6 +1120,50 @@ def long_lists(game):
 	return lists(game, lambda name: game.names.get(name, name))
 
 
+def long_party(game):
+	"""Names as long as they will be, and the labels beside them."""
+	if 'PlacePartyLabel' not in game.sym:
+		return ()
+	for number, (species, name) in enumerate((('KIMERAMON', 'Imperialdramon FM'), ('NYOKOMON', 'Imperialdramon DM'),
+			('KIMERAMON', 'ShogunGekomon'), ('NYOKOMON', 'MetalGarurumon'), ('KIMERAMON', 'WWWWWWWWWW'), ('NYOKOMON', 'Tanemon'))):
+		game.add(species, 12 + number)
+		game.poke(f'wPartyMon{number + 1}Nickname', *encode(str(number) + '@'))
+		game.names[str(number)] = name
+	game.names['4'] = '4'
+	game.poke('wTMsHMs', *[0xff] * 9)
+	game.fill('Medicine', ('POTION', 5))
+	game.press('start', after=60)
+	game.choose('Digimon')
+	game.tick(90)
+	for i in 0, 1, 2, 3, 5:
+		if not any(game.names[str(i)] in row for row in game.screen_text()):
+			game.record.error('missing name', game.names[str(i)], game.boy.screen.image)
+	game.press('a', after=30)
+	game.choose('Switch')
+	game.tick(30)
+	game.snap('switch')
+	game.press('down', 'down')
+	game.press('a', after=90)
+	game.snap('switched')
+	if 'ShogunGekomon' not in game.screen_text()[1]:
+		game.record.error('missing name', 'after switching', game.boy.screen.image)
+	game.press('b', after=90)
+	game.choose('Bag')
+	game.tick(90)
+	for _ in range(3):
+		game.press('right', after=60)
+	game.press('a', after=30)
+	game.choose('Use')
+	game.mash(lambda: game.cursor_at('Yes'), what='the question')
+	game.press('a', after=120)
+	game.snap('labels')
+	if not any(label in ' '.join(game.screen_text()) for label in ('Able', 'Not able')):
+		game.record.error('missing name', 'Able', game.boy.screen.image)
+	game.press('b', after=90)
+	game.leave()
+	return 'Choose a Digimon.', 'Move to where?', 'Teach which'
+
+
 def moves(game):
 	"""The move list: with long names, other orders, messages and empty rows, and on top of another menu."""
 	game.names.update({'Scratch': 'Transcendent Sword', 'Gust': 'Transcendent Sword'})
@@ -1354,7 +1400,7 @@ def screens(game):
 	return 'Choose a Digimon.', 'Back on the map, safe and sound.',
 
 
-SCENARIOS = [intro, speeds, paragraphs, sign, yes_no, mart, items, phone, pokegear, pc, save, egg, bag, lists, long_lists, moves, party, wild, win, faint, trainer, picture,
+SCENARIOS = [intro, speeds, paragraphs, sign, yes_no, mart, items, phone, pokegear, pc, save, egg, bag, lists, long_lists, moves, party, long_party, wild, win, faint, trainer, picture,
 	center, screens]
 
 
