@@ -16,22 +16,18 @@ UragaChannelWest_MapScriptHeader:
 	object_event 13,  9, SPRITE_ENGINEER, SPRITEMOVEDATA_WALK_UP_DOWN, 2, 0, -1, PAL_NPC_BROWN, OBJECTTYPE_COMMAND, jumptextfaceplayer, UragaChannelWestEngineerText, -1
 
 UragaChannelWestEngineerText:
-	text "The currents wash"
-	line "up all kinds of"
-	cont "debris here."
+	text "The currents wash up all kinds"
+	line "of debris here."
 
-	para "I'm using a metal"
-	line "detector to find"
-	cont "hidden items."
+	para "I'm using a metal detector to"
+	line "find hidden items."
 
-	para "But an Itemfinder"
-	line "would work better…"
+	para "But an Itemfinder would"
+	line "work better…"
 	done
 
 ScaryCaveWestSignText:
-	text "Uraga Channel"
-	line "Ahead"
+	text "Uraga Channel Ahead"
 
-	para "Enter west from"
-	line "Route 18 only!"
+	para "Enter west from Route 18 only!"
 	done

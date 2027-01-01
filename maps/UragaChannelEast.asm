@@ -26,36 +26,29 @@ UragaChannelEast_MapScriptHeader:
 GenericTrainerSwimmerfWoda:
 	generictrainer SWIMMERF, WODA, EVENT_BEAT_SWIMMERF_WODA, .SeenText, .BeatenText
 
-	text "The strong curr-"
-	line "ents here make it"
-	cont "a good place to"
-	cont "train."
+	text "The strong currents here make"
+	line "it a good place to train."
 	done
 
 .SeenText:
-	text "Did you come here"
-	line "to train too?"
+	text "Did you come here to train too?"
 	done
 
 .BeatenText:
-	text "You don't need"
-	line "more training!"
+	text "You don't need more training!"
 	done
 
 GenericTrainerCooltrainermKieran:
 	generictrainer COOLTRAINERM, KIERAN, EVENT_BEAT_COOLTRAINERM_KIERAN, .SeenText, .BeatenText
 
-	text "I couldn't get my"
-	line "#m-on."
+	text "I couldn't get my #m-on."
 
-	para "I need to get my"
-	line "head back in the"
-	cont "game."
+	para "I need to get my head back in"
+	line "the game."
 	done
 
 .SeenText:
-	text "It's on like"
-	line "#mon!"
+	text "It's on like #mon!"
 	done
 
 .BeatenText:
@@ -65,14 +58,11 @@ GenericTrainerCooltrainermKieran:
 GenericTrainerBikerTyrone:
 	generictrainer BIKER, TYRONE, EVENT_BEAT_BIKER_TYRONE, .SeenText, .BeatenText
 
-	text "I fell in the"
-	line "water while show-"
-	cont "ing off on Cycling"
-	cont "Road."
+	text "I fell in the water while"
+	line "showing off on Cycling Road."
 
-	para "Then the strong"
-	line "currents dragged"
-	cont "me here."
+	para "Then the strong currents"
+	line "dragged me here."
 	done
 
 .SeenText:
@@ -88,9 +78,7 @@ UragaChannelSignText:
 	done
 
 ScaryCaveEastSignText:
-	text "There's graffiti"
-	line "on this sign…"
+	text "There's graffiti on this sign…"
 
-	para "“This cave is"
-	line "scary!”"
+	para "“This cave is scary!”"
 	done

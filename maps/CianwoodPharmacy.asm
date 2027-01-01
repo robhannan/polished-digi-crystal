@@ -43,28 +43,23 @@ CianwoodPharmacist:
 	pokemart MARTTYPE_PHARMACY, MART_CIANWOOD
 
 PharmacistGiveSecretpotionText:
-	text "Your #mon"
-	line "appear to be fine."
+	text "Your #mon appear to be fine."
 
-	para "Is something"
-	line "worrying you?"
+	para "Is something worrying you?"
 
 	para "…"
 
-	para "The Lighthouse"
-	line "#mon is in"
-	cont "trouble?"
+	para "The Lighthouse #mon is"
+	line "in trouble?"
 
 	para "I got it!"
 
-	para "This ought to do"
-	line "the trick."
+	para "This ought to do the trick."
 	done
 
 PharmacistDescribeSecretpotionText:
-	text "My SecretPotion is"
-	line "a tad too strong."
+	text "My SecretPotion is a tad"
+	line "too strong."
 
-	para "I only offer it in"
-	line "an emergency."
+	para "I only offer it in an emergency."
 	done

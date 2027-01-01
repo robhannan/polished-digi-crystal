@@ -37,64 +37,51 @@ SilphCoOfficerScript:
 	iftruefwd .OfficerScriptAfterPowerRestored
 	jumpthisopenedtext
 
-	text "Only employees are"
-	line "permitted to go"
-	cont "upstairs."
+	text "Only employees are permitted to"
+	line "go upstairs."
 
-	para "The main power"
-	line "isn't working,"
+	para "The main power isn't working,"
 
-	para "and the CEO wants"
-	line "high security in"
+	para "and the CEO wants high security"
+	line "in case of an emergency."
 
-	para "case of an"
-	line "emergency."
-
-	para "We learned our"
-	line "lesson about that"
-	cont "three years ago."
+	para "We learned our lesson about"
+	line "that three years ago."
 	done
 
 .OfficerScriptAfterPowerRestored
 	jumpthisopenedtext
 
-	text "You're responsible"
-	line "for restoring the"
-	cont "power supply?"
+	text "You're responsible for restoring"
+	line "the power supply?"
 
-	para "Thank you! Now"
-	line "R&D can continue."
+	para "Thank you! Now R&D can"
+	line "continue."
 
-	para "Feel free to take"
-	line "a tour upstairs."
+	para "Feel free to take a tour"
+	line "upstairs."
 	done
 
 SilphCoReceptionistText:
-	text "Welcome. This is"
-	line "Silph Co.'s Head"
-	cont "Office Building."
+	text "Welcome. This is Silph Co.'s Head"
+	line "Office Building."
 	done
 
 
 SilphCo1FGentlemanText:
-	text "I have an appoint-"
-	line "ment with the"
-
-	para "chief engineer"
-	line "here at Silph Co."
+	text "I have an appointment with the"
+	line "chief engineer here at Silph Co."
 	done
 
 SilphCo1FCooltrainerfText:
-	text "I'm trying to"
-	line "pluck up the"
-	cont "courage to ask"
+	text "I'm trying to pluck up the"
+	line "courage"
 
-	para "the receptionist"
-	line "out on a date."
+	para "to ask the receptionist out on"
+	line "a date."
 
-	para "Just as soon as"
-	line "she's done on the"
-	cont "phone…"
+	para "Just as soon as she's done on"
+	line "the phone…"
 	done
 
 SilphCoElevatorText:

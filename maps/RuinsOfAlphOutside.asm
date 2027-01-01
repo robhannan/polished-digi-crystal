@@ -136,8 +136,7 @@ RuinsOfAlphOutsideFisherScript:
 	jumpthisopenedtext
 
 RuinsOfAlphOutsideFisherText2:
-	text "The ruins hide a"
-	line "huge secret!"
+	text "The ruins hide a huge secret!"
 
 	para "…I think…"
 	done
@@ -145,11 +144,10 @@ RuinsOfAlphOutsideFisherText2:
 RuinsOfAlphOutsideYoungster1Script:
 	jumpthistextfaceplayer
 
-	text "There are many"
-	line "kinds of Unown, so"
+	text "There are many kinds of Unown,"
 
-	para "we use them for"
-	line "our secret codes."
+	para "so we use them for our"
+	line "secret codes."
 	done
 
 RuinsOfAlphOutsideYoungster2Script:
@@ -160,27 +158,22 @@ RuinsOfAlphOutsideYoungster2Script:
 GenericTrainerPsychicNathan:
 	generictrainer PSYCHIC_T, NATHAN, EVENT_BEAT_PSYCHIC_NATHAN, PsychicNathanSeenText, PsychicNathanBeatenText
 
-	text "I like thinking"
-	line "here."
+	text "I like thinking here."
 	done
 
 GenericTrainerSuperNerdStan:
 	generictrainer SUPER_NERD, STAN, EVENT_BEAT_SUPER_NERD_STAN, SuperNerdStanSeenText, SuperNerdStanBeatenText
 
-	text "The ruins are from"
-	line "about 1,500 years"
-	cont "ago."
+	text "The ruins are from about 1,500"
+	line "years ago."
 
-	para "Nobody knows who"
-	line "built them."
+	para "Nobody knows who built them."
 
-	para "It's also not"
-	line "known if the #-"
-	cont "mon statues have"
-	cont "any meaning."
+	para "It's also not known if the"
+	line "#mon statues have any"
+	cont "meaning."
 
-	para "It's all one big"
-	line "mystery…"
+	para "It's all one big mystery…"
 	done
 
 RuinsOfAlphOutsideScientistWalkToLabMovement:
@@ -214,53 +207,43 @@ endr
 	step_end
 
 RuinsOfAlphOutsideScientistText:
-	text "Hm? That's a"
-	line "Digivice, isn't it?"
-	cont "May I see it?"
+	text "Hm? That's a Digivice, isn't it?"
+	line "May I see it?"
 
-	para "There are so many"
-	line "kinds of #mon."
+	para "There are so many kinds"
+	line "of #mon."
 
 	para "Hm? What's this?"
 
-	para "What is this"
-	line "#mon?"
+	para "What is this #mon?"
 
-	para "It looks like the"
-	line "strange writing on"
+	para "It looks like the strange writing"
+	line "on the walls of the ruins."
 
-	para "the walls of the"
-	line "ruins."
+	para "If those drawings are really"
+	line "#mon, there should be"
+	cont "many more."
 
-	para "If those drawings"
-	line "are really #-"
-	cont "mon, there should"
-	cont "be many more."
-
-	para "I know! Let me"
-	line "upgrade your"
-	cont "Digivice."
+	para "I know! Let me upgrade"
+	line "your Digivice."
 
 	para "Follow me."
 	done
 
 SuperNerdStanSeenText:
-	text "What do you want?"
-	line "I'm studying--"
-	cont "don't disturb me!"
+	text "What do you want? I'm"
+	line "studying--don't disturb me!"
 	done
 
 SuperNerdStanBeatenText:
 	text "Sorry…"
-	line "I'm frustrated by"
 
-	para "our lack of real"
-	line "understanding…"
+	para "I'm frustrated by our lack of"
+	line "real understanding…"
 	done
 
 PsychicNathanSeenText:
-	text "Hmmm… This is a"
-	line "strange place."
+	text "Hmmm… This is a strange place."
 	done
 
 PsychicNathanBeatenText: ; text > text
@@ -268,15 +251,13 @@ PsychicNathanBeatenText: ; text > text
 	done
 
 RuinsOfAlphOutsideMysteryChamberSignText:
-	text "Mystery Stone"
-	line "Panel Chamber"
+	text "Mystery Stone Panel Chamber"
 	done
 
 RuinsOfAlphOutsideMysteriousHallSignText:
 	text "Mysterious Hall"
 
-	para "Please watch"
-	line "your step."
+	para "Please watch your step."
 	done
 
 RuinsOfAlphSignText:
@@ -285,8 +266,7 @@ RuinsOfAlphSignText:
 	done
 
 RuinsOfAlphResearchCenterSignText:
-	text "Ruins of Alph"
-	line "Research Center"
+	text "Ruins of Alph Research Center"
 
 	para "The Authority On"
 	line "The Ruins of Alph"
@@ -295,78 +275,63 @@ RuinsOfAlphResearchCenterSignText:
 RuinsOfAlphAdvancedTipsSignText:
 	text "Advanced Tips!"
 
-	para "The Digivice is a"
-	line "powerful tool!"
+	para "The Digivice is a powerful tool!"
 
-	para "Its Area map shows"
-	line "a yellow icon if a"
+	para "Its Area map shows a yellow"
+	line "icon"
 
-	para "#mon can be"
-	line "found right where"
-	cont "you are!"
+	para "if a #mon can be found right"
+	line "where you are!"
 	done
 
 MapRuinsofAlphOutsideSealedCaveSign:
 	dw EVENT_DOOR_OPENED_IN_RUINS_OF_ALPH
 	jumpthistext
 
-	text "There's a door-"
-	line "shaped groove in"
-	cont "the rock."
+	text "There's a door-shaped groove in"
+	line "the rock."
 	done
 
 RuinsOfAlphOutsideFisherText1:
-	text "While exploring"
-	line "the ruins, we"
+	text "While exploring the ruins,"
 
-	para "suddenly noticed"
-	line "an odd presence."
+	para "we suddenly noticed an"
+	line "odd presence."
 
-	para "We all got scared"
-	line "and ran away."
+	para "We all got scared and ran away."
 
-	para "You should be"
-	line "careful too."
+	para "You should be careful too."
 	done
 
 
 RuinsOfAlphOutsideYoungster2Text:
-	text "A… H… E… A… D…"
-	line "Hmm…"
+	text "A… H… E… A… D… Hmm…"
 
 	para "What?"
 
-	para "I'm decoding this"
-	line "message!"
+	para "I'm decoding this message!"
 	done
 
 RuinsofAlphScientistClimax1Text:
-	text "That sounded like"
-	line "it came from over"
-	cont "here…"
+	text "That sounded like it came from"
+	line "over here…"
 	done
 
 RuinsofAlphScientistClimax2Text:
 	text "Incredible!"
 
-	para "Another chamber"
-	line "was hidden here"
-	cont "all this time!"
+	para "Another chamber was hidden"
+	line "here all this time!"
 
-	para "We could spend"
-	line "years studying it!"
+	para "We could spend years studying"
+	line "it!"
 
-	para "…Although, that"
-	line "was quite a loud"
-	cont "earthquake."
+	para "…Although, that was quite a"
+	line "loud earthquake."
 
-	para "Could another"
-	line "chamber have"
+	para "Could another chamber have"
+	line "opened up far away from here?"
 
-	para "opened up far"
-	line "away from here?"
-
-	para "I must go tell"
-	line "my colleagues"
-	cont "about this!"
+	para "I must go tell my colleagues"
+	line "about this!"
 	done

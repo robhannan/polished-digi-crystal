@@ -20,27 +20,21 @@ MahoganyRedGyaradosSpeechHouseTeacherScript:
 	iftrue_jumptextfaceplayer MahoganyRedGyaradosSpeechHouseTeacherText_RocketsInRadioTower
 	jumpthistextfaceplayer
 
-	text "My favorite radio"
-	line "program? I'd say"
-	cont "#mon Music."
+	text "My favorite radio program? I'd"
+	line "say #mon Music."
 	done
 
 MahoganyRedGyaradosSpeechHouseBlackBeltText:
-	text "I heard that a red"
-	line "Gyarados appeared"
-	cont "at the lake."
+	text "I heard that a red Gyarados"
+	line "appeared at the lake."
 
-	para "That's odd, since"
-	line "even ordinary"
-
-	para "Gyarados are rare"
-	line "in that lake…"
+	para "That's odd, since even ordinary"
+	line "Gyarados are rare in that lake…"
 	done
 
 MahoganyRedGyaradosSpeechHouseTeacherText_RocketsInRadioTower:
-	text "I've been hearing"
-	line "laughter on the"
+	text "I've been hearing laughter on"
+	line "the radio…"
 
-	para "radio…"
-	line "It's creepy."
+	para "It's creepy."
 	done

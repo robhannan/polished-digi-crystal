@@ -53,36 +53,29 @@ GoldenRodDeptStoreUnblockCallback:
 	endcallback
 
 GoldenrodDeptStoreB1FBlackBelt1Text:
-	text "Hey, kid! You're"
-	line "holding us up!"
+	text "Hey, kid! You're holding us up!"
 
-	para "Our policy is to"
-	line "work behind the"
+	para "Our policy is to work behind"
+	line "the scenes"
 
-	para "scenes where no"
-	line "one can see us!"
+	para "where no one can see us!"
 	done
 
 GoldenrodDeptStoreB1FBlackBelt2Text:
-	text "I lose my passion"
-	line "for work if some-"
-	cont "one's watching."
+	text "I lose my passion for work if"
+	line "someone's watching."
 
-	para "Come on, kid,"
-	line "scoot!"
+	para "Come on, kid, scoot!"
 	done
 
 GoldenrodDeptStoreB1FBlackBelt3Text:
 	text "Oohah! Oohah!"
 
-	para "The stuff on the"
-	line "ground's junk."
+	para "The stuff on the ground's junk."
 
-	para "Take it if you"
-	line "want it!"
+	para "Take it if you want it!"
 	done
 
 GoldenrodDeptStoreB1FMachokeText:
-	text "Strkdramon:"
-	line "Maaacho!"
+	text "Strkdramon: Maaacho!"
 	done

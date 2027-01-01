@@ -31,38 +31,31 @@ Route21_MapScriptHeader:
 GenericTrainerSwimmerfNikki:
 	generictrainer SWIMMERF, NIKKI, EVENT_BEAT_SWIMMERF_NIKKI, SwimmerfNikkiSeenText, SwimmerfNikkiBeatenText
 
-	text "I have to watch"
-	line "out for blemishes"
-	cont "caused by the sun."
+	text "I have to watch out for"
+	line "blemishes caused by the sun."
 	done
 
 SwimmerfNikkiSeenText:
-	text "If I win, you have"
-	line "to help me with my"
-	cont "suntan lotion!"
+	text "If I win, you have to help me"
+	line "with my suntan lotion!"
 	done
 
 SwimmerfNikkiBeatenText:
-	text "I'm worried about"
-	line "sunburn…"
+	text "I'm worried about sunburn…"
 	done
 
 GenericTrainerSwimmerfChelan:
 	generictrainer SWIMMERF, CHELAN, EVENT_BEAT_SWIMMERF_CHELAN, .SeenText, .BeatenText
 
-	text "I suppose an elec-"
-	line "tric bikini would"
-	cont "give you a shock!"
+	text "I suppose an electric bikini"
+	line "would give you a shock!"
 	done
 
 .SeenText:
 	text "I love bikinis!"
 
-	para "If I had an elec-"
-	line "tric bikini, I"
-
-	para "could wear it even"
-	line "in winter!"
+	para "If I had an electric bikini, I"
+	line "could wear it even in winter!"
 	done
 
 .BeatenText:
@@ -72,74 +65,63 @@ GenericTrainerSwimmerfChelan:
 GenericTrainerSwimmerfKendra:
 	generictrainer SWIMMERF, KENDRA, EVENT_BEAT_SWIMMERF_KENDRA, .SeenText, .BeatenText
 
-	text "I wonder if any"
-	line "place sells swim-"
-	cont "suits for #-"
-	cont "mon?"
+	text "I wonder if any place sells"
+	line "swimsuits for #mon?"
 	done
 
 .SeenText:
 	text "Hey, trainer!"
-	line "How about you put"
-	cont "on a swimsuit too?"
+	line "How about you put on a"
+	cont "swimsuit too?"
 	done
 
 .BeatenText:
-	text "I didn't want to"
-	line "lose…"
+	text "I didn't want to lose…"
 	done
 
 GenericTrainerSwimmermEsteban:
 	generictrainer SWIMMERM, ESTEBAN, EVENT_BEAT_SWIMMERM_ESTEBAN, .SeenText, .BeatenText
 
-	text "We called our"
-	line "teacher Professor"
-	cont "Kyubimon!"
+	text "We called our teacher Professor"
+	line "Kyubimon!"
 	done
 
 .SeenText:
-	text "My swimming teach-"
-	line "er had a face just"
-	cont "like a Kyubimon."
+	text "My swimming teacher had a face"
+	line "just like a Kyubimon."
 	done
 
 .BeatenText:
-	text "I'm sorry,"
-	line "Teacher…"
+	text "I'm sorry, Teacher…"
 	done
 
 GenericTrainerSwimmermDuane:
 	generictrainer SWIMMERM, DUANE, EVENT_BEAT_SWIMMERM_DUANE, .SeenText, .BeatenText
 
-	text "To win more, I"
-	line "need to work on"
-	cont "my stamina!"
+	text "To win more, I need to work on"
+	line "my stamina!"
 	done
 
 .SeenText:
-	text "Swimming is full-"
-	line "body exercise."
+	text "Swimming is full-body exercise."
 
-	para "It really builds"
-	line "your strength!"
+	para "It really builds your strength!"
 	done
 
 .BeatenText:
-	text "My #mon and I"
-	line "have no strength…"
+	text "My #mon and I have"
+	line "no strength…"
 	done
 
 GenericTrainerSwimmermSeth:
 	generictrainer SWIMMERM, SETH, EVENT_BEAT_SWIMMERM_SETH, SwimmermSethSeenText, SwimmermSethBeatenText
 
-	text "This arrogant guy"
-	line "was at Cinnabar's"
-	cont "volcano."
+	text "This arrogant guy was at"
+	line "Cinnabar's volcano."
 	done
 
 SwimmermSethSeenText:
-	text "Land ho! Gotta"
-	line "keep going!"
+	text "Land ho! Gotta keep going!"
 	done
 
 SwimmermSethBeatenText:
@@ -149,34 +131,30 @@ SwimmermSethBeatenText:
 GenericTrainerFisherMurphy:
 	generictrainer FISHER, MURPHY, EVENT_BEAT_FISHER_MURPHY, .SeenText, .BeatenText
 
-	text "The #mon that"
-	line "escaped me was"
-	cont "huge."
+	text "The #mon that escaped me"
+	line "was huge."
 
 	para "It's the truth!"
 	done
 
 .SeenText:
-	text "Huh? I've caught"
-	line "a trainer instead"
-	cont "of a #mon!"
+	text "Huh? I've caught a trainer"
+	line "instead of a #mon!"
 	done
 
 .BeatenText:
-	text "My fishing line"
-	line "got cut!"
+	text "My fishing line got cut!"
 	done
 
 GenericTrainerFisherArnold:
 	generictrainer FISHER, ARNOLD, EVENT_BEAT_FISHER_ARNOLD, FisherArnoldSeenText, FisherArnoldBeatenText
 
-	text "I'll just go back"
-	line "to fishing…"
+	text "I'll just go back to fishing…"
 	done
 
 FisherArnoldSeenText:
-	text "I'm bored by fish-"
-	line "ing. Let's battle!"
+	text "I'm bored by fishing. Let's"
+	line "battle!"
 	done
 
 FisherArnoldBeatenText:
@@ -186,11 +164,8 @@ FisherArnoldBeatenText:
 GenericTrainerFisherLiam:
 	generictrainer FISHER, LIAM, EVENT_BEAT_FISHER_LIAM, .SeenText, .BeatenText
 
-	text "I should've asked"
-	line "you to wait until"
-
-	para "I reeled that"
-	line "#mon in…"
+	text "I should've asked you to wait"
+	line "until I reeled that #mon in…"
 	done
 
 .SeenText:
@@ -203,29 +178,23 @@ GenericTrainerFisherLiam:
 	done
 
 .BeatenText:
-	text "If you chase two"
-	line "#mon, you"
-
-	para "won't catch either"
-	line "one!"
+	text "If you chase two #mon, you"
+	line "won't catch either one!"
 	done
 
 GenericTrainerFisherGideon:
 	generictrainer FISHER, GIDEON, EVENT_BEAT_FISHER_GIDEON, .SeenText, .BeatenText
 
-	text "What's the reason"
-	line "you became a"
-	cont "#mon trainer?"
+	text "What's the reason you became a"
+	line "#mon trainer?"
 	done
 
 .SeenText:
-	text "Did I become a"
-	line "Fisherman because"
-	cont "I'm patient, or"
+	text "Did I become a Fisherman"
+	line "because I'm patient,"
 
-	para "did I get more"
-	line "patient because"
-	cont "I'm a Fisherman?"
+	para "or did I get more patient"
+	line "because I'm a Fisherman?"
 	done
 
 .BeatenText:
@@ -235,15 +204,13 @@ GenericTrainerFisherGideon:
 GenericTrainerBird_keeperKinsley:
 	generictrainer BIRD_KEEPER, KINSLEY, EVENT_BEAT_BIRD_KEEPER_KINSLEY, .SeenText, .BeatenText
 
-	text "I just need to"
-	line "practice flapping"
-	cont "my wings more!"
+	text "I just need to practice flapping"
+	line "my wings more!"
 	done
 
 .SeenText:
-	text "Someday I might be"
-	line "able to fly like"
-	cont "my bird #mon!"
+	text "Someday I might be able to fly"
+	line "like my bird #mon!"
 	done
 
 .BeatenText:
@@ -253,22 +220,17 @@ GenericTrainerBird_keeperKinsley:
 GenericTrainerBird_keeperEaston:
 	generictrainer BIRD_KEEPER, EASTON, EVENT_BEAT_BIRD_KEEPER_EASTON, .SeenText, .BeatenText
 
-	text "We think we're"
-	line "using #mon."
+	text "We think we're using #mon."
 
-	para "But at some point,"
-	line "the #mon start-"
-	cont "ed using us…"
+	para "But at some point, the #mon"
+	line "started using us…"
 	done
 
 .SeenText:
-	text "Bird Keepers are"
-	line "so wonderful with"
-	cont "their bird #-"
-	cont "mon!"
+	text "Bird Keepers are so wonderful"
+	line "with their bird #mon!"
 	done
 
 .BeatenText:
-	text "I couldn't handle"
-	line "it…"
+	text "I couldn't handle it…"
 	done

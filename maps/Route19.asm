@@ -60,53 +60,42 @@ Route19ClearRocks:
 GenericTrainerSwimmerfDawn:
 	generictrainer SWIMMERF, DAWN, EVENT_BEAT_SWIMMERF_DAWN, SwimmerfDawnSeenText, SwimmerfDawnBeatenText
 
-	text "It's a quick swim"
-	line "between Fuchsia"
+	text "It's a quick swim between"
+	line "Fuchsia and Seafoam Islands…"
 
-	para "and Seafoam Is-"
-	line "lands…"
-
-	para "Sheesh, some big"
-	line "man my boyfriend"
-	cont "is! What a wimp!"
+	para "Sheesh, some big man my"
+	line "boyfriend is! What a wimp!"
 	done
 
 GenericTrainerSwimmermTucker:
 	generictrainer SWIMMERM, TUCKER, EVENT_BEAT_SWIMMERM_TUCKER, SwimmermTuckerSeenText, SwimmermTuckerBeatenText
 
-	text "I… asked my girl-"
-	line "friend to swim to"
-	cont "Fuchsia… Gasp…"
+	text "I… asked my girlfriend to swim"
+	line "to Fuchsia… Gasp…"
 	done
 
 GenericTrainerSwimmermJerome:
 	generictrainer SWIMMERM, JEROME, EVENT_BEAT_SWIMMERM_JEROME, SwimmermJeromeSeenText, SwimmermJeromeBeatenText
 
-	text "I might be bad at"
-	line "swimming, but I"
-	cont "love the sea."
+	text "I might be bad at swimming, but"
+	line "I love the sea."
 	done
 
 GenericTrainerSwimmermHarold:
 	generictrainer SWIMMERM, HAROLD, EVENT_BEAT_SWIMMERM_HAROLD, SwimmermHaroldSeenText, SwimmermHaroldBeatenText
 
-	text "At night, the sea"
-	line "turns black. It"
-
-	para "feels like it will"
-	line "swallow you up."
+	text "At night, the sea turns black. It"
+	line "feels like it will swallow you up."
 	done
 
 GenericTrainerCosplayerBrooke:
 	generictrainer COSPLAYER, BROOKE, EVENT_BEAT_COSPLAYER_BROOKE, CosplayerBrookeSeenText, CosplayerBrookeBeatenText
 
-	text "I made this outfit"
-	line "for a fancy dress"
-	cont "party, but I love"
+	text "I made this outfit for a fancy"
+	line "dress party,"
 
-	para "it so much that I"
-	line "wear it elsewhere"
-	cont "too."
+	para "but I love it so much that I"
+	line "wear it elsewhere too."
 	done
 
 Route19Fisher1Script:
@@ -114,8 +103,7 @@ Route19Fisher1Script:
 	iffalse_jumptextfaceplayer Route19Fisher1Text
 	jumpthistextfaceplayer
 
-	text "I'm all sweaty."
-	line "Time for a swim!"
+	text "I'm all sweaty. Time for a swim!"
 	done
 
 Route19Fisher2Script:
@@ -123,29 +111,24 @@ Route19Fisher2Script:
 	iffalse_jumptextfaceplayer Route19EngineerText1
 	jumpthistextfaceplayer
 
-	text "The roadwork is"
-	line "finally finished."
+	text "The roadwork is finally finished."
 
-	para "Now I can go"
-	line "fishing again."
+	para "Now I can go fishing again."
 	done
 
 SwimmerfDawnSeenText:
-	text "I'm disgusted by"
-	line "wimpy people!"
+	text "I'm disgusted by wimpy people!"
 	done
 
 SwimmerfDawnBeatenText:
-	text "I could beat you"
-	line "at swimming…"
+	text "I could beat you at swimming…"
 	done
 
 SwimmermTuckerSeenText:
 	text "Pant, pant…"
 	line "Just… a little…"
 
-	para "farther… to…"
-	line "Fuchsia…"
+	para "farther… to… Fuchsia…"
 	done
 
 SwimmermTuckerBeatenText:
@@ -156,20 +139,17 @@ SwimmermJeromeSeenText:
 	text "Swimming?"
 	line "I'm lousy at it."
 
-	para "I'm just splashing"
-	line "around in these"
-	cont "shallow waters."
+	para "I'm just splashing around in"
+	line "these shallow waters."
 	done
 
 SwimmermJeromeBeatenText:
-	text "I thought I could"
-	line "win."
+	text "I thought I could win."
 	done
 
 SwimmermHaroldSeenText:
-	text "Have you ever gone"
-	line "swimming in the"
-	cont "sea at night?"
+	text "Have you ever gone swimming in"
+	line "the sea at night?"
 	done
 
 SwimmermHaroldBeatenText: ; text > text
@@ -177,48 +157,40 @@ SwimmermHaroldBeatenText: ; text > text
 	done
 
 CosplayerBrookeSeenText:
-	text "Dressing up is"
-	line "such fun!"
+	text "Dressing up is such fun!"
 	done
 
 CosplayerBrookeBeatenText:
-	text "You'd better not"
-	line "have damaged my"
-	cont "costume!"
+	text "You'd better not have damaged"
+	line "my costume!"
 	done
 
 Route19Fisher1Text:
-	text "Sorry. This road"
-	line "is closed for"
-	cont "construction."
+	text "Sorry. This road is closed"
+	line "for construction."
 
-	para "If you want to get"
-	line "to Cinnabar, you'd"
+	para "If you want to get to Cinnabar,"
 
-	para "better go south"
-	line "from Pallet Town."
+	para "you'd better go south from"
+	line "Pallet Town."
 	done
 
 
 Route19EngineerText1:
-	text "Who knows how long"
-	line "it would take to"
-	cont "move this boulder…"
+	text "Who knows how long it would"
+	line "take to move this boulder…"
 	done
 
 
 Route19SignText:
 	text "Route 19"
 
-	para "Fuchsia City -"
-	line "Seafoam Islands"
+	para "Fuchsia City - Seafoam Islands"
 	done
 
 CarefulSwimmingSignText:
-	text "Please be careful"
-	line "if you are swim-"
-	cont "ming to Seafoam"
-	cont "Islands."
+	text "Please be careful if you are"
+	line "swimming to Seafoam Islands."
 
 	para "Fuchsia Police"
 	done

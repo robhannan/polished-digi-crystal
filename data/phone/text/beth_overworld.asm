@@ -1,56 +1,51 @@
 BethAskNumber1Text:
-	text "It's been a while"
-	line "since I lost…"
+	text "It's been a while since I lost…"
 
-	para "You're very good"
-	line "at battling."
+	para "You're very good at battling."
 
-	para "We should battle"
-	line "again sometime."
+	para "We should battle again"
+	line "sometime."
 
-	para "By challenging a"
-	line "tough trainer like"
+	para "By challenging a tough trainer"
+	line "like you,"
 
-	para "you, I think I can"
-	line "get better too."
+	para "I think I can get better too."
 
 	para "So how about it?"
 
-	para "Would you give me"
-	line "your phone number?"
+	para "Would you give me your"
+	line "phone number?"
 	done
 
 BethAskNumber2Text:
-	text "By challenging a"
-	line "tough trainer like"
+	text "By challenging a tough trainer"
+	line "like you,"
 
-	para "you, I think I can"
-	line "get better too."
+	para "I think I can get better too."
 
 	para "So how about it?"
 
-	para "Would you give me"
-	line "your phone number?"
+	para "Would you give me your"
+	line "phone number?"
 	done
 
 BethNumberAcceptedText:
-	text "Let's battle again"
-	line "sometime!"
+	text "Let's battle again sometime!"
 	done
 
 BethNumberDeclinedText:
 	text "That's too bad…"
 
-	para "Let me know if you"
-	line "change your mind."
+	para "Let me know if you change"
+	line "your mind."
 	done
 
 BethPhoneFullText:
-	text "Oh no. Your phone"
-	line "is out of memory."
+	text "Oh no. Your phone is out"
+	line "of memory."
 	done
 
 BethRematchText:
-	text "You sure kept me"
-	line "waiting! Let's go!"
+	text "You sure kept me waiting!"
+	line "Let's go!"
 	done

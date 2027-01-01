@@ -26,38 +26,32 @@ FastShipCabins_SW_SSW_NW_MapScriptHeader:
 GenericTrainerFirebreatherLyle:
 	generictrainer FIREBREATHER, LYLE, EVENT_BEAT_FIREBREATHER_LYLE, FirebreatherLyleSeenText, FirebreatherLyleBeatenText
 
-	text "I guess fire is"
-	line "weak on the sea."
+	text "I guess fire is weak on the sea."
 
-	para "It doesn't matter?"
-	line "Really?"
+	para "It doesn't matter? Really?"
 	done
 
 GenericTrainerBug_catcherKen:
 	generictrainer BUG_CATCHER, KEN, EVENT_BEAT_BUG_CATCHER_KEN, Bug_catcherKenSeenText, Bug_catcherKenBeatenText
 
-	text "You can find lots"
-	line "of #mon in the"
-	cont "trees of Johto!"
+	text "You can find lots of #mon in"
+	line "the trees of Johto!"
 	done
 
 GenericTrainerRichBoyWinston:
 	generictrainer RICH_BOY, WINSTON, EVENT_BEAT_RICH_BOY_WINSTON, RichBoyWinstonSeenText, RichBoyWinstonBeatenText
 
-	text "This boat is so"
-	line "drab."
+	text "This boat is so drab."
 	done
 
 GenericTrainerBeautyCassie:
 	generictrainer BEAUTY, CASSIE, EVENT_BEAT_BEAUTY_CASSIE, BeautyCassieSeenText, BeautyCassieBeatenText
 
-	text "A voyage is best"
-	line "for getting over"
-	cont "a broken heart."
+	text "A voyage is best for getting"
+	line "over a broken heart."
 
-	para "But a Fast Ship"
-	line "trip is too short"
-	cont "for grieving."
+	para "But a Fast Ship trip is too"
+	line "short for grieving."
 	done
 
 TrainerGuitaristmClyde:
@@ -70,23 +64,18 @@ GuitaristmClydeScript:
 	iffalsefwd .BattleTower
 	jumpthisopenedtext
 
-	text "Speaking of the"
-	line "Radio Station,"
-
-	para "what's this week's"
-	line "lucky number?"
+	text "Speaking of the Radio Station,"
+	line "what's this week's lucky number?"
 	done
 
 .BattleTower:
 	jumpthisopenedtext
 
-	text "I was going to"
-	line "make my debut at"
-	cont "the Battle Tower…"
+	text "I was going to make my debut"
+	line "at the Battle Tower…"
 
-	para "I should go back"
-	line "to Vermilion and"
-	cont "redo my training…"
+	para "I should go back to Vermilion"
+	line "and redo my training…"
 	done
 
 FastShipBed:
@@ -124,20 +113,17 @@ FastShipBed:
 	end
 
 FirebreatherLyleSeenText:
-	text "I'm going to Kanto"
-	line "to put on fire-"
-	cont "breathing shows!"
+	text "I'm going to Kanto to put on"
+	line "fire-breathing shows!"
 	done
 
 FirebreatherLyleBeatenText:
-	text "Fizzle… The"
-	line "flame's tiny…"
+	text "Fizzle… The flame's tiny…"
 	done
 
 Bug_catcherKenSeenText:
-	text "I'm visiting my"
-	line "grandma to catch"
-	cont "me some bugs!"
+	text "I'm visiting my grandma to catch"
+	line "me some bugs!"
 	done
 
 Bug_catcherKenBeatenText:
@@ -146,23 +132,21 @@ Bug_catcherKenBeatenText:
 	done
 
 RichBoyWinstonSeenText:
-	text "There's no way you"
-	line "could afford a"
-	cont "ticket."
+	text "There's no way you could afford"
+	line "a ticket."
 
-	para "It looks like we've"
-	line "got a stowaway!"
+	para "It looks like we've got"
+	line "a stowaway!"
 	done
 
 RichBoyWinstonBeatenText:
-	text "Wow! Who'd you buy"
-	line "your #mon from?"
+	text "Wow! Who'd you buy your"
+	line "#mon from?"
 	done
 
 BeautyCassieSeenText:
-	text "I'm trying to"
-	line "forget my woes."
-	cont "Let's battle!"
+	text "I'm trying to forget my woes."
+	line "Let's battle!"
 	done
 
 BeautyCassieBeatenText:
@@ -170,11 +154,8 @@ BeautyCassieBeatenText:
 	done
 
 GuitaristmClydeSeenText:
-	text "I'm going to audi-"
-	line "tion my songs at"
-
-	para "Goldenrod's Radio"
-	line "Station."
+	text "I'm going to audition my songs"
+	line "at Goldenrod's Radio Station."
 	done
 
 GuitaristmClydeBeatenText:
@@ -190,18 +171,15 @@ FastShipBedText1:
 	done
 
 FastShipBedText2:
-	text "Ah, refreshed and"
-	line "restored!"
+	text "Ah, refreshed and restored!"
 	done
 
 FastShipArrivedOlivineText:
-	text "Fast Ship S.S.Aqua"
-	line "has arrived in"
-	cont "Olivine City."
+	text "Fast Ship S.S.Aqua has arrived"
+	line "in Olivine City."
 	done
 
 FastShipArrivedVermilionText:
-	text "Fast Ship S.S.Aqua"
-	line "has arrived in"
-	cont "Vermilion City."
+	text "Fast Ship S.S.Aqua has arrived"
+	line "in Vermilion City."
 	done

@@ -44,30 +44,25 @@ WarmBeachShackTutorBodySlamScript:
 	takeitem SILVER_LEAF
 	jumpthisopenedtext
 
-	text "Come again!"
-	line "Boioing!"
+	text "Come again! Boioing!"
 	done
 
 WarmBeachShackBodySlamFisherText:
 	text "Ready?"
 	line "Boing!"
 
-	para "We're having a"
-	line "sumo match to see"
+	para "We're having a sumo match to"
+	line "see who wimps out first."
 
-	para "who wimps out"
-	line "first."
-
-	para "I use Body Slam,"
-	line "and he Endures it!"
+	para "I use Body Slam, and he"
+	line "Endures it!"
 	done
 
 Text_WarmBeachShackBodySlamTutorBodySlamQuestion:
-	text "How about I teach"
-	line "Body Slam to a"
+	text "How about I teach Body Slam to"
+	line "a #mon of yours"
 
-	para "#mon of yours"
-	line "for a Silver Leaf?"
+	para "for a Silver Leaf?"
 	done
 
 
@@ -108,28 +103,23 @@ WarmBeachShackEndureFisherText:
 	text "Ready?"
 	line "Nnnh!"
 
-	para "We're having a"
-	line "sumo match to see"
+	para "We're having a sumo match to"
+	line "see who gives up first."
 
-	para "who gives up"
-	line "first."
-
-	para "He uses Body Slam,"
-	line "and I Endure it!"
+	para "He uses Body Slam, and I"
+	line "Endure it!"
 	done
 
 Text_WarmBeachShackEndureTutorEndureQuestion:
-	text "How about I teach"
-	line "Endure to one of"
+	text "How about I teach Endure to"
+	line "one of your #mon"
 
-	para "your #mon for"
-	line "a Silver Leaf?"
+	para "for a Silver Leaf?"
 	done
 
 
 Text_WarmBeachShackTutorsNoSilverLeaf:
-	text "Huh? You don't"
-	line "have any!"
+	text "Huh? You don't have any!"
 	done
 
 Text_WarmBeachShackTutorsRefused:

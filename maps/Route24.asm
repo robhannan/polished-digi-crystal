@@ -129,102 +129,75 @@ Route24RocketScript:
 	end
 
 Route24RocketSeenText:
-	text "Hey, kid! Me am a"
-	line "Team Rocket member"
-	cont "kind of guy!"
+	text "Hey, kid! Me am a Team Rocket"
+	line "member kind of guy!"
 
-	para "Come from another"
-	line "country, a trainer"
-	cont "number one, me!"
+	para "Come from another country, a"
+	line "trainer number one, me!"
 
-	para "Think I did, if"
-	line "stop the energy,"
+	para "Think I did, if stop the energy,"
+	line "be big panic for here people!"
 
-	para "be big panic for"
-	line "here people!"
+	para "Secret it is my mission, so tell"
+	line "you I not!"
 
-	para "Secret it is my"
-	line "mission, so tell"
-	cont "you I not!"
+	para "But! If win you do versus me,"
 
-	para "But! If win you do"
-	line "versus me, a man I"
+	para "a man I be and mine secret to"
+	line "you I tell."
 
-	para "be and mine secret"
-	line "to you I tell."
-
-	para "Hey, kid! Battle"
-	line "begin we do!"
+	para "Hey, kid! Battle begin we do!"
 	done
 
 Route24RocketBeatenText:
-	text "Ayieeeh! No, no,"
-	line "no, believe it I"
-	cont "can't!"
+	text "Ayieeeh! No, no, no, believe it"
+	line "I can't!"
 
-	para "Strong very much"
-	line "be you! Match I am"
-	cont "not to you!"
+	para "Strong very much be you! Match"
+	line "I am not to you!"
 	done
 
 Route24RocketAfterBattleText:
-	text "OK. Tell you mine"
-	line "secret will I."
+	text "OK. Tell you mine secret will I."
 
-	para "Machine Part steal"
-	line "by me, hide it I"
+	para "Machine Part steal by me, hide"
+	line "it I did in Gym of the Cerulean."
 
-	para "did in Gym of the"
-	line "Cerulean."
+	para "Inside water put it I did. Look"
+	line "for in water center of Gym at."
 
-	para "Inside water put"
-	line "it I did. Look for"
+	para "But you forget me not!"
 
-	para "in water center of"
-	line "Gym at."
+	para "Beat you for sure will"
+	line "Team Rocket."
 
-	para "But you forget me"
-	line "not!"
+	para "Come from Johto will they, mine"
+	line "friends, yes."
 
-	para "Beat you for sure"
-	line "will Team Rocket."
-
-	para "Come from Johto"
-	line "will they, mine"
-
-	para "friends, yes. Will"
-	line "revenge they are."
+	para "Will revenge they are."
 	done
 
 Route24RocketDisappearsText:
 	text "…"
 
-	para "You say what? Team"
-	line "Rocket bye-bye a"
+	para "You say what? Team Rocket"
+	line "bye-bye a go-go?"
 
-	para "go-go? Broken it"
-	line "is says you?"
+	para "Broken it is says you?"
 
-	para "Oh, no! Should I"
-	line "do what now on"
-	cont "from, me?"
+	para "Oh, no! Should I do what now on"
+	line "from, me?"
 	done
 
 Route24AdvancedTipsSignText:
 	text "Advanced Tips!"
 
-	para "The Sheer Force"
-	line "Ability negates"
+	para "The Sheer Force Ability negates"
+	line "side effects of moves,"
 
-	para "side effects of"
-	line "moves, but it"
-
-	para "also negates some"
+	para "but it also negates some"
 	line "other effects!"
 
-	para "In particular,"
-	line "the damage done"
-
-	para "by a held Life Orb"
-	line "is ignored!"
+	para "In particular, the damage done"
+	line "by a held Life Orb is ignored!"
 	done

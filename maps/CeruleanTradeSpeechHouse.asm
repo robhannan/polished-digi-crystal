@@ -18,10 +18,8 @@ CeruleanTradeSpeechHouse_MapScriptHeader:
 	pokemon_event  5,  6, PUNIMON, SPRITEMOVEDATA_POKEMON, -1, PAL_MON_GREEN_RED, CeruleanTradeSpeechHouseZubatText, -1
 
 CeruleanTradeSpeechHouseGrannyText:
-	text "My husband lives"
-	line "happily with #-"
-	cont "mon he got through"
-	cont "trades."
+	text "My husband lives happily with"
+	line "#mon he got through trades."
 	done
 
 CeruleanTradeSpeechHouseGrampsText:

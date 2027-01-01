@@ -21,44 +21,36 @@ GoldenrodDeptStore1F_MapScriptHeader:
 	object_event 11,  5, SPRITE_GENTLEMAN, SPRITEMOVEDATA_WANDER, 1, 1, -1, 0, OBJECTTYPE_COMMAND, jumptextfaceplayer, GoldenrodDeptStore1FGentlemanText, -1
 
 GoldenrodDeptStore1FReceptionistText:
-	text "Welcome to Golden-"
-	line "rod Dept.Store."
+	text "Welcome to Goldenrod Dept.Store."
 	done
 
 GoldenrodDeptStore1FGentlemanText:
-	text "The Dept.Store"
-	line "has a decent se-"
-	cont "lection."
+	text "The Dept.Store has a decent"
+	line "selection."
 
-	para "But some items"
-	line "are only available"
+	para "But some items are only"
+	line "available"
 
-	para "as Game Corner"
-	line "prizes."
+	para "as Game Corner prizes."
 	done
 
 GoldenrodDeptStore1FPokefanFText:
-	text "I'm raring to shop"
-	line "again today!"
+	text "I'm raring to shop again today!"
 	done
 
 GoldenrodDeptStore1FBugCatcherText:
-	text "Mom's good at"
-	line "bargain hunting."
+	text "Mom's good at bargain hunting."
 
-	para "She always buys"
-	line "stuff at lower"
-	cont "prices."
+	para "She always buys stuff at"
+	line "lower prices."
 	done
 
 GoldenrodDeptStore1FDirectoryText:
 	text "1F Service Counter"
 
-	para "2F Trainer's"
-	line "   Market"
+	para "2F Trainer's Market"
 
-	para "3F Battle"
-	line "   Collection"
+	para "3F Battle Collection"
 
 	para "4F Medicine Box"
 

@@ -62,27 +62,25 @@ Script_BattleRoomLoop:
 	ifequalfwd BTCHALLENGE_FACILITYBRAIN, .WarnAboutTycoon
 .AskNextBattle:
 	writethistext
-		text "Next up, opponent"
-		line "No. "
+		text "Next up, opponent No. "
 		text_decimal wStringBuffer3, 2, 5
-		text ". Ready?"
+		text "."
+		line "Ready?"
 		done
 	sjumpfwd .ShownText
 .WarnAboutTycoon
 	writethistext
-		text "Congratulations"
-		line "on your winning"
-		cont "streak, trainer!"
+		text "Congratulations on your winning"
+		line "streak, trainer!"
 
-		para "The Tower Tycoon"
-		line "has sent word that"
+		para "The Tower Tycoon has"
+		line "sent word"
 
-		para "he is impressed"
-		line "with your skill."
+		para "that he is impressed with"
+		line "your skill."
 
-		para "Are you ready to"
-		line "battle the Tower"
-		cont "Tycoon?"
+		para "Are you ready to battle the"
+		line "Tower Tycoon?"
 		done
 .ShownText
 	yesorno
@@ -94,8 +92,7 @@ Script_BattleRoomLoop:
 
 .DontBattleNextOpponent:
 	writethistext
-		text "Save and end the"
-		line "session?"
+		text "Save and end the session?"
 		done
 	yesorno
 	iffalsefwd .DontSaveAndEndTheSession
@@ -108,11 +105,10 @@ Script_BattleRoomLoop:
 	special SoftReset
 .DontSaveAndEndTheSession:
 	writethistext
-		text "Cancel your Battle"
-		line "Room challenge?"
+		text "Cancel your Battle Room"
+		line "challenge?"
 
-		para "Beware, it counts"
-		line "as a loss."
+		para "Beware, it counts as a loss."
 		done
 	yesorno
 	iffalse .AskNextBattle

@@ -17,15 +17,13 @@ PewterSnoozeSpeechHouse_MapScriptHeader:
 	object_event  2,  4, SPRITE_GRANNY, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, PAL_NPC_RED, OBJECTTYPE_COMMAND, jumptextfaceplayer, PewterSnoozeSpeechHouseGrannyText, -1
 
 PewterSnoozeSpeechHouseGrampsText:
-	text "I like snoozing"
-	line "with the radio on…"
-	cont "…Zzzz…"
+	text "I like snoozing with the radio"
+	line "on… …Zzzz…"
 	done
 
 PewterSnoozeSpeechHouseGrannyText:
-	text "Brock is the old-"
-	line "est of ten kids."
+	text "Brock is the oldest of ten kids."
 
-	para "I don't know how"
-	line "his parents coped!"
+	para "I don't know how his parents"
+	line "coped!"
 	done

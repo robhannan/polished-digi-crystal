@@ -45,33 +45,29 @@ MonicaCallback:
 GenericTrainerSwimmerfElaine:
 	generictrainer SWIMMERF, ELAINE, EVENT_BEAT_SWIMMERF_ELAINE, SwimmerfElaineSeenText, SwimmerfElaineBeatenText
 
-	text "I'd say I'm a bet-"
-	line "ter swimmer than"
-	cont "you. Yeah!"
+	text "I'd say I'm a better swimmer"
+	line "than you. Yeah!"
 	done
 
 GenericTrainerSwimmerfPaula:
 	generictrainer SWIMMERF, PAULA, EVENT_BEAT_SWIMMERF_PAULA, SwimmerfPaulaSeenText, SwimmerfPaulaBeatenText
 
-	text "While I float like"
-	line "this, the waves"
-	cont "carry me along."
+	text "While I float like this, the"
+	line "waves carry me along."
 	done
 
 GenericTrainerSwimmermSimon:
 	generictrainer SWIMMERM, SIMON, EVENT_BEAT_SWIMMERM_SIMON, SwimmermSimonSeenText, SwimmermSimonBeatenText
 
-	text "Cianwood City is"
-	line "a good distance"
-	cont "away from here."
+	text "Cianwood City is a good"
+	line "distance away from here."
 	done
 
 GenericTrainerSwimmermRandall:
 	generictrainer SWIMMERM, RANDALL, EVENT_BEAT_SWIMMERM_RANDALL, SwimmermRandallSeenText, SwimmermRandallBeatenText
 
-	text "Swimming exercises"
-	line "your entire body."
-	cont "It's healthy."
+	text "Swimming exercises your entire"
+	line "body. It's healthy."
 	done
 
 Route40PokefanMScript:
@@ -79,8 +75,8 @@ Route40PokefanMScript:
 	iftrue_jumptextfaceplayer Route40PokefanMText2
 	jumpthistextfaceplayer
 
-	text "Hm! There's a big"
-	line "building up ahead!"
+	text "Hm! There's a big building"
+	line "up ahead!"
 
 	para "What is it?"
 	done
@@ -90,15 +86,13 @@ Route40BeachGuyScript:
 	iftrue_jumptextfaceplayer Route40BeachGuyText2
 	jumpthistextfaceplayer
 
-	text "The Battle Tower"
-	line "is almost ready!"
+	text "The Battle Tower is almost"
+	line "ready!"
 
-	para "Trainers are head-"
-	line "ing to Olivine"
+	para "Trainers are heading to Olivine"
+	line "from all over the world"
 
-	para "from all over the"
-	line "world to test"
-	cont "their strength."
+	para "to test their strength."
 	done
 
 Route40FisherScript:
@@ -122,32 +116,27 @@ Route40FisherScript:
 .TutorRefused
 	jumpthisopenedtext
 
-	text "I'll find something"
-	line "else to do…"
+	text "I'll find something else to do…"
 	done
 
 .IntroText:
-	text "I was fishing when"
-	line "some #mon leap-"
-	cont "ed up and knocked"
+	text "I was fishing when some #mon"
+	line "leaped up"
 
-	para "my Rod into the"
-	line "water!"
+	para "and knocked my Rod into"
+	line "the water!"
 
-	para "How will I catch"
-	line "anything now?"
+	para "How will I catch anything now?"
 
-	para "…Well then, if I"
-	line "can't fish, I'll"
-	cont "just teach."
+	para "…Well then, if I can't fish, I'll"
+	line "just teach."
 	done
 
 .QuestionText:
-	text "You give me a"
-	line "Silver Leaf and"
+	text "You give me a Silver Leaf"
 
-	para "I'll teach your"
-	line "#mon Knock Off."
+	para "and I'll teach your #mon"
+	line "Knock Off."
 
 	para "How about that?"
 	done
@@ -156,22 +145,20 @@ Route40FisherScript:
 	waitbutton
 	jumpthisopenedtext
 
-	text "No Leaf, no move."
-	line "My time isn't free."
+	text "No Leaf, no move. My time"
+	line "isn't free."
 	done
 
 .TeachMove
 	takeitem SILVER_LEAF
 	jumpthisopenedtext
 
-	text "Knock Off knocks"
-	line "a held item away"
+	text "Knock Off knocks a held"
+	line "item away"
 
-	para "so it can't be used"
-	line "in battle."
+	para "so it can't be used in battle."
 
-	para "It's so frustra-"
-	line "ting!"
+	para "It's so frustrating!"
 	done
 
 MonicaScript:
@@ -193,32 +180,26 @@ MonicaScript:
 	setevent EVENT_GOT_SHARP_BEAK_FROM_MONICA
 	jumpthisopenedtext
 
-	text "Monica: It's an"
-	line "item that raises"
+	text "Monica: It's an item that raises"
+	line "the power of Flying-type moves."
 
-	para "the power of Fly-"
-	line "ing-type moves."
-
-	para "You should equip a"
-	line "bird #mon with"
-	cont "that item."
+	para "You should equip a bird #mon"
+	line "with that item."
 	done
 
 MonicaNotMondayScript:
 	jumpthistextfaceplayer
 
-	text "Monica: I don't"
-	line "think today is"
-	cont "Monday. How sad…"
+	text "Monica: I don't think today is"
+	line "Monday. How sad…"
 	done
 
 MonicaDoneScript:
 	end
 
 SwimmermSimonSeenText:
-	text "You have to warm"
-	line "up before going"
-	cont "into the water."
+	text "You have to warm up before"
+	line "going into the water."
 
 	para "That's basic."
 	done
@@ -228,11 +209,9 @@ SwimmermSimonBeatenText:
 	done
 
 SwimmermRandallSeenText:
-	text "Hey, you're young"
-	line "and fit!"
+	text "Hey, you're young and fit!"
 
-	para "Don't ride your"
-	line "#mon! Swim!"
+	para "Don't ride your #mon! Swim!"
 	done
 
 SwimmermRandallBeatenText:
@@ -240,11 +219,9 @@ SwimmermRandallBeatenText:
 	done
 
 SwimmerfElaineSeenText:
-	text "Are you going to"
-	line "Cianwood?"
+	text "Are you going to Cianwood?"
 
-	para "How about a quick"
-	line "battle first?"
+	para "How about a quick battle first?"
 	done
 
 SwimmerfElaineBeatenText:
@@ -252,95 +229,75 @@ SwimmerfElaineBeatenText:
 	done
 
 SwimmerfPaulaSeenText:
-	text "No inner tube for"
-	line "me."
+	text "No inner tube for me."
 
-	para "I'm hanging on to"
-	line "a sea #mon!"
+	para "I'm hanging on to a sea #mon!"
 	done
 
 SwimmerfPaulaBeatenText:
-	text "Ooh, I'm feeling"
-	line "dizzy!"
+	text "Ooh, I'm feeling dizzy!"
 	done
 
 Route40BeachGirlText:
-	text "I just ate at the"
-	line "Olivine Café, so"
+	text "I just ate at the Olivine Café,"
 
-	para "I'm taking a break"
-	line "before swimming."
+	para "so I'm taking a break before"
+	line "swimming."
 	done
 
 
 Route40PokefanMText2:
-	text "Hm! Look at all"
-	line "those serious-"
-	cont "looking trainers"
-	cont "streaming in."
+	text "Hm! Look at all those serious-"
+	line "looking trainers streaming in."
 
 	para "What? What?"
 	done
 
 Route40PicnickerText:
-	text "I came to Olivine"
-	line "by ship to see the"
+	text "I came to Olivine by ship to see"
+	line "the sights"
 
-	para "sights and soak up"
-	line "the atmosphere."
+	para "and soak up the atmosphere."
 
-	para "Being a port, it"
-	line "feels so different"
-	cont "from a big city."
+	para "Being a port, it feels so"
+	line "different from a big city."
 	done
 
 
 Route40BeachGuyText2:
-	text "Have you gone to"
-	line "the Battle Tower?"
+	text "Have you gone to the Battle"
+	line "Tower?"
 
-	para "I think a lot of"
-	line "tough trainers"
+	para "I think a lot of tough trainers"
+	line "have gathered there already."
 
-	para "have gathered"
-	line "there already."
+	para "But since you have so"
+	line "many Badges,"
 
-	para "But since you have"
-	line "so many Badges,"
-
-	para "you shouldn't do"
-	line "badly at all."
+	para "you shouldn't do badly at all."
 	done
 
 MeetMonicaText:
-	text "Monica: Glad to"
-	line "meet you. I'm"
-
-	para "Monica of Monday."
+	text "Monica: Glad to meet you. I'm"
+	line "Monica of Monday."
 	done
 
 MonicaGivesGiftText:
-	text "As a token of our"
-	line "friendship, I have"
-	cont "a gift for you!"
+	text "As a token of our friendship, I"
+	line "have a gift for you!"
 	done
 
 
 MonicaMondayText:
-	text "Monica: My broth-"
-	line "ers and sisters"
+	text "Monica: My brothers and sisters"
+	line "are all over the place."
 
-	para "are all over the"
-	line "place."
-
-	para "See if you could"
-	line "find them all!"
+	para "See if you could find them all!"
 	done
 
 
 Route40SignText:
 	text "Route 40"
 
-	para "Cianwood City -"
-	line "Olivine City"
+	para "Cianwood City - Olivine City"
 	done

@@ -26,17 +26,14 @@ PokemonJournalRedScript:
 
 	text "#mon Journal"
 
-	para "Special Feature:"
-	line "<PK><MN> Trainer Red!"
+	para "Special Feature: <PK><MN> Trainer"
+	line "Red!"
 
-	para "Red is said to"
-	line "have defeated his"
+	para "Red is said to have defeated"
+	line "his rival Blue"
 
-	para "rival Blue for the"
-	line "title of #mon"
-
-	para "League Champion in"
-	line "record time."
+	para "for the title of #mon League"
+	line "Champion in record time."
 	done
 
 CherrygrovePokeCenter1FTeacherScript:
@@ -44,48 +41,38 @@ CherrygrovePokeCenter1FTeacherScript:
 	iftrue_jumptextfaceplayer .Text2
 	jumpthistextfaceplayer
 
-	text "The Communication"
-	line "Center upstairs"
-	cont "was just built."
+	text "The Communication Center"
+	line "upstairs was just built."
 
-	para "But they're still"
-	line "finishing it up."
+	para "But they're still finishing it up."
 	done
 
 .Text2:
-	text "The Communication"
-	line "Center upstairs"
-	cont "was just built."
+	text "The Communication Center"
+	line "upstairs was just built."
 
-	para "I traded #mon"
-	line "there already!"
+	para "I traded #mon there already!"
 	done
 
 CherrygrovePokeCenter1FFisherText:
-	text "It's great. I can"
-	line "store any number"
+	text "It's great."
 
-	para "of #mon, and"
-	line "it's all free."
+	para "I can store any number of"
+	line "#mon, and it's all free."
 	done
 
 CherrygrovePokeCenter1FGentlemanText:
-	text "That PC is free"
-	line "for any trainer"
-	cont "to use."
+	text "That PC is free for any trainer"
+	line "to use."
 	done
 
 CherrygrovePokeCenter1FLadyText:
-	text "#mon Journal"
-	line "has such fascin-"
-	cont "ating stories!"
+	text "#mon Journal has such"
+	line "fascinating stories!"
 
-	para "I come to #mon"
-	line "Centers for the"
+	para "I come to #mon Centers for"
+	line "the latest issues,"
 
-	para "latest issues, but"
-	line "they're not the"
-
-	para "only place with"
-	line "a subscription."
+	para "but they're not the only place"
+	line "with a subscription."
 	done

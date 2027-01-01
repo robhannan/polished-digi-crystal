@@ -31,15 +31,13 @@ Route27RestHouseGranny:
 	ifgreater FRIEND_BALL_HAPPINESS - 1, .Loyal
 	jumpthisopenedtext
 
-	text "If it doesn't come"
-	line "to trust you some"
+	text "If it doesn't come to trust you"
+	line "some more,"
 
-	para "more, it could be"
-	line "tough going."
+	para "it could be tough going."
 
-	para "Trust is the tie"
-	line "that binds #mon"
-	cont "and trainers."
+	para "Trust is the tie that binds"
+	line "#mon and trainers."
 	done
 
 .Loyal:
@@ -59,63 +57,52 @@ Route27RestHouseGranny:
 	waitbutton
 	jumpthisopenedtext
 
-	text "You've not found"
-	line "any Silver Leaves…"
+	text "You've not found any Silver"
+	line "Leaves…"
 	done
 
 .TeachMove
 	takeitem SILVER_LEAF
 	jumpthisopenedtext
 
-	text "Skill Swap is a"
-	line "move that swaps"
+	text "Skill Swap is a move that swaps"
+	line "your ability"
 
-	para "your ability with"
-	line "that of your"
-	cont "opponent."
+	para "with that of your opponent."
 
-	para "It's for advanced"
-	line "trainers only."
+	para "It's for advanced trainers only."
 
-	para "Use it if you"
-	line "dare. Good luck!"
+	para "Use it if you dare. Good luck!"
 	done
 
 .IntroText:
-	text "Where are you off"
-	line "to with #mon?"
+	text "Where are you off to with"
+	line "#mon?"
 
-	para "The #mon"
-	line "League?"
+	para "The #mon League?"
 
-	para "Are your #mon"
-	line "loyal enough for"
-	cont "you to win?"
+	para "Are your #mon loyal enough"
+	line "for you to win?"
 
 	para "Let me see…"
 	done
 
 .HeardIntroText:
-	text "Let me see your"
-	line "#mon…"
+	text "Let me see your #mon…"
 	done
 
 .QuestionText:
-	text "Ah! Your #mon"
-	line "trusts you very"
-	cont "much."
+	text "Ah! Your #mon trusts you"
+	line "very much."
 
-	para "It's nice to see a"
-	line "good trainer."
+	para "It's nice to see a good trainer."
 
-	para "I can teach it my"
-	line "secret technique,"
+	para "I can teach it my secret"
+	line "technique,"
 
-	para "Skill Swap, if"
-	line "you'd like."
+	para "Skill Swap, if you'd like."
 	done
 
 .RefusedText:
-	text "Good luck on your"
-	line "journey."
+	text "Good luck on your journey."
 	done

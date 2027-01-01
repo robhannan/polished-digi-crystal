@@ -43,64 +43,54 @@ MrHyperScript:
 	jumpthisopenedtext
 
 .TextComeBackAnytime:
-	text "Come back anytime!"
-	line "Mr. Hyper will"
-	cont "always be hyped up"
-	cont "to see you!"
+	text "Come back anytime! Mr. Hyper"
+	line "will always be hyped up to"
+	cont "see you!"
 	done
 
 .TextIntro:
 	text "I'm Mr. Hyper!"
 	line "Want to know why?"
 
-	para "Because I can help"
-	line "#mon perform"
-	cont "Hyper Training!"
+	para "Because I can help #mon"
+	line "perform Hyper Training!"
 
-	para "It lets a #mon"
-	line "that has maxed out"
-	cont "its effort become"
+	para "It lets a #mon that has"
+	line "maxed out its effort become"
 	cont "even stronger!"
 
-	para "This training will"
-	line "help them increase"
-	cont "their stats."
+	para "This training will help them"
+	line "increase their stats."
 
-	para "If you want me to"
-	line "train up your"
-	cont "#mon, bring me"
-	cont "some Bottle Caps."
+	para "If you want me to train up your"
+	line "#mon, bring me some"
+	cont "Bottle Caps."
 	done
 
 .TextAskTrain:
-	text "What do you say?"
-	line "Want to try my"
-	cont "Hyper Training?"
+	text "What do you say? Want to try"
+	line "my Hyper Training?"
 	done
 
 .TextNoBottleCaps:
-	text "You don't have any"
-	line "Bottle Caps?"
+	text "You don't have any Bottle Caps?"
 
-	para "I know Fishermen"
-	line "snag them some-"
-	cont "times…"
+	para "I know Fishermen snag"
+	line "them sometimes…"
 	done
 
 .TextTrainWho:
-	text "Hyper Train which"
-	line "#mon?"
+	text "Hyper Train which #mon?"
 	done
 
 .TextGotStronger:
-	text "All done! My Hyper"
-	line "training improved"
-	cont ""
+	text "All done! My Hyper training"
+	line "improved "
 	text_ram wStringBuffer1
-	text "'s stats!"
+	text "'s"
+	cont "stats!"
 	done
 
 .TextTrainSomeMore:
-	text "Hyper Train more"
-	line "#mon?"
+	text "Hyper Train more #mon?"
 	done

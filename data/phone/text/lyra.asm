@@ -15,8 +15,7 @@ LyraPhoneGreetingText_Eve:
 
 LyraPhoneGreetingText_Nite:
 	text "…<PLAYER>!"
-	line "Good evening!"
-	cont "You're up late."
+	line "Good evening! You're up late."
 	prompt
 
 LyraPhoneLandmarkText:
@@ -27,42 +26,38 @@ LyraPhoneLandmarkText:
 	prompt
 
 LyraPhoneKantoText:
-	text "So you're all the"
-	line "way over in Kanto!"
+	text "So you're all the way over"
+	line "in Kanto!"
 	prompt
 
 LyraPhoneIslandsText:
-	text "You're exploring a"
-	line "tropical island…"
+	text "You're exploring a tropical"
+	line "island…"
 
-	para "I'm jealous,"
-	line "<PLAYER>!"
+	para "I'm jealous, <PLAYER>!"
 	prompt
 
 LyraPhoneJohtoText_Generic:
-	text "Tell me all about"
-	line "it later, OK?"
+	text "Tell me all about it later, OK?"
 	prompt
 
 LyraPhoneNextMoveQuestionText:
 	text "So, <PLAYER>…"
 
-	para "Want me to tell"
-	line "you when your"
+	para "Want me to tell you when your"
+	line "#mon will"
 
-	para "#mon will learn"
-	line "its next move?"
+	para "learn its next move?"
 	done
 
 LyraPhoneNextMoveRefusedText:
-	text "Haha, I won't"
-	line "spoil it, then!"
+	text "Haha, I won't spoil it, then!"
 	prompt
 
 LyraPhoneNextMoveLevelText:
 	text_ram wStringBuffer3
-	line "learns its next"
-	cont "move at level "
+	text " learns its"
+	line "next move at level "
 	text_decimal hScriptVar, 1, 3
 	text ":"
 	cont ""
@@ -72,88 +67,73 @@ LyraPhoneNextMoveLevelText:
 
 LyraPhoneNoNextMoveText:
 	text_ram wStringBuffer3
-	line "won't learn any"
+	text " won't learn"
+	line "any more moves just"
 
-	para "more moves just"
-	line "by leveling up."
+	para "by leveling up."
 	prompt
 
 LyraPhoneNoEggMovesText:
-	text "Eggs don't learn"
-	line "moves! …Do they?"
+	text "Eggs don't learn moves!"
+	line "…Do they?"
 	prompt
 
 LyraPhoneEndText:
-	text "Anyway… So nice"
-	line "to catch up with"
-	cont "you, <PLAYER>."
+	text "Anyway… So nice to catch up"
+	line "with you, <PLAYER>."
 
-	para "Call me again"
-	line "sometime!"
+	para "Call me again sometime!"
 	done
 
 LyraPhoneSpecialText_YellowForest:
 	text "Hi, <PLAYER>!"
 	line "How are you?"
 
-	para "Have you been to"
-	line "see Yellow Forest?"
+	para "Have you been to see"
+	line "Yellow Forest?"
 
-	para "I was going to"
-	line "visit, but I heard"
+	para "I was going to visit,"
 
-	para "Team Rocket was"
-	line "up to something"
-	cont "there."
+	para "but I heard Team Rocket was up"
+	line "to something there."
 
-	para "I don't want to"
-	line "get mixed up in"
-	cont "that!"
+	para "I don't want to get mixed up"
+	line "in that!"
 
-	para "You've faced Team"
-	line "Rocket before,"
+	para "You've faced Team Rocket"
+	line "before, haven't you, <PLAYER>?"
 
-	para "haven't you,"
-	line "<PLAYER>?"
+	para "That's so brave of you!"
 
-	para "That's so brave"
-	line "of you!"
-
-	para "Anyway, good luck"
-	line "on your journey!"
+	para "Anyway, good luck on your"
+	line "journey!"
 	done
 
 LyraPhoneSpecialText_FirstBadge:
 	text "<PLAYER>! Hi!"
 
-	para "I just got my"
-	line "first Gym Badge!"
+	para "I just got my first Gym Badge!"
 
-	para "Falkner's"
-	line "Pegasusmon is"
-	cont "strong, but mine"
-	cont "beat him!"
+	para "Falkner's Pegasusmon is strong,"
+	line "but mine beat him!"
 
-	para "I just had to tell"
-	line "you, <PLAYER>."
+	para "I just had to tell you,"
+	line "<PLAYER>."
 
-	para "Oh, you got your"
-	line "first Badge in"
-	cont "Kanto? Good going!"
+	para "Oh, you got your first Badge in"
+	line "Kanto? Good going!"
 
-	para "Let's both keep on"
-	line "winning Badges."
+	para "Let's both keep on winning"
+	line "Badges."
 
-	para "I'll see you at"
-	line "the League!"
+	para "I'll see you at the League!"
 	done
 
 LyraPhoneSpecialText_LyrasEgg:
 	text "<PLAYER>! Hi!"
 
-	para "Are you doing well"
-	line "against Kanto's"
-	cont "Gym Leaders?"
+	para "Are you doing well against"
+	line "Kanto's Gym Leaders?"
 
 	para "I'm sure you are!"
 
@@ -161,29 +141,23 @@ LyraPhoneSpecialText_LyrasEgg:
 
 	para "I left my "
 	text_ram wStringBuffer4
-	line "at the Day-Care"
+	line "at the Day-Care with Grandma"
 
-	para "with Grandma and"
-	line "Grandpa, and they"
-	cont "found an Egg!"
+	para "and Grandpa, and they found"
+	line "an Egg!"
 
 	para "Isn't that neat?"
 
-	para "I'm raising a full"
-	line "party of #mon,"
+	para "I'm raising a full party of"
+	line "#mon, so, um,"
 
-	para "so, um, if you'd"
-	line "like to have it…"
+	para "if you'd like to have it…"
 
-	para "That is… Anyway,"
-	line "I left the Egg at"
+	para "That is… Anyway, I left the Egg"
+	line "at the Day-Care if you want it!"
 
-	para "the Day-Care if"
-	line "you want it!"
-
-	para "I know you'll take"
-	line "good care of it,"
-	cont "<PLAYER>."
+	para "I know you'll take good care of"
+	line "it, <PLAYER>."
 
 	para "Bye-bye!"
 	done

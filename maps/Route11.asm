@@ -31,40 +31,32 @@ Route11_MapScriptHeader:
 GenericTrainerYoungsterOwen:
 	generictrainer YOUNGSTER, OWEN, EVENT_BEAT_YOUNGSTER_OWEN, YoungsterOwenSeenText, YoungsterOwenBeatenText
 
-	text "I fought fair and"
-	line "square with honor."
+	text "I fought fair and square"
+	line "with honor."
 
-	para "I don't regret"
-	line "this at all."
+	para "I don't regret this at all."
 	done
 
 YoungsterOwenSeenText:
-	text "There's no cheat-"
-	line "ing in #mon."
+	text "There's no cheating in #mon."
 
-	para "Let's keep it fair"
-	line "and square!"
+	para "Let's keep it fair and square!"
 	done
 
 YoungsterOwenBeatenText:
-	text "Huh? How did this"
-	line "happen?"
+	text "Huh? How did this happen?"
 	done
 
 GenericTrainerYoungsterJason:
 	generictrainer YOUNGSTER, JASON, EVENT_BEAT_YOUNGSTER_JASON, YoungsterJasonSeenText, YoungsterJasonBeatenText
 
-	text "I'm going to catch"
-	line "more #mon in"
-	cont "the grass."
+	text "I'm going to catch more #mon"
+	line "in the grass."
 	done
 
 YoungsterJasonSeenText:
-	text "It itches and"
-	line "tickles a bit when"
-
-	para "I wear shorts in"
-	line "the grass."
+	text "It itches and tickles a bit when"
+	line "I wear shorts in the grass."
 	done
 
 YoungsterJasonBeatenText:
@@ -75,14 +67,12 @@ YoungsterJasonBeatenText:
 GenericTrainerYoungsterAlfie:
 	generictrainer YOUNGSTER, ALFIE, EVENT_BEAT_YOUNGSTER_ALFIE, .SeenText, .BeatenText
 
-	text "Everything's more"
-	line "fun when it's a"
-	cont "competition."
+	text "Everything's more fun when it's"
+	line "a competition."
 	done
 
 .SeenText:
-	text "Three, two, one,"
-	line "GO!"
+	text "Three, two, one, GO!"
 	done
 
 .BeatenText:
@@ -94,8 +84,8 @@ GenericTrainerPsychicHerman:
 
 	text "…"
 
-	para "I lost while I had"
-	line "my eyes closed…"
+	para "I lost while I had my eyes"
+	line "closed…"
 	done
 
 PsychicHermanSeenText: ; text > text
@@ -106,82 +96,67 @@ PsychicHermanBeatenText:
 GenericTrainerPsychicFidel:
 	generictrainer PSYCHIC_T, FIDEL, EVENT_BEAT_PSYCHIC_FIDEL, PsychicFidelSeenText, PsychicFidelBeatenText
 
-	text "Strength in con-"
-	line "viction…"
+	text "Strength in conviction…"
 
-	para "You're strong be-"
-	line "cause you believe"
-	cont "in your #mon."
+	para "You're strong because you"
+	line "believe in your #mon."
 	done
 
 PsychicFidelSeenText:
 	text "I can see it…"
 
-	para "Everything to see"
-	line "about you…"
+	para "Everything to see about you…"
 	done
 
 PsychicFidelBeatenText:
-	text "I couldn't foresee"
-	line "your power…"
+	text "I couldn't foresee your power…"
 	done
 
 GenericTrainerPsychicUri:
 	generictrainer PSYCHIC_T, URI, EVENT_BEAT_PSYCHIC_URI, .SeenText, .BeatenText
 
-	text "Prof.Oak won't"
-	line "give me a"
-	cont "Digivice. I wonder"
-	cont "why?"
+	text "Prof.Oak won't give me a"
+	line "Digivice. I wonder why?"
 	done
 
 .SeenText:
-	text "It happened one"
-	line "morning--a boy"
-	cont "with ESP awoke in"
+	text "It happened one morning--a boy"
 
-	para "bed transformed"
-	line "into Krysalimon!"
+	para "with ESP awoke in bed"
+	line "transformed into Krysalimon!"
 	done
 
 .BeatenText:
-	text "Urban legend?"
-	line "What's that?"
+	text "Urban legend? What's that?"
 	done
 
 GenericTrainerEngineerBernie:
 	generictrainer ENGINEER, BERNIE, EVENT_BEAT_ENGINEER_BERNIE, .SeenText, .BeatenText
 
-	text "Spread the word"
-	line "to save energy!"
+	text "Spread the word to save energy!"
 	done
 
 .SeenText:
 	text "Careful!"
-	line "I'm laying down"
-	cont "some cables!"
+	line "I'm laying down some cables!"
 	done
 
 .BeatenText:
-	text "That was"
-	line "electric!"
+	text "That was electric!"
 	done
 
 GenericTrainerEngineerCamden:
 	generictrainer ENGINEER, CAMDEN, EVENT_BEAT_ENGINEER_CAMDEN, .SeenText, .BeatenText
 
-	text "Building a bridge"
-	line "and building a"
-	cont "team of #mon"
+	text "Building a bridge and building a"
+	line "team of #mon both"
 
-	para "both require know-"
-	line "ledge and skill."
+	para "require knowledge and skill."
 	done
 
 .SeenText:
-	text "I learned engin-"
-	line "eering at Celadon"
-	cont "University!"
+	text "I learned engineering at"
+	line "Celadon University!"
 	done
 
 .BeatenText:
@@ -191,29 +166,24 @@ GenericTrainerEngineerCamden:
 GenericTrainerGuitaristmRoger:
 	generictrainer GUITARISTM, ROGER, EVENT_BEAT_GUITARISTM_ROGER, .SeenText, .BeatenText
 
-	text "Don't give in"
-	line "without a fight!"
+	text "Don't give in without a fight!"
 	done
 
 .SeenText:
-	text "Strangers passing"
-	line "in the street,"
+	text "Strangers passing in the street,"
 
-	para "by chance two"
-	line "separate glances"
-	cont "meet!"
+	para "by chance two separate"
+	line "glances meet!"
 	done
 
 .BeatenText:
-	text "Shine on, you"
-	line "crazy diamond!"
+	text "Shine on, you crazy diamond!"
 	done
 
 GenericTrainerGuitaristfRitsuko:
 	generictrainer GUITARISTF, RITSUKO, EVENT_BEAT_GUITARISTF_RITSUKO, .SeenText, .BeatenText
 
-	text "♪ Rock'n, rock'n'"
-	line "roll radio… ♪"
+	text "♪ Rock'n, rock'n' roll radio… ♪"
 	done
 
 .SeenText:
@@ -221,8 +191,7 @@ GenericTrainerGuitaristfRitsuko:
 	done
 
 .BeatenText:
-	text "There's no success"
-	line "for me…"
+	text "There's no success for me…"
 	done
 
 Route11SignText:

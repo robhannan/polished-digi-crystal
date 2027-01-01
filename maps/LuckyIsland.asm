@@ -48,9 +48,8 @@ Script_ChangeLuckyIslandMap:
 GenericTrainerFisherHall:
 	generictrainer FISHER, HALL, EVENT_BEAT_FISHER_HALL, .SeenText, .BeatenText
 
-	text "You just don't"
-	line "appreciate my"
-	cont "sense of humor."
+	text "You just don't appreciate my"
+	line "sense of humor."
 	done
 
 .SeenText:
@@ -58,8 +57,8 @@ GenericTrainerFisherHall:
 	done
 
 .BeatenText:
-	text "Swim swim hungry,"
-	line "swim swim hungry!"
+	text "Swim swim hungry, swim"
+	line "swim hungry!"
 	done
 
 GenericTrainerBakerMargaret:
@@ -69,52 +68,41 @@ GenericTrainerBakerMargaret:
 	done
 
 .SeenText:
-	text "If an egg tumbles"
-	line "downhill, does"
-
-	para "that make it an"
-	line "eggroll?"
+	text "If an egg tumbles downhill, does"
+	line "that make it an eggroll?"
 	done
 
 .BeatenText:
-	text "Guess I'm the"
-	line "eggroll now."
+	text "Guess I'm the eggroll now."
 	done
 
 GenericTrainerBakerOlga:
 	generictrainer BAKER, OLGA, EVENT_BEAT_BAKER_OLGA, .SeenText, .BeatenText
 
-	text "The first step to"
-	line "healthy living is"
-
-	para "to eat a good"
-	line "breakfast."
+	text "The first step to healthy living"
+	line "is to eat a good breakfast."
 	done
 
 .SeenText:
 	text "Hey, you!"
-	line "Do you eat a good"
-	cont "breakfast every"
-	cont "day?"
+	line "Do you eat a good breakfast"
+	cont "every day?"
 	done
 
 .BeatenText:
-	text "Wow! Looks like"
-	line "you do."
+	text "Wow! Looks like you do."
 	done
 
 GenericTrainerArtistReina:
 	generictrainer ARTIST, REINA, EVENT_BEAT_ARTIST_REINA, .SeenText, .BeatenText
 
-	text "I'll add a happy"
-	line "little tree to"
-	cont "cover that up."
+	text "I'll add a happy little tree to"
+	line "cover that up."
 	done
 
 .SeenText:
-	text "This sunny meadow"
-	line "will make a lovely"
-	cont "painting!"
+	text "This sunny meadow will make a"
+	line "lovely painting!"
 	done
 
 .BeatenText:
@@ -124,17 +112,14 @@ GenericTrainerArtistReina:
 GenericTrainerArtistAlina:
 	generictrainer ARTIST, ALINA, EVENT_BEAT_ARTIST_ALINA, .SeenText, .BeatenText
 
-	text "I wonder what"
-	line "caused this island"
-	cont "to appear?"
+	text "I wonder what caused this"
+	line "island to appear?"
 	done
 
 .SeenText:
-	text "This island hardly"
-	line "ever appears."
+	text "This island hardly ever appears."
 
-	para "I was so lucky to"
-	line "find it!"
+	para "I was so lucky to find it!"
 	done
 
 .BeatenText:
@@ -144,43 +129,35 @@ GenericTrainerArtistAlina:
 GenericTrainerSightseersLiandsu1:
 	generictrainer SIGHTSEERS, LIANDSU1, EVENT_BEAT_SIGHTSEERS_LI_AND_SU, .SeenText, .BeatenText
 
-	text "Li: Su and I keep"
-	line "arguing about"
-	cont "this."
+	text "Li: Su and I keep arguing"
+	line "about this."
 	done
 
 .SeenText:
-	text "Li: What came"
-	line "first?"
+	text "Li: What came first?"
 
-	para "The #mon or"
-	line "the Egg?"
+	para "The #mon or the Egg?"
 	done
 
 .BeatenText:
-	text "Li: I say it's the"
-	line "#mon!"
+	text "Li: I say it's the #mon!"
 	done
 
 GenericTrainerSightseersLiandsu2:
 	generictrainer SIGHTSEERS, LIANDSU2, EVENT_BEAT_SIGHTSEERS_LI_AND_SU, .SeenText, .BeatenText
 
-	text "Su: Are there any"
-	line "#mon that don't"
-	cont "come from Eggs?"
+	text "Su: Are there any #mon that"
+	line "don't come from Eggs?"
 	done
 
 .SeenText:
-	text "Su: What came"
-	line "first?"
+	text "Su: What came first?"
 
-	para "The #mon or"
-	line "the Egg?"
+	para "The #mon or the Egg?"
 	done
 
 .BeatenText:
-	text "Su: I think the"
-	line "Egg came first!"
+	text "Su: I think the Egg came first!"
 	done
 
 LuckyIslandLuckyEgg:
@@ -203,6 +180,5 @@ LuckyIslandLuckyEgg:
 	endtext
 
 .Text:
-	text "<PLAYER> found"
-	line "Lucky Egg!"
+	text "<PLAYER> found Lucky Egg!"
 	done

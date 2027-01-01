@@ -57,74 +57,56 @@ SafariZoneWestSecretHouseFlanneryScript:
 .IntroText:
 	text "Hi there!"
 
-	para "Good to see some-"
-	line "one else exploring"
-	cont "this place!"
+	para "Good to see someone else"
+	line "exploring this place!"
 
 	para "I am Flannery."
 
-	para "I'm from the Hoenn"
-	line "region, so I like"
+	para "I'm from the Hoenn region, so I"
+	line "like humidity and hot springs."
 
-	para "humidity and hot"
-	line "springs."
+	para "The Safari Zone feels like home!"
 
-	para "The Safari Zone"
-	line "feels like home!"
-
-	para "Let's exchange"
-	line "superhot moves in"
-	cont "a battle!"
+	para "Let's exchange superhot moves"
+	line "in a battle!"
 	done
 
 .RematchText:
-	text "Hi there,"
-	line "<PLAYER>!"
+	text "Hi there, <PLAYER>!"
 
-	para "Good to see you"
-	line "again!"
+	para "Good to see you again!"
 
-	para "Losing a match"
-	line "isn't going to"
-	cont "deflate me."
+	para "Losing a match isn't going to"
+	line "deflate me."
 
-	para "Let's exchange"
-	line "superhot moves in"
-	cont "another battle!"
+	para "Let's exchange superhot moves"
+	line "in another battle!"
 	done
 
 .SeenText:
-	text "I'm going to demo-"
-	line "nstrate the hot"
+	text "I'm going to demonstrate the hot"
+	line "moves I honed close"
 
-	para "moves I honed"
-	line "close to a vol-"
-	cont "cano!"
+	para "to a volcano!"
 	done
 
 .BeatenText:
-	text "Whew! On the verge"
-	line "of eruption!"
+	text "Whew! On the verge of eruption!"
 	done
 
 .AfterText:
-	text "I lost the match,"
-	line "but I'm completely"
-	cont "satisfied."
+	text "I lost the match, but I'm"
+	line "completely satisfied."
 
-	para "It's not often I"
-	line "get to enjoy a"
+	para "It's not often I get to enjoy a"
+	line "battle this heated."
 
-	para "battle this"
-	line "heated."
-
-	para "Let's have another"
-	line "one like this"
-	cont "sometime!"
+	para "Let's have another one like"
+	line "this sometime!"
 	done
 
 .RefusedText:
 	text "OK then… Uh…"
-	line "Don't be shy about"
-	cont "it if you return!"
+	line "Don't be shy about it if"
+	cont "you return!"
 	done

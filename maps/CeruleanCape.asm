@@ -137,17 +137,13 @@ CeruleanCapeDateInterruptedTrigger3:
 GenericTrainerSwimmermRomeo:
 	generictrainer SWIMMERM, ROMEO, EVENT_BEAT_SWIMMERM_ROMEO, .SeenText, .BeatenText
 
-	text "Being a good"
-	line "Swimmer doesn't"
-
-	para "make me a good"
-	line "trainer…"
+	text "Being a good Swimmer doesn't"
+	line "make me a good trainer…"
 	done
 
 .SeenText:
-	text "Admire my fitness!"
-	line "My victory is"
-	cont "assured!"
+	text "Admire my fitness! My victory"
+	line "is assured!"
 	done
 
 .BeatenText:
@@ -161,156 +157,127 @@ TrainerSwimmermMalcolm:
 	endifjustbattled
 	jumpthistextfaceplayer
 
-	text "Don't tell me,"
-	line "you visit lots of"
-
-	para "#mon Gyms,"
-	line "right?"
+	text "Don't tell me, you visit lots of"
+	line "#mon Gyms, right?"
 	done
 
 .SeenText:
-	text "My #mon and I"
-	line "swim together,"
-
-	para "but we also"
-	line "battle!"
+	text "My #mon and I swim together,"
+	line "but we also battle!"
 	done
 
 .BeatenText:
-	text "I wish I were as"
-	line "strong as you."
+	text "I wish I were as strong as you."
 	done
 
 GenericTrainerSwimmermArmand:
 	generictrainer SWIMMERM, ARMAND, EVENT_BEAT_SWIMMERM_ARMAND, .SeenText, .BeatenText
 
-	text "That gal on the"
-	line "shore… Her music"
-	cont "is good, but she's"
+	text "That gal on the shore…"
 
-	para "distracting the"
-	line "#mon!"
+	para "Her music is good, but she's"
+	line "distracting the #mon!"
 	done
 
 .SeenText:
-	text "Ugh. Would that"
-	line "Guitarist on the"
-
-	para "shore keep it"
-	line "down?"
+	text "Ugh. Would that Guitarist on the"
+	line "shore keep it down?"
 	done
 
 .BeatenText:
-	text "The guitar put me"
-	line "off my stride!"
+	text "The guitar put me off my stride!"
 	done
 
 GenericTrainerBeautyBridget:
 	generictrainer BEAUTY, BRIDGET, EVENT_BEAT_BEAUTY_BRIDGET, .SeenText, .BeatenText
 
-	text "I think the view"
-	line "here is beautiful."
-	cont "Don't you agree?"
+	text "I think the view here is"
+	line "beautiful. Don't you agree?"
 	done
 
 .SeenText:
-	text "Hey! You're block-"
-	line "ing my view!"
+	text "Hey! You're blocking my view!"
 	done
 
 .BeatenText:
-	text "I was just trying"
-	line "to enjoy the view…"
+	text "I was just trying to enjoy"
+	line "the view…"
 	done
 
 GenericTrainerBeautyVeronica:
 	generictrainer BEAUTY, VERONICA, EVENT_BEAT_BEAUTY_VERONICA, .SeenText, .BeatenText
 
-	text "Treat me mean and"
-	line "I'll tell you where"
-	cont "to go!"
+	text "Treat me mean and I'll tell you"
+	line "where to go!"
 
-	para "Must be why I'm"
-	line "single. …Haha!"
+	para "Must be why I'm single. …Haha!"
 	done
 
 .SeenText:
-	text "I don't date much,"
-	line "but when I do,"
+	text "I don't date much, but when"
+	line "I do,"
 
-	para "Cerulean Cape is"
-	line "the perfect spot."
+	para "Cerulean Cape is the perfect"
+	line "spot."
 	done
 
 .BeatenText:
-	text "Treat 'em mean,"
-	line "keep 'em keen,"
-	cont "right?"
+	text "Treat 'em mean, keep 'em"
+	line "keen, right?"
 	done
 
 GenericTrainerGentlemanCamus:
 	generictrainer GENTLEMAN, CAMUS, EVENT_BEAT_GENTLEMAN_CAMUS, .SeenText, .BeatenText
 
-	text "I was once a ta-"
-	line "lented trainer,"
+	text "I was once a talented trainer,"
 
-	para "but now I'm just an"
-	line "old has-been."
+	para "but now I'm just an old"
+	line "has-been."
 
-	para "Enjoy it while"
-	line "you're still young."
+	para "Enjoy it while you're still young."
 	done
 
 .SeenText:
-	text "Seeing you reminds"
-	line "me of my own wild"
-	cont "youth."
+	text "Seeing you reminds me of my"
+	line "own wild youth."
 	done
 
 .BeatenText:
-	text "What a wild"
-	line "battle!"
+	text "What a wild battle!"
 	done
 
 GenericTrainerGentlemanGeoffrey:
 	generictrainer GENTLEMAN, GEOFFREY, EVENT_BEAT_GENTLEMAN_GEOFFREY, .SeenText, .BeatenText
 
-	text "Sometimes a change"
-	line "is as good as a"
-	cont "rest."
+	text "Sometimes a change is as good"
+	line "as a rest."
 
-	para "I feel so refresh-"
-	line "ed!"
+	para "I feel so refreshed!"
 	done
 
 .SeenText:
-	text "I wanted a change,"
-	line "so I got into"
-	cont "#mon!"
+	text "I wanted a change, so I got"
+	line "into #mon!"
 	done
 
 .BeatenText:
-	text "Despite my age, I'm"
-	line "still a beginner."
+	text "Despite my age, I'm still"
+	line "a beginner."
 	done
 
 GenericTrainerGuitaristfMorgan:
 	generictrainer GUITARISTF, MORGAN, EVENT_BEAT_GUITARISTF_MORGAN, .SeenText, .BeatenText
 
-	text "The echoing cliffs"
-	line "make the Cape a"
-	cont "perfect sound-"
-	cont "board!"
+	text "The echoing cliffs make the"
+	line "Cape a perfect soundboard!"
 	done
 
 .SeenText:
-	text "Listen to that"
-	line "reverb!"
+	text "Listen to that reverb!"
 	done
 
 .BeatenText:
-	text "What a rockin'"
-	line "battle!"
+	text "What a rockin' battle!"
 	done
 
 TrainerLadyJessica:
@@ -331,55 +298,47 @@ TrainerLadyJessica:
 	waitendtext
 
 .SeenText:
-	text "Ah! You there!"
-	line "Care to battle"
-	cont "with me?"
+	text "Ah! You there! Care to battle"
+	line "with me?"
 	done
 
 .BeatenText:
-	text "Oh no! I got my"
-	line "dress all wet!"
+	text "Oh no! I got my dress all wet!"
 	done
 
 .AfterText1:
-	text "I'll have to buy a"
-	line "better #mon…"
-	cont "………………"
+	text "I'll have to buy a better"
+	line "#mon… ………………"
 	cont "And a new dress…"
 	done
 
 .AfterText2:
-	text "Why are you still"
-	line "here?"
+	text "Why are you still here?"
 
-	para "Stop staring at"
-	line "me!"
-	cont "………………"
+	para "Stop staring at me!"
+	line "………………"
 	cont "Creep!"
 	done
 
 GenericTrainerFisherLeroy:
 	generictrainer FISHER, LEROY, EVENT_BEAT_FISHER_LEROY, .SeenText, .BeatenText
 
-	text "All I ever catch"
-	line "are Swimmon…"
+	text "All I ever catch are Swimmon…"
 
-	para "At least they all"
-	line "look unique."
+	para "At least they all look unique."
 	done
 
 .SeenText:
-	text "I keep catching"
-	line "the same #mon…"
+	text "I keep catching the same"
+	line "#mon…"
 
-	para "Maybe a battle"
-	line "will turn things"
-	cont "around for me."
+	para "Maybe a battle will turn things"
+	line "around for me."
 	done
 
 .BeatenText:
-	text "Nothing ever goes"
-	line "right for me now…"
+	text "Nothing ever goes right for"
+	line "me now…"
 	done
 
 Route25MistysDateLeavesMovement2:
@@ -416,37 +375,28 @@ Route25MistyLeavesMovement:
 	step_end
 
 Route25MistyDateText:
-	text "Misty: Aww! Why"
-	line "did you have to"
+	text "Misty: Aww! Why did you have to"
+	line "show up and bug us now?"
 
-	para "show up and bug us"
-	line "now?"
+	para "Do you know what they call"
+	line "people like you?"
 
-	para "Do you know what"
-	line "they call people"
-	cont "like you?"
-
-	para "Pests! You heard"
-	line "me right, pest!"
+	para "Pests! You heard me right, pest!"
 
 	para "…"
 
-	para "…Oh? Those Badges"
-	line "you have… Are they"
-	cont "Johto Gym Badges?"
+	para "…Oh? Those Badges you have…"
+	line "Are they Johto Gym Badges?"
 
-	para "If you have eight,"
-	line "you must be good."
+	para "If you have eight, you must"
+	line "be good."
 
-	para "OK, then. Come to"
-	line "Cerulean Gym."
+	para "OK, then. Come to Cerulean Gym."
 
-	para "I'll be happy to"
-	line "take you on."
+	para "I'll be happy to take you on."
 
-	para "I'm Misty, the"
-	line "Gym Leader in"
-	cont "Cerulean."
+	para "I'm Misty, the Gym Leader"
+	line "in Cerulean."
 	done
 
 BillsHouseSignText:
@@ -455,6 +405,5 @@ BillsHouseSignText:
 	done
 
 CeruleanCapeSailboatText:
-	text "It's a sailboat"
-	line "named FriendShip."
+	text "It's a sailboat named FriendShip."
 	done

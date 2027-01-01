@@ -26,15 +26,12 @@ PokemonJournalClairScript:
 
 	text "#mon Journal"
 
-	para "Special Feature:"
-	line "Leader Clair!"
+	para "Special Feature: Leader Clair!"
 
-	para "Clair's bright blue"
-	line "outfit and cape"
+	para "Clair's bright blue outfit"
 
-	para "have made her the"
-	line "latest name in"
-	cont "fashion."
+	para "and cape have made her the"
+	line "latest name in fashion."
 	done
 
 ProfOaksAide4Script:
@@ -50,16 +47,15 @@ ProfOaksAide4Script:
 	jumpthisopenedtext
 
 	text "Let's see…"
-	line "Uh-oh! You've only"
+	line "Uh-oh!"
 
-	para "caught "
+	para "You've only caught "
 	text_decimal wTempDexOwn, 2, 3
 	text " kinds"
 	line "of #mon."
 
-	para "Come back and see"
-	line "me when you catch"
-	cont "60 kinds."
+	para "Come back and see me when you"
+	line "catch 60 kinds."
 	done
 
 .HereYouGo
@@ -70,74 +66,54 @@ ProfOaksAide4Script:
 	jumpthisopenedtext
 
 .ExplainText:
-	text "That Lucky Egg"
-	line "helps a #mon"
+	text "That Lucky Egg helps a #mon"
+	line "gain more experience than usual."
 
-	para "gain more exper-"
-	line "ience than usual."
-
-	para "Use it to complete"
-	line "the Digivice!"
+	para "Use it to complete the Digivice!"
 	done
 
 .HiText:
-	text "Hello there! I'm"
-	line "Prof.Oak's aide."
+	text "Hello there! I'm Prof.Oak's aide."
 
-	para "If you caught 60"
-	line "kinds of #mon,"
+	para "If you caught 60 kinds"
+	line "of #mon,"
 
-	para "I'm supposed to"
-	line "give you an item."
+	para "I'm supposed to give you"
+	line "an item."
 
-	para "So, <PLAYER>,"
-	line "have you caught"
-
-	para "at least 60 kinds"
-	line "of #mon?"
+	para "So, <PLAYER>, have you caught"
+	line "at least 60 kinds of #mon?"
 	done
 
 .HereYouGoText:
 	text "Let's see…"
-	line "Great job! You've"
+	line "Great job!"
 
-	para "caught "
+	para "You've caught "
 	text_decimal wTempDexOwn, 2, 3
 	text " kinds"
 	line "of #mon."
 
-	para "Congratulations!"
-	line "Here you go!"
+	para "Congratulations! Here you go!"
 	done
 
 .NoRoomText:
-	text "Oh! I see you"
-	line "don't have any"
-	cont "room for this."
+	text "Oh! I see you don't have any"
+	line "room for this."
 	done
 
 BlackthornPokeCenter1FGentlemanText:
-	text "Deep inside far-"
-	line "off Indigo Plateau"
+	text "Deep inside far-off Indigo"
+	line "Plateau is the #mon League."
 
-	para "is the #mon"
-	line "League."
-
-	para "I hear the best"
-	line "trainers gather"
-
-	para "there from around"
-	line "the country."
+	para "I hear the best trainers gather"
+	line "there from around the country."
 	done
 
 BlackthornPokeCenter1FTwinText:
-	text "There was this"
-	line "move I just had"
+	text "There was this move I just had"
+	line "to teach my #mon."
 
-	para "to teach my #-"
-	line "mon."
-
-	para "So I got the Move"
-	line "Deleter to make it"
-	cont "forget an HM move."
+	para "So I got the Move Deleter to"
+	line "make it forget an HM move."
 	done

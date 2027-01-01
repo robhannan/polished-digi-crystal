@@ -1,52 +1,44 @@
 ChadObservingWildText:
-	text "I recently began"
-	line "observing wild"
-	cont ""
+	text "I recently began observing"
+	line "wild "
 	text_ram wStringBuffer4
 	text "."
 
-	para "I've been learning"
-	line "all sorts of new"
+	para "I've been learning all sorts"
+	line "of new"
 
-	para "things through my"
-	line "observations."
+	para "things through my observations."
 
-	para "I wish I could"
-	line "become a #mon"
-
-	para "researcher like"
-	line "Prof.Oak soon."
+	para "I wish I could become a #mon"
+	line "researcher like Prof.Oak soon."
 	done
 
 ChadDefeatedMonText:
-	text "Oh yes, I managed"
-	line "to knock out a"
+	text "Oh yes, I managed to knock out"
+	line "a wild"
 
-	para "wild "
+	para ""
 	text_ram wStringBuffer4
 	text " a"
 	line "while back."
 
-	para "Well, considering"
-	line "all the studying I"
+	para "Well,"
 
-	para "do every day, it"
-	line "was inevitable."
+	para "considering all the studying I"
+	line "do every day, it was inevitable."
 	done
 
 ChadLostAMonText:
-	text "Oh yes, I came"
-	line "close to catching"
-
-	para "a wild "
+	text "Oh yes, I came close to catching"
+	line "a wild "
 	text_ram wStringBuffer4
 	text ","
-	line "but it got away."
 
-	para "For the longest"
-	line "time, I've been"
+	para "but it got away."
 
-	para "wanting to observe"
+	para "For the longest time,"
+
+	para "I've been wanting to observe"
 	line ""
 	text_ram wStringBuffer4
 	text ". Rats…"
@@ -54,13 +46,11 @@ ChadLostAMonText:
 
 ChadBattleRematchText:
 	text "Want to battle?"
-	line "I have to battle"
 
-	para "every so often to"
-	line "avoid rusting out."
+	para "I have to battle every so often"
+	line "to avoid rusting out."
 
-	para "I'll be on"
-	line ""
+	para "I'll be on "
 	text_ram wStringBuffer5
 	text "!"
 	done
@@ -72,174 +62,138 @@ ChadHangUpText:
 ChadBlueGossipText:
 	text "Do you know Blue?"
 
-	para "He's Prof.Oak's"
-	line "grandson and a"
+	para "He's Prof.Oak's grandson"
 
-	para "former #mon"
-	line "League Champion!"
+	para "and a former #mon League"
+	line "Champion!"
 
-	para "He's one super"
-	line "#mon trainer!"
+	para "He's one super #mon trainer!"
 	done
 
 ChadDaisyGossipText:
-	text "Prof.Oak has a"
-	line "granddaughter"
-	cont "named Daisy."
+	text "Prof.Oak has a granddaughter"
+	line "named Daisy."
 
 	para "When she's around,"
-	line "even the most"
 
-	para "ferocious #mon"
+	para "even the most ferocious #mon"
 	line "calm right down."
 	done
 
 ChadProfElmGossipText:
-	text "Everyone's talking"
-	line "about Prof.Elm."
+	text "Everyone's talking about"
+	line "Prof.Elm."
 
-	para "He used to be an"
-	line "assistant to the"
-	cont "great Prof.Oak!"
+	para "He used to be an assistant to"
+	line "the great Prof.Oak!"
 
 	para "That is so cool!"
 	line "I envy him!"
 	done
 
 ChadProfOaksDreamGossipText:
-	text "Prof.Oak's dream"
-	line "is to compile a"
+	text "Prof.Oak's dream is to compile a"
+	line "comprehensive Digivice."
 
-	para "comprehensive"
-	line "Digivice."
-
-	para "I envy you for"
-	line "taking part in"
-	cont "that project…"
+	para "I envy you for taking part in"
+	line "that project…"
 	done
 
 ChadKurtGossipText:
-	text "Do you know Kurt,"
-	line "the Ball creator?"
+	text "Do you know Kurt, the"
+	line "Ball creator?"
 
-	para "He and Prof.Oak go"
-	line "back a long way."
+	para "He and Prof.Oak go back a"
+	line "long way."
 
-	para "I guess great"
-	line "people attract one"
-	cont "another!"
+	para "I guess great people attract"
+	line "one another!"
 	done
 
 ChadLeagueGossipText:
-	text "#mon League is"
-	line "the great gather-"
-	cont "ing place for all"
+	text "#mon League is the great"
+	line "gathering place for all trainers"
 
-	para "trainers who wish"
-	line "to become Champ."
+	para "who wish to become Champ."
 
-	para "Prof.Oak acts as"
-	line "an advisor to the"
+	para "Prof.Oak acts as an advisor"
 
-	para "#mon League's"
+	para "to the #mon League's"
 	line "headquarters."
 
-	para "He really is a"
-	line "great man."
+	para "He really is a great man."
 	done
 
 ChadPokemonTalkGossipText:
-	text "Prof.Oak's #mon"
-	line "Talk is a popular"
-	cont "radio show, right?"
+	text "Prof.Oak's #mon Talk is a"
+	line "popular radio show, right?"
 
-	para "Did you know that"
-	line "he was going to"
+	para "Did you know that he was going"
+	line "to turn down the show at first?"
 
-	para "turn down the show"
-	line "at first?"
+	para "But Mary's energy and"
+	line "persistence wore him down."
 
-	para "But Mary's energy"
-	line "and persistence"
-	cont "wore him down."
-
-	para "So we have Mary to"
-	line "thank for it!"
+	para "So we have Mary to thank"
+	line "for it!"
 	done
 
 ChadProfOakTrainerGossipText:
-	text "Prof.Oak used to"
-	line "be a trainer a"
-	cont "long time ago."
+	text "Prof.Oak used to be a trainer a"
+	line "long time ago."
 
-	para "But rather than"
-	line "battling, he found"
+	para "But rather than battling,"
 
-	para "#mon themselves"
-	line "to be interesting."
+	para "he found #mon themselves to"
+	line "be interesting."
 
-	para "So he abandoned"
-	line "his training to"
-
-	para "focus on becoming"
-	line "a researcher."
+	para "So he abandoned his training to"
+	line "focus on becoming a researcher."
 	done
 
 ChadDaisyTeaGossipText:
-	text "Prof.Oak has a"
-	line "granddaughter"
-	cont "named Daisy."
+	text "Prof.Oak has a granddaughter"
+	line "named Daisy."
 
-	para "She has tea every"
-	line "day for an hour"
+	para "She has tea every day"
 
-	para "from three in the"
-	line "afternoon."
+	para "for an hour from three in"
+	line "the afternoon."
 
-	para "I wish I could"
-	line "join her for tea"
-
-	para "and chat about"
-	line "Prof.Oak."
+	para "I wish I could join her for tea"
+	line "and chat about Prof.Oak."
 	done
 
 ChadProfOakTravelingGossipText:
 	text "Did you know?"
-	line "Prof.Oak traveled"
 
-	para "all over the world"
-	line "when he was young."
+	para "Prof.Oak traveled all over the"
+	line "world when he was young."
 
-	para "While traveling,"
-	line "he must've learned"
-
-	para "about #mon"
-	line "naturally."
+	para "While traveling, he must've"
+	line "learned about #mon naturally."
 
 	para "I envy him…"
-	line "I'd like to travel"
 
-	para "and learn about"
-	line "things too…"
+	para "I'd like to travel and learn"
+	line "about things too…"
 	done
 
 ChadGoingToStudyHardText:
-	text "I'm going to study"
-	line "hard so Prof.Oak"
+	text "I'm going to study hard"
 
-	para "will make me his"
-	line "assistant!"
+	para "so Prof.Oak will make me"
+	line "his assistant!"
 	done
 
 ChadReminderText:
-	text "Do you remember"
-	line "about our battle?"
+	text "Do you remember about"
+	line "our battle?"
 
 	para "The place is"
 	line ""
 	text_ram wStringBuffer5
 	text "."
 
-	para "Hurry over--I'm"
-	line "waiting."
+	para "Hurry over--I'm waiting."
 	done

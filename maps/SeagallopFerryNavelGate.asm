@@ -88,18 +88,16 @@ SeagallopFerryNavelGateSailorArrive2MovementData:
 	step_end
 
 SeagallopFerryNavelToVermilionQuestionText:
-	text "Ready to head back"
-	line "to Vermilion City?"
+	text "Ready to head back to"
+	line "Vermilion City?"
 	done
 
 SeagallopFerryNavelToVermilionText:
 	text "All right!"
 
-	para "All aboard the"
-	line "Seagallop Ferry!"
+	para "All aboard the Seagallop Ferry!"
 	done
 
 SeagallopFerryNavelRockRefusedText:
-	text "I'll be waiting"
-	line "right here."
+	text "I'll be waiting right here."
 	done

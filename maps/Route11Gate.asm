@@ -18,16 +18,11 @@ Route11Gate_MapScriptHeader:
 	object_event  5,  1, SPRITE_OFFICER, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, PAL_NPC_BLUE, OBJECTTYPE_COMMAND, jumptextfaceplayer, Route11GateOfficerText, -1
 
 Route11GateOfficerText:
-	text "When you catch"
-	line "lots of #mon,"
-	cont "isn't it hard to"
-	cont "think up names?"
+	text "When you catch lots of #mon,"
+	line "isn't it hard to think up names?"
 
-	para "In Lavender Town,"
-	line "there's a man who"
-	cont "rates #mon"
-	cont "nicknames."
+	para "In Lavender Town, there's a man"
+	line "who rates #mon nicknames."
 
-	para "He'll help you"
-	line "rename them too!"
+	para "He'll help you rename them too!"
 	done

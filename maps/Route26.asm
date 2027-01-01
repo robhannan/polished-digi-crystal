@@ -41,18 +41,15 @@ Route26SetUpPaletteSwap:
 GenericTrainerDragonTamerKazu:
 	generictrainer DRAGON_TAMER, KAZU, EVENT_BEAT_DRAGON_TAMER_KAZU, DragonTamerKazuSeenText, DragonTamerKazuBeatenText
 
-	text "It's going to be"
-	line "tough to win at"
-	cont "the League."
+	text "It's going to be tough to win at"
+	line "the League."
 
-	para "I need to do some"
-	line "more training."
+	para "I need to do some more training."
 
-	para "I hear that the"
-	line "League's Elite"
+	para "I hear that the League's Elite"
+	line "Four are tougher"
 
-	para "Four are tougher"
-	line "than Gym Leaders."
+	para "than Gym Leaders."
 	done
 
 TrainerCooltrainermGaven1:
@@ -143,14 +140,13 @@ TrainerCooltrainermGaven1:
 GenericTrainerCooltrainerfJoyce:
 	generictrainer COOLTRAINERF, JOYCE, EVENT_BEAT_COOLTRAINERF_JOYCE, CooltrainerfJoyceSeenText, CooltrainerfJoyceBeatenText
 
-	text "I've defeated"
-	line "eight Gym Leaders,"
+	text "I've defeated eight Gym"
+	line "Leaders,"
 
-	para "so I was feeling"
-	line "confident."
+	para "so I was feeling confident."
 
-	para "I'll have to try"
-	line "harder next time."
+	para "I'll have to try harder"
+	line "next time."
 	done
 
 TrainerCooltrainerfBeth1:
@@ -241,54 +237,42 @@ TrainerCooltrainerfBeth1:
 GenericTrainerPsychicRichard:
 	generictrainer PSYCHIC_T, RICHARD, EVENT_BEAT_PSYCHIC_RICHARD, PsychicRichardSeenText, PsychicRichardBeatenText
 
-	text "People and #mon"
-	line "grow from their"
-	cont "experiences."
+	text "People and #mon grow from"
+	line "their experiences."
 
-	para "Don't get lazy and"
-	line "complacent."
+	para "Don't get lazy and complacent."
 	done
 
 GenericTrainerBattleGirlRonda:
 	generictrainer BATTLE_GIRL, RONDA, EVENT_BEAT_BATTLE_GIRL_RONDA, BattleGirlRondaSeenText, BattleGirlRondaBeatenText
 
-	text "You see some of"
-	line "the world's str-"
+	text "You see some of the world's"
+	line "strongest"
 
-	para "ongest trainers"
-	line "come through here."
+	para "trainers come through here."
 
-	para "And I get to fight"
-	line "them all!"
+	para "And I get to fight them all!"
 	done
 
 GenericTrainerFisherScott:
 	generictrainer FISHER, SCOTT, EVENT_BEAT_FISHER_SCOTT, FisherScottSeenText, FisherScottBeatenText
 
-	text "Just like in fish-"
-	line "ing, it's all over"
-
-	para "in #mon if you"
-	line "give up."
+	text "Just like in fishing, it's all over"
+	line "in #mon if you give up."
 	done
 
 GenericTrainerDragonTamerErick:
 	generictrainer DRAGON_TAMER, ERICK, EVENT_BEAT_DRAGON_TAMER_ERICK, DragonTamerErickSeenText, DragonTamerErickBeatenText
 
-	text "Victory Road is"
-	line "harsh."
+	text "Victory Road is harsh."
 
-	para "Every trainer must"
-	line "forge their own"
-	cont "way through it."
+	para "Every trainer must forge their"
+	line "own way through it."
 	done
 
 DragonTamerKazuSeenText:
-	text "I'm making my"
-	line "final preparations"
-
-	para "for the #mon"
-	line "League."
+	text "I'm making my final preparations"
+	line "for the #mon League."
 	done
 
 DragonTamerKazuBeatenText:
@@ -296,82 +280,64 @@ DragonTamerKazuBeatenText:
 	done
 
 CooltrainermGaven1SeenText:
-	text "By experiencing"
-	line "tough battles, you"
-	cont "gain power."
+	text "By experiencing tough battles,"
+	line "you gain power."
 	done
 
 CooltrainermGaven1BeatenText:
-	text "Gaah! Life is even"
-	line "tougher!"
+	text "Gaah! Life is even tougher!"
 	done
 
 CooltrainermGavenAfterText:
-	text "To get to the"
-	line "#mon League,"
+	text "To get to the #mon League,"
 
-	para "you have to get"
-	line "through Victory"
-	cont "Road."
+	para "you have to get through"
+	line "Victory Road."
 
-	para "But Victory Road"
-	line "is tough."
+	para "But Victory Road is tough."
 
-	para "Practically nobody"
-	line "goes there!"
+	para "Practically nobody goes there!"
 	done
 
 CooltrainerfJoyceSeenText:
-	text "Since you've come"
-	line "this far, you must"
-	cont "be good."
+	text "Since you've come this far, you"
+	line "must be good."
 
-	para "I'm going to give"
-	line "this battle every-"
-	cont "thing I've got!"
+	para "I'm going to give this battle"
+	line "everything I've got!"
 	done
 
 CooltrainerfJoyceBeatenText:
-	text "No! I don't"
-	line "believe this!"
+	text "No! I don't believe this!"
 	done
 
 CooltrainerfBeth1SeenText:
-	text "I lost to a train-"
-	line "er named <RIVAL>."
+	text "I lost to a trainer named"
+	line "<RIVAL>."
 
-	para "He was really"
-	line "strong, but…"
+	para "He was really strong, but…"
 
-	para "It was as if he"
-	line "absolutely had to"
-	cont "win at any cost."
+	para "It was as if he absolutely had"
+	line "to win at any cost."
 
-	para "I felt sorry for"
-	line "his #mon."
+	para "I felt sorry for his #mon."
 	done
 
 CooltrainerfBeth1BeatenText:
-	text "#mon aren't"
-	line "tools of war."
+	text "#mon aren't tools of war."
 	done
 
 CooltrainerfBethAfterText:
-	text "#mon are in-"
-	line "valuable, lifelong"
-	cont "partners."
+	text "#mon are invaluable,"
+	line "lifelong partners."
 	done
 
 PsychicRichardSeenText:
-	text "Wow, look at all"
-	line "those Badges!"
-	cont "I'm impressed."
+	text "Wow, look at all those Badges!"
+	line "I'm impressed."
 
-	para "But you're not"
-	line "satisfied by just"
-
-	para "collecting them,"
-	line "right?"
+	para "But you're not satisfied by just"
+	line "collecting them, right?"
 	done
 
 PsychicRichardBeatenText:
@@ -379,8 +345,7 @@ PsychicRichardBeatenText:
 	done
 
 BattleGirlRondaSeenText:
-	text "Stop! I challenge"
-	line "you to a duel!"
+	text "Stop! I challenge you to a duel!"
 	done
 
 BattleGirlRondaBeatenText:
@@ -388,17 +353,14 @@ BattleGirlRondaBeatenText:
 	done
 
 FisherScottSeenText:
-	text "I'm feeling great"
-	line "today!"
+	text "I'm feeling great today!"
 
-	para "I feel like I"
-	line "could boot even"
-	cont "the League Champ!"
+	para "I feel like I could boot even the"
+	line "League Champ!"
 	done
 
 FisherScottBeatenText:
-	text "No! Not in this"
-	line "battle!"
+	text "No! Not in this battle!"
 	done
 
 DragonTamerErickSeenText:
@@ -406,13 +368,11 @@ DragonTamerErickSeenText:
 	done
 
 DragonTamerErickBeatenText:
-	text "My dragons were"
-	line "conquered…"
+	text "My dragons were conquered…"
 	done
 
 Route26SignText:
 	text "Route 26"
 
-	para "#mon League"
-	line "Reception Gate"
+	para "#mon League Reception Gate"
 	done

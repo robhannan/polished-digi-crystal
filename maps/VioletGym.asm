@@ -67,41 +67,32 @@ VioletGymFalknerScript:
 	setevent EVENT_GOT_TM31_ROOST
 	jumpthisopenedtext
 
-	text "By using a TM, a"
-	line "#mon will"
+	text "By using a TM, a #mon will"
+	line "instantly learn a new move."
 
-	para "instantly learn a"
-	line "new move."
+	para "A TM can be used as many times"
+	line "as you want."
 
-	para "A TM can be used"
-	line "as many times as"
-	cont "you want."
+	para "TM51 contains Roost."
 
-	para "TM51 contains"
-	line "Roost."
-
-	para "It lands on the"
-	line "ground to restore"
-	cont "half the max HP."
+	para "It lands on the ground to"
+	line "restore half the max HP."
 	done
 
 GenericTrainerBird_keeperRod:
 	generictrainer BIRD_KEEPER, ROD, EVENT_BEAT_BIRD_KEEPER_ROD, Bird_keeperRodSeenText, Bird_keeperRodBeatenText
 
-	text "Falkner's skills"
-	line "are for real!"
+	text "Falkner's skills are for real!"
 
-	para "Don't get cocky"
-	line "just because you"
-	cont "beat me!"
+	para "Don't get cocky just because you"
+	line "beat me!"
 	done
 
 GenericTrainerBird_keeperAbe:
 	generictrainer BIRD_KEEPER, ABE, EVENT_BEAT_BIRD_KEEPER_ABE, Bird_keeperAbeSeenText, Bird_keeperAbeBeatenText
 
-	text "This is pathetic,"
-	line "losing to some"
-	cont "rookie trainer…"
+	text "This is pathetic, losing to some"
+	line "rookie trainer…"
 	done
 
 VioletGymGuyScript:
@@ -109,24 +100,21 @@ VioletGymGuyScript:
 	iftrue_jumptextfaceplayer VioletGymGuyWinText
 	jumpthistextfaceplayer
 
-	text "Hey! I'm no train-"
-	line "er but I can give"
-	cont "some advice!"
+	text "Hey! I'm no trainer but I can"
+	line "give some advice!"
 
 	para "Believe me!"
-	line "If you believe, a"
 
-	para "championship dream"
-	line "can come true."
+	para "If you believe, a championship"
+	line "dream can come true."
 
 	para "You believe?"
 	line "Then listen."
 
-	para "The Grass-type is"
-	line "weak against the"
+	para "The Grass-type is weak against"
+	line "the Flying-type."
 
-	para "Flying-type. Keep"
-	line "this in mind."
+	para "Keep this in mind."
 	done
 
 VioletGymStatue:
@@ -142,79 +130,62 @@ VioletGymStatue:
 	jumpstd gymstatue3
 
 FalknerIntroText:
-	text "I'm Falkner, the"
-	line "Violet #mon Gym"
-	cont "Leader!"
+	text "I'm Falkner, the Violet #mon"
+	line "Gym Leader!"
 
-	para "People say you can"
-	line "clip Flying-type"
+	para "People say you can clip"
+	line "Flying-type #mon's wings"
 
-	para "#mon's wings"
-	line "with a jolt of"
-	cont "electricity…"
+	para "with a jolt of electricity…"
 
-	para "I won't allow such"
-	line "insults to bird"
-	cont "#mon!"
+	para "I won't allow such insults to"
+	line "bird #mon!"
 
-	para "I'll show you the"
-	line "real power of the"
-
-	para "magnificent bird"
-	line "#mon!"
+	para "I'll show you the real power of"
+	line "the magnificent bird #mon!"
 	done
 
 FalknerWinLossText:
-	text "…Darn! My dad's"
-	line "cherished bird"
-	cont "#mon…"
+	text "…Darn! My dad's cherished"
+	line "bird #mon…"
 
 	para "All right."
 	line "Take this."
 
-	para "It's the official"
-	line "#mon League"
-	cont "Zephyr Badge."
+	para "It's the official #mon League"
+	line "Zephyr Badge."
 	done
 
 FalknerZephyrBadgeText:
-	text "The Zephyr Badge"
-	line "enables you to"
+	text "The Zephyr Badge enables you"
+	line "to command #mon,"
 
-	para "command #mon,"
-	line "even traded ones,"
-	cont "up to <LV>20."
+	para "even traded ones, up to <LV>20."
 
-	para "Here--take this"
-	line "too."
+	para "Here--take this too."
 	done
 
 
 FalknerFightDoneText:
-	text "There are #mon"
-	line "Gyms in cities and"
-	cont "towns ahead."
+	text "There are #mon Gyms in"
+	line "cities and towns ahead."
 
-	para "You should test"
-	line "your skills at"
-	cont "these Gyms."
+	para "You should test your skills at"
+	line "these Gyms."
 
-	para "I'm going to train"
-	line "harder to become"
+	para "I'm going to train harder"
 
-	para "the greatest bird"
-	line "master!"
+	para "to become the greatest"
+	line "bird master!"
 	done
 
 Bird_keeperRodSeenText:
-	text "The keyword is"
-	line "guts!"
+	text "The keyword is guts!"
 
-	para "Those here are"
-	line "training night and"
+	para "Those here are training night"
+	line "and day"
 
-	para "day to become bird"
-	line "#mon masters."
+	para "to become bird #mon masters."
 
 	para "Come on!"
 	done
@@ -224,35 +195,30 @@ Bird_keeperRodBeatenText:
 	done
 
 Bird_keeperAbeSeenText:
-	text "Let me see if you"
-	line "are good enough to"
-	cont "face Falkner!"
+	text "Let me see if you are good"
+	line "enough to face Falkner!"
 	done
 
 Bird_keeperAbeBeatenText:
-	text "This can't be"
-	line "true!"
+	text "This can't be true!"
 	done
 
 
 VioletGymGuyWinText:
-	text "Nice battle! Keep"
-	line "it up, and you'll"
+	text "Nice battle!"
 
-	para "be the Champ in no"
-	line "time at all!"
+	para "Keep it up, and you'll be the"
+	line "Champ in no time at all!"
 	done
 
 VioletGymGuyFalknerAwayText:
-	text "Hey! You can't"
-	line "challenge Falkner"
-	cont "right now."
+	text "Hey! You can't challenge Falkner"
+	line "right now."
 
-	para "He's in Dark Cave"
-	line "taming an Ursa-"
+	para "He's in Dark Cave taming"
+	line "an Ursaring"
 
-	para "ring that attacked"
-	line "a young trainer."
+	para "that attacked a young trainer."
 
 	para "Come back later."
 	done

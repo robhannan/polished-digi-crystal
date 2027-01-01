@@ -95,17 +95,15 @@ GiovannisCaveRadioScript:
 	iftrue_jumptext GiovannisCaveRadioAfterTimeTravelText
 	jumpthistext
 
-	text "There is a radio"
-	line "that no longer"
-	cont "works…"
+	text "There is a radio that no"
+	line "longer works…"
 	done
 
 GiovannisCaveRadioAfterTimeTravelText:
-	text "You cannot turn on"
-	line "the radio."
+	text "You cannot turn on the radio."
 
-	para "Giovanni must have"
-	line "left it here…"
+	para "Giovanni must have left"
+	line "it here…"
 	done
 
 GiovannisCave_GiovanniStepsBackMovementData:
@@ -152,163 +150,129 @@ GiovannisCave_CelebiFloatsMovementData:
 GiovannisCaveGiovanniIntroText:
 	text "…"
 
-	para "I don't know why"
-	line "you came here,"
+	para "I don't know why you came here,"
+	line "but I have to warn you"
 
-	para "but I have to warn"
-	line "you that this is"
-	cont "no place for kids"
-	cont "like you."
+	para "that this is no place for kids"
+	line "like you."
 
-	para "Lyra: Huh? That's"
-	line "the guy we just"
-
-	para "saw arguing with"
-	line "that boy!"
+	para "Lyra: Huh? That's the guy we"
+	line "just saw arguing with that boy!"
 	done
 
 GiovannisCaveGiovanniMemoriesText:
-	text "You have a certain"
-	line "look…"
+	text "You have a certain look…"
 
 	para "I remember you!"
 
-	para "That kid three"
-	line "years ago kept"
-	cont "ruining our plans,"
+	para "That kid three years ago kept"
+	line "ruining our plans,"
 
-	para "but you caused all"
-	line "our problems in"
-	cont "the first place!"
+	para "but you caused all our problems"
+	line "in the first place!"
 
 	para "…"
 
-	para "I'm on my way to"
-	line "Goldenrod City to"
+	para "I'm on my way to Goldenrod City"
+	line "to answer the call"
 
-	para "answer the call"
-	line "and join my team."
+	para "and join my team."
 
-	para "Are you going to"
-	line "get in my way"
-	cont "again?"
+	para "Are you going to get in my"
+	line "way again?"
 	done
 
 GiovannisCaveLyraQuestionsText:
-	text "Lyra: Three years"
-	line "ago…? Goldenrod"
-	cont "City…?"
+	text "Lyra: Three years ago…?"
+	line "Goldenrod City…?"
 	done
 
 GiovannisCaveLyraRecognizesGiovanniText:
-	text "This is who Team"
-	line "Rocket was trying"
-	cont "to reach!"
+	text "This is who Team Rocket was"
+	line "trying to reach!"
 
-	para "Their boss,"
-	line "Giovanni!"
+	para "Their boss, Giovanni!"
 
-	para "<PLAYER>, when did"
-	line "you meet Giovanni"
-	cont "before…?"
+	para "<PLAYER>, when did you meet"
+	line "Giovanni before…?"
 	done
 
 GiovannisCaveBroadcastText:
-	text "“… …Ahem, we are"
-	line "Team Rocket!"
-	cont "After three years"
-	cont "of preparation, we"
-	cont "have risen again"
-	cont "from the ashes!"
-	cont "Giovanni! Can you"
-	cont "hear? We did it!"
-	cont "Where is our boss?"
-	cont "Is he listening?”"
+	text "“… …Ahem, we are Team Rocket!"
+	line "After three years of"
+	cont "preparation, we have risen"
+	cont "again from the ashes! Giovanni!"
+	cont "Can you hear? We did it! Where"
+	cont "is our boss? Is he listening?”"
 
-	para "Lyra: Team Rocket"
-	line "has occupied the"
+	para "Lyra: Team Rocket has occupied"
+	line "the Radio Tower right now…"
 
-	para "Radio Tower right"
-	line "now…"
-
-	para "You're there, but"
-	line "you're also here…"
+	para "You're there, but you're"
+	line "also here…"
 	done
 
 GiovannisCaveGiovanniIMustGoText:
-	text "Giovanni: My old"
-	line "associates need"
-	cont "me…"
+	text "Giovanni: My old associates"
+	line "need me…"
 
-	para "We will not repeat"
-	line "the failure of"
-	cont "three years ago!"
+	para "We will not repeat the failure of"
+	line "three years ago!"
 
-	para "Team Rocket will"
-	line "be born again!"
+	para "Team Rocket will be born again!"
 
 	para "Lyra: Hah!"
-	line "<PLAYER> already"
-	cont "stopped you!"
+	line "<PLAYER> already stopped you!"
 	cont "…Will stop you."
 
-	para "Will have stopped"
-	line "you…?"
+	para "Will have stopped you…?"
 
-	para "…Traveling through"
-	line "time is confusing!"
+	para "…Traveling through time"
+	line "is confusing!"
 
-	para "Giovanni: Enough"
-	line "chatter! Get out"
-	cont "of my way!"
+	para "Giovanni: Enough chatter! Get"
+	line "out of my way!"
 	done
 
 GiovannisCaveGiovanniBeatenText:
-	text "What in the world"
-	line "are you?"
+	text "What in the world are you?"
 	done
 
 GiovannisCaveGiovanniAfterText:
-	text "Giovanni: How is"
-	line "this possible…?"
+	text "Giovanni: How is this"
+	line "possible…?"
 
-	para "The past three"
-	line "years have been"
-	cont "a waste…?"
+	para "The past three years have been"
+	line "a waste…?"
 
-	para "How can a kid like"
-	line "you manage to"
+	para "How can a kid like you manage"
 
-	para "destroy my dream"
-	line "once again?"
+	para "to destroy my dream once"
+	line "again?"
 	done
 
 GiovannisCaveBroadcastAfterText:
-	text "“… …Hey! Where has"
-	line "Giovanni gone?"
-	cont "I wonder if he is"
-	cont "listening to our"
-	cont "broadcast… …”"
+	text "“… …Hey! Where has Giovanni"
+	line "gone?"
+	cont "I wonder if he is listening to"
+	cont "our broadcast… …”"
 	done
 
 GiovannisCaveLyraFeelsSorryText:
-	text "Lyra: They keep"
-	line "calling for their"
-	cont "boss."
+	text "Lyra: They keep calling for"
+	line "their boss."
 
-	para "I feel sorry they"
-	line "don't know he's not"
-	cont "coming."
+	para "I feel sorry they don't know he's"
+	line "not coming."
 
-	para "But right now,"
-	line "<PLAYER>, you must"
-	cont "be defeating them!"
+	para "But right now, <PLAYER>, you"
+	line "must be defeating them!"
 	done
 
 GiovannisCaveLyraWantsToLeaveText:
-	text "Lyra: Not again…!"
-	line "I've had enough!"
+	text "Lyra: Not again…! I've had"
+	line "enough!"
 
-	para "Please let us go"
-	line "back to our time!"
+	para "Please let us go back to"
+	line "our time!"
 	done

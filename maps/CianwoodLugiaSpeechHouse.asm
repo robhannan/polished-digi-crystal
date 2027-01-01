@@ -31,61 +31,45 @@ CianwoodHouseBlackBeltScript:
 	jumpopenedtext CianwoodHouseBlackBeltText2
 
 CianwoodHouseBlackBeltText1:
-	text "I went to the Gym"
-	line "wearing this vest,"
-	cont "but was laughed"
+	text "I went to the Gym wearing"
+	line "this vest,"
 
-	para "out of the build-"
-	line "ing! I can't wear"
-	cont "it there again,"
+	para "but was laughed out of"
+	line "the building!"
 
-	para "so you might as"
-	line "well have it."
+	para "I can't wear it there again, so"
+	line "you might as well have it."
 	done
 
 CianwoodHouseBlackBeltText2:
-	text "Right. I'm gonna"
-	line "train hard and"
-
-	para "earn my spot in"
-	line "the Gym!"
+	text "Right. I'm gonna train hard and"
+	line "earn my spot in the Gym!"
 	done
 
 CianwoodLugiaSpeechHouseTeacherText:
-	text "You came from"
-	line "Olivine?"
+	text "You came from Olivine?"
 
-	para "Do you remember"
-	line "the four islands"
-	cont "along the way?"
+	para "Do you remember the four"
+	line "islands along the way?"
 
-	para "I heard that a"
-	line "mythical sea crea-"
-	cont "ture is hiding in"
-	cont "them."
+	para "I heard that a mythical sea"
+	line "creature is hiding in them."
 	done
 
 CianwoodLugiaSpeechHouseLassText:
-	text "I heard that you"
-	line "can only see it if"
+	text "I heard that you can only see it"
+	line "if you have a Silver Wing."
 
-	para "you have a Silver"
-	line "Wing."
-
-	para "It must have the"
-	line "same scent as the"
-	cont "creature."
+	para "It must have the same scent as"
+	line "the creature."
 	done
 
 CianwoodLugiaSpeechHouseTwinText:
-	text "I've heard that"
-	line "the whirlpools"
+	text "I've heard that the whirlpools"
+	line "around the islands are caused"
 
-	para "around the islands"
-	line "are caused by the"
-	cont "sea creature."
+	para "by the sea creature."
 
-	para "You might need a"
-	line "special move to"
-	cont "get past them."
+	para "You might need a special move"
+	line "to get past them."
 	done

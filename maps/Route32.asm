@@ -129,82 +129,64 @@ Route32CooltrainerMTrigger:
 	jumpthisopenedtext
 
 .AfterText2:
-	text "Your experiences"
-	line "in Violet City"
+	text "Your experiences in Violet City"
+	line "should be useful"
 
-	para "should be useful"
-	line "for your journey."
+	para "for your journey."
 	done
 
 .IntroText:
-	text "You have some good"
-	line "#mon there."
+	text "You have some good #mon"
+	line "there."
 
-	para "It must be from"
-	line "the training you"
+	para "It must be from the training you"
+	line "gave them around Violet City."
 
-	para "gave them around"
-	line "Violet City."
+	para "You should have no trouble"
+	line "beating all"
 
-	para "You should have no"
-	line "trouble beating"
+	para "the trainers on this route."
 
-	para "all the trainers"
-	line "on this route."
-
-	para "If you can do"
-	line "that, I'll face you"
-	cont "myself."
+	para "If you can do that, I'll face"
+	line "you myself."
 	done
 
 .QuestionText:
-	text "It looks like you"
-	line "beat everyone else"
-	cont "here."
+	text "It looks like you beat everyone"
+	line "else here."
 
-	para "Your training at"
-	line "the Gym must have"
+	para "Your training at the Gym must"
+	line "have been especially helpful."
 
-	para "been especially"
-	line "helpful."
+	para "I, too, have a Zephyr Badge."
 
-	para "I, too, have a"
-	line "Zephyr Badge."
-
-	para "Will you battle"
-	line "with me?"
+	para "Will you battle with me?"
 	done
 
 .RefusedText:
-	text "So you would ra-"
-	line "ther journey on…"
+	text "So you would rather journey on…"
 	done
 
 .SeenText:
-	text "My training in"
-	line "Sprout Tower over-"
-	cont "came even Falkner."
+	text "My training in Sprout Tower"
+	line "overcame even Falkner."
 
-	para "Let's see how you"
-	line "compare!"
+	para "Let's see how you compare!"
 	done
 
 .BeatenText:
-	text "My team was up-"
-	line "rooted!"
+	text "My team was uprooted!"
 	done
 
 .AfterText1:
-	text "Your training was"
-	line "superior to mine."
+	text "Your training was superior"
+	line "to mine."
 
-	para "As a souvenir of"
-	line "our battle, take"
-	cont "this."
+	para "As a souvenir of our battle,"
+	line "take this."
 
-	para "It increases the"
-	line "power of Grass-"
-	cont "type moves."
+	para "It increases the power of"
+	line "Grass-type moves."
 	done
 
 Route32CooltrainerMStopsYou:
@@ -309,51 +291,41 @@ Route32LyraIntroducesHiddenGrottoesMainScript:
 	text "<PLAYER>!"
 	line "Hi there!"
 
-	para "Prof.Elm said his"
-	line "aide was deliver-"
-	cont "ing an Egg to you."
+	para "Prof.Elm said his aide was"
+	line "delivering an Egg to you."
 	done
 
 .NoEggText:
-	text "Be sure to carry"
-	line "it with you."
+	text "Be sure to carry it with you."
 
-	para "I'm so curious"
-	line "what #mon it"
-	cont "could be!"
+	para "I'm so curious what #mon it"
+	line "could be!"
 	done
 
 .HaveEggText:
-	text "Oh good! You're"
-	line "carrying it just"
-	cont "like he wanted."
+	text "Oh good! You're carrying it just"
+	line "like he wanted."
 
-	para "I'm so curious"
-	line "what #mon it"
-	cont "could be!"
+	para "I'm so curious what #mon it"
+	line "could be!"
 	done
 
 .HatchedEggText:
-	text "…What? You already"
-	line "hatched it?"
+	text "…What? You already hatched it?"
 
-	para "Oh my gosh! So it"
-	line "was a Demiveemon!"
-	cont "They're so rare!"
+	para "Oh my gosh! So it was a"
+	line "Demiveemon! They're so rare!"
 
-	para "You should show"
-	line "it to Prof.Elm"
+	para "You should show it to Prof.Elm"
 
-	para "while you're not"
-	line "too far from home!"
+	para "while you're not too far"
+	line "from home!"
 	done
 
 .QuestionText:
-	text "<PLAYER>, did you"
-	line "hear that?"
+	text "<PLAYER>, did you hear that?"
 
-	para "It came from some-"
-	line "where nearby…"
+	para "It came from somewhere nearby…"
 	done
 
 .LookAroundMovement:
@@ -390,33 +362,24 @@ Route32LyraIntroducesHiddenGrottoesOutroScript:
 
 .GrottoText:
 	text "Here it is!"
-	line "There's a gap in"
-	cont "the trees!"
+	line "There's a gap in the trees!"
 
-	para "I've heard of these"
-	line "places before."
+	para "I've heard of these places"
+	line "before."
 
-	para "It's a Hidden"
-	line "Grotto!"
+	para "It's a Hidden Grotto!"
 
-	para "Hidden Grottoes"
-	line "are found among"
-	cont "trees and cliff-"
-	cont "sides."
+	para "Hidden Grottoes are found"
+	line "among trees and cliffsides."
 
-	para "Some amazing #-"
-	line "mon might be"
-	cont "hiding in there!"
+	para "Some amazing #mon might be"
+	line "hiding in there!"
 
-	para "I wish I had time"
-	line "to look around,"
+	para "I wish I had time to look"
+	line "around, but I have things to do."
 
-	para "but I have things"
-	line "to do."
-
-	para "<PLAYER>, keep an"
-	line "eye out for more"
-	cont "Hidden Grottoes!"
+	para "<PLAYER>, keep an eye out for"
+	line "more Hidden Grottoes!"
 	done
 
 .LeaveMovement1:
@@ -447,16 +410,15 @@ _OfferToSellSlowpokeTail:
 	iffalsefwd .refused
 	jumpthisopenedtext
 
-	text "Tch! I thought"
-	line "kids these days"
-	cont "were loaded…"
+	text "Tch! I thought kids these days"
+	line "were loaded…"
 	done
 
 .refused
 	jumpthisopenedtext
 
-	text "You don't want it?"
-	line "Then scram. Shoo!"
+	text "You don't want it? Then"
+	line "scram. Shoo!"
 	done
 
 Route32RoarTMGuyScript:
@@ -474,19 +436,15 @@ Route32RoarTMGuyScript:
 GenericTrainerCamperRoland:
 	generictrainer CAMPER, ROLAND, EVENT_BEAT_CAMPER_ROLAND, CamperRolandSeenText, CamperRolandBeatenText
 
-	text "If you don't want"
-	line "to battle, just"
-	cont "avoid eye contact."
+	text "If you don't want to battle, just"
+	line "avoid eye contact."
 	done
 
 GenericTrainerFisherJustin:
 	generictrainer FISHER, JUSTIN, EVENT_BEAT_FISHER_JUSTIN, FisherJustinSeenText, FisherJustinBeatenText
 
-	text "Calm, collected…"
-	line "The essence of"
-
-	para "fishing and #-"
-	line "mon is the same."
+	text "Calm, collected… The essence of"
+	line "fishing and #mon is the same."
 	done
 
 TrainerFisherRalph1:
@@ -582,14 +540,11 @@ TrainerFisherRalph1:
 .Swarm:
 	jumpthisopenedtext
 
-	text "One, two, three…"
-	line "Muahahaha, what a"
+	text "One, two, three… Muahahaha,"
+	line "what a great haul!"
 
-	para "great haul!"
-	line "I'm done! Go ahead"
-
-	para "and catch as many"
-	line "as you can, kid!"
+	para "I'm done! Go ahead and catch as"
+	line "many as you can, kid!"
 	done
 
 .NumberAccepted:
@@ -604,11 +559,8 @@ TrainerFisherRalph1:
 GenericTrainerFisherHenry:
 	generictrainer FISHER, HENRY, EVENT_BEAT_FISHER_HENRY, FisherHenrySeenText, FisherHenryBeatenText
 
-	text "Freshly caught"
-	line "#mon are no"
-
-	para "match for properly"
-	line "raised ones."
+	text "Freshly caught #mon are no"
+	line "match for properly raised ones."
 	done
 
 TrainerPicnickerLiz1:
@@ -711,28 +663,25 @@ TrainerPicnickerLiz1:
 GenericTrainerYoungsterAlbert:
 	generictrainer YOUNGSTER, ALBERT, EVENT_BEAT_YOUNGSTER_ALBERT, YoungsterAlbertSeenText, YoungsterAlbertBeatenText
 
-	text "I'm going to try"
-	line "to be the best"
-	cont "with my favorites."
+	text "I'm going to try to be the best"
+	line "with my favorites."
 
-	para "I'm not using the"
-	line "same tough #mon"
-	cont "as everyone else."
+	para "I'm not using the same tough"
+	line "#mon as everyone else."
 	done
 
 GenericTrainerYoungsterGordon:
 	generictrainer YOUNGSTER, GORDON, EVENT_BEAT_YOUNGSTER_GORDON, YoungsterGordonSeenText, YoungsterGordonBeatenText
 
-	text "The grass is full"
-	line "of clingy things."
+	text "The grass is full of clingy"
+	line "things."
 	done
 
 GenericTrainerBird_keeperPeter:
 	generictrainer BIRD_KEEPER, PETER, EVENT_BEAT_BIRD_KEEPER_PETER, Bird_keeperPeterSeenText, Bird_keeperPeterBeatenText
 
-	text "I should train"
-	line "again at the Gym"
-	cont "in Violet City."
+	text "I should train again at the Gym"
+	line "in Violet City."
 	done
 
 FriedaScript:
@@ -754,27 +703,23 @@ FriedaScript:
 	setevent EVENT_GOT_POISON_BARB_FROM_FRIEDA
 	jumpthisopenedtext
 
-	text "Frieda: Give it to"
-	line "a #mon that has"
-	cont "Poison-type moves."
+	text "Frieda: Give it to a #mon that"
+	line "has Poison-type moves."
 
 	para "Oh!"
 
 	para "It's wicked!"
 
-	para "You'll be shocked"
-	line "how good it makes"
-	cont "Poison moves!"
+	para "You'll be shocked how good it"
+	line "makes Poison moves!"
 	done
 
 .NotFriday:
 	jumpthistextfaceplayer
 
-	text "Frieda: Isn't it"
-	line "Friday today?"
+	text "Frieda: Isn't it Friday today?"
 
-	para "It's so boring"
-	line "when it's not!"
+	para "It's so boring when it's not!"
 	done
 
 Movement_Route32CooltrainerMPushesYouBackToViolet:
@@ -794,40 +739,31 @@ Route32CooltrainerMText_WhatsTheHurry:
 
 Route32CooltrainerMText_AideIsWaiting:
 	text "<PLAYER>, right?"
-	line "Some guy wearing"
 
-	para "glasses was look-"
-	line "ing for you."
+	para "Some guy wearing glasses was"
+	line "looking for you."
 
-	para "See for yourself."
-	line "He's waiting for"
-
-	para "you at the #mon"
-	line "Center."
+	para "See for yourself. He's waiting"
+	line "for you at the #mon Center."
 	done
 
 Route32CooltrainerMText_VioletGym:
-	text "Have you gone to"
-	line "the #mon Gym?"
+	text "Have you gone to the #mon"
+	line "Gym?"
 
-	para "You can test your"
-	line "#mon and your-"
-	cont "self there."
+	para "You can test your #mon and"
+	line "yourself there."
 
-	para "It's a rite of"
-	line "passage for all"
-	cont "trainers!"
+	para "It's a rite of passage for"
+	line "all trainers!"
 	done
 
 Text_MillionDollarSlowpokeTail:
-	text "How would you like"
-	line "to have this"
+	text "How would you like to have this"
+	line "tasty, nutritious OtamamonTail?"
 
-	para "tasty, nutritious"
-	line "OtamamonTail?"
-
-	para "For you right now,"
-	line "just ¥10,000,000!"
+	para "For you right now, just"
+	line "¥10,000,000!"
 
 	para "You'll want this!"
 	done
@@ -837,8 +773,7 @@ Text_MillionDollarSlowpokeTail:
 FisherJustinSeenText:
 	text "Whoa!"
 
-	para "You made me lose"
-	line "that fish!"
+	para "You made me lose that fish!"
 	done
 
 FisherJustinBeatenText:
@@ -846,31 +781,25 @@ FisherJustinBeatenText:
 	done
 
 FisherRalph1SeenText:
-	text "I'm really good at"
-	line "both fishing and"
-	cont "#mon."
+	text "I'm really good at both fishing"
+	line "and #mon."
 
-	para "I'm not about to"
-	line "lose to any kid!"
+	para "I'm not about to lose to any kid!"
 	done
 
 FisherRalph1BeatenText:
-	text "Tch! I tried to"
-	line "rush things…"
+	text "Tch! I tried to rush things…"
 	done
 
 FisherRalphAfterText:
-	text "Fishing is a life-"
-	line "long passion."
+	text "Fishing is a lifelong passion."
 
-	para "#mon are life-"
-	line "long friends!"
+	para "#mon are lifelong friends!"
 	done
 
 
 FisherHenrySeenText:
-	text "My #mon?"
-	line "Freshly caught!"
+	text "My #mon? Freshly caught!"
 	done
 
 FisherHenryBeatenText:
@@ -878,11 +807,11 @@ FisherHenryBeatenText:
 	done
 
 YoungsterAlbertSeenText:
-	text "I haven't seen you"
-	line "around before."
+	text "I haven't seen you around"
+	line "before."
 
-	para "So you think you"
-	line "are pretty tough?"
+	para "So you think you are pretty"
+	line "tough?"
 	done
 
 YoungsterAlbertBeatenText:
@@ -890,17 +819,14 @@ YoungsterAlbertBeatenText:
 	done
 
 YoungsterGordonSeenText:
-	text "I found some good"
-	line "#mon in the"
-	cont "grass!"
+	text "I found some good #mon in"
+	line "the grass!"
 
-	para "I think they'll do"
-	line "it for me!"
+	para "I think they'll do it for me!"
 	done
 
 YoungsterGordonBeatenText:
-	text "Darn. I thought I"
-	line "could win."
+	text "Darn. I thought I could win."
 	done
 
 CamperRolandSeenText:
@@ -909,95 +835,83 @@ CamperRolandSeenText:
 	done
 
 CamperRolandBeatenText:
-	text "Hmmm. This is"
-	line "disappointing."
+	text "Hmmm. This is disappointing."
 	done
 
 PicnickerLiz1SeenText:
-	text "Uh-huh. Yeah, and"
-	line "you know…"
+	text "Uh-huh. Yeah, and you know…"
 
 	para "Pardon? Battle?"
 	line "I'm on the phone."
 
-	para "Oh, all right. But"
-	line "make it fast."
+	para "Oh, all right. But make it fast."
 	done
 
 PicnickerLiz1BeatenText:
-	text "Oh! I've got to"
-	line "relieve my anger!"
+	text "Oh! I've got to relieve my anger!"
 	done
 
 PicnickerLiz1AfterText:
-	text "I was having a"
-	line "nice chat too."
+	text "I was having a nice chat too."
 	done
 
 Bird_keeperPeterSeenText:
-	text "That Badge! It's"
-	line "from Violet City!"
+	text "That Badge! It's from Violet"
+	line "City!"
 
 	para "You beat Falkner?"
 	done
 
 Bird_keeperPeterBeatenText:
-	text "I know what my"
-	line "weaknesses are."
+	text "I know what my weaknesses are."
 	done
 
 Text_RoarIntro: ; text > text
 	text "WROOOOAR!"
-	line "PEOPLE RUN WHEN I"
+	line "PEOPLE RUN WHEN I ROAR!"
 
-	para "ROAR! BUT YOU"
-	line "CAME LOOKING!"
+	para "BUT YOU CAME LOOKING!"
 
-	para "THAT PLEASES ME!"
-	line "NOW TAKE THIS!"
+	para "THAT PLEASES ME! NOW"
+	line "TAKE THIS!"
 	done
 
 Text_RoarOutro: ; text > text
 	text "WROOOAR!"
 	line "IT'S ROAR!"
 
-	para "EVEN POKéMON RUN"
-	line "FROM A GOOD ROAR!"
+	para "EVEN POKéMON RUN FROM A"
+	line "GOOD ROAR!"
 	done
 
 MeetFriedaText:
 	text "Frieda: Yahoo!"
 	line "It's Friday!"
 
-	para "I'm Frieda of"
-	line "Friday!"
+	para "I'm Frieda of Friday!"
 
 	para "Nice to meet you!"
 	done
 
 FriedaGivesGiftText:
-	text "Here's a Poison"
-	line "Barb for you!"
+	text "Here's a Poison Barb for you!"
 	done
 
 
 FriedaFridayText:
-	text "Frieda: Hiya! What"
-	line "day do you like?"
+	text "Frieda: Hiya! What day do"
+	line "you like?"
 
-	para "I love Friday. No"
-	line "doubt about it!"
+	para "I love Friday. No doubt about it!"
 
-	para "Don't you think"
-	line "it's great too?"
+	para "Don't you think it's great too?"
 	done
 
 
 Route32SignText:
 	text "Route 32"
 
-	para "Violet City -"
-	line "Azalea Town"
+	para "Violet City - Azalea Town"
 	done
 
 Route32RuinsSignText:
@@ -1013,19 +927,16 @@ Route32UnionCaveSignText:
 Route32AdvancedTips1Text:
 	text "Advanced Tips!"
 
-	para "Items may be found"
-	line "by fishing or by"
-	cont "smashing rocks!"
+	para "Items may be found by fishing"
+	line "or by smashing rocks!"
 	done
 
 Route32AdvancedTips2Text:
 	text "Advanced Tips!"
 
-	para "If you lose a bat-"
-	line "tle with another"
-	cont "trainer, you pay"
+	para "If you lose a battle with"
+	line "another trainer,"
 
-	para "them money based"
-	line "on how many Badges"
-	cont "you own!"
+	para "you pay them money based on"
+	line "how many Badges you own!"
 	done

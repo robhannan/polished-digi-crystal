@@ -13,8 +13,7 @@ AnthonyAnswerPhoneDayText:
 	text " the"
 	line "Hiker here."
 
-	para "Ah, <PLAYER>,"
-	line "right?"
+	para "Ah, <PLAYER>, right?"
 	done
 
 AnthonyAnswerPhoneNiteText:
@@ -23,8 +22,7 @@ AnthonyAnswerPhoneNiteText:
 	text " the"
 	line "Hiker here."
 
-	para "Ah, <PLAYER>, isn't"
-	line "it?"
+	para "Ah, <PLAYER>, isn't it?"
 	done
 
 AnthonyGreetText:
@@ -36,8 +34,7 @@ AnthonyGreetText:
 	done
 
 AnthonyGreetDayText:
-	text "Hey, is this"
-	line "<PLAYER>?"
+	text "Hey, is this <PLAYER>?"
 
 	para "This is "
 	text_ram wStringBuffer3
@@ -45,8 +42,7 @@ AnthonyGreetDayText:
 	done
 
 AnthonyGreetNiteText:
-	text "<PLAYER>, you still"
-	line "awake?"
+	text "<PLAYER>, you still awake?"
 
 	para "This is "
 	text_ram wStringBuffer3
@@ -54,17 +50,14 @@ AnthonyGreetNiteText:
 	done
 
 AnthonyGenericText:
-	text "Are your #mon"
-	line "as feisty as ever?"
+	text "Are your #mon as feisty"
+	line "as ever?"
 
 	para "My "
 	text_ram wStringBuffer4
 	text " and"
-	line "me--we have energy"
+	line "me--we have energy to burn."
 
-	para "to burn. We hike"
-	line "up mountains every"
-
-	para "day to work out"
-	line "all our energy."
+	para "We hike up mountains every day"
+	line "to work out all our energy."
 	done

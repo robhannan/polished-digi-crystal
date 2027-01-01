@@ -136,64 +136,53 @@ MapRuinsofAlphKabutoChamberSignpost4Script:
 	endtext
 
 RuinsOfAlphKabutoChamberReceptionistText:
-	text "Welcome to this"
-	line "chamber."
+	text "Welcome to this chamber."
 
-	para "There are sliding"
-	line "panels that depict"
+	para "There are sliding panels"
 
-	para "a #mon drawn by"
+	para "that depict a #mon drawn by"
 	line "the ancients."
 
-	para "Slide the panels"
-	line "around to form the"
-	cont "picture."
+	para "Slide the panels around to form"
+	line "the picture."
 
-	para "To the right is a"
-	line "description of the"
-	cont "#mon."
+	para "To the right is a description of"
+	line "the #mon."
 
-	para "Scientists in the"
-	line "back are examining"
+	para "Scientists in the back"
+	line "are examining"
 
-	para "some newly found"
-	line "patterns."
+	para "some newly found patterns."
 	done
 
 RuinsOfAlphKabutoChamberScientistCrypticText:
-	text "Recently, strange,"
-	line "cryptic patterns"
-	cont "have appeared."
+	text "Recently, strange, cryptic"
+	line "patterns have appeared."
 
-	para "It's odd. They"
-	line "weren't here a"
-	cont "little while ago…"
+	para "It's odd. They weren't here a"
+	line "little while ago…"
 
-	para "You should take a"
-	line "look at the walls."
+	para "You should take a look at"
+	line "the walls."
 	done
 
 RuinsOfAlphKabutoChamberScientistHoleText:
-	text "Ah! Here's another"
-	line "huge hole!"
+	text "Ah! Here's another huge hole!"
 
-	para "It's big enough to"
-	line "go through!"
+	para "It's big enough to go through!"
 	done
 
 RuinsOfAlphKabutoChamberScientistTremorText:
-	text "That tremor was"
-	line "pretty scary!"
+	text "That tremor was pretty scary!"
 
-	para "But I'm more"
-	line "concerned about"
-	cont "this wall here…"
+	para "But I'm more concerned about"
+	line "this wall here…"
 	done
 
 RuinsOfAlphKabutoChamberDescriptionText:
-	text "A #mon that hid"
-	line "on the sea floor."
+	text "A #mon that hid on the"
+	line "sea floor."
 
-	para "Eyes on its back"
-	line "scanned the area."
+	para "Eyes on its back scanned"
+	line "the area."
 	done

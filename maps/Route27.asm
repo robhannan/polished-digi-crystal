@@ -112,33 +112,27 @@ Route27VeteranfScript:
 	jumpthisopenedtext
 
 .AfterText2:
-	text "Good luck! Say"
-	line "hello to Lance"
-	cont "for me."
+	text "Good luck! Say hello to Lance"
+	line "for me."
 	done
 
 .IntroText:
-	text "Hm! If you're here,"
-	line "then you must be"
+	text "Hm!"
 
-	para "heading for the"
-	line "#mon League."
+	para "If you're here, then you must be"
+	line "heading for the #mon League."
 
-	para "Want to train"
-	line "with me?"
+	para "Want to train with me?"
 
-	para "Then beat everyone"
-	line "else on Routes 26"
-	cont "and 27."
+	para "Then beat everyone else on"
+	line "Routes 26 and 27."
 
-	para "I'll wait for you"
-	line "here."
+	para "I'll wait for you here."
 	done
 
 .QuestionText:
-	text "Hm. You beat the"
-	line "rest faster than"
-	cont "I expected."
+	text "Hm. You beat the rest faster"
+	line "than I expected."
 
 	para "Let's train."
 	done
@@ -149,42 +143,35 @@ Route27VeteranfScript:
 	done
 
 .SeenText:
-	text "My #mon are"
-	line "all wearing"
-	cont "Choice Specs."
+	text "My #mon are all wearing"
+	line "Choice Specs."
 
-	para "They may look"
-	line "weird, but they"
-	cont "are powerful."
+	para "They may look weird, but they"
+	line "are powerful."
 	done
 
 .BeatenText:
-	text "You're ready for"
-	line "the #mon"
-	cont "League, I'm sure!"
+	text "You're ready for the #mon"
+	line "League, I'm sure!"
 	done
 
 .AfterText1:
-	text "Choice Specs will"
-	line "boost a #mon's"
-	cont "Special Attack,"
+	text "Choice Specs will boost a"
+	line "#mon's Special Attack,"
 
-	para "but it can only"
-	line "use one move."
+	para "but it can only use one move."
 
-	para "Take a pair"
-	line "yourself."
+	para "Take a pair yourself."
 	done
 
 GenericTrainerPsychicGilbert:
 	generictrainer PSYCHIC_T, GILBERT, EVENT_BEAT_PSYCHIC_GILBERT, PsychicGilbertSeenText, PsychicGilbertBeatenText
 
-	text "With your skills,"
-	line "you'll do well at"
-	cont "the League."
+	text "With your skills, you'll do well"
+	line "at the League."
 
-	para "That's what my"
-	line "premonition says."
+	para "That's what my premonition"
+	line "says."
 	done
 
 TrainerBird_keeperJose1:
@@ -292,34 +279,26 @@ Bird_keeperJose1Script:
 GenericTrainerCooltrainermBlake:
 	generictrainer COOLTRAINERM, BLAKE, EVENT_BEAT_COOLTRAINERM_BLAKE, CooltrainermBlakeSeenText, CooltrainermBlakeBeatenText
 
-	text "If you prevail on"
-	line "this harsh trek,"
+	text "If you prevail on this harsh"
+	line "trek, the truth will be revealed!"
 
-	para "the truth will be"
-	line "revealed!"
-
-	para "Heh, sorry, I just"
-	line "wanted to say"
-	cont "something cool."
+	para "Heh, sorry, I just wanted to say"
+	line "something cool."
 	done
 
 GenericTrainerAceDuoJakeandbri1:
 	generictrainer ACE_DUO, JAKEANDBRI1, EVENT_BEAT_ACE_DUO_JAKE_AND_BRI, AceDuoJakeandbri1SeenText, AceDuoJakeandbri1BeatenText
 
-	text "Jake: A good"
-	line "trainer can recog-"
-
-	para "nize other good"
-	line "trainers."
+	text "Jake: A good trainer can"
+	line "recognize other good trainers."
 	done
 
 GenericTrainerAceDuoJakeandbri2:
 	generictrainer ACE_DUO, JAKEANDBRI2, EVENT_BEAT_ACE_DUO_JAKE_AND_BRI, AceDuoJakeandbri2SeenText, AceDuoJakeandbri2BeatenText
 
-	text "Bri: Good trainers"
-	line "also know how to"
+	text "Bri: Good trainers also know"
 
-	para "fight alongside"
+	para "how to fight alongside"
 	line "each other."
 	done
 
@@ -411,17 +390,14 @@ CooltrainerfReena1Script:
 GenericTrainerCooltrainerfMegan:
 	generictrainer COOLTRAINERF, MEGAN, EVENT_BEAT_COOLTRAINERF_MEGAN, CooltrainerfMeganSeenText, CooltrainerfMeganBeatenText
 
-	text "I'm checking out"
-	line "pre- and post-"
-	cont "evolution #mon."
+	text "I'm checking out pre- and"
+	line "post-evolution #mon."
 
-	para "Evolution really"
-	line "does make #mon"
-	cont "stronger."
+	para "Evolution really does make"
+	line "#mon stronger."
 
-	para "But evolved forms"
-	line "also learn moves"
-	cont "later on."
+	para "But evolved forms also learn"
+	line "moves later on."
 	done
 
 Route27FisherStepLeftTwiceMovement:
@@ -435,21 +411,18 @@ Route27FisherHeyText:
 	done
 
 Route27FisherText:
-	text "Do you know what"
-	line "you just did?"
+	text "Do you know what you just did?"
 
-	para "You've taken your"
-	line "first step into"
-	cont "Kanto."
+	para "You've taken your first step"
+	line "into Kanto."
 
-	para "Check the Map on"
-	line "your D-Terminal."
+	para "Check the Map on your"
+	line "D-Terminal."
 	done
 
 CooltrainermBlakeSeenText:
-	text "You look pretty"
-	line "strong."
-	cont "Let me battle you!"
+	text "You look pretty strong."
+	line "Let me battle you!"
 	done
 
 CooltrainermBlakeBeatenText: ; text > text
@@ -457,71 +430,59 @@ CooltrainermBlakeBeatenText: ; text > text
 	done
 
 AceDuoJakeandbri1SeenText:
-	text "Jake: Hm? You're"
-	line "good, aren't you?"
+	text "Jake: Hm? You're good,"
+	line "aren't you?"
 	done
 
 AceDuoJakeandbri1BeatenText:
-	text "Jake: Just as I"
-	line "thought!"
+	text "Jake: Just as I thought!"
 	done
 
 AceDuoJakeandbri2SeenText:
-	text "Bri: The two of"
-	line "us together are"
-	cont "unstoppable!"
+	text "Bri: The two of us together"
+	line "are unstoppable!"
 	done
 
 AceDuoJakeandbri2BeatenText:
-	text "Bri: Our teamwork"
-	line "wasn't enough…"
+	text "Bri: Our teamwork wasn't"
+	line "enough…"
 	done
 
 CooltrainerfReena1SeenText:
-	text "You shouldn't"
-	line "underestimate the"
-
-	para "wild #mon in"
-	line "these parts."
+	text "You shouldn't underestimate the"
+	line "wild #mon in these parts."
 	done
 
 CooltrainerfReena1BeatenText:
-	text "Oh! You're much"
-	line "too strong!"
+	text "Oh! You're much too strong!"
 	done
 
 CooltrainerfReenaAfterBattleText:
-	text "You're just a kid,"
-	line "but you're not to"
-
-	para "be underestimated"
-	line "either."
+	text "You're just a kid, but you're not"
+	line "to be underestimated either."
 	done
 
 CooltrainerfMeganSeenText:
-	text "It's rare to see"
-	line "anyone come here."
+	text "It's rare to see anyone"
+	line "come here."
 
-	para "Are you training"
-	line "on your own?"
+	para "Are you training on your own?"
 	done
 
 CooltrainerfMeganBeatenText:
-	text "Oh! You're really"
-	line "strong!"
+	text "Oh! You're really strong!"
 	done
 
 PsychicGilbertSeenText:
 	text "Don't say a thing!"
 
-	para "Let me guess what"
-	line "you're thinking."
+	para "Let me guess what you're"
+	line "thinking."
 
 	para "Mmmmmmm…"
 
-	para "I got it! You're"
-	line "on the #mon"
-	cont "League challenge!"
+	para "I got it! You're on the #mon"
+	line "League challenge!"
 	done
 
 PsychicGilbertBeatenText:
@@ -529,8 +490,7 @@ PsychicGilbertBeatenText:
 	done
 
 Bird_keeperJose1SeenText:
-	text "Tweet! Tweet!"
-	line "Tetweet!"
+	text "Tweet! Tweet! Tetweet!"
 	done
 
 Bird_keeperJose1BeatenText:
@@ -538,11 +498,8 @@ Bird_keeperJose1BeatenText:
 	done
 
 BirdKeeperJose2AfterBattleText:
-	text "Bird Keepers like"
-	line "me mimic bird"
-
-	para "whistles to com-"
-	line "mand #mon."
+	text "Bird Keepers like me mimic bird"
+	line "whistles to command #mon."
 	done
 
 TohjoFallsSignText:

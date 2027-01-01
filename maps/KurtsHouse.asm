@@ -354,11 +354,8 @@ KurtsGranddaughter1:
 	iftrue_jumptext KurtsGranddaughterLonelyText
 	jumpthistext
 
-	text "The Otamamon are"
-	line "gone… Were they"
-
-	para "taken away by bad"
-	line "people?"
+	text "The Otamamon are gone… Were"
+	line "they taken away by bad people?"
 	done
 
 KurtsGranddaughter2:
@@ -386,19 +383,16 @@ PokemonJournalProfWestwoodScript:
 
 	text "#mon Journal"
 
-	para "Special Feature:"
-	line "Prof.Westwood!"
+	para "Special Feature: Prof.Westwood!"
 
-	para "Prof.Westwood V"
-	line "teaches at Celadon"
-	cont "University."
+	para "Prof.Westwood V teaches at"
+	line "Celadon University."
 
-	para "His ancestor's re-"
-	line "search in 1925 led"
+	para "His ancestor's research in"
+	line "1925 led"
 
-	para "to the development"
-	line "of modern #"
-	cont "Balls."
+	para "to the development of modern"
+	line "# Balls."
 	done
 
 KurtsHouseKurtGoAroundPlayerThenExitHouseMovement:
@@ -439,97 +433,76 @@ KurtsHouseStepAwayFromKurt_MovementData:
 KurtsHouseKurtMakingBallsMustWaitText:
 	text "Hm? Who are you?"
 
-	para "<PLAYER>, eh? You"
-	line "want me to make"
-	cont "some Balls?"
+	para "<PLAYER>, eh? You want me to"
+	line "make some Balls?"
 
-	para "Sorry, but that'll"
-	line "have to wait."
+	para "Sorry, but that'll have to wait."
 
-	para "Do you know Team"
-	line "Rocket? Ah, don't"
+	para "Do you know Team Rocket? Ah,"
+	line "don't worry. I'll tell you anyhow."
 
-	para "worry. I'll tell"
-	line "you anyhow."
+	para "Team Rocket's an evil gang that"
+	line "uses #mon"
 
-	para "Team Rocket's an"
-	line "evil gang that"
+	para "for their dirty work."
 
-	para "uses #mon for"
-	line "their dirty work."
+	para "They're supposed to have"
+	line "disbanded three years ago."
 
-	para "They're supposed"
-	line "to have disbanded"
-	cont "three years ago."
+	para "Anyway, they're at the well,"
 
-	para "Anyway, they're at"
-	line "the well, cutting"
-
-	para "off OtamamonTails"
+	para "cutting off OtamamonTails"
 	line "for sale!"
 
-	para "So I'm going to"
-	line "go give them a"
-	cont "lesson in pain!"
+	para "So I'm going to go give them a"
+	line "lesson in pain!"
 
-	para "Hang on, Otamamon!"
-	line "Old Kurt is on his"
-	cont "way!"
+	para "Hang on, Otamamon! Old Kurt is"
+	line "on his way!"
 	done
 
 KurtsHouseKurtHonoredToMakeBallsText:
 	text "Kurt: Hi, <PLAYER>!"
 
-	para "You handled your-"
-	line "self like a real"
-	cont "hero at the well."
+	para "You handled yourself like a real"
+	line "hero at the well."
 
 	para "I like your style!"
 
-	para "I would be honored"
-	line "to make Balls for"
+	para "I would be honored to make"
+	line "Balls for a trainer like you."
 
-	para "a trainer like"
-	line "you."
+	para "But first, you'll need Apricorns."
 
-	para "But first, you'll"
-	line "need Apricorns."
-
-	para "Here, take this"
-	line "Apricorn Box!"
+	para "Here, take this Apricorn Box!"
 	done
 
 KurtsHouseKurtBallsFromApricornsText:
-	text "Kurt: I make Balls"
-	line "from Apricorns."
+	text "Kurt: I make Balls from"
+	line "Apricorns."
 
-	para "Collect them from"
-	line "trees and bring"
-	cont "'em to me."
+	para "Collect them from trees and"
+	line "bring 'em to me."
 
-	para "I'll make Balls"
-	line "out of them."
+	para "I'll make Balls out of them."
 	done
 
 KurtsHouseKurtAskYouHaveAnApricornText:
-	text "Kurt: You have an"
-	line "Apricorn for me?"
+	text "Kurt: You have an Apricorn"
+	line "for me?"
 
-	para "Fine! I'll turn it"
-	line "into a Ball."
+	para "Fine! I'll turn it into a Ball."
 	done
 
 KurtsHouseKurtGetStartedText:
-	text "Kurt: I'll get"
-	line "started right now!"
+	text "Kurt: I'll get started right now!"
 	done
 
 KurtsHouseKurtItWillTakeADayText:
-	text "Kurt: It'll take a"
-	line "while to make you"
+	text "Kurt: It'll take a while to make"
+	line "you a Ball."
 
-	para "a Ball. Come back"
-	line "for it later."
+	para "Come back for it later."
 	done
 
 KurtsHouseKurtThatsALetdownText:
@@ -538,51 +511,43 @@ KurtsHouseKurtThatsALetdownText:
 	done
 
 KurtsHouseKurtDontBotherMeText:
-	text "Kurt: I'm working!"
-	line "Don't bother me!"
+	text "Kurt: I'm working! Don't"
+	line "bother me!"
 	done
 
 KurtsHouseKurtJustFinishedYourBallText:
-	text "Kurt: Ah, <PLAYER>!"
-	line "I just finished"
-	cont "your Ball. Here!"
+	text "Kurt: Ah, <PLAYER>! I just"
+	line "finished your Ball. Here!"
 	done
 
 KurtsHouseKurtTurnedOutGreatText:
-	text "Kurt: That turned"
-	line "out great."
+	text "Kurt: That turned out great."
 
-	para "Try catching"
-	line "#mon with it."
+	para "Try catching #mon with it."
 	done
 
 KurtsHouseKurtGranddaughterHelpingWorkFasterText:
-	text "Kurt: Now that my"
-	line "granddaughter is"
+	text "Kurt: Now that my granddaughter"
+	line "is helping me,"
 
-	para "helping me, I can"
-	line "work much faster."
+	para "I can work much faster."
 	done
 
 KurtsHouseKurtWhatIsThatText:
 	text "Wh-what is that?"
 
-	para "I've never seen"
-	line "one before."
+	para "I've never seen one before."
 
-	para "It looks a lot"
-	line "like a # Ball,"
+	para "It looks a lot like a # Ball,"
 
-	para "but it appears to"
-	line "be something else."
+	para "but it appears to be something"
+	line "else."
 
-	para "Let me check it"
-	line "for you."
+	para "Let me check it for you."
 	done
 
 KurtsHouseKurtImCheckingItNowText:
-	text "I'm checking it"
-	line "now."
+	text "I'm checking it now."
 	done
 
 KurtsHouseKurtAhHaISeeText:
@@ -593,12 +558,11 @@ KurtsHouseKurtAhHaISeeText:
 KurtsHouseKurtThisBallStartedToShakeText:
 	text "<PLAYER>!"
 
-	para "This Ball started"
-	line "to shake while I"
-	cont "was checking it."
+	para "This Ball started to shake while"
+	line "I was checking it."
 
-	para "There must be"
-	line "something to this!"
+	para "There must be something"
+	line "to this!"
 	done
 
 
@@ -608,43 +572,36 @@ KurtsGranddaughterLonelyText:
 	done
 
 KurtsGranddaughterSlowpokeBackText:
-	text "The Otamamon my"
-	line "dad gave me came"
+	text "The Otamamon my dad gave me"
+	line "came back!"
 
-	para "back! Its tail is"
-	line "growing back too!"
+	para "Its tail is growing back too!"
 	done
 
 KurtsGranddaughterDadText:
-	text "Dad works at Silph"
-	line "where he studies"
-	cont "# Balls."
+	text "Dad works at Silph where he"
+	line "studies # Balls."
 
-	para "I have to stay"
-	line "home with Grandpa"
-	cont "and Otamamon."
+	para "I have to stay home with"
+	line "Grandpa and Otamamon."
 	done
 
 KurtsGranddaughterHelpText:
-	text "I get to help"
-	line "Grandpa now!"
+	text "I get to help Grandpa now!"
 
-	para "We'll make good"
-	line "Balls for you, so"
-	cont "please wait!"
+	para "We'll make good Balls for you,"
+	line "so please wait!"
 	done
 
 KurtsGranddaughterFunText:
-	text "It's fun to make"
-	line "Balls!"
+	text "It's fun to make Balls!"
 	done
 
 KurtsGranddaughterGSBallText:
-	text "Grandpa's checking"
-	line "a Ball right now."
+	text "Grandpa's checking a Ball"
+	line "right now."
 
-	para "So I'm waiting"
-	line "till he's done."
+	para "So I'm waiting till he's done."
 	done
 
 KurtsHouseSlowpokeText:
@@ -653,12 +610,10 @@ KurtsHouseSlowpokeText:
 	done
 
 KurtsHouseOakPhotoText:
-	text "…A young Prof."
-	line "Oak?"
+	text "…A young Prof. Oak?"
 	done
 
 KurtsHouseCelebiStatueText:
-	text "It's a statue of"
-	line "the forest's pro-"
-	cont "tector."
+	text "It's a statue of the forest's"
+	line "protector."
 	done

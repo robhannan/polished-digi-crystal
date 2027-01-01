@@ -75,102 +75,84 @@ FuchsiaCitySetUpPaletteSwap:
 	db -1 ; end
 
 FuchsiaCityYoungsterText:
-	text "Why did the"
-	line "Warden leave all"
-	cont "of a sudden?"
+	text "Why did the Warden leave all of"
+	line "a sudden?"
 
-	para "I heard he was"
-	line "running from the"
-	cont "police!"
+	para "I heard he was running from"
+	line "the police!"
 	done
 
 FuchsiaCityPokefanMText:
-	text "Koga's daughter"
-	line "succeeded him as"
+	text "Koga's daughter succeeded him"
 
-	para "the Gym Leader"
-	line "after he joined"
-	cont "the Elite Four."
+	para "as the Gym Leader after he"
+	line "joined the Elite Four."
 	done
 
 FuchsiaCityTeacherText:
-	text "The Safari Game is"
-	line "canceled…"
+	text "The Safari Game is canceled…"
 
-	para "At least the"
-	line "Safari Zone is"
-	cont "still open."
+	para "At least the Safari Zone is"
+	line "still open."
 
-	para "You'll need a"
-	line "strong #mon"
-
-	para "to explore it,"
-	line "though."
+	para "You'll need a strong #mon to"
+	line "explore it, though."
 	done
 
 FuchsiaCityPokefanFText:
-	text "When the Safari"
-	line "Zone Warden left,"
+	text "When the Safari Zone Warden"
+	line "left,"
 
-	para "the community kept"
-	line "maintaining the"
-	cont "zoo exhibits."
+	para "the community kept maintaining"
+	line "the zoo exhibits."
 
-	para "We even converted"
-	line "his old office"
-	cont "into an aquarium!"
+	para "We even converted his old office"
+	line "into an aquarium!"
 	done
 
 FuchsiaCitySignText:
 	text "Fuchsia City"
 
-	para "Behold! It's"
-	line "Passion Pink!"
+	para "Behold! It's Passion Pink!"
 	done
 
 FuchsiaGymSignText:
-	text "Fuchsia City"
-	line "#mon Gym"
-	cont "Leader: Janine"
+	text "Fuchsia City #mon Gym"
+	line "Leader: Janine"
 
-	para "The Poisonous"
-	line "Ninja Master"
+	para "The Poisonous Ninja Master"
 	done
 
 FuchsiaZooSignText:
 	text "Fuchsia Zoo"
 
-	para "Featuring the"
-	line "#mon of the"
-	cont "Safari Zone"
+	para "Featuring the #mon of the"
+	line "Safari Zone"
 	done
 
 FuchsiaAquariumSignText:
 	text "Fuchsia Aquarium"
 
-	para "See the wonders"
-	line "of water #mon!"
+	para "See the wonders of water"
+	line "#mon!"
 	done
 
 WardensHomeSignText:
-	text "Safari Zone"
-	line "Warden's Home"
+	text "Safari Zone Warden's Home"
 	done
 
 SafariZoneClosedSignText:
-	text "The Warden is"
-	line "unavailable."
+	text "The Warden is unavailable."
 
-	para "Therefore, the"
-	line "Safari Game is"
-	cont "canceled."
+	para "Therefore, the Safari Game"
+	line "is canceled."
 	done
 
 NoLitteringSignText:
 	text "No littering."
 
-	para "Please take your"
-	line "waste with you."
+	para "Please take your waste"
+	line "with you."
 	done
 
 FuchsiaCityZooDratiniSign:
@@ -187,9 +169,8 @@ FuchsiaCityZooDratiniSign:
 .DratiniText:
 	text "Name: Dratini"
 
-	para "It lurks under-"
-	line "water as its life"
-	cont "energy builds up."
+	para "It lurks underwater as its life"
+	line "energy builds up."
 	done
 
 FuchsiaCityZooAquilamonSign:
@@ -206,11 +187,10 @@ FuchsiaCityZooAquilamonSign:
 .AquilamonText:
 	text "Name: Aquilamon"
 
-	para "It dives at its"
-	line "prey with both of"
+	para "It dives at its prey with both"
 
-	para "its huge horns"
-	line "pointed forward."
+	para "of its huge horns pointed"
+	line "forward."
 	done
 
 FuchsiaCityZooTaurosSign:
@@ -264,11 +244,11 @@ FuchsiaCityZooTaurosSign:
 .TaurosText:
 	text "Name: Tauros"
 
-	para "This wild bull has"
-	line "been domesticated"
+	para "This wild bull has been"
+	line "domesticated"
 
-	para "into a variety of"
-	line "different breeds."
+	para "into a variety of different"
+	line "breeds."
 	done
 
 FuchsiaCityZooChanseySign:
@@ -285,13 +265,11 @@ FuchsiaCityZooChanseySign:
 .ChanseyText:
 	text "Name: Eater"
 
-	para "It walks carefully"
-	line "to prevent its"
-	cont "egg from breaking."
+	para "It walks carefully to prevent its"
+	line "egg from breaking."
 
-	para "However, it is"
-	line "extremely fast at"
-	cont "running away."
+	para "However, it is extremely fast at"
+	line "running away."
 	done
 
 FuchsiaCityZooSlowpokeSign:
@@ -308,11 +286,8 @@ FuchsiaCityZooSlowpokeSign:
 .SlowpokeText:
 	text "Name: Otamamon"
 
-	para "It is content to"
-	line "loll about without"
-
-	para "worrying about"
-	line "the time."
+	para "It is content to loll about"
+	line "without worrying about the time."
 	done
 
 FuchsiaCityZooLaprasSign:
@@ -329,19 +304,15 @@ FuchsiaCityZooLaprasSign:
 .LaprasText:
 	text "Name: Seadramon"
 
-	para "This “king of the"
-	line "seas” is able to"
+	para "This “king of the seas” is able"
+	line "to understand human speech"
 
-	para "understand human"
-	line "speech and is very"
-	cont "intelligent."
+	para "and is very intelligent."
 	done
 
 FuchsiaCityCarefulSwimmingSignText:
-	text "Please be careful"
-	line "if you are swim-"
-	cont "ming to Seafoam"
-	cont "Islands."
+	text "Please be careful if you are"
+	line "swimming to Seafoam Islands."
 
 	para "Fuchsia Police"
 	done

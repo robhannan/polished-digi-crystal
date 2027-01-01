@@ -82,9 +82,8 @@ BellchimeTrailPanUpTrigger:
 TinTowerSignText:
 	text "Bell Tower"
 
-	para "A legendary #-"
-	line "mon is said to"
-	cont "roost here."
+	para "A legendary #mon is said to"
+	line "roost here."
 	done
 
 BellchimeTrailValerieScript:
@@ -162,43 +161,34 @@ BellchimeTrailValerieScript:
 	sjump .Depart
 
 .IntroText:
-	text "If it isn't the"
-	line "trainer who faced"
-	cont "Baihumon…"
+	text "If it isn't the trainer who"
+	line "faced Baihumon…"
 
 	para "I am Valerie."
-	line "I come to this"
 
-	para "trail to be"
-	line "captivated by its"
-	cont "beauty."
+	para "I come to this trail to be"
+	line "captivated by its beauty."
 
-	para "Today I was for-"
-	line "tunate enough to"
+	para "Today I was fortunate enough"
 
-	para "witness your"
-	line "battle with a"
-	cont "legend…"
+	para "to witness your battle with"
+	line "a legend…"
 
-	para "I would love to"
-	line "contend with one"
+	para "I would love to contend"
+	line "with one"
 
-	para "who caught the eye"
-	line "of a legendary"
-	cont "#mon."
+	para "who caught the eye of a"
+	line "legendary #mon."
 	done
 
 .BattleText:
-	text "Valerie: I train"
-	line "the elusive Fairy"
-	cont "type."
+	text "Valerie: I train the elusive"
+	line "Fairy type."
 
-	para "They appear frail"
-	line "and delicate, but"
-	cont "they are strong."
+	para "They appear frail and delicate,"
+	line "but they are strong."
 
-	para "Will you battle"
-	line "with me?"
+	para "Will you battle with me?"
 	done
 
 .RefusedText:
@@ -206,103 +196,76 @@ BellchimeTrailValerieScript:
 	done
 
 .AcceptedText:
-	text "Valerie: I hope"
-	line "our battle will"
-
-	para "prove entertaining"
-	line "to you."
+	text "Valerie: I hope our battle will"
+	line "prove entertaining to you."
 	done
 
 .BeatenText:
-	text "I hope the sun is"
-	line "shining tomorrow…"
+	text "I hope the sun is shining"
+	line "tomorrow…"
 
-	para "That would be"
-	line "reason enough to"
-	cont "smile."
+	para "That would be reason enough"
+	line "to smile."
 	done
 
 .RewardText:
-	text "Valerie: Yes… that"
-	line "was a fine battle."
+	text "Valerie: Yes… that was a"
+	line "fine battle."
 
-	para "I shall reward you"
-	line "for this great"
-	cont "victory."
+	para "I shall reward you for this"
+	line "great victory."
 
-	para "Please consider"
-	line "this as a personal"
-	cont "gift from me."
+	para "Please consider this as a"
+	line "personal gift from me."
 	done
 
 .FarewellText:
-	text "Valerie: Oh? My,"
-	line "what a curious"
-	cont "feeling…"
+	text "Valerie: Oh? My, what a"
+	line "curious feeling…"
 
-	para "I can't seem to"
-	line "recall which move"
+	para "I can't seem to recall which"
+	line "move is contained in that TM."
 
-	para "is contained in"
-	line "that TM."
+	para "I hope you might forgive me."
 
-	para "I hope you might"
-	line "forgive me."
+	para "That was truly a captivating"
+	line "battle."
 
-	para "That was truly a"
-	line "captivating"
-	cont "battle."
+	para "I might just be captivated"
+	line "by you."
 
-	para "I might just be"
-	line "captivated by you."
-
-	para "Until we meet"
-	line "again, farewell."
+	para "Until we meet again, farewell."
 	done
 
 .RematchText:
-	text "Valerie: Oh, if it"
-	line "isn't my young"
-	cont "trainer…"
+	text "Valerie: Oh, if it isn't my"
+	line "young trainer…"
 
-	para "It is lovely to"
-	line "meet you again"
-	cont "like this."
+	para "It is lovely to meet you again"
+	line "like this."
 
-	para "Then I suppose you"
-	line "have earned your-"
+	para "Then I suppose you have earned"
+	line "yourself the right to a battle."
 
-	para "self the right to"
-	line "a battle."
+	para "The elusive Fairy may appear"
+	line "frail as the breeze and delicate"
 
-	para "The elusive Fairy"
-	line "may appear frail"
-
-	para "as the breeze and"
-	line "delicate as a"
-
-	para "bloom, but it is"
-	line "strong."
+	para "as a bloom, but it is strong."
 	done
 
 .RematchBeatenText:
-	text "I hope that you"
-	line "will find things"
-
-	para "worth smiling"
-	line "about tomorrow…"
+	text "I hope that you will find things"
+	line "worth smiling about tomorrow…"
 	done
 
 .RematchFarewellText:
-	text "That was truly a"
-	line "captivating"
-	cont "battle."
+	text "That was truly a captivating"
+	line "battle."
 
-	para "I might just be"
-	line "captivated by you."
+	para "I might just be captivated"
+	line "by you."
 
-	para "Until we meet"
-	line "again, farewell."
+	para "Until we meet again, farewell."
 	done
 
 .ValerieGoesAroundMovement:

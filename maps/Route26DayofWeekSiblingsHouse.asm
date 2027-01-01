@@ -28,23 +28,19 @@ DayOfWeekSiblingsHousePokedexScript:
 	endtext
 
 DayOfWeekSiblingsHousePokedexText1:
-	text "There's something"
-	line "written here."
+	text "There's something written here."
 
 	para "Read it?"
 	done
 
 DayOfWeekSiblingsHousePokedexText2:
-	text "To my brothers and"
-	line "sisters:"
+	text "To my brothers and sisters:"
 
-	para "We take pride in"
-	line "serving #mon"
-	cont "trainers."
+	para "We take pride in serving"
+	line "#mon trainers."
 
-	para "When trainers talk"
-	line "to you, give them"
-	cont "something useful."
+	para "When trainers talk to you, give"
+	line "them something useful."
 
 	para "Love,"
 	line "Monica"

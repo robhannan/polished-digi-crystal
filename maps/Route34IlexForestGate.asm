@@ -69,11 +69,8 @@ Route34IlexForestGateTeacherScript:
 Route34IlexForestGateTeacher_GotSweetScent:
 	text "It's False Swipe."
 
-	para "It won't knock"
-	line "out wild #mon,"
-
-	para "so they'll be"
-	line "easier to catch."
+	para "It won't knock out wild #mon,"
+	line "so they'll be easier to catch."
 	done
 
 Route34IlexForestGateTeacherBlocksPlayerMovement:
@@ -87,24 +84,20 @@ Route34IlexForestGateTeacherReturnsMovement:
 	step_end
 
 Route34IlexForestGateTeacherText:
-	text "Oh, hello. You're"
-	line "filling up a"
-	cont "Digivice?"
+	text "Oh, hello. You're filling up"
+	line "a Digivice?"
 
-	para "It must be hard to"
-	line "catch all those"
-	cont "#mon."
+	para "It must be hard to catch all"
+	line "those #mon."
 
-	para "Here, take this"
-	line "TM."
+	para "Here, take this TM."
 	done
 
 Route34IlexForestGateTeacher_ForestIsRestless:
-	text "Something's wrong"
-	line "in Ilex Forest…"
+	text "Something's wrong in Ilex"
+	line "Forest…"
 
-	para "You should stay"
-	line "away right now."
+	para "You should stay away right now."
 	done
 
 Route34IlexForestGateHeracrossText:
@@ -112,15 +105,12 @@ Route34IlexForestGateHeracrossText:
 	done
 
 Route34IlexForestGateLassText:
-	text "Did you see the"
-	line "shrine honoring"
-	cont "the protector?"
+	text "Did you see the shrine honoring"
+	line "the protector?"
 
-	para "It watches over"
-	line "the Forest from"
-	cont "across time."
+	para "It watches over the Forest from"
+	line "across time."
 
-	para "I think that it"
-	line "must be a Grass-"
-	cont "type #mon."
+	para "I think that it must be a"
+	line "Grass-type #mon."
 	done

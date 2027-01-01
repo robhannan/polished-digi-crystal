@@ -62,9 +62,8 @@ LoreleiAfterScript:
 	promptbutton
 	jumpthisopenedtext
 
-	text "If you do beat"
-	line "them, meet me here"
-	cont "for a rematch."
+	text "If you do beat them, meet me"
+	line "here for a rematch."
 	done
 
 LoreleiRematchScript:
@@ -101,21 +100,17 @@ LoreleiGiveIcyRock:
 	jumpthisopenedtext
 
 LoreleiRematchAfterText:
-	text "Your journey isn't"
-	line "over, you know."
+	text "Your journey isn't over,"
+	line "you know."
 
-	para "You can earn more"
-	line "Badges in Kanto,"
+	para "You can earn more Badges"
+	line "in Kanto,"
 
-	para "catch new species"
-	line "of #mon,"
+	para "catch new species of #mon,"
+	line "improve yourself and your team."
 
-	para "improve yourself"
-	line "and your team."
-
-	para "Becoming a"
-	line "#mon master is"
-	cont "a life's work."
+	para "Becoming a #mon master is a"
+	line "life's work."
 	done
 
 LoreleiReintroductionScript:
@@ -124,112 +119,89 @@ LoreleiReintroductionScript:
 	sjump LoreleiAfterRematchIntroScript
 
 Text_IcePathB3FIceRock:
-	text "The boulder is"
-	line "coated with ice."
+	text "The boulder is coated with ice."
 
-	para "It is bone-chill-"
-	line "ing to touch."
+	para "It is bone-chilling to touch."
 	done
 
 LoreleiIntroText:
-	text "Lorelei: Hello"
-	line "there, trainer."
-	cont "I am Lorelei."
+	text "Lorelei: Hello there, trainer."
+	line "I am Lorelei."
 
-	para "See that icy rock"
-	line "over there?"
+	para "See that icy rock over there?"
 
-	para "It emits an energy"
-	line "I've never seen in"
-	cont "Kanto."
+	para "It emits an energy I've never"
+	line "seen in Kanto."
 
-	para "As an expert on"
-	line "Ice-type #mon,"
-	cont "I had to investi-"
-	cont "gate it."
+	para "As an expert on Ice-type"
+	line "#mon, I had to investigate it."
 
-	para "And what are you"
-	line "doing here?"
+	para "And what are you doing here?"
 	done
 
 LoreleiAfterIntroText:
-	text "Lorelei: You're"
-	line "taking the #mon"
+	text "Lorelei: You're taking the"
+	line "#mon League challenge."
 
-	para "League challenge."
-	line "I see."
-	cont "How ironic."
+	para "I see."
+	line "How ironic."
 
-	para "Why don't I test"
-	line "your skill?"
+	para "Why don't I test your skill?"
 	done
 
 LoreleiNoBattleText:
-	text "If you can't face"
-	line "me, you'll never"
+	text "If you can't face me,"
 
-	para "be able to beat"
+	para "you'll never be able to beat"
 	line "the Champion."
 	done
 
 LoreleiSeenText:
-	text "Hahaha! Get ready"
-	line "to be frozen"
-	cont "solid!"
+	text "Hahaha! Get ready to be"
+	line "frozen solid!"
 	done
 
 LoreleiBeatenText:
-	text "You're better than"
-	line "I thought!"
+	text "You're better than I thought!"
 	done
 
 LoreleiRewardText:
-	text "You know how to"
-	line "handle Ice-type"
-	cont "#mon."
+	text "You know how to handle"
+	line "Ice-type #mon."
 
-	para "Then you can use"
-	line "this item."
+	para "Then you can use this item."
 	done
 
 LoreleiRematchIntroAgainText:
-	text "Lorelei: Hello"
-	line "again, <PLAYER>."
+	text "Lorelei: Hello again, <PLAYER>."
 	done
 
 LoreleiRematchSeenText:
-	text "So you battled"
-	line "the Elite Four?"
+	text "So you battled the Elite Four?"
 
-	para "I hope you took"
-	line "Karen down a peg."
+	para "I hope you took Karen down"
+	line "a peg."
 
-	para "…………You're the"
-	line "new Champion."
-	cont "I'm impressed."
+	para "…………You're the new Champion."
+	line "I'm impressed."
 
-	para "Then I won't have"
-	line "to hold back!"
+	para "Then I won't have to hold back!"
 	done
 
 LoreleiRematchBeatenText:
-	text "As expected of"
-	line "the Champion!"
+	text "As expected of the Champion!"
 	done
 
 LoreleiOneMoreBadgeText:
-	text "Go on ahead. You"
-	line "can challenge the"
+	text "Go on ahead."
 
-	para "#mon League"
-	line "with one more"
-	cont "Badge."
+	para "You can challenge the #mon"
+	line "League with one more Badge."
 	done
 
 LoreleiAllBadgesText:
-	text "Go on ahead. You"
-	line "have enough Badges"
+	text "Go on ahead."
 
-	para "to challenge the"
-	line "#mon League."
+	para "You have enough Badges to"
+	line "challenge the #mon League."
 	done

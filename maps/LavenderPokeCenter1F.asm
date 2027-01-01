@@ -25,17 +25,13 @@ PokemonJournalMrFujiScript:
 
 	text "#mon Journal"
 
-	para "Editor: The shy"
-	line "Mr.Fuji turned"
+	para "Editor: The shy Mr.Fuji turned"
+	line "down our interview requests."
 
-	para "down our interview"
-	line "requests."
+	para "He is a kindly man who"
+	line "is adored"
 
-	para "He is a kindly man"
-	line "who is adored and"
-
-	para "respected in Lav-"
-	line "ender Town."
+	para "and respected in Lavender Town."
 	done
 
 LavenderPokeCenter1FYoungsterScript:
@@ -45,54 +41,45 @@ LavenderPokeCenter1FYoungsterScript:
 	iffalse_jumptextfaceplayer .NoExorcismText
 	jumpthistextfaceplayer
 
-	text "The Director of"
-	line "the Radio Station"
-	cont "sure was happy."
+	text "The Director of the Radio"
+	line "Station sure was happy."
 
-	para "He said they're"
-	line "finally back on"
-	cont "the air!"
+	para "He said they're finally back on"
+	line "the air!"
 	done
 
 .NoMachinePartText:
-	text "If the Power Plant"
-	line "isn't running, the"
+	text "If the Power Plant isn't running,"
 
-	para "Magnet Train won't"
+	para "the Magnet Train won't"
 	line "run either…"
 
-	para "It also means the"
-	line "Radio Tower can't"
-	cont "broadcast…"
+	para "It also means the Radio Tower"
+	line "can't broadcast…"
 	done
 
 .NoExorcismText:
-	text "The Power Plant is"
-	line "running smoothly"
-	cont "again, but the"
+	text "The Power Plant is running"
+	line "smoothly again,"
 
-	para "Radio Tower still"
+	para "but the Radio Tower still"
 	line "isn't broadcasting."
 
-	para "What's going on"
-	line "over there?"
+	para "What's going on over there?"
 	done
 
 LavenderPokeCenter1FGentlemanText:
-	text "To the north of"
-	line "Lavender is Rock"
+	text "To the north of Lavender is"
+	line "Rock Tunnel."
 
-	para "Tunnel. Go through"
-	line "it to get to the"
-	cont "Power Plant."
+	para "Go through it to get to the"
+	line "Power Plant."
 	done
 
 LavenderPokeCenter1FTeacherText:
-	text "There's a radio"
-	line "program that plays"
-	cont "# Flute music."
+	text "There's a radio program that"
+	line "plays # Flute music."
 
-	para "Oh? Ah, your radio"
-	line "needs an Expn.Card"
-	cont "to tune into it."
+	para "Oh? Ah, your radio needs an"
+	line "Expn.Card to tune into it."
 	done

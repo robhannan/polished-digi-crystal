@@ -78,151 +78,117 @@ EmbeddedTowerSteven2Script:
 	jumpopenedtext EmbeddedTowerSteven2AfterText
 
 EmbeddedTowerSteven1IntroText:
-	text "Hello! I'm Steven."
-	line "Rare stones are"
-	cont "my passion."
+	text "Hello! I'm Steven. Rare stones"
+	line "are my passion."
 
-	para "I'm from the Hoenn"
-	line "region. It's a"
+	para "I'm from the Hoenn region."
 
-	para "beautiful place,"
-	line "with the clearest"
+	para "It's a beautiful place, with the"
+	line "clearest ocean you can imagine."
 
-	para "ocean you can"
-	line "imagine."
-
-	para "You should visit"
-	line "sometime."
+	para "You should visit sometime."
 	done
 
 EmbeddedTowerSteven1TowerText:
-	text "Steven: I'm here in"
-	line "search of stones"
-	cont "for my collection."
+	text "Steven: I'm here in search of"
+	line "stones for my collection."
 
-	para "This is the"
-	line "Embedded Tower."
+	para "This is the Embedded Tower."
 
-	para "It was built by"
-	line "people from Hoenn"
+	para "It was built by people from"
+	line "Hoenn to bind together the sea,"
 
-	para "to bind together"
-	line "the sea, the land,"
-	cont "and the sky."
+	para "the land, and the sky."
 	done
 
 EmbeddedTowerSteven1NotNowText:
-	text "Steven: Your"
-	line "#mon are look-"
-	cont "ing pretty good."
+	text "Steven: Your #mon are looking"
+	line "pretty good."
 
-	para "If you can beat"
-	line "the Elite Four,"
+	para "If you can beat the Elite Four,"
 
-	para "come back here to"
-	line "battle with me."
+	para "come back here to battle"
+	line "with me."
 	done
 
 EmbeddedTowerSteven1ChallengeText:
-	text "Steven: Your"
-	line "#mon are look-"
-	cont "ing pretty good."
+	text "Steven: Your #mon are looking"
+	line "pretty good."
 
-	para "Since we're both"
-	line "here, why don't we"
-	cont "have a battle?"
+	para "Since we're both here, why don't"
+	line "we have a battle?"
 	done
 
 EmbeddedTowerSteven1NoText:
 EmbeddedTowerSteven2NoText:
 	text "Steven: Hmm."
-	line "If you change"
 
-	para "your mind, I'll"
-	line "be right here."
+	para "If you change your mind, I'll be"
+	line "right here."
 	done
 
 EmbeddedTowerSteven1YesText:
 EmbeddedTowerSteven2YesText:
-	text "Steven: I want"
-	line "you to hit me"
+	text "Steven: I want you to hit me"
+	line "with it all!"
 
-	para "with it all!"
-	line "Now, bring it!"
+	para "Now, bring it!"
 	done
 
 EmbeddedTowerSteven1WinText:
 EmbeddedTowerSteven2WinText:
-	text "You are a truly"
-	line "noble #mon"
-	cont "trainer!"
+	text "You are a truly noble #mon"
+	line "trainer!"
 	done
 
 EmbeddedTowerSteven1ItemText:
-	text "Steven: Congratu-"
-	line "lations!"
+	text "Steven: Congratulations!"
 
-	para "The feelings you"
-	line "have for your"
-	cont "#mon…"
+	para "The feelings you have for"
+	line "your #mon…"
 
-	para "And the #mon"
-	line "that responded to"
+	para "And the #mon that responded"
+	line "to those feelings"
 
-	para "those feelings"
-	line "with all their"
-	cont "might…"
+	para "with all their might…"
 
-	para "They came toge-"
-	line "ther as one and"
+	para "They came together as one and"
+	line "created an even greater power."
 
-	para "created an even"
-	line "greater power."
+	para "And thus, you were able to"
+	line "grasp victory!"
 
-	para "And thus, you"
-	line "were able to"
-	cont "grasp victory!"
-
-	para "I'm sure you can"
-	line "benefit from this"
-	cont "item."
+	para "I'm sure you can benefit from"
+	line "this item."
 	done
 
 EmbeddedTowerSteven1AfterText:
-	text "Steven: May our"
-	line "paths cross again."
+	text "Steven: May our paths"
+	line "cross again."
 	done
 
 EmbeddedTowerSteven2ChallengeText:
-	text "Steven: We meet"
-	line "again, <PLAYER>!"
+	text "Steven: We meet again,"
+	line "<PLAYER>!"
 
-	para "I've found some"
-	line "excellent stones"
-	cont "for my collection."
+	para "I've found some excellent stones"
+	line "for my collection."
 
-	para "So what have you"
-	line "been doing?"
+	para "So what have you been doing?"
 
-	para "You battled the"
-	line "Elite Four and won"
-	cont "again? Great job!"
+	para "You battled the Elite Four and"
+	line "won again? Great job!"
 
-	para "Why don't we have"
-	line "another battle?"
+	para "Why don't we have another"
+	line "battle?"
 	done
 
 EmbeddedTowerSteven2AfterText:
-	text "Steven: In the"
-	line "end, you are still"
-	cont "the strongest."
+	text "Steven: In the end, you are still"
+	line "the strongest."
 
-	para "But I don't regret"
-	line "our battle."
+	para "But I don't regret our battle."
 
-	para "Because each time"
-	line "that I battle you,"
-
-	para "I learn more about"
-	line "#mon!"
+	para "Because each time that I battle"
+	line "you, I learn more about #mon!"
 	done

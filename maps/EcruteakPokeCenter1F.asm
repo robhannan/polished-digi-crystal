@@ -30,25 +30,19 @@ PokemonJournalMortyScript:
 
 	text "#mon Journal"
 
-	para "Special Feature:"
-	line "Leader Morty!"
+	para "Special Feature: Leader Morty!"
 
-	para "Morty claims to"
-	line "have once seen"
-	cont "Entei. He says:"
+	para "Morty claims to have once seen"
+	line "Entei. He says:"
 
-	para "“It was amazing."
-	line "Entei looked me"
-	cont "in the eyes."
+	para "“It was amazing. Entei looked"
+	line "me in the eyes."
 
-	para "I'll never forget"
-	line "its eyes. It was"
+	para "I'll never forget its eyes. It"
+	line "was like it could see right"
 
-	para "like it could see"
-	line "right through me,"
-
-	para "down into the dep-"
-	line "ths of my heart…”"
+	para "through me, down into the"
+	line "depths of my heart…”"
 	done
 
 EcruteakPokeCenter1FBillScript:
@@ -90,78 +84,60 @@ EcruteakPokeCenter1FBillScript:
 .NoRoom:
 	jumpthisopenedtext
 
-	text "Whoa, wait. You"
-	line "can't carry any"
-	cont "more #mon."
+	text "Whoa, wait. You can't carry any"
+	line "more #mon."
 	done
 
 .IntroText:
-	text "Hi, I'm Bill. And"
-	line "who are you?"
+	text "Hi, I'm Bill. And who are you?"
 
-	para "Hmm, <PLAYER>, huh?"
-	line "You've come at the"
-	cont "right time."
+	para "Hmm, <PLAYER>, huh? You've"
+	line "come at the right time."
 
-	para "The Time Capsules"
-	line "are totally fried,"
-
-	para "and I could use"
-	line "your help."
+	para "The Time Capsules are totally"
+	line "fried, and I could use your help."
 	done
 
 .QuestionText:
-	text "Bill: This Eevee"
-	line "came over just"
+	text "Bill: This Eevee came over"
+	line "just before"
 
-	para "before the Time"
-	line "Capsule shut down."
+	para "the Time Capsule shut down."
 
-	para "Someone has to"
-	line "take care of it,"
+	para "Someone has to take care of it,"
+	line "but I don't like being outside."
 
-	para "but I don't like"
-	line "being outside."
-
-	para "Can I count on you"
-	line "to play with it,"
-	cont "<PLAYER>?"
+	para "Can I count on you to play with"
+	line "it, <PLAYER>?"
 	done
 
 .YesText:
-	text "Bill: I knew you'd"
-	line "come through!"
+	text "Bill: I knew you'd come through!"
 
-	para "Way to go! You're"
-	line "the real deal!"
+	para "Way to go! You're the real deal!"
 
-	para "OK, I'm counting"
-	line "on you."
+	para "OK, I'm counting on you."
 
-	para "Take good care of"
-	line "it!"
+	para "Take good care of it!"
 	done
 
 .GoodbyeText:
-	text "Bill: Prof.Elm"
-	line "claims Eevee may"
+	text "Bill: Prof.Elm claims Eevee may"
+	line "evolve in new"
 
-	para "evolve in new and"
-	line "unknown ways."
+	para "and unknown ways."
 
-	para "I have to hurry on"
-	line "back to Goldenrod"
-	cont "and see my folks,"
+	para "I have to hurry on back to"
+	line "Goldenrod and see my folks,"
 
-	para "and then it's back"
-	line "to Kanto for me."
+	para "and then it's back to Kanto"
+	line "for me."
 
 	para "Buh-bye!"
 	done
 
 .NoText:
-	text "Oh… Now what to"
-	line "do?"
+	text "Oh… Now what to do?"
 	done
 
 .LeaveMovement:
@@ -203,27 +179,23 @@ EcruteakPokeCenter1FPokefanMScript:
 	iftrue_jumptextfaceplayer .SurfText
 	jumpthistextfaceplayer
 
-	text "The way the Kimono"
-	line "Girls dance is"
+	text "The way the Kimono Girls dance"
+	line "is marvelous."
 
-	para "marvelous. Just"
-	line "like the way they"
-	cont "use their #mon."
+	para "Just like the way they use"
+	line "their #mon."
 	done
 
 .SurfText:
-	text "You must be hoping"
-	line "to battle more"
-	cont "people, right?"
+	text "You must be hoping to battle"
+	line "more people, right?"
 
-	para "There's apparently"
-	line "some place where"
-	cont "trainers gather."
+	para "There's apparently some place"
+	line "where trainers gather."
 
 	para "Where, you ask?"
 
-	para "It's a little past"
-	line "Olivine City."
+	para "It's a little past Olivine City."
 	done
 
 EcruteakPokeCenter1FLassScript:
@@ -236,14 +208,11 @@ EcruteakPokeCenter1FLassScript:
 	iffalse_jumpopenedtext .HereText
 	jumpthisopenedtext
 
-	text "I once heard that"
-	line "Bill's mother used"
+	text "I once heard that Bill's mother"
+	line "used to be a Kimono Girl."
 
-	para "to be a Kimono"
-	line "Girl. Maybe that's"
-
-	para "why he visits"
-	line "here so often."
+	para "Maybe that's why he visits here"
+	line "so often."
 	done
 
 .No:
@@ -251,36 +220,31 @@ EcruteakPokeCenter1FLassScript:
 	iffalse_jumpopenedtext .HereText
 	jumpthisopenedtext
 
-	text "Oh… Never mind"
-	line "then."
+	text "Oh… Never mind then."
 	done
 
 .QuestionText:
-	text "Do you know who"
-	line "Bill is?"
+	text "Do you know who Bill is?"
 	done
 
 .HereText:
-	text "Then go talk to"
-	line "him! He's right"
-	cont "by the counter!"
+	text "Then go talk to him! He's right"
+	line "by the counter!"
 	done
 
 EcruteakPokeCenter1FCooltrainerFText:
-	text "Morty, the Gym"
-	line "Leader, is soooo"
-	cont "cool."
+	text "Morty, the Gym Leader, is"
+	line "soooo cool."
 
-	para "His #mon are"
-	line "really tough too."
+	para "His #mon are really"
+	line "tough too."
 	done
 
 EcruteakPokeCenter1FGymGuyText:
 	text "Lake of Rage…"
 
-	para "The appearance of"
-	line "a Gyarados swarm…"
+	para "The appearance of a Gyarados"
+	line "swarm…"
 
-	para "I smell a conspir-"
-	line "acy. I know it!"
+	para "I smell a conspiracy. I know it!"
 	done

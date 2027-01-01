@@ -41,11 +41,10 @@ RocketHideoutB1FBlackBeltRylan:
 	jumpthistextfaceplayer
 
 .SeenText:
-	text "In Team Valor, we"
-	line "push our limits."
+	text "In Team Valor, we push"
+	line "our limits."
 
-	para "Strength is all"
-	line "that matters!"
+	para "Strength is all that matters!"
 	done
 
 .AfterScript
@@ -65,60 +64,52 @@ RocketHideoutB1FBlackBeltRylan:
 .Text
 	text "You've got guts…"
 
-	para "Perhaps you should"
-	line "join Team Valor."
+	para "Perhaps you should join"
+	line "Team Valor."
 	done
 
 .BeatenText:
-	text "Your strength is"
-	line "superior…"
+	text "Your strength is superior…"
 	done
 
 RocketHideoutB1FScientistSanders:
 	generictrainer SCIENTIST, SANDERS, EVENT_BEAT_SCIENTIST_SANDERS, .SeenText, .BeatenText
 
-	text "Leader Blanche ex-"
-	line "cels in strategy."
+	text "Leader Blanche excels"
+	line "in strategy."
 
-	para "They decide where"
-	line "we are stationed."
+	para "They decide where we"
+	line "are stationed."
 	done
 
 .SeenText:
-	text "Team Mystic"
-	line "values strategy."
+	text "Team Mystic values strategy."
 
-	para "Only a strong mind"
-	line "could win here."
+	para "Only a strong mind could"
+	line "win here."
 	done
 
 .BeatenText:
-	text "Your tactics are"
-	line "flawless!"
+	text "Your tactics are flawless!"
 	done
 
 RocketHideoutB1FPicnickerZane:
 	generictrainer PICNICKER, ZANE, EVENT_BEAT_PICNICKER_ZANE, .SeenText, .BeatenText
 
-	text "Spark would be"
-	line "impressed."
+	text "Spark would be impressed."
 
-	para "Let's see if you"
-	line "can keep going!"
+	para "Let's see if you can keep going!"
 	done
 
 .SeenText:
-	text "Team Instinct is"
-	line "all about trusting"
-	cont "your gut."
+	text "Team Instinct is all about"
+	line "trusting your gut."
 
-	para "No time to think,"
-	line "just act!"
+	para "No time to think, just act!"
 	done
 
 .BeatenText:
-	text "You've got that"
-	line "“spark”, alright."
+	text "You've got that “spark”, alright."
 
 	para "Keep it alive!"
 	done
@@ -126,22 +117,19 @@ RocketHideoutB1FPicnickerZane:
 RocketHideoutB1FBattleGirlSasha:
 	generictrainer BATTLE_GIRL, SASHA, EVENT_BEAT_BATTLE_GIRL_SASHA, .SeenText, .BeatenText
 
-	text "The flame of Valor"
-	line "burns within you."
+	text "The flame of Valor burns"
+	line "within you."
 
-	para "Candela's trial"
-	line "will test your"
-	cont "limits."
+	para "Candela's trial will test"
+	line "your limits."
 	done
 
 .SeenText:
-	text "Team Valor's all"
-	line "about passion and"
-	cont "taking risks."
+	text "Team Valor's all about passion"
+	line "and taking risks."
 
-	para "Think you can"
-	line "match my in-"
-	cont "tensity?"
+	para "Think you can match my"
+	line "intensity?"
 	done
 
 .BeatenText:
@@ -152,22 +140,19 @@ RocketHideoutB1FBattleGirlSasha:
 RocketHideoutB1FLassMavis:
 	generictrainer LASS, MAVIS, EVENT_BEAT_LASS_MAVIS, .SeenText, .BeatenText
 
-	text "Spark's battles"
-	line "are unpredictable."
+	text "Spark's battles are"
+	line "unpredictable."
 
-	para "Thats why I mix"
-	line "things up!"
+	para "Thats why I mix things up!"
 	done
 
 .SeenText:
 	text "My strategy?"
 
-	para "Pure instinct and"
-	line "nothing more!"
+	para "Pure instinct and nothing more!"
 	done
 
 .BeatenText:
-	text "I guess your in-"
-	line "stinct is better"
-	cont "than mine."
+	text "I guess your instinct is better"
+	line "than mine."
 	done

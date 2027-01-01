@@ -67,26 +67,20 @@ Route16GateCannotPassMovement:
 	step_end
 
 Route1617GateOfficerText:
-	text "Cycling Road"
-	line "starts here."
+	text "Cycling Road starts here."
 
-	para "It's all downhill,"
-	line "so it's totally"
-	cont "exhilarating."
+	para "It's all downhill, so it's"
+	line "totally exhilarating."
 
-	para "It's a great sort"
-	line "of feeling that"
+	para "It's a great sort of feeling"
 
-	para "you can't get from"
-	line "a ship or train."
+	para "that you can't get from a ship"
+	line "or train."
 	done
 
 Route16GateCannotPassText:
 	text "Hey! Whoa! Stop!"
 
-	para "You can't go out"
-	line "on the Cycling"
-
-	para "Road without a"
-	line "Bicycle."
+	para "You can't go out on the Cycling"
+	line "Road without a Bicycle."
 	done

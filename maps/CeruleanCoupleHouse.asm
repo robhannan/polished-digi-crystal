@@ -16,19 +16,15 @@ CeruleanCoupleHouse_MapScriptHeader:
 	object_event  2,  3, SPRITE_MATRON, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, PAL_NPC_BLUE, OBJECTTYPE_COMMAND, jumptextfaceplayer, CeruleanCoupleHousePokefanFText, -1
 
 CeruleanCoupleHousePokefanMText:
-	text "I first met my"
-	line "dear wife in this"
-	cont "city."
+	text "I first met my dear wife in"
+	line "this city."
 
-	para "Her eyes were a"
-	line "deep cerulean…"
+	para "Her eyes were a deep cerulean…"
 	done
 
 CeruleanCoupleHousePokefanFText:
-	text "The language of"
-	line "love needs no"
-	cont "translation."
+	text "The language of love needs"
+	line "no translation."
 
-	para "You'll under-"
-	line "stand some day."
+	para "You'll understand some day."
 	done

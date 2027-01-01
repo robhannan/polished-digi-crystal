@@ -43,119 +43,101 @@ GoldenrodHappinessRaterTeacherScript:
 	ifgreater 0, .NotUsedToYou                            ; 1-49
 	jumpthisopenedtext                                    ; 0
 
-	text "It doesn't seem to"
-	line "like you at all."
-	cont "It looks mean."
+	text "It doesn't seem to like you at"
+	line "all. It looks mean."
 	done
 
 .Egg:
 	jumpthisopenedtext
 
 	text "That's an Egg."
-	line "It hasn't formed"
-	cont "any feelings yet."
+	line "It hasn't formed any feelings"
+	cont "yet."
 	done
 
 .AdoresYou:
 	jumpthisopenedtext
 
 	text "It adores you!"
-	line "It can't possibly"
-	cont "love you any more."
+	line "It can't possibly love you"
+	cont "any more."
 
-	para "I even feel happy"
-	line "seeing it! ♥"
+	para "I even feel happy seeing it! ♥"
 	done
 
 .LovesYouALot:
 	jumpthisopenedtext
 
-	text "It looks really"
-	line "happy! It must"
-	cont "love you a lot."
+	text "It looks really happy! It must"
+	line "love you a lot."
 	done
 
 .Affectionate:
 	jumpthisopenedtext
 
-	text "It's quite affect-"
-	line "ionate with you!"
+	text "It's quite affectionate with you!"
 
-	para "It seems to want"
-	line "to be babied a"
-	cont "little."
+	para "It seems to want to be babied"
+	line "a little."
 	done
 
 .ReallyTrustsYou:
 	jumpthisopenedtext
 
-	text "I get the feeling"
-	line "that it really"
-	cont "trusts you."
+	text "I get the feeling that it really"
+	line "trusts you."
 	done
 
 .SortOfHappy:
 	jumpthisopenedtext
 
-	text "It's friendly to-"
-	line "ward you. It looks"
-	cont "sort of happy."
+	text "It's friendly toward you. It"
+	line "looks sort of happy."
 	done
 
 .QuiteCute:
 	jumpthisopenedtext
 
-	text "It's warming up"
-	line "to you."
-	cont "It's quite cute."
+	text "It's warming up to you."
+	line "It's quite cute."
 	done
 
 .NotUsedToYou:
 	jumpthisopenedtext
 
-	text "You should treat"
-	line "it better. It's"
-	cont "not used to you."
+	text "You should treat it better. It's"
+	line "not used to you."
 	done
 
 .RefusedText:
-	text "Come back if you"
-	line "change your mind."
+	text "Come back if you change"
+	line "your mind."
 	done
 
 GoldenrodHappinessRaterAskCheckText:
-	text "If you treat your"
-	line "#mon nicely,"
+	text "If you treat your #mon nicely,"
+	line "they will love you in return."
 
-	para "they will love you"
-	line "in return."
-
-	para "Want me to check"
-	line "your #mon's"
-	cont "happiness?"
+	para "Want me to check your"
+	line "#mon's happiness?"
 	done
 
 GoldenrodHappinessRaterTeacherText:
-	text "Oh? Let me see"
-	line "your "
+	text "Oh? Let me see your"
+	line ""
 	text_ram wStringBuffer3
 	text "…"
 	done
 
 GoldenrodHappinessRaterPokefanMText:
-	text "I keep losing in"
-	line "battles, and my"
+	text "I keep losing in battles, and my"
+	line "#mon end up fainting…"
 
-	para "#mon end up"
-	line "fainting…"
-
-	para "Maybe that's why"
-	line "my #mon don't"
-	cont "like me much…"
+	para "Maybe that's why my #mon"
+	line "don't like me much…"
 	done
 
 GoldenrodHappinessRaterTwinText:
-	text "When I use an item"
-	line "on my #mon, it"
-	cont "acts really glad!"
+	text "When I use an item on my"
+	line "#mon, it acts really glad!"
 	done

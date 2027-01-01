@@ -25,48 +25,36 @@ GoldenrodDeptStore4FGameboyKidScript:
 	end
 
 GoldenrodDeptStore4FCooltrainerMText:
-	text "Hey. I love strong"
-	line "#mon."
+	text "Hey. I love strong #mon."
 
-	para "I feed them Pro-"
-	line "tein to crank up"
-	cont "their Attack."
+	para "I feed them Protein to crank up"
+	line "their Attack."
 	done
 
 GoldenrodDeptStore4FBugCatcherText:
-	text "There are four"
-	line "#mon that"
+	text "There are four #mon that"
+	line "evolve if exposed"
 
-	para "evolve if exposed"
-	line "to a Linking Cord:"
+	para "to a Linking Cord:"
 
-	para "Strkdramon,"
-	line "Monocromon,"
-	cont "Krysalimon, and"
-	cont "Keramon!"
+	para "Strkdramon, Monocromon,"
+	line "Krysalimon, and Keramon!"
 	done
 
 GoldenrodDeptStore4FGameboyKidText:
-	text "Some #mon"
-	line "evolve only"
-
-	para "when they hold"
-	line "a certain item."
+	text "Some #mon evolve only when"
+	line "they hold a certain item."
 
 	para "I know of four:"
-	line "Kyubimon,"
-	cont "Armdilomon,"
 
-	para "Otamamon and, um,"
-	line "Kuwagamon."
+	para "Kyubimon, Armdilomon, Otamamon"
+	line "and, um, Kuwagamon."
 
-	para "I heard there are"
-	line "others too."
+	para "I heard there are others too."
 	done
 
 GoldenrodDeptStore4FDirectoryText:
-	text "Let Us Pump Up"
-	line "Your #mon!"
+	text "Let Us Pump Up Your #mon!"
 
 	para "4F Medicine Box"
 	done

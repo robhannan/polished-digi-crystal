@@ -1,6 +1,6 @@
 WiltonAnswerPhoneText:
-	text "Hello, you have"
-	line "reached "
+	text "Hello, you have reached"
+	line ""
 	text_ram wStringBuffer3
 	text "…"
 
@@ -8,23 +8,21 @@ WiltonAnswerPhoneText:
 	done
 
 WiltonAnswerPhoneDayText:
-	text "Hello, you have"
-	line "reached "
+	text "Hello, you have reached"
+	line ""
 	text_ram wStringBuffer3
 	text "…"
 
-	para "Ah, <PLAYER>, is"
-	line "it?"
+	para "Ah, <PLAYER>, is it?"
 	done
 
 WiltonAnswerPhoneNiteText:
-	text "Hello, you have"
-	line "reached "
+	text "Hello, you have reached"
+	line ""
 	text_ram wStringBuffer3
 	text "…"
 
-	para "Ah, if it isn't"
-	line "<PLAYER>."
+	para "Ah, if it isn't <PLAYER>."
 	done
 
 WiltonGreetText:
@@ -32,8 +30,7 @@ WiltonGreetText:
 	text_ram wStringBuffer3
 	text "…"
 
-	para "Have you got a"
-	line "moment?"
+	para "Have you got a moment?"
 	done
 
 WiltonGreetDayText:
@@ -49,13 +46,11 @@ WiltonGreetNiteText:
 	text_ram wStringBuffer3
 	text "…"
 
-	para "Sorry for calling"
-	line "so late."
+	para "Sorry for calling so late."
 	done
 
 WiltonGenericText:
-	text "Have your #mon"
-	line "grown any?"
+	text "Have your #mon grown any?"
 
 	para "My "
 	text_ram wStringBuffer4

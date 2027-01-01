@@ -203,11 +203,10 @@ SnowtopMountainOutsideStopPanningMovement:
 	step_end
 
 SnowtopMountainOutsideOutlookText:
-	text "I can see Olivine"
-	line "City from here!"
+	text "I can see Olivine City"
+	line "from here!"
 
-	para "Want to look"
-	line "around?"
+	para "Want to look around?"
 	done
 
 SnowtopMountainOutsideWhatAViewText:

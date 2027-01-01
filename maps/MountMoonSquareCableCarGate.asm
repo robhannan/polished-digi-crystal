@@ -78,21 +78,19 @@ MountMoonSquareCableCarGateReceptionistScript:
 	end
 
 .ReadyToGoDownText:
-	text "The cable car is"
-	line "ready to go down."
+	text "The cable car is ready to"
+	line "go down."
 
-	para "Would you like"
-	line "to be on it?"
+	para "Would you like to be on it?"
 	done
 
 .AnotherTimeText:
-	text "Please ride with"
-	line "us another time."
+	text "Please ride with us another"
+	line "time."
 	done
 
 .StepThisWayText:
-	text "Please step this"
-	line "way."
+	text "Please step this way."
 	done
 
 .ApproachCableCarMovement:
@@ -114,43 +112,35 @@ MountMoonSquareCableCarGateHikerScript:
 	jumpthisopenedtext
 
 .Text2:
-	text "If your #mon's"
-	line "stats get dropped,"
+	text "If your #mon's stats"
+	line "get dropped,"
 
-	para "that Eject Pack"
-	line "will zip them back"
-	cont "out of the battle."
+	para "that Eject Pack will zip them"
+	line "back out of the battle."
 	done
 
 .Text1:
-	text "The first time I"
-	line "climbed Mt.Moon,"
+	text "The first time I climbed"
+	line "Mt.Moon,"
 
-	para "there was nothing"
-	line "at the top but"
-	cont "pure mountain air."
+	para "there was nothing at the top"
+	line "but pure mountain air."
 
-	para "Now the cable car"
-	line "zips me back down."
+	para "Now the cable car zips me"
+	line "back down."
 
-	para "I won't be needing"
-	line "this Eject Pack"
-	cont "after all."
+	para "I won't be needing this Eject"
+	line "Pack after all."
 	done
 
 MountMoonSquareCableCarGateLadyText:
-	text "Thanks to the"
-	line "cable car, people"
+	text "Thanks to the cable car,"
 
-	para "like me can appre-"
-	line "ciate this lovely"
+	para "people like me can appreciate"
+	line "this lovely square"
 
-	para "square who could"
-	line "never have hiked"
+	para "who could never have hiked up"
+	line "Mt.Moon on our own."
 
-	para "up Mt.Moon on our"
-	line "own."
-
-	para "Isn't technology"
-	line "useful?"
+	para "Isn't technology useful?"
 	done

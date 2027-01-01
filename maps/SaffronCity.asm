@@ -74,17 +74,13 @@ SaffronCityLass1Script:
 	iftrue_jumptextfaceplayer SaffronCityLass1Text_ReturnedMachinePart
 	jumpthistextfaceplayer
 
-	text "A little girl who"
-	line "is an expert at"
+	text "A little girl who is an expert at"
+	line "mimicking people lives here."
 
-	para "mimicking people"
-	line "lives here."
+	para "She even mimics the people"
+	line "she's conversing with."
 
-	para "She even mimics"
-	line "the people she's"
-
-	para "conversing with."
-	line "It's confusing."
+	para "It's confusing."
 	done
 
 SaffronCityPokefanMScript:
@@ -92,12 +88,10 @@ SaffronCityPokefanMScript:
 	iftrue_jumptextfaceplayer SaffronCityPokefanMText_ReturnedMachinePart
 	jumpthistextfaceplayer
 
-	text "You came out from"
-	line "Johto?"
+	text "You came out from Johto?"
 
-	para "You can zip back"
-	line "home if the Magnet"
-	cont "Train's running."
+	para "You can zip back home if the"
+	line "Magnet Train's running."
 	done
 
 SaffronCityFisherScript:
@@ -107,161 +101,126 @@ SaffronCityFisherScript:
 
 	text "Chew… Chew…"
 
-	para "I hear there's big"
-	line "trouble brewing at"
-	cont "the Power Plant."
+	para "I hear there's big trouble"
+	line "brewing at the Power Plant."
 
 	para "Chew… Chew…"
 	done
 
 
 SaffronCityLass1Text_ReturnedMachinePart:
-	text "The Copycat girl"
-	line "looked unhappy."
+	text "The Copycat girl looked"
+	line "unhappy."
 
-	para "She said she lost"
-	line "her favorite #"
-	cont "Doll--Veemon."
+	para "She said she lost her favorite"
+	line "# Doll--Veemon."
 	done
 
 
 SaffronCityPokefanMText_ReturnedMachinePart:
-	text "You came out from"
-	line "Johto?"
+	text "You came out from Johto?"
 
-	para "You can zip back"
-	line "home by hopping on"
-	cont "the Magnet Train."
+	para "You can zip back home by"
+	line "hopping on the Magnet Train."
 	done
 
 SaffronCityCooltrainerMText:
-	text "I went to the Gym,"
-	line "raring for battles"
-	cont "against trainers…"
+	text "I went to the Gym, raring for"
+	line "battles against trainers…"
 
-	para "It turns out, I"
-	line "stumbled into the"
+	para "It turns out, I stumbled into"
+	line "the Fighting Dojo next door."
 
-	para "Fighting Dojo"
-	line "next door."
-
-	para "Boy, I was pretty"
-	line "embarrassed."
+	para "Boy, I was pretty embarrassed."
 	done
 
 SaffronCityCooltrainerFText:
-	text "This is Silph Co.,"
-	line "famous for #mon"
-	cont "merchandise."
+	text "This is Silph Co., famous for"
+	line "#mon merchandise."
 
-	para "In the past, Team"
-	line "Rocket wanted the"
+	para "In the past,"
 
-	para "company because of"
-	line "that."
+	para "Team Rocket wanted the"
+	line "company because of that."
 	done
 
 
 SaffronCityFisherText_ReturnedMachinePart:
 	text "Chew… Chew…"
 
-	para "I hear there was"
-	line "big trouble at the"
-	cont "Power Plant."
+	para "I hear there was big trouble at"
+	line "the Power Plant."
 
 	para "Chew… Chew…"
 	line "Haaah, I'm full!"
 	done
 
 SaffronCityYoungster1Text:
-	text "Going into an"
-	line "alley for the"
-
-	para "first time makes"
-	line "me sorta anxious."
+	text "Going into an alley for the first"
+	line "time makes me sorta anxious."
 	done
 
 SaffronCityYoungster2Text:
-	text "There's a place"
-	line "called Trainer"
+	text "There's a place called Trainer"
+	line "House in Viridian"
 
-	para "House in Viridian"
-	line "where trainers"
-
-	para "gather from all"
+	para "where trainers gather from all"
 	line "over the place."
 	done
 
 SaffronCityLass2Text:
-	text "Our city was"
-	line "featured on a"
-	cont "radio program."
+	text "Our city was featured on a"
+	line "radio program."
 
-	para "It's nice to hear"
-	line "praise for your"
+	para "It's nice to hear praise for"
+	line "your city,"
 
-	para "city, but it's a"
-	line "bit embarrassing"
-	cont "too."
+	para "but it's a bit embarrassing too."
 	done
 
 SaffronCityBlackBelt1Text:
-	text "Every morning when"
-	line "I wake up I run"
+	text "Every morning when I wake up I"
+	line "run two laps around the city."
 
-	para "two laps around"
-	line "the city."
-
-	para "It's a great way"
-	line "to start the day!"
+	para "It's a great way to start"
+	line "the day!"
 	done
 
 SaffronCityBlackBelt2Text:
-	text "If I was an item,"
-	line "I'd be X Attack."
+	text "If I was an item, I'd be"
+	line "X Attack."
 
-	para "I'm just brimming"
-	line "with power, and"
-
-	para "the X makes it"
-	line "sound cool."
+	para "I'm just brimming with power,"
+	line "and the X makes it sound cool."
 	done
 
 SaffronCitySuperNerdText:
-	text "There was a time"
-	line "when Psychic-type"
+	text "There was a time when Psychic-"
+	line "type #mon were believed"
 
-	para "#mon were be-"
-	line "lieved to be the"
-
-	para "strongest, and Bug"
+	para "to be the strongest, and Bug"
 	line "types the weakest."
 
-	para "The irony is, Bug"
-	line "is super effective"
-	cont "against Psychic!"
+	para "The irony is, Bug is super"
+	line "effective against Psychic!"
 	done
 
 SaffronCityScientistText:
-	text "The original Silph"
-	line "Scope had some"
-	cont "bugs, so we've been"
+	text "The original Silph Scope had"
+	line "some bugs, so we've been"
 
-	para "working tirelessly"
-	line "on its successor--"
-	cont "the SilphScope2!"
+	para "working tirelessly on its"
+	line "successor--the SilphScope2!"
 	done
 
 SaffronCitySilphEmployeeText:
-	text "Silph is named"
-	line "after a mythical"
-	cont "spirit of the air."
+	text "Silph is named after a mythical"
+	line "spirit of the air."
 
-	para "What that has to"
-	line "do with the com-"
+	para "What that has to do with the"
+	line "company's business,"
 
-	para "pany's business,"
-	line "I have no idea."
+	para "I have no idea."
 	done
 
 SaffronCitySignText:
@@ -272,12 +231,10 @@ SaffronCitySignText:
 	done
 
 SaffronGymSignText:
-	text "Saffron City"
-	line "#mon Gym"
-	cont "Leader: Sabrina"
+	text "Saffron City #mon Gym"
+	line "Leader: Sabrina"
 
-	para "The Mistress of"
-	line "Psychic #mon!"
+	para "The Mistress of Psychic #mon!"
 	done
 
 FightingDojoSignText:
@@ -296,41 +253,30 @@ MrPsychicsHouseSignText:
 	done
 
 SaffronCityMagnetTrainStationSignText:
-	text "Saffron City"
-	line "Magnet Train"
-	cont "Station"
+	text "Saffron City Magnet Train"
+	line "Station"
 	done
 
 PokemonTrainerFanClubSignText:
-	text "#mon Trainer"
-	line "Fan Club"
+	text "#mon Trainer Fan Club"
 
-	para "Many trainers have"
-	line "scribbled their"
-	cont "names here…"
+	para "Many trainers have scribbled"
+	line "their names here…"
 	done
 
 SaffronTrainerTips1Text:
 	text "Trainer Tips"
 
-	para "New SilphScope2"
-	line "identifies even"
-
-	para "the most well-"
-	line "disguised #mon!"
+	para "New SilphScope2 identifies even"
+	line "the most well-disguised #mon!"
 	done
 
 SaffronTrainerTips2Text:
 	text "Trainer Tips"
 
-	para "Use Quick Balls"
-	line "early during a"
-	cont "battle. Later,"
-	cont "use Timer Balls."
+	para "Use Quick Balls early during a"
+	line "battle. Later, use Timer Balls."
 
-	para "They cost more"
-	line "than # Balls,"
-
-	para "but they're more"
-	line "convenient."
+	para "They cost more than # Balls,"
+	line "but they're more convenient."
 	done

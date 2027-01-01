@@ -21,22 +21,18 @@ Route19FuchsiaGateOfficerScript:
 	iftrue_jumptextfaceplayer Route19FuchsiaGateOfficerText_RocksCleared
 	jumpthistextfaceplayer
 
-	text "Cinnabar's volcano"
-	line "erupted."
+	text "Cinnabar's volcano erupted."
 
-	para "It hurled boulders"
-	line "that cut off Route"
-	cont "19 indefinitely."
+	para "It hurled boulders that cut off"
+	line "Route 19 indefinitely."
 
-	para "I wonder if the"
-	line "people of Cinnabar"
-	cont "are safe…"
+	para "I wonder if the people of"
+	line "Cinnabar are safe…"
 	done
 
 Route19FuchsiaGateOfficerText_RocksCleared:
-	text "No Cinnabar citi-"
-	line "zens were injured"
+	text "No Cinnabar citizens were"
+	line "injured by the eruption."
 
-	para "by the eruption."
-	line "That's great!"
+	para "That's great!"
 	done

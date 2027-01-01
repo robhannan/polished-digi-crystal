@@ -96,21 +96,18 @@ GoldenrodGameCornerTutorPayDayScript:
 	waitbutton
 	jumpthisopenedtext
 
-	text "You don't have a"
-	line "Silver Leaf?"
-	cont "Never mind then."
+	text "You don't have a Silver Leaf?"
+	line "Never mind then."
 	done
 
 .TeachMove
 	takeitem SILVER_LEAF
 	jumpthisopenedtext
 
-	text "Pay Day nets you"
-	line "more money after a"
-	cont "battle."
+	text "Pay Day nets you more money"
+	line "after a battle."
 
-	para "Keep using it and"
-	line "you'll be rich!"
+	para "Keep using it and you'll be rich!"
 	done
 
 GoldenrodGameCornerTMVendorScript:
@@ -187,8 +184,7 @@ GoldenrodGameCornerPrizeVendor_AlreadyHaveTMScript:
 GoldenrodGameCornerPrizeVendor_NotEnoughCoinsScript:
 	jumpthisopenedtext
 
-	text "Sorry! You need"
-	line "more coins."
+	text "Sorry! You need more coins."
 	done
 
 GoldenrodGameCornerTMVendorMenuData:
@@ -316,8 +312,7 @@ GoldenrodGameCornerGentlemanScript:
 GoldenrodGameCornerLeftTheirDrinkScript:
 	jumpthistext
 
-	text "Someone left their"
-	line "drink."
+	text "Someone left their drink."
 
 	para "It smells sweet."
 	done
@@ -344,14 +339,12 @@ GoldenrodGameCornerCardFlipMachineScript:
 GoldenrodGameCornerPrizeVendorIntroText:
 	text "Welcome!"
 
-	para "We exchange your"
-	line "game coins for"
-	cont "fabulous prizes!"
+	para "We exchange your game coins"
+	line "for fabulous prizes!"
 	done
 
 GoldenrodGameCornerPrizeVendorWhichPrizeText:
-	text "Which prize would"
-	line "you like?"
+	text "Which prize would you like?"
 	done
 
 GoldenrodGameCornerPrizeVendorConfirmPrizeText:
@@ -365,118 +358,95 @@ GoldenrodGameCornerPrizeVendorHereYouGoText:
 	done
 
 GoldenrodGameCornerPrizeVendorAlreadyHaveTMText:
-	text "But you already"
-	line "have that TM!"
+	text "But you already have that TM!"
 	done
 
 
 GoldenrodGameCornerPrizeVendorNoMoreRoomText:
-	text "Oh, no. You can't"
-	line "carry any more and"
-	cont "your Box is full."
+	text "Oh, no. You can't carry any more"
+	line "and your Box is full."
 
-	para "I'll return your"
-	line "coins to you."
+	para "I'll return your coins to you."
 	done
 
 GoldenrodGameCornerPrizeVendorQuitText:
-	text "OK. Please save"
-	line "your coins and"
-	cont "come again!"
+	text "OK. Please save your coins and"
+	line "come again!"
 	done
 
 GoldenrodGameCornerPrizeVendorNoCoinCaseText:
-	text "Oh? You don't have"
-	line "a Coin Case."
+	text "Oh? You don't have a Coin Case."
 	done
 
 GoldenrodGameCornerFisherText:
-	text "Today's my pay day!"
-	line "Time to celebrate"
-	cont "with some slots!"
+	text "Today's my pay day! Time to"
+	line "celebrate with some slots!"
 
-	para "…You know, #mon"
-	line "get a Pay Day too."
+	para "…You know, #mon get a Pay"
+	line "Day too."
 	done
 
 Text_GoldenrodGameCornerTutorPayDayQuestion:
-	text "If you give me a"
-	line "Silver Leaf, I'll"
-
-	para "teach Pay Day to"
-	line "your #mon."
+	text "If you give me a Silver Leaf, I'll"
+	line "teach Pay Day to your #mon."
 	done
 
 
 
 
 GoldenrodGameCornerPharmacistText:
-	text "I always play this"
-	line "slot machine. It"
+	text "I always play this slot machine."
 
-	para "pays out more than"
-	line "others, I think."
+	para "It pays out more than others,"
+	line "I think."
 	done
 
 GoldenrodGameCornerPokefanM1Text:
-	text "I just love this"
-	line "new slot machine."
+	text "I just love this new slot"
+	line "machine."
 
-	para "It's more of a"
-	line "challenge than the"
-	cont "ones in Celadon."
+	para "It's more of a challenge than"
+	line "the ones in Celadon."
 	done
 
 GoldenrodGameCornerCooltrainerMText:
-	text "Life is a gamble."
-	line "I'm going to flip"
-	cont "cards till I drop!"
+	text "Life is a gamble. I'm going to"
+	line "flip cards till I drop!"
 	done
 
 GoldenrodGameCornerPokefanFText:
 	text "Card flip…"
 
-	para "I prefer it over"
-	line "the slots because"
+	para "I prefer it over the slots"
+	line "because it's easier"
 
-	para "it's easier to"
-	line "figure the odds."
+	para "to figure the odds."
 
-	para "But the payout is"
-	line "much lower."
+	para "But the payout is much lower."
 	done
 
 GoldenrodGameCornerCooltrainerFText:
-	text "I won't quit until"
-	line "I win!"
+	text "I won't quit until I win!"
 	done
 
 GoldenrodGameCornerGentlemanText:
-	text "I taught Ice Beam"
-	line "to my #mon."
+	text "I taught Ice Beam to my #mon."
 
-	para "It was hard to get"
-	line "enough coins for"
-
-	para "it, but it was"
-	line "worth it."
+	para "It was hard to get enough coins"
+	line "for it, but it was worth it."
 	done
 
 GoldenrodGameCornerPokefanM2Text:
-	text "I couldn't win at"
-	line "the slots, and I"
-
-	para "blew it on card"
-	line "flipping…"
+	text "I couldn't win at the slots, and"
+	line "I blew it on card flipping…"
 
 	para "I got so furious,"
-	line "I tossed out my"
 
-	para "Coin Case in the"
-	line "Underground."
+	para "I tossed out my Coin Case in"
+	line "the Underground."
 	done
 
 GoldenrodGameCornerPokefanM3Text:
-	text "Wahahah! The coins"
-	line "keep rolling in!"
+	text "Wahahah! The coins keep"
+	line "rolling in!"
 	done

@@ -2,69 +2,58 @@ WadeAskNumber1Text:
 	text "You're awesome!"
 	line "I like you!"
 
-	para "I look for #mon"
-	line "here every day."
+	para "I look for #mon here"
+	line "every day."
 
-	para "When I'm in the"
-	line "grass, I find all"
-	cont "kinds of Berries."
+	para "When I'm in the grass, I find all"
+	line "kinds of Berries."
 
-	para "If you'd like,"
-	line "I'll share some."
+	para "If you'd like, I'll share some."
 
-	para "Could I get your"
-	line "phone number?"
+	para "Could I get your phone number?"
 	done
 
 WadeAskNumber2Text:
-	text "When I'm in the"
-	line "grass, I find all"
-	cont "kinds of Berries."
+	text "When I'm in the grass, I find all"
+	line "kinds of Berries."
 
-	para "If you'd like,"
-	line "I'll share some."
+	para "If you'd like, I'll share some."
 
-	para "Could I get your"
-	line "phone number?"
+	para "Could I get your phone number?"
 	done
 
 WadeNumberAcceptedText:
-	text "You'll hear from"
-	line "me as soon as I"
+	text "You'll hear from me as soon as"
+	line "I find anything"
 
-	para "find anything that"
-	line "you might like."
+	para "that you might like."
 	done
 
 WadeNumberDeclinedText:
-	text "Oh well. Don't be"
-	line "shy if you want to"
-	cont "get my number."
+	text "Oh well. Don't be shy if you"
+	line "want to get my number."
 	done
 
 WadePhoneFullText:
-	text "Your phone list"
-	line "has no room for my"
-	cont "number."
+	text "Your phone list has no room for"
+	line "my number."
 	done
 
 WadeRematchText:
-	text "I was waiting for"
-	line "you. Let's battle!"
+	text "I was waiting for you."
+	line "Let's battle!"
 	done
 
 WadeGiftText:
-	text "Good to see you!"
-	line "See? This is what"
+	text "Good to see you! See?"
 
-	para "I found."
+	para "This is what I found."
 	line "It's for you!"
 	done
 
 WadePackFullText:
-	text "Oops, your Bag's"
-	line "full. Too bad."
+	text "Oops, your Bag's full. Too bad."
 
-	para "You should come"
-	line "back for it later."
+	para "You should come back for"
+	line "it later."
 	done

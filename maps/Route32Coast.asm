@@ -39,14 +39,12 @@ Route32Coast_MapScriptHeader:
 GenericTrainerSwimmermMichel:
 	generictrainer SWIMMERM, MICHEL, EVENT_BEAT_SWIMMERM_MICHEL, .SeenText, .BeatenText
 
-	text "Lesson learned--"
-	line "do warm-up exer-"
-	cont "cises."
+	text "Lesson learned--do warm-up"
+	line "exercises."
 	done
 
 .SeenText:
-	text "I was waiting"
-	line "for you!"
+	text "I was waiting for you!"
 
 	para "Let's battle!"
 	line "Now!"
@@ -64,27 +62,23 @@ TrainerSwimmermLucas:
 	endifjustbattled
 	jumpthistextfaceplayer
 
-	text "Rainbows caused by"
-	line "sunlight appear"
+	text "Rainbows caused by sunlight"
+	line "appear opposite"
 
-	para "opposite the sun"
-	line "in the sky."
+	para "the sun in the sky."
 
 	para "Interesting, huh?"
 	done
 
 .SeenText:
-	text "Reflecting and re-"
-	line "fracting light"
+	text "Reflecting and refracting light"
+	line "through water"
 
-	para "through water"
-	line "droplets creates"
-	cont "a rainbow."
+	para "droplets creates a rainbow."
 	done
 
 .BeatenText:
-	text "That battle was"
-	line "full of color!"
+	text "That battle was full of color!"
 	done
 
 GenericTrainerSwimmerfAlison:
@@ -93,27 +87,23 @@ GenericTrainerSwimmerfAlison:
 	text "Inhale…"
 	line "Exhale…"
 
-	para "Isn't this"
-	line "refreshing?"
+	para "Isn't this refreshing?"
 	done
 
 .SeenText:
-	text "Before battling"
-	line "you must breathe"
-	cont "deeply."
+	text "Before battling you must"
+	line "breathe deeply."
 	done
 
 .BeatenText:
-	text "Glub… I inhaled"
-	line "some seawater…"
+	text "Glub… I inhaled some seawater…"
 	done
 
 GenericTrainerSwimmerfStephanie:
 	generictrainer SWIMMERF, STEPHANIE, EVENT_BEAT_SWIMMERF_STEPHANIE, .SeenText, .BeatenText
 
-	text "Sound travels"
-	line "faster in water"
-	cont "than in air."
+	text "Sound travels faster in water"
+	line "than in air."
 
 	para "Neat, isn't it?"
 	done
@@ -133,168 +123,144 @@ TrainerBird_keeperPowell:
 	endifjustbattled
 	jumpthistextfaceplayer
 
-	text "My #mon can"
-	line "use Fly even while"
+	text "My #mon can use Fly even"
+	line "while fainted,"
 
-	para "fainted, so I can"
-	line "still get home."
+	para "so I can still get home."
 
 	para "Convenient, eh?"
 	done
 
 .SeenText:
-	text "I can't swim, so"
-	line "I flew here on my"
-	cont "#mon."
+	text "I can't swim, so I flew here on"
+	line "my #mon."
 	done
 
 .BeatenText:
-	text "Oh no! My"
-	line "#mon!"
+	text "Oh no! My #mon!"
 	done
 
 GenericTrainerCosplayerChloe:
 	generictrainer COSPLAYER, CHLOE, EVENT_BEAT_COSPLAYER_CHLOE, .SeenText, .BeatenText
 
-	text "When I'm dressed"
-	line "like this, people"
-	para "say I'm the cutest"
+	text "When I'm dressed like this,"
+
+	para "people say I'm the cutest"
 	line "wherever I go."
 	done
 
 .SeenText:
-	text "Like my costume?"
-	line "It's super effect-"
-	cont "ive!"
+	text "Like my costume? It's super"
+	line "effective!"
 	done
 
 .BeatenText:
-	text "Well, that wasn't"
-	line "very effective…"
+	text "Well, that wasn't very effective…"
 	done
 
 GenericTrainerFisherKiley:
 	generictrainer FISHER, KILEY, EVENT_BEAT_FISHER_KILEY, .SeenText, .BeatenText
 
-	text "You have to have a"
-	line "good Rod if you"
-
-	para "want to catch good"
-	line "#mon."
+	text "You have to have a good Rod if"
+	line "you want to catch good #mon."
 	done
 
 .SeenText:
-	text "Heh, I'm on a roll"
-	line "today. How about a"
-	cont "battle, kid?"
+	text "Heh, I'm on a roll today. How"
+	line "about a battle, kid?"
 	done
 
 .BeatenText:
-	text "Oof. I wasn't"
-	line "lucky that time."
+	text "Oof. I wasn't lucky that time."
 	done
 
 GenericTrainerCamperCraig:
 	generictrainer CAMPER, CRAIG, EVENT_BEAT_CAMPER_CRAIG, .SeenText, .BeatenText
 
-	text "Adventure lives"
-	line "outside your tent,"
+	text "Adventure lives outside"
+	line "your tent,"
 
-	para "so get out there"
-	line "and have a blast!"
+	para "so get out there and have"
+	line "a blast!"
 	done
 
 .SeenText:
-	text "Nothing beats the"
-	line "great outdoors!"
+	text "Nothing beats the great"
+	line "outdoors!"
 	done
 
 .BeatenText:
-	text "I'm one happy"
-	line "Camper."
+	text "I'm one happy Camper."
 	done
 
 GenericTrainerLassLayla:
 	generictrainer LASS, LAYLA, EVENT_BEAT_LASS_LAYLA, .SeenText, .BeatenText
 
-	text "If you make a wish"
-	line "and tell someone"
-	cont "what it is, it"
-	cont "won't come true!"
+	text "If you make a wish and tell"
+	line "someone what it is, it won't"
+	cont "come true!"
 	done
 
 .SeenText:
-	text "If you had one"
-	line "wish, what would"
-	cont "it be?"
+	text "If you had one wish, what would"
+	line "it be?"
 	done
 
 .BeatenText:
-	text "Don't tell me your"
-	line "wish, though!"
+	text "Don't tell me your wish, though!"
 	done
 
 GenericTrainerCoupleFoxandrae1:
 	generictrainer COUPLE, FOXANDRAE1, EVENT_BEAT_COUPLE_FOX_AND_RAE, .SeenText, .BeatenText
 
-	text "Fox: Our teamwork"
-	line "as a Couple wasn't"
-	cont "enough this time."
+	text "Fox: Our teamwork as a Couple"
+	line "wasn't enough this time."
 	done
 
 .SeenText:
-	text "Fox: Come on, Rae,"
-	line "let's battle!"
+	text "Fox: Come on, Rae, let's battle!"
 	done
 
 .BeatenText:
-	text "Fox: You beat Rae"
-	line "and me…"
+	text "Fox: You beat Rae and me…"
 	done
 
 GenericTrainerCoupleFoxandrae2:
 	generictrainer COUPLE, FOXANDRAE2, EVENT_BEAT_COUPLE_FOX_AND_RAE, .SeenText, .BeatenText
 
-	text "Rae: We lost, but"
-	line "we're still a"
-	cont "happy Couple."
+	text "Rae: We lost, but we're still a"
+	line "happy Couple."
 	done
 
 .SeenText:
-	text "Rae: Hey Fox, why"
-	line "don't we have a"
-	cont "battle?"
+	text "Rae: Hey Fox, why don't we have"
+	line "a battle?"
 	done
 
 .BeatenText:
-	text "Rae: How could you"
-	line "beat Fox and me?"
+	text "Rae: How could you beat Fox"
+	line "and me?"
 	done
 
 Route32CoastLassText:
 	text "Pant, pant…"
 
-	para "I finally got"
-	line "through that cave."
+	para "I finally got through that cave."
 
-	para "It was much bigger"
-	line "than I'd expected."
+	para "It was much bigger than"
+	line "I'd expected."
 
-	para "I got too tired to"
-	line "explore the whole"
-
-	para "thing, so I came"
-	line "outside."
+	para "I got too tired to explore the"
+	line "whole thing, so I came outside."
 	done
 
 Route32CoastTrainerTipsText:
 	text "Trainer Tips"
 
-	para "A #mon with the"
-	line "Pickup ability"
+	para "A #mon with the Pickup ability"
+	line "might hold"
 
-	para "might hold an item"
-	line "after a battle!"
+	para "an item after a battle!"
 	done
 
 Route32CoastUnionCaveSignText:

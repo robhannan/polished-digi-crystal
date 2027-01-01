@@ -39,42 +39,33 @@ GourmetManiacScript:
 
 	text "Merci! Thank you!"
 
-	para "With this, I can"
-	line "create something"
-	cont "superb."
+	para "With this, I can create"
+	line "something superb."
 	done
 
 .GreetingText:
-	text "Hi there! I am"
-	line "a gourmet Baker!"
+	text "Hi there! I am a gourmet Baker!"
 
-	para "I cook wonderful"
-	line "dishes with only"
-	cont "the finest of"
-	cont "ingredients!"
+	para "I cook wonderful dishes with"
+	line "only the finest of ingredients!"
 
-	para "Do you have any"
-	line "ingredients to"
-	cont "sell me?"
+	para "Do you have any ingredients to"
+	line "sell me?"
 	done
 
 .OfferText:
-	text "Oh, it smells so"
-	line "good!"
+	text "Oh, it smells so good!"
 
-	para "Would you accept"
-	line "¥"
+	para "Would you accept ¥"
 	text_decimal hMoneyTemp, 3, 7
-	text " for it?"
+	line "for it?"
 	done
 
 .WrongItemText:
-	text "Hmmm… This is not"
-	line "quite what I'm"
-	cont "looking for."
+	text "Hmmm… This is not quite what"
+	line "I'm looking for."
 	done
 
 .NoItemText:
-	text "Aww… Well,"
-	line "that's OK."
+	text "Aww… Well, that's OK."
 	done

@@ -47,8 +47,9 @@ HiddenPowerGuy:
 
 	para "Your "
 	text_ram wStringBuffer3
-	line "has a Hidden Power"
-	cont "of "
+	text " has a"
+	line "Hidden Power of"
+	cont ""
 	text_ram wStringBuffer1
 	text "!"
 	done
@@ -56,46 +57,38 @@ HiddenPowerGuy:
 .Egg:
 	jumpthisopenedtext
 
-	text "An Egg has not yet"
-	line "developed a Hidden"
-	cont "Power…"
+	text "An Egg has not yet developed a"
+	line "Hidden Power…"
 	done
 
 .Text1:
-	text "…You have strayed"
-	line "far…"
+	text "…You have strayed far…"
 
-	para "Here I have medi-"
-	line "tated. Inside me,"
+	para "Here I have meditated."
 
-	para "a new power has"
+	para "Inside me, a new power has"
 	line "been awakened."
 
-	para "Let me share my"
-	line "power with your"
-	cont "#mon."
+	para "Let me share my power with"
+	line "your #mon."
 
 	para "Take this, child."
 	done
 
 .Text2:
-	text "Do you see it? It"
-	line "is Hidden Power!"
+	text "Do you see it? It is Hidden"
+	line "Power!"
 
-	para "It draws out the"
-	line "power of #mon"
-	cont "for attacking."
+	para "It draws out the power of"
+	line "#mon for attacking."
 
-	para "Remember this: its"
-	line "type depends on"
-	cont "the #mon"
-	cont "using it."
+	para "Remember this: its type depends"
+	line "on the #mon using it."
 	done
 
 .Text3:
-	text "Shall I divine"
-	line "the Hidden Power"
-	cont "of your #mon?"
+	text "Shall I divine the Hidden Power"
+	line "of your #mon?"
 	done
 
 .Text4:
@@ -103,9 +96,8 @@ HiddenPowerGuy:
 	done
 
 .Text5:
-	text "Which #mon's"
-	line "Hidden Power"
-	cont "should I find?"
+	text "Which #mon's Hidden Power"
+	line "should I find?"
 	done
 
 .Text7:

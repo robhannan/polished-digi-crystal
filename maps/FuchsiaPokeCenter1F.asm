@@ -28,15 +28,12 @@ PokemonJournalJanineScript:
 
 	text "#mon Journal"
 
-	para "Special Feature:"
-	line "Leader Janine!"
+	para "Special Feature: Leader Janine!"
 
-	para "Janine was said to"
-	line "be a fan of the"
+	para "Janine was said to be a fan of"
+	line "the #mon zoo in Fuchsia City"
 
-	para "#mon zoo in"
-	line "Fuchsia City"
-	cont "as a child."
+	para "as a child."
 	done
 
 JanineImpersonatorScript:
@@ -53,13 +50,11 @@ JanineImpersonatorScript:
 	end
 
 .Text1:
-	text "I'm Janine! Hocus-"
-	line "pocus… Poof!"
+	text "I'm Janine! Hocus-pocus… Poof!"
 	done
 
 .Text2:
-	text "See? I look just"
-	line "like her now!"
+	text "See? I look just like her now!"
 	done
 
 .SpinMovement:
@@ -73,19 +68,15 @@ endr
 	step_end
 
 FuchsiaPokeCenter1FCooltrainerMText:
-	text "Hey! You have a"
-	line "brand new kind of"
-	cont "Digivice."
+	text "Hey! You have a brand new kind"
+	line "of Digivice."
 
-	para "Did Prof.Oak give"
-	line "that to you?"
+	para "Did Prof.Oak give that to you?"
 	done
 
 FuchsiaPokeCenter1FCooltrainerFText:
-	text "I got quite a"
-	line "shock at the Gym."
+	text "I got quite a shock at the Gym."
 
-	para "There were all"
-	line "these girls who"
-	cont "looked identical."
+	para "There were all these girls who"
+	line "looked identical."
 	done

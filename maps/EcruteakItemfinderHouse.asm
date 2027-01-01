@@ -31,29 +31,21 @@ EcruteakItemfinderGuy:
 	jumpthisopenedtext
 
 ItemfinderExplanationText:
-	text "There are many"
-	line "items lying about"
+	text "There are many items lying"
+	line "about that aren't obvious."
 
-	para "that aren't ob-"
-	line "vious."
+	para "Use Itemfinder to check"
 
-	para "Use Itemfinder to"
-	line "check if there is"
-
-	para "an item on the"
+	para "if there is an item on the"
 	line "ground near you."
 
-	para "It doesn't show"
-	line "the exact spot,"
+	para "It doesn't show the exact spot,"
+	line "so you'll have to look yourself."
 
-	para "so you'll have to"
-	line "look yourself."
+	para "Oh yeah--I heard there"
+	line "are items"
 
-	para "Oh yeah--I heard"
-	line "there are items"
-
-	para "in Ecruteak's"
-	line "Burned Tower."
+	para "in Ecruteak's Burned Tower."
 	done
 
 EcruteakHistoryBook:
@@ -66,80 +58,63 @@ EcruteakHistoryBook:
 	iffalse_endtext
 	jumpthisopenedtext
 
-	text "Ecruteak was also"
-	line "home to three"
+	text "Ecruteak was also home to"
+	line "three #mon"
 
-	para "#mon that raced"
-	line "around the town."
+	para "that raced around the town."
 
-	para "They were said to"
-	line "have been born of"
+	para "They were said to have been"
+	line "born of water,"
 
-	para "water, lightning"
-	line "and fire."
+	para "lightning and fire."
 
-	para "But they could not"
-	line "contain their"
-	cont "excessive power."
+	para "But they could not contain their"
+	line "excessive power."
 
-	para "So they say the"
-	line "three ran like the"
-
-	para "wind off into the"
-	line "grassland."
+	para "So they say the three ran like"
+	line "the wind off into the grassland."
 	done
 
 EcruteakItemfinderAdventureText:
-	text "Ah. You're on an"
-	line "adventure with"
-	cont "your #mon?"
+	text "Ah. You're on an adventure with"
+	line "your #mon?"
 
-	para "Well, what's an"
-	line "adventure without"
-	cont "treasure hunting?"
+	para "Well, what's an adventure"
+	line "without treasure hunting?"
 
-	para "Am I right, or am"
-	line "I right?"
+	para "Am I right, or am I right?"
 	done
 
 EcruteakItemfinderTrueSpiritText:
-	text "Good! You under-"
-	line "stand the true"
+	text "Good! You understand the true"
+	line "spirit of adventure."
 
-	para "spirit of adven-"
-	line "ture."
-
-	para "I like that! Take"
-	line "this with you."
+	para "I like that! Take this with you."
 	done
 
 EcruteakItemfinderToEachHisOwnText:
-	text "Oh… To each his"
-	line "own, I suppose…"
+	text "Oh… To each his own, I"
+	line "suppose…"
 	done
 
 EcruteakHistoryBookText:
-	text "History of"
-	line "Ecruteak"
+	text "History of Ecruteak"
 
 	para "Want to read it?"
 	done
 
 EcruteakTwoTowersText:
-	text "In Ecruteak, there"
-	line "were two towers."
+	text "In Ecruteak, there were"
+	line "two towers."
 
-	para "Each tower was the"
-	line "roost of powerful"
-	cont "flying #mon."
+	para "Each tower was the roost of"
+	line "powerful flying #mon."
 
-	para "But one of the"
-	line "towers burned to"
-	cont "the ground."
+	para "But one of the towers burned to"
+	line "the ground."
 
-	para "The two #mon"
-	line "haven't been seen"
-	cont "since…"
+	para "The two #mon haven't been"
+	line "seen since…"
 
 	para "Keep reading?"
 	done

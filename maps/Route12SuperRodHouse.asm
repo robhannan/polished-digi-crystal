@@ -30,15 +30,13 @@ Route12SuperRodHouseFishingGuruScript:
 	jumpthisopenedtext
 
 .GaveSuperRodText:
-	text "Try your hand at"
-	line "fishing wherever"
-	cont "there is water."
+	text "Try your hand at fishing"
+	line "wherever there is water."
 
-	para "Remember--you can"
-	line "catch different"
+	para "Remember--you can catch"
+	line "different"
 
-	para "#mon using"
-	line "different Rods."
+	para "#mon using different Rods."
 	done
 
 .Refused:
@@ -48,30 +46,24 @@ Route12SuperRodHouseFishingGuruScript:
 	endtext
 
 OfferSuperRodText:
-	text "I'm the Fishing"
-	line "Guru's younger"
-	cont "brother."
+	text "I'm the Fishing Guru's younger"
+	line "brother."
 
-	para "I can see that you"
-	line "like fishing."
+	para "I can see that you like fishing."
 
-	para "There's no doubt"
-	line "in my mind at all!"
+	para "There's no doubt in my mind"
+	line "at all!"
 
-	para "So? I know I'm"
-	line "right."
+	para "So? I know I'm right."
 	done
 
 GiveSuperRodText:
-	text "Yes, yes. Just as"
-	line "I thought!"
+	text "Yes, yes. Just as I thought!"
 
-	para "Here, fishing fan!"
-	line "Take this--it's a"
-	cont "Super Rod."
+	para "Here, fishing fan! Take this--"
+	line "it's a Super Rod."
 	done
 
 DontWantSuperRodText:
-	text "Huh? My own eyes"
-	line "deceived me?"
+	text "Huh? My own eyes deceived me?"
 	done

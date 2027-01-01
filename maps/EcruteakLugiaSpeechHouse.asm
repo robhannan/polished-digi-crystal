@@ -17,27 +17,24 @@ EcruteakLugiaSpeechHouse_MapScriptHeader:
 	object_event  5,  4, SPRITE_SCHOOLBOY, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, 0, OBJECTTYPE_COMMAND, jumptextfaceplayer, EcruteakLugiaSpeechHouseYoungsterText, -1
 
 EcruteakLugiaSpeechHouseGrampsText:
-	text "This happened when"
-	line "I was young."
+	text "This happened when I"
+	line "was young."
 
-	para "The sky suddenly"
-	line "turned black. A"
+	para "The sky suddenly turned black."
 
-	para "giant flying #-"
-	line "mon was blocking"
-	cont "out the sun."
+	para "A giant flying #mon was"
+	line "blocking out the sun."
 
-	para "I wonder what that"
-	line "#mon was?"
+	para "I wonder what that #mon"
+	line "was?"
 
-	para "It was like a bird"
-	line "and a dragon."
+	para "It was like a bird and a dragon."
 	done
 
 EcruteakLugiaSpeechHouseYoungsterText:
-	text "Is there really a"
-	line "#mon that big?"
+	text "Is there really a #mon"
+	line "that big?"
 
-	para "If it exists, it"
-	line "must be powerful."
+	para "If it exists, it must be"
+	line "powerful."
 	done

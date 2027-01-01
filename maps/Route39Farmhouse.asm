@@ -69,8 +69,8 @@ FarmerMScript_SellMilk:
 .Cancel:
 	jumpthisopenedtext
 
-	text "You don't want it?"
-	line "Come again, hear?"
+	text "You don't want it? Come"
+	line "again, hear?"
 	done
 
 .NotEnoughMoney:
@@ -83,8 +83,7 @@ FarmerMScript_SellMilk:
 .BagFull:
 	jumpthisopenedtext
 
-	text "I reckon yer"
-	line "Bag's full."
+	text "I reckon yer Bag's full."
 	done
 
 .MenuDataHeader:
@@ -103,8 +102,7 @@ FarmerMScript_SellMilk:
 .Milking:
 	jumpthisopenedtext
 
-	text "I best go do my"
-	line "milkin'."
+	text "I best go do my milkin'."
 	done
 
 PokefanF_AcrobaticsFarmer:
@@ -116,14 +114,11 @@ PokefanF_AcrobaticsFarmer:
 	iftruefwd .GiveAcrobatics
 	jumpthisopenedtext
 
-	text "Our milk even goes"
-	line "out to Kanto."
+	text "Our milk even goes out"
+	line "to Kanto."
 
-	para "So if our own"
-	line "Miltank won't give"
-
-	para "us any milk, we're"
-	line "in trouble."
+	para "So if our own Miltank won't give"
+	line "us any milk, we're in trouble."
 	done
 
 .GiveAcrobatics:
@@ -134,50 +129,39 @@ PokefanF_AcrobaticsFarmer:
 .GotAcrobatics:
 	jumpthisopenedtext
 
-	text "That there's"
-	line "Acrobatics."
+	text "That there's Acrobatics."
 
-	para "It's a move that"
-	line "hurts more if'n"
+	para "It's a move that hurts more if'n"
+	line "your #mon"
 
-	para "your #mon ain't"
-	line "holdin' an item."
+	para "ain't holdin' an item."
 
-	para "You best think how"
-	line "you ought to use"
-	cont "it, hon."
+	para "You best think how you ought"
+	line "to use it, hon."
 	done
 
 FarmerMText_SickCow:
-	text "My Miltank ain't"
-	line "givin' me milk"
-	cont "n'more."
+	text "My Miltank ain't givin' me"
+	line "milk n'more."
 
-	para "This here Farm's"
-	line "got famous milk."
+	para "This here Farm's got famous"
+	line "milk."
 
-	para "Most everyone"
-	line "wants a drink."
+	para "Most everyone wants a drink."
 
-	para "It'll give me lots"
-	line "o' milk if'n I"
-
-	para "feed it lots o'"
-	line "Berries, I reckon."
+	para "It'll give me lots o' milk if'n I"
+	line "feed it lots o' Berries, I reckon."
 	done
 
 FarmerMText_BuyMilk:
-	text "How'd you like my"
-	line "Moomoo Milk?"
+	text "How'd you like my Moomoo Milk?"
 
-	para "It's my pride and"
-	line "joy, there."
+	para "It's my pride and joy, there."
 
-	para "Give it to #mon"
-	line "to restore HP!"
+	para "Give it to #mon to restore"
+	line "HP!"
 
-	para "I'll give it to ya"
-	line "fer just ¥500."
+	para "I'll give it to ya fer just ¥500."
 	done
 
 FarmerMText_GotMilk:
@@ -191,12 +175,9 @@ FarmerMText_GotMilk:
 
 
 FarmerFText_HealedMiltank:
-	text "You fixed our"
-	line "Miltank, hon. Now"
+	text "You fixed our Miltank, hon. Now"
+	line "it gives Moomoo Milk again."
 
-	para "it gives Moomoo"
-	line "Milk again."
-
-	para "Here's somethin'"
-	line "fer your trouble."
+	para "Here's somethin' fer your"
+	line "trouble."
 	done

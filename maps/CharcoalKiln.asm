@@ -24,41 +24,32 @@ CharcoalKilnBoss:
 	iftrue_jumptextfaceplayer .Text2
 	jumpthistextfaceplayer
 
-	text "All the Otamamon"
-	line "have disappeared"
-	cont "from the town."
+	text "All the Otamamon have"
+	line "disappeared from the town."
 
-	para "The forest's pro-"
-	line "tector may be"
-	cont "angry with us…"
+	para "The forest's protector may be"
+	line "angry with us…"
 
-	para "It may be a bad"
-	line "omen. We should"
-	cont "stay in."
+	para "It may be a bad omen. We should"
+	line "stay in."
 	done
 
 .Text2:
-	text "The Otamamon have"
-	line "returned…"
+	text "The Otamamon have returned…"
 
-	para "But my Apprentice"
-	line "hasn't come back"
-	cont "from Ilex Forest."
+	para "But my Apprentice hasn't come"
+	line "back from Ilex Forest."
 
-	para "Where in the world"
-	line "is that lazy guy?"
+	para "Where in the world is that"
+	line "lazy guy?"
 	done
 
 .Text3:
-	text "You chased off"
-	line "Team Rocket and"
-
-	para "went to Ilex"
-	line "Forest alone?"
+	text "You chased off Team Rocket and"
+	line "went to Ilex Forest alone?"
 
 	para "That takes guts!"
-	line "I like that. Come"
-	cont "train with us."
+	line "I like that. Come train with us."
 	done
 
 CharcoalKilnApprentice:
@@ -75,32 +66,27 @@ CharcoalKilnApprentice:
 	endtext
 
 .Text1:
-	text "Where have all the"
-	line "Otamamon gone?"
+	text "Where have all the Otamamon"
+	line "gone?"
 
-	para "Are they out play-"
-	line "ing somewhere?"
+	para "Are they out playing"
+	line "somewhere?"
 	done
 
 .Text2:
-	text "I'm sorry--I for-"
-	line "got to thank you."
+	text "I'm sorry--I forgot to thank you."
 
-	para "This is Charcoal"
-	line "that I made."
+	para "This is Charcoal that I made."
 
-	para "Fire-type #mon"
-	line "would be happy to"
-	cont "hold that."
+	para "Fire-type #mon would be"
+	line "happy to hold that."
 	done
 
 .Text3:
-	text "The Otamamon came"
-	line "back, and you even"
-	cont "found Hagurumon."
+	text "The Otamamon came back, and"
+	line "you even found Hagurumon."
 
-	para "You're the cool-"
-	line "est, man!"
+	para "You're the coolest, man!"
 	done
 
 CharcoalKilnFarfetchdScript:

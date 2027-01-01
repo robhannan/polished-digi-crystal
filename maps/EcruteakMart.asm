@@ -17,26 +17,22 @@ EcruteakMart_MapScriptHeader:
 	object_event  6,  6, SPRITE_RICH_BOY, SPRITEMOVEDATA_SPINRANDOM_SLOW, 0, 0, -1, PAL_NPC_PURPLE, OBJECTTYPE_COMMAND, jumptextfaceplayer, EcruteakMartGrannyText, -1
 
 EcruteakMartSuperNerdText:
-	text "My Eevee evolved"
-	line "into an Espeon."
+	text "My Eevee evolved into"
+	line "an Espeon."
 
-	para "But my friend's"
-	line "Eevee turned into"
-	cont "an Umbreon."
+	para "But my friend's Eevee turned"
+	line "into an Umbreon."
 
-	para "I wonder why? We"
-	line "both were raising"
+	para "I wonder why?"
 
-	para "our Eevee in the"
-	line "same way…"
+	para "We both were raising our Eevee"
+	line "in the same way…"
 	done
 
 EcruteakMartGrannyText:
-	text "The Magnet Train"
-	line "in Goldenrod is"
-	cont "great, but there"
+	text "The Magnet Train in Goldenrod"
+	line "is great, but there were also"
 
-	para "were also plans to"
-	line "put a station in"
-	cont "Ecruteak at first."
+	para "plans to put a station in"
+	line "Ecruteak at first."
 	done

@@ -75,14 +75,12 @@ GoldenrodGymWhitneyScript:
 	jumpthisopenedtext
 
 	text "It's Attract!"
-	line "It makes full use"
 
-	para "of a #mon's"
-	line "charm."
+	para "It makes full use of a"
+	line "#mon's charm."
 
-	para "Isn't it just per-"
-	line "fect for a cutie"
-	cont "like me? ♥"
+	para "Isn't it just perfect for a cutie"
+	line "like me? ♥"
 	done
 
 TrainerLassCathy:
@@ -92,8 +90,7 @@ TrainerLassCathy:
 	endifjustbattled
 	jumpthistextfaceplayer
 
-	text "Do my #mon"
-	line "think I'm cute?"
+	text "Do my #mon think I'm cute?"
 	done
 
 WhitneyCriesScript:
@@ -109,42 +106,34 @@ WhitneyCriesScript:
 GenericTrainerSrandjrJoandcath1:
 	generictrainer SR_AND_JR, JOANDCATH1, EVENT_BEAT_SR_AND_JR_JO_AND_CATH, SrandjrJoandcath1SeenText, SrandjrJoandcath1BeatenText
 
-	text "Jo: I'm helping my"
-	line "junior Cath to"
+	text "Jo: I'm helping my junior Cath to"
+	line "earn a Badge from Whitney."
 
-	para "earn a Badge"
-	line "from Whitney."
-
-	para "She's improving"
-	line "gradually."
+	para "She's improving gradually."
 	done
 
 GenericTrainerSrandjrJoandcath2:
 	generictrainer SR_AND_JR, JOANDCATH2, EVENT_BEAT_SR_AND_JR_JO_AND_CATH, SrandjrJoandcath2SeenText, SrandjrJoandcath2BeatenText
 
-	text "Cath: I keep on"
-	line "losing to Whitney."
-	cont "It's depressing."
+	text "Cath: I keep on losing to"
+	line "Whitney. It's depressing."
 
-	para "I'm OK! If I lose,"
-	line "I'll just try"
-	cont "harder next time!"
+	para "I'm OK! If I lose, I'll just try"
+	line "harder next time!"
 	done
 
 GenericTrainerBeautyVictoria:
 	generictrainer BEAUTY, VICTORIA, EVENT_BEAT_BEAUTY_VICTORIA, BeautyVictoriaSeenText, BeautyVictoriaBeatenText
 
-	text "Wow, you must be"
-	line "good to beat me!"
-	cont "Keep it up!"
+	text "Wow, you must be good to beat"
+	line "me! Keep it up!"
 	done
 
 GenericTrainerBeautySamantha:
 	generictrainer BEAUTY, SAMANTHA, EVENT_BEAT_BEAUTY_SAMANTHA, BeautySamanthaSeenText, BeautySamanthaBeatenText
 
-	text "I taught Gabumon"
-	line "moves for taking"
-	cont "on any type…"
+	text "I taught Gabumon moves for"
+	line "taking on any type…"
 	done
 
 GoldenrodGymGuyScript:
@@ -152,25 +141,18 @@ GoldenrodGymGuyScript:
 	iftrue_jumptextfaceplayer GoldenrodGymGuyWinText
 	jumpthistextfaceplayer
 
-	text "Yo! Champ in"
-	line "making!"
+	text "Yo! Champ in making!"
 
-	para "This Gym is home"
-	line "to Normal-type"
-	cont "#mon trainers."
+	para "This Gym is home to"
+	line "Normal-type #mon trainers."
 
-	para "I recommend you"
-	line "use Fighting-type"
-	cont "#mon."
+	para "I recommend you use"
+	line "Fighting-type #mon."
 
-	para "But be careful--"
-	line "Fairy #mon"
+	para "But be careful--Fairy #mon"
+	line "resist Fighting-type moves,"
 
-	para "resist Fighting-"
-	line "type moves,"
-
-	para "and they're used"
-	line "here too!"
+	para "and they're used here too!"
 	done
 
 GoldenrodGymStatue:
@@ -198,16 +180,13 @@ JoWalksAwayMovement:
 WhitneyBeforeText:
 	text "Hi! I'm Whitney!"
 
-	para "Everyone was into"
-	line "#mon, so I got"
-	cont "into it too!"
+	para "Everyone was into #mon, so I"
+	line "got into it too!"
 
-	para "#mon are"
-	line "super cute!"
+	para "#mon are super cute!"
 
-	para "You want to bat-"
-	line "tle? I'm warning"
-	cont "you--I'm good!"
+	para "You want to battle? I'm warning"
+	line "you--I'm good!"
 	done
 
 WhitneyShouldntBeSoSeriousText:
@@ -216,122 +195,96 @@ WhitneyShouldntBeSoSeriousText:
 	para "…Waaaaaaah!"
 	line "You're mean!"
 
-	para "You shouldn't be"
-	line "so serious! You…"
-	cont "you child, you!"
+	para "You shouldn't be so serious!"
+	line "You… you child, you!"
 	done
 
 
 WhitneyWhatDoYouWantText:
 	text "…Sniff…"
 
-	para "What? What do you"
-	line "want? A Badge?"
+	para "What? What do you want?"
+	line "A Badge?"
 
 	para "Oh, right."
-	line "I forgot. Here's"
-	cont "the Plain Badge."
+	line "I forgot. Here's the Plain Badge."
 	done
 
 WhitneyPlainBadgeText:
-	text "The Plain Badge"
-	line "lets your #mon"
+	text "The Plain Badge lets your"
+	line "#mon use"
 
-	para "use Strength out-"
-	line "side of battle."
+	para "Strength outside of battle."
 
-	para "Oh, you can have"
-	line "this too!"
+	para "Oh, you can have this too!"
 	done
 
 WhitneyGoodCryText:
-	text "Ah, that was a"
-	line "good cry!"
+	text "Ah, that was a good cry!"
 
-	para "Come for a visit"
-	line "again! Bye-bye!"
+	para "Come for a visit again! Bye-bye!"
 	done
 
 LassCathySeenText:
-	text "Don't let my"
-	line "#mon's cute"
-
-	para "looks fool you."
-	line "They can whip you!"
+	text "Don't let my #mon's cute looks"
+	line "fool you. They can whip you!"
 	done
 
 LassCathyBeatenText:
-	text "Darn… I thought"
-	line "you were weak…"
+	text "Darn… I thought you were weak…"
 	done
 
 SrandjrJoandcath1SeenText:
-	text "Jo: If you want to"
-	line "face Whitney,"
+	text "Jo: If you want to face Whitney,"
+	line "you'll have to go through me!"
 
-	para "you'll have to go"
-	line "through me!"
-
-	para "Cath, did that"
-	line "sound cool?"
+	para "Cath, did that sound cool?"
 	done
 
 SrandjrJoandcath1BeatenText:
-	text "Jo: Losing isn't"
-	line "cool at all!"
+	text "Jo: Losing isn't cool at all!"
 	done
 
 SrandjrJoandcath2SeenText:
-	text "Cath: I'm trying"
-	line "to beat Whitney,"
-	cont "but my senior and"
+	text "Cath: I'm trying to beat Whitney,"
 
-	para "I can beat you"
-	line "first!"
+	para "but my senior and I can beat"
+	line "you first!"
 	done
 
 SrandjrJoandcath2BeatenText:
-	text "Cath: Oh, no,"
-	line "no, no!"
+	text "Cath: Oh, no, no, no!"
 	done
 
 JoWhitneyCriesText:
-	text "Oh, no. You made"
-	line "Whitney cry."
+	text "Oh, no. You made Whitney cry."
 
-	para "It's OK. She'll"
-	line "stop soon. She"
-
-	para "always cries when"
-	line "she loses."
+	para "It's OK. She'll stop soon. She"
+	line "always cries when she loses."
 	done
 
 BeautyVictoriaSeenText:
-	text "Oh, you are a cute"
-	line "little trainer! ♥"
+	text "Oh, you are a cute little"
+	line "trainer! ♥"
 
-	para "I like you, but I"
-	line "won't hold back!"
+	para "I like you, but I won't"
+	line "hold back!"
 	done
 
 BeautyVictoriaBeatenText:
-	text "Let's see… Oops,"
-	line "it's over?"
+	text "Let's see… Oops, it's over?"
 	done
 
 BeautySamanthaSeenText:
-	text "Give it your best"
-	line "shot, or I'll take"
-	cont "you down!"
+	text "Give it your best shot, or I'll"
+	line "take you down!"
 	done
 
 BeautySamanthaBeatenText:
-	text "No! Oh, Gabumon,"
-	line "I'm so sorry!"
+	text "No! Oh, Gabumon, I'm so sorry!"
 	done
 
 GoldenrodGymGuyWinText:
-	text "You won? Great! I"
-	line "was busy admiring"
-	cont "the ladies here."
+	text "You won? Great! I was busy"
+	line "admiring the ladies here."
 	done

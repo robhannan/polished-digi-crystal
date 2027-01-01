@@ -18,14 +18,11 @@ CopycatsHouse1F_MapScriptHeader:
 	pokemon_event  4,  5, BLISSEY, SPRITEMOVEDATA_POKEMON, -1, PAL_MON_WHITE_PINK, CopycatsHouse1FBlisseyText, -1
 
 CopycatsHouse1FPokefanMText:
-	text "My daughter likes"
-	line "to mimic people."
+	text "My daughter likes to mimic"
+	line "people."
 
-	para "Her mimicry has"
-	line "earned her the"
-
-	para "nickname Copycat"
-	line "around here."
+	para "Her mimicry has earned her the"
+	line "nickname Copycat around here."
 	done
 
 CopycatsHouse1FPokefanFScript:
@@ -36,20 +33,17 @@ CopycatsHouse1FPokefanFScript:
 	text "My daughter is so"
 	line "self-centered…"
 
-	para "She only has a few"
-	line "friends."
+	para "She only has a few friends."
 	done
 
 .Text2:
-	text "She recently lost"
-	line "the # Doll that"
+	text "She recently lost the # Doll"
 
-	para "a boy gave her"
-	line "three years ago."
+	para "that a boy gave her three"
+	line "years ago."
 
-	para "Ever since then,"
-	line "she's gotten even"
-	cont "better at mimicry…"
+	para "Ever since then, she's gotten"
+	line "even better at mimicry…"
 	done
 
 CopycatsHouse1FBlisseyText:

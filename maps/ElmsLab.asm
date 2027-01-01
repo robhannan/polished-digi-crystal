@@ -175,11 +175,10 @@ ElmEggHatchedScript:
 	iffalsefwd ElmCheckGotEggAgain
 	jumpthisopenedtext
 
-	text "<PLAYER>? I thought"
-	line "the Egg hatched."
+	text "<PLAYER>? I thought the"
+	line "Egg hatched."
 
-	para "Where is the"
-	line "#mon?"
+	para "Where is the #mon?"
 	done
 
 ElmCheckDemiveemonEgg:
@@ -200,9 +199,8 @@ ElmCheckGotEggAgain:
 	iftrue_jumpopenedtext ElmDescribesMrPokemonText
 	jumpthisopenedtext
 
-	text "If a wild #mon"
-	line "appears, let your"
-	cont "#mon battle it!"
+	text "If a wild #mon appears, let"
+	line "your #mon battle it!"
 	done
 
 LabTryToLeaveScript:
@@ -354,8 +352,7 @@ ElmsLabHealingMachine:
 	iftruefwd .CanHeal
 	jumpthisopenedtext
 
-	text "I wonder what this"
-	line "does?"
+	text "I wonder what this does?"
 	done
 
 .CanHeal:
@@ -482,12 +479,10 @@ ElmAskBattleScript:
 	special HealParty
 	jumpthistextfaceplayer
 
-	text "Elm: I'm proud"
-	line "of you, <PLAYER>."
+	text "Elm: I'm proud of you, <PLAYER>."
 
-	para "I was right to"
-	line "trust you with"
-	cont "a #mon!"
+	para "I was right to trust you with"
+	line "a #mon!"
 	done
 
 ElmGiveTicketScript:
@@ -738,8 +733,7 @@ ElmsLabLyraScript:
 	iffalse_jumptextfaceplayer ElmsLabLyraWhichPokemonText
 	jumpthistextfaceplayer
 
-	text "Your #mon"
-	line "looks cute too!"
+	text "Your #mon looks cute too!"
 	done
 
 ElmsLabWindow:
@@ -755,8 +749,7 @@ ElmsLabPC:
 	text "Observations On"
 	line "#mon Evolution"
 
-	para "…It says on the"
-	line "screen…"
+	para "…It says on the screen…"
 	done
 
 ElmsLab_WalkUpToElmMovement:
@@ -938,69 +931,51 @@ AfterTanemonMovement:
 	step_end
 
 ElmText_Intro:
-	text "Elm: <PLAYER>!"
-	line "There you are!"
+	text "Elm: <PLAYER>! There you are!"
 
 if !DEF(DEBUG)
-	para "Hello to you too,"
-	line "Lyra."
+	para "Hello to you too, Lyra."
 
-	para "I needed to ask"
-	line "you both a favor."
+	para "I needed to ask you both"
+	line "a favor."
 
 	para "You see…"
 
-	para "I'm writing a"
-	line "paper that I want"
+	para "I'm writing a paper that I want"
+	line "to present at a conference."
 
-	para "to present at a"
-	line "conference."
-
-	para "But there are some"
-	line "things I don't"
-
-	para "quite understand"
-	line "yet."
+	para "But there are some things I"
+	line "don't quite understand yet."
 
 	para "So!"
 
-	para "I'd like you both"
-	line "to raise #mon"
-
-	para "that I recently"
-	line "caught."
+	para "I'd like you both to raise"
+	line "#mon that I recently caught."
 endc
 	done
 
 ElmText_Accepted:
 	text "Thanks, <PLAYER>!"
 
-	para "You're a great"
-	line "help!"
+	para "You're a great help!"
 	done
 
 ElmText_Refused:
-	text "But… Please, I"
-	line "need your help!"
+	text "But… Please, I need your help!"
 	done
 
 ElmText_ResearchAmbitions:
-	text "When I announce my"
-	line "findings, I'm sure"
+	text "When I announce my findings, I'm"
+	line "sure we'll delve a bit deeper"
 
-	para "we'll delve a bit"
-	line "deeper into the"
+	para "into the many mysteries"
+	line "of #mon."
 
-	para "many mysteries of"
-	line "#mon."
-
-	para "You can count on"
-	line "it!"
+	para "You can count on it!"
 	done
 
 ElmText_GotAnEmail:
-	text "Oh, hey! I got an"
-	line "e-mail!"
+	text "Oh, hey! I got an e-mail!"
 
 	para "………………"
 	line "Hm… Uh-huh…"
@@ -1011,164 +986,131 @@ ElmText_GotAnEmail:
 ElmText_MissionFromMrPokemon:
 	text "Hey, listen."
 
-	para "I have an acquain-"
-	line "tance called Mr."
-	cont "#mon."
+	para "I have an acquaintance called"
+	line "Mr. #mon."
 
-	para "He keeps finding"
-	line "weird things and"
+	para "He keeps finding weird things"
 
-	para "raving about his"
+	para "and raving about his"
 	line "discoveries."
 
-	para "Anyway, I just got"
-	line "an e-mail from him"
+	para "Anyway,"
 
-	para "saying that this"
-	line "time it's real."
+	para "I just got an e-mail from him"
+	line "saying that this time it's real."
 
-	para "It is intriguing,"
-	line "but we're busy"
-
-	para "with our #mon"
-	line "research…"
+	para "It is intriguing, but we're busy"
+	line "with our #mon research…"
 
 	para "Wait!"
 
 	para "I know!"
 
-	para "<PLAYER>, can you"
-	line "go in our place?"
+	para "<PLAYER>, can you go in"
+	line "our place?"
 	done
 
 ElmText_ChooseAPokemon:
-	text "I want you to"
-	line "raise one of the"
+	text "I want you to raise one of the"
+	line "#mon contained in these Balls."
 
-	para "#mon contained"
-	line "in these Balls."
-
-	para "You'll be that"
-	line "#mon's first"
-	cont "partner, <PLAYER>!"
+	para "You'll be that #mon's first"
+	line "partner, <PLAYER>!"
 
 	para "Go on. Pick one!"
 	done
 
 
 LabWhereGoingText:
-	text "Elm: Wait! Where"
-	line "are you going?"
+	text "Elm: Wait! Where are you going?"
 	done
 
 TakeKoromonText:
-	text "Elm: You'll take"
-	line "Koromon, the"
-	cont "fire #mon?"
+	text "Elm: You'll take Koromon, the"
+	line "fire #mon?"
 	done
 
 TakeBukamonText:
-	text "Elm: Do you want"
-	line "Bukamon, the"
-	cont "water #mon?"
+	text "Elm: Do you want Bukamon, the"
+	line "water #mon?"
 	done
 
 TakeTanemonText:
-	text "Elm: So, you like"
-	line "Tanemon, the"
-	cont "grass #mon?"
+	text "Elm: So, you like Tanemon, the"
+	line "grass #mon?"
 	done
 
 DidntChooseStarterText:
-	text "Elm: Think it over"
-	line "carefully."
+	text "Elm: Think it over carefully."
 
-	para "Your partner is"
-	line "important."
+	para "Your partner is important."
 	done
 
 ChoseStarterText:
-	text "Elm: I think"
-	line "that's a great"
-	cont "#mon too!"
+	text "Elm: I think that's a great"
+	line "#mon too!"
 	done
 
 ElmDirectionsText1:
-	text "Mr.#mon lives a"
-	line "little bit beyond"
+	text "Mr.#mon lives a little bit"
+	line "beyond Cherrygrove,"
 
-	para "Cherrygrove, the"
-	line "next city over."
+	para "the next city over."
 
-	para "It's almost a"
-	line "direct route"
+	para "It's almost a direct route there,"
+	line "so you can't miss it."
 
-	para "there, so you"
-	line "can't miss it."
+	para "But just in case, here's my"
+	line "phone number."
 
-	para "But just in case,"
-	line "here's my phone"
-
-	para "number. Call me if"
-	line "anything comes up!"
+	para "Call me if anything comes up!"
 	done
 
 ElmDirectionsText2:
-	text "If your #mon is"
-	line "hurt, you should"
+	text "If your #mon is hurt, you"
+	line "should heal it with this machine."
 
-	para "heal it with this"
-	line "machine."
-
-	para "Feel free to use"
-	line "it anytime."
+	para "Feel free to use it anytime."
 	done
 
 ElmDirectionsText3:
-	text "<PLAYER>, I'm"
-	line "counting on you!"
+	text "<PLAYER>, I'm counting on you!"
 	done
 
 GotElmsNumberText:
-	text "<PLAYER> got Elm's"
-	line "phone number."
+	text "<PLAYER> got Elm's phone"
+	line "number."
 	done
 
 ElmDescribesMrPokemonText:
-	text "Mr.#mon goes"
-	line "everywhere and"
-	cont "finds rarities."
+	text "Mr.#mon goes everywhere and"
+	line "finds rarities."
 
-	para "Too bad they're"
-	line "just rare and"
-	cont "not very useful…"
+	para "Too bad they're just rare and"
+	line "not very useful…"
 	done
 
 ElmPokeBallText:
-	text "It contains a"
-	line "#mon caught by"
-	cont "Prof.Elm."
+	text "It contains a #mon caught"
+	line "by Prof.Elm."
 	done
 
 
 ElmsLabHealingMachineText2:
-	text "Would you like to"
-	line "heal your #mon?"
+	text "Would you like to heal"
+	line "your #mon?"
 	done
 
 ElmAfterTheftText1:
-	text "Elm: <PLAYER>, this"
-	line "is terrible…"
+	text "Elm: <PLAYER>, this is terrible…"
 
-	para "Oh, yes, what was"
-	line "Mr.#mon's big"
-	cont "discovery?"
+	para "Oh, yes, what was Mr.#mon's"
+	line "big discovery?"
 	done
 
 ElmAfterTheftText2:
-	text "<PLAYER> handed"
-	line "the Mystery Egg to"
-	cont "Prof.Elm."
+	text "<PLAYER> handed the Mystery"
+	line "Egg to Prof.Elm."
 	done
 
 ElmAfterTheftText3:
@@ -1176,108 +1118,84 @@ ElmAfterTheftText3:
 	done
 
 ElmAfterTheftText4:
-	text "But… Is it a"
-	line "#mon Egg?"
+	text "But… Is it a #mon Egg?"
 
-	para "If it is, it is a"
-	line "great discovery!"
+	para "If it is, it is a great discovery!"
 	done
 
 ElmAfterTheftText5:
 	text "Elm: What?!"
 
 if !DEF(DEBUG)
-	para "Prof.Oak gave you"
-	line "a Digivice?"
+	para "Prof.Oak gave you a Digivice?"
 
-	para "<PLAYER>, is that"
-	line "true? Th-that's"
-	cont "incredible!"
+	para "<PLAYER>, is that true?"
+	line "Th-that's incredible!"
 
-	para "He is superb at"
-	line "seeing the poten-"
-	cont "tial of people as"
-	cont "trainers."
+	para "He is superb at seeing the"
+	line "potential of people as trainers."
 
-	para "Wow, <PLAYER>. You"
-	line "may have what it"
+	para "Wow, <PLAYER>."
 
-	para "takes to become"
-	line "the Champion."
+	para "You may have what it takes to"
+	line "become the Champion."
 
-	para "You seem to be"
-	line "getting on great"
-	cont "with #mon too."
+	para "You seem to be getting on great"
+	line "with #mon too."
 
-	para "You should take"
-	line "the #mon Gym"
-	cont "challenge."
+	para "You should take the #mon"
+	line "Gym challenge."
 
-	para "The closest Gym"
-	line "would be the one"
-	cont "in Violet City."
+	para "The closest Gym would be the"
+	line "one in Violet City."
 endc
 	done
 
 ElmAfterTheftText6:
-	text "…<PLAYER>. The"
-	line "road to the"
+	text "…<PLAYER>. The road to the"
+	line "championship will be a long one."
 
-	para "championship will"
-	line "be a long one."
-
-	para "Before you leave,"
-	line "make sure that you"
-	cont "talk to your mom."
+	para "Before you leave, make sure"
+	line "that you talk to your mom."
 	done
 
 ElmAfterTheftText7:
-	text "And give me a call"
-	line "sometimes too."
+	text "And give me a call sometimes"
+	line "too."
 
-	para "If you want to"
-	line "know how your"
+	para "If you want to know how your"
+	line "#mon might evolve,"
 
-	para "#mon might"
-	line "evolve, then"
-
-	para "my research will"
-	line "be invaluable!"
+	para "then my research will be"
+	line "invaluable!"
 	done
 
 ElmStudyingEggText:
-	text "Elm: Don't give"
-	line "up! I'll call if"
-
-	para "I learn anything"
-	line "about that Egg!"
+	text "Elm: Don't give up! I'll call if I"
+	line "learn anything about that Egg!"
 	done
 
 ElmAideHasEggText:
-	text "Elm: <PLAYER>?"
-	line "Didn't you meet my"
-	cont "assistant?"
+	text "Elm: <PLAYER>? Didn't you meet"
+	line "my assistant?"
 
-	para "He should have met"
-	line "you with the Egg"
+	para "He should have met you"
 
-	para "at Violet City's"
+	para "with the Egg at Violet City's"
 	line "#mon Center."
 
-	para "You must have just"
-	line "missed him. Try to"
-	cont "catch him there."
+	para "You must have just missed him."
+	line "Try to catch him there."
 	done
 
 ElmWaitingEggHatchText:
-	text "Elm: Hey, has that"
-	line "Egg changed any?"
+	text "Elm: Hey, has that Egg"
+	line "changed any?"
 	done
 
 
 ShowElmDemiveemonText1:
-	text "Elm: <PLAYER>, you"
-	line "look great!"
+	text "Elm: <PLAYER>, you look great!"
 	done
 
 ShowElmDemiveemonText2:
@@ -1286,265 +1204,203 @@ ShowElmDemiveemonText2:
 	done
 
 ShowElmDemiveemonText3:
-	text "The Egg hatched!"
-	line "So, #mon are"
-	cont "born from Eggs…"
+	text "The Egg hatched! So, #mon"
+	line "are born from Eggs…"
 
-	para "No, perhaps not"
-	line "all #mon are."
+	para "No, perhaps not all #mon are."
 
-	para "Wow, there's still"
-	line "a lot of research"
-	cont "to be done."
+	para "Wow, there's still a lot of"
+	line "research to be done."
 	done
 
 ElmGiveOddSouvenirText1:
 	text "Thanks, <PLAYER>!"
-	line "You're helping"
 
-	para "unravel #mon"
+	para "You're helping unravel #mon"
 	line "mysteries for us!"
 
-	para "I want you to have"
-	line "this as a token of"
-	cont "our appreciation."
+	para "I want you to have this as a"
+	line "token of our appreciation."
 	done
 
 ElmGiveOddSouvenirText2:
-	text "That's an oddity"
-	line "I was given by"
-	cont "Mr. #mon."
+	text "That's an oddity I was given by"
+	line "Mr. #mon."
 
-	para "He told me it's a"
-	line "souvenir from his"
+	para "He told me it's a souvenir from"
+	line "his trip to a tropical island."
 
-	para "trip to a tropical"
-	line "island."
+	para "Supposedly there are a few"
+	line "species of #mon"
 
-	para "Supposedly there"
-	line "are a few species"
-
-	para "of #mon that"
-	line "like to hold it."
+	para "that like to hold it."
 	done
 
 ElmText_CallYou:
-	text "Elm: <PLAYER>, I'll"
-	line "call you if any-"
-	cont "thing comes up."
+	text "Elm: <PLAYER>, I'll call you if"
+	line "anything comes up."
 	done
 
 AideText_AfterTheft:
-	text "…sigh… That"
-	line "stolen #mon."
+	text "…sigh… That stolen #mon."
 
-	para "I wonder how it's"
-	line "doing."
+	para "I wonder how it's doing."
 
-	para "They say a #mon"
-	line "raised by a bad"
-
-	para "person turns bad"
-	line "itself."
+	para "They say a #mon raised by a"
+	line "bad person turns bad itself."
 	done
 
 AideText_ThiefReturnedMon:
 	text "<PLAYER>!"
 	line "Guess what!"
 
-	para "The boy who took"
-	line "the Professor's"
-	cont "#mon…"
+	para "The boy who took the"
+	line "Professor's #mon…"
 
-	para "…came back to"
-	line "return it!"
+	para "…came back to return it!"
 
-	para "But Prof.Elm said"
-	line "to him…"
+	para "But Prof.Elm said to him…"
 
-	para "“It seems that"
-	line "the #mon likes"
-	cont "you very much."
+	para "“It seems that the #mon likes"
+	line "you very much."
 
-	para "#mon do their"
-	line "best with someone"
-	cont "they love."
+	para "#mon do their best with"
+	line "someone they love."
 
-	para "I think it should"
-	line "stay with you.”"
+	para "I think it should stay with you.”"
 
-	para "…Isn't it moving?"
-	line "It made me cry!"
+	para "…Isn't it moving? It made"
+	line "me cry!"
 
-	para "I saw the boy's"
-	line "face as he left."
+	para "I saw the boy's face as he left."
 
-	para "He looked so"
-	line "happy!"
+	para "He looked so happy!"
 	done
 
 ElmGiveMasterBallText1:
-	text "Elm: Hi, <PLAYER>!"
-	line "Thanks to you, my"
+	text "Elm: Hi, <PLAYER>! Thanks to"
+	line "you, my research is going great!"
 
-	para "research is going"
-	line "great!"
-
-	para "Take this as a"
-	line "token of my"
-	cont "appreciation."
+	para "Take this as a token of"
+	line "my appreciation."
 	done
 
 ElmGiveMasterBallText2:
-	text "The Master Ball is"
-	line "the best!"
+	text "The Master Ball is the best!"
 
-	para "It's the ultimate"
-	line "Ball! It'll catch"
+	para "It's the ultimate Ball! It'll catch"
+	line "any #mon without fail."
 
-	para "any #mon with-"
-	line "out fail."
+	para "It's given only to recognized"
+	line "#mon researchers."
 
-	para "It's given only to"
-	line "recognized #mon"
-	cont "researchers."
+	para "I think you can make much"
+	line "better use of it"
 
-	para "I think you can"
-	line "make much better"
-
-	para "use of it than I"
-	line "can, <PLAYER>!"
+	para "than I can, <PLAYER>!"
 	done
 
 ElmGiveTicketText1:
-	text "Elm: <PLAYER>!"
-	line "There you are!"
+	text "Elm: <PLAYER>! There you are!"
 
-	para "I called because I"
-	line "have something for"
-	cont "you."
+	para "I called because I have"
+	line "something for you."
 
-	para "See? It's an"
-	line "S.S.Ticket."
+	para "See? It's an S.S.Ticket."
 
-	para "Now you can catch"
-	line "#mon in Kanto."
+	para "Now you can catch #mon"
+	line "in Kanto."
 
-	para "You can also take"
-	line "on new Gyms."
+	para "You can also take on new Gyms."
 
-	para "If you earn eight"
-	line "more Badges,"
+	para "If you earn eight more Badges,"
 
-	para "the Elite Four"
-	line "will battle you"
-
-	para "with all their"
-	line "strength."
+	para "the Elite Four will battle you"
+	line "with all their strength."
 	done
 
 ElmGiveTicketText2:
-	text "The ship departs"
-	line "from Olivine City."
+	text "The ship departs from"
+	line "Olivine City."
 
-	para "But you knew that"
-	line "already, <PLAYER>."
+	para "But you knew that already,"
+	line "<PLAYER>."
 
-	para "After all, you've"
-	line "traveled all over"
-	cont "with your #mon."
+	para "After all, you've traveled all"
+	line "over with your #mon."
 
-	para "Oh, that reminds"
-	line "me!"
+	para "Oh, that reminds me!"
 
-	para "Battle Tower has"
-	line "just opened up"
-	cont "near Olivine."
+	para "Battle Tower has just opened up"
+	line "near Olivine."
 
-	para "A champ like you"
-	line "should do well"
-	cont "competing there!"
+	para "A champ like you should do well"
+	line "competing there!"
 	done
 
 LyraAnnouncesGymChallengeText:
-	text "Lyra: There you"
-	line "are, <PLAYER>!"
+	text "Lyra: There you are, <PLAYER>!"
 
-	para "I saw your battle"
-	line "with the Champion"
-	cont "on TV."
+	para "I saw your battle with the"
+	line "Champion on TV."
 
-	para "You were incred-"
-	line "ible!"
+	para "You were incredible!"
 
-	para "It really inspired"
-	line "me, <PLAYER>."
+	para "It really inspired me, <PLAYER>."
 
-	para "Even if I can't"
-	line "reach that level…"
-	cont "I want to try."
+	para "Even if I can't reach that level…"
+	line "I want to try."
 
-	para "I want to see what"
-	line "I'm capable of."
+	para "I want to see what I'm"
+	line "capable of."
 
-	para "Prof.Elm, I'm"
-	line "sorry I can't keep"
-	cont "helping out here."
+	para "Prof.Elm, I'm sorry I can't keep"
+	line "helping out here."
 
-	para "I'm going to"
-	line "challenge all the"
+	para "I'm going to challenge all the"
+	line "Gyms in Johto and make it"
 
-	para "Gyms in Johto and"
-	line "make it to the"
-	cont "#mon League!"
+	para "to the #mon League!"
 
 	para "Wish me luck!"
 	line "See you later!"
 	done
 
 ElmAfterTicketText:
-	text "Elm: Well then,"
-	line "<PLAYER>, you both"
+	text "Elm: Well then, <PLAYER>,"
 
-	para "have your own"
+	para "you both have your own"
 	line "journeys now."
 
-	para "I wonder if she'll"
-	line "reach the League"
-	cont "first?"
+	para "I wonder if she'll reach the"
+	line "League first?"
 
-	para "Give my regards to"
-	line "Prof.Oak in Kanto!"
+	para "Give my regards to Prof.Oak"
+	line "in Kanto!"
 	done
 
 ElmBeforeBattleText:
 	text "Elm: <PLAYER>!"
-	line "How is your #-"
-	cont "journey so far?"
+	line "How is your #-journey"
+	cont "so far?"
 	done
 
 ElmByTheWayText:
-	text "While you're here,"
-	line "<PLAYER>…"
+	text "While you're here, <PLAYER>…"
 	done
 
 ElmAskBattleText:
-	text "I could use some"
-	line "practice battling"
+	text "I could use some practice"
+	line "battling"
 
-	para "a talented trainer"
-	line "like yourself."
+	para "a talented trainer like yourself."
 
-	para "How about it,"
-	line "<PLAYER>?"
+	para "How about it, <PLAYER>?"
 	done
 
 ElmSeenText:
-	text "Show me how much"
-	line "you've grown since"
-
-	para "you left New Bark"
-	line "Town!"
+	text "Show me how much you've grown"
+	line "since you left New Bark Town!"
 	done
 
 ElmWinText:
@@ -1552,98 +1408,78 @@ ElmWinText:
 	done
 
 ElmLoseText:
-	text "Were you going"
-	line "easy on me?"
+	text "Were you going easy on me?"
 	done
 
 ElmRefusedBattleText:
-	text "If your #mon"
-	line "need healing,"
-
-	para "just use the"
-	line "machine here."
+	text "If your #mon need healing,"
+	line "just use the machine here."
 	done
 
 
 AideText_GiveYouPotions:
-	text "<PLAYER>, I want"
-	line "you to have this"
-	cont "for your errand."
+	text "<PLAYER>, I want you to have"
+	line "this for your errand."
 	done
 
 AideText_AlwaysBusy:
-	text "There are only two"
-	line "of us, so we're"
-	cont "always busy."
+	text "There are only two of us, so"
+	line "we're always busy."
 	done
 
 AideText_TheftTestimony:
-	text "There was a loud"
-	line "noise outside…"
+	text "There was a loud noise"
+	line "outside…"
 
-	para "When we went to"
-	line "look, someone"
-	cont "stole a #mon."
+	para "When we went to look, someone"
+	line "stole a #mon."
 
-	para "It's unbelievable"
-	line "that anyone would"
-	cont "do that!"
+	para "It's unbelievable that anyone"
+	line "would do that!"
 
-	para "…sigh… That"
-	line "stolen #mon."
+	para "…sigh… That stolen #mon."
 
-	para "I wonder how it's"
-	line "doing."
+	para "I wonder how it's doing."
 
-	para "They say a #mon"
-	line "raised by a bad"
-
-	para "person turns bad"
-	line "itself."
+	para "They say a #mon raised by a"
+	line "bad person turns bad itself."
 	done
 
 ElmsLabOfficerText1:
-	text "I heard a #mon"
-	line "was stolen here."
+	text "I heard a #mon was"
+	line "stolen here."
 
 	para "Rule number one!"
-	line "“The criminal will"
 
-	para "always return to"
-	line "the scene of the"
-	cont "crime…”"
+	para "“The criminal will always return"
+	line "to the scene of the crime…”"
 
-	para "Oh my… So you're"
-	line "the thief?"
+	para "Oh my… So you're the thief?"
 	done
 
 ElmsLabOfficerText2:
 	text "What?"
 
-	para "You battled a"
-	line "trainer like that?"
+	para "You battled a trainer like that?"
 
-	para "Did you happen to"
-	line "get his name?"
+	para "Did you happen to get"
+	line "his name?"
 	done
 
 ElmsLabOfficerText3:
-	text "OK! So <RIVAL>"
-	line "was his name."
+	text "OK! So <RIVAL> was his name."
 
-	para "Thanks for helping"
-	line "my investigation!"
+	para "Thanks for helping my"
+	line "investigation!"
 	done
 
 ElmsLabLyraWhichPokemonText:
-	text "Which #mon are"
-	line "you going to pick,"
-	cont "<PLAYER>?"
+	text "Which #mon are you going to"
+	line "pick, <PLAYER>?"
 	done
 
 LyraChoosesStarterText:
-	text "Lyra: Then I'll"
-	line "pick this one!"
+	text "Lyra: Then I'll pick this one!"
 	done
 
 LyraReceivedStarterText:
@@ -1654,35 +1490,28 @@ LyraReceivedStarterText:
 	done
 
 LyraNicknamedTanemonText:
-	text "Lyra: It's so"
-	line "cute! I'll nick-"
-	cont "name it Chicory!"
+	text "Lyra: It's so cute! I'll nickname"
+	line "it Chicory!"
 	done
 
 LyraNicknamedKoromonText:
-	text "Lyra: It's so"
-	line "cute! I'll nick-"
-	cont "name it Cinder!"
+	text "Lyra: It's so cute! I'll nickname"
+	line "it Cinder!"
 	done
 
 LyraNicknamedBukamonText:
-	text "Lyra: It's so"
-	line "cute! I'll nick-"
-	cont "name it Toto!"
+	text "Lyra: It's so cute! I'll nickname"
+	line "it Toto!"
 	done
 
 
 ElmsLabLyraChallengeText:
-	text "Lyra: <PLAYER>!"
-	line "Let's get to know"
-
-	para "our #mon with"
-	line "a battle!"
+	text "Lyra: <PLAYER>! Let's get to"
+	line "know our #mon with a battle!"
 	done
 
 ElmsLabLyraWinText:
-	text "Good job,"
-	line "<PLAYER>!"
+	text "Good job, <PLAYER>!"
 	done
 
 ElmsLabLyraLossText:
@@ -1691,107 +1520,83 @@ ElmsLabLyraLossText:
 
 ElmsLabLyraText_YouWon:
 ElmsLabLyraText_YouLost:
-	text "That was an"
-	line "exciting battle!"
+	text "That was an exciting battle!"
 	done
 
 ElmsLabLyraThankYouText:
-	text "Thank you for the"
-	line "#mon, Prof."
-	cont "Elm."
+	text "Thank you for the #mon,"
+	line "Prof. Elm."
 	done
 
 ElmsLabLyraSeeYouText:
-	text "<PLAYER>, I'll"
-	line "see you later!"
+	text "<PLAYER>, I'll see you later!"
 
-	para "Have fun on your"
-	line "errand!"
+	para "Have fun on your errand!"
 	done
 
 ElmsLabLyraTheftInnocentText:
-	text "Lyra: Hold on!"
-	line "<PLAYER> has noth-"
-	cont "ing to do with it!"
+	text "Lyra: Hold on! <PLAYER> has"
+	line "nothing to do with it!"
 
-	para "I saw a red-haired"
-	line "boy spying on the"
-	cont "building!"
+	para "I saw a red-haired boy spying"
+	line "on the building!"
 	done
 
 ElmsLabLyraTheftGoodbyeText:
-	text "Lyra: <PLAYER>,"
-	line "I'm glad he under-"
+	text "Lyra: <PLAYER>, I'm glad he"
+	line "understood that you're innocent."
 
-	para "stood that you're"
-	line "innocent."
+	para "I hope he makes the thief"
+	line "return that #mon…"
 
-	para "I hope he makes"
-	line "the thief return"
-	cont "that #mon…"
-
-	para "Well then, see"
-	line "you later!"
+	para "Well then, see you later!"
 	done
 
 ElmsLabWindowText1:
 	text "The window's open."
 
-	para "A pleasant breeze"
-	line "is blowing in."
+	para "A pleasant breeze is blowing in."
 	done
 
 ElmsLabWindowText2:
-	text "He broke in"
-	line "through here!"
+	text "He broke in through here!"
 	done
 
 ElmsLabTravelTip1Text:
-	text "<PLAYER> opened a"
-	line "book."
+	text "<PLAYER> opened a book."
 
 	para "Travel Tip 1:"
 
-	para "Press Start to"
-	line "open the Menu."
+	para "Press Start to open the Menu."
 	done
 
 ElmsLabTravelTip2Text:
-	text "<PLAYER> opened a"
-	line "book."
+	text "<PLAYER> opened a book."
 
 	para "Travel Tip 2:"
 
-	para "Record your trip"
-	line "with Save!"
+	para "Record your trip with Save!"
 	done
 
 ElmsLabTravelTip3Text:
-	text "<PLAYER> opened a"
-	line "book."
+	text "<PLAYER> opened a book."
 
 	para "Travel Tip 3:"
 
-	para "Open your Bag and"
-	line "press Select to"
-	cont "move items."
+	para "Open your Bag and press Select"
+	line "to move items."
 	done
 
 ElmsLabTravelTip4Text:
-	text "<PLAYER> opened a"
-	line "book."
+	text "<PLAYER> opened a book."
 
 	para "Travel Tip 4:"
 
-	para "Check your #mon"
-	line "moves. Press the"
-
-	para "A Button to switch"
-	line "moves."
+	para "Check your #mon moves. Press"
+	line "the A Button to switch moves."
 	done
 
 ElmsLabTrashcanText:
-	text "The wrapper from"
-	line "the snack Prof.Elm"
-	cont "ate is in there…"
+	text "The wrapper from the snack"
+	line "Prof.Elm ate is in there…"
 	done

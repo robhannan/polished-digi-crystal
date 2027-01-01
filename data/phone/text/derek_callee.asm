@@ -1,27 +1,25 @@
 DerekAnswerPhoneText:
 	text "Hi, <PLAYER>?"
 
-	para "Good morning pika."
-	line "What's up pika?"
+	para "Good morning pika. What's"
+	line "up pika?"
 	done
 
 DerekAnswerPhoneDayText:
 	text "Hi, <PLAYER>?"
 
-	para "Good day pika,"
-	line "what's up pika?"
+	para "Good day pika, what's up pika?"
 	done
 
 DerekAnswerPhoneNiteText:
 	text "Hi, <PLAYER>?"
 
-	para "Good evening pika,"
-	line "what's up pika?"
+	para "Good evening pika, what's"
+	line "up pika?"
 	done
 
 DerekGreetText:
-	text "<PLAYER> pika, good"
-	line "morning!"
+	text "<PLAYER> pika, good morning!"
 
 	para "It's "
 	text_ram wStringBuffer3
@@ -30,8 +28,7 @@ DerekGreetText:
 	done
 
 DerekGreetDayText:
-	text "<PLAYER> pika, good"
-	line "pika day!"
+	text "<PLAYER> pika, good pika day!"
 
 	para "It's "
 	text_ram wStringBuffer3
@@ -40,8 +37,7 @@ DerekGreetDayText:
 	done
 
 DerekGreetNiteText:
-	text "<PLAYER> pika, good"
-	line "evening!"
+	text "<PLAYER> pika, good evening!"
 
 	para "It's "
 	text_ram wStringBuffer3
@@ -50,15 +46,12 @@ DerekGreetNiteText:
 	done
 
 DerekGenericText:
-	text "You have to hear"
-	line "this! My lovable"
+	text "You have to hear this!"
 
-	para ""
+	para "My lovable "
 	text_ram wStringBuffer4
-	text " looked"
-	line "at me and grinned!"
+	line "looked at me and grinned!"
 
-	para "It must be because"
-	line "our hearts beat"
-	cont "together as one!"
+	para "It must be because our hearts"
+	line "beat together as one!"
 	done

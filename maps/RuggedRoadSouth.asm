@@ -90,61 +90,50 @@ TrainerBird_keeperSalim:
 	endifjustbattled
 	jumpthistextfaceplayer
 
-	text "Weather conditions"
-	line "can change the"
-
-	para "entire course of"
-	line "a battle."
+	text "Weather conditions can change"
+	line "the entire course of a battle."
 	done
 
 .SeenText:
-	text "My birds flew us"
-	line "here…"
+	text "My birds flew us here…"
 
-	para "…but in this sand-"
-	line "storm, we're stuck!"
+	para "…but in this sandstorm,"
+	line "we're stuck!"
 	done
 
 .BeatenText:
-	text "I'll stick to clear"
-	line "skies from now on."
+	text "I'll stick to clear skies from"
+	line "now on."
 	done
 
 GenericTrainerHikerMaynard:
 	generictrainer HIKER, MAYNARD, EVENT_BEAT_HIKER_MAYNARD, .SeenText, .BeatenText
 
-	text "Every neatly num-"
-	line "bered route got"
-
-	para "its start as un-"
-	line "tamed wilderness."
+	text "Every neatly numbered route got"
+	line "its start as untamed wilderness."
 	done
 
 .SeenText:
-	text "I'm taking the road"
-	line "less traveled by!"
+	text "I'm taking the road less"
+	line "traveled by!"
 	done
 
 .BeatenText:
-	text "Defeat is a well-"
-	line "trodden path."
+	text "Defeat is a well-trodden path."
 	done
 
 GenericTrainerFisherCarlos:
 	generictrainer FISHER, CARLOS, EVENT_BEAT_FISHER_CARLOS, .SeenText, .BeatenText
 
-	text "I'm sure my catch"
-	line "will be powerful"
-	cont "once it's trained."
+	text "I'm sure my catch will be"
+	line "powerful once it's trained."
 
-	para "It might even"
-	line "evolve!"
+	para "It might even evolve!"
 	done
 
 .SeenText:
-	text "I trekked up here"
-	line "searching for a"
-	cont "new catch…"
+	text "I trekked up here searching for"
+	line "a new catch…"
 
 	para "And it paid off!"
 	done
@@ -157,22 +146,18 @@ GenericTrainerFisherCarlos:
 GenericTrainerHikerElijah:
 	generictrainer HIKER, ELIJAH, EVENT_BEAT_HIKER_ELIJAH, .SeenText, .BeatenText
 
-	text "I didn't choose to"
-	line "be a Hiker."
+	text "I didn't choose to be a Hiker."
 
-	para "Being a Hiker"
-	line "chose me."
+	para "Being a Hiker chose me."
 	done
 
 .SeenText:
-	text "The mountains are"
-	line "calling, and I"
-	cont "must go!"
+	text "The mountains are calling, and I"
+	line "must go!"
 	done
 
 .BeatenText:
-	text "I won't bail just"
-	line "from this!"
+	text "I won't bail just from this!"
 	done
 
 RuggedRoadSouthBlackBeltScript:
@@ -193,24 +178,20 @@ RuggedRoadSouthBlackBeltScript:
 	jumpthisopenedtext
 
 .GotPunchinGloveText
-	text "With that Glove,"
-	line "your #mon will"
-	cont "punch even harder!"
+	text "With that Glove, your #mon"
+	line "will punch even harder!"
 	done
 
 .IntroText:
 	text "Hi-YAH!"
 
-	para "With my powerful"
-	line "punches, I can"
-	cont "smash these rocks!"
+	para "With my powerful punches, I can"
+	line "smash these rocks!"
 
-	para "Huh? Your #mon"
-	line "can too?"
+	para "Huh? Your #mon can too?"
 
-	para "Prove it! Bring me"
-	line "a Brick Piece from"
-	cont "a broken rock!"
+	para "Prove it! Bring me a Brick Piece"
+	line "from a broken rock!"
 	done
 
 .RefusedText:
@@ -218,21 +199,17 @@ RuggedRoadSouthBlackBeltScript:
 	done
 
 .NoBrickPieceText:
-	text "Hah! You don't"
-	line "have any!"
+	text "Hah! You don't have any!"
 	done
 
 .GaveBrickPieceText:
-	text "Huh! That's a real"
-	line "Brick Piece!"
+	text "Huh! That's a real Brick Piece!"
 
-	para "Your Pokemon must"
-	line "be seriously"
-	cont "tough. Like me!"
+	para "Your Pokemon must be seriously"
+	line "tough. Like me!"
 
-	para "Here--this padded"
-	line "Glove will help"
-	cont "them out!"
+	para "Here--this padded Glove will"
+	line "help them out!"
 	done
 
 .NoRoomForPunchinGlove:
@@ -240,37 +217,26 @@ RuggedRoadSouthBlackBeltScript:
 	giveitem_unsafe BRICK_PIECE
 	jumpthisopenedtext
 
-	text "Humph! You don't"
-	line "have room for it!"
+	text "Humph! You don't have room"
+	line "for it!"
 	done
 
 RuggedRoadSouthCamperText:
-	text "Why did I think"
-	line "this would be a"
+	text "Why did I think this would be a"
+	line "fun new place to camp out?"
 
-	para "fun new place to"
-	line "camp out?"
-
-	para "I can barely see"
-	line "the path!"
+	para "I can barely see the path!"
 	done
 
 RuggedRoadSouthAdvancedTipsSignText:
 	text "Advanced Tips!"
 
-	para "If your #mon"
-	line "KOs its opponent,"
+	para "If your #mon KOs its"
+	line "opponent, and it's holding a"
 
-	para "and it's holding a"
-	line "Power item that"
-	cont "ups effort gain,"
+	para "Power item that ups effort gain,"
+	line "every #mon that participated"
 
-	para "every #mon that"
-	line "participated in"
-
-	para "the battle or"
-	line "that's holding an"
-
-	para "Exp.Share will"
-	line "gain from it!"
+	para "in the battle or that's holding"
+	line "an Exp.Share will gain from it!"
 	done

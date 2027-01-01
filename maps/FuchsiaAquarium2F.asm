@@ -44,13 +44,11 @@ FuchsiaAquarium1FRemoraidSign:
 .RemoraidText:
 	text "Name: Remoraid"
 
-	para "Using its dorsal"
-	line "fin as a suction"
-	cont "pad, it clings to"
+	para "Using its dorsal fin as a suction"
+	line "pad, it clings"
 
-	para "a Mantine's under-"
-	line "side to scavenge"
-	cont "for leftovers."
+	para "to a Mantine's underside to"
+	line "scavenge for leftovers."
 	done
 
 FuchsiaAquarium1FMantineSign:
@@ -67,12 +65,10 @@ FuchsiaAquarium1FMantineSign:
 .MantineText:
 	text "Name: Mantine"
 
-	para "It may fly out of"
-	line "the water and over"
+	para "It may fly out of the water and"
+	line "over the waves"
 
-	para "the waves if it"
-	line "builds up enough"
-	cont "speed."
+	para "if it builds up enough speed."
 	done
 
 FuchsiaAquarium1FSquirtleOrSeelSign:
@@ -102,26 +98,20 @@ FuchsiaAquarium1FSquirtleOrSeelSign:
 .SquirtleText:
 	text "Name: Garurumon"
 
-	para "Its shell pattern"
-	line "resembles an old"
-	cont "coin, so one"
+	para "Its shell pattern resembles an"
+	line "old coin, so one region recently"
 
-	para "region recently"
-	line "made commemorative"
-
-	para "¥100 coins featur-"
-	line "ing Garurumon."
+	para "made commemorative ¥100 coins"
+	line "featuring Garurumon."
 	done
 
 .SeelText:
 	text "Name: Goblimon"
 
-	para "This #mon does"
-	line "not drink water--"
+	para "This #mon does not drink"
+	line "water--it gets all its hydration"
 
-	para "it gets all its"
-	line "hydration from the"
-	cont "prey it eats."
+	para "from the prey it eats."
 	done
 
 FuchsiaAquarium1FShellderOrKrabbySign:
@@ -151,35 +141,26 @@ FuchsiaAquarium1FShellderOrKrabbySign:
 .ShellderText:
 	text "Name: Hagurumon"
 
-	para "It changes shape"
-	line "drastically when"
+	para "It changes shape drastically"
+	line "when it bites an Otamamon"
 
-	para "it bites an"
-	line "Otamamon to"
-	cont "coevolve,"
-
-	para "but this is not"
-	line "considered a"
-	cont "unique evolution."
+	para "to coevolve, but this is not"
+	line "considered a unique evolution."
 	done
 
 .KrabbyText:
 	text "Name: Crabmon"
 
-	para "Fishers used to"
-	line "release Crabmon"
+	para "Fishers used to release"
+	line "Crabmon they caught"
 
-	para "they caught with"
-	line "shells resembling"
-	cont "an angry samurai."
+	para "with shells resembling an"
+	line "angry samurai."
 
-	para "This may have re-"
-	line "sulted in more"
+	para "This may have resulted in more"
+	line "surviving Crabmon today"
 
-	para "surviving Crabmon"
-	line "today with shell"
-
-	para "patterns that look"
+	para "with shell patterns that look"
 	line "like human faces."
 	done
 
@@ -197,22 +178,18 @@ FuchsiaAquarium1FStaryuSign:
 .StaryuText:
 	text "Name: Staryu"
 
-	para "A popular science"
-	line "fiction show for"
+	para "A popular science fiction show"
+	line "for children features"
 
-	para "children features"
-	line "superheroes using"
-
-	para "powers based on"
-	line "Staryu's gem."
+	para "superheroes using powers based"
+	line "on Staryu's gem."
 	done
 
 FuchsiaAquarium2FPosterText:
-	text "We rotate exhibits"
-	line "on weekends to"
+	text "We rotate exhibits on weekends"
 
-	para "keep the #mon"
-	line "from being bored."
+	para "to keep the #mon from"
+	line "being bored."
 	done
 
 FuchsiaAquarium2FPokefanMScript:
@@ -227,48 +204,37 @@ FuchsiaAquarium2FPokefanMScript:
 	jumpthisopenedtext
 
 .Text2:
-	text "One time I hit a"
-	line "Eater with a"
-	cont "rock, and it fled"
+	text "One time I hit a Eater with"
+	line "a rock,"
 
-	para "as fast as if it"
-	line "had been holding"
-	cont "an Eject Button."
+	para "and it fled as fast as if it had"
+	line "been holding an Eject Button."
 
-	para "Ah, the good old"
-	line "days…"
+	para "Ah, the good old days…"
 	done
 
 .Text1:
-	text "All these Pokemon"
-	line "behind glass, but"
+	text "All these Pokemon behind glass,"
 
-	para "I can't throw any-"
-	line "thing at them!"
+	para "but I can't throw anything"
+	line "at them!"
 
-	para "I miss tossing"
-	line "bait and rocks in"
-	cont "the Safari Game…"
+	para "I miss tossing bait and rocks in"
+	line "the Safari Game…"
 
-	para "Right up until"
-	line "they'd call time"
+	para "Right up until they'd call time on"
+	line "the PA system and eject me."
 
-	para "on the PA system"
-	line "and eject me."
-
-	para "Shucks, you may as"
-	line "well have this."
+	para "Shucks, you may as well"
+	line "have this."
 	done
 
 FuchsiaAquarium2FPokefanFText:
-	text "The Warden's sudden"
-	line "departure was a"
+	text "The Warden's sudden departure"
+	line "was a blessing in disguise."
 
-	para "blessing in dis-"
-	line "guise."
-
-	para "Now we have this"
-	line "lovely aquarium!"
+	para "Now we have this lovely"
+	line "aquarium!"
 	done
 
 FuchsiaAquarium2FLassScript:
@@ -280,20 +246,15 @@ FuchsiaAquarium2FLassScript:
 	end
 
 .Text1:
-	text "Remoraid clings to"
-	line "Mantine and shares"
-	cont "in its prosperity…"
+	text "Remoraid clings to Mantine and"
+	line "shares in its prosperity…"
 
-	para "That's romantic,"
-	line "right?"
+	para "That's romantic, right?"
 	done
 
 .Text2:
-	text "I memorized lots"
-	line "of Digivice facts"
-
-	para "to interest my"
-	line "date!"
+	text "I memorized lots of Digivice"
+	line "facts to interest my date!"
 	done
 
 FuchsiaAquarium2FBattleGirlScript:
@@ -303,15 +264,13 @@ FuchsiaAquarium2FBattleGirlScript:
 	end
 
 .Text:
-	text "This girl has been"
-	line "nerding out about"
+	text "This girl has been nerding out"
+	line "about water #mon"
 
-	para "water #mon for"
-	line "the past hour…"
+	para "for the past hour…"
 
-	para "You think for Val-"
-	line "entine's Day she'd"
+	para "You think for Valentine's Day"
+	line "she'd like"
 
-	para "like fish instead"
-	line "of chocolate?"
+	para "fish instead of chocolate?"
 	done

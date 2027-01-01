@@ -212,9 +212,8 @@ Route47Bridge4UnderfootTrigger:
 GenericTrainerHikerDevin:
 	generictrainer HIKER, DEVIN, EVENT_BEAT_HIKER_DEVIN, HikerDevinSeenText, HikerDevinBeatenText
 
-	text "After a battle,"
-	line "you should part"
-	cont "with a laugh!"
+	text "After a battle, you should part"
+	line "with a laugh!"
 	done
 
 TrainerCamperGrant:
@@ -230,76 +229,65 @@ TrainerCamperGrant:
 GenericTrainerAceDuoThomandkae1:
 	generictrainer ACE_DUO, THOMANDKAE1, EVENT_BEAT_ACE_DUO_THOM_AND_KAE, AceDuoThomandkae1SeenText, AceDuoThomandkae1BeatenText
 
-	text "Thom: Your power"
-	line "is impossible to"
-	cont "predict!"
+	text "Thom: Your power is impossible"
+	line "to predict!"
 	done
 
 GenericTrainerAceDuoThomandkae2:
 	generictrainer ACE_DUO, THOMANDKAE2, EVENT_BEAT_ACE_DUO_THOM_AND_KAE, AceDuoThomandkae2SeenText, AceDuoThomandkae2BeatenText
 
-	text "Kae: I figured you"
-	line "were an ordinary"
+	text "Kae: I figured you were an"
+	line "ordinary lone trainer."
 
-	para "lone trainer."
-	line "Boy, was I wrong!"
+	para "Boy, was I wrong!"
 	done
 
 GenericTrainerCoupleDuffandeda1:
 	generictrainer COUPLE, DUFFANDEDA1, EVENT_BEAT_COUPLE_DUFF_AND_EDA, CoupleDuffandeda1SeenText, CoupleDuffandeda1BeatenText
 
-	text "Duff: Thank you"
-	line "for the awe-"
-	cont "inspiring battle!"
+	text "Duff: Thank you for the"
+	line "awe-inspiring battle!"
 	done
 
 GenericTrainerCoupleDuffandeda2:
 	generictrainer COUPLE, DUFFANDEDA2, EVENT_BEAT_COUPLE_DUFF_AND_EDA, CoupleDuffandeda2SeenText, CoupleDuffandeda2BeatenText
 
-	text "Eda: You should"
-	line "find a wonderful"
-	cont "partner, too."
+	text "Eda: You should find a"
+	line "wonderful partner, too."
 	done
 
 GenericTrainerCowgirlDaniela:
 	generictrainer COWGIRL, DANIELA, EVENT_BEAT_COWGIRL_DANIELA, CowgirlDanielaSeenText, CowgirlDanielaBeatenText
 
-	text "Have you ever"
-	line "tried to ride a"
-	cont "Tauros?"
+	text "Have you ever tried to ride"
+	line "a Tauros?"
 	done
 
 GenericTrainerGruntF6:
 	generictrainer GRUNTF, 6, EVENT_BEAT_ROCKET_GRUNTF_6, GruntF6SeenText, GruntF6BeatenText
 
-	text "If we treated"
-	line "every single"
-	cont "#mon well,"
+	text "If we treated every single"
+	line "#mon well,"
 
-	para "how would we"
-	line "make money?"
+	para "how would we make money?"
 	done
 
 GenericTrainerGruntM23:
 	generictrainer GRUNTM, 23, EVENT_BEAT_ROCKET_GRUNTM_23, GruntM23SeenText, GruntM23BeatenText
 
-	text "It doesn't matter."
-	line "You can't beat"
-	cont "all of us!"
+	text "It doesn't matter. You can't beat"
+	line "all of us!"
 	done
 
 GenericTrainerGruntM26:
 	generictrainer GRUNTM, 26, EVENT_BEAT_ROCKET_GRUNTM_26, GruntM26SeenText, GruntM26BeatenText
 
-	text "How we treat"
-	line "#mon is none"
-	cont "of your business!"
+	text "How we treat #mon is none of"
+	line "your business!"
 	done
 
 HikerDevinSeenText:
-	text "Battles are"
-	line "battles, so"
-	cont "let's go!"
+	text "Battles are battles, so let's go!"
 	done
 
 HikerDevinBeatenText:
@@ -307,66 +295,55 @@ HikerDevinBeatenText:
 	done
 
 CamperGrantSeenText:
-	text "I'm not good with"
-	line "crowds, so I'm"
-	cont "camping out here"
-	cont "with my #mon!"
+	text "I'm not good with crowds, so I'm"
+	line "camping out here with"
+	cont "my #mon!"
 	done
 
 CamperGrantBeatenText:
-	text "I should head"
-	line "deeper into the"
-	cont "mountain…"
+	text "I should head deeper into"
+	line "the mountain…"
 	done
 
 AceDuoThomandkae1SeenText:
-	text "Thom: One plus one"
-	line "is two. But the"
+	text "Thom: One plus one is two."
 
-	para "two of us together"
-	line "is much stronger!"
+	para "But the two of us together is"
+	line "much stronger!"
 	done
 
 AceDuoThomandkae1BeatenText:
-	text "Thom: That wasn't"
-	line "what I expected…"
+	text "Thom: That wasn't what"
+	line "I expected…"
 	done
 
 AceDuoThomandkae2SeenText:
-	text "Kae: The two of us"
-	line "aren't just some"
-	cont "boring pair!"
+	text "Kae: The two of us aren't just"
+	line "some boring pair!"
 	done
 
 AceDuoThomandkae2BeatenText:
-	text "Kae: You're"
-	line "unusual, too!"
+	text "Kae: You're unusual, too!"
 	done
 
 CoupleDuffandeda1SeenText:
-	text "Duff: Watching"
-	line "over my girlfriend"
-
-	para "makes my heart"
-	line "soar!"
+	text "Duff: Watching over my girlfriend"
+	line "makes my heart soar!"
 	done
 
 CoupleDuffandeda1BeatenText:
-	text "Duff: I was no"
-	line "match for you…"
+	text "Duff: I was no match for you…"
 	done
 
 CoupleDuffandeda2SeenText:
-	text "Eda: My feelings"
-	line "for my boyfriend"
+	text "Eda: My feelings for my"
+	line "boyfriend are as wide"
 
-	para "are as wide and"
-	line "deep as the ocean."
+	para "and deep as the ocean."
 	done
 
 CoupleDuffandeda2BeatenText:
-	text "Eda: You're really"
-	line "something…"
+	text "Eda: You're really something…"
 	done
 
 CowgirlDanielaSeenText:
@@ -374,14 +351,12 @@ CowgirlDanielaSeenText:
 	done
 
 CowgirlDanielaBeatenText:
-	text "Well aren't you a"
-	line "feisty one?"
+	text "Well aren't you a feisty one?"
 	done
 
 GruntF6SeenText:
-	text "Why should we"
-	line "raise #mon like"
-	cont "ordinary trainers?"
+	text "Why should we raise #mon"
+	line "like ordinary trainers?"
 
 	para "We're Team Rocket!"
 	done
@@ -391,9 +366,8 @@ GruntF6BeatenText:
 	done
 
 GruntM23SeenText:
-	text "Aww, are you here"
-	line "to save the cute"
-	cont "little #mon?"
+	text "Aww, are you here to save the"
+	line "cute little #mon?"
 	done
 
 GruntM23BeatenText:
@@ -402,28 +376,24 @@ GruntM23BeatenText:
 	done
 
 GruntM26SeenText:
-	text "Stop meddling with"
-	line "our plans!"
+	text "Stop meddling with our plans!"
 	done
 
 GruntM26BeatenText:
-	text "Just leave us"
-	line "alone…"
+	text "Just leave us alone…"
 	done
 
 Route47RocketGirlText:
-	text "What are you head-"
-	line "ing this way for,"
-	cont "you brat?"
+	text "What are you heading this way"
+	line "for, you brat?"
 	done
 
 Route47SealedCaveSign:
 	dw EVENT_DOOR_OPENED_IN_RUINS_OF_ALPH
 	jumpthistext
 
-	text "There's a door-"
-	line "shaped groove in"
-	cont "the rock."
+	text "There's a door-shaped groove in"
+	line "the rock."
 	done
 
 Route47QuietCaveSignText:
@@ -436,16 +406,13 @@ Route47QuietCaveSignText:
 Route47AdvancedTipsSignText:
 	text "Advanced Tips!"
 
-	para "Some #mon found"
-	line "in certain areas"
+	para "Some #mon found in certain"
+	line "areas may know a move unique"
 
-	para "may know a move"
-	line "unique to that"
-	cont "area!"
+	para "to that area!"
 
-	para "But these moves"
-	line "can't be remembered"
+	para "But these moves can't be"
+	line "remembered"
 
-	para "or inherited via"
-	line "breeding!"
+	para "or inherited via breeding!"
 	done

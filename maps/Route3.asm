@@ -41,16 +41,13 @@ Route3FlyPoint:
 GenericTrainerYoungsterRegis:
 	generictrainer YOUNGSTER, REGIS, EVENT_BEAT_YOUNGSTER_REGIS, .SeenText, .BeatenText
 
-	text "Looks like I need"
-	line "more training!"
+	text "Looks like I need more training!"
 	done
 
 .SeenText:
-	text "Youngster? Good-"
-	line "ness, how rude!"
+	text "Youngster? Goodness, how rude!"
 
-	para "Call me Shorts"
-	line "Boy!"
+	para "Call me Shorts Boy!"
 	done
 
 .BeatenText:
@@ -61,16 +58,14 @@ GenericTrainerYoungsterRegis:
 GenericTrainerYoungsterJimmy:
 	generictrainer YOUNGSTER, JIMMY, EVENT_BEAT_YOUNGSTER_JIMMY, .SeenText, .BeatenText
 
-	text "I wear shorts the"
-	line "whole year round."
+	text "I wear shorts the whole"
+	line "year round."
 
-	para "That's my fashion"
-	line "policy."
+	para "That's my fashion policy."
 	done
 
 .SeenText:
-	text "I can run like the"
-	line "wind!"
+	text "I can run like the wind!"
 	done
 
 .BeatenText:
@@ -82,13 +77,11 @@ GenericTrainerYoungsterWarren:
 
 	text "You looked strong."
 
-	para "I was afraid to"
-	line "take you on…"
+	para "I was afraid to take you on…"
 	done
 
 .SeenText:
-	text "Hmmm… I don't know"
-	line "what to do…"
+	text "Hmmm… I don't know what to do…"
 	done
 
 .BeatenText:
@@ -98,35 +91,30 @@ GenericTrainerYoungsterWarren:
 GenericTrainerFirebreatherOtis:
 	generictrainer FIREBREATHER, OTIS, EVENT_BEAT_FIREBREATHER_OTIS, .SeenText, .BeatenText
 
-	text "When it rains,"
-	line "it's hard to get"
-	cont "ignition…"
+	text "When it rains, it's hard to"
+	line "get ignition…"
 	done
 
 .SeenText:
-	text "Ah! The weather's"
-	line "as fine as ever."
+	text "Ah! The weather's as fine"
+	line "as ever."
 	done
 
 .BeatenText:
-	text "It's sunny, but"
-	line "I'm all wet…"
+	text "It's sunny, but I'm all wet…"
 	done
 
 GenericTrainerFirebreatherBurt:
 	generictrainer FIREBREATHER, BURT, EVENT_BEAT_FIREBREATHER_BURT, .SeenText, .BeatenText
 
-	text "The greatest fire-"
-	line "breather in Kanto,"
-	cont "that's me."
+	text "The greatest fire-breather in"
+	line "Kanto, that's me."
 
-	para "But not the best"
-	line "trainer…"
+	para "But not the best trainer…"
 	done
 
 .SeenText:
-	text "Step right up and"
-	line "take a look!"
+	text "Step right up and take a look!"
 	done
 
 .BeatenText:
@@ -136,35 +124,31 @@ GenericTrainerFirebreatherBurt:
 GenericTrainerBlackbeltManford:
 	generictrainer BLACKBELT_T, MANFORD, EVENT_BEAT_BLACKBELT_MANFORD, .SeenText, .BeatenText
 
-	text "You must have"
-	line "trained under a"
-	cont "well-known master!"
+	text "You must have trained under a"
+	line "well-known master!"
 	done
 
 .SeenText:
-	text "Slow down and give"
-	line "me the chance to"
-	cont "defeat you!"
+	text "Slow down and give me the"
+	line "chance to defeat you!"
 	done
 
 .BeatenText:
-	text "I've been beaten"
-	line "at my own game…"
+	text "I've been beaten at my"
+	line "own game…"
 	done
 
 GenericTrainerBlackbeltAnder:
 	generictrainer BLACKBELT_T, ANDER, EVENT_BEAT_BLACKBELT_ANDER, .SeenText, .BeatenText
 
-	text "You came all the"
-	line "way from Johto?"
+	text "You came all the way from"
+	line "Johto?"
 
-	para "You must be very"
-	line "persistent!"
+	para "You must be very persistent!"
 	done
 
 .SeenText:
-	text "Wait a moment!"
-	line "Come fight me!"
+	text "Wait a moment! Come fight me!"
 	done
 
 .BeatenText:
@@ -174,17 +158,16 @@ GenericTrainerBlackbeltAnder:
 GenericTrainerHikerBruce:
 	generictrainer HIKER, BRUCE, EVENT_BEAT_HIKER_BRUCE, .SeenText, .BeatenText
 
-	text "All right, guess I"
-	line "should carry my"
-	cont "Bag again!"
+	text "All right, guess I should carry"
+	line "my Bag again!"
 	done
 
 .SeenText:
-	text "My Bag is digging"
-	line "into my shoulders!"
+	text "My Bag is digging into"
+	line "my shoulders!"
 
-	para "I'll take a break"
-	line "and have a battle!"
+	para "I'll take a break and have"
+	line "a battle!"
 	done
 
 .BeatenText:
@@ -194,81 +177,71 @@ GenericTrainerHikerBruce:
 GenericTrainerHikerDwight:
 	generictrainer HIKER, DWIGHT, EVENT_BEAT_HIKER_DWIGHT, .SeenText, .BeatenText
 
-	text "Greeting someone"
-	line "you don't know…"
+	text "Greeting someone you"
+	line "don't know…"
 
-	para "That's the best"
-	line "thing about moun-"
-	cont "tains!"
+	para "That's the best thing about"
+	line "mountains!"
 	done
 
 .SeenText:
 	text "Peace!"
 
-	para "When you meet the"
-	line "unknown on a moun-"
-	cont "tain road, all you"
+	para "When you meet the unknown on"
+	line "a mountain road,"
 
-	para "want is peace,"
-	line "right?"
+	para "all you want is peace, right?"
 	done
 
 .BeatenText:
-	text "Peace--even though"
-	line "I lost!"
+	text "Peace--even though I lost!"
 	done
 
 GenericTrainerAceDuoZacandjen1:
 	generictrainer ACE_DUO, ZACANDJEN1, EVENT_BEAT_ACE_DUO_ZAC_AND_JEN, .SeenText, .BeatenText
 
-	text "Zac: Your future"
-	line "looks promising."
+	text "Zac: Your future looks"
+	line "promising."
 	done
 
 .SeenText:
-	text "Zac: Really, you"
-	line "want to battle us?"
+	text "Zac: Really, you want to"
+	line "battle us?"
 
-	para "You've got a lot"
-	line "of courage for"
-	cont "someone so young."
+	para "You've got a lot of courage for"
+	line "someone so young."
 	done
 
 .BeatenText:
-	text "Zac: You weren't"
-	line "bluffing…"
+	text "Zac: You weren't bluffing…"
 	done
 
 GenericTrainerAceDuoZacandjen2:
 	generictrainer ACE_DUO, ZACANDJEN2, EVENT_BEAT_ACE_DUO_ZAC_AND_JEN, .SeenText, .BeatenText
 
-	text "Jen: I'm looking"
-	line "forward to seeing"
+	text "Jen: I'm looking forward"
+	line "to seeing"
 
-	para "what kind of"
-	line "trainer you'll"
-	cont "become."
+	para "what kind of trainer you'll"
+	line "become."
 	done
 
 .SeenText:
-	text "Jen: Huh? You'd"
-	line "like to go up"
-	cont "against us? Great!"
+	text "Jen: Huh? You'd like to go up"
+	line "against us? Great!"
 	done
 
 .BeatenText:
-	text "Jen: You're so"
-	line "much stronger than"
-	cont "I thought."
+	text "Jen: You're so much stronger"
+	line "than I thought."
 	done
 
 Route3MeteoriteText:
-	text "Never seen a stone"
-	line "like this before!"
+	text "Never seen a stone like"
+	line "this before!"
 
 	para "Could it be…"
-	line "a meteorite from"
-	cont "space?"
+	line "a meteorite from space?"
 	done
 
 Route3MtMoonSquareSignText:

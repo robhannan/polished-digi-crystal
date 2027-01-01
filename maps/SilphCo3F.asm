@@ -36,82 +36,67 @@ SilphCo3FSilphEmployeeScript:
 	jumpthisopenedtext
 
 .Text2:
-	text "That's a very"
-	line "rare type of"
-	cont "# Ball."
+	text "That's a very rare type of"
+	line "# Ball."
 
 	para "Don't waste it!"
 	done
 
 .Text1:
-	text "I'm from a family"
-	line "of # Ball"
-	cont "creators."
+	text "I'm from a family of #"
+	line "Ball creators."
 
-	para "My father Kurt is"
-	line "teaching my daugh-"
-	cont "ter how to make"
+	para "My father Kurt is teaching"
+	line "my daughter"
 
-	para "Apricorn Balls"
-	line "while I'm busy"
-	cont "working here."
+	para "how to make Apricorn Balls while"
+	line "I'm busy working here."
 
-	para "You helped them"
-	line "out in Azalea"
-	cont "Town? Great!"
+	para "You helped them out in Azalea"
+	line "Town? Great!"
 
-	para "I'm glad my Maizie"
-	line "is doing well."
+	para "I'm glad my Maizie is doing well."
 
-	para "Take this as a"
-	line "thank-you!"
+	para "Take this as a thank-you!"
 	done
 
 SilphCo3FScientist1Text:
-	text "Silph just entered"
-	line "a partnership with"
-	cont "Devon Corp."
+	text "Silph just entered a partnership"
+	line "with Devon Corp."
 
-	para "We licensed some"
-	line "of each others'"
-	cont "products."
+	para "We licensed some of each"
+	line "others' products."
 	done
 
 SilphCo3FScientist2Text:
-	text "# Balls work on"
-	line "the same principle"
+	text "# Balls work on the"
+	line "same principle"
 
-	para "as the PC Storage"
-	line "System."
+	para "as the PC Storage System."
 
-	para "#mon are con-"
-	line "verted into"
-	cont "digital data and"
+	para "#mon are converted into"
+	line "digital data"
 
-	para "reformed in a"
-	line "new location."
+	para "and reformed in a new location."
 	done
 
 SilphCo3FOfficerText:
-	text "I can't let you on"
-	line "the upper floors,"
+	text "I can't let you on the upper"
+	line "floors,"
 
-	para "even if you are"
-	line "trustworthy."
+	para "even if you are trustworthy."
 
-	para "Sorry, but those"
-	line "are the rules."
+	para "Sorry, but those are the rules."
 	done
 
 SilphCo3FGentlemanText:
-	text "I'm visiting from"
-	line "Devon Corporation."
+	text "I'm visiting from Devon"
+	line "Corporation."
 
-	para "We are working to-"
-	line "gether to advance"
+	para "We are working together"
 
-	para "# Ball techno-"
-	line "logy even further!"
+	para "to advance # Ball technology"
+	line "even further!"
 	done
 
 SilphCo3FDeptSignText:
@@ -120,9 +105,7 @@ SilphCo3FDeptSignText:
 	done
 
 SilphCo3FPhotoText:
-	text "It's a photo of"
-	line "Silph's Chief."
+	text "It's a photo of Silph's Chief."
 
-	para "He looks upset"
-	line "about something."
+	para "He looks upset about something."
 	done

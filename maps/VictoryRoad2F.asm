@@ -82,17 +82,15 @@ VictoryRoadRivalLeft:
 GenericTrainerVeteranfJoanne:
 	generictrainer VETERANF, JOANNE, EVENT_BEAT_VETERANF_JOANNE, VeteranfJoanneSeenText, VeteranfJoanneBeatenText
 
-	text "You earned the"
-	line "right to be on"
-	cont "Victory Road!"
+	text "You earned the right to be on"
+	line "Victory Road!"
 	done
 
 GenericTrainerVeteranfJonet:
 	generictrainer VETERANF, JONET, EVENT_BEAT_VETERANF_JONET, VeteranfJonetSeenText, VeteranfJonetBeatenText
 
-	text "Did somebody"
-	line "capture Phoenixmon"
-	cont "already?"
+	text "Did somebody capture"
+	line "Phoenixmon already?"
 	done
 
 VictoryRoadRivalBattleApproachMovement1:
@@ -112,24 +110,20 @@ VictoryRoadRivalBattleExitMovement1:
 VictoryRoadRivalBeforeText:
 	text "Hold it."
 
-	para "…Are you going to"
-	line "take the #mon"
-	cont "League challenge?"
+	para "…Are you going to take the"
+	line "#mon League challenge?"
 
-	para "…Don't make me"
-	line "laugh."
+	para "…Don't make me laugh."
 
-	para "You're so much"
-	line "weaker than I am."
+	para "You're so much weaker than"
+	line "I am."
 
-	para "I'm not like I was"
-	line "before."
+	para "I'm not like I was before."
 
-	para "I now have the"
-	line "best and strongest"
+	para "I now have the best and"
+	line "strongest #mon with me."
 
-	para "#mon with me."
-	line "I'm invincible!"
+	para "I'm invincible!"
 
 	para "<PLAYER>!"
 	line "I challenge you!"
@@ -138,56 +132,45 @@ VictoryRoadRivalBeforeText:
 VictoryRoadRivalDefeatText:
 	text "…I couldn't win…"
 
-	para "I gave it every-"
-	line "thing I had…"
+	para "I gave it everything I had…"
 
-	para "What you possess,"
-	line "and what I lack…"
+	para "What you possess, and what"
+	line "I lack…"
 
-	para "I'm beginning to"
-	line "understand what"
+	para "I'm beginning to understand"
 
-	para "that dragon master"
-	line "said to me…"
+	para "what that dragon master said"
+	line "to me…"
 	done
 
 VictoryRoadRivalAfterText:
-	text "…I haven't given up"
-	line "on becoming the"
-	cont "greatest trainer…"
+	text "…I haven't given up on becoming"
+	line "the greatest trainer…"
 
-	para "I'm going to find"
-	line "out why I can't"
+	para "I'm going to find out why I can't"
+	line "win and become stronger…"
 
-	para "win and become"
-	line "stronger…"
+	para "When I do, I will challenge you."
 
-	para "When I do, I will"
-	line "challenge you."
+	para "And I'll beat you down with all"
+	line "my power."
 
-	para "And I'll beat you"
-	line "down with all my"
-	cont "power."
-
-	para "…Humph! You keep"
-	line "at it until then."
+	para "…Humph! You keep at it"
+	line "until then."
 	done
 
 VictoryRoadRivalVictoryText:
 	text "…Humph!"
 
-	para "When it comes down"
-	line "to it, nothing can"
-	cont "beat power."
+	para "When it comes down to it,"
+	line "nothing can beat power."
 
-	para "I don't need any-"
-	line "thing else."
+	para "I don't need anything else."
 	done
 
 VeteranfJoanneSeenText:
-	text "Victory Road is"
-	line "the final test"
-	cont "for trainers!"
+	text "Victory Road is the final test"
+	line "for trainers!"
 	done
 
 VeteranfJoanneBeatenText:
@@ -195,16 +178,13 @@ VeteranfJoanneBeatenText:
 	done
 
 VeteranfJonetSeenText:
-	text "There's supposed"
-	line "to be a Phoenixmon"
-	cont "roosting here."
+	text "There's supposed to be a"
+	line "Phoenixmon roosting here."
 
-	para "I'm going to catch"
-	line "it!"
+	para "I'm going to catch it!"
 	done
 
 VeteranfJonetBeatenText:
-	text "I'd have won if"
-	line "I had a legendary"
-	cont "#mon…"
+	text "I'd have won if I had a"
+	line "legendary #mon…"
 	done

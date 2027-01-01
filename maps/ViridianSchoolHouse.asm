@@ -23,26 +23,18 @@ ViridianSchoolHouse_MapScriptHeader:
 	object_event  3,  6, SPRITE_GAMEBOY_KID, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, ViridianSchoolHouseGameBoyKidScript, -1
 
 ViridianSchoolHouseTeacherText:
-	text "I know this is a"
-	line "lot of material,"
-
-	para "but please pay"
-	line "attention!"
+	text "I know this is a lot of material,"
+	line "but please pay attention!"
 	done
 
 ViridianSchoolHouseNotesText:
-	text "The page is cover-"
-	line "ed in doodles."
-	para "A maze, flowers,"
-	line "the letter S…"
+	text "The page is covered in doodles."
+	para "A maze, flowers, the letter S…"
 	done
 
 ViridianSchoolHouseLass1Text:
-	text "Wait! I thought"
-	line "that, like, all"
-
-	para "Fire-type moves"
-	line "were special?"
+	text "Wait! I thought that, like, all"
+	line "Fire-type moves were special?"
 	done
 
 ViridianSchoolHouseYoungsterScript:
@@ -57,20 +49,16 @@ ViridianSchoolHouseYoungsterScript:
 	jumpthisopenedtext
 
 .Text2:
-	text "“What doesn't KO"
-	line "a #mon makes"
-	cont "it stronger.”"
+	text "“What doesn't KO a #mon"
+	line "makes it stronger.”"
 
-	para "That's the effect"
-	line "of a Weak Policy."
+	para "That's the effect of a"
+	line "Weak Policy."
 	done
 
 .Text1:
-	text "The teacher gave"
-	line "me extra copies of"
-
-	para "these. Here,"
-	line "take one."
+	text "The teacher gave me extra"
+	line "copies of these. Here, take one."
 	done
 
 ViridianSchoolHouseGameBoyKidScript:
@@ -79,33 +67,26 @@ ViridianSchoolHouseGameBoyKidScript:
 	end
 
 ViridianSchoolHouseGameBoyKidText:
-	text "I'm taking notes"
-	line "on my phone!"
+	text "I'm taking notes on my phone!"
 
-	para "I'm not goofing"
-	line "off! Really!"
+	para "I'm not goofing off! Really!"
 	done
 
 ViridianSchoolHouseLass2Text:
-	text "I'm in the pro-"
-	line "tagonist's seat!"
+	text "I'm in the protagonist's seat!"
 
-	para "So why is my life"
-	line "so boring?"
+	para "So why is my life so boring?"
 	done
 
 ViridianSchoolHouseBlackboardText:
-	text "Physical moves use"
-	line "the Attack and"
-	cont "Defense stats."
+	text "Physical moves use the Attack"
+	line "and Defense stats."
 
-	para "Special moves use"
-	line "the Sp.Atk and"
-	cont "Sp.Def stats."
+	para "Special moves use the Sp.Atk"
+	line "and Sp.Def stats."
 
-	para "Status moves do"
-	line "not cause damage"
-	cont "directly."
+	para "Status moves do not cause"
+	line "damage directly."
 	done
 
 PokemonJournalKiyoScript:
@@ -114,16 +95,12 @@ PokemonJournalKiyoScript:
 
 	text "#mon Journal"
 
-	para "Special Feature:"
-	line "Karate King Kiyo!"
+	para "Special Feature: Karate"
+	line "King Kiyo!"
 
-	para "Kiyo is said to"
-	line "have studied under"
+	para "Kiyo is said to have studied"
+	line "under Chuck of Cianwood City."
 
-	para "Chuck of Cianwood"
-	line "City. He is"
-
-	para "rumored to still"
-	line "be training some-"
-	cont "where in Johto."
+	para "He is rumored to still be"
+	line "training somewhere in Johto."
 	done

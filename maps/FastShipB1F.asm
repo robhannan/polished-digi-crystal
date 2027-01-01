@@ -71,17 +71,14 @@ FastShipB1FSailorScript:
 	clearevent EVENT_FAST_SHIP_CABINS_NNW_NNE_NE_SAILOR
 	jumpthisopenedtext
 
-	text "Hey, kid. Could I"
-	line "get you to look"
-	cont "for my buddy?"
+	text "Hey, kid. Could I get you to"
+	line "look for my buddy?"
 
-	para "He's goofing off"
-	line "somewhere, that"
-	cont "lazy bum!"
+	para "He's goofing off somewhere,"
+	line "that lazy bum!"
 
-	para "I want to go find"
-	line "him, but I'm on"
-	cont "duty right now."
+	para "I want to go find him, but I'm on"
+	line "duty right now."
 	done
 
 .LazySailor:
@@ -96,46 +93,37 @@ FastShipB1FSailorScript:
 
 	text "A little girl?"
 
-	para "I may have seen"
-	line "her go by here."
+	para "I may have seen her go by here."
 	done
 
 GenericTrainerSailorJeff:
 	generictrainer SAILOR, JEFF, EVENT_BEAT_SAILOR_JEFF, SailorJeffSeenText, SailorJeffBeatenText
 
-	text "I guess I can't"
-	line "win if I don't get"
-	cont "serious."
+	text "I guess I can't win if I don't"
+	line "get serious."
 	done
 
 GenericTrainerPicnickerDebra:
 	generictrainer PICNICKER, DEBRA, EVENT_BEAT_PICNICKER_DEBRA, PicnickerDebraSeenText, PicnickerDebraBeatenText
 
-	text "Saffron, Celadon…"
-	line "I hear there are"
-
-	para "many big cities"
-	line "in Kanto."
+	text "Saffron, Celadon… I hear there"
+	line "are many big cities in Kanto."
 	done
 
 GenericTrainerJugglerFritz:
 	generictrainer JUGGLER, FRITZ, EVENT_BEAT_JUGGLER_FRITZ, JugglerFritzSeenText, JugglerFritzBeatenText
 
-	text "No more ships for"
-	line "me. Next time,"
-
-	para "I'm taking the"
-	line "Magnet Train."
+	text "No more ships for me. Next time,"
+	line "I'm taking the Magnet Train."
 	done
 
 GenericTrainerBakerSharyn:
 	generictrainer BAKER, SHARYN, EVENT_BEAT_BAKER_SHARYN, BakerSharynSeenText, BakerSharynBeatenText
 
-	text "I may not be the"
-	line "best at battles,"
+	text "I may not be the best"
+	line "at battles,"
 
-	para "but people love"
-	line "my baking."
+	para "but people love my baking."
 	done
 
 TrainerSailorGarrett:
@@ -145,70 +133,61 @@ TrainerSailorGarrett:
 	endifjustbattled
 	jumpthistextfaceplayer
 
-	text "We get different"
-	line "passengers from"
+	text "We get different passengers"
+	line "from Vermilion City"
 
-	para "Vermilion City to"
-	line "Olivine City."
+	para "to Olivine City."
 	done
 
 GenericTrainerFisherJonah:
 	generictrainer FISHER, JONAH, EVENT_BEAT_FISHER_JONAH, FisherJonahSeenText, FisherJonahBeatenText
 
-	text "I plan to fish off"
-	line "Vermilion's pier."
+	text "I plan to fish off Vermilion's"
+	line "pier."
 	done
 
 GenericTrainerBlackbeltWai:
 	generictrainer BLACKBELT_T, WAI, EVENT_BEAT_BLACKBELT_WAI, BlackbeltWaiSeenText, BlackbeltWaiBeatenText
 
-	text "I couldn't find"
-	line "the Karate King in"
-	cont "Johto."
+	text "I couldn't find the Karate King"
+	line "in Johto."
 
-	para "He's supposed to"
-	line "be training in a"
-	cont "cave somewhere."
+	para "He's supposed to be training in"
+	line "a cave somewhere."
 	done
 
 GenericTrainerSailorKenneth:
 	generictrainer SAILOR, KENNETH, EVENT_BEAT_SAILOR_KENNETH, SailorKennethSeenText, SailorKennethBeatenText
 
 	text "Eight Badges!"
-	line "They must prove"
 
-	para "that you've beaten"
-	line "Gym Leaders."
+	para "They must prove that you've"
+	line "beaten Gym Leaders."
 
-	para "No wonder you're"
-	line "so good!"
+	para "No wonder you're so good!"
 	done
 
 GenericTrainerTeacherShirley:
 	generictrainer TEACHER_F, SHIRLEY, EVENT_BEAT_TEACHER_SHIRLEY, TeacherShirleySeenText, TeacherShirleyBeatenText
 
-	text "We're on a field"
-	line "trip to the ruins"
-	cont "outside Violet."
+	text "We're on a field trip to the"
+	line "ruins outside Violet."
 	done
 
 GenericTrainerSchoolboyNate:
 	generictrainer SCHOOLBOY, NATE, EVENT_BEAT_SCHOOLBOY_NATE, SchoolboyNateSeenText, SchoolboyNateBeatenText
 
-	text "Radios pick up"
-	line "strange signals"
-	cont "inside the ruins."
+	text "Radios pick up strange signals"
+	line "inside the ruins."
 	done
 
 GenericTrainerSchoolboyRicky:
 	generictrainer SCHOOLBOY, RICKY, EVENT_BEAT_SCHOOLBOY_RICKY, SchoolboyRickySeenText, SchoolboyRickyBeatenText
 
-	text "I read in a #-"
-	line "mon Journal that"
+	text "I read in a #mon Journal"
 
-	para "there are four of"
-	line "those stone panels"
-	cont "in the ruins."
+	para "that there are four of those"
+	line "stone panels in the ruins."
 	done
 
 FastShipB1FSailorBlocksRightMovement:
@@ -229,43 +208,36 @@ FastShipB1FJugglerFritzSeasickTrashScript:
 	dw EVENT_FAST_SHIP_PASSENGERS_FIRST_TRIP
 	jumpthistext
 
-	text "Yuck! Shouldn't"
-	line "have looked!"
+	text "Yuck! Shouldn't have looked!"
 	done
 
 FastShipB1FOnDutySailorRefusedText:
 	text "Oh, gee…"
 
-	para "The Captain will"
-	line "be furious…"
+	para "The Captain will be furious…"
 	done
 
 FastShipB1FOnDutySailorThanksText:
 	text "Thanks, kid!"
-	line "I chewed him out"
 
-	para "good so he'll quit"
-	line "slacking off!"
+	para "I chewed him out good so he'll"
+	line "quit slacking off!"
 	done
 
 FastShipB1FOnDutySailorDirectionsText:
-	text "The dining room is"
-	line "up ahead."
+	text "The dining room is up ahead."
 
-	para "The stairs at the"
-	line "end lead to the"
-	cont "Captain's cabin."
+	para "The stairs at the end lead to"
+	line "the Captain's cabin."
 	done
 
 SailorJeffSeenText:
-	text "Nothing beats a"
-	line "battle when I'm"
-	cont "on my break."
+	text "Nothing beats a battle when I'm"
+	line "on my break."
 	done
 
 SailorJeffBeatenText:
-	text "Win or lose, my"
-	line "break's over!"
+	text "Win or lose, my break's over!"
 	done
 
 PicnickerDebraSeenText:
@@ -274,8 +246,7 @@ PicnickerDebraSeenText:
 	done
 
 PicnickerDebraBeatenText:
-	text "Yow! You're too"
-	line "strong!"
+	text "Yow! You're too strong!"
 	done
 
 JugglerFritzSeenText:
@@ -284,74 +255,62 @@ JugglerFritzSeenText:
 	done
 
 JugglerFritzBeatenText:
-	text "I can't move any-"
-	line "more…"
+	text "I can't move anymore…"
 	done
 
 BakerSharynSeenText:
-	text "As I bake bread,"
-	line "I will bake your"
-	cont "#mon, too!"
+	text "As I bake bread, I will bake"
+	line "your #mon, too!"
 	done
 
 BakerSharynBeatenText:
-	text "At least my bread"
-	line "is a winner."
+	text "At least my bread is a winner."
 	done
 
 SailorGarrettSeenText:
-	text "This is where we"
-	line "sailors work!"
+	text "This is where we sailors work!"
 	done
 
 SailorGarrettBeatenText:
-	text "I lost on my home"
-	line "field…"
+	text "I lost on my home field…"
 	done
 
 FisherJonahSeenText:
-	text "Even though we're"
-	line "out on the sea, I"
-	cont "can't fish!"
+	text "Even though we're out on the"
+	line "sea, I can't fish!"
 
-	para "This is boring!"
-	line "Let's battle!"
+	para "This is boring! Let's battle!"
 	done
 
 FisherJonahBeatenText:
-	text "I… I'm not bored"
-	line "anymore…"
+	text "I… I'm not bored anymore…"
 	done
 
 BlackbeltWaiSeenText:
-	text "I'm building up my"
-	line "legs by bracing"
+	text "I'm building up my legs"
 
-	para "against the ship's"
-	line "rocking!"
+	para "by bracing against the"
+	line "ship's rocking!"
 	done
 
 BlackbeltWaiBeatenText:
-	text "Rocked and rolled"
-	line "over!"
+	text "Rocked and rolled over!"
 	done
 
 SailorKennethSeenText:
 	text "I'm a sailor man!"
 
-	para "But I'm training"
-	line "#mon, so I can"
-	cont "become the Champ!"
+	para "But I'm training #mon, so I"
+	line "can become the Champ!"
 	done
 
 SailorKennethBeatenText:
-	text "My lack of train-"
-	line "ing is obvious…"
+	text "My lack of training is obvious…"
 	done
 
 TeacherShirleySeenText:
-	text "Don't lay a finger"
-	line "on my students!"
+	text "Don't lay a finger on my"
+	line "students!"
 	done
 
 TeacherShirleyBeatenText:
@@ -359,8 +318,7 @@ TeacherShirleyBeatenText:
 	done
 
 SchoolboyNateSeenText:
-	text "Do you know the"
-	line "Ruins of Alph?"
+	text "Do you know the Ruins of Alph?"
 	done
 
 SchoolboyNateBeatenText:
@@ -368,9 +326,8 @@ SchoolboyNateBeatenText:
 	done
 
 SchoolboyRickySeenText:
-	text "There are some odd"
-	line "stone panels in"
-	cont "the Ruins of Alph."
+	text "There are some odd stone"
+	line "panels in the Ruins of Alph."
 	done
 
 SchoolboyRickyBeatenText:

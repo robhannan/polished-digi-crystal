@@ -19,15 +19,13 @@ Route40BattleTowerGate_MapScriptHeader:
 	object_event  7,  5, SPRITE_SCHOOLGIRL, SPRITEMOVEDATA_WALK_UP_DOWN, 1, 0, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, Route40BattleTowerGateTwinScript, -1
 
 Route40BattleTowerGateOfficer:
-	text "Are you going to"
-	line "the Battle Tower?"
+	text "Are you going to the Battle"
+	line "Tower?"
 
-	para "If you win a whole"
-	line "lot, you can earn"
+	para "If you win a whole lot,"
 
-	para "Battle Points and"
-	line "trade them in for"
-	cont "special items."
+	para "you can earn Battle Points and"
+	line "trade them in for special items."
 	done
 
 Route40BattleTowerGateRockerScript:
@@ -35,23 +33,19 @@ Route40BattleTowerGateRockerScript:
 	iftrue_jumptextfaceplayer .OpenText
 	jumpthistextfaceplayer
 
-	text "Did you come to"
-	line "see the Battle"
-	cont "Tower too?"
+	text "Did you come to see the Battle"
+	line "Tower too?"
 
-	para "But I guess you"
-	line "can't go in yet."
+	para "But I guess you can't go in yet."
 	done
 
 .OpenText:
-	text "Battle Tower has"
-	line "opened."
+	text "Battle Tower has opened."
 
-	para "I want to go, but"
-	line "I haven't thought"
+	para "I want to go,"
 
-	para "up a cool line for"
-	line "when I win."
+	para "but I haven't thought up a cool"
+	line "line for when I win."
 	done
 
 Route40BattleTowerGateTwinScript:
@@ -59,20 +53,15 @@ Route40BattleTowerGateTwinScript:
 	iftrue_jumptextfaceplayer .OpenText
 	jumpthistextfaceplayer
 
-	text "I'm going to train"
-	line "my #mon so I'll"
+	text "I'm going to train my #mon so"
+	line "I'll be all ready"
 
-	para "be all ready for"
-	line "the Battle Tower."
+	para "for the Battle Tower."
 	done
 
 .OpenText:
-	text "The levels of the"
-	line "#mon I want to"
+	text "The levels of the #mon I"
+	line "want to use are all different."
 
-	para "use are all"
-	line "different."
-
-	para "I have to go train"
-	line "them now!"
+	para "I have to go train them now!"
 	done

@@ -65,12 +65,11 @@ EcruteakCityLass2Script:
 	iftrue_jumptextfaceplayer EcruteakCityLass2Text_ReleasedBeasts
 	jumpthistextfaceplayer
 
-	text "The tower that"
-	line "used to be here…"
+	text "The tower that used to"
+	line "be here…"
 
-	para "My grandma told me"
-	line "it used to be much"
-	cont "taller."
+	para "My grandma told me it used to"
+	line "be much taller."
 	done
 
 EcruteakCityFisherScript:
@@ -78,62 +77,53 @@ EcruteakCityFisherScript:
 	iftrue_jumptextfaceplayer EcruteakCityFisherText_JasmineReturned
 	jumpthistextfaceplayer
 
-	text "I heard a rumor"
-	line "about Olivine"
-	cont "Lighthouse."
+	text "I heard a rumor about"
+	line "Olivine Lighthouse."
 
-	para "The #mon that"
-	line "serves as the"
+	para "The #mon that serves as the"
+	line "beacon fell ill."
 
-	para "beacon fell ill."
-	line "Sounds like they"
-	cont "are in trouble."
+	para "Sounds like they are in trouble."
 	done
 
 EcruteakCityGramps1Text:
-	text "Ecruteak used to"
-	line "have two towers:"
+	text "Ecruteak used to have"
+	line "two towers:"
 
-	para "one each in the"
-	line "east and west."
+	para "one each in the east and west."
 	done
 
 EcruteakCityGramps2Text:
 	text "Ah, child."
-	line "Have you learned"
 
-	para "to dance like the"
-	line "Kimono Girls?"
+	para "Have you learned to dance like"
+	line "the Kimono Girls?"
 
-	para "If you go to their"
-	line "Dance Theater, an"
+	para "If you go to their Dance"
+	line "Theater,"
 
-	para "odd old man will"
-	line "give you something"
-	cont "nice, I hear."
+	para "an odd old man will give you"
+	line "something nice, I hear."
 	done
 
 EcruteakCityLass1Text:
-	text "I'm going to get"
-	line "my #mon blessed"
+	text "I'm going to get my #mon"
+	line "blessed at the shrine."
 
-	para "at the shrine."
-	line "Care to join me?"
+	para "Care to join me?"
 	done
 
 EcruteakCityHexManiacText:
-	text "Spirits of #mon"
-	line "haunt this place…"
+	text "Spirits of #mon haunt"
+	line "this place…"
 	done
 
 EcruteakCitySightseerMText:
-	text "Ecruteak has such"
-	line "an incredible"
-	cont "history."
+	text "Ecruteak has such an incredible"
+	line "history."
 
-	para "Smeargle and I"
-	line "traveled here to"
-	cont "draw it."
+	para "Smeargle and I traveled here to"
+	line "draw it."
 	done
 
 EcruteakCitySmeargleText:
@@ -142,58 +132,49 @@ EcruteakCitySmeargleText:
 
 
 EcruteakCityLass2Text_ReleasedBeasts:
-	text "Three big #mon"
-	line "ran off in differ-"
-	cont "ent directions."
-	cont "What were they?"
+	text "Three big #mon ran off in"
+	line "different directions. What"
+	cont "were they?"
 	done
 
 
 EcruteakCityFisherText_JasmineReturned:
-	text "The #mon at"
-	line "Olivine Lighthouse"
-	cont "has been cured."
+	text "The #mon at Olivine"
+	line "Lighthouse has been cured."
 
-	para "Boats can safely"
-	line "sail out to sea at"
-	cont "night again."
+	para "Boats can safely sail out to sea"
+	line "at night again."
 	done
 
 EcruteakCityYoungsterText:
-	text "I hear #mon are"
-	line "rampaging at the"
+	text "I hear #mon are rampaging at"
+	line "the Lake of Rage."
 
-	para "Lake of Rage. I'd"
-	line "like to see that."
+	para "I'd like to see that."
 	done
 
 EcruteakCityGramps3Text:
-	text "In the distant"
-	line "past…"
+	text "In the distant past…"
 
-	para "This tower burned"
-	line "in a fire. Three"
+	para "This tower burned in a fire."
 
-	para "nameless #mon"
+	para "Three nameless #mon"
 	line "perished in it."
 
-	para "A rainbow-colored"
-	line "#mon descended"
+	para "A rainbow-colored #mon"
+	line "descended from the sky"
 
-	para "from the sky and"
-	line "resurrected them…"
+	para "and resurrected them…"
 
-	para "It's a legend that"
-	line "has been passed"
+	para "It's a legend that has been"
+	line "passed down"
 
-	para "down by Ecruteak"
-	line "Gym Leaders."
+	para "by Ecruteak Gym Leaders."
 
 	para "Me?"
 
-	para "I was a trainer"
-	line "way back when."
-	cont "Hohoho!"
+	para "I was a trainer way back"
+	line "when. Hohoho!"
 	done
 
 EcruteakCitySign:
@@ -205,61 +186,49 @@ EcruteakCitySign:
 	done
 
 EcruteakGymSign:
-	text "Ecruteak City"
-	line "#mon Gym"
-	cont "Leader: Morty"
+	text "Ecruteak City #mon Gym"
+	line "Leader: Morty"
 
-	para "The Mystic Seer of"
-	line "the Future"
+	para "The Mystic Seer of the Future"
 	done
 
 EcruteakCityAdvancedTips:
 	text "Advanced Tips!"
 
-	para "Some #mon you"
-	line "encounter may"
+	para "Some #mon you encounter may"
+	line "have a rare ability,"
 
-	para "have a rare"
-	line "ability, also"
+	para "also known as a hidden Ability!"
 
-	para "known as a"
-	line "hidden Ability!"
+	para "A hatched #mon also has a"
+	line "low chance"
 
-	para "A hatched #mon"
-	line "also has a low"
-
-	para "chance to have"
-	line "a hidden Ability."
+	para "to have a hidden Ability."
 	done
 
 EcruteakDanceTheaterSign:
-	text "Ecruteak Dance"
-	line "Theater"
+	text "Ecruteak Dance Theater"
 	done
 
 BurnedTowerSign:
 	text "Burned Tower"
 
-	para "It was destroyed"
-	line "by a mysterious"
-	cont "fire."
+	para "It was destroyed by a"
+	line "mysterious fire."
 
-	para "Please stay away,"
-	line "as it is unsafe."
+	para "Please stay away, as it"
+	line "is unsafe."
 	done
 
 EcruteakShrineSign:
 	text "Ecruteak Shrine"
 
-	para "“Life is a lamp-"
-	line "flame before a"
-	cont "wind.”"
+	para "“Life is a lamp-flame before"
+	line "a wind.”"
 	done
 
 EcruteakBarrierStationSign:
-	text "Barrier Station"
-	line "to Bell Tower"
+	text "Barrier Station to Bell Tower"
 
-	para "No Trespassing by"
-	line "the Unworthy"
+	para "No Trespassing by the Unworthy"
 	done

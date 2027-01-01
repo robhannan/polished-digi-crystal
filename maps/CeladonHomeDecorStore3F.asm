@@ -130,25 +130,22 @@ CeladonHomeDecorStore3FClerk2Script:
 	jumpopenedtext CeladonHomeDecorStore3FNoMoneyText
 
 CeladonHomeDecorStore3FClerk1Text:
-	text "Welcome! Would"
-	line "you like a carpet?"
+	text "Welcome! Would you like"
+	line "a carpet?"
 	done
 
 CeladonHomeDecorStore3FClerk2Text:
-	text "Doesn't a carpet"
-	line "really tie your"
-	cont "room together?"
+	text "Doesn't a carpet really tie your"
+	line "room together?"
 	done
 
 CeladonHomeDecorStore3FClerk2SaleText:
-	text "Our imported"
-	line "Royal Blue Carpet"
+	text "Our imported Royal Blue Carpet"
+	line "is on sale right now"
 
-	para "is on sale right"
-	line "now for ¥35,000."
+	para "for ¥35,000."
 
-	para "Would you like to"
-	line "buy one?"
+	para "Would you like to buy one?"
 	done
 
 
@@ -157,64 +154,52 @@ CeladonHomeDecorStore3FClerk2NoText:
 	done
 
 BoughtRedCarpetText:
-	text "<PLAYER> bought"
-	line "Red Carpet."
+	text "<PLAYER> bought Red Carpet."
 	done
 
 RedCarpetSentText:
-	text "Red Carpet"
-	line "was sent home."
+	text "Red Carpet was sent home."
 	done
 
 BoughtBlueCarpetText:
-	text "<PLAYER> bought"
-	line "Blue Carpet."
+	text "<PLAYER> bought Blue Carpet."
 	done
 
 BlueCarpetSentText:
-	text "Blue Carpet"
-	line "was sent home."
+	text "Blue Carpet was sent home."
 	done
 
 BoughtYellowCarpetText:
-	text "<PLAYER> bought"
-	line "Yellow Carpet."
+	text "<PLAYER> bought Yellow Carpet."
 	done
 
 YellowCarpetSentText:
-	text "Yellow Carpet"
-	line "was sent home."
+	text "Yellow Carpet was sent home."
 	done
 
 BoughtGreenCarpetText:
-	text "<PLAYER> bought"
-	line "Green Carpet."
+	text "<PLAYER> bought Green Carpet."
 	done
 
 GreenCarpetSentText:
-	text "Green Carpet"
-	line "was sent home."
+	text "Green Carpet was sent home."
 	done
 
 CeladonHomeDecorStore3FNoMoneyText:
-	text "You can't afford"
-	line "that!"
+	text "You can't afford that!"
 	done
 
 CeladonHomeDecorStore3FAlreadyBoughtText:
-	text "You already have"
-	line "that!"
+	text "You already have that!"
 	done
 
 CeladonHomeDecorStore3FYoungsterText:
-	text "This carpet feels"
-	line "so plush!"
+	text "This carpet feels so plush!"
 	done
 
 CeladonHomeDecorStore3FBeautyText:
-	text "Some of these"
-	line "carpets are im-"
-	cont "ported from Kalos!"
+	text "Some of these carpets are"
+	line "imported from Kalos!"
 	done
 
 CeladonHomeDecorStore3FDirectoryText:

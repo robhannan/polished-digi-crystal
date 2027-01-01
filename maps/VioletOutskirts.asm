@@ -55,6 +55,5 @@ VioletOutskirtsCemeterySignText:
 	done
 
 VioletOutskirtsHeadstoneText:
-	text "It's too faded"
-	line "to read…"
+	text "It's too faded to read…"
 	done

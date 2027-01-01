@@ -43,24 +43,19 @@ AcademyEarl:
 	iffalse_jumpopenedtext AcademyEarlNoMoreToTeachText
 	jumpthisopenedtext
 
-	text "Fine! Teach you,"
-	line "I will!"
+	text "Fine! Teach you, I will!"
 
-	para "If #mon come"
-	line "out in battle even"
+	para "If #mon come out in battle"
+	line "even briefly,"
 
-	para "briefly, some Exp."
-	line "Points it gets."
+	para "some Exp. Points it gets."
 
-	para "At top of list put"
-	line "weak #mon."
+	para "At top of list put weak #mon."
 
-	para "Switch in battle"
-	line "quick!"
+	para "Switch in battle quick!"
 
-	para "This way, weak"
-	line "#mon strong"
-	cont "become!"
+	para "This way, weak #mon"
+	line "strong become!"
 	done
 
 EarlsPokemonAcademyGameboyKid1Script:
@@ -155,15 +150,14 @@ PokemonJournalWalkerScript:
 
 	text "#mon Journal"
 
-	para "Special Feature:"
-	line "Ex-Leader Walker!"
+	para "Special Feature: Ex-Leader"
+	line "Walker!"
 
-	para "Falkner's father"
-	line "Walker is rumored"
+	para "Falkner's father Walker"
+	line "is rumored"
 
-	para "to be wandering"
-	line "around Johto as"
-	cont "a vagabond."
+	para "to be wandering around Johto"
+	line "as a vagabond."
 	done
 
 AcademyEarlSpinMovement:
@@ -185,215 +179,169 @@ AcademyEarlSpinMovement:
 AcademyEarlIntroText:
 	text "Earl, I am!"
 
-	para "Wonderful are"
-	line "#mon, yes!"
+	para "Wonderful are #mon, yes!"
 
-	para "Teach you I will"
-	line "to be a better"
-	cont "trainer!"
+	para "Teach you I will to be a"
+	line "better trainer!"
 
-	para "What you want to"
-	line "know? Want to be"
-	cont "a winner is you?"
+	para "What you want to know? Want to"
+	line "be a winner is you?"
 	done
 
 AcademyEarlTeachHowToWinText:
-	text "Good! Teach you,"
-	line "I will!"
+	text "Good! Teach you, I will!"
 
-	para "In battle, #mon"
-	line "top on list jump"
-	cont "out first!"
+	para "In battle, #mon top on list"
+	line "jump out first!"
 
-	para "Change order in"
-	line "list, make battle"
-	cont "easy, maybe!"
+	para "Change order in list, make"
+	line "battle easy, maybe!"
 
-	para "More from me you"
-	line "want to hear?"
+	para "More from me you want to hear?"
 	done
 
 AcademyEarlTeachMoreText:
-	text "So, want to know"
-	line "how to raise"
-	cont "#mon well?"
+	text "So, want to know how to raise"
+	line "#mon well?"
 	done
 
 
 AcademyEarlNoMoreToTeachText:
-	text "Oh! Smart student"
-	line "you are! Nothing"
-	cont "more do I teach!"
+	text "Oh! Smart student you are!"
+	line "Nothing more do I teach!"
 
-	para "Good to #mon"
-	line "you must be!"
+	para "Good to #mon you must be!"
 	done
 
 EarlsPokemonAcademyYoungster1Text:
-	text "I'm taking notes"
-	line "of the teacher's"
-	cont "lecture."
+	text "I'm taking notes of the"
+	line "teacher's lecture."
 
-	para "I'd better copy"
-	line "the stuff on the"
-	cont "blackboard too."
+	para "I'd better copy the stuff on the"
+	line "blackboard too."
 	done
 
 EarlsPokemonAcademyGameboyKid1Text:
-	text "I traded my best"
-	line "#mon to the"
-	cont "guy beside me."
+	text "I traded my best #mon to the"
+	line "guy beside me."
 	done
 
 EarlsPokemonAcademyGameboyKid2Text:
-	text "Huh? The #mon I"
-	line "just got is hold-"
-	cont "ing something!"
+	text "Huh? The #mon I just got is"
+	line "holding something!"
 	done
 
 EarlsPokemonAcademyYoungster2Text:
-	text "A #mon holding"
-	line "a Berry will heal"
-	cont "itself in battle."
+	text "A #mon holding a Berry will"
+	line "heal itself in battle."
 
-	para "Many other items"
-	line "can be held by"
-	cont "#mon…"
+	para "Many other items can be held"
+	line "by #mon…"
 
-	para "It sure is tough"
-	line "taking notes…"
+	para "It sure is tough taking notes…"
 	done
 
 AcademyBlackboardText:
-	text "The blackboard"
-	line "describes #mon"
+	text "The blackboard describes"
+	line "#mon"
 
-	para "status changes in"
-	line "battle."
+	para "status changes in battle."
 	done
 
 AcademyPoisonText:
-	text "If poisoned, a"
-	line "#mon steadily"
-	cont "loses HP."
+	text "If poisoned, a #mon steadily"
+	line "loses HP."
 
-	para "Poison lingers"
-	line "after the battle,"
+	para "Poison lingers after the battle,"
+	line "and HP is lost as you walk."
 
-	para "and HP is lost as"
-	line "you walk."
-
-	para "To cure it, use an"
-	line "Antidote."
+	para "To cure it, use an Antidote."
 	done
 
 AcademyParalysisText:
-	text "Paralysis reduces"
-	line "speed and may"
-	cont "prevent movement."
+	text "Paralysis reduces speed and"
+	line "may prevent movement."
 
-	para "It remains after"
-	line "battle, so use"
-	cont "a ParalyzeHeal."
+	para "It remains after battle, so use"
+	line "a ParalyzeHeal."
 	done
 
 AcademySleepText:
-	text "If asleep, your"
-	line "#mon can't make"
-	cont "a move."
+	text "If asleep, your #mon can't"
+	line "make a move."
 
-	para "A sleeping #mon"
-	line "doesn't wake up"
-	cont "after battle."
+	para "A sleeping #mon doesn't wake"
+	line "up after battle."
 
-	para "Wake it up with"
-	line "an Awakening."
+	para "Wake it up with an Awakening."
 	done
 
 AcademyBurnText:
-	text "A burn steadily"
-	line "consumes HP."
+	text "A burn steadily consumes HP."
 
-	para "It also reduces"
-	line "attack power."
+	para "It also reduces attack power."
 
-	para "A burn lingers"
-	line "after battle."
+	para "A burn lingers after battle."
 
-	para "Use a Burn Heal as"
-	line "the cure."
+	para "Use a Burn Heal as the cure."
 	done
 
 AcademyFreezeText:
-	text "If your #mon is"
-	line "frozen, it can't"
-	cont "do a thing."
+	text "If your #mon is frozen, it"
+	line "can't do a thing."
 
-	para "It remains frozen"
-	line "after battle."
+	para "It remains frozen after battle."
 
-	para "Thaw it out with"
-	line "an Ice Heal."
+	para "Thaw it out with an Ice Heal."
 	done
 
 AcademyNotebookText:
-	text "It's this kid's"
-	line "notebook…"
+	text "It's this kid's notebook…"
 
-	para "Catch #mon"
-	line "using # Balls."
+	para "Catch #mon using # Balls."
 
-	para "Up to six can be"
-	line "in your party."
+	para "Up to six can be in your party."
 
 	para "Keep reading?"
 	done
 
 AcademyNotebookText1:
-	text "Before throwing a"
-	line "# Ball, weaken"
-	cont "the target first."
+	text "Before throwing a # Ball,"
+	line "weaken the target first."
 
-	para "A poisoned or"
-	line "burned #mon is"
-	cont "easier to catch."
+	para "A poisoned or burned #mon is"
+	line "easier to catch."
 
 	para "Keep reading?"
 	done
 
 AcademyNotebookText2:
-	text "Some moves may"
-	line "cause confusion."
+	text "Some moves may cause"
+	line "confusion."
 
-	para "Confusion may make"
-	line "a #mon attack"
-	cont "itself."
+	para "Confusion may make a #mon"
+	line "attack itself."
 
-	para "Leaving battle"
-	line "clears up any"
-	cont "confusion."
+	para "Leaving battle clears up"
+	line "any confusion."
 
 	para "Keep reading?"
 	done
 
 AcademyNotebookText3:
-	text "People who catch"
-	line "and use #mon"
+	text "People who catch and use"
+	line "#mon"
 
-	para "in battle are"
-	line "#mon trainers."
+	para "in battle are #mon trainers."
 
-	para "They are expected"
-	line "to visit #mon"
+	para "They are expected to visit"
+	line "#mon Gyms"
 
-	para "Gyms and defeat"
-	line "other trainers."
+	para "and defeat other trainers."
 
-	para "The next page"
-	line "is… Blank!"
+	para "The next page is… Blank!"
 
 	para "Boy: E-he-he…"
 
-	para "I haven't written"
-	line "any more…"
+	para "I haven't written any more…"
 	done

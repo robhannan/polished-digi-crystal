@@ -17,22 +17,18 @@ ViridianMart_MapScriptHeader:
 	object_event  1,  6, SPRITE_COOL_DUDE, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, 0, OBJECTTYPE_COMMAND, jumptextfaceplayer, ViridianMartCooltrainerMText, -1
 
 ViridianMartLassText:
-	text "The Gym Leader"
-	line "here is totally"
-	cont "cool."
+	text "The Gym Leader here is"
+	line "totally cool."
 
-	para "He's the only one"
-	line "without a type"
-	cont "specialty."
+	para "He's the only one without a"
+	line "type specialty."
 
-	para "He likes to keep"
-	line "people guessing."
+	para "He likes to keep people"
+	line "guessing."
 	done
 
 ViridianMartCooltrainerMText:
-	text "Have you been to"
-	line "Cinnabar?"
+	text "Have you been to Cinnabar?"
 
-	para "It's an island way"
-	line "south of here."
+	para "It's an island way south of here."
 	done

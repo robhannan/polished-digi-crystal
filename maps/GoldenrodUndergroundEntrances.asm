@@ -39,63 +39,50 @@ GoldenrodUndergroundEntrancesVeteranMScript:
 	jumpthisopenedtext
 
 .Text2:
-	text "In the long run,"
-	line "the house always"
-	cont "wins…"
+	text "In the long run, the house"
+	line "always wins…"
 	done
 
 .Text1:
-	text "I tried to use"
-	line "this item in the"
+	text "I tried to use this item in the"
+	line "Game Corner,"
 
-	para "Game Corner, but"
-	line "they caught me."
+	para "but they caught me."
 
-	para "You may as well"
-	line "take it."
+	para "You may as well take it."
 	done
 
 GoldenrodUndergroundEntrances_TeacherText:
-	text "There are some"
-	line "shops downstairs…"
+	text "There are some shops"
+	line "downstairs…"
 
-	para "But there are"
-	line "also trainers."
+	para "But there are also trainers."
 
-	para "I'm scared to go"
-	line "down there."
+	para "I'm scared to go down there."
 	done
 
 GoldenrodUndergroundEntrances_SuperNerd1Text:
-	text "This tunnel was"
-	line "originally made"
-	cont "for deliveries to"
+	text "This tunnel was originally made"
+	line "for deliveries"
 
-	para "the department"
-	line "store."
+	para "to the department store."
 
-	para "It's a nice short-"
-	line "cut across the"
-	cont "city too."
+	para "It's a nice shortcut across the"
+	line "city too."
 	done
 
 GoldenrodUndergroundEntrances_SuperNerd2Text:
-	text "I was challenged"
-	line "to a battle down-"
-	cont "stairs."
+	text "I was challenged to a battle"
+	line "downstairs."
 
-	para "It's rough down"
-	line "there. You'd"
-	cont "better be careful."
+	para "It's rough down there. You'd"
+	line "better be careful."
 	done
 
 GoldenrodUndergroundEntrances_BeautyText:
-	text "I went on a tour"
-	line "of the Radio"
+	text "I went on a tour of the"
+	line "Radio Tower."
 
-	para "Tower. I saw all"
-	line "three studios and"
-
-	para "even ate in the"
-	line "café."
+	para "I saw all three studios and"
+	line "even ate in the café."
 	done

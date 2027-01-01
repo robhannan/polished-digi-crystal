@@ -102,64 +102,47 @@ Route43SightseerfScript:
 	jumpthisopenedtext
 
 .AfterText2:
-	text "I love visiting"
-	line "new places and"
+	text "I love visiting new places and"
+	line "challenging every trainer there."
 
-	para "challenging every"
-	line "trainer there."
-
-	para "I'll keep looking"
-	line "for strong train-"
-	cont "ers like you."
+	para "I'll keep looking for strong"
+	line "trainers like you."
 	done
 
 .IntroText:
-	text "I'm seeking out"
-	line "strong trainers"
+	text "I'm seeking out strong trainers"
+	line "in Johto,"
 
-	para "in Johto, but I"
-	line "haven't found any."
+	para "but I haven't found any."
 
-	para "Hmmm… You seem"
-	line "promising."
+	para "Hmmm… You seem promising."
 
-	para "I can see it in"
-	line "your eyes."
+	para "I can see it in your eyes."
 
-	para "Let's battle--but"
-	line "first, I want to"
+	para "Let's battle--but first,"
 
-	para "see you conquer"
-	line "this route by"
-
-	para "beating everyone"
-	line "else."
+	para "I want to see you conquer this"
+	line "route by beating everyone else."
 	done
 
 .QuestionText:
-	text "Excellent! Time to"
-	line "test my new stra-"
-	cont "tegy…"
+	text "Excellent! Time to test my"
+	line "new strategy…"
 
-	para "Ready for a"
-	line "battle?"
+	para "Ready for a battle?"
 	done
 
 .RefusedText:
-	text "Aw… I was so"
-	line "anxious!"
+	text "Aw… I was so anxious!"
 
-	para "Don't make me"
-	line "wait!"
+	para "Don't make me wait!"
 	done
 
 .SeenText:
-	text "Let's see how"
-	line "strong Johto's"
-	cont "trainers can be."
+	text "Let's see how strong Johto's"
+	line "trainers can be."
 
-	para "Face my Flame Orb"
-	line "strategy!"
+	para "Face my Flame Orb strategy!"
 	done
 
 .BeatenText:
@@ -167,67 +150,56 @@ Route43SightseerfScript:
 	done
 
 .AfterText1:
-	text "Wow! I've finally"
-	line "found what I was"
-	cont "looking for!"
+	text "Wow! I've finally found what I"
+	line "was looking for!"
 
-	para "I'll give you a"
-	line "Flame Orb, but"
+	para "I'll give you a Flame Orb,"
 
-	para "please be careful"
-	line "if you give it to"
-	cont "a #mon."
+	para "but please be careful if you"
+	line "give it to a #mon."
 	done
 
 GenericTrainerBreederJody:
 	generictrainer BREEDER, JODY, EVENT_BEAT_BREEDER_JODY, BreederJodySeenText, BreederJodyBeatenText
 
-	text "A baby #mon"
-	line "can sometimes"
+	text "A baby #mon can sometimes"
+	line "inherit a move from its father,"
 
-	para "inherit a move"
-	line "from its father,"
-
-	para "even one that it"
-	line "wouldn't normally"
-	cont "learn."
+	para "even one that it wouldn't"
+	line "normally learn."
 	done
 
 GenericTrainerSrandjrIvyandamy1:
 	generictrainer SR_AND_JR, IVYANDAMY1, EVENT_BEAT_SR_AND_JR_IVY_AND_AMY, SrandjrIvyandamy1SeenText, SrandjrIvyandamy1BeatenText
 
-	text "Ivy: I don't want"
-	line "my junior to think"
-	cont "I can't help her."
+	text "Ivy: I don't want my junior to"
+	line "think I can't help her."
 	done
 
 GenericTrainerSrandjrIvyandamy2:
 	generictrainer SR_AND_JR, IVYANDAMY2, EVENT_BEAT_SR_AND_JR_IVY_AND_AMY, SrandjrIvyandamy2SeenText, SrandjrIvyandamy2BeatenText
 
-	text "Amy: I hope my"
-	line "senior noticed"
-	cont "how hard I tried."
+	text "Amy: I hope my senior noticed"
+	line "how hard I tried."
 	done
 
 GenericTrainerCamperSpencer:
 	generictrainer CAMPER, SPENCER, EVENT_BEAT_CAMPER_SPENCER, CamperSpencerSeenText, CamperSpencerBeatenText
 
-	text "What is going on"
-	line "at Lake of Rage?"
+	text "What is going on at Lake"
+	line "of Rage?"
 
-	para "We were planning"
-	line "to camp there."
+	para "We were planning to camp there."
 	done
 
 GenericTrainerPokemaniacBen:
 	generictrainer POKEMANIAC, BEN, EVENT_BEAT_POKEMANIAC_BEN, PokemaniacBenSeenText, PokemaniacBenBeatenText
 
-	text "What else do I"
-	line "like besides"
-	cont "#mon?"
+	text "What else do I like besides"
+	line "#mon?"
 
-	para "Mary on the radio."
-	line "I bet she's cute!"
+	para "Mary on the radio. I bet"
+	line "she's cute!"
 	done
 
 TrainerPokemaniacBrent1:
@@ -330,27 +302,21 @@ PokemaniacBrent1Script:
 GenericTrainerPokemaniacRon:
 	generictrainer POKEMANIAC, RON, EVENT_BEAT_POKEMANIAC_RON, PokemaniacRonSeenText, PokemaniacRonBeatenText
 
-	text "It's OK for people"
-	line "to like different"
-	cont "types of #mon."
+	text "It's OK for people to like"
+	line "different types of #mon."
 
-	para "#mon isn't just"
-	line "about having the"
-	cont "most powerful one."
+	para "#mon isn't just about having"
+	line "the most powerful one."
 	done
 
 GenericTrainerFisherMarvin:
 	generictrainer FISHER, MARVIN, EVENT_BEAT_FISHER_MARVIN, FisherMarvinSeenText, FisherMarvinBeatenText
 
-	text "Kurt's Lure Ball"
-	line "is the best for"
+	text "Kurt's Lure Ball is the best for"
+	line "catching hooked #mon."
 
-	para "catching hooked"
-	line "#mon."
-
-	para "It's much more"
-	line "effective than a"
-	cont "Ultra Ball."
+	para "It's much more effective than a"
+	line "Ultra Ball."
 	done
 
 TrainerPicnickerTiffany1:
@@ -446,9 +412,8 @@ PicnickerTiffany1Script:
 .NoClefairy:
 	jumpthisopenedtext
 
-	text "Isn't my Veemon"
-	line "just the most"
-	cont "adorable thing?"
+	text "Isn't my Veemon just the most"
+	line "adorable thing?"
 	done
 
 .AskNumber1:
@@ -481,83 +446,69 @@ PicnickerTiffany1Script:
 PokemaniacBenSeenText:
 	text "I love #mon!"
 
-	para "That's why I"
-	line "started--and why"
-
-	para "I'll keep on col-"
-	line "lecting #mon!"
+	para "That's why I started--and why"
+	line "I'll keep on collecting #mon!"
 	done
 
 PokemaniacBenBeatenText:
-	text "How could you do"
-	line "this to me?"
+	text "How could you do this to me?"
 	done
 
 PokemaniacBrent1SeenText:
-	text "Hey! Do you have"
-	line "any rare #mon?"
+	text "Hey! Do you have any rare"
+	line "#mon?"
 	done
 
 PokemaniacBrent1BeatenText:
-	text "Oh, my poor #-"
-	line "mon! Darlings!"
+	text "Oh, my poor #mon! Darlings!"
 	done
 
 PokemaniacBrentAfterBattleText:
-	text "I'd be happy just"
-	line "to own a single"
-	cont "rare #mon."
+	text "I'd be happy just to own a"
+	line "single rare #mon."
 	done
 
 PokemaniacRonSeenText:
-	text "Would you get"
-	line "this?"
+	text "Would you get this?"
 
-	para "Some <RIVAL> guy"
-	line "made fun of my"
-	cont "#mon!"
+	para "Some <RIVAL> guy made fun of"
+	line "my #mon!"
 
-	para "Darn it! My #-"
-	line "mon's great!"
+	para "Darn it! My #mon's great!"
 	done
 
 PokemaniacRonBeatenText:
-	text "My WrGrowlmon did"
-	line "pretty right on!"
+	text "My WrGrowlmon did pretty"
+	line "right on!"
 	done
 
 FisherMarvinSeenText:
 	text "I'm in a slump."
 
-	para "Maybe it's the"
-	line "gear I'm using."
+	para "Maybe it's the gear I'm using."
 
-	para "Let's battle for a"
-	line "change of pace!"
+	para "Let's battle for a change"
+	line "of pace!"
 	done
 
 FisherMarvinBeatenText:
-	text "I lost, but I feel"
-	line "better anyway."
+	text "I lost, but I feel better anyway."
 	done
 
 CamperSpencerSeenText:
-	text "I can do so much"
-	line "with my #mon--"
-	cont "it's super fun!"
+	text "I can do so much with my"
+	line "#mon--it's super fun!"
 	done
 
 CamperSpencerBeatenText:
-	text "Losing isn't fun"
-	line "at all…"
+	text "Losing isn't fun at all…"
 	done
 
 PicnickerTiffany1SeenText:
-	text "Are you going to"
-	line "Lake of Rage too?"
+	text "Are you going to Lake of"
+	line "Rage too?"
 
-	para "Let's play for a"
-	line "little while!"
+	para "Let's play for a little while!"
 	done
 
 PicnickerTiffany1BeatenText:
@@ -565,17 +516,15 @@ PicnickerTiffany1BeatenText:
 	done
 
 PicnickerTiffanyWantsPicnicText:
-	text "I'm having a pic-"
-	line "nic with #mon."
+	text "I'm having a picnic with #mon."
 
 	para "Won't you join us?"
 	done
 
 
 BreederJodySeenText:
-	text "I bred my #mon"
-	line "so they know"
-	cont "special moves!"
+	text "I bred my #mon so they know"
+	line "special moves!"
 	done
 
 BreederJodyBeatenText:
@@ -583,88 +532,69 @@ BreederJodyBeatenText:
 	done
 
 SrandjrIvyandamy1SeenText:
-	text "Ivy: I'll show my"
-	line "junior how it's"
-	cont "done!"
+	text "Ivy: I'll show my junior how"
+	line "it's done!"
 	done
 
 SrandjrIvyandamy1BeatenText:
-	text "Ivy: You embarass-"
-	line "ed me in front of"
-	cont "my junior…"
+	text "Ivy: You embarassed me in front"
+	line "of my junior…"
 	done
 
 SrandjrIvyandamy2SeenText:
-	text "Amy: A trainer!"
-	line "Senior, please"
-	cont "help me win!"
+	text "Amy: A trainer! Senior, please"
+	line "help me win!"
 	done
 
 SrandjrIvyandamy2BeatenText:
-	text "Amy: We couldn't"
-	line "do it…"
+	text "Amy: We couldn't do it…"
 	done
 
 Route43Sign1Text:
 	text "Route 43"
 
-	para "Lake of Rage -"
-	line "Mahogany Town"
+	para "Lake of Rage - Mahogany Town"
 	done
 
 Route43Sign2Text:
 	text "Route 43"
 
-	para "Lake of Rage -"
-	line "Mahogany Town"
+	para "Lake of Rage - Mahogany Town"
 	done
 
 Route43TrainerTipsText:
 	text "Trainer Tips"
 
-	para "All #mon have"
-	line "pros and cons"
+	para "All #mon have pros and cons"
+	line "depending on their types."
 
-	para "depending on their"
-	line "types."
+	para "If their types differ, a higher-"
+	line "level #mon may lose in battle."
 
-	para "If their types"
-	line "differ, a higher-"
+	para "Learn which types are strong"
 
-	para "level #mon may"
-	line "lose in battle."
-
-	para "Learn which types"
-	line "are strong and"
-
-	para "weak against your"
+	para "and weak against your"
 	line "#mon's type."
 	done
 
 Route43AdvancedTipsText:
 	text "Advanced Tips!"
 
-	para "A #mon can pass"
-	line "down its nature"
-	cont "via inheritance"
+	para "A #mon can pass down its"
+	line "nature via inheritance"
 
-	para "if it is holding"
-	line "an Everstone!"
+	para "if it is holding an Everstone!"
 
-	para "A Destiny Knot can"
-	line "pass down all of"
-	cont "its potential!"
+	para "A Destiny Knot can pass down"
+	line "all of its potential!"
 
-	para "The six Power"
-	line "items can pass"
+	para "The six Power items can pass"
+	line "down potential"
 
-	para "down potential in"
-	line "their one stat!"
+	para "in their one stat!"
 
-	para "And an Ability"
-	line "Cap can increase"
+	para "And an Ability Cap can increase"
+	line "the chances of offspring"
 
-	para "the chances of"
-	line "offspring with a"
-	cont "hidden Ability!"
+	para "with a hidden Ability!"
 	done

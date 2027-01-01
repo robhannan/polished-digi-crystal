@@ -35,32 +35,26 @@ Route5CleanseTagHouseGrannyScript:
 Route5CleanseTagHouseGrannyText1:
 	text "Eeyaaaah!"
 
-	para "I sense a sinister"
-	line "shadow hovering"
-	cont "over you."
+	para "I sense a sinister shadow"
+	line "hovering over you."
 
-	para "Take this to ward"
-	line "it off!"
+	para "Take this to ward it off!"
 	done
 
 Route5CleanseTagHouseGrannyText2:
-	text "You were in mortal"
-	line "danger, but you"
-	cont "are protected now."
+	text "You were in mortal danger, but"
+	line "you are protected now."
 	done
 
 Route5CleanseTagHouseTeacherText:
-	text "My grandma is into"
-	line "warding off what"
+	text "My grandma is into warding off"
+	line "what she believes"
 
-	para "she believes to be"
-	line "evil spirits."
+	para "to be evil spirits."
 
-	para "I'm sorry that she"
-	line "startled you."
+	para "I'm sorry that she startled you."
 	done
 
 Route5CleanseTagSpeechHouseRadioText:
-	text "The radio is only"
-	line "playing static."
+	text "The radio is only playing static."
 	done

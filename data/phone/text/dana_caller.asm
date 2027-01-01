@@ -4,37 +4,29 @@ DanaTakingPhotosText:
 	text " is"
 	line "getting prettier!"
 
-	para "I've been taking"
-	line "photos galore!"
+	para "I've been taking photos galore!"
 	done
 
 DanaDefeatedMonText:
-	text "It took only an"
-	line "instant to KO a"
-	cont "wild "
+	text "It took only an instant to KO a"
+	line "wild "
 	text_ram wStringBuffer4
 	text "."
 
-	para "It must be because"
-	line "you gave me some"
-
-	para "battling tips last"
-	line "time."
+	para "It must be because you gave me"
+	line "some battling tips last time."
 	done
 
 DanaLostAMonText:
 	text "You know what?"
-	line "A wild "
+
+	para "A wild "
 	text_ram wStringBuffer4
+	text " got"
+	line "away from me again."
 
-	para "got away from me"
-	line "again."
-
-	para "It was so close!"
-	line "Really, just a"
-
-	para "little bit more,"
-	line "and I would've…"
+	para "It was so close! Really, just a"
+	line "little bit more, and I would've…"
 	done
 
 DanaBattleRematchText:
@@ -43,11 +35,9 @@ DanaBattleRematchText:
 	text_ram wStringBuffer5
 	text "."
 
-	para "If you're close"
-	line "by, let's battle!"
+	para "If you're close by, let's battle!"
 
-	para "I'll be waiting"
-	line "for you!"
+	para "I'll be waiting for you!"
 	done
 
 DanaHangUpText:
@@ -58,35 +48,29 @@ DanaFoundItemText:
 	text "You know what?"
 	line "I got a good gift!"
 
-	para "As I promised,"
-	line "it's yours!"
+	para "As I promised, it's yours!"
 
-	para "I'm sure you'd"
-	line "like it. Come get"
+	para "I'm sure you'd like it. Come"
+	line "get it!"
 
-	para "it! I'm waiting on"
+	para "I'm waiting on"
 	line ""
 	text_ram wStringBuffer5
 	text "!"
 	done
 
 DanaCanYouWaitABitLongerText:
-	text "Oh! You wanted a"
-	line "gift, right?"
+	text "Oh! You wanted a gift, right?"
 
-	para "I got one, but I"
-	line "want to keep this."
+	para "I got one, but I want to"
+	line "keep this."
 
-	para "Can you wait a bit"
-	line "longer?"
+	para "Can you wait a bit longer?"
 	done
 
 DanaReminderText:
-	text "Hi! You haven't"
-	line "forgotten about"
-
-	para "your promise to"
-	line "battle me?"
+	text "Hi! You haven't forgotten about"
+	line "your promise to battle me?"
 
 	para "I'm waiting on"
 	line ""
@@ -97,11 +81,10 @@ DanaReminderText:
 DanaComePickUpText:
 	text "Hello?"
 
-	para "If you don't come"
-	line "get your present"
+	para "If you don't come get your"
+	line "present soon,"
 
-	para "soon, I'll give it"
-	line "to someone else."
+	para "I'll give it to someone else."
 
 	para "I'm waiting on"
 	line ""

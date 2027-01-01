@@ -32,25 +32,20 @@ PokemonMansion1F_MapScriptHeader:
 GenericTrainerBurglarPete:
 	generictrainer BURGLAR, PETE, EVENT_BEAT_BURGLAR_PETE, BurglarPeteSeenText, BurglarPeteBeatenText
 
-	text "Some valuable"
-	line "items probably"
-
-	para "survived the"
-	line "eruption."
+	text "Some valuable items probably"
+	line "survived the eruption."
 	done
 
 GenericTrainerBurglarLouis:
 	generictrainer BURGLAR, LOUIS, EVENT_BEAT_BURGLAR_LOUIS, BurglarLouisSeenText, BurglarLouisBeatenText
 
-	text "I just want to"
-	line "find some loot"
-	cont "and get out."
+	text "I just want to find some loot"
+	line "and get out."
 	done
 
 BurglarPeteSeenText:
-	text "Who are you? There"
-	line "shouldn't be"
-	cont "anyone here."
+	text "Who are you? There shouldn't be"
+	line "anyone here."
 	done
 
 BurglarPeteBeatenText:
@@ -58,8 +53,7 @@ BurglarPeteBeatenText:
 	done
 
 BurglarLouisSeenText:
-	text "This place is"
-	line "creepy!"
+	text "This place is creepy!"
 	done
 
 BurglarLouisBeatenText:
@@ -69,11 +63,9 @@ BurglarLouisBeatenText:
 PokemonMansion1FMewtwoStatueText:
 	text "A #mon statue…"
 
-	para "It looks very"
-	line "threatening."
+	para "It looks very threatening."
 	done
 
 PokemonMansion1FFlowerPotText:
-	text "It's filled with"
-	line "soil and ashes…"
+	text "It's filled with soil and ashes…"
 	done

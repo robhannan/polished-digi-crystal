@@ -67,13 +67,11 @@ FastShip1FSailor1Script:
 	iftrue_jumpopenedtext FastShip1FSailor1Text_ToOlivine
 	jumpthisopenedtext
 
-	text "Fast Ship S.S.Aqua"
-	line "is en route to"
-	cont "Vermilion City."
+	text "Fast Ship S.S.Aqua is en route"
+	line "to Vermilion City."
 
-	para "We will make an"
-	line "announcement when"
-	cont "we arrive."
+	para "We will make an announcement"
+	line "when we arrive."
 	done
 
 .Arrived:
@@ -123,12 +121,10 @@ FastShip1FSailor2Script:
 
 	text "Here's your cabin."
 
-	para "If your #mon"
-	line "are hurt, take a"
-	cont "nap in the bed."
+	para "If your #mon are hurt, take a"
+	line "nap in the bed."
 
-	para "That will heal"
-	line "them."
+	para "That will heal them."
 	done
 
 WorriedGrandpaTriggerRight:
@@ -204,59 +200,47 @@ FastShip1F_PlayerLeavesShipRightMovement:
 	step_end
 
 FastShip1FSailor1Text_ToOlivine:
-	text "Fast Ship S.S.Aqua"
-	line "is en route to"
-	cont "Olivine City."
+	text "Fast Ship S.S.Aqua is en route"
+	line "to Olivine City."
 
-	para "We will make an"
-	line "announcement when"
-	cont "we arrive."
+	para "We will make an announcement"
+	line "when we arrive."
 	done
 
 
 FastShip1FSailor2Text:
 	text "Here's your cabin."
 
-	para "You can heal your"
-	line "#mon by taking"
-	cont "a nap in the bed."
+	para "You can heal your #mon by"
+	line "taking a nap in the bed."
 
-	para "The ship will"
-	line "arrive while"
-	cont "you're sleeping."
+	para "The ship will arrive while"
+	line "you're sleeping."
 	done
 
 FastShip1FSailor3Text:
-	text "The passengers are"
-	line "all trainers."
+	text "The passengers are all trainers."
 
-	para "They're all itch-"
-	line "ing to battle in"
-	cont "their cabins."
+	para "They're all itching to battle in"
+	line "their cabins."
 	done
 
 FastShip1FGrandpaText:
 	text "Whoa! Excuse me."
 	line "I was in a hurry!"
 
-	para "My granddaughter"
-	line "is missing!"
+	para "My granddaughter is missing!"
 
-	para "She's just a wee"
-	line "girl. If you see"
-
-	para "her, please let me"
-	line "know!"
+	para "She's just a wee girl. If you see"
+	line "her, please let me know!"
 	done
 
 FastShip1FSailor1Text_InOlivine:
-	text "Fast Ship S.S.Aqua"
-	line "has arrived in"
-	cont "Olivine City."
+	text "Fast Ship S.S.Aqua has arrived"
+	line "in Olivine City."
 	done
 
 FastShip1FSailor1Text_InVermilion:
-	text "Fast Ship S.S.Aqua"
-	line "has arrived in"
-	cont "Vermilion City."
+	text "Fast Ship S.S.Aqua has arrived"
+	line "in Vermilion City."
 	done

@@ -22,36 +22,25 @@ Route7SaffronGuardScript:
 	iftrue_jumptextfaceplayer Route7SaffronGuardSeriousText
 	jumpthistextfaceplayer
 
-	text "Did you hear about"
-	line "the accident at"
-	cont "the Power Plant?"
+	text "Did you hear about the accident"
+	line "at the Power Plant?"
 
-	para "It's located in"
-	line "the East, close to"
-	cont "Lavender Town."
+	para "It's located in the East, close to"
+	line "Lavender Town."
 	done
 
 Route7SaffronGuardSeriousText:
-	text "I take my guard"
-	line "job seriously."
+	text "I take my guard job seriously."
 
-	para "Hey! You have a"
-	line "Digivice."
+	para "Hey! You have a Digivice."
 
-	para "OK. You can go"
-	line "through."
+	para "OK. You can go through."
 	done
 
 Route7SaffronGateSilphEmployeeText:
-	text "The Elite Four's"
-	line "Bruno used to hone"
+	text "The Elite Four's Bruno used to"
+	line "hone his skills in Saffron."
 
-	para "his skills in"
-	line "Saffron."
-
-	para "He trained with a"
-	line "guy named Brawly"
-
-	para "back in the early"
-	line "days."
+	para "He trained with a guy named"
+	line "Brawly back in the early days."
 	done

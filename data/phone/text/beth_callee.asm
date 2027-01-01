@@ -28,8 +28,7 @@ BethAnswerPhoneNiteText:
 	done
 
 BethGreetText:
-	text "Good morning,"
-	line "<PLAYER>!"
+	text "Good morning, <PLAYER>!"
 
 	para "This is "
 	text_ram wStringBuffer3
@@ -43,8 +42,7 @@ BethGreetDayText:
 	text_ram wStringBuffer3
 	text "."
 
-	para "Do you have some"
-	line "time?"
+	para "Do you have some time?"
 	done
 
 BethGreetNiteText:
@@ -55,23 +53,16 @@ BethGreetNiteText:
 	text_ram wStringBuffer3
 	text "."
 
-	para "I hope you were"
-	line "awake."
+	para "I hope you were awake."
 	done
 
 BethGenericText:
-	text "Are you the kind"
-	line "of person who goes"
+	text "Are you the kind of person who"
+	line "goes to #mon Centers often?"
 
-	para "to #mon Centers"
-	line "often?"
+	para "I go every day. Watching out for"
+	line "the health of your #mon"
 
-	para "I go every day."
-	line "Watching out for"
-
-	para "the health of your"
-	line "#mon is a basic"
-
-	para "part of being a"
+	para "is a basic part of being a"
 	line "#mon trainer."
 	done

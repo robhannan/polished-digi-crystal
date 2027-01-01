@@ -141,49 +141,39 @@ FarawayIslandSouthSailorArrive2MovementData:
 	step_end
 
 SeagallopFerryFarawayToVermilionQuestionText:
-	text "Ready to head back"
-	line "to Vermilion City?"
+	text "Ready to head back to"
+	line "Vermilion City?"
 	done
 
 SeagallopFerryFarawayToVermilionText:
 	text "All right!"
 
-	para "All aboard the"
-	line "Seagallop Ferry!"
+	para "All aboard the Seagallop Ferry!"
 	done
 
 SeagallopFerryFarawayIslandRefusedText:
-	text "I'll be waiting"
-	line "right here."
+	text "I'll be waiting right here."
 	done
 
 FarawayIslandSouthLawrenceText1:
-	text "Lawrence: Well,"
-	line "this certainly is"
+	text "Lawrence: Well, this certainly is"
+	line "a pleasure,"
 
-	para "a pleasure, though"
-	line "an unexpected one."
+	para "though an unexpected one."
 
-	para "I came here to"
-	line "remember how my"
-	cont "collection began…"
+	para "I came here to remember how my"
+	line "collection began…"
 
-	para "with a Mew carving"
-	line "found on this very"
-	cont "island."
+	para "with a Mew carving found on"
+	line "this very island."
 
-	para "…I have been"
-	line "thinking about our"
-	cont "last battle."
+	para "…I have been thinking about our"
+	line "last battle."
 
-	para "I want to under-"
-	line "stand the bond"
+	para "I want to understand the bond"
+	line "you have with your collection."
 
-	para "you have with your"
-	line "collection."
-
-	para "Will you battle"
-	line "me again?"
+	para "Will you battle me again?"
 	done
 
 FarawayIslandSouthLawrenceYesText:
@@ -195,37 +185,30 @@ FarawayIslandSouthLawrenceNoText:
 	done
 
 FarawayIslandSouthLawrenceBeatenText:
-	text "You beat me once"
-	line "again…"
+	text "You beat me once again…"
 	done
 
 FarawayIslandSouthLawrenceText2:
-	text "Lawrence: …I see."
-	line "I still have far"
-	cont "to go before I"
+	text "Lawrence: …I see. I still"
+	line "have far"
 
-	para "can build an even"
+	para "to go before I can build an even"
 	line "better collection."
 
 	para "Farewell."
 	done
 
 FarawayIslandSouthSignText:
-	text "The writing is"
-	line "fading as if it"
-
-	para "was written a long"
-	line "time ago…"
+	text "The writing is fading as if it"
+	line "was written a long time ago…"
 
 	para "“…ber, 6th day"
 
-	para "If any human…sets"
-	line "foot here…"
-	cont "again…et it be a"
-	cont "kindhearted pers…"
+	para "If any human…sets foot here…"
+	line "again…et it be a kindhearted"
+	cont "pers…"
 
-	para "…ith that hope,"
-	line "I depar…"
+	para "…ith that hope, I depar…"
 
 	para "…ji”"
 	done

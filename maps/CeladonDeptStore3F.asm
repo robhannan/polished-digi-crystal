@@ -57,23 +57,21 @@ CeladonDeptStore3FTutorCounterScript:
 .NoSilverLeaf
 	jumpthisopenedtext
 
-	text "You don't have a"
-	line "Silver Leaf…"
+	text "You don't have a Silver Leaf…"
 	done
 
 .TeachMove
 	takeitem SILVER_LEAF
 	jumpthisopenedtext
 
-	text "Now your #mon"
-	line "knows Counter."
+	text "Now your #mon knows"
+	line "Counter."
 	done
 
 VideoGameClerkNoMoneyScript:
 	jumpthisopenedtext
 
-	text "Clerk: You can't"
-	line "afford it!"
+	text "Clerk: You can't afford it!"
 	done
 
 CeladonDeptStore3FSnesScript:
@@ -94,8 +92,7 @@ CeladonDeptStore3FSnesScript:
 	waitbutton
 	jumpthisopenedtext
 
-	text "Super NES"
-	line "was sent home."
+	text "Super NES was sent home."
 	done
 
 CeladonDeptStore3FN64Script:
@@ -116,8 +113,7 @@ CeladonDeptStore3FN64Script:
 	waitbutton
 	jumpthisopenedtext
 
-	text "Nintendo 64"
-	line "was sent home."
+	text "Nintendo 64 was sent home."
 	done
 
 CeladonDeptStore3FGameCubeScript:
@@ -138,8 +134,7 @@ CeladonDeptStore3FGameCubeScript:
 	waitbutton
 	jumpthisopenedtext
 
-	text "GameCube"
-	line "was sent home."
+	text "GameCube was sent home."
 	done
 
 CeladonDeptStore3FWiiScript:
@@ -160,127 +155,106 @@ CeladonDeptStore3FWiiScript:
 	waitbutton
 	jumpthisopenedtext
 
-	text "Wii"
-	line "was sent home."
+	text "Wii was sent home."
 	done
 
 CeladonDeptStore3FClerk2Text:
-	text "There's a neat move"
-	line "called Counter."
+	text "There's a neat move called"
+	line "Counter."
 
-	para "Not the kind of"
-	line "counter I'm leaning"
-	cont "on, mind you!"
+	para "Not the kind of counter I'm"
+	line "leaning on, mind you!"
 	done
 
 Text_CeladonDeptStore3FTutorCounter:
-	text "I'll teach your"
-	line "#mon how to use"
+	text "I'll teach your #mon how to"
+	line "use Counter"
 
-	para "Counter if you pay"
-	line "me a Silver Leaf."
+	para "if you pay me a Silver Leaf."
 	done
 
 
 Text_CeladonDeptStore3FTutorQuestion:
-	text "Should I teach"
-	line "your #mon"
-	cont "Counter?"
+	text "Should I teach your #mon"
+	line "Counter?"
 	done
 
 
 
 VideoGameClerkText:
-	text "We sell brand-new"
-	line "and vintage game"
-	cont "systems!"
+	text "We sell brand-new and vintage"
+	line "game systems!"
 
-	para "Try them out for"
-	line "yourself!"
+	para "Try them out for yourself!"
 	done
 
 VideoGameClerkNoSaleText:
-	text "Clerk: Well, if"
-	line "you say so."
+	text "Clerk: Well, if you say so."
 	done
 
 
 VideoGameClerkSellSnesText:
-	text "Clerk: That SNES"
-	line "can be yours for"
+	text "Clerk: That SNES can be yours"
+	line "for just ¥20,000!"
 
-	para "just ¥20,000!"
-	line "Want one?"
+	para "Want one?"
 	done
 
 VideoGameClerkSellN64Text:
-	text "Clerk: That N64"
-	line "can be yours for"
+	text "Clerk: That N64 can be yours"
+	line "for just ¥25,000!"
 
-	para "just ¥25,000!"
-	line "Want one?"
+	para "Want one?"
 	done
 
 VideoGameClerkSellGameCubeText:
-	text "Clerk: That Game-"
-	line "Cube can be yours"
+	text "Clerk: That GameCube can be"
+	line "yours for just ¥30,000!"
 
-	para "for just ¥30,000!"
-	line "Want one?"
+	para "Want one?"
 	done
 
 VideoGameClerkSellWiiText:
-	text "Clerk: That Wii"
-	line "can be yours for"
+	text "Clerk: That Wii can be yours for"
+	line "just ¥40,000!"
 
-	para "just ¥40,000!"
-	line "Want one?"
+	para "Want one?"
 	done
 
 BoughtSnesText:
-	text "<PLAYER> bought"
-	line "Super NES."
+	text "<PLAYER> bought Super NES."
 	done
 
 
 BoughtN64Text:
-	text "<PLAYER> bought"
-	line "Nintendo 64."
+	text "<PLAYER> bought Nintendo 64."
 	done
 
 
 BoughtGameCubeText:
-	text "<PLAYER> bought"
-	line "GameCube."
+	text "<PLAYER> bought GameCube."
 	done
 
 
 BoughtWiiText:
-	text "<PLAYER> bought"
-	line "Wii."
+	text "<PLAYER> bought Wii."
 	done
 
 
 CeladonDeptStore3FYoungsterText:
-	text "I can't decide"
-	line "which #mon I"
+	text "I can't decide which #mon I"
+	line "should use this TM on…"
 
-	para "should use this"
-	line "TM on…"
-
-	para "Good thing it"
-	line "doesn't run out."
+	para "Good thing it doesn't run out."
 	done
 
 CeladonDeptStore3FSuperNerdText:
-	text "The Tech Shop"
-	line "sells some cool"
-	cont "game systems."
+	text "The Tech Shop sells some cool"
+	line "game systems."
 	done
 
 CeladonDeptStore3FDirectoryText:
-	text "Make Your #mon"
-	line "Stronger!"
+	text "Make Your #mon Stronger!"
 
 	para "3F: Tech Shop"
 	done
@@ -288,47 +262,40 @@ CeladonDeptStore3FDirectoryText:
 CeladonDeptStore3FSnesText:
 	text "It's a Super NES!"
 
-	para "I have one of"
-	line "those at home!"
+	para "I have one of those at home!"
 	done
 
 CeladonDeptStore3FN64Text:
 	text "It's an N64!"
 
-	para "I have one of"
-	line "those at home!"
+	para "I have one of those at home!"
 	done
 
 CeladonDeptStore3FGameCubeText:
 	text "It's a GameCube!"
 
-	para "I have one of"
-	line "those at home!"
+	para "I have one of those at home!"
 	done
 
 CeladonDeptStore3FWiiText:
 	text "It's a Wii!"
 
-	para "I have one of"
-	line "those at home!"
+	para "I have one of those at home!"
 	done
 
 CeladonDeptStore3FRPGText:
-	text "An RPG! There's"
-	line "no time for that!"
+	text "An RPG! There's no time"
+	line "for that!"
 	done
 
 CeladonDeptStore3FSportsGameText:
-	text "A sports game!"
-	line "Dad'll like that!"
+	text "A sports game! Dad'll like that!"
 	done
 
 CeladonDeptStore3FPuzzleGameText:
-	text "A puzzle game!"
-	line "Looks addictive!"
+	text "A puzzle game! Looks addictive!"
 	done
 
 CeladonDeptStore3FFightingGameText:
-	text "A fighting game!"
-	line "Looks tough!"
+	text "A fighting game! Looks tough!"
 	done

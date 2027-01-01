@@ -111,22 +111,16 @@ Archer2Script:
 	end
 
 Route48JessieJamesSeenText:
-	text "Stop right there,"
-	line "twerp!"
+	text "Stop right there, twerp!"
 
-	para "You know what"
-	line "#mon lives in"
-	cont "that forest?"
-	cont "Gatomon!"
+	para "You know what #mon lives in"
+	line "that forest? Gatomon!"
 
-	para "The boss will be"
-	line "pleased if we"
+	para "The boss will be pleased if we"
+	line "capture a powerful one!"
 
-	para "capture a power-"
-	line "ful one!"
-
-	para "Surrender now, or"
-	line "prepare to fight!"
+	para "Surrender now, or prepare"
+	line "to fight!"
 	done
 
 Route48JessieJamesBeatenText:
@@ -134,70 +128,56 @@ Route48JessieJamesBeatenText:
 	done
 
 Route48JessieJamesAfterText:
-	text "Looks like Team"
-	line "Rocket's blasting"
-	cont "off again!"
+	text "Looks like Team Rocket's"
+	line "blasting off again!"
 	done
 
 Archer2SeenText:
-	text "So you want to"
-	line "interfere with"
+	text "So you want to interfere with"
+	line "Team Rocket's plans again."
 
-	para "Team Rocket's"
-	line "plans again."
+	para "Always sticking your nose where"
+	line "it doesn't belong."
 
-	para "Always sticking"
-	line "your nose where it"
-	cont "doesn't belong."
+	para "We're selling those #mon,"
 
-	para "We're selling"
-	line "those #mon,"
-
-	para "and there's nothing"
-	line "you can do about"
-	cont "it!"
+	para "and there's nothing you can do"
+	line "about it!"
 	done
 
 Archer2BeatenText:
-	text "This is so"
-	line "frustrating…"
+	text "This is so frustrating…"
 	done
 
 Archer2AfterText:
-	text "…Have it your"
-	line "way."
+	text "…Have it your way."
 
-	para "Team Rocket will"
-	line "withdraw for now."
+	para "Team Rocket will withdraw"
+	line "for now."
 
-	para "Our other plan is"
-	line "going smoothly"
-	cont "anyway…"
+	para "Our other plan is going"
+	line "smoothly anyway…"
 	done
 
 Route48NurseText1:
-	text "I saw your battle"
-	line "from the window!"
+	text "I saw your battle from"
+	line "the window!"
 
-	para "You drove away"
-	line "Team Rocket and"
-	cont "saved the Gatomon!"
+	para "You drove away Team Rocket"
+	line "and saved the Gatomon!"
 
 	para "Thank you so much!"
 
-	para "Your #mon de-"
-	line "serve a rest after"
-	cont "all that."
+	para "Your #mon deserve a rest"
+	line "after all that."
 	done
 
 Route48NurseText2:
-	text "I like to relax"
-	line "here by the forest"
-	cont "and watch the"
-	cont "#mon play."
+	text "I like to relax here by the"
+	line "forest and watch the #mon"
+	cont "play."
 
-	para "I'll heal your"
-	line "#mon any time!"
+	para "I'll heal your #mon any time!"
 
 	para "Thanks again!"
 	done

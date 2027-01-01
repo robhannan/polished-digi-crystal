@@ -51,70 +51,58 @@ UnionCaveLapras:
 GenericTrainerCooltrainermNick:
 	generictrainer COOLTRAINERM, NICK, EVENT_BEAT_COOLTRAINERM_NICK, CooltrainermNickSeenText, CooltrainermNickBeatenText
 
-	text "Your #mon style"
-	line "is stunning and"
-	cont "colorful, I admit."
+	text "Your #mon style is stunning"
+	line "and colorful, I admit."
 
-	para "You'll just keep"
-	line "getting better!"
+	para "You'll just keep getting better!"
 	done
 
 GenericTrainerCooltrainerfGwen:
 	generictrainer COOLTRAINERF, GWEN, EVENT_BEAT_COOLTRAINERF_GWEN, CooltrainerfGwenSeenText, CooltrainerfGwenBeatenText
 
-	text "I'm going to train"
-	line "by myself until I"
-	cont "improve."
+	text "I'm going to train by myself"
+	line "until I improve."
 	done
 
 GenericTrainerCooltrainerfEmma:
 	generictrainer COOLTRAINERF, EMMA, EVENT_BEAT_COOLTRAINERF_EMMA, CooltrainerfEmmaSeenText, CooltrainerfEmmaBeatenText
 
-	text "Just once a week,"
-	line "a #mon comes to"
-	cont "the water's edge."
+	text "Just once a week, a #mon"
+	line "comes to the water's edge."
 
-	para "I wanted to see"
-	line "that #mon…"
+	para "I wanted to see that #mon…"
 	done
 
 CooltrainermNickSeenText:
-	text "There are two"
-	line "kinds of people."
+	text "There are two kinds of people."
 
-	para "Those who have"
-	line "style, and those"
-	cont "who don't."
+	para "Those who have style, and"
+	line "those who don't."
 
-	para "What kind of"
-	line "person are you?"
+	para "What kind of person are you?"
 	done
 
 CooltrainermNickBeatenText:
-	text "You've got"
-	line "dazzling style!"
+	text "You've got dazzling style!"
 	done
 
 CooltrainerfGwenSeenText:
-	text "I'm in training."
-	line "Care for a round?"
+	text "I'm in training. Care for"
+	line "a round?"
 	done
 
 CooltrainerfGwenBeatenText:
-	text "Aww, no! You're"
-	line "too good for me."
+	text "Aww, no! You're too good for me."
 	done
 
 CooltrainerfEmmaSeenText:
-	text "If the #mon I"
-	line "liked were there,"
-	cont "I'd go anywhere."
+	text "If the #mon I liked were"
+	line "there, I'd go anywhere."
 
-	para "That's what a real"
-	line "trainer does."
+	para "That's what a real trainer does."
 	done
 
 CooltrainerfEmmaBeatenText:
-	text "I'd rather pet my"
-	line "babies than this!"
+	text "I'd rather pet my babies"
+	line "than this!"
 	done

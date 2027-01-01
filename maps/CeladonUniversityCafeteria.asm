@@ -65,82 +65,67 @@ CeladonUniversityCafeteriaCoreyScript:
 	jumpthisopenedtext
 
 .FinalText:
-	text "You'd be a star"
-	line "student if you"
-	cont "enrolled here."
+	text "You'd be a star student if you"
+	line "enrolled here."
 
-	para "But you have other"
-	line "goals, don't you?"
+	para "But you have other goals,"
+	line "don't you?"
 	done
 
 .IntroText1:
-	text "I'm Corey! I'm one"
-	line "of top four train-"
-	cont "ers at Celadon"
-	cont "University."
+	text "I'm Corey! I'm one of top four"
+	line "trainers at Celadon University."
 
-	para "We're known as the"
-	line "Celadon Four!"
+	para "We're known as the Celadon"
+	line "Four!"
 
-	para "Let me show you"
-	line "how we earned that"
-
-	para "title with a quick"
-	line "battle!"
+	para "Let me show you how we earned"
+	line "that title with a quick battle!"
 	done
 
 .IntroText2:
-	text "I'm Corey! I'm one"
-	line "of the Celadon"
-	cont "Four!"
+	text "I'm Corey! I'm one of the"
+	line "Celadon Four!"
 
-	para "You're challenging"
-	line "all four of us?"
+	para "You're challenging all four"
+	line "of us?"
 
-	para "Sure, I'm finished"
-	line "eating here."
+	para "Sure, I'm finished eating here."
 
-	para "Are you ready to"
-	line "battle?"
+	para "Are you ready to battle?"
 	done
 
 .NoBattleText:
-	text "Yeah, we can be"
-	line "intimidating."
+	text "Yeah, we can be intimidating."
 	done
 
 .SeenText:
-	text "Winning this will"
-	line "be a breeze!"
+	text "Winning this will be a breeze!"
 	done
 
 .BeatenText:
-	text "I underestimated"
-	line "you…"
+	text "I underestimated you…"
 	done
 
 .AfterText1:
-	text "You're a strong"
-	line "trainer!"
+	text "You're a strong trainer!"
 
-	para "But I'm just one of"
-	line "the Celadon Four."
+	para "But I'm just one of the"
+	line "Celadon Four."
 
-	para "You should track"
-	line "down the rest of"
+	para "You should track down the rest"
+	line "of us"
 
-	para "us to really test"
-	line "your strength!"
+	para "to really test your strength!"
 	done
 
 .AfterText2:
-	text "You beat all of"
-	line "the Celadon Four?"
+	text "You beat all of the Celadon"
+	line "Four?"
 
 	para "Congratulations!"
 
-	para "Take this as a"
-	line "memento!"
+	para "Take this as a memento!"
 	done
 
 CeladonUni_NoRoomText:
@@ -148,41 +133,34 @@ CeladonUni_NoRoomText:
 	done
 
 CeladonUniversityCafeteriaCooltrainerfText:
-	text "This place makes"
-	line "the best Cinnabar-"
-	cont "style hamburger"
+	text "This place makes the best"
+	line "Cinnabar-style hamburger"
 
-	para "steaks this side"
-	line "of Kanto!"
+	para "steaks this side of Kanto!"
 
-	para "It's just like"
-	line "being home."
+	para "It's just like being home."
 	done
 
 CeladonUniversityCafeteriaBeautyText:
-	text "The cook finally"
-	line "made another batch"
-	cont "of Old Gateau!"
+	text "The cook finally made another"
+	line "batch of Old Gateau!"
 
-	para "I might go back"
-	line "for seconds."
+	para "I might go back for seconds."
 	done
 
 CeladonUniversityCafeteriaYoungster1Text:
-	text "I asked the cafe-"
-	line "teria to stock"
-	cont "Casteliacones."
+	text "I asked the cafeteria to"
+	line "stock Casteliacones."
 
-	para "They remind me of"
-	line "home, and they're"
-	cont "yummy too!"
+	para "They remind me of home, and"
+	line "they're yummy too!"
 	done
 
 CeladonUniversityCafeteriaLadyText:
 	text "I'm on a diet."
-	line "Today it's a"
-	para "nutritious Slip"
-	line "Seed salad for me."
+
+	para "Today it's a nutritious Slip Seed"
+	line "salad for me."
 	done
 
 CeladonUniversityCafeteriaYoungster2Script:
@@ -197,18 +175,15 @@ CeladonUniversityCafeteriaYoungster2Script:
 	jumpopenedtext .Text2
 
 .Text1:
-	text "The vending ma-"
-	line "chine gave me an"
-	cont "extra drink!"
+	text "The vending machine gave me an"
+	line "extra drink!"
 
-	para "Let me share it"
-	line "with you."
+	para "Let me share it with you."
 	done
 
 .Text2:
-	text "I love a cold"
-	line "Lemonade after a"
-	cont "tough battle."
+	text "I love a cold Lemonade after a"
+	line "tough battle."
 	done
 
 CeladonUniversityCafeteriaBakerScript:
@@ -231,34 +206,27 @@ CeladonUniversityCafeteriaBakerScript:
 	jumpthisopenedtext
 
 .Text2:
-	text "Here you go, hon!"
-	line "Enjoy it!"
+	text "Here you go, hon! Enjoy it!"
 	done
 
 .NotEnoughMoney:
 	jumpthisopenedtext
 
-	text "You don't have"
-	line "enough money…"
+	text "You don't have enough money…"
 	done
 
 .Text1:
 	text "What's that, hon?"
 
-	para "Sorry, we're done"
-	line "serving dinner."
+	para "Sorry, we're done serving dinner."
 
-	para "There are some"
-	line "Leftovers, but"
-
-	para "it'll cost ¥4000."
-	line "Want some?"
+	para "There are some Leftovers, but"
+	line "it'll cost ¥4000. Want some?"
 	done
 
 .Text3:
-	text "There aren't any"
-	line "more Leftovers"
-	cont "today."
+	text "There aren't any more"
+	line "Leftovers today."
 	done
 
 .Text4:
@@ -266,12 +234,10 @@ CeladonUniversityCafeteriaBakerScript:
 	done
 
 .Text6:
-	text "You can't carry"
-	line "it, hon."
+	text "You can't carry it, hon."
 	done
 
 CeladonUniversityCafeteriaSignText:
-	text "Please clean up"
-	line "when you are"
-	cont "finished eating."
+	text "Please clean up when you are"
+	line "finished eating."
 	done

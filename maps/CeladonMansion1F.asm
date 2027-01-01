@@ -26,8 +26,7 @@ CeladonMansion1F_MapScriptHeader:
 CeladonMansionManagersSuiteSign:
 	jumpthistext
 
-	text "Celadon Condo"
-	line "Manager's Suite"
+	text "Celadon Condo Manager's Suite"
 	done
 
 CeladonMansionManagerScript:
@@ -76,99 +75,82 @@ CeladonMansionManagerScript:
 	waitbutton
 	jumpthisopenedtext
 
-	text "There's nothing"
-	line "like hot mint tea."
+	text "There's nothing like hot"
+	line "mint tea."
 
-	para "It can change a"
-	line "#mon's very"
-	cont "nature!"
+	para "It can change a #mon's"
+	line "very nature!"
 	done
 
 .Egg:
 	jumpthisopenedtext
 
-	text "Do you expect me"
-	line "to make that into"
-	cont "a tea egg?"
+	text "Do you expect me to make that"
+	line "into a tea egg?"
 	done
 
 .NoMintLeafText:
-	text "Oh, hello,"
-	line "dearie."
+	text "Oh, hello, dearie."
 
-	para "I'm having tea with"
-	line "my dear #mon."
+	para "I'm having tea with my"
+	line "dear #mon."
 
 	para "If you had a"
 	line "Mint Leaf,"
 
-	para "I'd invite you"
-	line "to join me."
+	para "I'd invite you to join me."
 
-	para "#mon love mint"
-	line "in their tea."
+	para "#mon love mint in their tea."
 
-	para "It has a lasting"
-	line "effect on their"
-	cont "very nature!"
+	para "It has a lasting effect on their"
+	line "very nature!"
 	done
 
 .QuestionText:
-	text "Oh, hello,"
-	line "dearie."
+	text "Oh, hello, dearie."
 
-	para "I see you have a"
-	line "Mint Leaf."
+	para "I see you have a Mint Leaf."
 
-	para "Would you like"
-	line "me to steep it"
-
-	para "in some tea for"
-	line "your #mon?"
+	para "Would you like me to steep it in"
+	line "some tea for your #mon?"
 	done
 
 .RefusedText:
-	text "Don't go filling up"
-	line "on Lemonade and"
-	cont "Soda Pop, now!"
+	text "Don't go filling up on Lemonade"
+	line "and Soda Pop, now!"
 	done
 
 .AcceptedText:
-	text "Which one of your"
-	line "#mon wants tea?"
+	text "Which one of your #mon"
+	line "wants tea?"
 	done
 
 .LikedFlavorText:
-	text "Now, what flavor"
-	line "does "
+	text "Now, what flavor does"
+	line ""
 	text_ram wStringBuffer1
-	cont "like?"
+	text " like?"
 	done
 
 .DislikedFlavorText:
-	text "And what flavor"
-	line "does it dislike?"
+	text "And what flavor does it dislike?"
 	done
 
 .NeutralTeaText:
-	text "That's an unusual"
-	line "preference, but"
-	cont "I can brew it!"
+	text "That's an unusual preference,"
+	line "but I can brew it!"
 
-	para "One cup for you,"
-	line "and one cup for"
-	cont ""
+	para "One cup for you, and one cup"
+	line "for "
 	text_ram wStringBuffer1
 	text "!"
 	done
 
 .TeaIsReadyText:
-	text "Okay! Here's"
-	line "your tea."
+	text "Okay! Here's your tea."
 
-	para "One cup for you,"
-	line "and one cup for"
-	cont ""
+	para "One cup for you, and one cup"
+	line "for "
 	text_ram wStringBuffer1
 	text "!"
 	done
@@ -200,11 +182,9 @@ CeladonMansion1FMeowthText:
 	done
 
 CeladonMansion1FClefairyText:
-	text "Veemon: Clef"
-	line "cleff!"
+	text "Veemon: Clef cleff!"
 	done
 
 CeladonMansion1FNidoranFText:
-	text "Veemon: Kya"
-	line "kyaoo!"
+	text "Veemon: Kya kyaoo!"
 	done

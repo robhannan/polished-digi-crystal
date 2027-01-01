@@ -38,18 +38,13 @@ else
 endc
 	line "tall grass."
 
-	para "#mon are"
-	line "enticed by it."
+	para "#mon are enticed by it."
 
-	para "It tends to draw"
-	line "in #mon at the"
+	para "It tends to draw in #mon at"
+	line "the same level as your own!"
 
-	para "same level as"
-	line "your own!"
-
-	para "If you like it,"
-	line "I'm happy to sell"
-	cont "you some more."
+	para "If you like it, I'm happy to sell"
+	line "you some more."
 	done
 
 .IntroText:
@@ -61,8 +56,7 @@ else
 	cont "ing Sweet Honey."
 endc
 
-	para "I'll share some"
-	line "with you."
+	para "I'll share some with you."
 	done
 
 .SellHoney:
@@ -77,8 +71,7 @@ endc
 	ifequalfwd $2, .Buy10
 	jumpthisopenedtext ; cancel
 
-	text "Well, come again,"
-	line "honey!"
+	text "Well, come again, honey!"
 	done
 
 .Buy1:
@@ -106,9 +99,8 @@ endc
 .NotEnoughMoney:
 	jumpthisopenedtext
 
-	text "You don't have"
-	line "enough money,"
-	cont "honey!"
+	text "You don't have enough"
+	line "money, honey!"
 	done
 
 .SellText:
@@ -128,13 +120,11 @@ endc
 	done
 
 .GoodbyeText:
-	text "Here you go,"
-	line "honey!"
+	text "Here you go, honey!"
 	done
 
 .BagFullText:
-	text "Oopsy! You have"
-	line "no room for it."
+	text "Oopsy! You have no room for it."
 	done
 
 .MenuDataHeader:

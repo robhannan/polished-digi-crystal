@@ -17,27 +17,20 @@ VioletMart_MapScriptHeader:
 	object_event  5,  2, SPRITE_ACE_TRAINER_M, SPRITEMOVEDATA_SPINRANDOM_SLOW, 0, 0, -1, 0, OBJECTTYPE_COMMAND, jumptextfaceplayer, VioletMartCooltrainerMText, -1
 
 VioletMartGrannyText:
-	text "When you first"
-	line "catch a #mon,"
-	cont "it may be weak."
+	text "When you first catch a #mon,"
+	line "it may be weak."
 
-	para "But it will even-"
-	line "tually grow to be"
-	cont "strong."
+	para "But it will eventually grow to"
+	line "be strong."
 
-	para "It's important to"
-	line "treat #mon with"
-	cont "love."
+	para "It's important to treat #mon"
+	line "with love."
 	done
 
 VioletMartCooltrainerMText:
-	text "#mon can hold"
-	line "items like Potion"
-	cont "and Antidote."
+	text "#mon can hold items like"
+	line "Potion and Antidote."
 
-	para "But they don't"
-	line "appear to know how"
-
-	para "to use man-made"
-	line "items."
+	para "But they don't appear to know"
+	line "how to use man-made items."
 	done

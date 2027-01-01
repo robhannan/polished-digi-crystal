@@ -58,48 +58,39 @@ BlackthornGym2FBoulders:
 	earthquake 80
 	jumpthistext
 
-	text "The boulder fell"
-	line "through!"
+	text "The boulder fell through!"
 	done
 
 GenericTrainerCooltrainermCody:
 	generictrainer COOLTRAINERM, CODY, EVENT_BEAT_COOLTRAINERM_CODY, .SeenText, .BeatenText
 
-	text "Members of our"
-	line "dragon-user clan"
+	text "Members of our dragon-user clan"
+	line "can use dragon #mon only"
 
-	para "can use dragon"
-	line "#mon only after"
-
-	para "our Master allows"
-	line "it."
+	para "after our Master allows it."
 	done
 
 .SeenText:
-	text "It's not as if we"
-	line "all use Dragon-"
-	cont "type #mon."
+	text "It's not as if we all use"
+	line "Dragon-type #mon."
 	done
 
 .BeatenText:
-	text "Rats! If only I"
-	line "had a dragon!"
+	text "Rats! If only I had a dragon!"
 	done
 
 GenericTrainerCooltrainerfFran:
 	generictrainer COOLTRAINERF, FRAN, EVENT_BEAT_COOLTRAINERF_FRAN, .SeenText, .BeatenText
 
-	text "Uh-oh… Clair is"
-	line "going to be mad…"
+	text "Uh-oh… Clair is going to"
+	line "be mad…"
 	done
 
 .SeenText:
-	text "I can't allow a"
-	line "nameless trainer"
-	cont "past me!"
+	text "I can't allow a nameless trainer"
+	line "past me!"
 
-	para "Clair would be"
-	line "livid if I did!"
+	para "Clair would be livid if I did!"
 	done
 
 .BeatenText:

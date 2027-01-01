@@ -204,8 +204,8 @@ MoveTutor:
 .NotEnoughMoney:
 	jumpthisopenedtext
 
-	text "…You don't have"
-	line "enough coins here…"
+	text "…You don't have enough"
+	line "coins here…"
 	done
 
 GoldenrodCityCooltrainerF1Script:
@@ -213,11 +213,10 @@ GoldenrodCityCooltrainerF1Script:
 	iftrue_jumptextfaceplayer GoldenrodCityCooltrainerF1Text_ClearedRadioTower
 	jumpthistextfaceplayer
 
-	text "Is that man in"
-	line "black dressed up"
+	text "Is that man in black dressed up"
+	line "like a Team Rocket member?"
 
-	para "like a Team Rocket"
-	line "member? How silly!"
+	para "How silly!"
 	done
 
 GoldenrodCityCooltrainerF2Script:
@@ -227,11 +226,10 @@ GoldenrodCityCooltrainerF2Script:
 	iffalse_jumptextfaceplayer GoldenrodCityCooltrainerFOlivineText
 	jumpthistextfaceplayer
 
-	text "I came here on the"
-	line "Magnet Train."
+	text "I came here on the Magnet"
+	line "Train."
 
-	para "Time to do some"
-	line "shopping!"
+	para "Time to do some shopping!"
 	done
 
 GoldenrodCityYoungster2Script:
@@ -241,11 +239,9 @@ GoldenrodCityYoungster2Script:
 	iftrue_jumpopenedtext GoldenrodCityYoungster2Text
 	jumpthisopenedtext
 
-	text "Have you been to"
-	line "the Museum?"
+	text "Have you been to the Museum?"
 
-	para "It's full of cool"
-	line "exhibits!"
+	para "It's full of cool exhibits!"
 	done
 
 GoldenrodCityRocketScoutScript:
@@ -275,59 +271,42 @@ GoldenrodCityPanUpMovementData:
 	step_end
 
 GoldenrodCityPokefanMText:
-	text "They built the new"
-	line "Radio Tower to"
+	text "They built the new Radio Tower"
+	line "to replace the old, creaky one."
 
-	para "replace the old,"
-	line "creaky one."
-
-	para "Now it transmits"
-	line "every D-Terminal"
-
-	para "broadcast in"
-	line "Johto."
+	para "Now it transmits every"
+	line "D-Terminal broadcast in Johto."
 	done
 
 GoldenrodCityYoungster1Text:
-	text "I know there's a"
-	line "new bike shop, but"
-
-	para "I can't find it"
-	line "anywhere."
+	text "I know there's a new bike shop,"
+	line "but I can't find it anywhere."
 	done
 
 
 GoldenrodCityCooltrainerF1Text_ClearedRadioTower:
-	text "Was that man in"
-	line "black really part"
+	text "Was that man in black really"
+	line "part of Team Rocket?"
 
-	para "of Team Rocket? I"
-	line "can't believe it!"
+	para "I can't believe it!"
 	done
 
 GoldenrodCityCooltrainerF2Text:
-	text "The Radio Tower in"
-	line "Goldenrod City is"
-	cont "a landmark."
+	text "The Radio Tower in Goldenrod"
+	line "City is a landmark."
 
-	para "They're running a"
-	line "promotional cam-"
-	cont "paign right now."
+	para "They're running a promotional"
+	line "campaign right now."
 
-	para "They'll modify"
-	line "your D-Terminal,"
-
-	para "so it can also"
-	line "serve as a radio."
+	para "They'll modify your D-Terminal,"
+	line "so it can also serve as a radio."
 	done
 
 GoldenrodCityCooltrainerFOlivineText:
-	text "I came here on"
-	line "the S.S.Aqua."
+	text "I came here on the S.S.Aqua."
 
-	para "It's slower than"
-	line "the Magnet Train,"
-	cont "but more scenic."
+	para "It's slower than the Magnet"
+	line "Train, but more scenic."
 	done
 
 
@@ -335,121 +314,96 @@ GoldenrodCityCooltrainerFOlivineText:
 GoldenrodCityYoungster2Text:
 	text "E-he-he-he…"
 
-	para "I got in trouble"
-	line "for playing in the"
-
-	para "basement of the"
-	line "Dept.Store."
+	para "I got in trouble for playing in"
+	line "the basement of the Dept.Store."
 	done
 
 GoldenrodCityLassText:
-	text "The man at that"
-	line "house rates your"
-	cont "#mon names."
+	text "The man at that house rates"
+	line "your #mon names."
 
-	para "He can help rename"
-	line "your #mon too."
+	para "He can help rename your"
+	line "#mon too."
 
-	para "He liked all of"
-	line "my nicknames, even"
-	cont "the silly ones!"
+	para "He liked all of my nicknames,"
+	line "even the silly ones!"
 	done
 
 GoldenrodCityGrampsText:
-	text "Whew! This is one"
-	line "big town. I don't"
-
-	para "know where any-"
-	line "thing is."
+	text "Whew! This is one big town. I"
+	line "don't know where anything is."
 	done
 
 GoldenrodCityRocketScoutText1:
-	text "So this is the"
-	line "Radio Tower…"
+	text "So this is the Radio Tower…"
 	done
 
 GoldenrodCityRocketScoutText2:
-	text "What do you want,"
-	line "you pest? Scram!"
+	text "What do you want, you"
+	line "pest? Scram!"
 	done
 
 GoldenrodCityRocket1Text:
-	text "Stay out of the"
-	line "way! Beat it!"
+	text "Stay out of the way! Beat it!"
 	done
 
 GoldenrodCityRocket2Text:
-	text "Take over the"
-	line "Radio Tower…"
+	text "Take over the Radio Tower…"
 
-	para "What? It's none of"
-	line "your business!"
+	para "What? It's none of your"
+	line "business!"
 	done
 
 GoldenrodCityRocket3Text:
-	text "#mon? They're"
-	line "nothing more than"
-
-	para "tools for making"
-	line "money!"
+	text "#mon? They're nothing more"
+	line "than tools for making money!"
 	done
 
 GoldenrodCityRocket4Text:
-	text "Our dream will"
-	line "soon come true…"
+	text "Our dream will soon come true…"
 
-	para "It was such a long"
-	line "struggle…"
+	para "It was such a long struggle…"
 	done
 
 GoldenrodCityRocket5Text:
-	text "Hey, brat! You"
-	line "don't belong here!"
-	cont "Get lost!"
+	text "Hey, brat! You don't belong"
+	line "here! Get lost!"
 	done
 
 GoldenrodCityRocket6Text:
-	text "Come taste the"
-	line "true terror of"
-	cont "Team Rocket!"
+	text "Come taste the true terror of"
+	line "Team Rocket!"
 	done
 
 GoldenrodCityGymLassText:
-	text "Whitney isn't here"
-	line "right now."
+	text "Whitney isn't here right now."
 
-	para "She bolted out of"
-	line "here and shouted,"
+	para "She bolted out of here"
+	line "and shouted,"
 
-	para "“I have got to get"
-	line "a Radio Card!”"
+	para "“I have got to get a Radio"
+	line "Card!”"
 	done
 
 GoldenrodCityStationSignText:
-	text "Goldenrod City"
-	line "Station"
+	text "Goldenrod City Station"
 	done
 
 GoldenrodCityRadioTowerSignText:
-	text "Goldenrod City"
-	line "Radio Tower"
+	text "Goldenrod City Radio Tower"
 	done
 
 GoldenrodDeptStoreSignText:
-	text "Full Selection of"
-	line "#mon Goods!"
+	text "Full Selection of #mon Goods!"
 
-	para "Goldenrod City"
-	line "Dept.Store"
+	para "Goldenrod City Dept.Store"
 	done
 
 GoldenrodGymSignText:
-	text "Goldenrod City"
-	line "#mon Gym"
-	cont "Leader: Whitney"
+	text "Goldenrod City #mon Gym"
+	line "Leader: Whitney"
 
-	para "The Incredibly"
-	line "Pretty Girl!"
+	para "The Incredibly Pretty Girl!"
 	done
 
 GoldenrodCitySignText:
@@ -460,8 +414,7 @@ GoldenrodCitySignText:
 	done
 
 GoldenrodCityBikeShopSignText:
-	text "The World is a"
-	line "Cycle Path!"
+	text "The World is a Cycle Path!"
 
 	para "Miracle Cycle"
 	done
@@ -469,8 +422,7 @@ GoldenrodCityBikeShopSignText:
 GoldenrodCityGameCornerSignText:
 	text "Your Playground!"
 
-	para "Goldenrod City"
-	line "Game Corner"
+	para "Goldenrod City Game Corner"
 	done
 
 GoldenrodCityNameRaterSignText:
@@ -481,8 +433,7 @@ GoldenrodCityNameRaterSignText:
 	done
 
 GoldenrodCityUndergroundSignText:
-	text "Underground"
-	line "Entrance"
+	text "Underground Entrance"
 	done
 
 PokeComCenterSignText:
@@ -491,60 +442,47 @@ PokeComCenterSignText:
 	done
 
 GoldenrodCityFlowerShopSignText:
-	text "Blooming Beautiful"
-	line "Flower Shop"
+	text "Blooming Beautiful Flower Shop"
 	done
 
 GoldenrodMuseumSignText:
-	text "Goldenrod Museum"
-	line "Grand Opening!"
+	text "Goldenrod Museum Grand"
+	line "Opening!"
 
-	para "Explore the"
-	line "history of Johto!"
+	para "Explore the history of Johto!"
 	done
 
 GoldenrodCityMoveTutorAskTeachAMoveText:
-	text "I can teach your"
-	line "#mon amazing"
+	text "I can teach your #mon"
+	line "amazing moves if you'd like."
 
-	para "moves if you'd"
-	line "like."
-
-	para "Should I teach a"
-	line "new move?"
+	para "Should I teach a new move?"
 	done
 
 GoldenrodCityMoveTutorAsk4000CoinsOkayText:
-	text "It will cost you"
-	line "200 coins. OK?"
+	text "It will cost you 200 coins. OK?"
 	done
 
 GoldenrodCityMoveTutorAwwButTheyreAmazingText:
-	text "Aww… But they're"
-	line "amazing…"
+	text "Aww… But they're amazing…"
 	done
 
 GoldenrodCityMoveTutorWhichMoveShouldITeachText:
-	text "Wahahah! You won't"
-	line "regret it!"
+	text "Wahahah! You won't regret it!"
 
-	para "Which move should"
-	line "I teach?"
+	para "Which move should I teach?"
 	done
 
 GoldenrodCityMoveTutorHmTooBadText:
-	text "Hm, too bad. I'll"
-	line "have to get some"
-	cont "cash from home…"
+	text "Hm, too bad. I'll have to get"
+	line "some cash from home…"
 	done
 
 GoldenrodCityMoveTutorIfYouUnderstandYouveMadeItText:
-	text "If you understand"
-	line "what's so amazing"
+	text "If you understand what's so"
+	line "amazing about this move,"
 
-	para "about this move,"
-	line "you've made it as"
-	cont "a trainer."
+	para "you've made it as a trainer."
 	done
 
 

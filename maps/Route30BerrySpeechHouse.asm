@@ -26,23 +26,18 @@ Route30BerryHousePokefanMScript:
 .GotMulch:
 	jumpthisopenedtext
 
-	text "I buy top-quality"
-	line "Mulch in Goldenrod"
-	cont "City."
+	text "I buy top-quality Mulch in"
+	line "Goldenrod City."
 	done
 
 Route30BerrySpeechHouseMonEatBerriesText:
-	text "You know, #mon"
-	line "eat Berries."
+	text "You know, #mon eat Berries."
 
-	para "They take time to"
-	line "grow back when"
-	cont "they're picked,"
+	para "They take time to grow back"
+	line "when they're picked,"
 
-	para "but using Mulch"
-	line "on the soil really"
-	cont "speeds that up!"
+	para "but using Mulch on the soil"
+	line "really speeds that up!"
 
-	para "Here. I'll share"
-	line "some with you!"
+	para "Here. I'll share some with you!"
 	done

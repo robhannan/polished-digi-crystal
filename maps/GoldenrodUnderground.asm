@@ -135,52 +135,44 @@ GoldenrodUndergroundCheckDayOfWeek:
 GenericTrainerSupernerdEric:
 	generictrainer SUPER_NERD, ERIC, EVENT_BEAT_SUPER_NERD_ERIC, SupernerdEricSeenText, SupernerdEricBeatenText
 
-	text "I guess I have to"
-	line "do things fair and"
-	cont "square…"
+	text "I guess I have to do things fair"
+	line "and square…"
 	done
 
 GenericTrainerSupernerdTeru:
 	generictrainer SUPER_NERD, TERU, EVENT_BEAT_SUPER_NERD_TERU, SupernerdTeruSeenText, SupernerdTeruBeatenText
 
-	text "I know my #mon"
-	line "type alignments."
+	text "I know my #mon type"
+	line "alignments."
 
-	para "But I only use one"
-	line "type of #mon."
+	para "But I only use one type"
+	line "of #mon."
 	done
 
 GenericTrainerPokemaniacIssac:
 	generictrainer POKEMANIAC, ISSAC, EVENT_BEAT_POKEMANIAC_ISSAC, PokemaniacIssacSeenText, PokemaniacIssacBeatenText
 
-	text "Your #mon will"
-	line "like you more if"
-
-	para "you give them"
-	line "haircuts."
+	text "Your #mon will like you more"
+	line "if you give them haircuts."
 	done
 
 GenericTrainerPokemaniacDonald:
 	generictrainer POKEMANIAC, DONALD, EVENT_BEAT_POKEMANIAC_DONALD, PokemaniacDonaldSeenText, PokemaniacDonaldBeatenText
 
-	text "Are you filling a"
-	line "Digivice? Here's a"
-	cont "hot tip."
+	text "Are you filling a Digivice?"
+	line "Here's a hot tip."
 
-	para "The Hiker on Route"
-	line "33, Anthony, is a"
-	cont "good guy."
+	para "The Hiker on Route 33, Anthony,"
+	line "is a good guy."
 
-	para "He'll phone you if"
-	line "he sees any rare"
-	cont "#mon."
+	para "He'll phone you if he sees any"
+	line "rare #mon."
 	done
 
 GenericTrainerCosplayerClara:
 	generictrainer COSPLAYER, CLARA, EVENT_BEAT_COSPLAYER_CLARA, CosplayerClaraSeenText, CosplayerClaraBeatenText
 
-	text "I made this cos-"
-	line "tume myself!"
+	text "I made this costume myself!"
 	done
 
 BitterMerchantScript:
@@ -265,31 +257,29 @@ OlderHaircutBrotherScript:
 	writetext GoldenrodUndergroundOlderHaircutBrotherAllDoneText
 	waitbutton
 	checkevent EVENT_TEMPORARY_UNTIL_MAP_RELOAD_1
-	iftrue EitherHaircutBrotherScript_SlightlyHappier
+	iftruefwd EitherHaircutBrotherScript_SlightlyHappier
 	checkevent EVENT_TEMPORARY_UNTIL_MAP_RELOAD_2
-	iftrue EitherHaircutBrotherScript_Happier
+	iftruefwd EitherHaircutBrotherScript_Happier
 	sjump EitherHaircutBrotherScript_MuchHappier
 
 .Refused:
 	jumpthisopenedtext
 
-	text "Is that right?"
-	line "That's a shame!"
+	text "Is that right? That's a shame!"
 	done
 
 .NotEnoughMoney:
 	jumpthisopenedtext
 
-	text "You'll need more"
-	line "money than that."
+	text "You'll need more money"
+	line "than that."
 	done
 
 .AlreadyGotHaircut:
 	jumpthisopenedtext
 
-	text "I do only one"
-	line "haircut a day. I'm"
-	cont "done for today."
+	text "I do only one haircut a day. I'm"
+	line "done for today."
 	done
 
 YoungerHaircutBrotherScript:
@@ -366,18 +356,16 @@ YoungerHaircutBrotherScript:
 .NotEnoughMoney:
 	jumpthisopenedtext
 
-	text "You're a little"
-	line "short on funds."
+	text "You're a little short on funds."
 	done
 
 .AlreadyGotHaircut:
 	jumpthisopenedtext
 
-	text "I can do only one"
-	line "haircut a day."
+	text "I can do only one haircut a day."
 
-	para "Sorry, but I'm all"
-	line "done for today."
+	para "Sorry, but I'm all done"
+	line "for today."
 	done
 
 EitherHaircutBrotherScript_SlightlyHappier:
@@ -428,12 +416,10 @@ GoldenrodUndergroundCandyManScript:
 	pokemart MARTTYPE_EXP_CANDY, 0
 
 .GiveCandyJarText1:
-	text "Psst! Over here…"
-	line "You look like you"
-	cont "could use a boost."
+	text "Psst! Over here… You look like"
+	line "you could use a boost."
 
-	para "Don't ask too many"
-	line "questions."
+	para "Don't ask too many questions."
 
 	para "Here, take this."
 	done
@@ -441,16 +427,12 @@ GoldenrodUndergroundCandyManScript:
 .GiveCandyJarText2:
 	text "It's a Candy Jar."
 
-	para "You'll need it to"
-	line "store my, uh,"
-	cont "special candy."
+	para "You'll need it to store my, uh,"
+	line "special candy."
 
-	para "First one's on me!"
-	line "Try it out."
+	para "First one's on me! Try it out."
 
-	para "…For your"
-	line "#mon,"
-	cont "of course."
+	para "…For your #mon, of course."
 	done
 
 PiersScript:
@@ -486,15 +468,11 @@ PiersScript:
 	jumpthisopenedtext
 
 PiersAfterText:
-	text "If you want to be-"
-	line "come the Champion,"
+	text "If you want to become the"
+	line "Champion, you better get goin'!"
 
-	para "you better get"
-	line "goin'!"
-
-	para "I'll send some sup-"
-	line "port your way with"
-	cont "a yell!"
+	para "I'll send some support your way"
+	line "with a yell!"
 	done
 
 PiersRematchScript:
@@ -534,115 +512,89 @@ PiersRematchScript:
 	jumpthisopenedtext
 
 PiersRematchAfterText:
-	text "I have a little"
-	line "sister."
-	cont "Her name's Marnie."
+	text "I have a little sister."
+	line "Her name's Marnie."
 
-	para "She's about as"
-	line "cute as they come."
+	para "She's about as cute as"
+	line "they come."
 
-	para "When she's older,"
-	line "I don't know if"
+	para "When she's older, I don't know if"
+	line "she'll want to sing, play music,"
 
-	para "she'll want to"
-	line "sing, play music,"
+	para "battle with #mon, or"
+	line "something totally new."
 
-	para "battle with #-"
-	line "mon, or something"
-	cont "totally new."
+	para "But whatever she chooses,"
 
-	para "But whatever she"
-	line "chooses, I hope"
-
-	para "she has as much"
-	line "passion as you"
-	cont "do, <PLAYER>!"
+	para "I hope she has as much passion"
+	line "as you do, <PLAYER>!"
 	done
 
 PiersIntroText:
-	text "Piers: The only"
-	line "thing a humble"
-	cont "singer can do"
-	cont "is sing a humble"
+	text "Piers: The only thing a humble"
+	line "singer can do is sing a humble"
 	cont "song… ♪"
 
 	para "My name's Piers."
-	line "I'm not from Johto,"
 
-	para "but I came here"
-	line "to sing on the"
+	para "I'm not from Johto, but I came"
+	line "here to sing on the radio"
 
-	para "radio and make"
-	line "everyone smile"
-	cont "in my hometown."
+	para "and make everyone smile in"
+	line "my hometown."
 	done
 
 PiersAfterIntroText:
-	text "Some of my best"
-	line "riffs have come"
+	text "Some of my best riffs have come"
+	line "from winning a good battle."
 
-	para "from winning a"
-	line "good battle."
-
-	para "How 'bout we have"
-	line "one here and now?"
+	para "How 'bout we have one here"
+	line "and now?"
 	done
 
 PiersNoBattleText:
-	text "Sigh… I feel like"
-	line "my soul's weeping."
+	text "Sigh… I feel like my soul's"
+	line "weeping."
 	done
 
 PiersSeenText:
-	text "I make dark music"
-	line "and use Dark-type"
-	cont "#mon!"
+	text "I make dark music and use"
+	line "Dark-type #mon!"
 
 	para "It's time to rock!"
 	done
 
 PiersBeatenText:
-	text "Me an' my team"
-	line "gave it our best."
+	text "Me an' my team gave it our best."
 	done
 
 PiersRewardText:
-	text "I'm glad we were"
-	line "able to battle."
+	text "I'm glad we were able to battle."
 
-	para "Seems like my"
-	line "#mon feel the"
-	cont "same way."
+	para "Seems like my #mon feel the"
+	line "same way."
 
-	para "Here's something"
-	line "to help rock out"
-
-	para "even harder next"
-	line "time!"
+	para "Here's something to help rock"
+	line "out even harder next time!"
 	done
 
 PiersRematchIntroAgainText:
-	text "Piers: Hey there,"
-	line "<PLAYER>."
+	text "Piers: Hey there, <PLAYER>."
 	done
 
 PiersRematchSeenText:
-	text "Hah! So you're the"
-	line "new Champion."
+	text "Hah! So you're the new"
+	line "Champion."
 
-	para "You're a big deal"
-	line "now!"
+	para "You're a big deal now!"
 
-	para "And I'm still just"
-	line "singing my humble"
-	cont "songs…"
+	para "And I'm still just singing my"
+	line "humble songs…"
 
-	para "So you want an"
-	line "encore?"
+	para "So you want an encore?"
 
-	para "I'll make an ex-"
-	line "ception for you,"
-	cont "just this once!"
+	para "I'll make an exception for you,"
+	line "just this once!"
 	done
 
 PiersRematchBeatenText:
@@ -651,13 +603,11 @@ PiersRematchBeatenText:
 	done
 
 SupernerdEricSeenText:
-	text "I got booted out"
-	line "of the Game Cor-"
-	cont "ner."
+	text "I got booted out of the"
+	line "Game Corner."
 
-	para "I was trying to"
-	line "cheat using my"
-	cont "#mon…"
+	para "I was trying to cheat using"
+	line "my #mon…"
 	done
 
 SupernerdEricBeatenText:
@@ -665,15 +615,13 @@ SupernerdEricBeatenText:
 	done
 
 SupernerdTeruSeenText:
-	text "Do you consider"
-	line "type alignments in"
-	cont "battle?"
+	text "Do you consider type alignments"
+	line "in battle?"
 
-	para "If you know your"
-	line "type advantages,"
+	para "If you know your type"
+	line "advantages,"
 
-	para "you'll do better"
-	line "in battle."
+	para "you'll do better in battle."
 	done
 
 SupernerdTeruBeatenText:
@@ -681,11 +629,9 @@ SupernerdTeruBeatenText:
 	done
 
 PokemaniacIssacSeenText:
-	text "My #mon just"
-	line "got a haircut!"
+	text "My #mon just got a haircut!"
 
-	para "I'll show you how"
-	line "strong it is!"
+	para "I'll show you how strong it is!"
 	done
 
 PokemaniacIssacBeatenText:
@@ -693,9 +639,8 @@ PokemaniacIssacBeatenText:
 	done
 
 PokemaniacDonaldSeenText:
-	text "I think you have"
-	line "some rare #mon"
-	cont "with you."
+	text "I think you have some rare"
+	line "#mon with you."
 
 	para "Let me see them!"
 	done
@@ -710,11 +655,9 @@ CosplayerClaraSeenText:
 	done
 
 CosplayerClaraBeatenText:
-	text "You thought I was"
-	line "a #mon?"
+	text "You thought I was a #mon?"
 
-	para "Nope! It's just"
-	line "quality cosplay."
+	para "Nope! It's just quality cosplay."
 	done
 
 GoldenrodUndergroundTheDoorsLockedText:
@@ -726,36 +669,30 @@ GoldenrodUndergroundTheDoorIsOpenText:
 	done
 
 GoldenrodUndergroundBasementKeyOpenedDoorText:
-	text "The Basement Key"
-	line "opened the door."
+	text "The Basement Key opened"
+	line "the door."
 	done
 
 GoldenrodUndergroundOlderHaircutBrotherOfferHaircutText:
 	text "Welcome!"
 
-	para "I run the #mon"
-	line "Salon!"
+	para "I run the #mon Salon!"
 
-	para "I'm the older and"
-	line "better of the two"
-	cont "Haircut Brothers."
+	para "I'm the older and better of the"
+	line "two Haircut Brothers."
 
-	para "I can make your"
-	line "#mon beautiful"
-	cont "for just ¥500."
+	para "I can make your #mon"
+	line "beautiful for just ¥500."
 
-	para "Would you like me"
-	line "to do that?"
+	para "Would you like me to do that?"
 	done
 
 GoldenrodUndergroundOlderHaircutBrotherAskWhichMonText:
-	text "Which #mon"
-	line "should I work on?"
+	text "Which #mon should I work on?"
 	done
 
 GoldenrodUndergroundOlderHaircutBrotherWatchItBecomeBeautifulText:
-	text "OK! Watch it"
-	line "become beautiful!"
+	text "OK! Watch it become beautiful!"
 	done
 
 GoldenrodUndergroundOlderHaircutBrotherAllDoneText:
@@ -763,29 +700,24 @@ GoldenrodUndergroundOlderHaircutBrotherAllDoneText:
 	done
 
 GoldenrodUndergroundYoungerHaircutBrotherOfferHaircutText:
-	text "Welcome to the"
-	line "#mon Salon!"
+	text "Welcome to the #mon Salon!"
 
-	para "I'm the younger"
-	line "and less expen-"
-	cont "sive of the two"
-	cont "Haircut Brothers."
+	para "I'm the younger and less"
+	line "expensive of the two Haircut"
+	cont "Brothers."
 
-	para "I'll spiff up your"
-	line "#mon for just"
-	cont "¥300."
+	para "I'll spiff up your #mon for"
+	line "just ¥300."
 
 	para "So? How about it?"
 	done
 
 GoldenrodUndergroundYoungerHaircutBrotherAskWhichMonText:
-	text "OK, which #mon"
-	line "should I do?"
+	text "OK, which #mon should I do?"
 	done
 
 GoldenrodUndergroundYoungerHaircutBrotherIllMakeItLookCoolText:
-	text "OK! I'll make it"
-	line "look cool!"
+	text "OK! I'll make it look cool!"
 	done
 
 GoldenrodUndergroundYoungerHaircutBrotherAllDoneText:
@@ -812,13 +744,11 @@ HaircutBrosText_MuchHappier:
 	done
 
 GoldenrodUndergroundWeAreNotOpenTodayText:
-	text "We're not open"
-	line "today."
+	text "We're not open today."
 	done
 
 GoldenrodUndergroundNoEntryText: ; text > text
-	text "NO ENTRY BEYOND"
-	line "THIS POINT"
+	text "NO ENTRY BEYOND THIS POINT"
 	done
 
 PiersMicrophoneText:

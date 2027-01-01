@@ -24,40 +24,30 @@ RedsMom:
 
 	text "Hi!"
 
-	para "Red's been away"
-	line "for a long time."
+	para "Red's been away for a long time."
 
-	para "He hasn't called"
-	line "either, so I have"
+	para "He hasn't called either,"
 
-	para "no idea where he"
-	line "is or what he's"
-	cont "been doing."
+	para "so I have no idea where he is"
+	line "or what he's been doing."
 
-	para "They say that no"
-	line "word is proof that"
+	para "They say that no word is proof"
+	line "that he's doing fine,"
 
-	para "he's doing fine,"
-	line "but I do worry"
-	cont "about him."
+	para "but I do worry about him."
 	done
 
 .Text2:
-	text "I worry about Red"
-	line "getting hurt or"
+	text "I worry about Red getting hurt"
+	line "or sick, but he's a boy."
 
-	para "sick, but he's a"
-	line "boy. I'm proud"
-
-	para "that he is doing"
-	line "what he wants to"
-	cont "do."
+	para "I'm proud that he is doing what"
+	line "he wants to do."
 	done
 
 RedsHouse1FTVScript:
 	jumpthistext
 
-	text "They have programs"
-	line "that aren't shown"
-	cont "in Johto…"
+	text "They have programs that aren't"
+	line "shown in Johto…"
 	done

@@ -1,70 +1,57 @@
 WadeAreYourMonGrowingText:
-	text "Are your #mon"
-	line "growing?"
+	text "Are your #mon growing?"
 
-	para "My #mon are"
-	line "growing a bit too"
+	para "My #mon are growing a bit"
+	line "too quickly for me."
 
-	para "quickly for me."
-	line "It's overwhelming!"
+	para "It's overwhelming!"
 
 	para ""
 	text_ram wStringBuffer4
-	text "'s grow-"
-	line "ing especially"
+	text "'s growing"
+	line "especially quickly."
 
-	para "quickly. I think"
-	line "it'll get tough."
+	para "I think it'll get tough."
 	done
 
 WadeDefeatedMonText:
-	text "Oh yeah, we KO'd a"
-	line "wild "
+	text "Oh yeah, we KO'd a wild"
+	line ""
 	text_ram wStringBuffer4
 
-	para "with one hit a"
-	line "while back."
+	para "with one hit a while back."
 
-	para "It went down so"
-	line "easily, I felt a"
-
-	para "little sorry for"
-	line "the poor thing."
+	para "It went down so easily, I felt a"
+	line "little sorry for the poor thing."
 	done
 
 WadeLostAMonText:
 	text "Oh yeah, a wild"
 	line ""
 	text_ram wStringBuffer4
-	text " got"
+	text " got away"
 
-	para "away from me at"
-	line "the last second."
+	para "from me at the last second."
 
-	para "I know it's a"
-	line "common #mon…"
+	para "I know it's a common #mon…"
 
-	para "But it does annoy"
-	line "me that it got"
-
-	para "away when I almost"
-	line "had it."
+	para "But it does annoy me that it got"
+	line "away when I almost had it."
 	done
 
 WadeBattleRematchText:
-	text "Do you feel like a"
-	line "#mon battle?"
+	text "Do you feel like a #mon"
+	line "battle?"
 
-	para "It won't be like"
-	line "last time!"
+	para "It won't be like last time!"
 
 	para ""
 	text_ram wStringBuffer5
-	text "'s"
-	line "where I'll be."
+	text "'s where"
+	line "I'll be."
 
-	para "Let me know when"
-	line "you get there."
+	para "Let me know when you"
+	line "get there."
 	done
 
 WadeHangUpText:
@@ -72,25 +59,19 @@ WadeHangUpText:
 	done
 
 WadeBugCatchingContestText:
-	text "The Bug-Catching"
-	line "Contest is at the"
+	text "The Bug-Catching Contest is at"
+	line "the National Park today."
 
-	para "National Park"
-	line "today."
+	para "Are you going, <PLAYER>?"
 
-	para "Are you going,"
-	line "<PLAYER>?"
-
-	para "I'm trying to make"
-	line "up my mind."
+	para "I'm trying to make up my mind."
 	done
 
 WadeFoundItemText:
-	text "I found all kinds"
-	line "of Berries. If you"
+	text "I found all kinds of Berries."
 
-	para "want, I'll share"
-	line "some with you."
+	para "If you want, I'll share some"
+	line "with you."
 
 	para "I'll be waiting on"
 	line ""
@@ -101,36 +82,32 @@ WadeFoundItemText:
 WadeNoBerriesText:
 	text "Huh? Berries?"
 
-	para "Sorry, I haven't"
-	line "found any yet."
+	para "Sorry, I haven't found any yet."
 
-	para "I'll call you if I"
-	line "find any. Will you"
-	cont "please wait?"
+	para "I'll call you if I find any. Will"
+	line "you please wait?"
 	done
 
 WadeQuickBattleText:
-	text "Let's battle"
-	line "already!"
+	text "Let's battle already!"
 
 	para ""
 	text_ram wStringBuffer5
-	text " is"
-	line "where I am."
+	text " is where"
+	line "I am."
 
-	para "Please get here as"
-	line "soon as you can!"
+	para "Please get here as soon as"
+	line "you can!"
 	done
 
 WadeComeQuickText:
-	text "How come you're"
-	line "not here yet?"
+	text "How come you're not here yet?"
 
 	para ""
 	text_ram wStringBuffer5
-	text " is"
-	line "where I am."
+	text " is where"
+	line "I am."
 
-	para "Please get here as"
-	line "soon as you can!"
+	para "Please get here as soon as"
+	line "you can!"
 	done

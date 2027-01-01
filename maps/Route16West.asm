@@ -26,76 +26,65 @@ Route16West_MapScriptHeader:
 GenericTrainerLassGina:
 	generictrainer LASS, GINA, EVENT_BEAT_LASS_GINA, .SeenText, .BeatenText
 
-	text "My strappy sandals"
-	line "look sooo cute,"
-	cont "though! ♥"
+	text "My strappy sandals look sooo"
+	line "cute, though! ♥"
 	done
 
 .SeenText:
-	text "Check out my new"
-	line "outfit!"
+	text "Check out my new outfit!"
 	done
 
 .BeatenText:
-	text "If I'd spent money"
-	line "on Potions instead"
-	cont "of clothes…"
+	text "If I'd spent money on Potions"
+	line "instead of clothes…"
 	done
 
 GenericTrainerLassAlice:
 	generictrainer LASS, ALICE, EVENT_BEAT_LASS_ALICE, .SeenText, .BeatenText
 
-	text "I'm really a guy…"
-	line "Don't tell anyone!"
+	text "I'm really a guy… Don't"
+	line "tell anyone!"
 	done
 
 .SeenText:
 	text "Our eyes met!"
 
-	para "Now you must date"
-	line "me! ♥"
+	para "Now you must date me! ♥"
 
-	para "No wait, I mean,"
-	line "we must battle!"
+	para "No wait, I mean, we must battle!"
 	done
 
 .BeatenText:
-	text "How could you be"
-	line "so cruel?"
+	text "How could you be so cruel?"
 	done
 
 GenericTrainerCosplayerKuroko:
 	generictrainer COSPLAYER, KUROKO, EVENT_BEAT_COSPLAYER_KUROKO, .SeenText, .BeatenText
 
-	text "One time a trainer"
-	line "threw a # Ball"
-	cont "at me!"
+	text "One time a trainer threw a #"
+	line "Ball at me!"
 	done
 
 .SeenText:
-	text "See how lifelike"
-	line "my cosplay is?"
+	text "See how lifelike my cosplay is?"
 	done
 
 .BeatenText:
-	text "You just don't"
-	line "appreciate art!"
+	text "You just don't appreciate art!"
 	done
 
 GenericTrainerCooltrainerfSera:
 	generictrainer COOLTRAINERF, SERA, EVENT_BEAT_COOLTRAINERF_SERA, .SeenText, .BeatenText
 
-	text "I've gone out as"
-	line "a Cosplayer, but"
+	text "I've gone out as a Cosplayer,"
 
-	para "an Ace Trainer's"
-	line "outfit is more"
-	cont "intimidating."
+	para "but an Ace Trainer's outfit is"
+	line "more intimidating."
 	done
 
 .SeenText:
-	text "Do you think you"
-	line "can handle me?"
+	text "Do you think you can handle"
+	line "me?"
 	done
 
 .BeatenText:
@@ -105,17 +94,14 @@ GenericTrainerCooltrainerfSera:
 GenericTrainerBeautyNicole:
 	generictrainer BEAUTY, BEAUTY_NICOLE, EVENT_BEAT_BEAUTY_NICOLE, .SeenText, .BeatenText
 
-	text "Cute #mon can"
-	line "be strong too,"
-	cont "you know!"
+	text "Cute #mon can be strong too,"
+	line "you know!"
 	done
 
 .SeenText:
-	text "Aren't my #mon"
-	line "the cutest?"
+	text "Aren't my #mon the cutest?"
 	done
 
 .BeatenText:
-	text "They're even cute"
-	line "while fainted…"
+	text "They're even cute while fainted…"
 	done

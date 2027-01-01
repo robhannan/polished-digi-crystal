@@ -67,40 +67,34 @@ CeladonUniversityLoungeNeeshaScript:
 
 .IntroText1:
 	text "Hi! I'm Neesha!"
-	line "I'm one of top four"
 
-	para "trainers in Cela-"
-	line "don University."
+	para "I'm one of top four trainers in"
+	line "Celadon University."
 
-	para "We're known as the"
-	line "Celadon Four!"
+	para "We're known as the Celadon"
+	line "Four!"
 
-	para "Want me to show"
-	line "you why we're so"
-	cont "famous?"
+	para "Want me to show you why we're"
+	line "so famous?"
 
 	para "Then let's battle!"
 	done
 
 .IntroText2:
 	text "Hi! I'm Neesha!"
-	line "I'm one of the"
-	cont "Celadon Four!"
+	line "I'm one of the Celadon Four!"
 
-	para "It looks like"
-	line "you've heard of us."
+	para "It looks like you've heard of us."
 
 	para "Then let's battle!"
 	done
 
 .NoBattleText:
-	text "Not interested in"
-	line "a challenge?"
+	text "Not interested in a challenge?"
 	done
 
 .SeenText:
-	text "We'll blow you"
-	line "away!"
+	text "We'll blow you away!"
 	done
 
 .BeatenText:
@@ -108,94 +102,73 @@ CeladonUniversityLoungeNeeshaScript:
 	done
 
 .AfterText1:
-	text "You're a worthy"
-	line "opponent!"
+	text "You're a worthy opponent!"
 
-	para "But you haven't"
-	line "seen everything"
+	para "But you haven't seen everything"
+	line "the Celadon Four can do."
 
-	para "the Celadon Four"
-	line "can do."
-
-	para "Why don't you find"
-	line "the rest of us and"
-	cont "challenge them?"
+	para "Why don't you find the rest of"
+	line "us and challenge them?"
 	done
 
 .AfterText2:
-	text "So you beat all of"
-	line "the Celadon Four…"
+	text "So you beat all of the"
+	line "Celadon Four…"
 
 	para "That's so cool!"
 
-	para "Take this as a"
-	line "prize!"
+	para "Take this as a prize!"
 	done
 
 .FinalText:
-	text "It's not often that"
-	line "someone gives us"
+	text "It's not often that someone"
+	line "gives us"
 
-	para "Celadon Four a"
-	line "real challenge."
+	para "Celadon Four a real challenge."
 
-	para "I won't forget"
-	line "you, trainer!"
+	para "I won't forget you, trainer!"
 	done
 
 CeladonUniversityLoungeLassText:
-	text "Next month we're"
-	line "going on a trip"
-	cont "to Mt.Moon."
+	text "Next month we're going on a trip"
+	line "to Mt.Moon."
 
-	para "Maybe I'll see a"
-	line "Veemon!"
+	para "Maybe I'll see a Veemon!"
 	done
 
 CeladonUniversityLoungeRichBoyText:
-	text "Have you ever"
-	line "wondered why"
+	text "Have you ever wondered"
 
-	para "Ultra Balls have"
-	line "a yellow letter"
-	cont "H on the top?"
+	para "why Ultra Balls have a yellow"
+	line "letter H on the top?"
 
-	para "It's because they"
-	line "were first called"
-	cont "Hyper Balls!"
+	para "It's because they were first"
+	line "called Hyper Balls!"
 	done
 
 CeladonUniversityLoungeCooltrainerfText:
-	text "#mon with"
-	line "reduced physical"
+	text "#mon with reduced physical"
+	line "strength instinctively attempt"
 
-	para "strength instinct-"
-	line "ively attempt to"
-	cont "enter a # Ball."
+	para "to enter a # Ball."
 	done
 
 CeladonUniversityLoungeSuper_nerd1Text:
-	text "What do you get if"
-	line "you cross a joke"
-
-	para "with a rhetorical"
-	line "question?"
+	text "What do you get if you cross a"
+	line "joke with a rhetorical question?"
 
 	para "………………………………"
 	done
 
 CeladonUniversityLoungeSuper_nerd2Text:
-	text "I'm writing scripts"
-	line "for a game."
+	text "I'm writing scripts for a game."
 
-	para "Do not said use"
-	line "asm!"
+	para "Do not said use asm!"
 	done
 
 CeladonUniversityLoungeBookshelf1Text:
-	text "It's stuffed full"
-	line "of copies of"
-	cont "#mon manga!"
+	text "It's stuffed full of copies of"
+	line "#mon manga!"
 	done
 
 CeladonUniversityLoungeBookshelf2:
@@ -213,24 +186,21 @@ CeladonUniversityLoungeBookshelf2:
 	jumpopenedtext .Text2
 
 .Text1:
-	text "This book has a"
-	line "secret compartment"
+	text "This book has a secret"
+	line "compartment"
 
-	para "where the pages"
-	line "should be!"
+	para "where the pages should be!"
 	done
 
 .Text2:
-	text "Too bad--it's"
-	line "empty."
+	text "Too bad--it's empty."
 	done
 
 CeladonUniversityLoungeComputer:
 	jumpthistext
 
-	text "There's a player"
-	line "character running"
+	text "There's a player character"
+	line "running around"
 
-	para "around a 2D"
-	line "Celadon City."
+	para "a 2D Celadon City."
 	done

@@ -24,74 +24,59 @@ CeladonUniversityWillowsOfficeWillowText:
 	text "Hello there!"
 	line "I am Prof.Willow."
 
-	para "I supervise"
-	line "Candela, Blanche,"
-	cont "and Spark in their"
+	para "I supervise Candela, Blanche,"
 
-	para "teaching and re-"
-	line "search."
+	para "and Spark in their teaching"
+	line "and research."
 
-	para "You may run into"
-	line "them in classes."
+	para "You may run into them"
+	line "in classes."
 
-	para "I also study #-"
-	line "mon habitats and"
-	cont "distribution."
+	para "I also study #mon habitats"
+	line "and distribution."
 
-	para "I'm very busy, but"
-	line "my excellent"
-
-	para "assistants help"
-	line "get work done."
+	para "I'm very busy, but my excellent"
+	line "assistants help get work done."
 	done
 
 CeladonUniversityWillowsOfficeScientistText:
-	text "I get to work as"
-	line "Prof.Willow's"
-	cont "aide!"
+	text "I get to work as Prof.Willow's"
+	line "aide!"
 
-	para "I'm cataloguing"
-	line "my observations"
-	cont "of Route 7."
+	para "I'm cataloguing my observations"
+	line "of Route 7."
 
-	para "Today I saw 42"
-	line "Gabumon and"
-	cont "37 Angemon…"
+	para "Today I saw 42 Gabumon and"
+	line "37 Angemon…"
 	cont "and one Fanbeemon!"
 	done
 
 CeladonUniversityWillowsOfficeBlackboardText:
-	text "Someone wrote “DO"
-	line "NOT ERASE” with"
+	text "Someone wrote “DO NOT ERASE”"
 
-	para "an arrow toward"
-	line "an illegible"
-	cont "scrawl…"
+	para "with an arrow toward an"
+	line "illegible scrawl…"
 	done
 
 CeladonUniversityWillowsOfficeBookshelf1Text:
-	text "It's a book about"
-	line "ecological niches"
+	text "It's a book about ecological"
+	line "niches"
 
-	para "and how #mon"
-	line "fit within their"
-	cont "environments."
+	para "and how #mon fit within"
+	line "their environments."
 	done
 
 CeladonUniversityWillowsOfficeBookshelf2Text:
-	text "It's a promotional"
-	line "flyer for the"
-	cont "Safari Zone."
+	text "It's a promotional flyer for the"
+	line "Safari Zone."
 
-	para "Lots of exotic-"
-	line "looking #mon"
-	cont "adorn it."
+	para "Lots of exotic-looking #mon"
+	line "adorn it."
 	done
 
 CeladonUniversityWillowsOfficeComputer:
 	jumpthistext
 
-	text "“#mon Transfer"
-	line "System” is on the"
-	cont "screen."
+	text "“#mon Transfer System” is on"
+	line "the screen."
 	done

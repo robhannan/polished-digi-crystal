@@ -43,15 +43,13 @@ CinnabarIslandBlue:
 	ifgreater 14, .Ready
 	jumpthisopenedtext
 
-	text "If you want to"
-	line "battle me, show me"
+	text "If you want to battle me,"
 
-	para "how many Kanto"
-	line "Badges you've got."
+	para "show me how many Kanto Badges"
+	line "you've got."
 
-	para "Less than seven…"
-	line "You're not ready"
-	cont "to battle me."
+	para "Less than seven… You're not"
+	line "ready to battle me."
 	done
 
 .Ready
@@ -68,84 +66,63 @@ CinnabarIslandBlueText:
 	text "Who are you?"
 
 if !DEF(DEBUG)
-	para "Well, it's plain"
-	line "to see that you're"
-	cont "a trainer…"
+	para "Well, it's plain to see that"
+	line "you're a trainer…"
 
 	para "My name's Blue."
 
-	para "I was once the"
-	line "Champion, although"
+	para "I was once the Champion,"
 
-	para "it was for only a"
+	para "although it was for only a"
 	line "short time…"
 
-	para "That meddling Red"
-	line "did me in…"
+	para "That meddling Red did me in…"
 
-	para "Anyway, what do"
-	line "you want? You want"
+	para "Anyway, what do you want?"
 
-	para "to challenge me or"
-	line "something?"
+	para "You want to challenge me"
+	line "or something?"
 
-	para "…I hate to say"
-	line "it, but I'm not in"
+	para "…I hate to say it, but I'm not in"
+	line "the mood for a battle now."
 
-	para "the mood for a"
-	line "battle now."
+	para "Take a good look around you…"
 
-	para "Take a good look"
-	line "around you…"
+	para "A volcano erupts, and just like"
+	line "that, a whole town disappears."
 
-	para "A volcano erupts,"
-	line "and just like"
+	para "We can go on winning and losing"
+	line "in #mon. But if nature"
 
-	para "that, a whole town"
-	line "disappears."
-
-	para "We can go on win-"
-	line "ning and losing in"
-
-	para "#mon. But if"
-	line "nature so much as"
-
-	para "twitches, we can"
+	para "so much as twitches, we can"
 	line "lose in a second."
 
 	para "…"
 
-	para "That's the way it"
-	line "is…"
+	para "That's the way it is…"
 
-	para "But, anyway, I'm"
-	line "still a trainer."
+	para "But, anyway, I'm still a trainer."
 endc
 	done
 
 CinnabarIslandBlueBattleText:
-	text "If I see a strong"
-	line "opponent, it makes"
-	cont "me want to battle."
+	text "If I see a strong opponent, it"
+	line "makes me want to battle."
 	done
 
 CinnabarIslandBlueReadyText:
-	text "If you want to"
-	line "battle me, come to"
-	cont "the Viridian Gym."
+	text "If you want to battle me, come"
+	line "to the Viridian Gym."
 
-	para "I'll take you on"
-	line "then."
+	para "I'll take you on then."
 	done
 
 
 CinnabarIslandGymSignText:
-	text "There's a notice"
-	line "here…"
+	text "There's a notice here…"
 
-	para "“Cinnabar Gym has"
-	line "relocated to Sea-"
-	cont "foam Islands.”"
+	para "“Cinnabar Gym has relocated to"
+	line "Seafoam Islands.”"
 
 	para "-- Blaine"
 	done
@@ -160,11 +137,9 @@ CinnabarIslandSignText:
 CinnabarIslandVolcanoWarningSignText:
 	text "CAUTION"
 
-	para "Cinnabar Volcano"
-	line "is dormant, but"
-	cont "still active!"
+	para "Cinnabar Volcano is dormant,"
+	line "but still active!"
 
-	para "Do not enter the"
-	line "volcano without"
-	cont "a means of escape!"
+	para "Do not enter the volcano"
+	line "without a means of escape!"
 	done

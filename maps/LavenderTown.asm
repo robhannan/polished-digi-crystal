@@ -142,12 +142,10 @@ LavenderTownSharedExpositionScript:
 
 	text "Aah! G-g-ghost!"
 
-	para "The Radio Tower"
-	line "is teeming with"
-	cont "monsters!"
+	para "The Radio Tower is teeming"
+	line "with monsters!"
 
-	para "Run for the"
-	line "hills!"
+	para "Run for the hills!"
 	done
 
 .BumpMovement:
@@ -183,17 +181,14 @@ LavenderTownFinishExpositionScript:
 LavenderTownSignText:
 	text "Lavender Town"
 
-	para "The Noble Purple"
-	line "Town"
+	para "The Noble Purple Town"
 	done
 
 KantoRadioStationSignText:
-	text "Kanto Radio"
-	line "Station"
+	text "Kanto Radio Station"
 
-	para "Your Favorite"
-	line "Programs On-Air"
-	cont "Around the Clock!"
+	para "Your Favorite Programs On-Air"
+	line "Around the Clock!"
 	done
 
 VolunteerPokemonHouseSignText:
@@ -209,60 +204,49 @@ SoulHouseSignText:
 	done
 
 LavenderTownPokefanMText:
-	text "That's quite some"
-	line "building, eh?"
+	text "That's quite some building, eh?"
 
-	para "It's Kanto's Radio"
-	line "Tower."
+	para "It's Kanto's Radio Tower."
 	done
 
 LavenderTownTeacherText:
-	text "Kanto has many"
-	line "good radio shows."
+	text "Kanto has many good radio"
+	line "shows."
 	done
 
 LavenderTownGrampsText:
-	text "People come from"
-	line "all over to pay"
+	text "People come from all over to"
+	line "pay their respects"
 
-	para "their respects to"
-	line "the departed souls"
-	cont "of #mon."
+	para "to the departed souls"
+	line "of #mon."
 	done
 
 LavenderTownYoungsterText:
-	text "You need a #"
-	line "Flute to wake"
-	cont "sleeping #mon."
+	text "You need a # Flute to wake"
+	line "sleeping #mon."
 
-	para "Every trainer has"
-	line "to know that!"
+	para "Every trainer has to know that!"
 	done
 
 LavenderTownSuperNerdText:
-	text "Go back inside the"
-	line "Radio Tower?"
+	text "Go back inside the Radio"
+	line "Tower?"
 
-	para "You must be"
-	line "crazy!"
+	para "You must be crazy!"
 	done
 
 LavenderTownCooltrainerFText:
-	text "The Tower's"
-	line "haunted, I just"
-	cont "know it!"
+	text "The Tower's haunted, I just"
+	line "know it!"
 
-	para "I'm so freaked"
-	line "out!"
+	para "I'm so freaked out!"
 	done
 
 LavenderTownRockerText:
-	text "I thought a job at"
-	line "the Radio Tower"
+	text "I thought a job at the Radio"
+	line "Tower would be my big break,"
 
-	para "would be my big"
-	line "break, but I'm not"
-
-	para "going back there"
+	para "but I'm not going back there"
 	line "until it's safe."
 	done

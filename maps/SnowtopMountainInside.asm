@@ -79,48 +79,39 @@ KimonoGirlAmiScript:
 	jumpthisopenedtext
 
 .OutroText:
-	text "My cousins and I"
-	line "dance in Ecruteak"
-	cont "City, but we are"
+	text "My cousins and I dance in"
+	line "Ecruteak City,"
 
-	para "known to travel"
+	para "but we are known to travel"
 	line "as well."
 	done
 
 .IntroText:
-	text "I am a Kimono"
-	line "Girl."
+	text "I am a Kimono Girl."
 
-	para "Haven't you met my"
-	line "five dancing cou-"
-	cont "sins in Ecruteak?"
+	para "Haven't you met my five dancing"
+	line "cousins in Ecruteak?"
 
-	para "Let me know if"
-	line "you do."
+	para "Let me know if you do."
 	done
 
 .SeenText:
-	text "If I were to dance"
-	line "here, my sandals"
+	text "If I were to dance here, my"
+	line "sandals would slip,"
 
-	para "would slip, or"
-	line "stick to the ice."
+	para "or stick to the ice."
 
-	para "Therefore let us"
-	line "battle instead!"
+	para "Therefore let us battle instead!"
 	done
 
 .BeatenText:
-	text "Oh, you are"
-	line "fearsome…"
+	text "Oh, you are fearsome…"
 	done
 
 .AfterText:
-	text "You are a well-"
-	line "balanced Trainer."
+	text "You are a well-balanced Trainer."
 
-	para "Please, make use"
-	line "of this item!"
+	para "Please, make use of this item!"
 	done
 
 SnowtopMountainInsideSkierScript:
@@ -149,47 +140,40 @@ SnowtopMountainInsideTutorIcyWindScript:
 .NoSilverLeaf
 	jumpthisopenedtext
 
-	text "Oh, but you don't"
-	line "have a Silver"
-	cont "Leaf."
+	text "Oh, but you don't have a"
+	line "Silver Leaf."
 	done
 
 .TeachMove
 	takeitem SILVER_LEAF
 	jumpthisopenedtext
 
-	text "OK! Now your"
-	line "#mon knows"
-	cont "Icy Wind!"
+	text "OK! Now your #mon knows"
+	line "Icy Wind!"
 	done
 
 SnowtopMountainInsideSkierText:
-	text "The wind and hail"
-	line "in this canyon"
+	text "The wind and hail in this canyon"
+	line "can hurt"
 
-	para "can hurt if you're"
-	line "not equipped for"
-	cont "icy weather."
+	para "if you're not equipped for"
+	line "icy weather."
 
-	para "It could be a"
-	line "good technique"
-	cont "for a #mon!"
+	para "It could be a good technique for"
+	line "a #mon!"
 	done
 
 Text_SnowtopMountainInsideTutorIcyWind:
-	text "I'll teach a #-"
-	line "mon of yours to"
+	text "I'll teach a #mon of yours to"
+	line "use Icy Wind"
 
-	para "use Icy Wind if"
-	line "you trade me a"
-	cont "Silver Leaf."
+	para "if you trade me a Silver Leaf."
 	done
 
 
 Text_SnowtopMountainInsideTutorQuestion:
-	text "Should I teach"
-	line "your #mon"
-	cont "Icy Wind?"
+	text "Should I teach your #mon"
+	line "Icy Wind?"
 	done
 
 Text_SnowtopMountainInsideTutorRefused: ; text > text

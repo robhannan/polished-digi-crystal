@@ -149,31 +149,25 @@ GruntM28Script:
 GenericTrainerRocketScientistRoss:
 	generictrainer ROCKET_SCIENTIST, ROSS, EVENT_BEAT_ROCKET_SCIENTIST_ROSS, RocketScientistRossSeenText, RocketScientistRossBeatenText
 
-	text "A radio signal"
-	line "that drives #-"
-	cont "mon mad…"
+	text "A radio signal that drives"
+	line "#mon mad…"
 
-	para "My experiment is a"
-	line "complete success."
+	para "My experiment is a complete"
+	line "success."
 
-	para "My promotion is"
-	line "assured. This loss"
-
-	para "means absolutely"
-	line "nothing."
+	para "My promotion is assured. This"
+	line "loss means absolutely nothing."
 	done
 
 GenericTrainerRocketScientistMitch:
 	generictrainer ROCKET_SCIENTIST, MITCH, EVENT_BEAT_ROCKET_SCIENTIST_MITCH, RocketScientistMitchSeenText, RocketScientistMitchBeatenText
 
-	text "If we turn up the"
-	line "power of our radio"
+	text "If we turn up the power of our"
+	line "radio signal"
 
-	para "signal for broad-"
-	line "cast nationwide…"
+	para "for broadcast nationwide…"
 
-	para "The very thought"
-	line "excites me!"
+	para "The very thought excites me!"
 	done
 
 BossDoor:
@@ -190,8 +184,7 @@ BossDoor:
 
 	text "The door's closed…"
 
-	para "It needs two"
-	line "passwords to open."
+	para "It needs two passwords to open."
 	done
 
 .OpenSesame:
@@ -297,216 +290,172 @@ RocketBaseRivalShovesPlayerMovement:
 	step_end
 
 LanceGetPasswordText:
-	text "Lance: It takes"
-	line "two passwords to"
+	text "Lance: It takes two passwords"
+	line "to get into the boss's quarters."
 
-	para "get into the"
-	line "boss's quarters."
+	para "Those passwords are known"
+	line "only to a few Rockets."
 
-	para "Those passwords"
-	line "are known only to"
-	cont "a few Rockets."
+	para "That Rocket there very"
+	line "graciously told me so."
 
-	para "That Rocket there"
-	line "very graciously"
-	cont "told me so."
-
-	para "<PLAYER>, let's go"
-	line "get the passwords."
+	para "<PLAYER>, let's go get"
+	line "the passwords."
 	done
 
 TeamRocketBaseB3FRocketText:
-	text "Urrggh… The guy"
-	line "in the cape is"
-	cont "incredibly tough…"
+	text "Urrggh… The guy in the cape is"
+	line "incredibly tough…"
 	done
 
 RocketBaseRivalText:
 	text "…"
 
-	para "Didn't I tell you"
-	line "that I was going"
+	para "Didn't I tell you that I was"
+	line "going to destroy Team Rocket?"
 
-	para "to destroy Team"
-	line "Rocket?"
+	para "…Tell me,"
 
-	para "…Tell me, who was"
-	line "the guy in the"
+	para "who was the guy in the cape"
+	line "who used dragon #mon?"
 
-	para "cape who used"
-	line "dragon #mon?"
+	para "My #mon were no match at all."
 
-	para "My #mon were no"
-	line "match at all."
+	para "I don't care that I lost."
 
-	para "I don't care that"
-	line "I lost. I can beat"
-
-	para "him by getting"
+	para "I can beat him by getting"
 	line "stronger #mon."
 
-	para "It's what he said"
-	line "that bothers me…"
+	para "It's what he said that"
+	line "bothers me…"
 
-	para "He told me that"
-	line "I don't love and"
+	para "He told me that I don't love and"
+	line "trust my #mon enough."
 
-	para "trust my #mon"
-	line "enough."
+	para "I'm furious that I lost to a"
+	line "bleeding heart like him."
 
-	para "I'm furious that I"
-	line "lost to a bleeding"
-	cont "heart like him."
-
-	para "…Humph! I don't"
-	line "have the time for"
-	cont "the likes of you!"
+	para "…Humph! I don't have the time"
+	line "for the likes of you!"
 	done
 
 ExecutiveM4BeforeText:
-	text "What? Who are you?"
-	line "This is the office"
+	text "What? Who are you? This is the"
+	line "office of our leader, Giovanni."
 
-	para "of our leader,"
-	line "Giovanni."
+	para "Since disbanding Team Rocket"
+	line "three years ago,"
 
-	para "Since disbanding"
-	line "Team Rocket three"
+	para "he has been in training."
 
-	para "years ago, he has"
-	line "been in training."
+	para "But we're certain he will be back"
+	line "some day"
 
-	para "But we're certain"
-	line "he will be back"
+	para "to assume command again."
 
-	para "some day to assume"
-	line "command again."
+	para "That's why we're standing guard."
 
-	para "That's why we're"
-	line "standing guard."
-
-	para "I won't let any-"
-	line "one disturb this"
-	cont "place!"
+	para "I won't let anyone disturb"
+	line "this place!"
 	done
 
 ExecutiveM4BeatenText:
-	text "I… I couldn't do a"
-	line "thing…"
+	text "I… I couldn't do a thing…"
 
-	para "Giovanni, please"
-	line "forgive me…"
+	para "Giovanni, please forgive me…"
 	done
 
 ExecutiveM4AfterText:
-	text "No, I can't let"
-	line "this affect me."
+	text "No, I can't let this affect me."
 
-	para "I have to inform"
-	line "the others…"
+	para "I have to inform the others…"
 	done
 
 RocketBaseMurkrowText:
-	text "Murkrow: The"
-	line "password is…"
+	text "Murkrow: The password is…"
 
 	para "Hail Giovanni."
 	done
 
 GruntF5SeenText:
-	text "Do I know the"
-	line "password?"
+	text "Do I know the password?"
 
 	para "Maybe."
 
-	para "But no weakling's"
-	line "going to get it!"
+	para "But no weakling's going to"
+	line "get it!"
 	done
 
 GruntF5BeatenText:
-	text "All right. Stop."
-	line "I'll tell you."
+	text "All right. Stop. I'll tell you."
 	done
 
 GruntF5AfterBattleText:
-	text "The password to"
-	line "the boss's room is"
+	text "The password to the boss's"
+	line "room is OtamamonTail."
 
-	para "OtamamonTail."
-
-	para "But it's useless"
-	line "unless you have"
-	cont "two passwords."
+	para "But it's useless unless you have"
+	line "two passwords."
 	done
 
 GruntM28SeenText:
 	text "Hyuck-hyuck-hyuck!"
 
-	para "You're challenging"
-	line "me to a battle?"
+	para "You're challenging me to"
+	line "a battle?"
 
-	para "Hah! You're nuts,"
-	line "but you have guts!"
+	para "Hah! You're nuts, but you"
+	line "have guts!"
 
 	para "I like that!"
 
-	para "If you can beat"
-	line "me, I'll tell you"
-
-	para "a password to the"
-	line "boss's room!"
+	para "If you can beat me, I'll tell you"
+	line "a password to the boss's room!"
 	done
 
 GruntM28BeatenText:
-	text "Hyuck-hyuck-hyuck!"
-	line "You're good!"
+	text "Hyuck-hyuck-hyuck! You're good!"
 	done
 
 GruntM28AfterBattleText:
 	text "Hyuck-hyuck-hyuck!"
 
-	para "The password to"
-	line "the boss's room…"
+	para "The password to the boss's"
+	line "room…"
 
-	para "Uh…, I think it is"
-	line "Gabumon Tail."
+	para "Uh…, I think it is Gabumon Tail."
 	done
 
 RocketScientistRossSeenText:
-	text "I used to work for"
-	line "Silph, but now I"
+	text "I used to work for Silph,"
 
-	para "run research for"
+	para "but now I run research for"
 	line "Team Rocket."
 
-	para "A meddlesome child"
-	line "like you needs to"
-	cont "be punished."
+	para "A meddlesome child like you"
+	line "needs to be punished."
 	done
 
 RocketScientistRossBeatenText:
-	text "A mere tactical"
-	line "error cost me…"
+	text "A mere tactical error cost me…"
 	done
 
 RocketScientistMitchSeenText:
-	text "I don't care that"
-	line "#mon are hurt"
-	cont "by our experiment."
+	text "I don't care that #mon are"
+	line "hurt by our experiment."
 	done
 
 RocketScientistMitchBeatenText:
-	text "Thinking is my"
-	line "strong suit, not"
-	cont "battling."
+	text "Thinking is my strong suit,"
+	line "not battling."
 	done
 
 
 TeamRocketBaseB3FLockedDoorOpenSesameText:
 	text "The door's closed…"
 
-	para "<PLAYER> entered"
-	line "the two passwords."
+	para "<PLAYER> entered the"
+	line "two passwords."
 
 	para "The door opened!"
 	done

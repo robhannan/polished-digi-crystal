@@ -21,29 +21,24 @@ Route5_MapScriptHeader:
 Route5UndergroundPathSignText:
 	text "Underground Path"
 
-	para "Cerulean City -"
-	line "Vermilion City"
+	para "Cerulean City - Vermilion City"
 	done
 
 Route5AdvancedTipsSignText:
 	text "Advanced Tips!"
 
-	para "Berserk Gene is"
-	line "a powerful held"
+	para "Berserk Gene is a powerful held"
+	line "item, but it causes confusion."
 
-	para "item, but it"
-	line "causes confusion."
+	para "But a #mon with the Own"
+	line "Tempo Ability won't"
 
-	para "But a #mon"
-	line "with the Own Tempo"
-
-	para "Ability won't"
-	line "get confused!"
+	para "get confused!"
 	done
 
 HouseForSaleSignText:
 	text "What's this?"
 
-	para "House for Sale…"
-	line "Nobody lives here."
+	para "House for Sale… Nobody"
+	line "lives here."
 	done

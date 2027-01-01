@@ -16,19 +16,15 @@ VermilionPollutionSpeechHouse_MapScriptHeader:
 	object_event  5,  3, SPRITE_COOL_DUDE, SPRITEMOVEDATA_STANDING_LEFT, 1, 0, -1, PAL_NPC_RED, OBJECTTYPE_COMMAND, jumptextfaceplayer, VermilionPollutionSpeechHouseCooltrainerMText, -1
 
 VermilionPollutionSpeechHouseBreederText:
-	text "Vermilion is a"
-	line "wonderful place,"
+	text "Vermilion is a wonderful place,"
 
-	para "but in a port like"
-	line "this we have to be"
-	cont "wary of pollution!"
+	para "but in a port like this we have"
+	line "to be wary of pollution!"
 	done
 
 VermilionPollutionSpeechHouseCooltrainerMText:
-	text "Thanks to all the"
-	line "cruise ships that"
-	cont "come and go,"
+	text "Thanks to all the cruise ships"
+	line "that come and go,"
 
-	para "we get visitors"
-	line "from all over!"
+	para "we get visitors from all over!"
 	done

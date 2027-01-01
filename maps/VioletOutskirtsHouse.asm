@@ -84,41 +84,32 @@ VioletOutskirtsHouseCaretakerScript:
 
 	text "…… ……"
 
-	para "You found my"
-	line "friend…"
+	para "You found my friend…"
 
-	para "It would guide"
-	line "departed spirits"
-	cont "to the next life…"
+	para "It would guide departed spirits"
+	line "to the next life…"
 
-	para "As I tended to"
-	line "their graves…"
+	para "As I tended to their graves…"
 
 	para "…… ……"
 
-	para "That was so"
-	line "long ago…"
+	para "That was so long ago…"
 
-	para "No one visits"
-	line "any more…"
+	para "No one visits any more…"
 
-	para "The graves are"
-	line "left untended…"
+	para "The graves are left untended…"
 
-	para "But you… still"
-	line "came here…"
+	para "But you… still came here…"
 
 	para "…… ……"
 
 	para "Thank you…"
 
-	para "Please take care"
-	line "of my… friend…"
+	para "Please take care of my… friend…"
 	done
 
 VioletOutskirtsHouseOldShrineText:
-	text "It's a very old"
-	line "shrine."
+	text "It's a very old shrine."
 	done
 
 VioletOutskirtsHouseAhText:
@@ -137,31 +128,26 @@ VioletOutskirtsHouseCaretakerThankYouText:
 	done
 
 VioletOutskirtsHouseStillAPresenceText:
-	text "The spirit is"
-	line "gone, but there's"
-	cont "still a presence…"
+	text "The spirit is gone, but there's"
+	line "still a presence…"
 	done
 
 VioletOutskirtsHouseNotSafeHereText:
-	text "There's still a"
-	line "strong presence."
+	text "There's still a strong presence."
 
 	para "It's not safe here!"
 	done
 
 VioletOutskirtsHouseRadioText:
-	text "It doesn't seem"
-	line "to work."
+	text "It doesn't seem to work."
 	done
 
 VioletOutskirtsHouseDustText:
-	text "It's covered in a"
-	line "thick layer of"
-	cont "dust."
+	text "It's covered in a thick layer"
+	line "of dust."
 	done
 
 VioletOutskirtsHouseNotAloneText:
-	text "You have a sense"
-	line "that something"
-	cont "is watching you…"
+	text "You have a sense that"
+	line "something is watching you…"
 	done

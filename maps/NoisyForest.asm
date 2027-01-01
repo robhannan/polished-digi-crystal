@@ -44,16 +44,13 @@ GenericTrainerBug_maniacPierre:
 
 	text "Bzzz… Bzzz…"
 
-	para "That noise is"
-	line "stuck in my head…"
+	para "That noise is stuck in my head…"
 	done
 
 .SeenText:
-	text "My #mon love"
-	line "this forest."
+	text "My #mon love this forest."
 
-	para "They buzz nonstop"
-	line "here!"
+	para "They buzz nonstop here!"
 	done
 
 .BeatenText:
@@ -63,33 +60,29 @@ GenericTrainerBug_maniacPierre:
 GenericTrainerBug_maniacDylan:
 	generictrainer BUG_MANIAC, DYLAN, EVENT_BEAT_BUG_MANIAC_DYLAN, .SeenText, .BeatenText
 
-	text "There's something"
-	line "about the buzz of"
+	text "There's something about the"
+	line "buzz of this forest"
 
-	para "this forest that"
-	line "bugs just love."
+	para "that bugs just love."
 	done
 
 .SeenText:
-	text "I've never seen my"
-	line "bugs this happy!"
+	text "I've never seen my bugs"
+	line "this happy!"
 	done
 
 .BeatenText:
-	text "Aw, but they were"
-	line "so happy!"
+	text "Aw, but they were so happy!"
 	done
 
 GenericTrainerGuitaristfJaclyn:
 	generictrainer GUITARISTF, JACLYN, EVENT_BEAT_GUITARISTF_JACLYN, .SeenText, .BeatenText
 
-	text "Wait up! I'm not"
-	line "done singing!"
+	text "Wait up! I'm not done singing!"
 	done
 
 .SeenText:
-	text "Let my guitar"
-	line "howl!"
+	text "Let my guitar howl!"
 
 	para "Hear me scream!"
 	done
@@ -101,16 +94,14 @@ GenericTrainerGuitaristfJaclyn:
 GenericTrainerGuitaristmEzekiel:
 	generictrainer GUITARISTM, EZEKIEL, EVENT_BEAT_GUITARISTM_EZEKIEL, .SeenText, .BeatenText
 
-	text "If you listen"
-	line "carefully, you can"
+	text "If you listen carefully,"
 
-	para "hear the rhythm of"
-	line "the forest's hum."
+	para "you can hear the rhythm of the"
+	line "forest's hum."
 	done
 
 .SeenText:
-	text "Battle? Yeah, I'm"
-	line "up for that."
+	text "Battle? Yeah, I'm up for that."
 	done
 
 .BeatenText:
@@ -120,11 +111,10 @@ GenericTrainerGuitaristmEzekiel:
 GenericTrainerHikerLester:
 	generictrainer HIKER, LESTER, EVENT_BEAT_HIKER_LESTER, .SeenText, .BeatenText
 
-	text "What, can't a Hiker"
-	line "explore a forest"
+	text "What, can't a Hiker explore a"
+	line "forest instead"
 
-	para "instead of a moun-"
-	line "tain now and then?"
+	para "of a mountain now and then?"
 	done
 
 .SeenText:
@@ -134,43 +124,37 @@ GenericTrainerHikerLester:
 .BeatenText:
 	text "Gweh! Cough!"
 
-	para "Hollering choked"
-	line "me up!"
+	para "Hollering choked me up!"
 	done
 
 GenericTrainerBird_keeperTrent:
 	generictrainer BIRD_KEEPER, TRENT, EVENT_BEAT_BIRD_KEEPER_TRENT, .SeenText, .BeatenText
 
-	text "I get up early"
-	line "every day to train"
-	cont "my birds here."
+	text "I get up early every day to"
+	line "train my birds here."
 
-	para "The din is part of"
-	line "our training."
+	para "The din is part of our training."
 	done
 
 .SeenText:
-	text "The early bird"
-	line "catches the worm!"
+	text "The early bird catches"
+	line "the worm!"
 	done
 
 .BeatenText:
-	text "Looks like I was"
-	line "the worm…"
+	text "Looks like I was the worm…"
 	done
 
 NoisyForestTeacherText:
-	text "I come here for my"
-	line "morning stroll."
+	text "I come here for my morning"
+	line "stroll."
 
-	para "I even have a ped-"
-	line "ometer that counts"
-	cont "my steps!"
+	para "I even have a pedometer that"
+	line "counts my steps!"
 	done
 
 NoisyForestChildText:
-	text "Gah! This place"
-	line "is deafening!"
+	text "Gah! This place is deafening!"
 	done
 
 NoisyForestPikabluScript:
@@ -203,39 +187,31 @@ NoisyForestPikabluScript:
 	done
 
 .OwnerText1:
-	text "My little Pikablu"
-	line "is safe!"
-	cont "Thank goodness!"
+	text "My little Pikablu is safe!"
+	line "Thank goodness!"
 
-	para "I can't thank you"
-	line "enough."
+	para "I can't thank you enough."
 	done
 
 .OwnerText2:
-	text "I'm so grateful…"
-	line "Please, let me"
-	cont "give you this."
+	text "I'm so grateful… Please, let me"
+	line "give you this."
 	done
 
 .OwnerText3:
-	text "A souvenir of your"
-	line "time on Shamouti"
-	cont "Island!"
+	text "A souvenir of your time on"
+	line "Shamouti Island!"
 
-	para "Doesn't it look"
-	line "strange?"
+	para "Doesn't it look strange?"
 
-	para "Bye, and take"
-	line "care!"
+	para "Bye, and take care!"
 	done
 
 .OwnerText4:
-	text "Oh, you can't carry"
-	line "it right now."
+	text "Oh, you can't carry it right now."
 
-	para "Come find me by"
-	line "the #mon Center"
-	cont "if you want it."
+	para "Come find me by the #mon"
+	line "Center if you want it."
 	done
 
 .WalkToYou:

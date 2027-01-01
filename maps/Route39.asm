@@ -93,8 +93,7 @@ TrainerPokefanmDerek1:
 .WantsPikachu:
 	jumpthisopenedtext
 
-	text "Gatomon is it!"
-	line "Don't you agree?"
+	text "Gatomon is it! Don't you agree?"
 	done
 
 .AskNumber1:
@@ -124,11 +123,10 @@ TrainerPokefanmDerek1:
 GenericTrainerPokefanfRuth:
 	generictrainer POKEFANF, RUTH, EVENT_BEAT_POKEFANF_RUTH, PokefanfRuthSeenText, PokefanfRuthBeatenText
 
-	text "Do you know about"
-	line "baby #mon?"
+	text "Do you know about baby"
+	line "#mon?"
 
-	para "I bet they're just"
-	line "adorable!"
+	para "I bet they're just adorable!"
 	done
 
 Route39CowgirlAnnieScript:
@@ -181,100 +179,79 @@ Route39CowgirlAnnieScript:
 	jumpthisopenedtext
 
 .AfterText2:
-	text "We make cheese"
-	line "and yogurt out"
-	cont "of Miltank milk."
+	text "We make cheese and yogurt out"
+	line "of Miltank milk."
 	done
 
 .IntroText:
-	text "Hey! Don't scare"
-	line "the Miltank!"
+	text "Hey! Don't scare the Miltank!"
 
-	para "…Oh, you want to"
-	line "battle?"
+	para "…Oh, you want to battle?"
 
-	para "I'm doing farm"
-	line "work right now…"
+	para "I'm doing farm work right now…"
 
-	para "Tell ya what--"
-	line "beat everyone else"
+	para "Tell ya what--beat everyone"
+	line "else from Ecruteak to Olivine"
 
-	para "from Ecruteak to"
-	line "Olivine and I'll"
-	cont "fight ya."
+	para "and I'll fight ya."
 
-	para "Some o' them"
-	line "might only want"
-
-	para "to battle ya when"
-	line "it's dark out."
+	para "Some o' them might only want to"
+	line "battle ya when it's dark out."
 	done
 
 .QuestionText:
-	text "I'm done with my"
-	line "chores, and you're"
+	text "I'm done with my chores,"
 
-	para "done clearing"
+	para "and you're done clearing"
 	line "these routes."
 
-	para "Now then, my team"
-	line "beat Morty, and I"
-
-	para "reckon we can beat"
-	line "you."
+	para "Now then, my team beat Morty,"
+	line "and I reckon we can beat you."
 
 	para "What do you say?"
 	done
 
 .RefusedText:
-	text "Shucks. Back to"
-	line "tending the Mil-"
-	cont "tank, then."
+	text "Shucks. Back to tending the"
+	line "Miltank, then."
 	done
 
 .SeenText:
-	text "I'll show ya what"
-	line "a Cowgirl can do!"
+	text "I'll show ya what a Cowgirl"
+	line "can do!"
 	done
 
 .BeatenText:
-	text "I spilled some"
-	line "milk…"
+	text "I spilled some milk…"
 	done
 
 .AfterText1:
-	text "Whew! That was an"
-	line "intense break!"
+	text "Whew! That was an intense"
+	line "break!"
 
-	para "Thanks for the"
-	line "fun, partner."
+	para "Thanks for the fun, partner."
 
-	para "Take this with"
-	line "ya!"
+	para "Take this with ya!"
 	done
 
 GenericTrainerSailorEugene:
 	generictrainer SAILOR, EUGENE, EVENT_BEAT_SAILOR_EUGENE, SailorEugeneSeenText, SailorEugeneBeatenText
 
-	text "My #mon were"
-	line "caught and raised"
-	cont "overseas."
+	text "My #mon were caught and"
+	line "raised overseas."
 
-	para "They're my compan-"
-	line "ions on those long"
-	cont "voyages."
+	para "They're my companions on those"
+	line "long voyages."
 	done
 
 GenericTrainerPsychicNorman:
 	generictrainer PSYCHIC_T, NORMAN, EVENT_BEAT_PSYCHIC_NORMAN, PsychicNormanSeenText, PsychicNormanBeatenText
 
-	text "You know how #-"
-	line "mon have different"
-	cont "abilities?"
+	text "You know how #mon have"
+	line "different abilities?"
 
-	para "People are like"
-	line "that too. Every-"
-	cont "one has different"
+	para "People are like that too."
+	line "Everyone has different"
 	cont "potential."
 	done
 
@@ -298,28 +275,23 @@ TrainerPokefanfJaime:
 .Beaten:
 	jumpthisopenedtext
 
-	text "I met my Gabumon"
-	line "at night, right"
-	cont "here on Route 39."
+	text "I met my Gabumon at night,"
+	line "right here on Route 39."
 
-	para "I'm not sure why,"
-	line "but it seems to"
+	para "I'm not sure why, but it seems"
+	line "to like it when I train here."
 
-	para "like it when I"
-	line "train here."
+	para "It seems to become friendlier"
 
-	para "It seems to become"
-	line "friendlier by"
-
-	para "training here than"
-	line "anywhere else."
+	para "by training here than anywhere"
+	line "else."
 	done
 
 .NotNight:
 	jumpthisopenedtext
 
-	text "Ufufufu… I hope it"
-	line "gets dark soon."
+	text "Ufufufu… I hope it gets"
+	line "dark soon."
 	done
 
 Route39MiltankText:
@@ -327,11 +299,9 @@ Route39MiltankText:
 	done
 
 SailorEugeneSeenText:
-	text "I just got back to"
-	line "Olivine."
+	text "I just got back to Olivine."
 
-	para "So how about a"
-	line "#mon battle?"
+	para "So how about a #mon battle?"
 	done
 
 SailorEugeneBeatenText:
@@ -339,143 +309,119 @@ SailorEugeneBeatenText:
 	done
 
 PokefanmDerek1SeenText:
-	text "This is a good"
-	line "time to brag about"
-	cont "my Gatomon!"
+	text "This is a good time to brag"
+	line "about my Gatomon!"
 	done
 
 PokefanmDerek1BeatenText:
-	text "I had no time to"
-	line "show off Gatomon…"
+	text "I had no time to show"
+	line "off Gatomon…"
 	done
 
 PokefanMDerekText_NotBragging:
-	text "I'm not listening"
-	line "to your bragging!"
+	text "I'm not listening to your"
+	line "bragging!"
 
-	para "We # Fans have"
-	line "a policy of not"
+	para "We # Fans have a policy of"
+	line "not listening"
 
-	para "listening to other"
-	line "people brag!"
+	para "to other people brag!"
 	done
 
 PokefanfRuthSeenText:
-	text "Such darling"
-	line "#mon."
+	text "Such darling #mon."
 
-	para "Let's show our"
-	line "#mon together"
-	cont "at the same time."
+	para "Let's show our #mon together"
+	line "at the same time."
 	done
 
 PokefanfRuthBeatenText:
-	text "I don't mind"
-	line "losing."
+	text "I don't mind losing."
 	done
 
 
 PsychicNormanSeenText:
-	text "Let me see what"
-	line "your #mon are"
-	cont "capable of."
+	text "Let me see what your #mon"
+	line "are capable of."
 	done
 
 PsychicNormanBeatenText:
-	text "Ooh, your #mon"
-	line "have potential."
+	text "Ooh, your #mon have"
+	line "potential."
 	done
 
 
 PokefanfJaimeSeenText:
-	text "You came at just"
-	line "the right time."
+	text "You came at just the right time."
 
 	para "Let's battle."
 	done
 
 PokefanfJaimeBeatenText:
-	text "Oh, how disap-"
-	line "pointing…"
+	text "Oh, how disappointing…"
 	done
 
 
 Route39BeautyText:
-	text "Which is taller:"
-	line "the Bell Tower in"
-	cont "Ecruteak City,"
+	text "Which is taller: the Bell Tower"
+	line "in Ecruteak City,"
 
-	para "or the Lighthouse"
-	line "in Olivine City?"
+	para "or the Lighthouse in Olivine"
+	line "City?"
 
-	para "The Bell Tower,"
-	line "no doubt!"
+	para "The Bell Tower, no doubt!"
 	done
 
 Route39HikerText:
-	text "North of Olivine"
-	line "is the frontier"
-	cont "of Johto!"
+	text "North of Olivine is the frontier"
+	line "of Johto!"
 
-	para "An intense hike"
-	line "through rugged"
+	para "An intense hike through"
+	line "rugged terrain,"
 
-	para "terrain, then"
-	line "scaling an icy"
-	cont "mountain…"
+	para "then scaling an icy mountain…"
 
-	para "I've heard that"
-	line "some #mon have"
+	para "I've heard that some #mon"
+	line "have adapted"
 
-	para "adapted to sur-"
-	line "vive the harsh"
-	cont "climate."
+	para "to survive the harsh climate."
 
-	para "…But without a"
-	line "pair of Go-Goggles"
-	cont "for safety,"
+	para "…But without a pair of"
+	line "Go-Goggles for safety,"
 
-	para "I can't even start"
-	line "on the hike…"
+	para "I can't even start on the hike…"
 	done
 
 Route39SignText:
 	text "Route 39"
 
-	para "Olivine City -"
-	line "Ecruteak City"
+	para "Olivine City - Ecruteak City"
 	done
 
 Route39AdvancedTips1Text:
 	text "Advanced Tips!"
 
-	para "Sandstorms boost"
-	line "Special Defense of"
-	cont "Rock-type #mon!"
+	para "Sandstorms boost Special"
+	line "Defense of Rock-type #mon!"
 
-	para "And, Hail boosts"
-	line "the Defense of"
-	cont "Ice-type #mon!"
+	para "And, Hail boosts the Defense of"
+	line "Ice-type #mon!"
 	done
 
 Route39AdvancedTips2Text:
 	text "Advanced Tips!"
 
-	para "A #mon with"
-	line "the Compound Eyes"
-	cont "ability, or one"
+	para "A #mon with the Compound"
+	line "Eyes ability,"
 
-	para "holding an Amulet"
-	line "Coin, is more li-"
-	cont "kely to encounter"
+	para "or one holding an Amulet Coin,"
 
-	para "a wild #mon"
-	line "holding an item!"
+	para "is more likely to encounter a"
+	line "wild #mon holding an item!"
 	done
 
 RuggedRoadAheadSignText:
-	text "Rugged Road"
-	line "ahead"
+	text "Rugged Road ahead"
 
 	para "North to"
 	line "Snowtop Mountain"
@@ -484,21 +430,18 @@ RuggedRoadAheadSignText:
 MoomooFarmSignText:
 	text "Moomoo Farm"
 
-	para "Enjoy Our Fresh"
-	line "and Tasty Milk"
+	para "Enjoy Our Fresh and Tasty Milk"
 	done
 
 Route39TrainerTipsText:
 	text "Trainer Tips"
 
-	para "Use Headbutt on"
-	line "trees to shake"
-	cont "#mon out."
+	para "Use Headbutt on trees to shake"
+	line "#mon out."
 
-	para "Different kinds of"
-	line "#mon drop out"
-	cont "of trees."
+	para "Different kinds of #mon drop"
+	line "out of trees."
 
-	para "Use Headbutt on"
-	line "any tree you see!"
+	para "Use Headbutt on any tree"
+	line "you see!"
 	done

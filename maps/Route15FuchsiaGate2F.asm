@@ -17,19 +17,15 @@ Route15FuchsiaGate2F_MapScriptHeader:
 Route15FuchsiaGate2FBinoculars1:
 	jumpthistext
 
-	text "Looked into the"
-	line "binoculars."
+	text "Looked into the binoculars."
 
-	para "The Safari Zone"
-	line "looks verdant!"
+	para "The Safari Zone looks verdant!"
 	done
 
 Route15FuchsiaGate2FBinoculars2:
 	jumpthistext
 
-	text "Looked into the"
-	line "binoculars."
+	text "Looked into the binoculars."
 
-	para "It looks like a"
-	line "small island!"
+	para "It looks like a small island!"
 	done

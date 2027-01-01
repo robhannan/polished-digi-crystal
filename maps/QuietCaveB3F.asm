@@ -59,14 +59,12 @@ QuietCaveB3FMarleyScript:
 	text "…I'm Marley."
 	line "…You are?"
 
-	para "Oh… <PLAYER>,"
-	line "will you battle"
-	cont "me, please?"
+	para "Oh… <PLAYER>, will you battle"
+	line "me, please?"
 	done
 
 .YesText:
-	text "…OK. I'll do my"
-	line "best."
+	text "…OK. I'll do my best."
 	done
 
 .NoText:
@@ -78,28 +76,22 @@ QuietCaveB3FMarleyScript:
 	done
 
 .ItemText:
-	text "I… I don't like to"
-	line "talk…"
+	text "I… I don't like to talk…"
 
-	para "I choose my words"
-	line "carefully, but"
+	para "I choose my words carefully,"
 
-	para "they may still"
-	line "hurt someone acci-"
-	cont "dentally…"
+	para "but they may still hurt"
+	line "someone accidentally…"
 
-	para "So, I'll have to"
-	line "convey thanks an-"
-	cont "other way…"
+	para "So, I'll have to convey thanks"
+	line "another way…"
 	done
 
 .GoodbyeText:
-	text "…I appreciate your"
-	line "battling with me…"
-	cont "…Just a little…"
+	text "…I appreciate your battling with"
+	line "me… …Just a little…"
 
-	para "I'm going to"
-	line "Battle Tower…"
+	para "I'm going to Battle Tower…"
 
 	para "Bye-bye…"
 	done

@@ -30,62 +30,45 @@ CeladonUniversityPrincipalsOfficeMatsumotoScript:
 	jumpthisopenedtext
 
 .Text2:
-	text "I work hard to"
-	line "keep this place"
-	cont "running smoothly,"
+	text "I work hard to keep this place"
+	line "running smoothly,"
 
-	para "so I unwind with"
-	line "candy every now"
-	cont "and then."
+	para "so I unwind with candy every"
+	line "now and then."
 	done
 
 .Text1:
-	text "Hello there,"
-	line "young trainer!"
+	text "Hello there, young trainer!"
 
-	para "I am Professor"
-	line "Matsumoto."
+	para "I am Professor Matsumoto."
 
-	para "I'm the principal"
-	line "of Celadon Uni-"
-	cont "versity."
+	para "I'm the principal of Celadon"
+	line "University."
 
-	para "But you can call"
-	line "me your pal!"
+	para "But you can call me your pal!"
 
-	para "Here, have some"
-	line "candy from my"
-	cont "desk stash."
+	para "Here, have some candy from my"
+	line "desk stash."
 	done
 
 CeladonUniversityPrincipalsOfficeSignpost1Text:
-	text "It's Prof.Matsu-"
-	line "moto's degree in"
-	cont "Education."
+	text "It's Prof.Matsumoto's degree"
+	line "in Education."
 	done
 
 CeladonUniversityPrincipalsOfficeSignpost2Text:
-	text "It's a picture of"
-	line "Prof.Matsumoto in"
-
-	para "front of a grad-"
-	line "uating class."
+	text "It's a picture of Prof.Matsumoto"
+	line "in front of a graduating class."
 	done
 
 CeladonUniversityPrincipalsOfficeComputer:
 	jumpthistext
 
-	text "There's a draft"
-	line "email asking"
-
-	para "alumni for"
-	line "donations."
+	text "There's a draft email asking"
+	line "alumni for donations."
 	done
 
 CeladonUniversityPrincipalsOfficeBookshelfText:
-	text "It's a complete set"
-	line "of books of the"
-
-	para "Encyclopedia"
-	line "#monica."
+	text "It's a complete set of books of"
+	line "the Encyclopedia #monica."
 	done

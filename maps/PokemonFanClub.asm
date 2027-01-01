@@ -44,15 +44,13 @@ PokemonFanClubChairmanScript:
 	setevent EVENT_LISTENED_TO_FAN_CLUB_PRESIDENT
 	jumpthisopenedtext
 
-	text "It's a Rare Candy"
-	line "that makes #mon"
-	cont "stronger."
+	text "It's a Rare Candy that makes"
+	line "#mon stronger."
 
-	para "I prefer making my"
-	line "#mon stronger"
+	para "I prefer making my #mon"
+	line "stronger by battling,"
 
-	para "by battling, so"
-	line "you can have it."
+	para "so you can have it."
 	done
 
 PokemonFanClubClefairyGuyScript:
@@ -82,16 +80,14 @@ PokemonJournalGreenScript:
 
 	text "#mon Journal"
 
-	para "Special Feature:"
-	line "<PK><MN> Trainer Leaf!"
+	para "Special Feature: <PK><MN> Trainer"
+	line "Leaf!"
 
-	para "In addition to"
-	line "being a powerful"
-	cont "trainer, Leaf is"
+	para "In addition to being a"
+	line "powerful trainer,"
 
-	para "said to be fascin-"
-	line "ated by legendary"
-	cont "#mon."
+	para "Leaf is said to be fascinated by"
+	line "legendary #mon."
 	done
 
 ClefairyDollScript:
@@ -100,140 +96,109 @@ ClefairyDollScript:
 	text "It's a Veemon!"
 	line "Huh?"
 
-	para "Oh, right. It's a"
-	line "Veemon #"
-	cont "Doll."
+	para "Oh, right. It's a Veemon"
+	line "# Doll."
 	done
 
 PokemonFanClubChairmanDidYouVisitToHearAboutMyMonText:
-	text "I'm the Chairman"
-	line "of the #mon Fan"
-	cont "Club."
+	text "I'm the Chairman of the #mon"
+	line "Fan Club."
 
-	para "I've raised over"
-	line "150 #mon."
+	para "I've raised over 150 #mon."
 
-	para "I'm very fussy"
-	line "when it comes to"
-	cont "#mon."
+	para "I'm very fussy when it comes"
+	line "to #mon."
 
-	para "Did you visit just"
-	line "to hear about my"
-	cont "#mon?"
+	para "Did you visit just to hear about"
+	line "my #mon?"
 	done
 
 PokemonFanClubChairmanRapidashText:
 	text "Good!"
 	line "Then listen up!"
 
-	para "So… my favorite"
-	line "SklGreymon…"
+	para "So… my favorite SklGreymon…"
 
-	para "It… cute… lovely…"
-	line "smart… unbearably…"
-	cont "plus… amazing… oh…"
-	cont "you think so?…"
-	cont "Too much… wild…"
-	cont "beautiful… kindly…"
-	cont "love it!"
+	para "It… cute… lovely… smart…"
+	line "unbearably… plus… amazing…"
+	cont "oh… you think so?…"
+	cont "Too much… wild… beautiful…"
+	cont "kindly… love it!"
 
-	para "Hug it… when…"
-	line "sleeping… warm and"
-	cont "cuddly… Oh, and…"
-	cont "spectacular…"
-	cont "ravishing… simply"
-	cont "divine…"
-	cont "Oops! Look at the"
-	cont "time! I've kept"
-	cont "you too long!"
+	para "Hug it… when… sleeping… warm"
+	line "and cuddly… Oh, and…"
+	cont "spectacular… ravishing…"
+	cont "simply divine…"
+	cont "Oops! Look at the time! I've"
+	cont "kept you too long!"
 	done
 
 PokemonFanClubChairmanIWantYouToHaveThisText:
-	text "Thanks for hearing"
-	line "me out. I want you"
-	cont "to have this!"
+	text "Thanks for hearing me out. I"
+	line "want you to have this!"
 	done
 
 
 PokemonFanClubChairmanMoreTalesToTellText:
 	text "Hello, <PLAYER>!"
 
-	para "Did you come see"
-	line "me about my #-"
-	cont "mon again?"
+	para "Did you come see me about my"
+	line "#mon again?"
 
-	para "No? Oh… I had more"
-	line "tales to tell…"
+	para "No? Oh… I had more tales"
+	line "to tell…"
 	done
 
 PokemonFanClubChairmanHowDisappointingText:
 	text "How disappointing…"
 
-	para "Come back if you"
-	line "want to listen."
+	para "Come back if you want to listen."
 	done
 
 PokemonFanClubReceptionistText:
-	text "Our Chairman is"
-	line "very vocal when it"
-	cont "comes to #mon…"
+	text "Our Chairman is very vocal when"
+	line "it comes to #mon…"
 	done
 
 PokemonFanClubClefairyGuyClefairyIsSoAdorableText:
-	text "I love the way"
-	line "Veemon waggles"
+	text "I love the way Veemon waggles"
+	line "its finger when it's trying"
 
-	para "its finger when"
-	line "it's trying to use"
-
-	para "Metronome."
-	line "It's so adorable!"
+	para "to use Metronome. It's"
+	line "so adorable!"
 	done
 
 PokemonFanClubClefairyGuyMakingDoWithADollIFoundText:
-	text "I love Veemon,"
-	line "but I could never"
+	text "I love Veemon, but I could"
+	line "never catch one."
 
-	para "catch one. So I'm"
-	line "making do with a"
-
-	para "# Doll that I"
-	line "found."
+	para "So I'm making do with a # Doll"
+	line "that I found."
 	done
 
 PokemonFanClubClefairyGuyTakeThisDollBackToGirlText:
-	text "Oh, I see now. The"
-	line "girl who lost this"
+	text "Oh, I see now. The girl who lost"
+	line "this # Doll is sad…"
 
-	para "# Doll is sad…"
+	para "OK. Could you take this # Doll"
+	line "back to that poor little girl?"
 
-	para "OK. Could you take"
-	line "this # Doll"
+	para "I'll befriend a real Veemon on"
+	line "my own one day."
 
-	para "back to that poor"
-	line "little girl?"
-
-	para "I'll befriend a"
-	line "real Veemon on"
-
-	para "my own one day."
-	line "No worries!"
+	para "No worries!"
 	done
 
 PokemonFanClubClefairyGuyGoingToGetARealClefairyText:
-	text "You watch. I'm"
-	line "going to get a"
-
-	para "real Veemon as"
-	line "my friend."
+	text "You watch. I'm going to get a"
+	line "real Veemon as my friend."
 	done
 
 PokemonFanClubTeacherText:
-	text "Look at my darling"
-	line "Goblimon!"
+	text "Look at my darling Goblimon!"
 
-	para "The leaves on its"
-	line "head are so cute!"
+	para "The leaves on its head are"
+	line "so cute!"
 	done
 
 FanClubOddishText:
@@ -241,12 +206,11 @@ FanClubOddishText:
 	done
 
 PokemonFanClubListenSignText:
-	text "Let's all listen"
-	line "politely to other"
-	cont "trainers."
+	text "Let's all listen politely to"
+	line "other trainers."
 	done
 
 PokemonFanClubBraggingSignText:
-	text "If someone brags,"
-	line "brag right back!"
+	text "If someone brags, brag"
+	line "right back!"
 	done

@@ -21,27 +21,22 @@ Route1_MapScriptHeader:
 GenericTrainerSchoolboyDanny:
 	generictrainer SCHOOLBOY, DANNY, EVENT_BEAT_SCHOOLBOY_DANNY, SchoolboyDannySeenText, SchoolboyDannyBeatenText
 
-	text "For trainers, it's"
-	line "a given that we'll"
-
-	para "battle whenever we"
-	line "meet."
+	text "For trainers, it's a given that"
+	line "we'll battle whenever we meet."
 	done
 
 GenericTrainerSchoolboySherman:
 	generictrainer SCHOOLBOY, SHERMAN, EVENT_BEAT_SCHOOLBOY_SHERMAN, SchoolboyShermanSeenText, SchoolboyShermanBeatenText
 
-	text "I should record"
-	line "all of today's"
-	cont "mistakes."
+	text "I should record all of today's"
+	line "mistakes."
 	done
 
 GenericTrainerCooltrainermFrench:
 	generictrainer COOLTRAINERM, FRENCH, EVENT_BEAT_COOLTRAINERM_FRENCH, CooltrainermFrenchSeenText, CooltrainermFrenchBeatenText
 
-	text "That was a great"
-	line "fight!"
-	cont "Don't you agree?"
+	text "That was a great fight!"
+	line "Don't you agree?"
 	done
 
 GenericTrainerCooltrainerfQuinn:
@@ -49,43 +44,37 @@ GenericTrainerCooltrainerfQuinn:
 
 	text "You're strong."
 
-	para "You obviously must"
-	line "have trained hard."
+	para "You obviously must have"
+	line "trained hard."
 	done
 
 SchoolboyDannySeenText:
-	text "If trainers meet,"
-	line "the first thing to"
-	cont "do is battle."
+	text "If trainers meet, the first thing"
+	line "to do is battle."
 	done
 
 SchoolboyDannyBeatenText:
-	text "Awww… I've got a"
-	line "losing record…"
+	text "Awww… I've got a losing record…"
 	done
 
 SchoolboyShermanSeenText:
-	text "Right after class,"
-	line "I head outside to"
-	cont "practice!"
+	text "Right after class, I head"
+	line "outside to practice!"
 	done
 
 SchoolboyShermanBeatenText:
-	text "I need to follow"
-	line "the textbook."
+	text "I need to follow the textbook."
 	done
 
 CooltrainermFrenchSeenText:
 	text "You!"
 
-	para "I've been waiting"
-	line "for someone like"
-	cont "you!"
+	para "I've been waiting for someone"
+	line "like you!"
 	done
 
 CooltrainermFrenchBeatenText:
-	text "Yep, as strong as"
-	line "expected!"
+	text "Yep, as strong as expected!"
 	done
 
 CooltrainerfQuinnSeenText:
@@ -100,6 +89,5 @@ CooltrainerfQuinnBeatenText:
 Route1SignText:
 	text "Route 1"
 
-	para "Pallet Town -"
-	line "Viridian City"
+	para "Pallet Town - Viridian City"
 	done

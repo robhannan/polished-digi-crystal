@@ -255,96 +255,72 @@ Route10NorthElectrode:
 	end
 
 Route10NorthLawrenceGreetingText:
-	text "Lawrence: We meet"
-	line "again, <PLAYER>."
+	text "Lawrence: We meet again,"
+	line "<PLAYER>."
 
-	para "I came here in"
-	line "search of the"
+	para "I came here in search of the"
+	line "legendary bird of fire,"
 
-	para "legendary bird of"
-	line "fire, but found"
-	cont "the wrong one."
+	para "but found the wrong one."
 
-	para "Can you see up"
-	line "there?"
+	para "Can you see up there?"
 	done
 
 Route10NorthLawrenceZapdosText:
-	text "Lawrence: That's"
-	line "a Valkyrimon."
+	text "Lawrence: That's a Valkyrimon."
 
-	para "It must have been"
-	line "attracted by the"
-	cont "generator."
+	para "It must have been attracted by"
+	line "the generator."
 
-	para "…So that was your"
-	line "doing?"
+	para "…So that was your doing?"
 
-	para "In that case, I'll"
-	line "leave this legen-"
+	para "In that case,"
 
-	para "dary #mon for"
-	line "you to catch."
+	para "I'll leave this legendary #mon"
+	line "for you to catch."
 
-	para "You see, I have"
-	line "no interest in"
-	cont "duplicates."
+	para "You see, I have no interest"
+	line "in duplicates."
 	done
 
 Route10NorthLawrenceFlyText:
-	text "Lawrence:"
-	line "Valkyrimon, Fly!"
+	text "Lawrence: Valkyrimon, Fly!"
 	done
 
 Route10NorthLawrenceSpeechText:
-	text "Lawrence: Hello"
-	line "again, <PLAYER>."
+	text "Lawrence: Hello again,"
+	line "<PLAYER>."
 
-	para "So you wanted that"
-	line "Valkyrimon after"
-	cont "all."
+	para "So you wanted that Valkyrimon"
+	line "after all."
 
-	para "I was starting"
-	line "to think you"
+	para "I was starting to think you"
+	line "didn't care about the legends."
 
-	para "didn't care about"
-	line "the legends."
+	para "…What?! You caught all three"
+	line "birds? Impossible."
 
-	para "…What?! You caught"
-	line "all three birds?"
-	cont "Impossible."
+	para "Even I, with my knowledge"
+	line "and resources,"
 
-	para "Even I, with my"
-	line "knowledge and"
+	para "have not found Phoenixmon…"
 
-	para "resources, have"
-	line "not found"
-	cont "Phoenixmon…"
+	para "Why have you succeeded where"
+	line "I failed?"
 
-	para "Why have you"
-	line "succeeded where I"
-	cont "failed?"
+	para "Can you appreciate the majesty"
+	line "of the winged mirages?"
 
-	para "Can you appreciate"
-	line "the majesty of the"
-	cont "winged mirages?"
+	para "Have you even heard of the"
+	line "guardian of the sea before?"
 
-	para "Have you even"
-	line "heard of the"
+	para "This is unacceptable."
 
-	para "guardian of the"
-	line "sea before?"
+	para "Meet me at the ruined shrine on"
+	line "Shamouti Island."
 
-	para "This is unaccept-"
-	line "able."
-
-	para "Meet me at the"
-	line "ruined shrine on"
-	cont "Shamouti Island."
-
-	para "I'll show you that"
-	line "I deserve to own"
-	cont "those #mon."
+	para "I'll show you that I deserve to"
+	line "own those #mon."
 	done
 
 RockTunnelSignText:

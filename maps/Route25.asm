@@ -74,8 +74,8 @@ GenericTrainerLassShannon:
 GenericTrainerSupernerdPat:
 	generictrainer SUPER_NERD, PAT, EVENT_BEAT_SUPER_NERD_PAT, SupernerdPatSeenText, SupernerdPatBeatenText
 
-	text "I'm sorry… I won't"
-	line "cheat anymore…"
+	text "I'm sorry… I won't cheat"
+	line "anymore…"
 	done
 
 Route25SlowpokeScript:
@@ -120,12 +120,10 @@ Route25CooltrainerMovementData:
 	step_end
 
 SchoolboyDudleySeenText:
-	text "Beat the six of us"
-	line "trainers to win a"
-	cont "fabulous prize!"
+	text "Beat the six of us trainers to"
+	line "win a fabulous prize!"
 
-	para "Think you've got"
-	line "what it takes?"
+	para "Think you've got what it takes?"
 	done
 
 SchoolboyDudleyBeatenText:
@@ -169,9 +167,8 @@ CamperLloydBeatenText:
 	done
 
 LassShannonSeenText:
-	text "I'm the last in"
-	line "line, but I tell"
-	cont "you, I'm tough!"
+	text "I'm the last in line, but I tell"
+	line "you, I'm tough!"
 	done
 
 LassShannonBeatenText:
@@ -181,29 +178,25 @@ LassShannonBeatenText:
 SupernerdPatSeenText:
 	text "Mufufufu…"
 
-	para "I have nothing to"
-	line "do with the six-"
-	cont "pack trainers."
+	para "I have nothing to do with the"
+	line "six-pack trainers."
 
-	para "I waited here to"
-	line "beat you when you"
+	para "I waited here to beat you when"
+	line "you were tired out"
 
-	para "were tired out by"
-	line "all the battles."
+	para "by all the battles."
 	done
 
 SupernerdPatBeatenText:
-	text "Aren't you tired"
-	line "at all?"
+	text "Aren't you tired at all?"
 	done
 
 Route25MewYoungsterText:
-	text "One time I saw a"
-	line "Mew around here!"
+	text "One time I saw a Mew"
+	line "around here!"
 
-	para "You don't believe"
-	line "me? Otamamon saw"
-	cont "it too!"
+	para "You don't believe me? Otamamon"
+	line "saw it too!"
 	done
 
 Route25SlowpokeText1:
@@ -217,54 +210,42 @@ Route25SlowpokeText2:
 	done
 
 CooltrainermKevinNuggetText:
-	text "You took on one"
-	line "more battle than"
+	text "You took on one more battle"
+	line "than you expected,"
 
-	para "you expected, but"
-	line "you won anyway."
+	para "but you won anyway."
 
-	para "As promised, you"
-	line "win a prize."
+	para "As promised, you win a prize."
 	done
 
 CooltrainermKevinSeenText:
-	text "But after seeing"
-	line "how you battle, I"
+	text "But after seeing how you battle,"
+	line "I want to see how I'll fare."
 
-	para "want to see how"
-	line "I'll fare."
-
-	para "How about it? Let"
-	line "me take you on."
+	para "How about it? Let me take"
+	line "you on."
 	done
 
 CooltrainermKevinBeatenText:
-	text "I've never had a"
-	line "battle this good!"
+	text "I've never had a battle"
+	line "this good!"
 	done
 
 CooltrainermKevinAfterBattleText:
-	text "That was a great"
-	line "battle!"
+	text "That was a great battle!"
 
-	para "You and your #-"
-	line "mon are truly out-"
-	cont "standing!"
+	para "You and your #mon are"
+	line "truly outstanding!"
 	done
 
 NuggetBridgeNotClearedText:
 	text "Hey there!"
 
-	para "Six trainers and"
-	line "I are hosting a"
+	para "Six trainers and I are hosting a"
+	line "battle challenge on this route."
 
-	para "battle challenge"
-	line "on this route."
+	para "You can't skip ahead of them!"
 
-	para "You can't skip"
-	line "ahead of them!"
-
-	para "There's a shortcut"
-	line "just below us back"
-	cont "to Route 24."
+	para "There's a shortcut just below us"
+	line "back to Route 24."
 	done

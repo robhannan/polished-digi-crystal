@@ -24,14 +24,12 @@ PokemonJournalMistyScript:
 
 	text "#mon Journal"
 
-	para "Special Feature:"
-	line "Leader Misty!"
+	para "Special Feature: Leader Misty!"
 
-	para "Misty is said to"
-	line "worship Lorelei,"
+	para "Misty is said to worship Lorelei,"
 
-	para "a former member of"
-	line "the Elite Four."
+	para "a former member of the"
+	line "Elite Four."
 	done
 
 CeruleanPokeCenter1FGymGuyScript:
@@ -39,41 +37,31 @@ CeruleanPokeCenter1FGymGuyScript:
 	iftrue_jumptextfaceplayer .MetricText
 	jumpthistextfaceplayer
 
-	text "The Magnet Train"
-	line "travels at over"
+	text "The Magnet Train travels at"
+	line "over 340 mph."
 
-	para "340 mph. It goes"
-	line "between Kanto and"
+	para "It goes between Kanto and"
+	line "Johto in almost no time at all."
 
-	para "Johto in almost no"
-	line "time at all."
-
-	para "It really makes"
-	line "Johto accessible."
+	para "It really makes Johto"
+	line "accessible."
 	done
 
 .MetricText:
-	text "The Magnet Train"
-	line "travels at over"
+	text "The Magnet Train travels at"
+	line "over 550 kph."
 
-	para "550 kph. It goes"
-	line "between Kanto and"
+	para "It goes between Kanto and"
+	line "Johto in almost no time at all."
 
-	para "Johto in almost no"
-	line "time at all."
-
-	para "It really makes"
-	line "Johto accessible."
+	para "It really makes Johto"
+	line "accessible."
 	done
 
 CeruleanPokeCenter1FSuperNerdText:
-	text "For battles, I'd"
-	line "much rather use"
+	text "For battles, I'd much rather use"
+	line "#mon I've been raising,"
 
-	para "#mon I've been"
-	line "raising, even if"
-
-	para "they're weaker"
-	line "than some newly"
-	cont "caught #mon."
+	para "even if they're weaker than"
+	line "some newly caught #mon."
 	done

@@ -1,8 +1,7 @@
 MomPhoneGreetingText:
 	text "Hello?"
 
-	para "Oh, hi, <PLAYER>!"
-	line "Working hard?"
+	para "Oh, hi, <PLAYER>! Working hard?"
 	done
 
 MomPhoneLandmarkText:
@@ -14,9 +13,9 @@ MomPhoneLandmarkText:
 	para "Isn't that where"
 	line ""
 	text_ram wStringBuffer4
+	text " is?"
 
-	para "is? Did you go"
-	line "take a look?"
+	para "Did you go take a look?"
 	done
 
 MomPhoneGenericAreaText:
@@ -25,9 +24,8 @@ MomPhoneGenericAreaText:
 	text_ram wStringBuffer3
 	text "?"
 
-	para "I've never gone"
-	line "there. That's kind"
-	cont "of neat, <PLAYER>."
+	para "I've never gone there. That's"
+	line "kind of neat, <PLAYER>."
 	done
 
 MomPhoneNewBarkText:
@@ -36,8 +34,7 @@ MomPhoneNewBarkText:
 	text_ram wStringBuffer3
 	text "?"
 
-	para "Come see your Mom"
-	line "sometime!"
+	para "Come see your Mom sometime!"
 	done
 
 MomPhoneCherrygroveText:
@@ -46,8 +43,8 @@ MomPhoneCherrygroveText:
 	text_ram wStringBuffer3
 	text "?"
 
-	para "How about coming"
-	line "home for a bit?"
+	para "How about coming home for"
+	line "a bit?"
 	done
 
 MomOtherAreaText:
@@ -56,110 +53,97 @@ MomOtherAreaText:
 	text_ram wStringBuffer3
 	text "?"
 
-	para "Good luck on your"
-	line "#mon quest!"
+	para "Good luck on your #mon"
+	line "quest!"
 	done
 
 MomDeterminedText:
-	text "That sounds really"
-	line "tough."
+	text "That sounds really tough."
 
-	para "But, <PLAYER>, I"
-	line "know you're really"
+	para "But, <PLAYER>, I know you're"
+	line "really determined."
 
-	para "determined. You'll"
-	line "be OK, right?"
+	para "You'll be OK, right?"
 	done
 
 MomCheckBalanceText:
-	text "By the way, you've"
-	line "saved up ¥"
+	text "By the way, you've saved"
+	line "up ¥"
 	text_ram wStringBuffer3
 	text "."
 
-	para "Do you want to"
-	line "keep on saving?"
+	para "Do you want to keep on saving?"
 	done
 
 MomImportantToSaveText:
-	text "It's important to"
-	line "save your money."
-	done
-
-MomYoureNotSavingText:
-	text "Oh, <PLAYER>,"
-	line "you're not saving"
-
-	para "any money. Would"
-	line "you like to save?"
-	done
-
-MomYouveSavedText:
-	text "By the way, you've"
-	line "saved up ¥"
-	text_ram wStringBuffer3
-	text "."
-
-	para "Want to start"
-	line "saving again?"
-	done
-
-MomOKIllSaveText:
-	text "OK. I'll save your"
-	line "money."
-	done
-
-MomPhoneWontSaveMoneyText:
-	text "OK. I won't save"
+	text "It's important to save"
 	line "your money."
 	done
 
+MomYoureNotSavingText:
+	text "Oh, <PLAYER>, you're not saving"
+	line "any money."
+
+	para "Would you like to save?"
+	done
+
+MomYouveSavedText:
+	text "By the way, you've saved"
+	line "up ¥"
+	text_ram wStringBuffer3
+	text "."
+
+	para "Want to start saving again?"
+	done
+
+MomOKIllSaveText:
+	text "OK. I'll save your money."
+	done
+
+MomPhoneWontSaveMoneyText:
+	text "OK. I won't save your money."
+	done
+
 MomPhoneHangUpText:
-	text "<PLAYER>, keep it"
-	line "up! I'm rooting"
-	cont "for you, baby!"
+	text "<PLAYER>, keep it up! I'm"
+	line "rooting for you, baby!"
 	done
 
 MomPhoneNoPokemonText:
 	text "Hello?"
 
-	para "Oh, hi, <PLAYER>!"
-	line "Wasn't Prof.Elm"
-	cont "waiting for you?"
+	para "Oh, hi, <PLAYER>! Wasn't"
+	line "Prof.Elm waiting for you?"
 	done
 
 MomPhoneNoPokedexText:
 	text "Hello?"
 
 	para "Oh, hi, <PLAYER>!"
-	line "You're on a big"
 
-	para "mission for Prof."
+	para "You're on a big mission for Prof."
 	line "Elm? Be good!"
 	done
 
 MomPhoneNoGymQuestText:
 	text "Hello?"
 
-	para "Hi, <PLAYER>! If"
-	line "you're done with"
+	para "Hi, <PLAYER>!"
 
-	para "your errand come"
-	line "on home, dear."
+	para "If you're done with your errand"
+	line "come on home, dear."
 	done
 
 MomPhoneLectureText:
 	text "Hello?"
 
 	para "……<PLAYER>?"
-	line "I heard from Prof."
 
-	para "Elm that you went"
-	line "on a long trip."
+	para "I heard from Prof. Elm that you"
+	line "went on a long trip."
 
-	para "I wish you would"
-	line "have told me…"
+	para "I wish you would have told me…"
 
-	para "What about money?"
-	line "Should I save it?"
+	para "What about money? Should I"
+	line "save it?"
 	done

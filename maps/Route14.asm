@@ -28,48 +28,40 @@ Route14_MapScriptHeader:
 GenericTrainerPokefanmTrevor:
 	generictrainer POKEFANM, TREVOR, EVENT_BEAT_POKEFANM_TREVOR, PokefanmTrevorSeenText, PokefanmTrevorBeatenText
 
-	text "If only there were"
-	line "an easy way to"
+	text "If only there were an easy way"
+	line "to identify"
 
-	para "identify where I"
-	line "got my #mon…"
+	para "where I got my #mon…"
 
-	para "Oh! I can just"
-	line "check its stats!"
+	para "Oh! I can just check its stats!"
 	done
 
 PokefanmTrevorSeenText:
 	text "Hi. Did you know…?"
 
-	para "#mon get more"
-	line "friendly if you"
+	para "#mon get more friendly"
 
-	para "train them in a"
-	line "place that they"
-	cont "remember."
+	para "if you train them in a place that"
+	line "they remember."
 	done
 
 PokefanmTrevorBeatenText:
-	text "Where did I meet"
-	line "this Patamon?"
+	text "Where did I meet this Patamon?"
 	done
 
 GenericTrainerPokefanmCarter:
 	generictrainer POKEFANM, CARTER, EVENT_BEAT_POKEFANM_CARTER, PokefanmCarterSeenText, PokefanmCarterBeatenText
 
-	text "Garurumon, Guilmon"
-	line "and Nyokomon…"
+	text "Garurumon, Guilmon and"
+	line "Nyokomon…"
 
-	para "I think that's a"
-	line "well-balanced mix."
+	para "I think that's a well-balanced"
+	line "mix."
 	done
 
 PokefanmCarterSeenText:
-	text "Let me tell you,"
-	line "I had a hard time"
-
-	para "catching my prized"
-	line "#mon."
+	text "Let me tell you, I had a hard"
+	line "time catching my prized #mon."
 	done
 
 PokefanmCarterBeatenText:
@@ -79,81 +71,70 @@ PokefanmCarterBeatenText:
 GenericTrainerBird_keeperRoy:
 	generictrainer BIRD_KEEPER, ROY, EVENT_BEAT_BIRD_KEEPER_ROY, Bird_keeperRoySeenText, Bird_keeperRoyBeatenText
 
-	text "You have #mon"
-	line "that know the HM"
+	text "You have #mon that know the"
+	line "HM move Fly,"
 
-	para "move Fly, don't"
-	line "you? I envy you."
+	para "don't you? I envy you."
 	done
 
 Bird_keeperRoySeenText:
-	text "My dream is to fly"
-	line "with my beloved"
-	cont "bird #mon."
+	text "My dream is to fly with my"
+	line "beloved bird #mon."
 	done
 
 Bird_keeperRoyBeatenText:
-	text "I can dream, but I"
-	line "can't ever fly…"
+	text "I can dream, but I can't"
+	line "ever fly…"
 	done
 
 GenericTrainerBird_keeperJosh:
 	generictrainer BIRD_KEEPER, BIRD_KEEPER_JOSH, EVENT_BEAT_BIRD_KEEPER_JOSH, .SeenText, .BeatenText
 
-	text "Maybe I should lie"
-	line "and say I'm in the"
-	cont "heavyweight class…"
+	text "Maybe I should lie and say I'm"
+	line "in the heavyweight class…"
 	done
 
 .SeenText:
-	text "My weight puts me"
-	line "in the feather-"
-	cont "weight class!"
+	text "My weight puts me in the"
+	line "featherweight class!"
 
-	para "…Huh? What do you"
-	line "mean that doesn't"
-	cont "sound very strong?"
+	para "…Huh? What do you mean that"
+	line "doesn't sound very strong?"
 	done
 
 .BeatenText:
-	text "I lost as lightly"
-	line "as a feather"
-	cont "floats!"
+	text "I lost as lightly as a feather"
+	line "floats!"
 	done
 
 GenericTrainerSchoolboyConnor:
 	generictrainer SCHOOLBOY, SCHOOLBOY_CONNOR, EVENT_BEAT_SCHOOLBOY_CONNOR, .SeenText, .BeatenText
 
-	text "Don't rush, and"
-	line "take the road one"
-	cont "step at a time."
+	text "Don't rush, and take the road"
+	line "one step at a time."
 
 	para "Great advice!"
 	done
 
 .SeenText:
-	text "I can't wait to go"
-	line "home and drop off"
-	cont "my Bag!"
+	text "I can't wait to go home and drop"
+	line "off my Bag!"
 	done
 
 .BeatenText:
-	text "I was in too much"
-	line "of a hurry."
+	text "I was in too much of a hurry."
 	done
 
 GenericTrainerSchoolboyTorin:
 	generictrainer SCHOOLBOY, TORIN, EVENT_BEAT_SCHOOLBOY_TORIN, .SeenText, .BeatenText
 
-	text "All right! Next"
-	line "time, I won't make"
-	cont "any mistakes!"
+	text "All right! Next time, I won't"
+	line "make any mistakes!"
 	done
 
 .SeenText:
-	text "It's good to put"
-	line "what you learn to"
-	cont "use immediately!"
+	text "It's good to put what you learn"
+	line "to use immediately!"
 	done
 
 .BeatenText:
@@ -163,15 +144,13 @@ GenericTrainerSchoolboyTorin:
 GenericTrainerSchoolboyTravis:
 	generictrainer SCHOOLBOY, TRAVIS, EVENT_BEAT_SCHOOLBOY_TRAVIS, .SeenText, .BeatenText
 
-	text "Maybe I should"
-	line "join your study"
-	cont "sessions!"
+	text "Maybe I should join your"
+	line "study sessions!"
 	done
 
 .SeenText:
-	text "Do you have after-"
-	line "school study"
-	cont "sessions?"
+	text "Do you have after-school"
+	line "study sessions?"
 	done
 
 .BeatenText:
@@ -181,29 +160,24 @@ GenericTrainerSchoolboyTravis:
 GenericTrainerTeacherClarice:
 	generictrainer TEACHER_F, CLARICE, EVENT_BEAT_TEACHER_CLARICE, .SeenText, .BeatenText
 
-	text "Don't relax just"
-	line "'cause you won."
+	text "Don't relax just 'cause you won."
 
-	para "Once you get home,"
-	line "you should do a"
-	cont "full review!"
+	para "Once you get home, you should"
+	line "do a full review!"
 	done
 
 .SeenText:
-	text "All right, let's"
-	line "get this #mon"
-	cont "battle started!"
+	text "All right, let's get this #mon"
+	line "battle started!"
 	done
 
 .BeatenText:
-	text "All right! That"
-	line "concludes today's"
-	cont "battle."
+	text "All right! That concludes"
+	line "today's battle."
 	done
 
 Route14SignText:
 	text "Route 14"
 
-	para "Fuchsia City -"
-	line "Lavender Town"
+	para "Fuchsia City - Lavender Town"
 	done

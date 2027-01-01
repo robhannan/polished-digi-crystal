@@ -32,42 +32,36 @@ GoodRodGuru:
 	end
 
 OfferGoodRodText:
-	text "Olivine is on the"
-	line "sea!"
+	text "Olivine is on the sea!"
 
-	para "And if it's on the"
-	line "sea, there are"
-	cont "bound to be fish!"
+	para "And if it's on the sea, there are"
+	line "bound to be fish!"
 
-	para "I've fished here"
-	line "for 30 years."
+	para "I've fished here for 30 years."
 
-	para "Would you like to"
-	line "face the sea and"
-	cont "fish?"
+	para "Would you like to face the sea"
+	line "and fish?"
 	done
 
 GiveGoodRodText:
 	text "Ah, hahah!"
-	line "We have ourselves"
-	cont "a new angler!"
+	line "We have ourselves a new angler!"
 	done
 
 GaveGoodRodText:
-	text "Fish aren't found"
-	line "in the sea alone."
+	text "Fish aren't found in the"
+	line "sea alone."
 
-	para "They go wherever"
-	line "there is water."
+	para "They go wherever there"
+	line "is water."
 	done
 
 DontWantGoodRodText:
-	text "Whaaat? You don't"
-	line "like to fish?!"
-	cont "Incomprehensible!"
+	text "Whaaat? You don't like to"
+	line "fish?! Incomprehensible!"
 	done
 
 HaveGoodRodText:
-	text "How are things?"
-	line "Land the big one?"
+	text "How are things? Land the"
+	line "big one?"
 	done

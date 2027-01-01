@@ -110,13 +110,11 @@ EcruteakGymMortyScript:
 	jumpthisopenedtext
 
 	text "It's Shadow Ball."
-	line "It causes damage"
 
-	para "and may reduce"
-	line "Special Defense."
+	para "It causes damage and may"
+	line "reduce Special Defense."
 
-	para "Use it if it"
-	line "appeals to you."
+	para "Use it if it appeals to you."
 	done
 
 EcruteakGymClosed:
@@ -134,39 +132,33 @@ EcruteakGymClosed:
 GenericTrainerSageJeffrey:
 	generictrainer SAGE, JEFFREY, EVENT_BEAT_SAGE_JEFFREY, SageJeffreySeenText, SageJeffreyBeatenText
 
-	text "Where did #mon"
-	line "come from?"
+	text "Where did #mon come from?"
 	done
 
 GenericTrainerSagePing:
 	generictrainer SAGE, PING, EVENT_BEAT_SAGE_PING, SagePingSeenText, SagePingBeatenText
 
-	text "We use only Ghost-"
-	line "type #mon."
+	text "We use only Ghost-type #mon."
 
-	para "No Normal-type"
-	line "attack can harm"
-	cont "them!"
+	para "No Normal-type attack can"
+	line "harm them!"
 	done
 
 GenericTrainerMediumMartha:
 	generictrainer MEDIUM, MARTHA, EVENT_BEAT_MEDIUM_MARTHA, MediumMarthaSeenText, MediumMarthaBeatenText
 
-	text "The one who wants"
-	line "to win most--will!"
+	text "The one who wants to"
+	line "win most--will!"
 	done
 
 GenericTrainerMediumGrace:
 	generictrainer MEDIUM, GRACE, EVENT_BEAT_MEDIUM_GRACE, MediumGraceSeenText, MediumGraceBeatenText
 
-	text "Fine. I shall tell"
-	line "you the secret of"
+	text "Fine. I shall tell you the secret"
+	line "of the invisible floor."
 
-	para "the invisible"
-	line "floor."
-
-	para "The path is right"
-	line "before our eyes!"
+	para "The path is right before"
+	line "our eyes!"
 	done
 
 EcruteakGymGuyScript:
@@ -174,15 +166,13 @@ EcruteakGymGuyScript:
 	iftrue_jumptextfaceplayer EcruteakGymGuyWinText
 	jumpthistextfaceplayer
 
-	text "The trainers here"
-	line "have secret mo-"
-	cont "tives."
+	text "The trainers here have"
+	line "secret motives."
 
-	para "If you win, they"
-	line "may tell you some"
+	para "If you win,"
 
-	para "deep secrets about"
-	line "Ecruteak."
+	para "they may tell you some deep"
+	line "secrets about Ecruteak."
 	done
 
 EcruteakGymStatue:
@@ -204,110 +194,83 @@ EcruteakGymPlayerSlowStepDownMovement:
 	step_end
 
 MortyIntroText:
-	text "Good of you to"
-	line "have come."
+	text "Good of you to have come."
 
-	para "Here in Ecruteak,"
-	line "#mon have been"
-	cont "revered."
+	para "Here in Ecruteak, #mon have"
+	line "been revered."
 
-	para "It's said that a"
-	line "rainbow-colored"
+	para "It's said that a rainbow-colored"
+	line "#mon will come down"
 
-	para "#mon will come"
-	line "down to appear"
-
-	para "before a truly"
+	para "to appear before a truly"
 	line "powerful trainer."
 
-	para "I believed that"
-	line "tale, so I have"
+	para "I believed that tale, so I have"
+	line "secretly trained here all my life."
 
-	para "secretly trained"
-	line "here all my life."
-
-	para "As a result, I can"
-	line "now see what"
-	cont "others cannot."
+	para "As a result, I can now see what"
+	line "others cannot."
 
 	para "Just a bit more…"
 
-	para "With a little"
-	line "more, I could see"
+	para "With a little more, I could see a"
+	line "future in which I meet"
 
-	para "a future in which"
-	line "I meet the #mon"
-	cont "of rainbow colors."
+	para "the #mon of rainbow colors."
 
-	para "You're going to"
-	line "help me reach that"
-	cont "level!"
+	para "You're going to help me reach"
+	line "that level!"
 	done
 
 MortyWinLossText:
-	text "I'm not good"
-	line "enough yet…"
+	text "I'm not good enough yet…"
 
-	para "All right. This"
-	line "Badge is yours."
+	para "All right. This Badge is yours."
 	done
 
 MortyText_FogBadgeSpeech:
-	text "By having the Fog"
-	line "Badge, #mon up"
+	text "By having the Fog Badge,"
+	line "#mon up to <LV>50 will obey you."
 
-	para "to <LV>50 will obey"
-	line "you."
+	para "Also,"
 
-	para "Also, #mon that"
-	line "know Surf will be"
+	para "#mon that know Surf will be"
+	line "able to use that move anytime."
 
-	para "able to use that"
-	line "move anytime."
-
-	para "I want you to have"
-	line "this too."
+	para "I want you to have this too."
 	done
 
 
 MortyFightDoneText:
 	text "I see…"
 
-	para "Your journey has"
-	line "taken you to far-"
-	cont "away places."
+	para "Your journey has taken you to"
+	line "faraway places."
 
-	para "And you have wit-"
-	line "nessed much more"
-	cont "than I."
+	para "And you have witnessed much"
+	line "more than I."
 
-	para "I envy you for"
-	line "that…"
+	para "I envy you for that…"
 	done
 
 SageJeffreySeenText:
-	text "I spent the spring"
-	line "with my #mon."
+	text "I spent the spring with"
+	line "my #mon."
 
-	para "Then summer, fall"
-	line "and winter…"
+	para "Then summer, fall and winter…"
 
-	para "Then spring came"
-	line "again. We have"
-
-	para "lived together"
-	line "for a long time."
+	para "Then spring came again. We have"
+	line "lived together for a long time."
 	done
 
 SageJeffreyBeatenText:
-	text "Wins and losses, I"
-	line "experienced both."
+	text "Wins and losses, I experienced"
+	line "both."
 	done
 
 SagePingSeenText:
-	text "Can you inflict"
-	line "any damage on our"
-	cont "#mon?"
+	text "Can you inflict any damage on"
+	line "our #mon?"
 	done
 
 SagePingBeatenText:
@@ -323,11 +286,9 @@ MediumMarthaBeatenText:
 	done
 
 MediumGraceSeenText:
-	text "Stumped by our in-"
-	line "visible floor?"
+	text "Stumped by our invisible floor?"
 
-	para "Defeat me if you"
-	line "want a hint!"
+	para "Defeat me if you want a hint!"
 	done
 
 MediumGraceBeatenText:
@@ -339,17 +300,15 @@ EcruteakGymGuyWinText:
 	text "Whew, <PLAYER>."
 	line "You did great!"
 
-	para "I was cowering in"
-	line "the corner out of"
-	cont "pure terror!"
+	para "I was cowering in the corner out"
+	line "of pure terror!"
 	done
 
 EcruteakGymClosedText:
-	text "Morty, the Gym"
-	line "Leader, is absent."
+	text "Morty, the Gym Leader,"
+	line "is absent."
 
-	para "Sorry, but you'll"
-	line "have to leave."
+	para "Sorry, but you'll have to leave."
 
 	para "Hohohoho."
 	done

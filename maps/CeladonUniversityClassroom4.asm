@@ -69,42 +69,35 @@ CeladonUniversityClassroom4RaymondScript:
 	jumpopenedtext .FinalText
 
 .IntroText1:
-	text "Hey! I'm Raymond!"
-	line "Just call me Ray."
+	text "Hey! I'm Raymond! Just call"
+	line "me Ray."
 
-	para "I'm one of top four"
-	line "trainers at Cela-"
-	cont "don University."
+	para "I'm one of top four trainers at"
+	line "Celadon University."
 
-	para "We're known as the"
-	line "Celadon Four!"
+	para "We're known as the Celadon"
+	line "Four!"
 
-	para "Want to see our"
-	line "skill yourself?"
+	para "Want to see our skill yourself?"
 
-	para "Let's have a match!"
-	line "Unless you're"
-	cont "afraid to lose."
+	para "Let's have a match! Unless"
+	line "you're afraid to lose."
 	done
 
 .IntroText2:
-	text "Hey! I'm Raymond!"
-	line "Just call me Ray."
+	text "Hey! I'm Raymond! Just call"
+	line "me Ray."
 
-	para "I'm one of the"
-	line "Celadon Four!"
+	para "I'm one of the Celadon Four!"
 
-	para "You're looking to"
-	line "fight us all?"
+	para "You're looking to fight us all?"
 
-	para "Let's have a match!"
-	line "Unless you're"
-	cont "afraid to lose."
+	para "Let's have a match! Unless"
+	line "you're afraid to lose."
 	done
 
 .NoBattleText:
-	text "I knew you were"
-	line "scared."
+	text "I knew you were scared."
 	done
 
 .SeenText:
@@ -116,85 +109,68 @@ CeladonUniversityClassroom4RaymondScript:
 	done
 
 .AfterText1:
-	text "How could this be?"
-	line "I'm one of the"
-	cont "Celadon Four!"
+	text "How could this be? I'm one of"
+	line "the Celadon Four!"
 
-	para "I may have lost,"
-	line "but my three pals"
-	cont "will avenge me."
+	para "I may have lost, but my three"
+	line "pals will avenge me."
 
-	para "Go find them"
-	line "yourself!"
+	para "Go find them yourself!"
 	done
 
 .AfterText2:
-	text "You've beaten all"
-	line "of the Celadon"
-	cont "Four?"
+	text "You've beaten all of the"
+	line "Celadon Four?"
 
 	para "No way!"
 
-	para "…Fine. I guess"
-	line "you've earned this."
+	para "…Fine. I guess you've earned"
+	line "this."
 	done
 
 .FinalText:
-	text "If you've conquered"
-	line "the Celadon Four,"
-
-	para "you can bear any"
-	line "burden."
+	text "If you've conquered the Celadon"
+	line "Four, you can bear any burden."
 	done
 
 CeladonUniversityClassroom4CandelaText:
 	text "Hi! I'm Candela."
-	line "I teach #mon"
-	cont "Battling!"
+	line "I teach #mon Battling!"
 
-	para "I'm researching"
-	line "ways to enhance"
+	para "I'm researching ways to enhance"
+	line "#mon's natural power"
 
-	para "#mon's natural"
-	line "power in the pur-"
-	cont "suit of strength."
+	para "in the pursuit of strength."
 	done
 
 CeladonUniversityClassroom4TeacherText:
-	text "Candela? She only"
-	line "teaches during the"
-	cont "day."
+	text "Candela? She only teaches"
+	line "during the day."
 	done
 
 CeladonUniversityClassroom4Bug_catcherText:
-	text "My lecturer said"
-	line "my #mon could"
+	text "My lecturer said my #mon"
+	line "could really battle"
 
-	para "really battle with"
-	line "the best of them."
+	para "with the best of them."
 
-	para "Its potential was"
-	line "the best she'd"
-	cont "ever seen!"
+	para "Its potential was the best she'd"
+	line "ever seen!"
 	done
 
 CeladonUniversityClassroom4FisherText:
-	text "The prof said my"
-	line "#mon was a"
-	cont "wonder!"
+	text "The prof said my #mon was"
+	line "a wonder!"
 
-	para "It's a breath-"
-	line "taking #mon."
+	para "It's a breathtaking #mon."
 	done
 
 CeladonUniversityClassroom4LadyText:
-	text "The professor said"
-	line "my #mon simply"
-	cont "amazed her."
+	text "The professor said my #mon"
+	line "simply amazed her."
 
-	para "I guess it really"
-	line "can accomplish"
-	cont "anything!"
+	para "I guess it really can accomplish"
+	line "anything!"
 	done
 
 CeladonUniversityClassroom4Rich_boyScript:
@@ -211,39 +187,32 @@ CeladonUniversityClassroom4Rich_boyScript:
 	waitendtext
 
 .Text1:
-	text "We're learning"
-	line "about #mon"
-	cont "abilities."
+	text "We're learning about #mon"
+	line "abilities."
 
-	para "Some species can"
-	line "have more than one"
-	cont "ability."
+	para "Some species can have more"
+	line "than one ability."
 
-	para "Use this to switch"
-	line "between them!"
+	para "Use this to switch between"
+	line "them!"
 	done
 
 .Text2:
-	text "There are some"
-	line "rare “hidden"
-	cont "abilities” that"
+	text "There are some rare “hidden"
+	line "abilities”"
 
-	para "an Ability Cap"
-	line "can't change."
+	para "that an Ability Cap can't change."
 
-	para "But! If a #-"
-	line "mon holding an"
+	para "But! If a #mon holding an"
+	line "Ability Cap has an Egg,"
 
-	para "Ability Cap has"
-	line "an Egg, its baby"
-
-	para "might have a"
+	para "its baby might have a"
 	line "hidden ability!"
 	done
 
 CeladonUniversityClassroom4BlackboardText:
-	text "Be aware of these"
-	line "factors in battle:"
+	text "Be aware of these factors"
+	line "in battle:"
 	cont "- Type chart"
 	cont "- Move effects"
 	cont "- Move categories"
@@ -268,24 +237,21 @@ CeladonUniversityClassroom4Bookshelf1:
 	endtext
 
 .Text1:
-	text "This bookcase is"
-	line "a mess!"
+	text "This bookcase is a mess!"
 
-	para "<PLAYER> straight-"
-	line "ened up the books."
+	para "<PLAYER> straightened up"
+	line "the books."
 
 	para "…Oh?"
 	done
 
 .Text2:
-	text "This bookcase is"
-	line "all neat and tidy."
+	text "This bookcase is all neat"
+	line "and tidy."
 	done
 
 CeladonUniversityClassroom4Bookshelf2Text:
-	text "It's a #mon"
-	line "coloring book."
+	text "It's a #mon coloring book."
 
-	para "What's this doing"
-	line "here?"
+	para "What's this doing here?"
 	done

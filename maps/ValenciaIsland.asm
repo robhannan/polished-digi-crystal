@@ -27,16 +27,13 @@ ValenciaIslandFlyPoint:
 	endcallback
 
 ValenciaIslandCooltrainermText:
-	text "A couple of strong"
-	line "trainers live in"
-	cont "that house."
+	text "A couple of strong trainers live"
+	line "in that house."
 
-	para "They're a mother"
-	line "and her daughter…"
-	cont "Or maybe her son?"
+	para "They're a mother and her"
+	line "daughter… Or maybe her son?"
 
-	para "Anyway, they're on"
-	line "vacation now."
+	para "Anyway, they're on vacation now."
 	done
 
 ValenciaIslandYoungsterScript:
@@ -44,15 +41,13 @@ ValenciaIslandYoungsterScript:
 	iftrue_jumptextfaceplayer .Text2
 	jumpthistextfaceplayer
 
-	text "Prof.Ivy is"
-	line "smokin' hot,"
-	cont "don't you think?"
+	text "Prof.Ivy is smokin' hot, don't"
+	line "you think?"
 	done
 
 .Text2:
-	text "You may be cute,"
-	line "but Prof.Ivy is"
-	cont "smokin' hot!"
+	text "You may be cute, but Prof.Ivy is"
+	line "smokin' hot!"
 	done
 
 ValenciaIslandSignText:
@@ -65,8 +60,7 @@ ValenciaIslandSignText:
 ValenciaIslandGoneFishingSignText:
 	text "Gone Fishing"
 
-	para "(On vacation"
-	line "in Alola!)"
+	para "(On vacation in Alola!)"
 	done
 
 ValenciaIslandLockedDoorText:

@@ -19,24 +19,21 @@ MrFujisHouse_MapScriptHeader:
 	pokemon_event  1,  3, WORMMON, SPRITEMOVEDATA_POKEMON, -1, PAL_MON_TAN_BROWN, MrFujisPidgeyText, -1
 
 MrFujisHouseSuperNerdText:
-	text "Mr.Fuji does live"
-	line "here, but he's not"
-	cont "home now."
+	text "Mr.Fuji does live here, but he's"
+	line "not home now."
 
-	para "He might be at the"
-	line "House of Souls."
+	para "He might be at the House"
+	line "of Souls."
 	done
 
 MrFujisHouseLassText:
-	text "Some cold-hearted"
-	line "people stop caring"
-	cont "for their #mon."
+	text "Some cold-hearted people stop"
+	line "caring for their #mon."
 
-	para "Grandpa takes in"
-	line "the poor homeless"
+	para "Grandpa takes in the poor"
+	line "homeless #mon"
 
-	para "#mon and takes"
-	line "care of them."
+	para "and takes care of them."
 	done
 
 MrFujisPsyduckText:

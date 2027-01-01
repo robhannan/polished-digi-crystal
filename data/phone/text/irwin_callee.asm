@@ -23,8 +23,7 @@ IrwinAnswerPhoneNiteText:
 	done
 
 IrwinGreetText:
-	text "Uh, hello."
-	line "<PLAYER>?"
+	text "Uh, hello. <PLAYER>?"
 
 	para "It's your pal,"
 	line ""
@@ -33,8 +32,7 @@ IrwinGreetText:
 	done
 
 IrwinGreetDayText:
-	text "Uh, hello,"
-	line "<PLAYER>?"
+	text "Uh, hello, <PLAYER>?"
 
 	para "It's your buddy"
 	line ""
@@ -43,8 +41,7 @@ IrwinGreetDayText:
 	done
 
 IrwinGreetNiteText:
-	text "Uh, hello,"
-	line "<PLAYER>?"
+	text "Uh, hello, <PLAYER>?"
 
 	para "It's your sidekick"
 	line ""

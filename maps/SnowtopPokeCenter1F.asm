@@ -30,18 +30,13 @@ PokemonJournalProfWillowScript:
 
 	text "#mon Journal"
 
-	para "Special Feature:"
-	line "Prof.Willow!"
+	para "Special Feature: Prof.Willow!"
 
-	para "It's been said that"
-	line "Prof.Willow's dream"
+	para "It's been said that Prof.Willow's"
+	line "dream is to explore uncharted"
 
-	para "is to explore un-"
-	line "charted lands and"
+	para "lands and document"
+	line "undiscovered #mon species"
 
-	para "document undis-"
-	line "covered #mon"
-
-	para "species in their"
-	line "natural habitat."
+	para "in their natural habitat."
 	done

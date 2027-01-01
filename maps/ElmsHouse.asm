@@ -19,55 +19,42 @@ ElmsHouse_MapScriptHeader:
 	object_event  4,  5, SPRITE_CHILD, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, PAL_NPC_BROWN, OBJECTTYPE_COMMAND, jumptextfaceplayer, ElmsSonText, -1
 
 ElmsWifeText:
-	text "Hi, <PLAYER>! My"
-	line "husband's always"
+	text "Hi, <PLAYER>! My husband's"
+	line "always so busy--I hope he's OK."
 
-	para "so busy--I hope"
-	line "he's OK."
+	para "When he's caught up in his"
+	line "#mon research,"
 
-	para "When he's caught"
-	line "up in his #mon"
-
-	para "research, he even"
-	line "forgets to eat."
+	para "he even forgets to eat."
 	done
 
 ElmsSonText:
-	text "When I grow up,"
-	line "I'm going to help"
-	cont "my dad!"
+	text "When I grow up, I'm going to"
+	line "help my dad!"
 
-	para "I'm going to be a"
-	line "great #mon"
-	cont "professor!"
+	para "I'm going to be a great"
+	line "#mon professor!"
 	done
 
 ElmsHouseFridgeText:
-	text "There's some food"
-	line "here. This must be"
-	cont "for #mon."
+	text "There's some food here. This"
+	line "must be for #mon."
 	done
 
 ElmsHousePCText:
-	text "#mon. Where do"
-	line "they come from?"
+	text "#mon. Where do they"
+	line "come from?"
 
-	para "Where are they"
-	line "going?"
+	para "Where are they going?"
 
-	para "Why has no one"
-	line "ever witnessed a"
-	cont "#mon's birth?"
+	para "Why has no one ever witnessed"
+	line "a #mon's birth?"
 
-	para "I want to know! I"
-	line "will dedicate my"
-
-	para "life to the study"
-	line "of #mon!"
+	para "I want to know! I will dedicate"
+	line "my life to the study of #mon!"
 
 	para "…"
 
-	para "It's a part of"
-	line "Prof.Elm's re-"
-	cont "search papers."
+	para "It's a part of Prof.Elm's"
+	line "research papers."
 	done

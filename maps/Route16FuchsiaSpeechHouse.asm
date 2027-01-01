@@ -17,11 +17,8 @@ Route16FuchsiaSpeechHouse_MapScriptHeader:
 	object_event  5,  4, SPRITE_LADY, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, Route16FuchsiaSpeechHouseLadyScript, -1
 
 Route16FuchsiaSpeechHouseSuperNerdText:
-	text "If you cruise down"
-	line "Cycling Road, you"
-
-	para "will end up in"
-	line "Fuchsia City."
+	text "If you cruise down Cycling Road,"
+	line "you will end up in Fuchsia City."
 	done
 
 Route16FuchsiaSpeechHouseLadyScript:
@@ -36,20 +33,16 @@ Route16FuchsiaSpeechHouseLadyScript:
 	jumpthisopenedtext
 
 .Text2:
-	text "The celebrity who"
-	line "lived here…"
+	text "The celebrity who lived here…"
 
-	para "I wonder where"
-	line "she went?"
+	para "I wonder where she went?"
 	done
 
 .Text1:
-	text "The celebrity who"
-	line "used to live here"
+	text "The celebrity who used"
 
-	para "moved away three"
+	para "to live here moved away three"
 	line "years ago."
 
-	para "But she left this"
-	line "item behind."
+	para "But she left this item behind."
 	done

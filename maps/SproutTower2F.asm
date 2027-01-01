@@ -22,40 +22,30 @@ SproutTower2F_MapScriptHeader:
 GenericTrainerSageNico:
 	generictrainer SAGE, NICO, EVENT_BEAT_SAGE_NICO, SageNicoSeenText, SageNicoBeatenText
 
-	text "The flexible pil-"
-	line "lar protects the"
-
-	para "tower, even from"
-	line "earthquakes."
+	text "The flexible pillar protects the"
+	line "tower, even from earthquakes."
 	done
 
 GenericTrainerSageEdmond:
 	generictrainer SAGE, EDMOND, EVENT_BEAT_SAGE_EDMOND, SageEdmondSeenText, SageEdmondBeatenText
 
-	text "I tried to copy"
-	line "Lalamon's"
+	text "I tried to copy Lalamon's gentle"
+	line "movements for battle…"
 
-	para "gentle movements"
-	line "for battle…"
-
-	para "But I didn't train"
-	line "well enough."
+	para "But I didn't train well enough."
 	done
 
 SageNicoSeenText:
-	text "However hard we"
-	line "battle, the tower"
-	cont "will stand strong."
+	text "However hard we battle, the"
+	line "tower will stand strong."
 	done
 
 SageNicoBeatenText:
-	text "I fought hard but"
-	line "I'm too weak."
+	text "I fought hard but I'm too weak."
 	done
 
 SageEdmondSeenText:
-	text "…Sway like leaves"
-	line "in the wind…"
+	text "…Sway like leaves in the wind…"
 	done
 
 SageEdmondBeatenText:
@@ -65,6 +55,5 @@ SageEdmondBeatenText:
 SproutTower2FStatueText:
 	text "A #mon statue…"
 
-	para "It looks very"
-	line "distinguished."
+	para "It looks very distinguished."
 	done

@@ -21,30 +21,21 @@ Route6SaffronGuardScript:
 	iftrue_jumptextfaceplayer Route6SaffronGuardMagnetTrainText
 	jumpthistextfaceplayer
 
-	text "Welcome to Saffron"
-	line "City, home of the"
-	cont "Magnet Train!"
+	text "Welcome to Saffron City, home"
+	line "of the Magnet Train!"
 
-	para "…That's what I'd"
-	line "normally say, but"
+	para "…That's what I'd normally say,"
 
-	para "the Magnet Train"
-	line "isn't running now."
+	para "but the Magnet Train isn't"
+	line "running now."
 
-	para "It's not getting"
-	line "any electricity"
+	para "It's not getting any electricity"
+	line "because there's something wrong"
 
-	para "because there's"
-	line "something wrong"
-
-	para "with the Power"
-	line "Plant."
+	para "with the Power Plant."
 	done
 
 Route6SaffronGuardMagnetTrainText:
-	text "The Magnet Train"
-	line "is the most famous"
-
-	para "thing about Saf-"
-	line "fron."
+	text "The Magnet Train is the most"
+	line "famous thing about Saffron."
 	done

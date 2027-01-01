@@ -1,68 +1,59 @@
 AnthonyMonAteSomeBerriesText:
-	text "The other day, I"
-	line "was watching my"
+	text "The other day, I was watching"
 
-	para ""
+	para "my "
 	text_ram wStringBuffer4
 	text " eat"
 	line "some Berries."
 
-	para "It looked like it"
-	line "was enjoying its"
+	para "It looked like it was enjoying"
+	line "its meal,"
 
-	para "meal, so I decided"
-	line "to try some."
+	para "so I decided to try some."
 
-	para "I'm not sure if"
-	line "people should eat"
+	para "I'm not sure if people should"
+	line "eat that stuff,"
 
-	para "that stuff, but it"
-	line "was delicious!"
+	para "but it was delicious!"
 	done
 
 AnthonyDefeatedMonText:
-	text "Lately, I've been"
-	line "running across"
+	text "Lately, I've been running across"
 
 	para "wild "
 	text_ram wStringBuffer4
 	line "quite often."
 
-	para "They're easily"
-	line "taken care of."
+	para "They're easily taken care of."
 	done
 
 AnthonyLostAMonText:
-	text "Oh yeah, I was"
-	line "battling this"
+	text "Oh yeah, I was battling this"
 
 	para ""
 	text_ram wStringBuffer4
 	text " the"
 	line "other day…"
 
-	para "It took off when I"
-	line "got distracted by"
-	cont "a passing Beauty."
+	para "It took off when I got"
+	line "distracted by a passing Beauty."
 
-	para "Learn from my"
-	line "mistake--always"
+	para "Learn from my mistake--always"
+	line "stay focused"
 
-	para "stay focused on"
-	line "the job at hand!"
+	para "on the job at hand!"
 	done
 
 AnthonyBattleRematchText:
-	text "Come on--let's"
-	line "battle right now!"
+	text "Come on--let's battle right now!"
 
 	para ""
 	text_ram wStringBuffer5
-	text " is"
-	line "where I am."
+	text " is where"
+	line "I am."
 
-	para "Come on down if"
-	line "you feel up to it!"
+	para "Come on down if you feel up"
+	line "to it!"
 	done
 
 AnthonyHangUpText:
@@ -71,48 +62,44 @@ AnthonyHangUpText:
 	done
 
 AnthonySwarmText:
-	text "<PLAYER>! It's"
-	line "mind-blowing!"
+	text "<PLAYER>! It's mind-blowing!"
 
 	para "I took a hike in"
 	line ""
 	text_ram wStringBuffer5
-	cont "yesterday, see?"
+	text " yesterday,"
+	cont "see?"
 
-	para "Well, there were"
-	line "tons of "
+	para "Well, there were tons of"
+	line ""
 	text_ram wStringBuffer4
+	text " around!"
 
-	para "around! You have"
-	line "to see it!"
+	para "You have to see it!"
 
-	para "I get this feeling"
-	line "that "
+	para "I get this feeling that"
+
+	para ""
 	text_ram wStringBuffer4
+	text " may"
+	line "be timid."
 
-	para "may be timid."
-	line "I didn't see any"
-
-	para "where there are"
+	para "I didn't see any where there are"
 	line "strong #mon."
 	done
 
 AnthonyWasntPayingAttentionText:
 	text "Rare #mon?"
 
-	para "Hey, sorry! I was"
-	line "too focused on my"
+	para "Hey, sorry!"
 
-	para "hike, so I wasn't"
-	line "paying attention."
+	para "I was too focused on my hike,"
+	line "so I wasn't paying attention."
 	done
 
 AnthonyReminderText:
-	text "Hello! You haven't"
-	line "forgotten about"
-
-	para "our battle, have"
-	line "you?"
+	text "Hello! You haven't forgotten"
+	line "about our battle, have you?"
 
 	para ""
 	text_ram wStringBuffer5
@@ -121,17 +108,13 @@ AnthonyReminderText:
 	done
 
 AnthonyHurryText:
-	text "Hello? What? Where"
-	line "is Kudamon?"
+	text "Hello? What? Where is"
+	line "Kudamon?"
 
 	para "Dark Cave! Hurry!"
 
-	para "I know I've said"
-	line "it before, but"
+	para "I know I've said it before,"
 
-	para "Kudamon don't"
-	line "appear when there"
-
-	para "are strong #mon"
-	line "around."
+	para "but Kudamon don't appear when"
+	line "there are strong #mon around."
 	done

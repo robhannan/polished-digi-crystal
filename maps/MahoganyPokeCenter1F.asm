@@ -25,50 +25,39 @@ PokemonJournalPryceScript:
 
 	text "#mon Journal"
 
-	para "Special Feature:"
-	line "Leader Pryce!"
+	para "Special Feature: Leader Pryce!"
 
-	para "Pryce's middle name"
-	line "is Willow."
+	para "Pryce's middle name is Willow."
 
-	para "His fighting style"
-	line "is said to be as"
+	para "His fighting style is said to be"
+	line "as flexible"
 
-	para "flexible as a"
-	line "willow tree in"
-	cont "winter, which has"
+	para "as a willow tree in winter,"
 
-	para "earned him the"
-	line "nickname “the"
-	cont "winter trainer”."
+	para "which has earned him the"
+	line "nickname “the winter trainer”."
 	done
 
 MahoganyPokeCenter1FPokefanmText:
-	text "What's this? Team"
-	line "Rocket has come"
-	cont "back?"
+	text "What's this? Team Rocket has"
+	line "come back?"
 
-	para "I saw some men in"
-	line "black at Lake of"
-	cont "Rage…"
+	para "I saw some men in black at Lake"
+	line "of Rage…"
 	done
 
 MahoganyPokeCenter1FYoungsterText:
-	text "I stop my #mon"
-	line "from evolving too"
-	cont "early."
+	text "I stop my #mon from evolving"
+	line "too early."
 
-	para "I make them learn"
-	line "certain moves be-"
-	cont "fore I let them"
-	cont "evolve."
+	para "I make them learn certain moves"
+	line "before I let them evolve."
 	done
 
 MahoganyPokeCenter1FCooltrainerfText:
-	text "#mon do become"
-	line "stronger when they"
+	text "#mon do become stronger"
+	line "when they evolve,"
 
-	para "evolve, but they"
-	line "also learn moves"
-	cont "more slowly."
+	para "but they also learn moves"
+	line "more slowly."
 	done

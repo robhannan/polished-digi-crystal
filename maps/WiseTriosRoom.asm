@@ -73,18 +73,16 @@ TrainerElderGaku:
 	endifjustbattled
 	jumpthistextfaceplayer
 
-	text "Ah, so it is you"
-	line "who claim to have"
+	text "Ah, so it is you who claim to"
+	line "have seen Baihumon,"
 
-	para "seen Baihumon,"
-	line "Entei and Raikou"
-	cont "while they slept?"
+	para "Entei and Raikou while"
+	line "they slept?"
 
 	para "Unbelievable!"
 
-	para "Legend has it that"
-	line "they can't be seen"
-	cont "while they sleep…"
+	para "Legend has it that they can't be"
+	line "seen while they sleep…"
 	done
 
 TrainerElderMasa:
@@ -94,9 +92,8 @@ TrainerElderMasa:
 	endifjustbattled
 	jumpthistextfaceplayer
 
-	text "In the past, there"
-	line "were two nine-tier"
-	cont "towers here."
+	text "In the past, there were two"
+	line "nine-tier towers here."
 
 if DEF(FAITHFUL)
 	para "The Brass Tower,"
@@ -105,23 +102,20 @@ else
 endc
 	line "which was said to"
 
-	para "waken #mon, and"
-	line "the Bell Tower,"
+	para "waken #mon, and the"
+	line "Bell Tower,"
 
-	para "where #mon were"
-	line "said to rest."
+	para "where #mon were said to rest."
 
-	para "The view from the"
-	line "tops of the towers"
+	para "The view from the tops of"
+	line "the towers"
 
-	para "must have been"
-	line "magnificent."
+	para "must have been magnificent."
 
-	para "At the time, an"
-	line "immense, silver-"
+	para "At the time, an immense,"
 
-	para "colored #mon"
-	line "was said to make"
+	para "silver-colored #mon was said"
+	line "to make"
 
 	para "its roost atop the"
 if DEF(FAITHFUL)
@@ -132,23 +126,17 @@ endc
 
 	para "However…"
 
-	para "About 150 years"
-	line "ago, a lightning"
+	para "About 150 years ago, a lightning"
+	line "bolt struck one of the towers."
 
-	para "bolt struck one of"
-	line "the towers."
+	para "It was engulfed in flames that"
+	line "raged for three days."
 
-	para "It was engulfed in"
-	line "flames that raged"
-	cont "for three days."
+	para "A sudden downpour finally put"
+	line "out the blaze."
 
-	para "A sudden downpour"
-	line "finally put out"
-	cont "the blaze."
-
-	para "And that is how"
-	line "the Burned Tower"
-	cont "came to be."
+	para "And that is how the Burned"
+	line "Tower came to be."
 	done
 
 TrainerElderKoji:
@@ -189,105 +177,80 @@ WiseTriosRoomSageAllowsPassageMovement:
 WiseTriosRoomSage1Text:
 	text "Astounding…"
 
-	para "Baihumon, Entei"
-	line "and Raikou have"
-	cont "arisen from their"
-	cont "sleep…"
+	para "Baihumon, Entei and Raikou have"
+	line "arisen from their sleep…"
 
-	para "Is the legend"
-	line "coming true?"
+	para "Is the legend coming true?"
 	done
 
 WiseTriosRoomSage2Text:
-	text "We train at the"
-	line "Burned Tower, but"
+	text "We train at the Burned Tower,"
 
-	para "we've never heard"
-	line "of a hole opening"
+	para "but we've never heard of a hole"
+	line "opening up there before."
 
-	para "up there before."
-	line "It must have been"
-
-	para "deliberately made"
-	line "by someone."
+	para "It must have been deliberately"
+	line "made by someone."
 	done
 
 WiseTriosRoomSage3BlocksExitText:
-	text "Bell Tower may be"
-	line "entered by those"
+	text "Bell Tower may be entered"
 
-	para "bearing Ecruteak's"
+	para "by those bearing Ecruteak's"
 	line "Gym Badge."
 
-	para "However, now that"
-	line "Baihumon, Raikou"
+	para "However, now that Baihumon,"
+	line "Raikou and Entei have arisen,"
 
-	para "and Entei have"
-	line "arisen, I ask you"
-
-	para "to refrain from"
+	para "I ask you to refrain from"
 	line "entering!"
 	done
 
 WiseTriosRoomSage3Text:
 	text "We, the Wise Trio,"
-	line "are the protectors"
 
-	para "of the legendary"
-	line "#mon."
+	para "are the protectors of the"
+	line "legendary #mon."
 	done
 
 ElderGakuSeenText:
-	text "Legend has it that"
-	line "upon the emergence"
+	text "Legend has it that upon the"
+	line "emergence of a trainer"
 
-	para "of a trainer who"
-	line "has the ability to"
+	para "who has the ability to touch the"
+	line "souls of #mon, a #mon will"
 
-	para "touch the souls of"
-	line "#mon, a #mon"
+	para "come forth to put that trainer"
+	line "to test at the Bell Tower."
 
-	para "will come forth to"
-	line "put that trainer"
+	para "The legend has come true!"
 
-	para "to test at the"
-	line "Bell Tower."
+	para "The legendary #mon Baihumon"
+	line "has arrived!"
 
-	para "The legend has"
-	line "come true!"
-
-	para "The legendary"
-	line "#mon Baihumon"
-	cont "has arrived!"
-
-	para "We, the Wise Trio,"
-	line "shall test your"
-
-	para "worthiness to go"
-	line "inside!"
+	para "We, the Wise Trio, shall test"
+	line "your worthiness to go inside!"
 	done
 
 ElderGakuBeatenText:
-	text "Stronger than we"
-	line "thought? Perhaps…"
+	text "Stronger than we thought?"
+	line "Perhaps…"
 	done
 
 ElderMasaSeenText:
-	text "Can you be trusted"
-	line "with the truth?"
+	text "Can you be trusted with"
+	line "the truth?"
 
-	para "I must ascertain"
-	line "your worthiness."
+	para "I must ascertain your"
+	line "worthiness."
 	done
 
 ElderMasaBeatenText:
-	text "…I will tell you"
-	line "the truth…"
+	text "…I will tell you the truth…"
 	done
 
 ElderKojiSeenText:
-	text "Let me see your"
-	line "power!"
+	text "Let me see your power!"
 	done
 
 ElderKojiBeatenText:
@@ -296,42 +259,37 @@ ElderKojiBeatenText:
 	done
 
 SageKojiAfterBattleQuestionText:
-	text "You… Are you the"
-	line "trainer who is"
+	text "You… Are you the trainer who"
+	line "is awaited"
 
-	para "awaited by the"
-	line "legendary #mon?"
+	para "by the legendary #mon?"
 	done
 
 SageKojiAfterBattleSpeechText:
 	text "I see…"
 
-	para "We, the Wise Trio,"
-	line "have been given"
+	para "We, the Wise Trio, have been"
+	line "given the responsibility"
 
-	para "the responsibility"
-	line "of protecting the"
+	para "of protecting the legendary"
+	line "#mon."
 
-	para "legendary #mon."
-	line "We are to allow"
+	para "We are to allow passage only to"
+	line "those people"
 
-	para "passage only to"
-	line "those people who"
+	para "who possess the power and soul"
+	line "of truth."
 
-	para "possess the power"
-	line "and soul of truth."
+	para "Please, do go on and enter the"
+	line "Bell Tower ahead."
 
-	para "Please, do go on"
-	line "and enter the"
-	cont "Bell Tower ahead."
-
-	para "Baihumon will put"
-	line "you to the test."
+	para "Baihumon will put you to"
+	line "the test."
 	done
 
 SageKojiAfterBattleFinalText:
 	text "Please, do go on."
 
-	para "Baihumon will put"
-	line "you to the test."
+	para "Baihumon will put you to"
+	line "the test."
 	done

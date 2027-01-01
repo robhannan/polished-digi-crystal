@@ -72,27 +72,22 @@ OfficermKeithScript:
 GenericTrainerBugManiacLou:
 	generictrainer BUG_MANIAC, LOU, EVENT_BEAT_BUG_MANIAC_LOU, BugManiacLouSeenText, BugManiacLouBeatenText
 
-	text "I used to be just"
-	line "a Bug Catcher,"
-
-	para "but I evolved into"
-	line "a Bug Maniac!"
+	text "I used to be just a Bug Catcher,"
+	line "but I evolved into a Bug Maniac!"
 	done
 
 GenericTrainerSchoolgirlEliza:
 	generictrainer SCHOOLGIRL, ELIZA, EVENT_BEAT_SCHOOLGIRL_ELIZA, SchoolgirlElizaSeenText, SchoolgirlElizaBeatenText
 
 	text "I don't care!"
-	line "I still love"
-	cont "Goblimon."
+	line "I still love Goblimon."
 	done
 
 GenericTrainerSchoolboyJohnny:
 	generictrainer SCHOOLBOY, JOHNNY, EVENT_BEAT_SCHOOLBOY_JOHNNY, SchoolboyJohnnySeenText, SchoolboyJohnnyBeatenText
 
-	text "Yeah, well, I"
-	line "still prefer"
-	cont "Lalamon."
+	text "Yeah, well, I still prefer"
+	line "Lalamon."
 	done
 
 NationalParkGameboyKidScript:
@@ -213,9 +208,8 @@ GenericTrainerPokefanmWilliam:
 	generictrainer POKEFANM, WILLIAM, EVENT_BEAT_POKEFANM_WILLIAM, PokefanmWilliamSeenText, PokefanmWilliamBeatenText
 
 	text "I lost the battle,"
-	line "but my #mon win"
 
-	para "the prize for"
+	para "but my #mon win the prize for"
 	line "being most lovely."
 	done
 
@@ -261,14 +255,12 @@ PokefanfBeverly1Script:
 .NoMarill:
 	jumpthisopenedtext
 
-	text "My friend keeps a"
-	line "Veemon!"
+	text "My friend keeps a Veemon!"
 
-	para "I find them very"
-	line "endearing."
+	para "I find them very endearing."
 
-	para "Oh, I wish for a"
-	line "Veemon of my own…"
+	para "Oh, I wish for a Veemon of"
+	line "my own…"
 	done
 
 .AskNumber1:
@@ -298,57 +290,43 @@ PokefanfBeverly1Script:
 GenericTrainerLassKrise:
 	generictrainer LASS, KRISE, EVENT_BEAT_LASS_KRISE, LassKriseSeenText, LassKriseBeatenText
 
-	text "I thought you were"
-	line "staring at me"
-	cont "because I'm cute!"
+	text "I thought you were staring at"
+	line "me because I'm cute!"
 	done
 
 NationalParkLassText:
-	text "Look! Check out my"
-	line "bag!"
+	text "Look! Check out my bag!"
 
-	para "I pinned my Badges"
-	line "onto it."
+	para "I pinned my Badges onto it."
 	done
 
 NationalParkPokefanFText:
-	text "This is Mail I got"
-	line "from my daughter."
-	cont "It cheers me up."
+	text "This is Mail I got from my"
+	line "daughter. It cheers me up."
 	done
 
 NationalParkTeacher1Text:
-	text "Pay attention,"
-	line "please!"
+	text "Pay attention, please!"
 
-	para "…Oops, I have to"
-	line "quit thinking like"
+	para "…Oops, I have to quit thinking"
+	line "like a teacher all the time."
 
-	para "a teacher all the"
-	line "time."
+	para "You must be a #mon trainer."
 
-	para "You must be a"
-	line "#mon trainer."
-
-	para "Since you're work-"
-	line "ing so hard, I"
-
-	para "want you to have"
-	line "this."
+	para "Since you're working so hard, I"
+	line "want you to have this."
 	done
 
 NationalParkTeacher1Text_GotQuickClaw:
-	text "Let a #mon hold"
-	line "that Quick Claw."
+	text "Let a #mon hold that"
+	line "Quick Claw."
 
-	para "Sometimes it will"
-	line "strike first"
-	cont "during battle."
+	para "Sometimes it will strike first"
+	line "during battle."
 	done
 
 SchoolgirlElizaSeenText:
-	text "Goblimon is just"
-	line "the cutest!"
+	text "Goblimon is just the cutest!"
 
 	para "Don't you agree?"
 	done
@@ -358,8 +336,7 @@ SchoolgirlElizaBeatenText:
 	done
 
 SchoolboyJohnnySeenText:
-	text "Lalamon is just"
-	line "the coolest!"
+	text "Lalamon is just the coolest!"
 
 	para "Aren't I right?"
 	done
@@ -369,37 +346,31 @@ SchoolboyJohnnyBeatenText:
 	done
 
 NationalParkTeacher2Text:
-	text "Those kids should"
-	line "battle inside the"
-	cont "grass."
+	text "Those kids should battle inside"
+	line "the grass."
 
-	para "They're disturbing"
-	line "my quiet walk…"
+	para "They're disturbing my quiet"
+	line "walk…"
 	done
 
 NationalParkPersianText:
-	text "Flamedrmon:"
-	line "Fufushaa!"
+	text "Flamedrmon: Fufushaa!"
 	done
 
 NationalParkGameboyKidText:
-	text "I'm studying my"
-	line "Digivice."
+	text "I'm studying my Digivice."
 
-	para "I want to have one"
-	line "of each #mon."
+	para "I want to have one of"
+	line "each #mon."
 	done
 
 SchoolboyJack1SeenText:
-	text "The world of"
-	line "#mon is deep."
+	text "The world of #mon is deep."
 
-	para "There are still"
-	line "lots of things we"
-	cont "don't know."
+	para "There are still lots of things"
+	line "we don't know."
 
-	para "But I know more"
-	line "than you do!"
+	para "But I know more than you do!"
 	done
 
 SchoolboyJack1BeatenText:
@@ -407,45 +378,37 @@ SchoolboyJack1BeatenText:
 	done
 
 SchoolboyJackTradeMonText:
-	text "There is a lot"
-	line "to learn."
+	text "There is a lot to learn."
 
 	para "For example…"
 
-	para "There are {d:NUM_TMS} kinds"
-	line "of TMs."
+	para "There are {d:NUM_TMS} kinds of TMs."
 
-	para "Traded #mon"
-	line "level up faster."
+	para "Traded #mon level up faster."
 	done
 
 PokefanfBeverly1SeenText:
-	text "My #mon are"
-	line "simply darling."
+	text "My #mon are simply darling."
 
-	para "Let me tell you"
-	line "how proud my"
-	cont "darlings make me."
+	para "Let me tell you how proud my"
+	line "darlings make me."
 	done
 
 PokefanfBeverly1BeatenText:
-	text "I can beat you in"
-	line "pride, but…"
+	text "I can beat you in pride, but…"
 	done
 
 PokefanBeverlyCuteMonText:
-	text "I must say, your"
-	line "#mon are quite"
-	cont "cute, too."
+	text "I must say, your #mon are"
+	line "quite cute, too."
 	done
 
 PokefanmWilliamSeenText:
-	text "We adore our #-"
-	line "mon, even if they"
-	cont "dislike us."
+	text "We adore our #mon, even if"
+	line "they dislike us."
 
-	para "That's what being"
-	line "a fan is about."
+	para "That's what being a fan"
+	line "is about."
 	done
 
 PokefanmWilliamBeatenText:
@@ -454,8 +417,8 @@ PokefanmWilliamBeatenText:
 
 
 LassKriseSeenText:
-	text "Hello? Why are you"
-	line "staring at me?"
+	text "Hello? Why are you staring"
+	line "at me?"
 
 	para "Oh, a battle?"
 	done
@@ -465,9 +428,8 @@ LassKriseBeatenText: ; text > text
 	done
 
 BugManiacLouSeenText:
-	text "Nobody can beat"
-	line "my passion for"
-	cont "bug #mon!"
+	text "Nobody can beat my passion for"
+	line "bug #mon!"
 	done
 
 BugManiacLouBeatenText:
@@ -475,34 +437,27 @@ BugManiacLouBeatenText:
 	done
 
 OfficermKeithSeenText:
-	text "Halt! What are"
-	line "you doing out"
-	cont "this late?"
+	text "Halt! What are you doing out"
+	line "this late?"
 	done
 
 OfficermKeithWinText:
-	text "You know how to"
-	line "defend yourself!"
+	text "You know how to defend"
+	line "yourself!"
 	done
 
 OfficermKeithAfterText:
-	text "The park stays"
-	line "open at night,"
+	text "The park stays open at night,"
 
-	para "because Officers"
-	line "like me keep it"
-	cont "safe!"
+	para "because Officers like me keep"
+	line "it safe!"
 	done
 
 OfficermKeithDaytimeText:
-	text "Enjoying the"
-	line "park, are you?"
+	text "Enjoying the park, are you?"
 
-	para "Always take a"
-	line "#mon with you"
-
-	para "if you go in the"
-	line "tall grass!"
+	para "Always take a #mon with you"
+	line "if you go in the tall grass!"
 	done
 
 NationalParkRelaxationSquareText:
@@ -511,23 +466,18 @@ NationalParkRelaxationSquareText:
 	done
 
 NationalParkBattleNoticeText:
-	text "What is this"
-	line "notice?"
+	text "What is this notice?"
 
-	para "Please battle only"
-	line "in the grass."
+	para "Please battle only in the grass."
 
-	para "National Park"
-	line "Warden's Office"
+	para "National Park Warden's Office"
 	done
 
 NationalParkTrainerTipsText:
 	text "Trainer Tips"
 
-	para "#mon become"
-	line "happier from"
+	para "#mon become happier from"
+	line "haircuts, blessings,"
 
-	para "haircuts, bless-"
-	line "ings, photographs,"
-	cont "and other treats."
+	para "photographs, and other treats."
 	done

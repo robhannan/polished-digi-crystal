@@ -182,48 +182,41 @@ UndergroundRivalBattleScript2:
 	playmusic MUSIC_RIVAL_AFTER
 	jumpthistext
 
-	text "…I don't under-"
-	line "stand…"
+	text "…I don't understand…"
 
-	para "Is what that Lance"
-	line "guy said true?"
+	para "Is what that Lance guy"
+	line "said true?"
 
-	para "That I don't treat"
-	line "#mon properly?"
+	para "That I don't treat #mon"
+	line "properly?"
 
 	para "Love…"
 
 	para "Trust…"
 
-	para "Are they really"
-	line "what I lack?"
+	para "Are they really what I lack?"
 
-	para "Are they keeping"
-	line "me from winning?"
+	para "Are they keeping me from"
+	line "winning?"
 
-	para "I… I just don't"
-	line "understand."
+	para "I… I just don't understand."
 
-	para "But it's not going"
-	line "to end here."
+	para "But it's not going to end here."
 
-	para "Not now. Not"
-	line "because of this."
+	para "Not now. Not because of this."
 
-	para "I won't give up my"
-	line "dream of becoming"
+	para "I won't give up my dream"
+	line "of becoming"
 
-	para "the world's best"
-	line "#mon trainer!"
+	para "the world's best #mon trainer!"
 	done
 
 GenericTrainerGruntM11:
 	generictrainer GRUNTM, 11, EVENT_BEAT_ROCKET_GRUNTM_11, GruntM11SeenText, GruntM11BeatenText
 
 	text "I'm confused too…"
-	line "The green switch"
 
-	para "is the one to"
+	para "The green switch is the one to"
 	line "press last, but…"
 	done
 
@@ -232,50 +225,43 @@ GenericTrainerGruntM25:
 
 	text "All right. A hint!"
 
-	para "You push a color"
-	line "switch, and the"
+	para "You push a color switch,"
 
-	para "shutters around"
-	line "that color will"
-	cont "open or close."
+	para "and the shutters around that"
+	line "color will open or close."
 	done
 	done
 
 GenericTrainerBurglarDuncan:
 	generictrainer BURGLAR, DUNCAN, EVENT_BEAT_BURGLAR_DUNCAN, BurglarDuncanSeenText, BurglarDuncanBeatenText
 
-	text "Steal and sell!"
-	line "That's basic in"
-	cont "crime, kid!"
+	text "Steal and sell! That's basic in"
+	line "crime, kid!"
 	done
 
 GenericTrainerBurglarOrson:
 	generictrainer BURGLAR, ORSON, EVENT_BEAT_BURGLAR_ORSON, BurglarOrsonSeenText, BurglarOrsonBeatenText
 
-	text "Underground Ware-"
-	line "house?"
+	text "Underground Warehouse?"
 
-	para "What do you want"
-	line "to go there for?"
+	para "What do you want to go"
+	line "there for?"
 
-	para "There's nothing"
-	line "down there."
+	para "There's nothing down there."
 	done
 
 GenericTrainerGruntM13:
 	generictrainer GRUNTM, 13, EVENT_BEAT_ROCKET_GRUNTM_13, GruntM13SeenText, GruntM13BeatenText
 
-	text "You must have ice"
-	line "in your veins to"
-	cont "dis Team Rocket."
+	text "You must have ice in your veins"
+	line "to dis Team Rocket."
 	done
 
 GenericTrainerGruntF3:
 	generictrainer GRUNTF, 3, EVENT_BEAT_ROCKET_GRUNTF_3, GruntF3SeenText, GruntF3BeatenText
 
-	text "Go wherever you'd"
-	line "like! Get lost!"
-	cont "See if I care!"
+	text "Go wherever you'd like! Get"
+	line "lost! See if I care!"
 	done
 
 RedSwitchScript:
@@ -339,73 +325,61 @@ UndergroundRivalRetreatMovement:
 UndergroundRivalBeforeText:
 	text "Hold it!"
 
-	para "I saw you, so I"
-	line "tailed you."
+	para "I saw you, so I tailed you."
 
-	para "I don't need you"
-	line "underfoot while I"
+	para "I don't need you underfoot while"
+	line "I take care of Team Rocket."
 
-	para "take care of Team"
-	line "Rocket."
+	para "…Wait a second. You beat me"
+	line "before, didn't you?"
 
-	para "…Wait a second."
-	line "You beat me be-"
-	cont "fore, didn't you?"
+	para "That was just a fluke."
 
-	para "That was just a"
-	line "fluke."
-
-	para "But I repay my"
-	line "debts!"
+	para "But I repay my debts!"
 	done
 
 UndergroundRivalWinText:
 	text "…Why…"
 	line "Why do I lose?"
 
-	para "I've assembled the"
-	line "toughest #mon."
+	para "I've assembled the toughest"
+	line "#mon."
 
-	para "I didn't ease up"
-	line "on the gas."
+	para "I didn't ease up on the gas."
 
 	para "So why do I lose?"
 	done
 
 UndergroundRivalLossText:
-	text "Humph. This is my"
-	line "real power, wimp."
+	text "Humph. This is my real"
+	line "power, wimp."
 
-	para "I'll make Team"
-	line "Rocket history."
+	para "I'll make Team Rocket history."
 
-	para "And I'm going to"
-	line "grind that Lance"
-	cont "under my heels."
+	para "And I'm going to grind that"
+	line "Lance under my heels."
 	done
 
 GruntM11SeenText:
-	text "Open one shutter,"
-	line "another closes."
+	text "Open one shutter, another"
+	line "closes."
 
-	para "Bet you can't get"
-	line "where you want!"
+	para "Bet you can't get where"
+	line "you want!"
 	done
 
 GruntM11BeatenText:
-	text "Drat! I was sunk"
-	line "by indecision!"
+	text "Drat! I was sunk by indecision!"
 	done
 
 GruntM25SeenText:
 	text "Kwahaha!"
 
-	para "Confounded by the"
-	line "shutters, are we?"
+	para "Confounded by the shutters,"
+	line "are we?"
 
-	para "I'll let you in on"
-	line "a secret if you"
-	cont "can beat me!"
+	para "I'll let you in on a secret if you"
+	line "can beat me!"
 	done
 
 GruntM25BeatenText:
@@ -414,8 +388,7 @@ GruntM25BeatenText:
 	done
 
 BurglarDuncanSeenText:
-	text "Fork over your"
-	line "goodies!"
+	text "Fork over your goodies!"
 	done
 
 BurglarDuncanBeatenText:
@@ -423,12 +396,10 @@ BurglarDuncanBeatenText:
 	done
 
 BurglarOrsonSeenText:
-	text "They ditched this"
-	line "project before"
-	cont "they finished."
+	text "They ditched this project before"
+	line "they finished."
 
-	para "I'm searching for"
-	line "leftover loot."
+	para "I'm searching for leftover loot."
 	done
 
 BurglarOrsonBeatenText:
@@ -436,29 +407,24 @@ BurglarOrsonBeatenText:
 	done
 
 GruntM13SeenText:
-	text "I don't care if"
-	line "you're lost."
+	text "I don't care if you're lost."
 
-	para "You show up here,"
-	line "you're nothing but"
-	cont "a victim!"
+	para "You show up here, you're"
+	line "nothing but a victim!"
 	done
 
 GruntM13BeatenText:
-	text "Urk! Yeah, think"
-	line "you're cool, huh?"
+	text "Urk! Yeah, think you're"
+	line "cool, huh?"
 	done
 
 GruntF3SeenText:
-	text "Are you lost? No,"
-	line "you can't be."
+	text "Are you lost? No, you can't be."
 
-	para "You don't have"
-	line "that scared look."
+	para "You don't have that scared look."
 
-	para "I'll give you"
-	line "something to be"
-	cont "scared about!"
+	para "I'll give you something to be"
+	line "scared about!"
 	done
 
 GruntF3BeatenText:
@@ -466,21 +432,17 @@ GruntF3BeatenText:
 	done
 
 SwitchRoomText_RedSwitch:
-	text "Press the red"
-	line "switch?"
+	text "Press the red switch?"
 	done
 
 SwitchRoomText_GreenSwitch:
-	text "Press the green"
-	line "switch?"
+	text "Press the green switch?"
 	done
 
 SwitchRoomText_BlueSwitch:
-	text "Press the blue"
-	line "switch?"
+	text "Press the blue switch?"
 	done
 
 SwitchRoomText_EmergencySwitch:
-	text "Press the emer-"
-	line "gency switch?"
+	text "Press the emergency switch?"
 	done

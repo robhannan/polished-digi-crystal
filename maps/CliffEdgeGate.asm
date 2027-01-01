@@ -38,96 +38,81 @@ ProfOaksAide3Script:
 .Explain
 	jumpthisopenedtext
 
-	text "That Macho Brace"
-	line "helps a #mon"
+	text "That Macho Brace helps a"
+	line "#mon grow more from battling,"
 
-	para "grow more from"
-	line "battling, but"
-	cont "slows it down."
+	para "but slows it down."
 	done
 
 .NoRoom
 	jumpthisopenedtext
 
-	text "Oh! I see you"
-	line "don't have any"
-	cont "room for this."
+	text "Oh! I see you don't have any"
+	line "room for this."
 	done
 
 GenericTrainerGruntM12:
 	generictrainer GRUNTM, 12, EVENT_BEAT_ROCKET_GRUNTM_12, GruntM12SeenText, GruntM12BeatenText
 
-	text "Yellow Forest is"
-	line "full of rare"
-	cont "#mon."
+	text "Yellow Forest is full of"
+	line "rare #mon."
 
-	para "We're nabbing them"
-	line "all for ourselves!"
+	para "We're nabbing them all"
+	line "for ourselves!"
 	done
 
 CliffEdgeGateReceptionistText:
-	text "Yellow Forest is"
-	line "this way!"
+	text "Yellow Forest is this way!"
 
-	para "It's a popular"
-	line "tourist sight!"
+	para "It's a popular tourist sight!"
 	done
 
 ProfOaksAide3HiText:
-	text "Hello there! I'm"
-	line "Prof.Oak's aide."
+	text "Hello there! I'm Prof.Oak's aide."
 
-	para "If you caught 45"
-	line "kinds of #mon,"
+	para "If you caught 45 kinds"
+	line "of #mon,"
 
-	para "I'm supposed to"
-	line "give you an item."
+	para "I'm supposed to give you"
+	line "an item."
 
-	para "So, <PLAYER>,"
-	line "have you caught"
-
-	para "at least 45 kinds"
-	line "of #mon?"
+	para "So, <PLAYER>, have you caught"
+	line "at least 45 kinds of #mon?"
 	done
 
 ProfOaksAide3UhOhText:
 	text "Let's see…"
-	line "Uh-oh! You've only"
+	line "Uh-oh!"
 
-	para "caught "
+	para "You've only caught "
 	text_decimal wTempDexOwn, 2, 3
 	text " kinds"
 	line "of #mon."
 
-	para "Come back and see"
-	line "me when you catch"
-	cont "45 kinds."
+	para "Come back and see me when you"
+	line "catch 45 kinds."
 	done
 
 ProfOaksAide3HereYouGoText:
 	text "Let's see…"
-	line "Great job! You've"
+	line "Great job!"
 
-	para "caught "
+	para "You've caught "
 	text_decimal wTempDexOwn, 2, 3
 	text " kinds"
 	line "of #mon."
 
-	para "Congratulations!"
-	line "Here you go!"
+	para "Congratulations! Here you go!"
 	done
 
 
 
 GruntM12SeenText:
-	text "You're curious"
-	line "about our plans?"
+	text "You're curious about our plans?"
 
-	para "Beat me and I'll"
-	line "tell you!"
+	para "Beat me and I'll tell you!"
 	done
 
 GruntM12BeatenText:
-	text "You were supposed"
-	line "to lose!"
+	text "You were supposed to lose!"
 	done

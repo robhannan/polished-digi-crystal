@@ -126,66 +126,52 @@ AzaleaTownRivalBattleTrigger2:
 	end
 
 .SeenText:
-	text "…Tell me some-"
-	line "thing."
+	text "…Tell me something."
 
-	para "Is it true that"
-	line "Team Rocket has"
-	cont "returned?"
+	para "Is it true that Team Rocket"
+	line "has returned?"
 
-	para "What? You beat"
-	line "them? Hah! Quit"
-	cont "lying."
+	para "What? You beat them? Hah!"
+	line "Quit lying."
 
-	para "You're not joking?"
-	line "Then let's see how"
-	cont "good you are."
+	para "You're not joking? Then let's"
+	line "see how good you are."
 	done
 
 .WinText:
-	text "…Humph! Useless"
-	line "#mon!"
+	text "…Humph! Useless #mon!"
 
-	para "Listen, you. You"
-	line "only won because"
-
-	para "my #mon were"
-	line "weak."
+	para "Listen, you. You only won"
+	line "because my #mon were weak."
 	done
 
 .LossText:
-	text "…Humph! I knew"
-	line "you were lying."
+	text "…Humph! I knew you were lying."
 	done
 
 .AfterText:
 	text "I hate the weak."
 
-	para "#mon, trainers."
-	line "It doesn't matter"
-	cont "who or what."
+	para "#mon, trainers. It doesn't"
+	line "matter who or what."
 
-	para "I'm going to be"
-	line "strong and wipe"
-	cont "out the weak."
+	para "I'm going to be strong and wipe"
+	line "out the weak."
 
-	para "That goes for Team"
-	line "Rocket too."
+	para "That goes for Team Rocket too."
 
-	para "They act big and"
-	line "tough in a group."
+	para "They act big and tough in"
+	line "a group."
 
-	para "But get them"
-	line "alone, and they're"
-	cont "weak."
+	para "But get them alone, and"
+	line "they're weak."
 
 	para "I hate them all."
 
-	para "You stay out of my"
-	line "way. A weakling"
+	para "You stay out of my way."
 
-	para "like you is only a"
-	line "distraction."
+	para "A weakling like you is only"
+	line "a distraction."
 	done
 
 .ApproachMovement:
@@ -207,16 +193,15 @@ AzaleaTown_CelebiTrigger:
 	applymovement PLAYER, .WalkOutOfKurtsHouseMovement
 	opentext
 	writethistext
-		text "Ilex Forest is"
-		line "restless!"
+		text "Ilex Forest is restless!"
 
 		para "What is going on?"
 		done
 	promptbutton
 	turnobject AZALEATOWN_KURT, RIGHT
 	writethistext
-		text "<PLAYER>, here's"
-		line "your GS Ball back!"
+		text "<PLAYER>, here's your GS"
+		line "Ball back!"
 		done
 	promptbutton
 	writetext AzaleaTownKurtText
@@ -238,10 +223,10 @@ AzaleaTown_CelebiTrigger:
 
 AzaleaTownSignText:
 	text "Azalea Town"
-	line "Where People and"
+	line "Where People"
 
-	para "#mon Live in"
-	line "Happy Harmony"
+	para "and #mon Live in Happy"
+	line "Harmony"
 	done
 
 KurtsHouseSignText:
@@ -249,30 +234,26 @@ KurtsHouseSignText:
 	done
 
 AzaleaGymSignText:
-	text "Azalea Town"
-	line "#mon Gym"
-	cont "Leader: Bugsy"
+	text "Azalea Town #mon Gym"
+	line "Leader: Bugsy"
 
 	para "The Walking"
-	line "Bug #mon"
-	cont "Encyclopedia"
+	line "Bug #mon Encyclopedia"
 	done
 
 SlowpokeWellSignText:
 	text "Slowpoke Well"
 
-	para "Also known as the"
-	line "Rainmaker Well."
+	para "Also known as the Rainmaker"
+	line "Well."
 
-	para "Locals believe"
-	line "that an Otamamon's"
-	cont "yawn summons rain."
+	para "Locals believe that an"
+	line "Otamamon's yawn summons rain."
 
-	para "Records show that"
-	line "an Otamamon's yawn"
+	para "Records show that an"
+	line "Otamamon's yawn ended"
 
-	para "ended a drought"
-	line "400 years ago."
+	para "a drought 400 years ago."
 	done
 
 CharcoalKilnSignText:
@@ -282,22 +263,17 @@ CharcoalKilnSignText:
 AzaleaTownIlexForestSignText:
 	text "Ilex Forest"
 
-	para "Enter through the"
-	line "gate."
+	para "Enter through the gate."
 	done
 
 AzaleaTownAdvancedTipsSignText:
 	text "Advanced Tips!"
 
-	para "The Switch battle"
-	line "style lets you"
+	para "The Switch battle style lets you"
+	line "know which #mon an opponent"
 
-	para "know which #-"
-	line "mon an opponent is"
-	cont "about to send out,"
-
-	para "but the Predict"
-	line "style does not!"
+	para "is about to send out, but the"
+	line "Predict style does not!"
 	done
 
 AzaleaTownGrampsScript:
@@ -305,24 +281,18 @@ AzaleaTownGrampsScript:
 	iftrue_jumptextfaceplayer .Text2
 	jumpthistextfaceplayer
 
-	text "The Otamamon have"
-	line "disappeared from"
-	cont "town…"
+	text "The Otamamon have disappeared"
+	line "from town…"
 
-	para "I heard their"
-	line "Tails are being"
-	cont "sold somewhere."
+	para "I heard their Tails are being"
+	line "sold somewhere."
 	done
 
 .Text2:
-	text "The Otamamon have"
-	line "returned."
+	text "The Otamamon have returned."
 
-	para "Knowing them, they"
-	line "could've just been"
-
-	para "goofing off some-"
-	line "where."
+	para "Knowing them, they could've just"
+	line "been goofing off somewhere."
 	done
 
 AzaleaTownTeacherScript:
@@ -339,39 +309,32 @@ AzaleaTownTeacherScript:
 	jumpthisopenedtext
 
 .Text2:
-	text "He has changed,"
-	line "but he'll always be"
-
-	para "my little Wooster"
-	line "to me."
+	text "He has changed, but he'll always"
+	line "be my little Wooster to me."
 	done
 
 .Text1:
-	text "It hasn't rained"
-	line "since the"
-	cont "Otamamon vanished."
+	text "It hasn't rained since the"
+	line "Otamamon vanished."
 
-	para "My poor Wooster"
-	line "can't thrive in"
-	cont "this weather…"
+	para "My poor Wooster can't thrive in"
+	line "this weather…"
 	done
 
 .Text3:
-	text "In a sudden down-"
-	line "pour, my Wooster"
-	cont "evolved!"
+	text "In a sudden downpour, my"
+	line "Wooster evolved!"
 
-	para "Oh? You brought"
-	line "the Otamamon back?"
+	para "Oh? You brought the Otamamon"
+	line "back?"
 
-	para "They brought the"
-	line "rain with them!"
+	para "They brought the rain"
+	line "with them!"
 
-	para "Thank you so"
-	line "much!"
+	para "Thank you so much!"
 
-	para "Please take this,"
-	line "you deserve it!"
+	para "Please take this, you deserve"
+	line "it!"
 	done
 
 AzaleaTownWoosterText:
@@ -379,37 +342,29 @@ AzaleaTownWoosterText:
 	done
 
 AzaleaTownYoungsterText:
-	text "Cut through Azalea"
-	line "and you'll be in"
-	cont "Ilex Forest."
+	text "Cut through Azalea and you'll be"
+	line "in Ilex Forest."
 
-	para "But these skinny"
-	line "trees make it"
+	para "But these skinny trees make it"
+	line "impossible to get through."
 
-	para "impossible to get"
-	line "through."
-
-	para "The Charcoal Man's"
-	line "#mon can Cut"
-	cont "down trees."
+	para "The Charcoal Man's #mon can"
+	line "Cut down trees."
 	done
 
 AzaleaTownRocket1Text:
-	text "It's unsafe to go"
-	line "in there, so I'm"
-	cont "standing guard."
+	text "It's unsafe to go in there, so"
+	line "I'm standing guard."
 
-	para "Aren't I a good"
-	line "Samaritan?"
+	para "Aren't I a good Samaritan?"
 	done
 
 AzaleaTownRocket2Text:
 	text "Do you know about"
-	line "OtamamonTail? I"
-	cont "heard it's tasty!"
+	line "OtamamonTail? I heard"
+	cont "it's tasty!"
 
-	para "Aren't you glad I"
-	line "told you that?"
+	para "Aren't you glad I told you that?"
 	done
 
 AzaleaTownSlowpokeScript:
@@ -432,7 +387,6 @@ AzaleaTownKurtScript:
 	end
 
 AzaleaTownKurtText:
-	text "Could you go see"
-	line "why Ilex Forest is"
-	cont "so restless?"
+	text "Could you go see why Ilex"
+	line "Forest is so restless?"
 	done

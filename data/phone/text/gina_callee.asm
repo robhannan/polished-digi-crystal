@@ -42,8 +42,8 @@ GinaGreetDayText:
 
 	para "It's "
 	text_ram wStringBuffer3
-	text ". Is"
-	line "this a bad time?"
+	text ". Is this"
+	line "a bad time?"
 	done
 
 GinaGreetNiteText:
@@ -51,16 +51,15 @@ GinaGreetNiteText:
 
 	para "It's "
 	text_ram wStringBuffer3
-	text "."
-	line "Got time to chat?"
+	text ". Got"
+	line "time to chat?"
 	done
 
 GinaGenericText:
-	text "Are your #mon"
-	line "still tough?"
+	text "Are your #mon still tough?"
 
-	para "I train every day"
-	line "with "
+	para "I train every day with"
+	line ""
 	text_ram wStringBuffer4
 	text "."
 	done

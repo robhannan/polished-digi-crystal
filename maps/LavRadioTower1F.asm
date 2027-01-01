@@ -47,10 +47,9 @@ LavRadioTower1FGentlemanScript:
 
 .GotExpnCardText:
 	text "With that thing,"
-	line "you can tune into"
 
-	para "the radio programs"
-	line "here in Kanto."
+	para "you can tune into the radio"
+	line "programs here in Kanto."
 
 	para "Gahahahaha!"
 	done
@@ -58,36 +57,32 @@ LavRadioTower1FGentlemanScript:
 .OffTheAirText:
 	text "Oh, no, no, no!"
 
-	para "We've been off the"
-	line "air ever since the"
+	para "We've been off the air"
+	line "ever since"
 
-	para "Power Plant shut"
-	line "down."
+	para "the Power Plant shut down."
 
-	para "All my efforts to"
-	line "start this station"
+	para "All my efforts to start this"
+	line "station would be wasted"
 
-	para "would be wasted if"
-	line "I can't broadcast."
+	para "if I can't broadcast."
 
 	para "I'll be ruined!"
 	done
 
 .ReturnedMachinePartText:
-	text "Ah! So you're the"
-	line "<PLAYER> who solved"
+	text "Ah! So you're the <PLAYER>"
 
-	para "the Power Plant's"
+	para "who solved the Power Plant's"
 	line "problem?"
 
-	para "Thanks to you, I"
-	line "never lost my job."
+	para "Thanks to you, I never lost"
+	line "my job."
 
-	para "I tell you, you're"
-	line "a real lifesaver!"
+	para "I tell you, you're a real"
+	line "lifesaver!"
 
-	para "Please take this"
-	line "as my thanks."
+	para "Please take this as my thanks."
 	done
 
 LavRadioTower1FSuperNerd2Script:
@@ -97,73 +92,57 @@ LavRadioTower1FSuperNerd2Script:
 
 	text "Hey there!"
 
-	para "I am the super"
-	line "Music Director!"
+	para "I am the super Music Director!"
 
-	para "Huh? Your"
-	line "D-Terminal can't"
-	cont "tune into my"
+	para "Huh? Your D-Terminal can't tune"
+	line "into my music programs."
 
-	para "music programs."
-	line "How unfortunate!"
+	para "How unfortunate!"
 
-	para "If you get a Expn."
-	line "Card upgrade, you"
+	para "If you get a Expn. Card"
+	line "upgrade, you can tune in."
 
-	para "can tune in. You'd"
-	line "better get one!"
+	para "You'd better get one!"
 	done
 
 LavRadioTower1FReceptionistText:
 	text "Welcome!"
-	line "Feel free to look"
 
-	para "around anywhere on"
-	line "this floor."
+	para "Feel free to look around"
+	line "anywhere on this floor."
 	done
 
 LavRadioTower1FOfficerText:
-	text "Sorry, but you can"
-	line "only tour the"
-	cont "ground floor."
+	text "Sorry, but you can only tour the"
+	line "ground floor."
 
-	para "Ever since Johto's"
-	line "Radio Tower was"
+	para "Ever since Johto's Radio Tower"
+	line "was taken over"
 
-	para "taken over by a"
-	line "criminal gang, we"
-
-	para "have had to step"
-	line "up our security."
+	para "by a criminal gang, we have had"
+	line "to step up our security."
 	done
 
 LavRadioTower1FSuperNerd1Text:
-	text "Many people are"
-	line "hard at work here"
+	text "Many people are hard at work"
+	line "here in the Radio Tower."
 
-	para "in the Radio"
-	line "Tower."
-
-	para "They must be doing"
-	line "their best to put"
-	cont "on good shows."
+	para "They must be doing their best"
+	line "to put on good shows."
 	done
 
 LavRadioTower1FSuperNerd2Text_GotExpnCard:
 	text "Hey there!"
 
-	para "I am the super"
-	line "Music Director!"
+	para "I am the super Music Director!"
 
-	para "I'm responsible"
-	line "for the gorgeous"
+	para "I'm responsible for the"
+	line "gorgeous melodies"
 
-	para "melodies that go"
-	line "out over the air."
+	para "that go out over the air."
 
-	para "Don't be square."
-	line "Grab your music"
-	cont "off the air!"
+	para "Don't be square. Grab your music"
+	line "off the air!"
 	done
 
 LavRadioTower1FDirectoryText:
@@ -173,24 +152,21 @@ LavRadioTower1FDirectoryText:
 	para "3F Personnel"
 	line "4F Production"
 
-	para "5F Director's"
-	line "   Office"
+	para "5F Director's Office"
 	done
 
 LavRadioTower1FPokeFluteSignText:
-	text "Perk Up #mon"
-	line "with Mellow Sounds"
+	text "Perk Up #mon with Mellow"
+	line "Sounds"
 
-	para "of the # Flute"
-	line "on Channel 20"
+	para "of the # Flute on Channel 20"
 	done
 
 ; TODO: use this text
 LavRadioTower1FReferenceLibraryText:
-	text "Wow! A full rack"
-	line "of #mon CDs and"
-	cont "videos."
+	text "Wow! A full rack of #mon CDs"
+	line "and videos."
 
-	para "This must be the"
-	line "reference library."
+	para "This must be the reference"
+	line "library."
 	done

@@ -193,8 +193,7 @@ DayCareMovementData_LyraLeaves:
 DayCareLyraHelloText:
 	text "Lyra: Grandma!"
 
-	para "Let me introduce"
-	line "my friend."
+	para "Let me introduce my friend."
 
 	para "This is <PLAYER>!"
 
@@ -209,14 +208,11 @@ DayCareLyraHelloText:
 	done
 
 DayCareLyraProtestText:
-	text "Lyra: What?"
-	line "Grandma…!"
+	text "Lyra: What? Grandma…!"
 
-	para "What are you"
-	line "talking about?"
+	para "What are you talking about?"
 
-	para "<PLAYER> just"
-	line "lives nearby…"
+	para "<PLAYER> just lives nearby…"
 
 	para "Grandma: Hahaha."
 	line "I know, I know."
@@ -226,125 +222,98 @@ DayCareLyraProtestText:
 	text_ram wStringBuffer4
 	text "'s talented."
 
-	para "Right, <PLAYER>?"
-	line "Come and see us"
-	cont "any time!"
+	para "Right, <PLAYER>? Come and see"
+	line "us any time!"
 	done
 
 DayCareLyraGoodbyeText:
-	text "Lyra: Well, I'd"
-	line "better go now…"
-	cont "See ya!"
+	text "Lyra: Well, I'd better go now…"
+	line "See ya!"
 	done
 
 DayCareLyraForgotText:
 	text "Lyra: Oh!"
 	line "I almost forgot!"
 
-	para "Here! This is my"
-	line "D-Terminal number!"
+	para "Here! This is my D-Terminal"
+	line "number!"
 	done
 
 GotLyrasNumberText:
-	text "<PLAYER> got Lyra's"
-	line "phone number."
+	text "<PLAYER> got Lyra's phone"
+	line "number."
 	done
 
 DayCareLyraHasInfoText:
-	text "Call me any time"
-	line "you want!"
+	text "Call me any time you want!"
 
-	para "Grandma and Grand-"
-	line "pa taught me a lot"
+	para "Grandma and Grandpa taught me"
+	line "a lot about raising #mon,"
 
-	para "about raising"
-	line "#mon, and I'd"
-
-	para "like to share it"
-	line "with you."
+	para "and I'd like to share it with you."
 	done
 
 DayCareLyraEmbarassedText:
 	text "Lyra: Grandma!"
 
-	para "Don't you say"
-	line "anything."
+	para "Don't you say anything."
 
-	para "We're both train-"
-	line "ers, and we're"
+	para "We're both trainers,"
 
-	para "supposed to ex-"
-	line "change numbers."
-	cont "That's all."
+	para "and we're supposed to exchange"
+	line "numbers. That's all."
 	done
 
 Text_GrampsLookingForYou:
-	text "Gramps was looking"
-	line "for you."
+	text "Gramps was looking for you."
 	done
 
 DayCareManText_GiveOddEgg:
-	text "I'm the Day-Care"
-	line "Man."
+	text "I'm the Day-Care Man."
 
-	para "Do you know about"
-	line "Eggs?"
+	para "Do you know about Eggs?"
 
-	para "I was raising"
-	line "#mon with my"
-	cont "wife, you see."
+	para "I was raising #mon with my"
+	line "wife, you see."
 
-	para "We were shocked to"
-	line "find an Egg!"
+	para "We were shocked to find an Egg!"
 
-	para "How incredible is"
-	line "that?"
+	para "How incredible is that?"
 
-	para "Well, wouldn't you"
-	line "like this Egg?"
+	para "Well, wouldn't you like this Egg?"
 
-	para "Then fine, this is"
-	line "yours to keep!"
+	para "Then fine, this is yours"
+	line "to keep!"
 	done
 
 DayCareText_GotOddEgg:
-	text "<PLAYER> received"
-	line "the Odd Egg!"
+	text "<PLAYER> received the Odd Egg!"
 	done
 
 DayCareText_DescribeOddEgg:
-	text "I found that when"
-	line "I was caring for"
+	text "I found that when I was caring"
+	line "for someone's #mon before."
 
-	para "someone's #mon"
-	line "before."
-
-	para "But the trainer"
-	line "didn't want the"
-
-	para "Egg, so I'd kept"
-	line "it around."
+	para "But the trainer didn't want the"
+	line "Egg, so I'd kept it around."
 	done
 
 DayCareLadyText_GiveLyrasEgg:
 	text "Hello, dear."
 
-	para "Lyra told me this"
-	line "Egg was a gift for"
-	cont "you. Here you go!"
+	para "Lyra told me this Egg was a gift"
+	line "for you. Here you go!"
 	done
 
 DayCareLadyText_DescribeLyrasEgg:
-	text "That Egg came from"
-	line "her first #mon."
+	text "That Egg came from her"
+	line "first #mon."
 
-	para "She must really"
-	line "trust you as a"
-	cont "trainer."
+	para "She must really trust you as"
+	line "a trainer."
 	done
 
 DayCareText_PartyAndBoxFull:
-	text "You have no room"
-	line "for this, even in"
-	cont "your Box."
+	text "You have no room for this, even"
+	line "in your Box."
 	done

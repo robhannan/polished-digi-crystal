@@ -31,15 +31,13 @@ CeladonUniversityWestwoodsOfficeChildScript:
 	jumpthisopenedtext
 
 .Text2:
-	text "I'll just buy some"
-	line "ramen in the cafe-"
-	cont "teria."
+	text "I'll just buy some ramen in"
+	line "the cafeteria."
 	done
 
 .Text1:
-	text "I was told there"
-	line "would be free"
-	cont "pizza here!"
+	text "I was told there would be free"
+	line "pizza here!"
 
 	para "Where is it?"
 
@@ -53,47 +51,39 @@ else
 	cont "Cakes of Rage."
 endc
 
-	para "You can have this"
-	line "one."
+	para "You can have this one."
 	done
 
 CeladonUniversityWestwoodsOfficeBookText:
 	text "Dear Diary,"
 
-	para "My work compiling"
-	line "entries for the"
+	para "My work compiling entries"
 
-	para "Digivice continues"
-	line "to be well-recei-"
-	cont "ved."
+	para "for the Digivice continues to"
+	line "be well-received."
 
-	para "Proof that one"
-	line "does not always"
+	para "Proof that one does not"
+	line "always need"
 
-	para "need to leave the"
-	line "office to succeed!"
+	para "to leave the office to succeed!"
 
-	para "Using reports sub-"
-	line "mitted by others"
+	para "Using reports submitted"
 
-	para "gets the job done"
+	para "by others gets the job done"
 	line "just fine."
 	done
 
 CeladonUniversityWestwoodsOfficeSignpost1Text:
-	text "It's a portrait of"
-	line "Westwood I."
+	text "It's a portrait of Westwood I."
 	done
 
 CeladonUniversityWestwoodsOfficeSignpost2Text:
-	text "It's a portrait of"
-	line "Westwood III."
+	text "It's a portrait of Westwood III."
 	done
 
 CeladonUniversityWestwoodsOfficeBookshelfText:
-	text "The Complete Works"
-	line "of Prof.Westwood."
+	text "The Complete Works of"
+	line "Prof.Westwood."
 
-	para "…Might give that"
-	line "one a miss."
+	para "…Might give that one a miss."
 	done

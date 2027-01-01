@@ -17,24 +17,18 @@ PewterMart_MapScriptHeader:
 	object_event  6,  6, SPRITE_POKEMANIAC, SPRITEMOVEDATA_SPINRANDOM_SLOW, 0, 0, -1, PAL_NPC_RED, OBJECTTYPE_COMMAND, jumptextfaceplayer, PewterMartSuperNerdText, -1
 
 PewterMartYoungsterText:
-	text "Hi! Check out my"
-	line "Gyarados!"
+	text "Hi! Check out my Gyarados!"
 
-	para "I raised it from a"
-	line "Swimmon. I can't"
+	para "I raised it from a Swimmon."
 
-	para "believe how strong"
-	line "it has become."
+	para "I can't believe how strong it"
+	line "has become."
 	done
 
 PewterMartSuperNerdText:
-	text "There once was a"
-	line "weird old man who"
-	cont "sold Swimmon."
+	text "There once was a weird old man"
+	line "who sold Swimmon."
 
-	para "He was saying the"
-	line "Swimmon from the"
-
-	para "Lake of Rage were"
-	line "excellent."
+	para "He was saying the Swimmon from"
+	line "the Lake of Rage were excellent."
 	done

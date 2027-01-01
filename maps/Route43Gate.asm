@@ -183,49 +183,37 @@ Rocket2Script_LetsYouPassNorth:
 	step_end
 
 RocketText_TollFee:
-	text "Hold it there,"
-	line "kiddo!"
+	text "Hold it there, kiddo!"
 
-	para "The toll is ¥{d:ROUTE43GATE_TOLL}"
-	line "to go through."
+	para "The toll is ¥{d:ROUTE43GATE_TOLL} to go through."
 	done
 
 RocketText_ThankYou:
-	text "Thank you very"
-	line "much!"
+	text "Thank you very much!"
 	done
 
 RocketText_AllYouGot:
-	text "Then pay what you"
-	line "have, please."
+	text "Then pay what you have, please."
 	done
 
 RocketText_MakingABundle:
-	text "He-he-he. We're"
-	line "making a bundle."
+	text "He-he-he. We're making a bundle."
 
-	para "Everyone wants to"
-	line "see what's going"
-
-	para "on up at Lake of"
-	line "Rage."
+	para "Everyone wants to see what's"
+	line "going on up at Lake of Rage."
 	done
 
 OfficerText_FoundTM:
-	text "I got chased from"
-	line "my post by these"
-	cont "thugs in black."
+	text "I got chased from my post by"
+	line "these thugs in black."
 
-	para "They left this"
-	line "behind."
+	para "They left this behind."
 
-	para "It makes me uncom-"
-	line "fortable. Could"
-	cont "you take it away?"
+	para "It makes me uncomfortable."
+	line "Could you take it away?"
 	done
 
 OfficerText_AvoidGrass:
-	text "Use this gate to"
-	line "avoid walking in"
-	cont "the grass."
+	text "Use this gate to avoid walking"
+	line "in the grass."
 	done

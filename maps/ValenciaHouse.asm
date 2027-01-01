@@ -15,10 +15,8 @@ ValenciaHouse_MapScriptHeader:
 	object_event  2,  3, SPRITE_CUTE_GIRL, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, PAL_NPC_RED, OBJECTTYPE_COMMAND, jumptextfaceplayer, ValenciaHouseLassText, -1
 
 ValenciaHouseLassText:
-	text "Prof.Ivy is really"
-	line "cool!"
+	text "Prof.Ivy is really cool!"
 
-	para "She helped my"
-	line "#mon when they"
-	cont "were sick!"
+	para "She helped my #mon when"
+	line "they were sick!"
 	done

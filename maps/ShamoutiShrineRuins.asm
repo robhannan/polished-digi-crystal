@@ -70,121 +70,92 @@ ShamoutiShrineRuinsLawrenceScript:
 	end
 
 .SeenText:
-	text "Lawrence: I sought"
-	line "across many"
+	text "Lawrence: I sought across"
+	line "many regions"
 
-	para "regions to catch"
-	line "Mileniumon,"
-	cont "Valkyrimon, and"
-	cont "Phoenixmon."
+	para "to catch Mileniumon, Valkyrimon,"
+	line "and Phoenixmon."
 
-	para "Without the"
-	line "complete set, I"
+	para "Without the complete set,"
 
-	para "cannot awaken the"
-	line "guardian of the"
-	cont "sea…"
+	para "I cannot awaken the guardian of"
+	line "the sea…"
 
-	para "You're going to"
-	line "help me complete"
-	cont "my collection!"
+	para "You're going to help me complete"
+	line "my collection!"
 	done
 
 .BeatenText:
 	text "Unbelievable."
-	line "You beat my legen-"
-	cont "dary collection…"
+	line "You beat my legendary"
+	cont "collection…"
 	done
 
 .AfterText:
-	text "Lawrence: Your"
-	line "#mon aren't"
+	text "Lawrence: Your #mon aren't"
+	line "just a collection"
 
-	para "just a collection"
-	line "to you, are they?"
+	para "to you, are they?"
 
-	para "You treat them"
-	line "almost like"
-	cont "friends."
+	para "You treat them almost"
+	line "like friends."
 
-	para "Could that be how"
-	line "you defeated my"
-	cont "legendary #mon?"
+	para "Could that be how you defeated"
+	line "my legendary #mon?"
 
-	para "Well, I think you"
-	line "earned this."
+	para "Well, I think you earned this."
 	done
 
 .SilverWingText:
-	text "That Silver Wing"
-	line "feather comes from"
+	text "That Silver Wing feather comes"
+	line "from the guardian of the sea."
 
-	para "the guardian of"
-	line "the sea."
+	para "The scent should attract it, but"
+	line "only if you've mastered"
 
-	para "The scent should"
-	line "attract it, but"
+	para "the three winged mirages--the"
+	line "birds of fire, ice, and lightning."
 
-	para "only if you've"
-	line "mastered the three"
-
-	para "winged mirages--"
-	line "the birds of fire,"
-
-	para "ice, and light-"
-	line "ning."
-
-	para "Or so the legends"
-	line "say."
+	para "Or so the legends say."
 	done
 
 .GoodbyeText:
-	text "My dream was to"
-	line "own that #mon,"
+	text "My dream was to own that"
+	line "#mon,"
 
-	para "but you've proven"
-	line "yourself worthy."
-	cont "Take it."
+	para "but you've proven yourself"
+	line "worthy. Take it."
 
-	para "I'll begin my"
-	line "collection anew."
+	para "I'll begin my collection anew."
 
 	para "Farewell."
 	done
 
 ShamoutiShrineRuinsGrampsText:
-	text "This shrine was"
-	line "magnificent when"
-	cont "I was a child."
+	text "This shrine was magnificent"
+	line "when I was a child."
 
-	para "But alas, it was"
-	line "wrecked by a storm"
-	cont "many years ago."
+	para "But alas, it was wrecked by a"
+	line "storm many years ago."
 
-	para "The storm threat-"
-	line "ened the entire"
-	cont "island, but we"
+	para "The storm threatened the"
+	line "entire island,"
 
-	para "were protected by"
-	line "the Guardian of"
-	cont "the Seas."
+	para "but we were protected by the"
+	line "Guardian of the Seas."
 
-	para "Every year, I give"
-	line "thanks in honor"
+	para "Every year,"
 
-	para "of the great"
-	line "#mon who kept"
-	cont "us safe."
+	para "I give thanks in honor of the"
+	line "great #mon who kept us safe."
 	done
 
 ShamoutiShrineRuinsLadyText:
-	text "I simply had to"
-	line "stop at Shamouti"
+	text "I simply had to stop at"
+	line "Shamouti Island"
 
-	para "Island on my"
-	line "world tour."
+	para "on my world tour."
 
-	para "Apparently there's"
-	line "a talking #mon"
-	cont "here somewhere."
+	para "Apparently there's a talking"
+	line "#mon here somewhere."
 	done

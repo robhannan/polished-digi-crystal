@@ -1,8 +1,8 @@
 GavenMonGreaterThanImaginedText:
 	text "My "
 	text_ram wStringBuffer4
-	line "might be greater"
-	cont "than I imagined."
+	text " might"
+	line "be greater than I imagined."
 
 	para "I doubt I'll see a"
 	line ""
@@ -12,8 +12,8 @@ GavenMonGreaterThanImaginedText:
 	done
 
 GavenDefeatedMonText:
-	text "Oh, and I managed"
-	line "to barely defeat"
+	text "Oh, and I managed to barely"
+	line "defeat"
 
 	para ""
 	text_ram wStringBuffer4
@@ -26,29 +26,26 @@ GavenDefeatedMonText:
 	text " get"
 	cont "that strong…"
 
-	para "You shouldn't let"
-	line "your guard down,"
+	para "You shouldn't let your"
+	line "guard down,"
 
-	para "even against a"
-	line "#mon you're"
-	cont "used to seeing."
+	para "even against a #mon you're"
+	line "used to seeing."
 	done
 
 GavenLostAMonText:
-	text "And a while back,"
-	line "I tried to catch a"
-	cont "wild "
+	text "And a while back, I tried to"
+	line "catch a wild"
+	cont ""
 	text_ram wStringBuffer4
 	text "."
 
-	para "But it managed to"
-	line "elude me."
+	para "But it managed to elude me."
 
-	para "One wrong decision"
-	line "could mean total"
+	para "One wrong decision could mean"
+	line "total failure…"
 
-	para "failure… You ought"
-	line "to be careful too."
+	para "You ought to be careful too."
 	done
 
 GavenBattleRematchText:
@@ -59,26 +56,23 @@ GavenBattleRematchText:
 	text_ram wStringBuffer5
 	text "."
 
-	para "Give me a shout"
-	line "when you're close."
+	para "Give me a shout when"
+	line "you're close."
 	done
 
 GavenHangUpText:
-	text "OK, I'll talk to"
-	line "you soon!"
+	text "OK, I'll talk to you soon!"
 	done
 
 GavenHangUpNotThursdayText:
-	text "I obsess over how"
-	line "to beat you."
+	text "I obsess over how to beat you."
 	done
 
 GavenReminderText:
-	text "<PLAYER>, why"
-	line "aren't you here?"
+	text "<PLAYER>, why aren't you here?"
 
-	para "I'll take you down"
-	line "with "
+	para "I'll take you down with"
+	line ""
 	text_ram wStringBuffer5
 	text "!"
 	done

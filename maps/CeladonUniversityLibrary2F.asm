@@ -48,25 +48,19 @@ CeladonUniversityLibrary2F_MapScriptHeader:
 	itemball_event  0,  1, TIMER_BALL, 1, EVENT_CELADON_UNIVERSITY_LIBRARY_2F_TIMER_BALL
 
 CeladonUniversityLibrary2FCosplayerText:
-	text "It's great being"
-	line "in the city!"
+	text "It's great being in the city!"
 
-	para "I can wear my cos-"
-	line "tume in public and"
-
-	para "people don't bat"
-	line "an eye!"
+	para "I can wear my costume in public"
+	line "and people don't bat an eye!"
 	done
 
 CeladonUniversityLibrary2FLassText:
-	text "Never judge a book"
-	line "by its cover."
+	text "Never judge a book by its cover."
 
-	para "Sometimes even the"
-	line "dullest exterior"
+	para "Sometimes even the dullest"
+	line "exterior can"
 
-	para "can hide the best"
-	line "stories."
+	para "hide the best stories."
 	done
 
 CeladonUniversityLibrary2FArtistScript:
@@ -76,291 +70,219 @@ CeladonUniversityLibrary2FArtistScript:
 	end
 
 .Text1:
-	text "“Jasmine gazed"
-	line "into Erika's deep"
-	cont "brown eyes…”"
+	text "“Jasmine gazed into Erika's"
+	line "deep brown eyes…”"
 	done
 
 .Text2:
 	text "Huh? Go away!"
 
-	para "It's rude to read"
-	line "over someone's"
-	cont "shoulder!"
+	para "It's rude to read over"
+	line "someone's shoulder!"
 	done
 
 CeladonUniversityLibrary2FSuper_nerdText:
-	text "The “net send”"
-	line "command will show"
+	text "The “net send” command will"
+	line "show a message"
 
-	para "a message on"
-	line "everyone else's"
-	cont "computer screen!"
+	para "on everyone else's computer"
+	line "screen!"
 
 	para "Hmm, what to send…"
 
-	para "“Free pizza in"
-	line "Prof.Westwood's"
-	cont "office!”"
+	para "“Free pizza in Prof.Westwood's"
+	line "office!”"
 
 	para "Hehehe."
 	done
 
 CeladonUniversityLibrary2FCooltrainerfText:
-	text "This is my book."
-	line "And I'm going to"
-	cont "READ IT!"
+	text "This is my book. And I'm going"
+	line "to READ IT!"
 	done
 
 CeladonUniversityLibrary2FYoungsterText:
-	text "I'm reading about a"
-	line "legendary #mon"
+	text "I'm reading about a legendary"
+	line "#mon"
 
-	para "with the power to"
-	line "distort space."
+	para "with the power to distort space."
 
 	para "It's pretty scary…"
 	done
 
 CeladonUniversityLibrary2FBookshelf1Text:
-	text "It's a book con-"
-	line "taining #mon"
+	text "It's a book containing #mon of"
+	line "an ancient alphabet."
 
-	para "of an ancient"
-	line "alphabet."
-
-	para "With one of each"
-	line "kind, they can"
-	cont "grant wishes."
+	para "With one of each kind, they can"
+	line "grant wishes."
 	done
 
 CeladonUniversityLibrary2FBookshelf2Text:
-	text "This book is"
-	line "falling apart."
+	text "This book is falling apart."
 
-	para "The title is no"
-	line "longer readable,"
+	para "The title is no longer readable,"
 
-	para "but there's a pic-"
-	line "ture of a #mon"
-
-	para "wearing heavy"
-	line "armor."
+	para "but there's a picture of a"
+	line "#mon wearing heavy armor."
 	done
 
 CeladonUniversityLibrary2FBookshelf3Text:
-	text "It's a book with a"
-	line "giant padlock on"
-	cont "the cover."
+	text "It's a book with a giant padlock"
+	line "on the cover."
 
-	para "Better leave it"
-	line "alone."
+	para "Better leave it alone."
 	done
 
 CeladonUniversityLibrary2FBookshelf4Text:
-	text "This book's written"
-	line "in a foreign"
-	cont "language!"
+	text "This book's written in a"
+	line "foreign language!"
 
-	para "Better put it"
-	line "back…"
+	para "Better put it back…"
 	done
 
 CeladonUniversityLibrary2FBookshelf5Text:
-	text "Behind these"
-	line "books…"
+	text "Behind these books…"
 
-	para "Nope. There's"
-	line "nothing here."
+	para "Nope. There's nothing here."
 	done
 
 CeladonUniversityLibrary2FBookshelf6Text:
-	text "It's a book about"
-	line "#mon that have"
+	text "It's a book about #mon that"
+	line "have regional differences."
 
-	para "regional diff-"
-	line "erences."
-
-	para "There's a picture"
-	line "of an Angewomon"
-	cont "that looks a"
+	para "There's a picture of an"
+	line "Angewomon that looks a"
 	cont "little strange…"
 	done
 
 CeladonUniversityLibrary2FBookshelf7Text:
-	text "It's a book about"
-	line "#mon Contests."
+	text "It's a book about #mon"
+	line "Contests."
 
-	para "An impressive-"
-	line "looking building"
-
-	para "is pictured on"
-	line "the cover."
+	para "An impressive-looking building"
+	line "is pictured on the cover."
 	done
 
 CeladonUniversityLibrary2FBookshelf8Text:
-	text "A boy is shown"
-	line "riding a #mon"
+	text "A boy is shown riding a #mon"
+	line "on the cover of this book."
 
-	para "on the cover"
-	line "of this book."
-
-	para "“How to Train Your"
-	line "Kimeramon” is"
-	cont "written in bold."
+	para "“How to Train Your Kimeramon”"
+	line "is written in bold."
 	done
 
 CeladonUniversityLibrary2FBookshelf9Text:
-	text "It's a book de-"
-	line "picting a world"
+	text "It's a book depicting a world"
+	line "inhabited entirely by #mon!"
 
-	para "inhabited entirely"
-	line "by #mon!"
+	para "“Gatomon's Adventures"
+	line "in #Park”"
 
-	para "“Gatomon's Adven-"
-	line "tures in #Park”"
-
-	para "is written on the"
-	line "cover."
+	para "is written on the cover."
 	done
 
 CeladonUniversityLibrary2FBookshelf10Text:
-	text "It's a book about"
-	line "an island of giant"
-	cont "#mon robots."
+	text "It's a book about an island of"
+	line "giant #mon robots."
 
-	para "“#mon Robotics”"
-	line "by Anne Droid…"
+	para "“#mon Robotics” by Anne"
+	line "Droid…"
 	done
 
 CeladonUniversityLibrary2FBookshelf11Text:
-	text "“Forgive and"
-	line "Forget” by Saul"
-	cont "Goode."
+	text "“Forgive and Forget” by"
+	line "Saul Goode."
 
-	para "There's a picture"
-	line "of a man with a"
-	cont "big grin."
+	para "There's a picture of a man with"
+	line "a big grin."
 	done
 
 CeladonUniversityLibrary2FBookshelf12Text:
-	text "“Weightlessness”"
-	line "by Andy Gravity."
-	cont "Sounds flighty!"
+	text "“Weightlessness” by Andy"
+	line "Gravity. Sounds flighty!"
 	done
 
 CeladonUniversityLibrary2FBookshelf13Text:
-	text "It's a book"
-	line "explaining the"
-
-	para "biology of"
-	line "#mon."
+	text "It's a book explaining the"
+	line "biology of #mon."
 
 	para "It's enormous!"
 	done
 
 CeladonUniversityLibrary2FBookshelf14Text:
-	text "This book is"
-	line "covered in"
-	cont "cobwebs."
+	text "This book is covered in"
+	line "cobwebs."
 
-	para "Guess it hasn't"
-	line "been read in a"
-	cont "while."
+	para "Guess it hasn't been read in"
+	line "a while."
 	done
 
 CeladonUniversityLibrary2FBookshelf15Text:
-	text "It's a book de-"
-	line "picting a fearsome"
-	cont "#mon."
+	text "It's a book depicting a"
+	line "fearsome #mon."
 
-	para "“Absofusion and"
-	line "the Tao Trio” is"
-
-	para "written in big"
-	line "letters."
+	para "“Absofusion and the Tao Trio”"
+	line "is written in big letters."
 	done
 
 CeladonUniversityLibrary2FBookshelf16Text:
-	text "“Ancient #-"
-	line "mopolis: A History"
+	text "“Ancient #mopolis: A History"
+	line "of Extinct #mon”"
 
-	para "of Extinct"
-	line "#mon”"
-
-	para "Sounds"
-	line "interesting!"
+	para "Sounds interesting!"
 	done
 
 CeladonUniversityLibrary2FBookshelf17Text:
-	text "It's a book titled"
-	line "“Typecasting: The"
-
-	para "Mystery of"
-	line "Stingmon”."
+	text "It's a book titled “Typecasting:"
+	line "The Mystery of Stingmon”."
 	done
 
 CeladonUniversityLibrary2FBookshelf18Text:
-	text "It's a book about"
-	line "an ancient tree"
+	text "It's a book about an ancient"
+	line "tree guarded by three titans."
 
-	para "guarded by three"
-	line "titans."
-
-	para "It looks almost"
-	line "magical."
+	para "It looks almost magical."
 	done
 
 CeladonUniversityLibrary2FBookshelf19Text:
-	text "It's a copy of the"
-	line "original route for"
-	cont "the Magnet Train!"
+	text "It's a copy of the original route"
+	line "for the Magnet Train!"
 
-	para "It shows a planned"
-	line "stop-off station"
-	cont "in Ecruteak City."
+	para "It shows a planned stop-off"
+	line "station in Ecruteak City."
 	done
 
 CeladonUniversityLibrary2FBookshelf20Text:
-	text "Red books,"
-	line "blue books,"
-	cont "yellow books,"
-	cont "green books…"
+	text "Red books, blue books, yellow"
+	line "books, green books…"
 
-	para "Books of every"
-	line "color!"
+	para "Books of every color!"
 	done
 
 CeladonUniversityLibrary2FComputer1:
 	jumpthistext
 
-	text "There's a login"
-	line "screen with a"
-
-	para "background image"
-	line "of a Swimmon."
+	text "There's a login screen with a"
+	line "background image of a Swimmon."
 	done
 
 CeladonUniversityLibrary2FComputer2:
 	jumpthistext
 
-	text "Someone forgot to"
-	line "log out!"
+	text "Someone forgot to log out!"
 	done
 
 CeladonUniversityLibrary2FComputer3:
 	jumpthistext
 
-	text "There's a story"
-	line "full of grammar"
-	cont "and spelling"
-	cont "errors."
+	text "There's a story full of grammar"
+	line "and spelling errors."
 	done
 
 CeladonUniversityLibrary2FComputer4:
 	jumpthistext
 
-	text "There's a web page"
-	line "about how to be a"
-	cont "“l33t h4x0r”."
+	text "There's a web page about how"
+	line "to be a “l33t h4x0r”."
 	done

@@ -71,8 +71,7 @@ IcePathB1FSetUpStoneTable:
 	earthquake 80
 	jumpthistext
 
-	text "The boulder fell"
-	line "through."
+	text "The boulder fell through."
 	done
 
 GenericTrainerBoarderMax:
@@ -84,13 +83,12 @@ GenericTrainerBoarderMax:
 GenericTrainerSkierBecky:
 	generictrainer SKIER, BECKY, EVENT_BEAT_SKIER_BECKY, SkierBeckySeenText, SkierBeckyBeatenText
 
-	text "Don't forget to"
-	line "wear a scarf!"
+	text "Don't forget to wear a scarf!"
 	done
 
 BoarderMaxSeenText:
-	text "Blackthorn can't be"
-	line "much farther…"
+	text "Blackthorn can't be much"
+	line "farther…"
 	done
 
 BoarderMaxBeatenText:
@@ -98,8 +96,7 @@ BoarderMaxBeatenText:
 	done
 
 SkierBeckySeenText:
-	text "I can see my"
-	line "breath freezing!"
+	text "I can see my breath freezing!"
 	done
 
 SkierBeckyBeatenText:

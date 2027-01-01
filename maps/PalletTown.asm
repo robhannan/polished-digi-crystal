@@ -28,34 +28,29 @@ PalletTownFlyPoint:
 	endcallback
 
 PalletTownTeacherText:
-	text "I'm raising #-"
-	line "mon too."
+	text "I'm raising #mon too."
 
-	para "They serve as my"
-	line "private guards."
+	para "They serve as my private"
+	line "guards."
 	done
 
 PalletTownFisherText:
-	text "Technology is"
-	line "incredible!"
+	text "Technology is incredible!"
 
-	para "You can now make"
-	line "games just by"
+	para "You can now make games just"
 
-	para "writing code in-"
-	line "stead of editing"
-	cont "binary data."
+	para "by writing code instead of"
+	line "editing binary data."
 	done
 
 PalletTownYoungsterText:
 	text "Smell ya later!"
 
-	para "…People started"
-	line "saying that around"
-	cont "here, but it's"
+	para "…People started saying that"
+	line "around here,"
 
-	para "kinda weird if you"
-	line "think about it."
+	para "but it's kinda weird if you think"
+	line "about it."
 	done
 
 PalletTownSignText:
@@ -70,8 +65,7 @@ RedsHouseSignText:
 	done
 
 OaksLabSignText:
-	text "Oak #mon"
-	line "Research Lab"
+	text "Oak #mon Research Lab"
 	done
 
 BluesHouseSignText:

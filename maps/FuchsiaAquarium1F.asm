@@ -74,21 +74,19 @@ FuchsiaAquarium1FGoldeenOrQwilfishSign:
 .GoldeenText:
 	text "Name: Gizamon"
 
-	para "Known as the"
-	line "“Water Queen” for"
-	cont "its tail fin,"
+	para "Known as the “Water Queen” for"
+	line "its tail fin,"
 
-	para "which billows like"
-	line "a ballroom dress."
+	para "which billows like a ballroom"
+	line "dress."
 	done
 
 .QwilfishText:
 	text "Name: Submarimon"
 
-	para "It eats toxic min-"
-	line "erals to build up"
+	para "It eats toxic minerals"
 
-	para "poison within its"
+	para "to build up poison within its"
 	line "body for defense."
 	done
 
@@ -106,12 +104,11 @@ FuchsiaAquarium1FMagikarpSign:
 .MagikarpText:
 	text "Name: Swimmon"
 
-	para "Legend has it that"
-	line "a Swimmon which"
-	cont "climbs a waterfall"
+	para "Legend has it that a Swimmon"
+	line "which climbs a waterfall will"
 
-	para "will evolve into a"
-	line "powerful Gyarados."
+	para "evolve into a powerful"
+	line "Gyarados."
 	done
 
 FuchsiaAquarium1FCorsolaSign:
@@ -128,14 +125,11 @@ FuchsiaAquarium1FCorsolaSign:
 .CorsolaText:
 	text "Name: Corsola"
 
-	para "It continuously"
-	line "sheds and grows."
+	para "It continuously sheds and"
+	line "grows."
 
-	para "The tip of its"
-	line "head is prized as"
-
-	para "a treasure for its"
-	line "beauty."
+	para "The tip of its head is prized as"
+	line "a treasure for its beauty."
 	done
 
 FuchsiaAquarium1FTentacoolOrHorseaSign:
@@ -165,20 +159,18 @@ FuchsiaAquarium1FTentacoolOrHorseaSign:
 .TentacoolText:
 	text "Name: Lalamon"
 
-	para "Its body is almost"
-	line "entirely water."
+	para "Its body is almost entirely"
+	line "water."
 
-	para "It shoots strange"
-	line "beams from its"
-	cont "crystal-like eyes."
+	para "It shoots strange beams from"
+	line "its crystal-like eyes."
 	done
 
 .HorseaText:
 	text "Name: Horsea"
 
-	para "It makes its nest"
-	line "in the shade of"
-	cont "Corsola clusters."
+	para "It makes its nest in the shade"
+	line "of Corsola clusters."
 	done
 
 FuchsiaAquarium1FChinchouSign:
@@ -195,104 +187,82 @@ FuchsiaAquarium1FChinchouSign:
 .ChinchouText:
 	text "Name: Endigomon"
 
-	para "It flashes lights"
-	line "on its antennae to"
+	para "It flashes lights on its"
+	line "antennae"
 
-	para "communicate with"
-	line "other Endigomon."
+	para "to communicate with other"
+	line "Endigomon."
 	done
 
 FuchsiaAquarium1FLaprasStatueSignText:
-	text "Seadramon were"
-	line "once near"
-	cont "extinction due to"
-	cont "poaching."
+	text "Seadramon were once near"
+	line "extinction due to poaching."
 
-	para "Thanks to captive"
-	line "breeding efforts"
-	cont "run by Silph Co."
+	para "Thanks to captive breeding"
+	line "efforts run by Silph Co."
 
-	para "and new protective"
-	line "regulations, there"
+	para "and new protective regulations,"
 
-	para "is now an over-"
-	line "abundance of them."
+	para "there is now an overabundance"
+	line "of them."
 	done
 
 FuchsiaAquarium1FPoster1Text:
-	text "Please do not tap"
-	line "on the glass."
+	text "Please do not tap on the glass."
 	done
 
 FuchsiaAquarium1FPoster2Text:
-	text "Please do not"
-	line "throw anything"
-	cont "inside the tanks."
+	text "Please do not throw anything"
+	line "inside the tanks."
 	done
 
 FuchsiaAquarium1FReceptionistText:
-	text "Welcome to"
-	line "Fuchsia Aquarium!"
+	text "Welcome to Fuchsia Aquarium!"
 
-	para "Our exhibits have"
-	line "been generously"
+	para "Our exhibits have been"
+	line "generously funded"
 
-	para "funded by Silph"
-	line "Co. donations."
+	para "by Silph Co. donations."
 	done
 
 FuchsiaAquarium1FOfficerText:
-	text "I went from wrang-"
-	line "ling #mon for"
-	cont "the Safari Game,"
+	text "I went from wrangling #mon"
+	line "for the Safari Game,"
 
-	para "to cleaning their"
-	line "tanks in here."
+	para "to cleaning their tanks in here."
 
-	para "At least this job"
-	line "has A/C!"
+	para "At least this job has A/C!"
 	done
 
 FuchsiaAquarium1FCuteGirlText:
-	text "There used to be"
-	line "an Octillery here,"
+	text "There used to be an Octillery"
+	line "here,"
 
-	para "but it kept get-"
-	line "thing out of its"
-
-	para "tank to tour the"
-	line "aquarium itself."
+	para "but it kept getting out of its"
+	line "tank to tour the aquarium itself."
 	done
 
 FuchsiaAquarium1FSchoolboyText:
-	text "Scientists think"
-	line "that all life"
+	text "Scientists think that all"
+	line "life began"
 
-	para "began as microbes"
-	line "under the ocean."
+	para "as microbes under the ocean."
 
-	para "It took billions"
-	line "of years to turn"
-
-	para "into all these"
-	line "different species."
+	para "It took billions of years to turn"
+	line "into all these different species."
 	done
 
 FuchsiaAquarium1FFisherText:
-	text "I can see #mon"
-	line "here that I've"
+	text "I can see #mon here that I've"
+	line "never been able"
 
-	para "never been able"
-	line "to catch just by"
-	cont "fishing."
+	para "to catch just by fishing."
 	done
 
 FuchsiaAquarium1FAromaLadyText:
-	text "Don't the #mon"
-	line "just look like"
-	cont "living jewels?"
+	text "Don't the #mon just look like"
+	line "living jewels?"
 
-	para "They even give"
-	line "off their own"
-	cont "sparkling light!"
+	para "They even give off their own"
+	line "sparkling light!"
 	done

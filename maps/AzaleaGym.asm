@@ -65,38 +65,31 @@ AzaleaGymBugsyScript:
 	setevent EVENT_BEAT_BUG_CATCHER_AL
 	setevent EVENT_BEAT_BUG_CATCHER_JOSH
 	writethistext
-		text "Do you know the"
-		line "benefits of the"
-		cont "Hive Badge?"
+		text "Do you know the benefits of the"
+		line "Hive Badge?"
 
 		para "If you have it,"
-		line "#mon up to <LV>30"
 
-		para "will obey you,"
-		line "even traded ones."
+		para "#mon up to <LV>30 will obey"
+		line "you, even traded ones."
 
-		para "#mon that know"
-		line "Cut will be able"
+		para "#mon that know Cut will"
+		line "be able"
 
-		para "to use it outside"
-		line "of battle too."
+		para "to use it outside of battle too."
 
-		para "Here, I also want"
-		line "you to have this."
+		para "Here, I also want you to"
+		line "have this."
 		done
 	promptbutton
 	verbosegivetmhm TM_U_TURN
 	setevent EVENT_GOT_TM69_U_TURN
 	jumpthisopenedtext
 
-	text "TM69 contains"
-	line "U-turn."
+	text "TM69 contains U-turn."
 
-	para "It lets your #-"
-	line "mon attack, then"
-
-	para "switch out right"
-	line "away."
+	para "It lets your #mon attack,"
+	line "then switch out right away."
 
 	para "Isn't that great?"
 	line "I discovered it!"
@@ -104,43 +97,31 @@ AzaleaGymBugsyScript:
 
 .SeenText:
 	text "I'm Bugsy!"
-	line "I never lose when"
 
-	para "it comes to bug"
-	line "#mon."
+	para "I never lose when it comes to"
+	line "bug #mon."
 
-	para "My research is"
-	line "going to make me"
+	para "My research is going to make me"
+	line "the authority on bug #mon!"
 
-	para "the authority on"
-	line "bug #mon!"
-
-	para "Let me demonstrate"
-	line "what I've learned"
-	cont "from my studies."
+	para "Let me demonstrate what I've"
+	line "learned from my studies."
 	done
 
 .BeatenText:
-	text "Whoa, amazing!"
-	line "You're an expert"
-	cont "on #mon!"
+	text "Whoa, amazing! You're an expert"
+	line "on #mon!"
 
-	para "My research isn't"
-	line "complete yet."
+	para "My research isn't complete yet."
 
-	para "OK, you win. Take"
-	line "this Badge."
+	para "OK, you win. Take this Badge."
 	done
 
 .AfterText:
-	text "Bug #mon are"
-	line "deep. There are"
+	text "Bug #mon are deep. There are"
+	line "many mysteries to be explored."
 
-	para "many mysteries to"
-	line "be explored."
-
-	para "Study your favor-"
-	line "ites thoroughly."
+	para "Study your favorites thoroughly."
 	done
 
 AzaleaGymGuyScript:
@@ -150,99 +131,81 @@ AzaleaGymGuyScript:
 
 	text "Yo, challenger!"
 
-	para "Bugsy's young, but"
-	line "his knowledge of"
+	para "Bugsy's young,"
 
-	para "bug #mon is for"
-	line "real."
+	para "but his knowledge of bug"
+	line "#mon is for real."
 
-	para "It's going to be"
-	line "tough without my"
-	cont "advice."
+	para "It's going to be tough without"
+	line "my advice."
 
-	para "Let's see… Bug"
-	line "#mon don't like"
-	cont "fire."
+	para "Let's see… Bug #mon don't"
+	line "like fire."
 
-	para "Flying-type moves"
-	line "are super effec-"
-	cont "tive too."
+	para "Flying-type moves are super"
+	line "effective too."
 	done
 
 .WinText:
-	text "Well done! That"
-	line "was a great clash"
+	text "Well done!"
 
-	para "of talented young"
-	line "trainers."
+	para "That was a great clash of"
+	line "talented young trainers."
 
-	para "With people like"
-	line "you, the future of"
-	cont "#mon is bright!"
+	para "With people like you, the future"
+	line "of #mon is bright!"
 	done
 
 GenericTrainerBug_catcherBenny:
 	generictrainer BUG_CATCHER, BENNY, EVENT_BEAT_BUG_CATCHER_BENNY, .SeenText, .BeatenText
 
-	text "#mon become"
-	line "stronger if they"
-	cont "evolve. Really!"
+	text "#mon become stronger if they"
+	line "evolve. Really!"
 	done
 
 .SeenText:
-	text "Bug #mon evolve"
-	line "young. So they get"
+	text "Bug #mon evolve young."
 
-	para "stronger that much"
-	line "faster."
+	para "So they get stronger that"
+	line "much faster."
 	done
 
 .BeatenText:
-	text "Just evolving"
-	line "isn't enough!"
+	text "Just evolving isn't enough!"
 	done
 
 GenericTrainerBug_catcherAl:
 	generictrainer BUG_CATCHER, AL, EVENT_BEAT_BUG_CATCHER_AL, .SeenText, .BeatenText
 
-	text "They're so cool,"
-	line "but most girls"
-
-	para "don't like bug"
-	line "#mon."
+	text "They're so cool, but most girls"
+	line "don't like bug #mon."
 
 	para "I don't know why…"
 	done
 
 .SeenText:
-	text "Bug #mon are"
-	line "cool and tough!"
+	text "Bug #mon are cool and tough!"
 
-	para "I'll prove it to"
-	line "you!"
+	para "I'll prove it to you!"
 	done
 
 .BeatenText:
-	text "You proved how"
-	line "tough you are…"
+	text "You proved how tough you are…"
 	done
 
 GenericTrainerBug_catcherJosh:
 	generictrainer BUG_CATCHER, JOSH, EVENT_BEAT_BUG_CATCHER_JOSH, .SeenText, .BeatenText
 
-	text "I guess I should"
-	line "teach them better"
-	cont "moves…"
+	text "I guess I should teach them"
+	line "better moves…"
 	done
 
 .SeenText:
-	text "You saved all the"
-	line "Otamamon? Whew,"
-	cont "you're mighty!"
+	text "You saved all the Otamamon?"
+	line "Whew, you're mighty!"
 
-	para "But my grown-up"
-	line "#mon are pretty"
-	cont "tough too!"
+	para "But my grown-up #mon are"
+	line "pretty tough too!"
 	done
 
 .BeatenText:
@@ -252,35 +215,31 @@ GenericTrainerBug_catcherJosh:
 GenericTrainerTwinsAmyandmimi1:
 	generictrainer TWINS, AMYANDMIMI1, EVENT_BEAT_TWINS_AMY_AND_MAY, .SeenText, TrainerTwinsAmyandmimiBeatenText
 
-	text "Amy: You're"
-	line "really strong!"
+	text "Amy: You're really strong!"
 	done
 
 .SeenText:
-	text "Amy: Hi! Are you"
-	line "challenging the"
-	cont "Leader? No way!"
+	text "Amy: Hi! Are you challenging the"
+	line "Leader? No way!"
 	done
 
 GenericTrainerTwinsAmyandmimi2:
 	generictrainer TWINS, AMYANDMIMI2, EVENT_BEAT_TWINS_AMY_AND_MAY, .SeenText, TrainerTwinsAmyandmimiBeatenText
 
-	text "Mimi: Our bug"
-	line "#mon lost!"
+	text "Mimi: Our bug #mon lost!"
 
-	para "Oh, what a"
-	line "shame."
+	para "Oh, what a shame."
 	done
 
 .SeenText:
-	text "Mimi: You want to"
-	line "see the Leader?"
+	text "Mimi: You want to see"
+	line "the Leader?"
 	cont "We come first!"
 	done
 
 TrainerTwinsAmyandmimiBeatenText:
-	text "Amy & Mimi: Oh,"
-	line "double goodness!"
+	text "Amy & Mimi: Oh, double"
+	line "goodness!"
 	done
 
 SpinarakCartStartUpScript:

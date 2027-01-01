@@ -23,11 +23,9 @@ MountMoonB1F_MapScriptHeader:
 	object_event  5, 20, SPRITE_HIKER, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, PAL_NPC_GREEN, OBJECTTYPE_COMMAND, jumptextfaceplayer, MountMoonB1FPokefanmText, -1
 
 MountMoonB1FPokefanmText:
-	text "I'm excavating for"
-	line "fossils here under"
-	cont "Mt.Moon."
+	text "I'm excavating for fossils here"
+	line "under Mt.Moon."
 
-	para "Sometimes Brock of"
-	line "Pewter Gym lends"
-	cont "me a hand."
+	para "Sometimes Brock of Pewter Gym"
+	line "lends me a hand."
 	done

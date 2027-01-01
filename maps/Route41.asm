@@ -84,35 +84,28 @@ Route41MarlonScript:
 .IntroText:
 	text "Marlon: Uihaa!"
 
-	para "Sup, so you're"
-	line "<PLAYER>!"
+	para "Sup, so you're <PLAYER>!"
 
-	para "The name's Marlon,"
-	line "man of the sea!"
+	para "The name's Marlon, man of"
+	line "the sea!"
 
-	para "Me 'n' my #mon"
-	line "swam here from"
-	cont "the Unova region!"
+	para "Me 'n' my #mon swam here"
+	line "from the Unova region!"
 	done
 
 .ChallengeText:
-	text "You look strong!"
-	line "Shoots!"
+	text "You look strong! Shoots!"
 
-	para "We should totally"
-	line "have a battle!"
+	para "We should totally have a battle!"
 	done
 
 .RematchText:
-	text "Ohoho! 'Sup,"
-	line "<PLAYER>!"
+	text "Ohoho! 'Sup, <PLAYER>!"
 
-	para "So I'm facing"
-	line "you again!"
+	para "So I'm facing you again!"
 
-	para "You're gonna get"
-	line "swept away,"
-	cont "fo' sho'!"
+	para "You're gonna get swept away,"
+	line "fo' sho'!"
 	done
 
 .RefusedText:
@@ -120,97 +113,80 @@ Route41MarlonScript:
 	done
 
 .SeenText:
-	text "Right on,"
-	line "let's roll!"
+	text "Right on, let's roll!"
 	done
 
 .BeatenText:
-	text "You totally rocked"
-	line "that!"
+	text "You totally rocked that!"
 
-	para "You got this Trai-"
-	line "ner thing down!"
+	para "You got this Trainer thing"
+	line "down!"
 	done
 
 .AfterText:
-	text "You don't just"
-	line "look strong, you're"
-	cont "strong fo' reals!"
+	text "You don't just look strong,"
+	line "you're strong fo' reals!"
 
-	para "Eh, I was swept"
-	line "away, too!"
+	para "Eh, I was swept away, too!"
 	done
 
 GenericTrainerSwimmerfKaylee:
 	generictrainer SWIMMERF, KAYLEE, EVENT_BEAT_SWIMMERF_KAYLEE, SwimmerfKayleeSeenText, SwimmerfKayleeBeatenText
 
-	text "There's supposed"
-	line "to be a big #-"
-	cont "mon deep beneath"
-	cont "Whirl Islands."
+	text "There's supposed to be a big"
+	line "#mon deep beneath Whirl"
+	cont "Islands."
 
-	para "I wonder what it"
-	line "could be?"
+	para "I wonder what it could be?"
 	done
 
 GenericTrainerSwimmerfSusie:
 	generictrainer SWIMMERF, SUSIE, EVENT_BEAT_SWIMMERF_SUSIE, SwimmerfSusieSeenText, SwimmerfSusieBeatenText
 
-	text "Wasn't there a hit"
-	line "song about a boy"
-	cont "riding a"
-	cont "Seadramon?"
+	text "Wasn't there a hit song about a"
+	line "boy riding a Seadramon?"
 	done
 
 GenericTrainerSwimmerfDenise:
 	generictrainer SWIMMERF, DENISE, EVENT_BEAT_SWIMMERF_DENISE, SwimmerfDeniseSeenText, SwimmerfDeniseBeatenText
 
-	text "A sunburn is the"
-	line "worst for skin."
+	text "A sunburn is the worst for skin."
 
-	para "But I don't use a"
-	line "sunblock."
+	para "But I don't use a sunblock."
 
-	para "I won't pollute"
-	line "the water."
+	para "I won't pollute the water."
 	done
 
 GenericTrainerSwimmerfKara:
 	generictrainer SWIMMERF, KARA, EVENT_BEAT_SWIMMERF_KARA, SwimmerfKaraSeenText, SwimmerfKaraBeatenText
 
-	text "I heard roars from"
-	line "deep inside the"
-	cont "Islands."
+	text "I heard roars from deep inside"
+	line "the Islands."
 	done
 
 GenericTrainerSwimmerfWendy:
 	generictrainer SWIMMERF, WENDY, EVENT_BEAT_SWIMMERF_WENDY, SwimmerfWendySeenText, SwimmerfWendyBeatenText
 
-	text "The clusters of"
-	line "Staryu light up"
-	cont "at the same time."
+	text "The clusters of Staryu light up"
+	line "at the same time."
 
-	para "It's so beautiful,"
-	line "it's scary."
+	para "It's so beautiful, it's scary."
 	done
 
 GenericTrainerSwimmermCharlie:
 	generictrainer SWIMMERM, CHARLIE, EVENT_BEAT_SWIMMERM_CHARLIE, SwimmermCharlieSeenText, SwimmermCharlieBeatenText
 
-	text "Isn't it relaxing"
-	line "just floating like"
-	cont "this?"
+	text "Isn't it relaxing just floating"
+	line "like this?"
 	done
 
 GenericTrainerSwimmermGeorge:
 	generictrainer SWIMMERM, GEORGE, EVENT_BEAT_SWIMMERM_GEORGE, SwimmermGeorgeSeenText, SwimmermGeorgeBeatenText
 
-	text "It's so far to"
-	line "Cianwood."
+	text "It's so far to Cianwood."
 
-	para "But it's no easy"
-	line "return trip to"
-	cont "Olivine either."
+	para "But it's no easy return trip to"
+	line "Olivine either."
 
 	para "What should I do?"
 	done
@@ -218,64 +194,53 @@ GenericTrainerSwimmermGeorge:
 GenericTrainerSwimmermBerke:
 	generictrainer SWIMMERM, BERKE, EVENT_BEAT_SWIMMERM_BERKE, SwimmermBerkeSeenText, SwimmermBerkeBeatenText
 
-	text "It was a dark and"
-	line "stormy night…"
+	text "It was a dark and stormy night…"
 
-	para "I saw this giant"
-	line "#mon flying"
-	cont "from the islands."
+	para "I saw this giant #mon flying"
+	line "from the islands."
 
-	para "It was scattering"
-	line "feathers from its"
-	cont "silver wings."
+	para "It was scattering feathers from"
+	line "its silver wings."
 	done
 
 GenericTrainerSwimmermKirk:
 	generictrainer SWIMMERM, KIRK, EVENT_BEAT_SWIMMERM_KIRK, SwimmermKirkSeenText, SwimmermKirkBeatenText
 
-	text "The currents keep"
-	line "me from reaching"
-	cont "that island."
+	text "The currents keep me from"
+	line "reaching that island."
 	done
 
 GenericTrainerSwimmermMathew:
 	generictrainer SWIMMERM, MATHEW, EVENT_BEAT_SWIMMERM_MATHEW, SwimmermMathewSeenText, SwimmermMathewBeatenText
 
-	text "A secret about"
-	line "Whirl Islands…"
+	text "A secret about Whirl Islands…"
 
-	para "It's pitch-black"
-	line "inside!"
+	para "It's pitch-black inside!"
 	done
 
 GenericTrainerSwimmermLewis:
 	generictrainer SWIMMERM, LEWIS, EVENT_BEAT_SWIMMERM_LEWIS, SwimmermLewisSeenText, SwimmermLewisBeatenText
 
-	text "It takes knowledge"
-	line "and experience"
+	text "It takes knowledge and"
+	line "experience"
 
-	para "to not get lost"
-	line "in the water."
+	para "to not get lost in the water."
 	done
 
 SwimmermCharlieSeenText:
-	text "The water's warm"
-	line "here. I'm loose"
-	cont "and limber."
+	text "The water's warm here. I'm loose"
+	line "and limber."
 
-	para "Sure, I'll take"
-	line "you on!"
+	para "Sure, I'll take you on!"
 	done
 
 SwimmermCharlieBeatenText:
-	text "Yikes! I've got"
-	line "prune skin!"
+	text "Yikes! I've got prune skin!"
 	done
 
 SwimmermGeorgeSeenText:
 	text "I'm a bit tired."
-	line "If I win, lend me"
-	cont "your #mon."
+	line "If I win, lend me your #mon."
 	done
 
 SwimmermGeorgeBeatenText:
@@ -283,25 +248,22 @@ SwimmermGeorgeBeatenText:
 	done
 
 SwimmermBerkeSeenText:
-	text "See those islands"
-	line "that are blocked"
-	cont "by whirlpools?"
+	text "See those islands that are"
+	line "blocked by whirlpools?"
 
-	para "There just has to"
-	line "be a secret!"
+	para "There just has to be a secret!"
 	done
 
 SwimmermBerkeBeatenText:
-	text "What's the secret"
-	line "to your strength?"
+	text "What's the secret to your"
+	line "strength?"
 	done
 
 SwimmermKirkSeenText:
-	text "The waves are wild"
-	line "here."
+	text "The waves are wild here."
 
-	para "They tire you out"
-	line "while you swim."
+	para "They tire you out while"
+	line "you swim."
 	done
 
 SwimmermKirkBeatenText:
@@ -309,43 +271,35 @@ SwimmermKirkBeatenText:
 	done
 
 SwimmermMathewSeenText:
-	text "Are you seeking"
-	line "the secrets of"
-	cont "Whirl Islands?"
+	text "Are you seeking the secrets of"
+	line "Whirl Islands?"
 	done
 
 SwimmermMathewBeatenText:
-	text "Ooh, you've got"
-	line "great endurance!"
+	text "Ooh, you've got great endurance!"
 	done
 
 SwimmermLewisSeenText:
-	text "I feel right at"
-	line "home in the sea!"
+	text "I feel right at home in the sea!"
 	done
 
 SwimmermLewisBeatenText:
-	text "Beaten in my own"
-	line "home?"
+	text "Beaten in my own home?"
 	done
 
 SwimmerfKayleeSeenText:
-	text "I'm on my way to"
-	line "Whirl Islands."
+	text "I'm on my way to Whirl Islands."
 
-	para "I'm going explor-"
-	line "ing with friends."
+	para "I'm going exploring with friends."
 	done
 
 SwimmerfKayleeBeatenText:
-	text "Is that how you do"
-	line "it?"
+	text "Is that how you do it?"
 	done
 
 SwimmerfSusieSeenText:
-	text "You look so ele-"
-	line "gant, riding your"
-	cont "#mon."
+	text "You look so elegant, riding"
+	line "your #mon."
 	done
 
 SwimmerfSusieBeatenText:
@@ -353,9 +307,8 @@ SwimmerfSusieBeatenText:
 	done
 
 SwimmerfDeniseSeenText:
-	text "The weather is so"
-	line "beautiful, I'm in"
-	cont "a daze!"
+	text "The weather is so beautiful, I'm"
+	line "in a daze!"
 	done
 
 SwimmerfDeniseBeatenText:
@@ -363,26 +316,21 @@ SwimmerfDeniseBeatenText:
 	done
 
 SwimmerfKaraSeenText:
-	text "If you need to"
-	line "rest, just tread"
-	cont "water."
+	text "If you need to rest, just"
+	line "tread water."
 
-	para "You'll get your"
-	line "wind back, so you"
-
-	para "can keep on going"
-	line "strong."
+	para "You'll get your wind back, so"
+	line "you can keep on going strong."
 	done
 
 SwimmerfKaraBeatenText:
-	text "Oh! You have more"
-	line "energy than I do."
+	text "Oh! You have more energy than"
+	line "I do."
 	done
 
 SwimmerfWendySeenText:
-	text "At night, Staryu"
-	line "gather near the"
-	cont "water's surface."
+	text "At night, Staryu gather near the"
+	line "water's surface."
 	done
 
 SwimmerfWendyBeatenText:

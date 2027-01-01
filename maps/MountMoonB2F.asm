@@ -32,90 +32,73 @@ MountMoonB2F_MapScriptHeader:
 GenericTrainerYoungsterJosh:
 	generictrainer YOUNGSTER, YOUNGSTER_JOSH, EVENT_BEAT_YOUNGSTER_JOSH, YoungsterJoshSeenText, YoungsterJoshBeatenText
 
-	text "With that team of"
-	line "#mon, you must"
+	text "With that team of #mon,"
 
-	para "have explored a"
-	line "lot of places."
+	para "you must have explored a lot"
+	line "of places."
 
-	para "Getting lost is"
-	line "your everyday"
-	cont "fare, huh?"
+	para "Getting lost is your everyday"
+	line "fare, huh?"
 	done
 
 GenericTrainerBird_keeperMick:
 	generictrainer BIRD_KEEPER, MICK, EVENT_BEAT_BIRD_KEEPER_MICK, Bird_keeperMickSeenText, Bird_keeperMickBeatenText
 
-	text "Birds of a feather"
-	line "flock together."
+	text "Birds of a feather flock"
+	line "together."
 
-	para "I should go hang"
-	line "out with other"
+	para "I should go hang out with other"
+	line "Bird Keepers"
 
-	para "Bird Keepers some-"
-	line "where sensible."
+	para "somewhere sensible."
 	done
 
 GenericTrainerHexManiacEsther:
 	generictrainer HEX_MANIAC, ESTHER, EVENT_BEAT_HEX_MANIAC_ESTHER, HexManiacEstherSeenText, HexManiacEstherBeatenText
 
-	text "Magic mirror,"
-	line "great and wise,"
-
-	para "failed to see my"
-	line "swift demise."
+	text "Magic mirror, great and wise,"
+	line "failed to see my swift demise."
 	done
 
 GenericTrainerCooltrainermConnor:
 	generictrainer COOLTRAINERM, CONNOR, EVENT_BEAT_COOLTRAINERM_CONNOR, CooltrainermConnorSeenText, CooltrainermConnorBeatenText
 
-	text "Style and charm"
-	line "go hand in hand."
+	text "Style and charm go hand"
+	line "in hand."
 
-	para "They're the cool-"
-	line "est combination."
+	para "They're the coolest combination."
 	done
 
 GenericTrainerSuperNerdMiguel:
 	generictrainer SUPER_NERD, MIGUEL, EVENT_BEAT_SUPER_NERD_MIGUEL, SuperNerdMiguelSeenText, SuperNerdMiguelBeatenText
 
-	text "Maybe if I had"
-	line "an Aerodactyl…"
+	text "Maybe if I had an Aerodactyl…"
 	done
 
 YoungsterJoshSeenText:
-	text "You came to ex-"
-	line "plore the cave,"
-	cont "right?"
+	text "You came to explore the"
+	line "cave, right?"
 
-	para "Be careful, you"
-	line "may get lost."
+	para "Be careful, you may get lost."
 	done
 
 YoungsterJoshBeatenText:
-	text "You're not lost"
-	line "at all."
+	text "You're not lost at all."
 	done
 
 Bird_keeperMickSeenText:
-	text "I'm not sure why"
-	line "I came here."
+	text "I'm not sure why I came here."
 
-	para "My birds can't fly"
-	line "in this cave!"
+	para "My birds can't fly in this cave!"
 	done
 
 Bird_keeperMickBeatenText:
-	text "Yeah, this was a"
-	line "bad idea."
+	text "Yeah, this was a bad idea."
 	done
 
 HexManiacEstherSeenText:
-	text "Mirror, mirror,"
-	line "on the wall,"
-
-	para "who will throw"
-	line "their # Ball?"
+	text "Mirror, mirror, on the wall, who"
+	line "will throw their # Ball?"
 	done
 
 HexManiacEstherBeatenText:
@@ -123,8 +106,7 @@ HexManiacEstherBeatenText:
 	done
 
 CooltrainermConnorSeenText:
-	text "You've either got"
-	line "it or you don't."
+	text "You've either got it or you don't."
 	done
 
 CooltrainermConnorBeatenText:
@@ -133,15 +115,12 @@ CooltrainermConnorBeatenText:
 	done
 
 SuperNerdMiguelSeenText:
-	text "I found these"
-	line "fossils and re-"
-	cont "vived them!"
+	text "I found these fossils and"
+	line "revived them!"
 
-	para "Now they're both"
-	line "mine!"
+	para "Now they're both mine!"
 	done
 
 SuperNerdMiguelBeatenText:
-	text "My fossils were"
-	line "crushed!"
+	text "My fossils were crushed!"
 	done

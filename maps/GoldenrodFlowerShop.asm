@@ -93,9 +93,8 @@ FlowerShopTeacherScript:
 .NotEnoughMoney:
 	jumpthisopenedtext
 
-	text "Well… Excuse me,"
-	line "but you're short"
-	cont "of money."
+	text "Well… Excuse me, but you're"
+	line "short of money."
 	done
 
 .MenuDataHeader:
@@ -120,142 +119,109 @@ FlowerShopFloriaScript:
 	iftrue_jumptextfaceplayer DescribeMulchText
 	jumpthistextfaceplayer
 
-	text "So that jiggly"
-	line "tree really was a"
-	cont "#mon!"
+	text "So that jiggly tree really was"
+	line "a #mon!"
 	done
 
 GoldenrodFlowerShopTeacherMySisterWentToSeeWigglyTreeRoute36Text:
-	text "Have you seen that"
-	line "wiggly tree that's"
+	text "Have you seen that wiggly tree"
+	line "that's growing on Route 36?"
 
-	para "growing on Route"
-	line "36?"
+	para "My little sister got all excited"
+	line "and went to see it…"
 
-	para "My little sister"
-	line "got all excited"
-
-	para "and went to see"
-	line "it…"
-
-	para "I'm worried… Isn't"
-	line "it dangerous?"
+	para "I'm worried… Isn't it dangerous?"
 	done
 
 GoldenrodFlowerShopTeacherStopMySisterText:
-	text "My little sister"
-	line "got all excited"
+	text "My little sister got all excited"
+	line "and went"
 
-	para "and went to see"
-	line "the wiggly tree…"
+	para "to see the wiggly tree…"
 
-	para "I'm worried… Can"
-	line "you please stop"
+	para "I'm worried…"
 
-	para "her from getting"
-	line "hurt by it?"
+	para "Can you please stop her from"
+	line "getting hurt by it?"
 	done
 
 GoldenrodFlowerShopTeacherAskWantToBorrowWaterBottleText:
-	text "Do you want to"
-	line "borrow the water"
+	text "Do you want to borrow the"
+	line "water bottle too?"
 
-	para "bottle too?"
-	line "I don't want you"
-
-	para "doing anything"
+	para "I don't want you doing anything"
 	line "dangerous with it."
 	done
 
 GoldenrodFlowerShopTeacherBetterThanWhitneyText:
-	text "Oh, you're better"
-	line "than Whitney."
+	text "Oh, you're better than Whitney."
 
-	para "Do you know about"
-	line "that wiggly tree?"
+	para "Do you know about that"
+	line "wiggly tree?"
 
-	para "If you wet it with"
-	line "a water bottle, it"
-	cont "attacks."
+	para "If you wet it with a water"
+	line "bottle, it attacks."
 
-	para "But since you"
-	line "have some Badges,"
-	cont "you should be OK."
+	para "But since you have some"
+	line "Badges, you should be OK."
 	done
 
 GoldenrodFlowerShopTeacherHeresTheSquirtbottleText:
-	text "Oh, you're better"
-	line "than Whitney…"
+	text "Oh, you're better than Whitney…"
 
-	para "You'll be OK,"
-	line "then. Here's my"
-	cont "water bottle!"
+	para "You'll be OK, then. Here's my"
+	line "water bottle!"
 	done
 
 GoldenrodFlowerShopTeacherDontDoAnythingDangerousText:
-	text "Don't do anything"
-	line "too dangerous!"
+	text "Don't do anything too dangerous!"
 	done
 
 GoldenrodFlowerShopFloriaWonderIfSisWillLendWaterBottleText:
-	text "When I told my sis"
-	line "about the jiggly"
+	text "When I told my sis about the"
+	line "jiggly tree,"
 
-	para "tree, she told me"
-	line "it's dangerous."
+	para "she told me it's dangerous."
 
-	para "If I beat Whitney,"
-	line "I wonder if she'll"
-
-	para "lend me her water"
-	line "bottle…"
+	para "If I beat Whitney, I wonder if"
+	line "she'll lend me her water bottle…"
 	done
 
 GoldenrodFlowerShopFloriaYouBeatWhitneyText:
-	text "Wow, you beat"
-	line "Whitney? Cool!"
+	text "Wow, you beat Whitney? Cool!"
 
-	para "Maybe you can take"
-	line "care of the jiggly"
-	cont "tree."
+	para "Maybe you can take care of the"
+	line "jiggly tree."
 
-	para "You'll just need a"
-	line "water bottle like"
-	cont "my sis has."
+	para "You'll just need a water bottle"
+	line "like my sis has."
 	done
 
 WoukdYouLikeMulchText:
-	text "Care to buy some"
-	line "Mulch?"
+	text "Care to buy some Mulch?"
 
-	para "It makes Berries"
-	line "grow faster!"
+	para "It makes Berries grow faster!"
 	done
 
 
 
 
 NoRoomForMulchText:
-	text "Oh no, your Bag"
-	line "is full!"
+	text "Oh no, your Bag is full!"
 	done
 
 DescribeMulchText:
-	text "Our Mulch is a"
-	line "mix of high-qual-"
+	text "Our Mulch is a mix of"
+	line "high-quality soil and #mon's…"
 
-	para "ity soil and #-"
-	line "mon's… er… you"
-
-	para "know. It's full"
+	para "er… you know. It's full"
 	line "of nutrients!"
 	done
 
 FlowerShopGentlemanText:
-	text "I've been working"
-	line "late a lot recent-"
-	cont "ly, so I'm buying"
+	text "I've been working late a"
+	line "lot recently,"
 
-	para "some flowers for"
+	para "so I'm buying some flowers for"
 	line "my wife."
 	done

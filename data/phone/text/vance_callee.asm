@@ -1,43 +1,36 @@
 VanceAnswerPhoneText:
-	text "Yes, hello?"
-	line ""
+	text "Yes, hello? "
 	text_ram wStringBuffer3
-	text " here!"
+	line "here!"
 
 	para "Morning, <PLAYER>!"
 
-	para "Are you using bird"
-	line "#mon?"
+	para "Are you using bird #mon?"
 	done
 
 VanceAnswerPhoneDayText:
-	text "Yes, hello?"
-	line ""
+	text "Yes, hello? "
 	text_ram wStringBuffer3
-	text " here!"
+	line "here!"
 
 	para "Hi, <PLAYER>!"
 
-	para "Are your bird"
-	line "#mon flying?"
+	para "Are your bird #mon flying?"
 	done
 
 VanceAnswerPhoneNiteText:
-	text "Yes, hello?"
-	line ""
+	text "Yes, hello? "
 	text_ram wStringBuffer3
-	text " here!"
+	line "here!"
 
 	para "Evening, <PLAYER>!"
-	line "Are you letting"
 
-	para "your bird #mon"
-	line "see some action?"
+	para "Are you letting your bird"
+	line "#mon see some action?"
 	done
 
 VanceGreetText:
-	text "Good morning,"
-	line "<PLAYER>!"
+	text "Good morning, <PLAYER>!"
 
 	para "It's "
 	text_ram wStringBuffer3
@@ -55,26 +48,22 @@ VanceGreetDayText:
 	done
 
 VanceGreetNiteText:
-	text "Good evening,"
-	line "<PLAYER>!"
+	text "Good evening, <PLAYER>!"
 
 	para "It's "
 	text_ram wStringBuffer3
-	text "!"
-	line "Are you free now?"
+	text "! Are"
+	line "you free now?"
 	done
 
 VanceGenericText:
-	text "Are you and your"
-	line "#mon fine?"
+	text "Are you and your #mon fine?"
 
 	para "My "
 	text_ram wStringBuffer4
-	line "looks like it will"
+	text " looks"
+	line "like it will get tough enough"
 
-	para "get tough enough"
-	line "to face and beat"
-
-	para "the legendary bird"
-	line "#mon!"
+	para "to face and beat the legendary"
+	line "bird #mon!"
 	done

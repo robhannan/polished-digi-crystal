@@ -3,8 +3,8 @@ AlanAnswerPhoneText:
 	text_ram wStringBuffer3
 	text "!"
 
-	para "Is this <PLAYER>?"
-	line "Good morning!"
+	para "Is this <PLAYER>? Good"
+	line "morning!"
 	done
 
 AlanAnswerPhoneDayText:
@@ -20,8 +20,8 @@ AlanAnswerPhoneNiteText:
 	text_ram wStringBuffer3
 	text "!"
 
-	para "Is that <PLAYER>?"
-	line "Good evening!"
+	para "Is that <PLAYER>? Good"
+	line "evening!"
 	done
 
 AlanGreetText:
@@ -46,14 +46,11 @@ AlanGreetNiteText:
 	done
 
 AlanGenericText:
-	text "<PLAYER>, are you"
-	line "raising your"
-	cont "#mon properly?"
+	text "<PLAYER>, are you raising your"
+	line "#mon properly?"
 
-	para "I read in a book"
-	line "that you should"
+	para "I read in a book that you"
+	line "should raise any #mon you"
 
-	para "raise any #mon"
-	line "you catch with"
-	cont "love and care."
+	para "catch with love and care."
 	done

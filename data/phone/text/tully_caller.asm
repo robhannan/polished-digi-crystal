@@ -4,66 +4,56 @@ TullyMonHasGrownText:
 	text " has"
 	line "grown again."
 
-	para "It was only about"
-	line "so big when I"
+	para "It was only about so big when I"
+	line "caught it,"
 
-	para "caught it, but now"
-	line "it's way bigger."
+	para "but now it's way bigger."
 	done
 
 TullyDefeatedMonText:
-	text "Oh yeah, I KO'd a"
-	line "wild "
+	text "Oh yeah, I KO'd a wild"
+	line ""
 	text_ram wStringBuffer4
 	text "."
 
-	para "It was huge, like"
-	line "this big even."
+	para "It was huge, like this big even."
 
-	para "Heh, I guess you"
-	line "can't tell over"
-	cont "the phone…"
+	para "Heh, I guess you can't tell over"
+	line "the phone…"
 	done
 
 TullyLostAMonText:
-	text "Oh yeah, I lost a"
-	line "wild "
+	text "Oh yeah, I lost a wild"
+	line ""
 	text_ram wStringBuffer4
 	text "."
 
-	para "It was huge, like"
-	line "this big even."
+	para "It was huge, like this big even."
 
-	para "Heh, I guess you"
-	line "can't tell over"
-	cont "the phone…"
+	para "Heh, I guess you can't tell over"
+	line "the phone…"
 	done
 
 TullyBattleRematchText:
-	text "We should get a"
-	line "battle going!"
+	text "We should get a battle going!"
 
 	para "I'll be fishing on"
 	line ""
 	text_ram wStringBuffer5
 	text "."
 
-	para "Swing by if you"
-	line "have the time."
+	para "Swing by if you have the time."
 	done
 
 TullyHangUpText:
-	text "Well, I'll be"
-	line "seeing you."
+	text "Well, I'll be seeing you."
 	done
 
 TullyFoundItemText:
-	text "I picked up a good"
-	line "little thing at"
-	cont "the water's edge."
+	text "I picked up a good little thing"
+	line "at the water's edge."
 
-	para "Like I promised,"
-	line "it's yours."
+	para "Like I promised, it's yours."
 
 	para "I'll be waiting on"
 	line ""
@@ -72,30 +62,27 @@ TullyFoundItemText:
 	done
 
 TullyNoItemText:
-	text "Have I found"
-	line "anything good?"
+	text "Have I found anything good?"
 
 	para "Nope, not yet."
 
-	para "It's like fishing,"
-	line "you need patience."
+	para "It's like fishing, you need"
+	line "patience."
 	done
 
 TullyForwardText:
 	text "Yup, Tully here…"
 
-	para "<PLAYER>? What?"
-	line "You're lost?"
+	para "<PLAYER>? What? You're lost?"
 
-	para "Our battle will be"
-	line "on "
+	para "Our battle will be on"
+	line ""
 	text_ram wStringBuffer5
 	text "."
 	done
 
 TullyHurryText:
-	text "I've got something"
-	line "good for you."
+	text "I've got something good for you."
 
 	para "Hustle over to"
 	line ""

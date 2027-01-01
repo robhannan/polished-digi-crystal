@@ -24,14 +24,12 @@ CliffCave_MapScriptHeader:
 GenericTrainerGruntM22:
 	generictrainer GRUNTM, 22, EVENT_BEAT_ROCKET_GRUNTM_22, GruntM22SeenText, GruntM22BeatenText
 
-	text "No wonder you"
-	line "were able to"
-	cont "reach here."
+	text "No wonder you were able to"
+	line "reach here."
 	done
 
 GruntM22SeenText:
-	text "Hey! You got past"
-	line "the guards!"
+	text "Hey! You got past the guards!"
 	done
 
 GruntM22BeatenText:
@@ -39,8 +37,6 @@ GruntM22BeatenText:
 	done
 
 CliffCaveRocketText:
-	text "Don't just wander"
-	line "around during a"
-	cont "Team Rocket"
-	cont "operation!"
+	text "Don't just wander around during"
+	line "a Team Rocket operation!"
 	done

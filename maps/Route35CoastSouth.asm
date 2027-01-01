@@ -26,83 +26,65 @@ Route35CoastSouth_MapScriptHeader:
 GenericTrainerSwimmermWalter:
 	generictrainer SWIMMERM, WALTER, EVENT_BEAT_SWIMMERM_WALTER, SwimmermWalterSeenText, SwimmermWalterBeatenText
 
-	text "The sun reflects"
-	line "off the water"
-
-	para "and it burned me"
-	line "anyway!"
+	text "The sun reflects off the water"
+	line "and it burned me anyway!"
 	done
 
 GenericTrainerSwimmerfLisa:
 	generictrainer SWIMMERF, LISA, EVENT_BEAT_SWIMMERF_LISA, SwimmerfLisaSeenText, SwimmerfLisaBeatenText
 
-	text "There's enough"
-	line "room in the sea"
-
-	para "for fishing and"
-	line "battling."
+	text "There's enough room in the sea"
+	line "for fishing and battling."
 	done
 
 GenericTrainerSwimmerfJill:
 	generictrainer SWIMMERF, JILL, EVENT_BEAT_SWIMMERF_JILL, SwimmerfJillSeenText, SwimmerfJillBeatenText
 
-	text "I'll forget my"
-	line "loss with a swim."
+	text "I'll forget my loss with a swim."
 	done
 
 GenericTrainerBird_keeperBryan:
 	generictrainer BIRD_KEEPER, BRYAN, EVENT_BEAT_BIRD_KEEPER_BRYAN, Bird_keeperBryanSeenText, Bird_keeperBryanBeatenText
 
-	text "Some #mon flee"
-	line "right away."
+	text "Some #mon flee right away."
 
-	para "Try catching them"
-	line "with Kurt's Fast"
-	cont "Ball."
+	para "Try catching them with Kurt's"
+	line "Fast Ball."
 
-	para "Whenever I find a"
-	line "Wht Apricorn, I"
-	cont "take it to Kurt."
+	para "Whenever I find a Wht Apricorn,"
+	line "I take it to Kurt."
 
-	para "He turns it into a"
-	line "custom Ball."
+	para "He turns it into a custom Ball."
 	done
 
 GenericTrainerSrandjrBeaandmay1:
 	generictrainer SR_AND_JR, BEAANDMAY1, EVENT_BEAT_SR_AND_JR_BEA_AND_MAY, SrandjrBeaandmay1SeenText, SrandjrBeaandmay1BeatenText
 
-	text "Bea: I'll teach"
-	line "May how to become"
-	cont "stronger."
+	text "Bea: I'll teach May how to"
+	line "become stronger."
 	done
 
 GenericTrainerSrandjrBeaandmay2:
 	generictrainer SR_AND_JR, BEAANDMAY2, EVENT_BEAT_SR_AND_JR_BEA_AND_MAY, SrandjrBeaandmay2SeenText, SrandjrBeaandmay2BeatenText
 
-	text "May: I'll ask Bea"
-	line "how to become"
-	cont "stronger."
+	text "May: I'll ask Bea how to"
+	line "become stronger."
 	done
 
 GenericTrainerSailorHarvey:
 	generictrainer SAILOR, HARVEY, EVENT_BEAT_SAILOR_HARVEY, SailorHarveySeenText, SailorHarveyBeatenText
 
-	text "On the sea, the"
-	line "only thing you can"
+	text "On the sea,"
 
-	para "count on is your"
-	line "own good self!"
+	para "the only thing you can count on"
+	line "is your own good self!"
 
-	para "I'm so proud of my"
-	line "buff bod!"
+	para "I'm so proud of my buff bod!"
 	done
 
 SwimmermWalterSeenText:
-	text "I forgot to wear"
-	line "sunscreen, so I'm"
-
-	para "hiding by these"
-	line "shady rocks."
+	text "I forgot to wear sunscreen, so"
+	line "I'm hiding by these shady rocks."
 	done
 
 SwimmermWalterBeatenText:
@@ -110,19 +92,16 @@ SwimmermWalterBeatenText:
 	done
 
 SwimmerfLisaSeenText:
-	text "The fishermen"
-	line "yelled at me for"
-	cont "bugging them…"
+	text "The fishermen yelled at me for"
+	line "bugging them…"
 	done
 
 SwimmerfLisaBeatenText:
-	text "I only wanted"
-	line "to battle…"
+	text "I only wanted to battle…"
 	done
 
 SwimmerfJillSeenText:
-	text "Don't I look good"
-	line "in this bikini?"
+	text "Don't I look good in this bikini?"
 	done
 
 SwimmerfJillBeatenText:
@@ -130,61 +109,47 @@ SwimmerfJillBeatenText:
 	done
 
 Bird_keeperBryanSeenText:
-	text "What kinds of"
-	line "Balls do you use?"
+	text "What kinds of Balls do you use?"
 	done
 
 Bird_keeperBryanBeatenText:
-	text "Yikes! Not fast"
-	line "enough!"
+	text "Yikes! Not fast enough!"
 	done
 
 SrandjrBeaandmay1SeenText:
-	text "Bea: I like strong"
-	line "#mon better"
+	text "Bea: I like strong #mon better"
+	line "than cute #mon."
 
-	para "than cute"
-	line "#mon."
-
-	para "But together, we"
-	line "have cute and"
-	cont "strong #mon!"
+	para "But together, we have cute and"
+	line "strong #mon!"
 	done
 
 SrandjrBeaandmay1BeatenText:
-	text "Bea: Strength and"
-	line "cuteness weren't"
-	cont "enough!"
+	text "Bea: Strength and cuteness"
+	line "weren't enough!"
 	done
 
 SrandjrBeaandmay2SeenText:
-	text "May: I like cute"
-	line "#mon better"
+	text "May: I like cute #mon better"
+	line "than strong #mon."
 
-	para "than strong"
-	line "#mon."
-
-	para "But together, we"
-	line "have strong and"
-	cont "cute #mon!"
+	para "But together, we have strong"
+	line "and cute #mon!"
 	done
 
 SrandjrBeaandmay2BeatenText:
-	text "May: Cuteness and"
-	line "strength weren't"
-	cont "enough!"
+	text "May: Cuteness and strength"
+	line "weren't enough!"
 	done
 
 SailorHarveySeenText:
-	text "Hah! Your #mon"
-	line "sure look like"
-	cont "lightweights!"
+	text "Hah! Your #mon sure look"
+	line "like lightweights!"
 	done
 
 SailorHarveyBeatenText:
 	text "What power!"
-	line "How would you like"
 
-	para "to sail the seas"
-	line "with me?"
+	para "How would you like to sail the"
+	line "seas with me?"
 	done

@@ -1,80 +1,60 @@
 HueyAskNumber1Text:
-	text "Cool! That's the"
-	line "first time I've"
-	cont "lost in a while!"
+	text "Cool! That's the first time I've"
+	line "lost in a while!"
 
-	para "Hey, give me your"
-	line "phone number."
+	para "Hey, give me your phone number."
 
-	para "You'd be fun to"
-	line "battle, so I'll"
-
-	para "call you when I"
-	line "get stronger!"
+	para "You'd be fun to battle, so I'll"
+	line "call you when I get stronger!"
 	done
 
 HueyAskNumber2Text:
-	text "Hey, give me your"
-	line "phone number."
+	text "Hey, give me your phone number."
 
-	para "You'd be fun to"
-	line "battle, so I'll"
-
-	para "call you when I"
-	line "get stronger!"
+	para "You'd be fun to battle, so I'll"
+	line "call you when I get stronger!"
 	done
 
 HueyNumberAcceptedText:
-	text "Hey, let's battle"
-	line "again!"
+	text "Hey, let's battle again!"
 	done
 
 HueyNumberDeclinedText:
-	text "Looks like you're"
-	line "a wimp…"
+	text "Looks like you're a wimp…"
 	done
 
 HueyPhoneFullText:
-	text "Hey! Your phone's"
-	line "already full!"
+	text "Hey! Your phone's already full!"
 	done
 
 HueyRematchText:
-	text "Hey! I'm tired of"
-	line "waiting for you!"
+	text "Hey! I'm tired of waiting"
+	line "for you!"
 	done
 
 HueyPackFullText:
-	text "Oh… Your Bag's"
-	line "full. I'll give it"
-	cont "to you later."
+	text "Oh… Your Bag's full. I'll give it"
+	line "to you later."
 	done
 
 HueyRematchGiftText:
-	text "Man! You're as"
-	line "tough as ever!"
+	text "Man! You're as tough as ever!"
 
-	para "I've battled you"
-	line "over and over, but"
+	para "I've battled you over and over,"
+	line "but <PLAYER>,"
 
-	para "<PLAYER>, I haven't"
-	line "won once."
+	para "I haven't won once."
 
-	para "I bought tons of"
-	line "items to toughen"
+	para "I bought tons of items to"
+	line "toughen up my #mon,"
 
-	para "up my #mon, but"
-	line "to no avail…"
+	para "but to no avail…"
 
-	para "Items alone aren't"
-	line "the answer."
+	para "Items alone aren't the answer."
 
-	para "That must be what"
-	line "it is…"
+	para "That must be what it is…"
 
-	para "Here, take this,"
-	line "<PLAYER>."
+	para "Here, take this, <PLAYER>."
 
-	para "I won't be needing"
-	line "it anymore…"
+	para "I won't be needing it anymore…"
 	done

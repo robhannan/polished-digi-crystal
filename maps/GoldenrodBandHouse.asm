@@ -17,29 +17,23 @@ GoldenrodBandHouse_MapScriptHeader:
 	object_event  2,  4, SPRITE_BATTLE_GIRL, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, PAL_NPC_DARK_GREEN, OBJECTTYPE_COMMAND, jumptextfaceplayer, GoldenrodBandHouseCooltrainerFText, -1
 
 GoldenrodBandHouseRocker1Text:
-	text "I play guitar in"
-	line "our cover band."
+	text "I play guitar in our cover band."
 
-	para "Give us a listen"
-	line "on the Variety"
-	cont "Channel!"
+	para "Give us a listen on the"
+	line "Variety Channel!"
 	done
 
 GoldenrodBandHouseRocker2Text:
-	text "Music and passion"
-	line "are always in"
-
-	para "fashion. Don't"
-	line "you forget it!"
+	text "Music and passion are always in"
+	line "fashion. Don't you forget it!"
 	done
 
 GoldenrodBandHouseCooltrainerFText:
-	text "People like diff-"
-	line "erent types of"
-	cont "music, but every-"
+	text "People like different types"
+	line "of music,"
 
-	para "one's entitled to"
-	line "their own opinion."
+	para "but everyone's entitled to their"
+	line "own opinion."
 
 	para "Don't be a hater!"
 	done

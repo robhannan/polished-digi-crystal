@@ -134,29 +134,20 @@ Route36FloriaScript:
 	iftrue_jumptextfaceplayer FloriaTextAfterSquirtBottle
 	jumpthistextfaceplayer
 
-	text "I'm the Flower"
-	line "Shop's Floria!"
+	text "I'm the Flower Shop's Floria!"
 
 	para "Listen, listen!"
 
-	para "When I sprinkled"
-	line "water on that"
+	para "When I sprinkled water on that"
+	line "wiggly tree, it jumped right up!"
 
-	para "wiggly tree, it"
-	line "jumped right up!"
+	para "It just has to be a #mon."
 
-	para "It just has to be"
-	line "a #mon."
+	para "I bet it would be shocked out of"
+	line "its disguise if you soaked it!"
 
-	para "I bet it would be"
-	line "shocked out of its"
-
-	para "disguise if you"
-	line "soaked it!"
-
-	para "I know! I'll tell"
-	line "my sis and borrow"
-	cont "her water bottle!"
+	para "I know! I'll tell my sis and"
+	line "borrow her water bottle!"
 	done
 
 Route36RockSmashGuyScript:
@@ -170,11 +161,8 @@ Route36RockSmashGuyScript:
 
 	text "Wa-hey!"
 
-	para "I was going to"
-	line "snap that tree"
-
-	para "with my straight-"
-	line "arm punch."
+	para "I was going to snap that tree"
+	line "with my straight-arm punch."
 
 	para "But I couldn't!"
 	line "I'm a failure!"
@@ -195,11 +183,8 @@ else
 	line "Brick Break."
 endc
 
-	para "You can shatter"
-	line "rocks with just a"
-
-	para "single well-aimed"
-	line "smack."
+	para "You can shatter rocks with just"
+	line "a single well-aimed smack."
 
 	para "If any rocks are"
 	line "in your way, just"
@@ -215,14 +200,12 @@ Route36LassScript:
 	iftrue_jumptextfaceplayer Route36LassText_ClearedSudowoodo
 	jumpthistextfaceplayer
 
-	text "An odd tree is"
-	line "blocking the way"
-	cont "to Goldenrod City."
+	text "An odd tree is blocking the way"
+	line "to Goldenrod City."
 
-	para "I wanted to go see"
-	line "the huge #mon"
+	para "I wanted to go see the huge"
 
-	para "Center they just"
+	para "#mon Center they just"
 	line "opened…"
 	done
 
@@ -377,93 +360,74 @@ Route36CooltrainerfChiaraScript:
 	jumpthisopenedtext
 
 .AfterText2:
-	text "With skill like"
-	line "yours, I'm not the"
+	text "With skill like yours,"
 
-	para "only elite trainer"
-	line "who'll want to test"
-	cont "you."
+	para "I'm not the only elite trainer"
+	line "who'll want to test you."
 	done
 
 .IntroText:
-	text "I saw how you woke"
-	line "up that Stingmon."
+	text "I saw how you woke up"
+	line "that Stingmon."
 
 	para "You did great!"
 
-	para "And you have a"
-	line "Plain Badge."
-	cont "So do I!"
+	para "And you have a Plain Badge."
+	line "So do I!"
 
 	para "How about this?"
-	line "Take out all the"
 
-	para "trainers on Routes"
-	line "36 and 37."
+	para "Take out all the trainers on"
+	line "Routes 36 and 37."
 
-	para "Then I'll fight"
-	line "you myself!"
+	para "Then I'll fight you myself!"
 	done
 
 .QuestionText:
-	text "So you beat every-"
-	line "one else in the"
-	cont "area."
+	text "So you beat everyone else in"
+	line "the area."
 
-	para "Then it's time for"
-	line "our showdown!"
+	para "Then it's time for our showdown!"
 
-	para "I use a Binding"
-	line "Band to press my"
-	cont "advantage."
+	para "I use a Binding Band to press"
+	line "my advantage."
 
-	para "Think you're ready"
-	line "for me?"
+	para "Think you're ready for me?"
 	done
 
 .RefusedText:
-	text "Well, I'm ready"
-	line "when you are!"
+	text "Well, I'm ready when you are!"
 	done
 
 .SeenText:
-	text "You won't last"
-	line "long against my"
-	cont "technique!"
+	text "You won't last long against"
+	line "my technique!"
 	done
 
 .BeatenText:
-	text "I'm the one who"
-	line "didn't last?!"
+	text "I'm the one who didn't last?!"
 	done
 
 .AfterText1:
-	text "You observed my"
-	line "technique and"
-	cont "countered it."
+	text "You observed my technique and"
+	line "countered it."
 
-	para "Why not try it"
-	line "yourself?"
+	para "Why not try it yourself?"
 
-	para "Here, it's for"
-	line "you!"
+	para "Here, it's for you!"
 	done
 
 GenericTrainerPsychicMark:
 	generictrainer PSYCHIC_T, MARK, EVENT_BEAT_PSYCHIC_MARK, PsychicMarkSeenText, PsychicMarkBeatenText
 
-	text "I'd be strong if"
-	line "only I could tell"
-
-	para "what my opponent"
-	line "was thinking."
+	text "I'd be strong if only I could tell"
+	line "what my opponent was thinking."
 	done
 
 GenericTrainerSchoolgirlMolly:
 	generictrainer SCHOOLGIRL, MOLLY, EVENT_BEAT_SCHOOLGIRL_MOLLY, SchoolgirlMollySeenText, SchoolgirlMollyBeatenText
 
-	text "I still have a"
-	line "lot to learn."
+	text "I still have a lot to learn."
 	done
 
 ArthurScript:
@@ -485,14 +449,12 @@ ArthurScript:
 	setevent EVENT_GOT_HARD_STONE_FROM_ARTHUR
 	jumpthisopenedtext
 
-	text "Arthur: A #mon"
-	line "that uses Rock-"
+	text "Arthur: A #mon that uses"
+	line "Rock-type moves should"
 
-	para "type moves should"
-	line "hold on to that."
+	para "hold on to that."
 
-	para "It pumps up Rock-"
-	line "type attacks."
+	para "It pumps up Rock-type attacks."
 	done
 
 .AlreadyGotStone:
@@ -504,9 +466,8 @@ ArthurScript:
 ArthurNotThursdayScript:
 	jumpthisopenedtext
 
-	text "Arthur: Today's"
-	line "not Thursday. How"
-	cont "disappointing."
+	text "Arthur: Today's not Thursday."
+	line "How disappointing."
 	done
 
 WeirdTreeMovement_Flee:
@@ -549,92 +510,79 @@ Route36SuicuneMovement:
 	step_end
 
 UseSquirtbottleText:
-	text "It's a weird tree."
-	line "Use SquirtBottle?"
+	text "It's a weird tree. Use"
+	line "SquirtBottle?"
 	done
 
 UsedSquirtbottleText:
-	text "<PLAYER> used the"
-	line "SquirtBottle."
+	text "<PLAYER> used the SquirtBottle."
 	done
 
 SudowoodoAttackedText:
-	text "The weird tree"
-	line "doesn't like the"
-	cont "SquirtBottle!"
+	text "The weird tree doesn't like"
+	line "the SquirtBottle!"
 
-	para "The weird tree"
-	line "attacked!"
+	para "The weird tree attacked!"
 	done
 
 
 FloriaTextAfterSquirtBottle:
-	text "I'm the Flower"
-	line "Shop's Floria!"
+	text "I'm the Flower Shop's Floria!"
 
-	para "When I told my sis"
-	line "about the jiggly"
+	para "When I told my sis about the"
+	line "jiggly tree,"
 
-	para "tree, she said"
-	line "it's dangerous."
+	para "she said it's dangerous."
 
-	para "Oh, she lent you"
-	line "her water bottle?"
+	para "Oh, she lent you her water"
+	line "bottle?"
 
-	para "You must be a good"
-	line "trainer then!"
+	para "You must be a good trainer"
+	line "then!"
 
-	para "I'll leave the"
-	line "weird tree to you."
+	para "I'll leave the weird tree to you."
 
 	para "Ta-ta!"
 	done
 
 FloriaTextAfterSudowoodo:
-	text "I just knew that"
-	line "wiggly tree was a"
-	cont "#mon!"
+	text "I just knew that wiggly tree"
+	line "was a #mon!"
 
-	para "I was going to"
-	line "shock it out of"
+	para "I was going to shock it out of"
+	line "its disguise,"
 
-	para "its disguise, but"
-	line "you beat me to it!"
+	para "but you beat me to it!"
 
-	para "Oh well, I'll head"
-	line "back to the Flower"
-	cont "Shop."
+	para "Oh well, I'll head back to the"
+	line "Flower Shop."
 
-	para "I'm Floria, by the"
-	line "way."
+	para "I'm Floria, by the way."
 
 	para "Ta-ta!"
 	done
 
 
 RockSmashGuyText2:
-	text "Did you clear that"
-	line "wretched tree?"
+	text "Did you clear that wretched"
+	line "tree?"
 
 	para "I'm impressed!"
-	line "I want you to"
-	cont "have this."
+	line "I want you to have this."
 	done
 
 
 
 Route36LassText_ClearedSudowoodo:
-	text "That odd tree dis-"
-	line "appeared without a"
-	cont "trace."
+	text "That odd tree disappeared"
+	line "without a trace."
 
-	para "Oh! That tree was"
-	line "really a #mon?"
+	para "Oh! That tree was really"
+	line "a #mon?"
 	done
 
 PsychicMarkSeenText:
-	text "I'm going to read"
-	line "your thoughts!"
+	text "I'm going to read your thoughts!"
 	done
 
 PsychicMarkBeatenText:
@@ -642,9 +590,8 @@ PsychicMarkBeatenText:
 	done
 
 SchoolgirlMollySeenText:
-	text "Mr.Earl taught me"
-	line "how to battle with"
-	cont "#mon!"
+	text "Mr.Earl taught me how to battle"
+	line "with #mon!"
 	done
 
 SchoolgirlMollyBeatenText:
@@ -652,45 +599,38 @@ SchoolgirlMollyBeatenText:
 	done
 
 SchoolboyAlan1SeenText:
-	text "Thanks to my stud-"
-	line "ies, I'm ready for"
-	cont "any #mon!"
+	text "Thanks to my studies, I'm ready"
+	line "for any #mon!"
 	done
 
 SchoolboyAlan1BeatenText:
-	text "Oops! Computation"
-	line "error?"
+	text "Oops! Computation error?"
 	done
 
 SchoolboyAlanBooksText:
-	text "Darn. I study five"
-	line "hours a day too."
+	text "Darn. I study five hours a"
+	line "day too."
 
-	para "There's more to"
-	line "learning than just"
-	cont "reading books."
+	para "There's more to learning than"
+	line "just reading books."
 	done
 
 MeetArthurText:
-	text "Arthur: Who are"
-	line "you?"
+	text "Arthur: Who are you?"
 
-	para "I'm Arthur of"
-	line "Thursday."
+	para "I'm Arthur of Thursday."
 	done
 
 ArthurGivesGiftText:
-	text "Here. You can have"
-	line "this."
+	text "Here. You can have this."
 	done
 
 
 ArthurThursdayText:
-	text "Arthur: I'm Arthur"
-	line "of Thursday. I'm"
+	text "Arthur: I'm Arthur of Thursday."
 
-	para "the second son out"
-	line "of seven children."
+	para "I'm the second son out of"
+	line "seven children."
 	done
 
 
@@ -699,39 +639,32 @@ Route36SignText:
 	done
 
 RuinsOfAlphNorthSignText:
-	text "Ruins of Alph"
-	line "North Entrance"
+	text "Ruins of Alph North Entrance"
 	done
 
 Route36TrainerTips1Text:
 	text "Trainer Tips"
 
-	para "#mon stats"
-	line "vary--even within"
-	cont "the same species."
+	para "#mon stats vary--even within"
+	line "the same species."
 
-	para "Their stats may be"
-	line "similar at first."
+	para "Their stats may be similar"
+	line "at first."
 
-	para "However, differ-"
-	line "ences will become"
+	para "However,"
 
-	para "pronounced as the"
-	line "#mon grow."
+	para "differences will become"
+	line "pronounced as the #mon grow."
 	done
 
 Route36TrainerTips2Text:
 	text "Trainer Tips"
 
-	para "Use Dig to return"
-	line "to the entrance of"
-	cont "any place."
+	para "Use Dig to return to the"
+	line "entrance of any place."
 
-	para "It is convenient"
-	line "for exploring"
-
-	para "caves and other"
-	line "landmarks."
+	para "It is convenient for exploring"
+	line "caves and other landmarks."
 	done
 
 Route36AdvancedTips1Text:
@@ -743,21 +676,16 @@ Route36AdvancedTips1Text:
 	cont "textbox frames and"
 
 	assert NUM_FONTS == 8
-	para "eight different"
-	line "text typefaces in"
-	cont "the Options!"
+	para "eight different text typefaces"
+	line "in the Options!"
 	done
 
 Route36AdvancedTips2Text:
 	text "Advanced Tips!"
 
-	para "Treating your"
-	line "#mon with hair-"
-	cont "cuts, blessings or"
+	para "Treating your #mon with"
+	line "haircuts, blessings or massages"
 
-	para "massages can make"
-	line "them help you out"
-
-	para "in battles due to"
-	line "their affection!"
+	para "can make them help you out in"
+	line "battles due to their affection!"
 	done

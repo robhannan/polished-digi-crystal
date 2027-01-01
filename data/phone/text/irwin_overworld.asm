@@ -1,53 +1,43 @@
 IrwinAskNumber1Text:
-	text "You're the best"
-	line "I've ever battled!"
+	text "You're the best I've ever"
+	line "battled!"
 
-	para "Huh? You're the"
-	line "one who saved all"
-	cont "the Otamamon?"
+	para "Huh? You're the one who saved"
+	line "all the Otamamon?"
 
-	para "Well, no wonder I"
-	line "couldn't beat you!"
+	para "Well, no wonder I couldn't"
+	line "beat you!"
 
-	para "Would it be OK to"
-	line "get your number?"
+	para "Would it be OK to get your"
+	line "number?"
 
-	para "I don't want to"
-	line "miss anything you"
-	cont "do from now on!"
+	para "I don't want to miss anything"
+	line "you do from now on!"
 	done
 
 IrwinAskNumber2Text:
-	text "You will tell me"
-	line "your phone number?"
+	text "You will tell me your phone"
+	line "number?"
 	done
 
 IrwinNumberAcceptedText:
-	text "Wow! Gee, thanks!"
-	line "Now I can call you"
+	text "Wow! Gee, thanks! Now I can call"
+	line "you anytime,"
 
-	para "anytime, whether"
-	line "anything's up or"
-
-	para "not. You know,"
-	line "just to chat!"
+	para "whether anything's up or not."
+	line "You know, just to chat!"
 	done
 
 IrwinNumberDeclinedText:
 	text "Oh, but…"
 	line "I'm not dangerous!"
 
-	para "I just want to"
-	line "call and chat"
-
-	para "about everything"
-	line "and nothing!"
+	para "I just want to call and chat"
+	line "about everything and nothing!"
 	done
 
 IrwinPhoneFullText:
-	text "Your phone list is"
-	line "already full…"
+	text "Your phone list is already full…"
 
-	para "You must be really"
-	line "popular…"
+	para "You must be really popular…"
 	done

@@ -43,60 +43,44 @@ CeladonUniversity1F_MapScriptHeader:
 	object_event 23, 13, SPRITE_BATTLE_GIRL, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, PAL_NPC_RED, OBJECTTYPE_COMMAND, jumptextfaceplayer, CeladonUniversity1FCooltrainerfText, -1
 
 CeladonUniversity1FSuperNerdText:
-	text "Some academics be-"
-	line "lieve there are"
+	text "Some academics believe there"
+	line "are other universes parallel"
 
-	para "other universes"
-	line "parallel to this"
-	cont "one."
+	para "to this one."
 
-	para "Does that mean"
-	line "there's a universe"
+	para "Does that mean there's a"
+	line "universe without any #mon?"
 
-	para "without any"
-	line "#mon?"
-
-	para "That would be"
-	line "tragic!"
+	para "That would be tragic!"
 	done
 
 CeladonUniversity1FLassText:
-	text "This place offers"
-	line "courses of study"
+	text "This place offers courses of"
+	line "study in everything from flower"
 
-	para "in everything from"
-	line "flower arranging"
-
-	para "to #mon"
-	line "psychology!"
+	para "arranging to #mon psychology!"
 	done
 
 CeladonUniversity1FCooltrainermText:
-	text "Everyone at this"
-	line "university is a"
-	cont "#mon trainer."
+	text "Everyone at this university is a"
+	line "#mon trainer."
 
-	para "To get offered a"
-	line "place here, you"
+	para "To get offered a place here,"
 
-	para "have to pass a"
-	line "series of #mon"
-	cont "battling tests."
+	para "you have to pass a series of"
+	line "#mon battling tests."
 	done
 
 CeladonUniversity1FYoungsterText:
-	text "Swimmon is the"
-	line "university's mascot"
-	cont "#mon."
+	text "Swimmon is the university's"
+	line "mascot #mon."
 
-	para "It's a symbol that"
-	line "anybody can aspire"
-	cont "to greatness!"
+	para "It's a symbol that anybody can"
+	line "aspire to greatness!"
 	done
 
 CeladonUniversity1FChildText:
-	text "Ugh! I can't find"
-	line "my next class…"
+	text "Ugh! I can't find my next class…"
 
 	para "I'm gonna be late!"
 	done
@@ -104,40 +88,28 @@ CeladonUniversity1FChildText:
 CeladonUniversity1FPokefanmText:
 	text "I'm the janitor!"
 
-	para "Be careful, the"
-	line "floor is wet!"
+	para "Be careful, the floor is wet!"
 	done
 
 CeladonUniversity1FReceptionistText:
-	text "Welcome to Celadon"
-	line "University!"
+	text "Welcome to Celadon University!"
 
-	para "Classrooms and the"
-	line "principal's office"
-	cont "are down the hall."
+	para "Classrooms and the principal's"
+	line "office are down the hall."
 
-	para "The library is to"
-	line "your right, the"
+	para "The library is to your right, the"
+	line "student lounge to your left."
 
-	para "student lounge to"
-	line "your left."
-
-	para "The cafeteria,"
-	line "pool, and nurse's"
-
-	para "office are up-"
-	line "stairs."
+	para "The cafeteria, pool, and nurse's"
+	line "office are upstairs."
 	done
 
 CeladonUniversity1FCooltrainerfText:
-	text "I'm studying to be"
-	line "a #mon nurse."
+	text "I'm studying to be a #mon"
+	line "nurse."
 
-	para "With so many spe-"
-	line "cies out there,"
-
-	para "it's a steep"
-	line "learning curve!"
+	para "With so many species out there,"
+	line "it's a steep learning curve!"
 	done
 
 CeladonUniversity1FPrincipalsOfficeSignText:
@@ -169,16 +141,14 @@ CeladonUniversity1FLibrarySignText:
 	done
 
 CeladonUniversity1FTrophyCaseSignText:
-	text "The case is full"
-	line "of trophies and"
-	cont "medals."
+	text "The case is full of trophies"
+	line "and medals."
 	done
 
 CeladonUniversity1FBookshelfText:
-	text "There are tons of"
-	line "yearbooks here."
+	text "There are tons of yearbooks"
+	line "here."
 
-	para "Students have"
-	line "scribbled all over"
-	cont "them."
+	para "Students have scribbled all"
+	line "over them."
 	done

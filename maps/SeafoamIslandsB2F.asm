@@ -28,53 +28,44 @@ SeafoamIslandsB2F_MapScriptHeader:
 GenericTrainerSkierCady:
 	generictrainer SKIER, CADY, EVENT_BEAT_SKIER_CADY, SkierCadySeenText, SkierCadyBeatenText
 
-	text "That was a hot"
-	line "battle!"
+	text "That was a hot battle!"
 	done
 
 GenericTrainerBoarderShaun:
 	generictrainer BOARDER, SHAUN, EVENT_BEAT_BOARDER_SHAUN, BoarderShaunSeenText, BoarderShaunBeatenText
 
-	text "All right, please"
-	line "pass through!"
+	text "All right, please pass through!"
 	done
 
 GenericTrainerBoarderBryce:
 	generictrainer BOARDER, BRYCE, EVENT_BEAT_BOARDER_BRYCE, BoarderBryceSeenText, BoarderBryceBeatenText
 
-	text "Trainers are"
-	line "everywhere."
+	text "Trainers are everywhere."
 	done
 
 SkierCadySeenText:
-	text "To beat the cold,"
-	line "try warm clothes"
-	cont "and a hot drink!"
+	text "To beat the cold, try warm"
+	line "clothes and a hot drink!"
 	done
 
 SkierCadyBeatenText:
-	text "Argh, all the way"
-	line "out here!"
+	text "Argh, all the way out here!"
 	done
 
 BoarderShaunSeenText:
-	text "Hey, hey, you're"
-	line "in my way! Right!"
+	text "Hey, hey, you're in my"
+	line "way! Right!"
 	done
 
 BoarderShaunBeatenText:
-	text "I got kicked"
-	line "around…"
+	text "I got kicked around…"
 	done
 
 BoarderBryceSeenText:
-	text "What did you"
-	line "come all the way"
-	cont "out here for,"
-	cont "I wonder."
+	text "What did you come all the way"
+	line "out here for, I wonder."
 	done
 
 BoarderBryceBeatenText:
-	text "I lost all the"
-	line "way out here…"
+	text "I lost all the way out here…"
 	done

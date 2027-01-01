@@ -34,9 +34,8 @@ OlivineLighthouseJasmine:
 .ExplainedSickness:
 	jumpthisopenedtext
 
-	text "…May I ask you to"
-	line "get some medicine"
-	cont "for me? Please?"
+	text "…May I ask you to get some"
+	line "medicine for me? Please?"
 	done
 
 .BroughtSecretpotion:
@@ -108,8 +107,8 @@ OlivineLighthouseAmphy:
 	promptbutton
 	jumpthisopenedtext
 
-	text "Its breathing is"
-	line "terribly labored…"
+	text "Its breathing is terribly"
+	line "labored…"
 	done
 
 .HealthyNow:
@@ -154,71 +153,56 @@ OlivineLighthouseJasmineLeavesRightMovement:
 	step_end
 
 JasmineCianwoodPharmacyText:
-	text "Jasmine: …This"
-	line "#mon always"
+	text "Jasmine: …This #mon always"
+	line "kept the sea lit at night."
 
-	para "kept the sea lit"
-	line "at night."
+	para "…But it suddenly got sick… It's"
+	line "gasping for air…"
 
-	para "…But it suddenly"
-	line "got sick… It's"
-	cont "gasping for air…"
+	para "…I understand that there"
 
-	para "…I understand"
-	line "that there is a"
-
-	para "wonderful Pharmacy"
+	para "is a wonderful Pharmacy"
 	line "in Cianwood…"
 
-	para "But that's across"
-	line "the sea…"
+	para "But that's across the sea…"
 
-	para "And I can't leave"
-	line "Amphy unattended…"
+	para "And I can't leave Amphy"
+	line "unattended…"
 	done
 
 
 JasmineCureAmphyText:
-	text "Jasmine: …Will"
-	line "that medicine cure"
-	cont "Amphy?"
+	text "Jasmine: …Will that medicine"
+	line "cure Amphy?"
 	done
 
 PlayerHandedSecretpotionText:
 	text "<PLAYER> handed the"
-	line "SecretPotion to"
-	cont "Jasmine."
+	line "SecretPotion to Jasmine."
 	done
 
 JasmineDontBeOffendedText:
-	text "Jasmine: …Um,"
-	line "please don't be"
-	cont "offended…"
+	text "Jasmine: …Um, please don't"
+	line "be offended…"
 
-	para "…Amphy will not"
-	line "take anything from"
-	cont "anyone but me…"
+	para "…Amphy will not take anything"
+	line "from anyone but me…"
 	done
 
 JasmineAmphyHowAreYouFeelingText:
 	text "Jasmine: …"
 
-	para "Amphy, how are you"
-	line "feeling?"
+	para "Amphy, how are you feeling?"
 	done
 
 JasmineThankYouText:
-	text "Jasmine: …Oh, I'm"
-	line "so relieved…"
+	text "Jasmine: …Oh, I'm so relieved…"
 
-	para "This is just so"
-	line "wonderful…"
+	para "This is just so wonderful…"
 
-	para "Thank you so very,"
-	line "very much."
+	para "Thank you so very, very much."
 
-	para "…I will return to"
-	line "the Gym…"
+	para "…I will return to the Gym…"
 	done
 
 JasmineISeeText:
@@ -233,6 +217,5 @@ AmphyPalPalooText:
 
 
 AmphyPaluPaluluText:
-	text "Amphy: Palu!"
-	line "Palulu!"
+	text "Amphy: Palu! Palulu!"
 	done

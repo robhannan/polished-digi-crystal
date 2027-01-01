@@ -109,9 +109,8 @@ MovementData_WarpToSinjohRuins:
 	step_end
 
 RuinsofAlphSinjohChamberMystriText:
-	text "The lead enters"
-	line "the Mystri Stage"
-	cont "at last."
+	text "The lead enters the Mystri"
+	line "Stage at last."
 	done
 
 RuinsofAlphSinjohChamberSurpriseText: ; text > text

@@ -106,67 +106,53 @@ CeladonCityTutorSwaggerScript:
 .NoSilverLeaf
 	jumpthisopenedtext
 
-	text "…You have no"
-	line "Silver Leaf?"
-	cont "What a pity."
+	text "…You have no Silver Leaf?"
+	line "What a pity."
 	done
 
 .TeachMove
 	takeitem SILVER_LEAF
 	jumpthisopenedtext
 
-	text "Behold! Your #-"
-	line "mon has learned"
-	cont "to Swagger!"
+	text "Behold! Your #mon has"
+	line "learned to Swagger!"
 	done
 
 CeladonCityRichBoyText:
-	text "Is my suit not"
-	line "bedazzling?"
+	text "Is my suit not bedazzling?"
 
-	para "It turns heads"
-	line "when I swagger"
-	cont "down the street!"
+	para "It turns heads when I swagger"
+	line "down the street!"
 
-	para "The people love"
-	line "me!"
+	para "The people love me!"
 
-	para "I'm in a generous"
-	line "mood today."
+	para "I'm in a generous mood today."
 	done
 
 Text_CeladonCityTutorSwagger:
-	text "I shall teach"
-	line "your #mon to"
+	text "I shall teach your #mon to"
+	line "Swagger like me"
 
-	para "Swagger like me"
-	line "for merely a"
-	cont "Silver Leaf."
+	para "for merely a Silver Leaf."
 	done
 
 
 Text_CeladonCityTutorQuestion:
-	text "You wish me to"
-	line "teach your #-"
-	cont "mon Swagger?"
+	text "You wish me to teach your"
+	line "#mon Swagger?"
 	done
 
 
 
 CeladonCityFisherText:
-	text "This Sakuyamon is"
-	line "my partner."
+	text "This Sakuyamon is my partner."
 
-	para "It used to be"
-	line "Quiet, but the"
+	para "It used to be Quiet,"
 
-	para "manager lady in"
-	line "the condo here"
+	para "but the manager lady in the"
+	line "condo here brewed us some tea"
 
-	para "brewed us some"
-	line "tea with a Mint"
-
-	para "Leaf that made it"
+	para "with a Mint Leaf that made it"
 	line "act more Jolly!"
 	done
 
@@ -175,117 +161,92 @@ CeladonCityPoliwrathText:
 	done
 
 CeladonCityTeacher1Text:
-	text "I lost at the slot"
-	line "machines again…"
+	text "I lost at the slot machines"
+	line "again…"
 
-	para "We girls also play"
-	line "the slots now."
+	para "We girls also play the"
+	line "slots now."
 
-	para "You should check"
-	line "them out too."
+	para "You should check them out too."
 	done
 
 CeladonCityGramps1Text:
-	text "Numemon have been"
-	line "appearing lately."
+	text "Numemon have been appearing"
+	line "lately."
 
-	para "See that pond out"
-	line "in front of the"
+	para "See that pond out in front of"
+	line "the house?"
 
-	para "house? Numemon"
-	line "live there now."
+	para "Numemon live there now."
 
-	para "Where did they"
-	line "come from? This is"
-	cont "a serious problem…"
+	para "Where did they come from? This"
+	line "is a serious problem…"
 	done
 
 CeladonCityGramps2Text:
-	text "Nihihi! This Gym"
-	line "is great! Only"
-
-	para "girls are allowed"
-	line "here!"
+	text "Nihihi! This Gym is great! Only"
+	line "girls are allowed here!"
 	done
 
 CeladonCityPicnickerText:
-	text "It's our responsi-"
-	line "bility as Gym"
+	text "It's our responsibility as"
+	line "Gym trainers"
 
-	para "trainers to tend"
-	line "to these flowers."
+	para "to tend to these flowers."
 
-	para "The University"
-	line "here also counts"
-
-	para "it as practical"
-	line "gardening credit."
+	para "The University here also counts"
+	line "it as practical gardening credit."
 	done
 
 CeladonCityYoungster1Text:
-	text "Want to know a"
-	line "secret?"
+	text "Want to know a secret?"
 
-	para "Celadon Condo"
-	line "has a hidden back"
-	cont "door."
+	para "Celadon Condo has a hidden"
+	line "back door."
 	done
 
 CeladonCityYoungster2Text:
-	text "The restaurant"
-	line "there is having an"
-	cont "eating contest."
+	text "The restaurant there is having"
+	line "an eating contest."
 
-	para "There's one con-"
-	line "testant from the"
+	para "There's one contestant from the"
+	line "Sinnoh region this year."
 
-	para "Sinnoh region this"
-	line "year."
-
-	para "Just watching her"
-	line "go at it makes me"
-	cont "feel bloated…"
+	para "Just watching her go at it"
+	line "makes me feel bloated…"
 	done
 
 CeladonCityTeacher2Text:
-	text "Celadon Dept.Store"
-	line "has the biggest"
+	text "Celadon Dept.Store has"
+	line "the biggest"
 
-	para "and best selection"
-	line "of merchandise."
+	para "and best selection of"
+	line "merchandise."
 
-	para "If you can't get"
-	line "it there, you"
+	para "If you can't get it there, you"
+	line "can't get it anywhere."
 
-	para "can't get it any-"
-	line "where."
-
-	para "Gee… I sound like"
-	line "a sales clerk."
+	para "Gee… I sound like a sales clerk."
 	done
 
 CeladonCityLassText_PCC:
-	text "I love being"
-	line "surrounded by tall"
-	cont "buildings!"
+	text "I love being surrounded by"
+	line "tall buildings!"
 
-	para "Isn't it true that"
-	line "Goldenrod #mon"
+	para "Isn't it true that Goldenrod"
+	line "#mon Center was made much,"
 
-	para "Center was made"
-	line "much, much bigger?"
+	para "much bigger?"
 
 	para "That is so neat!"
-	line "I wish we had a"
 
-	para "place like that in"
-	line "Kanto…"
+	para "I wish we had a place like that"
+	line "in Kanto…"
 	done
 
 CeladonCityLassText:
-	text "#mon are offer-"
-	line "ed as prizes at"
-	cont "the Game Corner."
+	text "#mon are offered as prizes at"
+	line "the Game Corner."
 
 	para "The poor things…"
 	done
@@ -293,30 +254,25 @@ CeladonCityLassText:
 CeladonCitySignText:
 	text "Celadon City"
 
-	para "The City of"
-	line "Rainbow Dreams"
+	para "The City of Rainbow Dreams"
 	done
 
 CeladonGymSignText:
-	text "Celadon City"
-	line "#mon Gym"
-	cont "Leader: Erika"
+	text "Celadon City #mon Gym"
+	line "Leader: Erika"
 
-	para "The Nature-Loving"
-	line "Princess"
+	para "The Nature-Loving Princess"
 	done
 
 CeladonUniversitySignText:
 	text "Celadon University"
 
-	para "“Growth Through"
-	line "Studying”"
+	para "“Growth Through Studying”"
 	done
 
 CeladonCityDeptStoreSignText:
-	text "Find What You"
-	line "Need at Celadon"
-	cont "Dept.Store!"
+	text "Find What You Need at"
+	line "Celadon Dept.Store!"
 	done
 
 CeladonCityHomeDecorStoreSignText:
@@ -325,36 +281,31 @@ CeladonCityHomeDecorStoreSignText:
 	done
 
 CeladonCityMansionSignText:
-	text "Celadon"
-	line "Condominiums"
+	text "Celadon Condominiums"
 	done
 
 CeladonCityGameCornerSignText:
-	text "The Playground for"
-	line "Everybody!"
+	text "The Playground for Everybody!"
 
 	para "Celadon City"
 	line "Game Corner"
 	done
 
 CeladonCityPrizeExchangeSignText:
-	text "Coins exchanged"
-	line "for prizes!"
-	cont "Prize Exchange"
+	text "Coins exchanged for prizes!"
+	line "Prize Exchange"
 	done
 
 CeladonCityCafeSignText:
 	text "Celadon Diner"
 
-	para "Eatathon Contest"
-	line "all day today!"
+	para "Eatathon Contest all day today!"
 	done
 
 CeladonCityHotelSignText:
 	text "Celadon Hotel"
 
-	para "Relax in our"
-	line "swimming pool!"
+	para "Relax in our swimming pool!"
 	done
 
 CeladonCityTrainerTips1Text:
@@ -367,23 +318,19 @@ else
 endc
 	line "protects #mon"
 
-	para "against stat"
-	line "reductions."
+	para "against stat reductions."
 
-	para "Get your items at"
-	line "Celadon Dept."
-	cont "Store!"
+	para "Get your items at Celadon"
+	line "Dept. Store!"
 	done
 
 CeladonCityTrainerTips2Text:
 	text "Trainer Tips"
 
-	para "Eevee is a #mon"
-	line "full of potential."
+	para "Eevee is a #mon full"
+	line "of potential."
 
-	para "Try exposing it to"
-	line "many different"
-	cont "locations, times"
-	cont "of day, and"
-	cont "Digimentals."
+	para "Try exposing it to many"
+	line "different locations, times of"
+	cont "day, and Digimentals."
 	done

@@ -1,58 +1,50 @@
 RalphAskNumber1Text:
-	text "Don't young people"
-	line "fish anymore?"
+	text "Don't young people fish"
+	line "anymore?"
 
-	para "I've seen rare"
-	line "#mon while I've"
-	cont "been fishing…"
+	para "I've seen rare #mon while I've"
+	line "been fishing…"
 
-	para "You young people"
-	line "like that, right?"
+	para "You young people like"
+	line "that, right?"
 
-	para "Want to trade"
-	line "phone numbers?"
+	para "Want to trade phone numbers?"
 
-	para "I'll let you know"
-	line "if I see anything."
+	para "I'll let you know if I see"
+	line "anything."
 	done
 
 RalphAskNumber2Text:
-	text "Hm? So you do want"
-	line "me to phone if I"
-	cont "see rare #mon?"
+	text "Hm? So you do want me to"
+	line "phone if I see rare #mon?"
 	done
 
 RalphNumberAcceptedText:
-	text "Yep, phone if I"
-	line "see rare #mon."
+	text "Yep, phone if I see rare"
+	line "#mon."
 
-	para "Don't worry, I"
-	line "won't forget!"
+	para "Don't worry, I won't forget!"
 	done
 
 RalphNumberDeclinedText:
 	text "Oh…"
-	line "My own kids won't"
 
-	para "even give me their"
-	line "phone numbers…"
+	para "My own kids won't even give me"
+	line "their phone numbers…"
 
-	para "Is that how young"
-	line "people are today?"
+	para "Is that how young people"
+	line "are today?"
 	done
 
 RalphPhoneFullText:
-	text "Your phone's"
-	line "memory is full."
+	text "Your phone's memory is full."
 
-	para "It seems that"
-	line "young people all"
-	cont "have D-Terminals."
+	para "It seems that young people all"
+	line "have D-Terminals."
 	done
 
 RalphRematchText:
 	text "Hey, kid!"
 
-	para "No losing for me"
-	line "this day!"
+	para "No losing for me this day!"
 	done

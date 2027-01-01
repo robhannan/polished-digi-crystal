@@ -17,18 +17,15 @@ VermilionMart_MapScriptHeader:
 	object_event  8,  6, SPRITE_LADY, SPRITEMOVEDATA_WALK_LEFT_RIGHT, 0, 1, -1, PAL_NPC_BLUE, OBJECTTYPE_COMMAND, jumptextfaceplayer, VermilionMartBeautyText, -1
 
 VermilionMartSuperNerdText:
-	text "Team Rocket is no"
-	line "longer in Kanto."
+	text "Team Rocket is no longer"
+	line "in Kanto."
 
-	para "That alone makes"
-	line "me happy."
+	para "That alone makes me happy."
 	done
 
 VermilionMartBeautyText:
-	text "I'm thinking about"
-	line "going shopping in"
-	cont "Saffron."
+	text "I'm thinking about going"
+	line "shopping in Saffron."
 
-	para "They sell Luxury"
-	line "Balls there."
+	para "They sell Luxury Balls there."
 	done

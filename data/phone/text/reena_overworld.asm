@@ -1,45 +1,39 @@
 ReenaAskNumber1Text:
 	text "Not bad…"
-	line "It's something to"
 
-	para "beat me, even by"
-	line "an unlikely fluke…"
+	para "It's something to beat me, even"
+	line "by an unlikely fluke…"
 
-	para "I like you! Give"
-	line "me your number!"
+	para "I like you! Give me your number!"
 
-	para "You can be my"
-	line "practice partner!"
+	para "You can be my practice partner!"
 	done
 
 ReenaAskNumber2Text:
-	text "Give me your phone"
-	line "number!"
+	text "Give me your phone number!"
 
-	para "You are going to"
-	line "be my practice"
-	cont "partner!"
+	para "You are going to be my"
+	line "practice partner!"
 	done
 
 ReenaNumberAcceptedText:
-	text "Don't be too proud"
-	line "about beating me!"
+	text "Don't be too proud about"
+	line "beating me!"
 
 	para "It was a fluke!"
 	done
 
 ReenaNumberDeclinedText:
-	text "I don't believe"
-	line "it! You're going"
-	cont "to regret this!"
+	text "I don't believe it! You're going"
+	line "to regret this!"
 	done
 
 ReenaPhoneFullText:
-	text "What? Your phone"
-	line "list has no room!"
+	text "What? Your phone list has"
+	line "no room!"
 	done
 
 ReenaRematchText:
-	text "What took you?"
-	line "Start right away!"
+	text "What took you? Start right"
+	line "away!"
 	done

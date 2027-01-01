@@ -42,9 +42,8 @@ RockyBeachSign2Text:
 GenericTrainerSightseermBlaise:
 	generictrainer SIGHTSEERM, BLAISE, EVENT_BEAT_SIGHTSEERM_BLAISE, .SeenText, .BeatenText
 
-	text "Je fais le tour"
-	line "du monde avec mon"
-	cont "#mon."
+	text "Je fais le tour du monde avec"
+	line "mon #mon."
 	done
 
 .SeenText:
@@ -58,121 +57,98 @@ GenericTrainerSightseermBlaise:
 GenericTrainerBeautyIoana:
 	generictrainer BEAUTY, IOANA, EVENT_BEAT_BEAUTY_IOANA, .SeenText, .BeatenText
 
-	text "I have a naturally"
-	line "pale complexion,"
+	text "I have a naturally pale"
+	line "complexion,"
 
-	para "so I have to be"
-	line "careful in the"
-	cont "sun."
+	para "so I have to be careful in"
+	line "the sun."
 	done
 
 .SeenText:
-	text "I come here every"
-	line "year to work on"
-	cont "my tan."
+	text "I come here every year to work"
+	line "on my tan."
 	done
 
 .BeatenText:
-	text "I just got"
-	line "burned!"
+	text "I just got burned!"
 	done
 
 GenericTrainerSightseerfKamila:
 	generictrainer SIGHTSEERF, KAMILA, EVENT_BEAT_SIGHTSEERF_KAMILA, .SeenText, .BeatenText
 
-	text "Alola is an archi-"
-	line "pelago located far"
-	cont "away from here."
+	text "Alola is an archipelago located"
+	line "far away from here."
 
-	para "You should visit"
-	line "it someday!"
+	para "You should visit it someday!"
 	done
 
 .SeenText:
 	text "Alola!"
 
-	para "That's how we greet"
-	line "each other in my"
-	cont "region."
+	para "That's how we greet each other"
+	line "in my region."
 	done
 
 .BeatenText:
-	text "Cheehoo! You're"
-	line "pretty good!"
+	text "Cheehoo! You're pretty good!"
 	done
 
 GenericTrainerAromaLadyHeather:
 	generictrainer AROMA_LADY, HEATHER, EVENT_BEAT_AROMA_LADY_HEATHER, .SeenText, .BeatenText
 
-	text "I studied flower"
-	line "arranging with"
+	text "I studied flower arranging with"
+	line "Erika at Celadon University."
 
-	para "Erika at Celadon"
-	line "University."
-
-	para "She praised this"
-	line "island for its"
-	cont "local fauna."
+	para "She praised this island for its"
+	line "local fauna."
 	done
 
 .SeenText:
-	text "A deep red flower"
-	line "grows all over"
-	cont "this island."
+	text "A deep red flower grows all"
+	line "over this island."
 
 	para "Have you noticed?"
 	done
 
 .BeatenText:
-	text "A lovely battle,"
-	line "but what about"
-	cont "the flowers?"
+	text "A lovely battle, but what about"
+	line "the flowers?"
 	done
 
 GenericTrainerBreederBrenda:
 	generictrainer BREEDER, BRENDA, EVENT_BEAT_BREEDER_BRENDA, .SeenText, .BeatenText
 
-	text "To hatch an Egg,"
-	line "you have to walk"
-	cont "a lot."
+	text "To hatch an Egg, you have to"
+	line "walk a lot."
 
-	para "Where better than"
-	line "sunny Shamouti?"
+	para "Where better than sunny"
+	line "Shamouti?"
 	done
 
 .SeenText:
-	text "The key to good"
-	line "#mon breeding"
+	text "The key to good #mon"
+	line "breeding is a good environment."
 
-	para "is a good enviro-"
-	line "nment."
-
-	para "There's no place"
-	line "better than here!"
+	para "There's no place better"
+	line "than here!"
 	done
 
 .BeatenText:
-	text "Your #mon are"
-	line "well-bred."
+	text "Your #mon are well-bred."
 	done
 
 GenericTrainerSwimmermEzra:
 	generictrainer SWIMMERM, EZRA, EVENT_BEAT_SWIMMERM_EZRA, .SeenText, .BeatenText
 
-	text "I like to go scuba"
-	line "diving here."
+	text "I like to go scuba diving here."
 
-	para "It's so amazing to"
-	line "breathe while"
-	cont "underwater!"
+	para "It's so amazing to breathe"
+	line "while underwater!"
 	done
 
 .SeenText:
-	text "Have you ever won-"
-	line "dered what it's"
-
-	para "like to breathe"
-	line "underwater?"
+	text "Have you ever wondered what"
+	line "it's like to breathe underwater?"
 	done
 
 .BeatenText:
@@ -185,22 +161,18 @@ RockyBeachWilhomenaScript:
 .Text1
 	text "Oh, no. Oh, no…"
 
-	para "My poor little"
-	line "Pikablu is miss-"
-	cont "ing."
+	para "My poor little Pikablu is"
+	line "missing."
 
-	para "No… It couldn't"
-	line "have gone into"
-	cont "Noisy Forest."
+	para "No… It couldn't have gone into"
+	line "Noisy Forest."
 
-	para "It could wander"
-	line "around for weeks"
+	para "It could wander around"
+	line "for weeks"
 
-	para "and never find its"
-	line "way home…"
+	para "and never find its way home…"
 
-	para "Oh, what should I"
-	line "do…?"
+	para "Oh, what should I do…?"
 
 	para "Sob… Sob…"
 	line "Waaaaah!"

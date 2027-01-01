@@ -1,60 +1,46 @@
 BrentRareTradeText:
-	text "Oh yeah, I got an"
-	line "extremely rare"
+	text "Oh yeah,"
 
-	para "#mon in a trade"
-	line "a while back."
+	para "I got an extremely rare #mon"
+	line "in a trade a while back."
 
-	para "Do you want to"
-	line "know what it is?"
+	para "Do you want to know what it is?"
 
-	para "Hehe, I'm keeping"
-	line "it a secret!"
+	para "Hehe, I'm keeping it a secret!"
 	done
 
 BrentDefeatedMonText:
-	text "Oh yeah, I took"
-	line "down this wild"
-
-	para ""
+	text "Oh yeah, I took down this"
+	line "wild "
 	text_ram wStringBuffer4
 	text "."
-	line "It wasn't rare"
 
-	para "enough to bother"
-	line "catching."
+	para "It wasn't rare enough to"
+	line "bother catching."
 	done
 
 BrentLostAMonText:
-	text "Oh yeah, I saw a"
-	line "rare #mon about"
-	cont "an hour ago."
+	text "Oh yeah, I saw a rare #mon"
+	line "about an hour ago."
 
-	para "It was my first"
-	line "sighting. But I"
+	para "It was my first sighting. But I"
+	line "didn't have any # Balls…"
 
-	para "didn't have any"
-	line "# Balls…"
-
-	para "Would Bill laugh"
-	line "at my mistakes?"
+	para "Would Bill laugh at my"
+	line "mistakes?"
 	done
 
 BrentBattleRematchText:
-	text "You've got time"
-	line "like usual, right?"
+	text "You've got time like usual,"
+	line "right?"
 
-	para "Feel like having a"
-	line "battle?"
+	para "Feel like having a battle?"
 
-	para "It'll be a chance"
-	line "to see my rare"
+	para "It'll be a chance to see my rare"
+	line "#mon. It'll be worth your time!"
 
-	para "#mon. It'll be"
-	line "worth your time!"
-
-	para "You know where--"
-	line ""
+	para "You know"
+	line "where--"
 	text_ram wStringBuffer5
 	text "."
 	done
@@ -65,97 +51,71 @@ BrentHangUpText:
 
 BrentFatherGossipText:
 	text "Did you know…?"
-	line "Bill's father is"
 
-	para "supposed to be a"
+	para "Bill's father is supposed to be a"
 	line "great #Maniac."
 	done
 
 BrentGrandpaGossipText:
-	text "Did you know…?"
-	line "Apparently Bill's"
-
-	para "grandpa isn't a"
-	line "#Maniac."
+	text "Did you know…? Apparently Bill's"
+	line "grandpa isn't a #Maniac."
 	done
 
 BrentGoldenrodGossipText:
-	text "Did you know…?"
-	line "Bill's originally"
-	cont "from Goldenrod."
+	text "Did you know…? Bill's originally"
+	line "from Goldenrod."
 	done
 
 BrentRoute25GossipText:
-	text "Did you know…?"
-	line "Bill evidently"
-
-	para "lives on Route 25"
-	line "in Kanto."
+	text "Did you know…? Bill evidently"
+	line "lives on Route 25 in Kanto."
 	done
 
 BrentAbraGossipText:
 	text "Did you know…?"
-	line "Wizardmon was the"
-	cont "first"
 
-	para "#mon that Bill"
-	line "ostensibly caught."
+	para "Wizardmon was the first #mon"
+	line "that Bill ostensibly caught."
 	done
 
 BrentSisterGossipText:
-	text "Did you know…?"
-	line "Bill's younger"
-
-	para "sister apparently"
-	line "can't wink."
+	text "Did you know…? Bill's younger"
+	line "sister apparently can't wink."
 	done
 
 BrentMilkGossipText:
-	text "Did you know…?"
-	line "Bill supposedly"
-
-	para "hates milk and"
-	line "can't drink it."
+	text "Did you know…? Bill supposedly"
+	line "hates milk and can't drink it."
 	done
 
 BrentBattlingGossipText:
-	text "Did you know…?"
-	line "Evidently, Bill"
-
-	para "isn't very good at"
-	line "battling."
+	text "Did you know…? Evidently, Bill"
+	line "isn't very good at battling."
 	done
 
 BrentFlowerShopGossipText:
 	text "Did you know…?"
-	line "Bill appears to"
 
-	para "like the lady at"
+	para "Bill appears to like the lady at"
 	line "the Flower Shop."
 	done
 
 BrentKimonoGirlGossipText:
-	text "Did you know…?"
-	line "Bill's mother is"
-
-	para "said to have been"
-	line "a Kimono Girl."
+	text "Did you know…? Bill's mother is"
+	line "said to have been a Kimono Girl."
 	done
 
 BrentSorryImTooBusyText:
-	text "You wanted to hear"
-	line "about Bill?"
+	text "You wanted to hear about Bill?"
 
-	para "Sorry, but I'm too"
-	line "busy for you."
+	para "Sorry, but I'm too busy for you."
 
-	para "I'll call when I"
-	line "have time."
+	para "I'll call when I have time."
 	done
 
 BrentReminderText:
-	text "You want to see my"
-	line "rare #mon."
+	text "You want to see my rare"
+	line "#mon."
 
 	para "Hurry over to"
 	line ""

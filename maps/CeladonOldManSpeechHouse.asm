@@ -22,9 +22,7 @@ CeladonOldManSpeechHouseGrampsText:
 	done
 
 CeladonOldManSpeechHouseLadyText:
-	text "I'm sorry about"
-	line "my grandpa."
+	text "I'm sorry about my grandpa."
 
-	para "Age hasn't been"
-	line "kind to him."
+	para "Age hasn't been kind to him."
 	done

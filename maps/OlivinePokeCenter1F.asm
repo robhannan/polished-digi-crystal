@@ -29,15 +29,12 @@ PokemonJournalJasmineScript:
 
 	text "#mon Journal"
 
-	para "Special Feature:"
-	line "Leader Jasmine!"
+	para "Special Feature: Leader Jasmine!"
 
-	para "Rumor has it that"
-	line "Jasmine and Erika,"
+	para "Rumor has it that Jasmine and"
+	line "Erika, the Celadon Gym Leader,"
 
-	para "the Celadon Gym"
-	line "Leader, chat about"
-	cont "fashion together."
+	para "chat about fashion together."
 	done
 
 BeautyCharlotteScript:
@@ -60,35 +57,25 @@ BeautyCharlotteScript:
 	jumpthistext
 
 .AfterText:
-	text "How cool is it"
-	line "to have such a"
-	cont "special #mon?"
+	text "How cool is it to have such a"
+	line "special #mon?"
 	done
 
 .GreetingText:
-	text "Oh, are you a"
-	line "trainer?"
+	text "Oh, are you a trainer?"
 
-	para "You came at just"
-	line "the right time!"
+	para "You came at just the right time!"
 
-	para "My unique and"
-	line "beautiful #mon"
-	cont "is all healed."
+	para "My unique and beautiful #mon"
+	line "is all healed."
 
-	para "Do you want to"
-	line "battle and be"
-
-	para "amazed by my"
-	line "#mon?"
+	para "Do you want to battle and be"
+	line "amazed by my #mon?"
 	done
 
 .NoBattleText:
-	text "Oh, really? Talk"
-	line "to me if you want"
-
-	para "to battle some"
-	line "time!"
+	text "Oh, really? Talk to me if you"
+	line "want to battle some time!"
 	done
 
 .SeenText:
@@ -101,23 +88,19 @@ BeautyCharlotteScript:
 	done
 
 OlivinePokeCenter1FFisherText:
-	text "There's this guy in"
-	line "Cianwood City who"
-	cont "looks weak, but he"
+	text "There's this guy in Cianwood"
+	line "City who looks weak,"
 
-	para "taught my #-"
-	line "mon Strength."
+	para "but he taught my #mon"
+	line "Strength."
 
-	para "Now it can move"
-	line "big boulders."
+	para "Now it can move big boulders."
 	done
 
 OlivinePokeCenter1FTeacherText:
-	text "There's a person"
-	line "in Cianwood City"
-	cont "across the sea."
+	text "There's a person in Cianwood"
+	line "City across the sea."
 
-	para "I heard him brag-"
-	line "ging about his"
-	cont "rare #mon."
+	para "I heard him bragging about his"
+	line "rare #mon."
 	done

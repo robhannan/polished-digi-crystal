@@ -40,27 +40,22 @@ SunnyCallback:
 GenericTrainerTwinsToriandtil1:
 	generictrainer TWINS, ANNANDANNE1, EVENT_BEAT_TWINS_ANN_AND_ANNE, TwinsToriandtil1SeenText, TwinsToriandtil1BeatenText
 
-	text "Til: I can tell"
-	line "what my sister and"
-
-	para "my #mon are"
-	line "thinking."
+	text "Til: I can tell what my sister"
+	line "and my #mon are thinking."
 	done
 
 GenericTrainerTwinsToriandtil2:
 	generictrainer TWINS, ANNANDANNE2, EVENT_BEAT_TWINS_ANN_AND_ANNE, TwinsToriandtil2SeenText, TwinsToriandtil2BeatenText
 
-	text "Tori: We share the"
-	line "same feelings as"
-	cont "our #mon."
+	text "Tori: We share the same"
+	line "feelings as our #mon."
 	done
 
 GenericTrainerPsychicGreg:
 	generictrainer PSYCHIC_T, GREG, EVENT_BEAT_PSYCHIC_GREG, PsychicGregSeenText, PsychicGregBeatenText
 
-	text "Putting #mon to"
-	line "sleep or paralyz-"
-	cont "ing them are good"
+	text "Putting #mon to sleep or"
+	line "paralyzing them are good"
 	cont "battle techniques."
 	done
 
@@ -91,18 +86,13 @@ SunnyScript:
 
 	para "…"
 
-	para "Oh! I remember"
-	line "now!"
+	para "Oh! I remember now!"
 
-	para "A #mon that"
-	line "knows Electric"
+	para "A #mon that knows Electric"
+	line "moves should hold it."
 
-	para "moves should hold"
-	line "it."
-
-	para "My sis Monica said"
-	line "it powers up"
-	cont "Electric moves!"
+	para "My sis Monica said it powers up"
+	line "Electric moves!"
 	done
 
 SunnySundayScript:
@@ -114,16 +104,14 @@ SunnyDoneScript:
 SunnyNotSundayScript:
 	jumpthisopenedtext
 
-	text "Sunny: Isn't today"
-	line "Sunday?"
-	cont "Um… I forgot!"
+	text "Sunny: Isn't today Sunday?"
+	line "Um… I forgot!"
 	done
 
 GenericTrainerBeautyCallie:
 	generictrainer BEAUTY, CALLIE, EVENT_BEAT_BEAUTY_CALLIE, BeautyCallieSeenText, BeautyCallieBeatenText
 
-	text "Wow, you're cute"
-	line "and skilled too!"
+	text "Wow, you're cute and skilled too!"
 	done
 
 TrainerBeautyCassandra:
@@ -133,78 +121,63 @@ TrainerBeautyCassandra:
 	endifjustbattled
 	jumpthistextfaceplayer
 
-	text "People like you"
-	line "are skilled even"
-
-	para "though they're"
-	line "young…"
+	text "People like you are skilled even"
+	line "though they're young…"
 	done
 
 TwinsToriandtil1SeenText:
-	text "Til: Tori and I"
-	line "are in this to-"
-	cont "gether!"
+	text "Til: Tori and I are in this"
+	line "together!"
 	done
 
 TwinsToriandtil1BeatenText:
 TwinsToriandtil2BeatenText:
-	text "Til & Tori: Nnn… A"
-	line "little too strong."
+	text "Til & Tori: Nnn… A little"
+	line "too strong."
 	done
 
 TwinsToriandtil2SeenText:
-	text "Tori: Til and I"
-	line "are in this to-"
-	cont "gether!"
+	text "Tori: Til and I are in this"
+	line "together!"
 	done
 
 PsychicGregSeenText:
-	text "#mon can't do a"
-	line "thing if they are"
-	cont "asleep."
+	text "#mon can't do a thing if they"
+	line "are asleep."
 
-	para "I'll show you how"
-	line "scary that is!"
+	para "I'll show you how scary that is!"
 	done
 
 PsychicGregBeatenText:
-	text "I lost. That's"
-	line "pretty sad…"
+	text "I lost. That's pretty sad…"
 	done
 
 MeetSunnyText:
 	text "Sunny: Hi!"
 
-	para "I'm Sunny of Sun-"
-	line "day, meaning it's"
-	cont "Sunday today!"
+	para "I'm Sunny of Sunday, meaning"
+	line "it's Sunday today!"
 	done
 
 SunnyGivesGiftText:
-	text "I was told to give"
-	line "you this if I saw"
-	cont "you!"
+	text "I was told to give you this if I"
+	line "saw you!"
 	done
 
 
 SunnySundayText:
-	text "Sunny: My sisters"
-	line "and brothers are"
-	cont "Monica, Tuscany,"
-	cont "Wesley, Arthur,"
-	cont "Frieda and Santos."
+	text "Sunny: My sisters and brothers"
+	line "are Monica, Tuscany, Wesley,"
+	cont "Arthur, Frieda and Santos."
 
-	para "They're all older"
-	line "than me!"
+	para "They're all older than me!"
 	done
 
 
 BeautyCallieSeenText:
-	text "Oh, you're a cute"
-	line "little trainer!"
+	text "Oh, you're a cute little trainer!"
 
-	para "Why don't you"
-	line "battle me?"
+	para "Why don't you battle me?"
 	done
 
 BeautyCallieBeatenText:
@@ -212,11 +185,10 @@ BeautyCallieBeatenText:
 	done
 
 BeautyCassandraSeenText:
-	text "Hey hey there,"
-	line "you young trainer!"
+	text "Hey hey there, you young"
+	line "trainer!"
 
-	para "Won't you battle"
-	line "with me?"
+	para "Won't you battle with me?"
 	done
 
 BeautyCassandraBeatenText:

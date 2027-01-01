@@ -30,14 +30,12 @@ PokemonJournalFalknerScript:
 
 	text "#mon Journal"
 
-	para "Special Feature:"
-	line "Leader Falkner!"
+	para "Special Feature: Leader Falkner!"
 
-	para "People say that"
-	line "Falkner reveres"
-	cont "his father, who"
+	para "People say that Falkner reveres"
+	line "his father,"
 
-	para "led the Violet Gym"
+	para "who led the Violet Gym"
 	line "before him."
 	done
 
@@ -78,68 +76,57 @@ VioletPokeCenter1FElmsAideScript:
 	end
 
 .PartyAndBoxFull:
-	text "Oh, no. You can't"
-	line "carry any more"
-	cont "#mon with you."
+	text "Oh, no. You can't carry any more"
+	line "#mon with you."
 
-	para "You have no space"
-	line "in your Box, too."
+	para "You have no space in your"
+	line "Box, too."
 
-	para "I'll wait here"
-	line "while you make"
-	cont "room for the Egg."
+	para "I'll wait here while you make"
+	line "room for the Egg."
 	done
 
 .RefusedEgg:
 	setevent EVENT_REFUSED_TO_TAKE_EGG_FROM_ELMS_AIDE
 	jumpthisopenedtext
 
-	text "B-but… Prof.Elm"
-	line "asked for you…"
+	text "B-but… Prof.Elm asked for you…"
 	done
 
 .IntroText:
-	text "<PLAYER>, long"
-	line "time, no see."
+	text "<PLAYER>, long time, no see."
 
-	para "I was browsing the"
-	line "#mon Journal"
-	cont "while I waited."
+	para "I was browsing the #mon"
+	line "Journal while I waited."
 
-	para "Its gossip is a"
-	line "good pastime…"
+	para "Its gossip is a good pastime…"
 
-	para "Anyway, Prof.Elm"
-	line "has another favor"
-	cont "to ask you."
+	para "Anyway, Prof.Elm has another"
+	line "favor to ask you."
 
-	para "Would you take the"
-	line "#mon Egg?"
+	para "Would you take the #mon"
+	line "Egg?"
 	done
 
 .QuestionText:
-	text "<PLAYER>, will you"
-	line "take the Egg?"
+	text "<PLAYER>, will you take"
+	line "the Egg?"
 	done
 
 .GoodbyeText:
-	text "We discovered that"
-	line "a #mon will not"
+	text "We discovered that a #mon"
+	line "will not hatch until it"
 
-	para "hatch until it"
-	line "grows in the Egg."
+	para "grows in the Egg."
 
-	para "It also has to be"
-	line "with other active"
-	cont "#mon to hatch."
+	para "It also has to be with other"
+	line "active #mon to hatch."
 
-	para "<PLAYER>, you're"
-	line "the only person"
-	cont "we can rely on."
+	para "<PLAYER>, you're the only"
+	line "person we can rely on."
 
-	para "Please call Prof."
-	line "Elm when that Egg"
-	cont "hatches!"
+	para "Please call Prof. Elm when that"
+	line "Egg hatches!"
 	done
 
 .WalkAroundMovement:
@@ -164,48 +151,37 @@ VioletPokeCenter1FElmsAideScript:
 	step_end
 
 VioletPokeCenter1FGameboyKidText:
-	text "A guy named Bill"
-	line "made the #mon"
-	cont "PC storage system."
+	text "A guy named Bill made the"
+	line "#mon PC storage system."
 	done
 
 VioletPokeCenter1FGentlemanText:
-	text "It was around"
-	line "three years ago."
+	text "It was around three years ago."
 
-	para "Team Rocket was up"
-	line "to no good with"
-	cont "#mon."
+	para "Team Rocket was up to no good"
+	line "with #mon."
 
-	para "But justice pre-"
-	line "vailed--a young"
-	cont "kid broke 'em up."
+	para "But justice prevailed--a young"
+	line "kid broke 'em up."
 	done
 
 VioletPokeCenter1FSageText:
-	text "Some Lalamon"
-	line "are found with"
-	cont "Gold Leaves."
+	text "Some Lalamon are found with"
+	line "Gold Leaves."
 
-	para "And some Goblimon"
-	line "are found with"
-	cont "Silver Leaves."
+	para "And some Goblimon are found"
+	line "with Silver Leaves."
 
-	para "These are valued"
-	line "by a certain type"
-	cont "of person."
+	para "These are valued by a certain"
+	line "type of person."
 	done
 
 VioletPokeCenter1FYoungsterText:
 	text "#mon are smart."
-	line "They won't obey a"
 
-	para "trainer they don't"
-	line "respect."
+	para "They won't obey a trainer they"
+	line "don't respect."
 
-	para "Without the right"
-	line "Gym Badges, they"
-
-	para "will just do as"
-	line "they please."
+	para "Without the right Gym Badges,"
+	line "they will just do as they please."
 	done

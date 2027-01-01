@@ -2,26 +2,22 @@ TiffanyMonIsAdorableText:
 	text "My "
 	text_ram wStringBuffer4
 	text "'s"
-	line "adorable, don't"
+	line "adorable, don't you think so?"
 
-	para "you think so?"
-	line "I always sleep"
-
-	para "with it--it's so"
+	para "I always sleep with it--it's so"
 	line "fluffy and warm!"
 	done
 
 TiffanyDefeatedMonText:
-	text "Oh, and we had to"
-	line "battle a wild"
+	text "Oh, and we had to battle a wild"
 
 	para ""
 	text_ram wStringBuffer4
-	text " a while"
-	line "ago…"
+	text " a"
+	line "while ago…"
 
-	para "My Veemon came"
-	line "close to fainting!"
+	para "My Veemon came close"
+	line "to fainting!"
 
 	para "Isn't that awful?"
 
@@ -32,35 +28,28 @@ TiffanyDefeatedMonText:
 	done
 
 TiffanyLostAMonText:
-	text "Oh, and we had to"
-	line "battle a wild"
+	text "Oh, and we had to battle a wild"
 
 	para ""
 	text_ram wStringBuffer4
-	text " a while"
-	line "ago…"
+	text " a"
+	line "while ago…"
 
-	para "My Veemon got"
-	line "frightened, so we"
+	para "My Veemon got frightened,"
 
-	para "ran away as fast"
-	line "as we could!"
+	para "so we ran away as fast as"
+	line "we could!"
 
-	para "I just can't help"
-	line "feeling protective"
-	cont "of my Veemon."
+	para "I just can't help feeling"
+	line "protective of my Veemon."
 	done
 
 TiffanyBattleRematchText:
-	text "I know this might"
-	line "surprise you, but"
+	text "I know this might surprise you,"
+	line "but would you like to battle?"
 
-	para "would you like to"
-	line "battle?"
-
-	para "I'll be waiting"
-	line "with Veemon on"
-	cont ""
+	para "I'll be waiting with Veemon"
+	line "on "
 	text_ram wStringBuffer5
 	text "."
 	done
@@ -74,11 +63,10 @@ TiffanyItsAwfulText:
 
 	para "Huh? <PLAYER>?"
 
-	para "Oh, sorry! I was"
-	line "in a hurry, and I…"
+	para "Oh, sorry! I was in a hurry,"
+	line "and I…"
 
-	para "I have to go!"
-	line "Bye-bye!"
+	para "I have to go! Bye-bye!"
 	done
 
 TiffanyHangUpText:
@@ -86,12 +74,11 @@ TiffanyHangUpText:
 	done
 
 TiffanyFoundItemText:
-	text "I bought a set of"
-	line "Fairy Feathers"
-	cont "for my Veemon."
+	text "I bought a set of Fairy"
+	line "Feathers for my Veemon."
 
-	para "I got too many, so"
-	line "I'll give you one!"
+	para "I got too many, so I'll give"
+	line "you one!"
 
 	para "Come collect it on"
 	line ""
@@ -100,19 +87,18 @@ TiffanyFoundItemText:
 	done
 
 TiffanyNoItemText:
-	text "I love dressing up"
-	line "my Veemon!"
+	text "I love dressing up my Veemon!"
 	done
 
 TiffanyAsleepText:
 	text "What's wrong?"
 	line "Can't you visit?"
 
-	para "Veemon got tired"
-	line "and fell asleep."
+	para "Veemon got tired and fell"
+	line "asleep."
 
-	para "I'm not sure if I"
-	line "can wake it up…"
+	para "I'm not sure if I can wake"
+	line "it up…"
 
 	para "Please hurry to"
 	line ""
@@ -124,9 +110,8 @@ TiffanyHurryText:
 	text "What's wrong?"
 	line "Can't you visit?"
 
-	para "I'm sure this will"
-	line "look good on your"
-	cont "Veemon."
+	para "I'm sure this will look good on"
+	line "your Veemon."
 
 	para "Please hurry to"
 	line ""

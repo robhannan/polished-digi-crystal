@@ -18,18 +18,14 @@ Route1ViridianGate_MapScriptHeader:
 	object_event  6,  4, SPRITE_ROCKER, SPRITEMOVEDATA_WALK_UP_DOWN, 2, 0, -1, 0, OBJECTTYPE_COMMAND, jumptextfaceplayer, Route1ViridianGateRockerText, -1
 
 Route1ViridianGateOfficerText:
-	text "To the south is"
-	line "Pallet Town."
+	text "To the south is Pallet Town."
 
-	para "That's where"
-	line "Prof.Oak lives."
+	para "That's where Prof.Oak lives."
 	done
 
 Route1ViridianGateRockerText:
-	text "If you really"
-	line "think about it,"
+	text "If you really think about it,"
 
-	para "aren't we ALL on"
-	line "the road to Vir-"
-	cont "idian City?"
+	para "aren't we ALL on the road to"
+	line "Viridian City?"
 	done

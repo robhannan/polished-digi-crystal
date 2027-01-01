@@ -29,176 +29,138 @@ GoldenrodPokecomCenterOffice_MapScriptHeader:
 	object_event  4,  1, SPRITE_MON_ICON, SPRITEMOVEDATA_ADMIN_MEOWTH, 0, GABUMON, -1, PAL_MON_TAN_BROWN, OBJECTTYPE_SCRIPT, NO_FORM, AdminEldredScript, -1
 
 AdminRangiText:
-	text "Rangi: I hope"
-	line "you're enjoying"
+	text "Rangi: I hope you're enjoying"
+	line "your journey through this game!"
 
-	para "your journey"
-	line "through this game!"
+	para "We had trouble fitting all the"
+	line "data in for it."
 
-	para "We had trouble"
-	line "fitting all the"
-	cont "data in for it."
-
-	para "There was barely"
-	line "even enough room"
-	cont "for my sprite!"
+	para "There was barely even enough"
+	line "room for my sprite!"
 	done
 
 RangiComputerScript:
 	jumpthistext
 
-	text "“Optimizing…” is"
-	line "blinking on the"
-	cont "screen."
+	text "“Optimizing…” is blinking on"
+	line "the screen."
 
-	para "It seems to be"
-	line "taking a while."
+	para "It seems to be taking a while."
 	done
 
 AdminLunaText:
-	text "Luna: When you"
-	line "Wonder Traded"
+	text "Luna: When you Wonder Traded"
+	line "with someone in another region"
 
-	para "with someone in"
-	line "another region"
+	para "for the first time, weren't"
+	line "you impressed?"
 
-	para "for the first"
-	line "time, weren't you"
-	cont "impressed?"
-
-	para "I built the orig-"
-	line "inal system right"
-	cont "here in Goldenrod!"
+	para "I built the original system right"
+	line "here in Goldenrod!"
 	done
 
 LunaComputerScript:
 	jumpthistext
 
-	text "A screen full of"
-	line "dense notes, maps"
+	text "A screen full of dense notes,"
+	line "maps of unfamiliar places,"
 
-	para "of unfamiliar"
-	line "places, and a"
-
-	para "picture of Johto"
-	line "covered in snow."
+	para "and a picture of Johto covered"
+	line "in snow."
 	done
 
 AdminFredrikText:
-	text "Fredrik: Bill's PC"
-	line "Storage System"
-	cont "is open-source,"
+	text "Fredrik: Bill's PC Storage System"
+	line "is open-source, so I was able"
 
-	para "so I was able to"
-	line "completely re-"
-
-	para "write and upgrade"
-	line "his database!"
+	para "to completely rewrite and"
+	line "upgrade his database!"
 	done
 
 FredrikComputerScript:
 	jumpthistext
 
-	text "A dozen windows"
-	line "are open at once,"
+	text "A dozen windows are open"
+	line "at once,"
 
-	para "each related to"
-	line "its own feature."
+	para "each related to its own feature."
 	done
 
 AdminEmiText:
-	text "Emi: Have you"
-	line "seen the Summary"
-	cont "of your #mon?"
+	text "Emi: Have you seen the Summary"
+	line "of your #mon?"
 
-	para "I'm visiting from"
-	line "the Beria region"
+	para "I'm visiting from the Beria"
+	line "region"
 
-	para "to bring UI like"
-	line "that to Johto!"
+	para "to bring UI like that to Johto!"
 
-	para "Come say hello if"
-	line "you're ever in"
-	cont "Amethyst Town!"
+	para "Come say hello if you're ever in"
+	line "Amethyst Town!"
 	done
 
 EmiComputerScript:
 	jumpthistext
 
-	text "Lots of code is"
-	line "covered up by a"
-	cont "game of Solitaire."
+	text "Lots of code is covered up by a"
+	line "game of Solitaire."
 	done
 
 AdminAizawaText:
-	text "Aizawa: Dialog,"
-	line "map designs,"
-	cont "character sprites,"
-	cont "trainer parties…"
+	text "Aizawa: Dialog, map designs,"
+	line "character sprites, trainer"
+	cont "parties…"
 
-	para "Game Freak over"
-	line "in Kanto is lucky"
+	para "Game Freak over in Kanto"
+	line "is lucky"
 
-	para "to have a whole"
-	line "company for this!"
+	para "to have a whole company"
+	line "for this!"
 	done
 
 AizawaComputerScript:
 	jumpthistext
 
-	text "A program called"
-	line "Polished Map++ is"
-	cont "displaying a"
+	text "A program called Polished Map++"
+	line "is displaying"
 
-	para "half-drawn trop-"
-	line "ical island."
+	para "a half-drawn tropical island."
 	done
 
 AdminVulcanText:
-	text "Vulcan: How's the"
-	line "weather?"
+	text "Vulcan: How's the weather?"
 
-	para "That's no small"
-	line "talk… I actually"
-	cont "implemented it!"
+	para "That's no small talk… I actually"
+	line "implemented it!"
 
-	para "We thought it"
-	line "couldn't be done…"
+	para "We thought it couldn't be done…"
 
-	para "I proved myself"
-	line "wrong!"
+	para "I proved myself wrong!"
 	done
 
 VulcanComputerScript:
 	jumpthistext
 
-	text "A weather map"
-	line "is displayed on"
-	cont "the screen."
+	text "A weather map is displayed on"
+	line "the screen."
 
-	para "It's showing"
-	line "rain in Johto."
+	para "It's showing rain in Johto."
 	done
 
 AdminSourText:
-	text "Sour: How do you"
-	line "like the move"
+	text "Sour: How do you like the move"
+	line "animations in battles?"
 
-	para "animations in"
-	line "battles?"
-
-	para "I really like to"
-	line "make every move"
-	cont "a joy to use!"
+	para "I really like to make every move"
+	line "a joy to use!"
 	done
 
 SourComputerScript:
 	jumpthistext
 
-	text "There's a goofy"
-	line "image of an egg-"
-	cont "shaped man with"
-	cont "a moustache."
+	text "There's a goofy image of an"
+	line "egg-shaped man with a"
+	cont "moustache."
 	done
 
 AdminEldredScript:
@@ -208,9 +170,8 @@ AdminEldredScript:
 	promptbutton
 	jumpthisopenedtext
 
-	text "A mischievous"
-	line "Gabumon is pawing"
-	cont "at the keyboard."
+	text "A mischievous Gabumon is"
+	line "pawing at the keyboard."
 	done
 
 AdminMeowthText:

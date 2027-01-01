@@ -15,15 +15,9 @@ LavenderTownSpeechHouse_MapScriptHeader:
 	object_event  2,  3, SPRITE_MATRON, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, PAL_NPC_BLUE, OBJECTTYPE_COMMAND, jumptextfaceplayer, LavenderSpeechHousePokefanFText, -1
 
 LavenderSpeechHousePokefanFText:
-	text "Lavender is a"
-	line "tiny, quiet town"
+	text "Lavender is a tiny, quiet town"
+	line "at the foot of the mountains."
 
-	para "at the foot of the"
-	line "mountains."
-
-	para "It's gotten a bit"
-	line "busier since the"
-
-	para "Radio Tower was"
-	line "built."
+	para "It's gotten a bit busier since"
+	line "the Radio Tower was built."
 	done

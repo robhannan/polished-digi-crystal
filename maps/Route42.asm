@@ -275,25 +275,19 @@ FisherTully1Script:
 GenericTrainerHikerBenjamin:
 	generictrainer HIKER, BENJAMIN, EVENT_BEAT_HIKER_BENJAMIN, HikerBenjaminSeenText, HikerBenjaminBeatenText
 
-	text "Losing feels in-"
-	line "significant if you"
-
-	para "look up at the big"
-	line "sky!"
+	text "Losing feels insignificant if you"
+	line "look up at the big sky!"
 	done
 
 GenericTrainerPokemaniacShane:
 	generictrainer POKEMANIAC, SHANE, EVENT_BEAT_POKEMANIAC_SHANE, PokemaniacShaneSeenText, PokemaniacShaneBeatenText
 
-	text "You're filling a"
-	line "Digivice?"
+	text "You're filling a Digivice?"
 
-	para "Wow, you must know"
-	line "some pretty rare"
-	cont "#mon!"
+	para "Wow, you must know some pretty"
+	line "rare #mon!"
 
-	para "May I please see"
-	line "it. Please?"
+	para "May I please see it. Please?"
 	done
 
 MovementData_Route42LyraApproach4:
@@ -334,94 +328,71 @@ Route42SuicuneMovement:
 Route42LyraGreetingText:
 	text "Lyra: Hi, <PLAYER>!"
 
-	para "What a coinci-"
-	line "dence. I was just"
+	para "What a coincidence. I was just"
+	line "studying the effects"
 
-	para "studying the eff-"
-	line "ects of the recent"
+	para "of the recent avalanche on"
+	line "wild #mon."
 
-	para "avalanche on wild"
-	line "#mon."
+	para "So you're heading to Mahogany"
+	line "Town for another Gym Badge?"
 
-	para "So you're heading"
-	line "to Mahogany Town"
+	para "Then I have a present for you!"
 
-	para "for another Gym"
-	line "Badge?"
-
-	para "Then I have a"
-	line "present for you!"
-
-	para "But you'll have to"
-	line "beat me first!"
+	para "But you'll have to beat me first!"
 	done
 
 Route42LyraWinText:
-	text "You've earned this"
-	line "gift!"
+	text "You've earned this gift!"
 	done
 
 Route42LyraLossText:
-	text "Better luck next"
-	line "time…"
+	text "Better luck next time…"
 	done
 
 Route42LyraPresentText:
-	text "Lyra: Wow, you're"
-	line "getting really"
-	cont "strong, <PLAYER>!"
+	text "Lyra: Wow, you're getting really"
+	line "strong, <PLAYER>!"
 
-	para "I'm sure you can"
-	line "beat the Mahogany"
-	cont "Gym Leader."
+	para "I'm sure you can beat the"
+	line "Mahogany Gym Leader."
 
-	para "And then you can"
-	line "use this!"
+	para "And then you can use this!"
 	done
 
 Route42LyraWhirlpoolText:
-	text "Lyra: That's"
-	line "Whirlpool."
+	text "Lyra: That's Whirlpool."
 
-	para "Teach it to a"
-	line "#mon to get"
-	cont "across wild water."
+	para "Teach it to a #mon to get"
+	line "across wild water."
 
-	para "I should get"
-	line "going. It was"
-
-	para "nice seeing you,"
-	line "<PLAYER>!"
+	para "I should get going. It was nice"
+	line "seeing you, <PLAYER>!"
 
 	para "Bye now!"
 	done
 
 FisherTully1SeenText:
-	text "Let me demonstrate"
-	line "the power of the"
-	cont "#mon I caught!"
+	text "Let me demonstrate the power"
+	line "of the #mon I caught!"
 	done
 
 FisherTully1BeatenText:
-	text "What? That's not"
-	line "right."
+	text "What? That's not right."
 	done
 
 FisherTullyAfterBattleText:
-	text "I want to become"
-	line "the trainer Champ"
+	text "I want to become the trainer"
+	line "Champ using"
 
-	para "using the #mon"
-	line "I caught."
+	para "the #mon I caught."
 
-	para "That's the best"
-	line "part of fishing!"
+	para "That's the best part of fishing!"
 	done
 
 HikerBenjaminSeenText:
-	text "Ah, it's good to"
-	line "be outside!"
-	cont "I feel so free!"
+	text "Ah, it's good to be outside!"
+	line "I feel so free!"
 	done
 
 HikerBenjaminBeatenText:
@@ -431,52 +402,44 @@ HikerBenjaminBeatenText:
 PokemaniacShaneSeenText:
 	text "HEY!"
 
-	para "This is my secret"
-	line "place! Get lost,"
-	cont "you outsider!"
+	para "This is my secret place! Get"
+	line "lost, you outsider!"
 	done
 
 PokemaniacShaneBeatenText:
-	text "I should have used"
-	line "my Digimental…"
+	text "I should have used my"
+	line "Digimental…"
 	done
 
 Route42OfficerText:
-	text "Sorry, you can't"
-	line "come this way."
+	text "Sorry, you can't come this way."
 
-	para "There's been an"
-	line "avalanche on"
-	cont "Mt.Mortar."
+	para "There's been an avalanche"
+	line "on Mt.Mortar."
 
-	para "We're still clear-"
-	line "ing the rubble."
+	para "We're still clearing the rubble."
 	done
 
 Route42Sign1Text:
 	text "Route 42"
 
-	para "Ecruteak City -"
-	line "Mahogany Town"
+	para "Ecruteak City - Mahogany Town"
 	done
 
 MtMortarSign1Text:
 	text "Mt.Mortar"
 
-	para "Waterfall Cave"
-	line "Inside"
+	para "Waterfall Cave Inside"
 	done
 
 MtMortarSign2Text:
 	text "Mt.Mortar"
 
-	para "Waterfall Cave"
-	line "Inside"
+	para "Waterfall Cave Inside"
 	done
 
 Route42Sign2Text:
 	text "Route 42"
 
-	para "Ecruteak City -"
-	line "Mahogany Town"
+	para "Ecruteak City - Mahogany Town"
 	done

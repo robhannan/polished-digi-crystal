@@ -76,8 +76,8 @@ RadioTower1FLuckyNumberManScript:
 	ifequalfwd 1, .FifthPlace
 	jumpthisopenedtext
 
-	text "Nope, none of your"
-	line "ID numbers match."
+	text "Nope, none of your ID"
+	line "numbers match."
 	done
 
 .FirstPlace:
@@ -127,9 +127,8 @@ RadioTower1FLuckyNumberManScript:
 	jumpthisopenedtext
 
 RadioTower1FLuckyNumberManComeAgainText:
-	text "Please come back"
-	line "tomorrow for the"
-	cont "next Lucky Number."
+	text "Please come back tomorrow for"
+	line "the next Lucky Number."
 	done
 
 RadioTower1FRadioCardWomanScript:
@@ -189,9 +188,8 @@ RadioTower1FRadioCardWomanScript:
 	jumpthisopenedtext
 
 	text "Oh, dear."
-	line "Sorry, but you"
 
-	para "got it wrong."
+	para "Sorry, but you got it wrong."
 	line "Please try again!"
 	done
 
@@ -200,9 +198,8 @@ GenericTrainerGruntM3:
 
 	text "You're too strong."
 
-	para "Our plan could be"
-	line "ruined. I must"
-	cont "warn the others…"
+	para "Our plan could be ruined. I must"
+	line "warn the others…"
 	done
 
 RadioTower1FWhitneyScript:
@@ -241,43 +238,37 @@ RadioTower1FWhitneyLeaves2MovementData:
 
 
 RadioTower1FReceptionistNoToursText:
-	text "Hello. I'm sorry,"
-	line "but we're not"
-	cont "offering any tours"
-	cont "today."
+	text "Hello. I'm sorry, but we're not"
+	line "offering any tours today."
 	done
 
 RadioTower1FLuckyNumberManAskToPlayText:
-	text "Hi, are you here"
-	line "for the Lucky Num-"
-	cont "ber Show?"
+	text "Hi, are you here for the Lucky"
+	line "Number Show?"
 	done
 
 IntroduceFelicityText:
-	text "I'm Felicity,"
-	line "your attendant"
-	cont "today."
+	text "I'm Felicity, your attendant"
+	line "today."
 	done
 
 ExplainLuckyNumberShowText:
-	text "Want me to check"
-	line "the ID numbers of"
-	cont "your #mon?"
+	text "Want me to check the ID"
+	line "numbers of your #mon?"
 
-	para "If you get lucky,"
-	line "you win a prize."
+	para "If you get lucky, you win"
+	line "a prize."
 	done
 
 RadioTower1FLuckyNumberManTodayIdIsText:
-	text "Today's lucky ID"
-	line "number is "
+	text "Today's lucky ID number"
+	line "is "
 	text_ram wStringBuffer3
 	text "."
 	done
 
 RadioTower1FLuckyNumberManCheckIfMatchText:
-	text "Let's see if you"
-	line "have a match."
+	text "Let's see if you have a match."
 	done
 
 RadioTower1FLuckyNumberManDotDotDotText: ; text > text
@@ -286,218 +277,181 @@ RadioTower1FLuckyNumberManDotDotDotText: ; text > text
 	done
 
 WonFirstPlaceText:
-	text "Wow! You have a"
-	line "perfect match of"
-	cont "all five numbers!"
+	text "Wow! You have a perfect match"
+	line "of all five numbers!"
 
-	para "We have a grand"
-	line "prize winner!"
+	para "We have a grand prize winner!"
 
-	para "You have won a"
-	line "Master Ball!"
+	para "You have won a Master Ball!"
 	done
 
 WonSecondPlaceText:
-	text "Hey! You've"
-	line "matched the last"
-	cont "four numbers!"
+	text "Hey! You've matched the last"
+	line "four numbers!"
 
-	para "You've won second"
-	line "prize, a rare"
-	cont "Bottle Cap!"
+	para "You've won second prize, a rare"
+	line "Bottle Cap!"
 	done
 
 WonThirdPlaceText:
-	text "Hey! You've"
-	line "matched the last"
-	cont "three numbers!"
+	text "Hey! You've matched the last"
+	line "three numbers!"
 
-	para "You've won third"
-	line "prize, a PP Max!"
+	para "You've won third prize, a"
+	line "PP Max!"
 	done
 
 WonFourthPlaceText:
-	text "Ooh, you've"
-	line "matched the last"
-	cont "two numbers."
+	text "Ooh, you've matched the last"
+	line "two numbers."
 
-	para "You've won"
-	line "fourth prize,"
-	cont "a PP Up."
+	para "You've won fourth prize, a"
+	line "PP Up."
 	done
 
 WonFifthPlaceText:
-	text "Ooh, you've"
-	line "matched the last"
-	cont "number."
+	text "Ooh, you've matched the"
+	line "last number."
 
-	para "You've won fifth"
-	line "prize, a"
-	cont "Rare Candy."
+	para "You've won fifth prize, a"
+	line "Rare Candy."
 	done
 
 
 RadioTower1FLuckyNumberManNoRoomForYourPrizeText:
-	text "You've got no room"
-	line "for your prize."
+	text "You've got no room for"
+	line "your prize."
 
-	para "Make room and come"
-	line "back right away."
+	para "Make room and come back"
+	line "right away."
 	done
 
 RadioTower1FRadioCardWomanOfferQuizText:
-	text "We have a special"
-	line "quiz campaign on"
-	cont "right now."
+	text "We have a special quiz campaign"
+	line "on right now."
 
-	para "Answer five ques-"
-	line "tions correctly to"
-	cont "win a Radio Card."
+	para "Answer five questions correctly"
+	line "to win a Radio Card."
 
-	para "Slide it into your"
-	line "D-Terminal to play"
+	para "Slide it into your D-Terminal"
 
-	para "the radio anytime,"
+	para "to play the radio anytime,"
 	line "anywhere."
 
-	para "Would you like to"
-	line "take the quiz?"
+	para "Would you like to take"
+	line "the quiz?"
 	done
 
 RadioTower1FRadioCardWomanQuestion1Text:
 	text "Question 1:"
 
-	para "Is there a #mon"
-	line "that appears only"
-	cont "in the morning?"
+	para "Is there a #mon that appears"
+	line "only in the morning?"
 	done
 
 RadioTower1FRadioCardWomanQuestion2Text:
 	text "Correct!"
 	line "Question 2:"
 
-	para "Terriermon can"
-	line "only be female."
-	cont "True?"
+	para "Terriermon can only be"
+	line "female. True?"
 	done
 
 RadioTower1FRadioCardWomanQuestion3Text:
-	text "Bull's-eye!"
-	line "Question 3:"
+	text "Bull's-eye! Question 3:"
 
-	para "Can Swimmon learn"
-	line "any moves via TM?"
+	para "Can Swimmon learn any moves"
+	line "via TM?"
 	done
 
 RadioTower1FRadioCardWomanQuestion4Text:
-	text "So far so good!"
-	line "Question 4:"
+	text "So far so good! Question 4:"
 
-	para "Does Kurt, the"
-	line "# Ball creator,"
-
-	para "use apricots as"
-	line "ingredients?"
+	para "Does Kurt, the # Ball creator,"
+	line "use apricots as ingredients?"
 	done
 
 RadioTower1FRadioCardWomanQuestion5Text:
-	text "Wow! Right again!"
-	line "Here's the final"
-	cont "question:"
+	text "Wow! Right again! Here's the"
+	line "final question:"
 
-	para "Do Goldenrod Game"
-	line "Corner's slots"
+	para "Do Goldenrod Game Corner's"
+	line "slots"
 
-	para "have Guilmon"
-	line "on their reels?"
+	para "have Guilmon on their reels?"
 	done
 
 RadioTower1FRadioCardWomanYouWinText:
 	text "Bingo! You got it!"
 	line "Congratulations!"
 
-	para "Here's your prize,"
-	line "a Radio Card!"
+	para "Here's your prize, a Radio Card!"
 	done
 
 RadioTower1FPokegearIsARadioText:
-	text "<PLAYER>'s"
-	line "D-Terminal can now"
-	cont "double as a radio!"
+	text "<PLAYER>'s D-Terminal can now"
+	line "double as a radio!"
 	done
 
 RadioTower1FRadioCardWomanTuneInText:
-	text "Please tune in to"
-	line "our radio shows."
+	text "Please tune in to our radio"
+	line "shows."
 	done
 
 RadioTower1FRadioCardWomanNotTakingQuizText:
-	text "Oh. I see. Please"
-	line "see me if you"
-	cont "change your mind."
+	text "Oh. I see. Please see me if you"
+	line "change your mind."
 	done
 
 RadioTower1FLassText:
-	text "Ben is a fabulous"
-	line "DJ."
+	text "Ben is a fabulous DJ."
 
-	para "His sweet voice"
-	line "makes me melt!"
+	para "His sweet voice makes me melt!"
 	done
 
 RadioTower1FYoungsterText:
-	text "I love Mary, from"
-	line "#mon Talk."
+	text "I love Mary, from #mon Talk."
 
-	para "I only know what"
-	line "she sounds like,"
-	cont "though."
+	para "I only know what she sounds"
+	line "like, though."
 	done
 
 GruntM3SeenText:
-	text "We've finally"
-	line "taken over the"
-	cont "Radio Tower!"
+	text "We've finally taken over the"
+	line "Radio Tower!"
 
-	para "Now everyone will"
-	line "get to experience"
+	para "Now everyone will get"
 
-	para "the true terror of"
+	para "to experience the true terror of"
 	line "Team Rocket!"
 
-	para "We'll show you"
-	line "how scary we are!"
+	para "We'll show you how scary"
+	line "we are!"
 	done
 
 GruntM3BeatenText:
-	text "Too strong! We"
-	line "must watch you…"
+	text "Too strong! We must watch you…"
 	done
 
 RadioTower1FWhitney1Text:
 	text "Hi! I'm Whitney!"
 
-	para "I heard about the"
-	line "quiz to win a"
-	cont "Radio Card,"
+	para "I heard about the quiz to win a"
+	line "Radio Card,"
 
-	para "so I came here"
-	line "to get one…"
+	para "so I came here to get one…"
 
-	para "But this quiz is"
-	line "so hard!"
+	para "But this quiz is so hard!"
 	done
 
 RadioTower1FWhitney2Text:
-	text "Whitney: Wow, you"
-	line "did it!"
+	text "Whitney: Wow, you did it!"
 
-	para "I thought the"
-	line "fourth answer"
-	cont "was apricots…"
+	para "I thought the fourth answer"
+	line "was apricots…"
 
-	para "Oops! I should get"
-	line "back to the Gym!"
+	para "Oops! I should get back to"
+	line "the Gym!"
 	done
 
 RadioTower1FDirectoryText:
@@ -507,17 +461,14 @@ RadioTower1FDirectoryText:
 	para "3F Personnel"
 	line "4F Production"
 
-	para "5F Director's"
-	line "   Office"
+	para "5F Director's Office"
 	done
 
 RadioTower1FLuckyChannelSignText:
 	text "Lucky Channel!"
 
-	para "Win with #mon"
-	line "ID numbers!"
+	para "Win with #mon ID numbers!"
 
-	para "Trade your #mon"
-	line "to collect differ-"
-	cont "ent ID numbers!"
+	para "Trade your #mon to collect"
+	line "different ID numbers!"
 	done

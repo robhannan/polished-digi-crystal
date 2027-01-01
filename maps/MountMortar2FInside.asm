@@ -24,15 +24,13 @@ MountMortar2FInside_MapScriptHeader:
 GenericTrainerSupernerdHugh:
 	generictrainer SUPER_NERD, HUGH, EVENT_BEAT_SUPER_NERD_HUGH, SupernerdHughSeenText, SupernerdHughBeatenText
 
-	text "I'm investigating"
-	line "Mt.Mortar, but my"
-	cont "pal's gone AWOL."
+	text "I'm investigating Mt.Mortar, but"
+	line "my pal's gone AWOL."
 
-	para "Have you seen a"
-	line "trainer who has a"
+	para "Have you seen a trainer who"
+	line "has a Otamamon"
 
-	para "Otamamon that can"
-	line "use Strength?"
+	para "that can use Strength?"
 	done
 
 SupernerdHughSeenText:

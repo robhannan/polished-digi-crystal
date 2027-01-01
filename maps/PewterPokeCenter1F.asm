@@ -26,15 +26,12 @@ PokemonJournalBrockScript:
 
 	text "#mon Journal"
 
-	para "Special Feature:"
-	line "Leader Brock!"
+	para "Special Feature: Leader Brock!"
 
-	para "Brock rarely"
-	line "laughs, but is"
+	para "Brock rarely laughs,"
 
-	para "said to be unable"
-	line "to stop if he"
-	cont "starts."
+	para "but is said to be unable to stop"
+	line "if he starts."
 	done
 
 PewterJigglypuffText:
@@ -43,26 +40,21 @@ PewterJigglypuffText:
 	done
 
 PewterPokeCenter1FTeacherText:
-	text "…Yeah, and the"
-	line "Gym in Cinnabar's"
+	text "…Yeah, and the Gym in"
+	line "Cinnabar's gone."
 
-	para "gone. I was really"
-	line "amazed."
+	para "I was really amazed."
 
-	para "…Yes? I'm on the"
-	line "phone. Go away!"
+	para "…Yes? I'm on the phone."
+	line "Go away!"
 	done
 
 PewterPokeCenter1FChildText:
-	text "Most #mon get"
-	line "drowsy if they"
+	text "Most #mon get drowsy if they"
+	line "hear a Candlemon singing."
 
-	para "hear a Candlemon"
-	line "singing."
+	para "There are several moves that"
+	line "can be used only"
 
-	para "There are several"
-	line "moves that can be"
-
-	para "used only while a"
-	line "#mon is asleep."
+	para "while a #mon is asleep."
 	done

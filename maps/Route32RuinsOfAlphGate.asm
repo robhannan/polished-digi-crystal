@@ -21,26 +21,21 @@ Route32RuinsOfAlphGate_MapScriptHeader:
 Route32RuinsOfAlphGateOfficerText:
 	text "Ruins of Alph"
 
-	para "A Look-and-Touch"
-	line "Tourist Site"
+	para "A Look-and-Touch Tourist Site"
 
-	para "Try the sliding"
-	line "stone panels!"
+	para "Try the sliding stone panels!"
 	done
 
 Route32RuinsOfAlphGatePokefanMText:
-	text "You're studying"
-	line "the ruins?"
+	text "You're studying the ruins?"
 
-	para "I see a scientist"
-	line "in the making."
+	para "I see a scientist in the making."
 	done
 
 Route32RuinsOfAlphGateYoungsterText:
-	text "There are drawings"
-	line "on stone panels."
+	text "There are drawings on"
+	line "stone panels."
 
-	para "I tried moving"
-	line "them. I wonder"
-	cont "what they are."
+	para "I tried moving them. I wonder"
+	line "what they are."
 	done

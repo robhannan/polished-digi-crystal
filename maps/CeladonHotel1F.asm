@@ -45,53 +45,45 @@ CeladonHotel1FRichBoyGeraldScript:
 	end
 
 CeladonHotel1FGrampsText:
-	text "#mon? No, this"
-	line "is a hotel for"
-	cont "people."
+	text "#mon? No, this is a hotel"
+	line "for people."
 
 	para "We're full up."
 	done
 
 CeladonHotel1FLadyText:
-	text "This is my first"
-	line "trip to Kanto."
+	text "This is my first trip to Kanto."
 
-	para "There's so much to"
-	line "see in Celadon!"
+	para "There's so much to see"
+	line "in Celadon!"
 	done
 
 CeladonHotel1FCooltrainerFText:
-	text "Ahh, I really"
-	line "needed this"
-	cont "vacation!"
+	text "Ahh, I really needed this"
+	line "vacation!"
 	done
 
 RichBoyGeraldGreetingText:
-	text "My sister's enjoy-"
-	line "ing our vacation,"
+	text "My sister's enjoying our"
+	line "vacation, but I'm bored."
 
-	para "but I'm bored."
-	line "Care for a battle?"
+	para "Care for a battle?"
 	done
 
 RichBoyGeraldSeenText:
-	text "Then prepare to"
-	line "lose!"
+	text "Then prepare to lose!"
 	done
 
 RichBoyGeraldBeatenText:
-	text "At least you're"
-	line "not boring."
+	text "At least you're not boring."
 	done
 
 RichBoyGeraldAfterText:
-	text "Next time we ought"
-	line "to vacation at"
-	cont "Olivine City."
+	text "Next time we ought to vacation"
+	line "at Olivine City."
 
-	para "I'd quite like to"
-	line "challenge the"
-	cont "Battle Tower."
+	para "I'd quite like to challenge the"
+	line "Battle Tower."
 	done
 
 RichBoyGeraldNoBattleText:
@@ -107,8 +99,8 @@ CeladonHotel1FSignpost1Text:
 CeladonHotel1FSignpost2Text:
 	text "Hotel Pool"
 
-	para "Please wear a swim"
-	line "cap in the water."
+	para "Please wear a swim cap in"
+	line "the water."
 	done
 
 CeladonHotel1FSignpost3Text:

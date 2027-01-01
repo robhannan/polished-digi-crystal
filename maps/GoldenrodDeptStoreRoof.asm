@@ -81,42 +81,39 @@ GoldenrodDeptStoreRoofSuperNerdScript:
 Binoculars1:
 	jumpthistext
 
-	text "These binoculars"
-	line "let me see far"
+	text "These binoculars let me see"
+	line "far away."
 
-	para "away. Maybe I can"
-	line "see my own house."
+	para "Maybe I can see my own house."
 
-	para "Is it the one with"
-	line "the green roof?"
+	para "Is it the one with the"
+	line "green roof?"
 	done
 
 Binoculars2:
 	jumpthistext
 
-	text "Hey! Some trainers"
-	line "are battling on"
-	cont "the road!"
+	text "Hey! Some trainers are battling"
+	line "on the road!"
 
-	para "A #mon fired a"
-	line "flurry of leaves!"
+	para "A #mon fired a flurry"
+	line "of leaves!"
 
-	para "That makes me feel"
-	line "like battling"
-	cont "right now!"
+	para "That makes me feel like battling"
+	line "right now!"
 	done
 
 Binoculars3:
 	jumpthistext
 
-	text "A Fisher caught a"
-	line "lot of Swimmon…"
+	text "A Fisher caught a lot of"
+	line "Swimmon…"
 
-	para "They're Splashing"
-	line "at the same time!"
+	para "They're Splashing at the"
+	line "same time!"
 
-	para "Look at the water"
-	line "going everywhere!"
+	para "Look at the water going"
+	line "everywhere!"
 	done
 
 PokeDollVendingMachine:
@@ -204,50 +201,41 @@ PokeDollVendingMachine:
 GoldenrodDeptStoreRoofPokefanFText:
 	text "Whew, I'm tired."
 
-	para "I sometimes come"
-	line "up to the rooftop"
+	para "I sometimes come up to"
+	line "the rooftop"
 
-	para "to take a break"
-	line "from shopping."
+	para "to take a break from shopping."
 	done
 
 GoldenrodDeptStoreRoofFisherText:
-	text "Pardon? Who says"
-	line "an adult can't get"
-	cont "into this?"
+	text "Pardon? Who says an adult can't"
+	line "get into this?"
 
-	para "I'm going to be"
-	line "back every day to"
-
-	para "collect all the"
-	line "dolls!"
+	para "I'm going to be back every day"
+	line "to collect all the dolls!"
 	done
 
 GoldenrodDeptStoreRoofFisherDuplicateText:
-	text "This one is a"
-	line "duplicate. Here,"
-	cont "you can have it."
+	text "This one is a duplicate. Here,"
+	line "you can have it."
 	done
 
 GotVoltorbDollText:
-	text "<PLAYER> received"
-	line "Keramon Doll."
+	text "<PLAYER> received Keramon Doll."
 	done
 
 VoltorbDollSentText:
-	text "Keramon Doll"
-	line "was sent home."
+	text "Keramon Doll was sent home."
 	done
 
 GoldenrodDeptStoreRoofFisherCatchEmAllText:
-	text "I heard there are"
-	line "30 kinds of dolls."
+	text "I heard there are 30 kinds"
+	line "of dolls."
 	done
 
 GoldenrodDeptStoreRoofTwinText:
-	text "They have bargain"
-	line "sales here every"
-	cont "so often."
+	text "They have bargain sales here"
+	line "every so often."
 	done
 
 GoldenrodDeptStoreRoofSuperNerdOhWowText:
@@ -255,50 +243,43 @@ GoldenrodDeptStoreRoofSuperNerdOhWowText:
 	done
 
 GoldenrodDeptStoreRoofSuperNerdQuitBotheringMeText:
-	text "Will you quit"
-	line "bothering me?"
+	text "Will you quit bothering me?"
 	done
 
 GoldenrodDeptStoreRoofPokefanMText:
-	text "There's something"
-	line "I really want, but"
+	text "There's something I really want,"
 
-	para "I don't have the"
-	line "necessary cash…"
+	para "but I don't have the necessary"
+	line "cash…"
 
-	para "Maybe I'll sell"
-	line "off the Berries"
-	cont "I've collected…"
+	para "Maybe I'll sell off the Berries"
+	line "I've collected…"
 	done
 
 GoldenrodDeptStoreRoofTeacherText:
-	text "Oh, everything is"
-	line "so cheap!"
+	text "Oh, everything is so cheap!"
 
-	para "I bought so much,"
-	line "my Bag's crammed!"
+	para "I bought so much, my Bag's"
+	line "crammed!"
 	done
 
 GoldenrodDeptStoreRoofBugCatcherText:
-	text "My #mon always"
-	line "get paralyzed or"
+	text "My #mon always get paralyzed"
+	line "or poisoned"
 
-	para "poisoned when the"
-	line "chips are down…"
+	para "when the chips are down…"
 
-	para "So I came to buy"
-	line "some Full Heal."
+	para "So I came to buy some Full Heal."
 
-	para "I wonder if"
-	line "there's any left?"
+	para "I wonder if there's any left?"
 	done
 
 
 
 
 PokeDollVendingMachineText:
-	text "A vending machine"
-	line "for #mon dolls!"
+	text "A vending machine for"
+	line "#mon dolls!"
 	done
 
 PokeDollVendingMachineNoMoneyText:
@@ -310,31 +291,26 @@ PokeDollVendingMachineAlreadyBoughtText:
 	done
 
 BoughtJigglypuffDollText:
-	text "<PLAYER> bought"
-	line "Candlemon Doll."
+	text "<PLAYER> bought Candlemon"
+	line "Doll."
 	done
 
 JigglypuffDollSentText:
-	text "Candlemon Doll"
-	line "was sent home."
+	text "Candlemon Doll was sent home."
 	done
 
 BoughtDittoDollText:
-	text "<PLAYER> bought"
-	line "Ditto Doll."
+	text "<PLAYER> bought Ditto Doll."
 	done
 
 DittoDollSentText:
-	text "Ditto Doll"
-	line "was sent home."
+	text "Ditto Doll was sent home."
 	done
 
 BoughtMeowthDollText:
-	text "<PLAYER> bought"
-	line "Gabumon Doll."
+	text "<PLAYER> bought Gabumon Doll."
 	done
 
 MeowthDollSentText:
-	text "Gabumon Doll"
-	line "was sent home."
+	text "Gabumon Doll was sent home."
 	done

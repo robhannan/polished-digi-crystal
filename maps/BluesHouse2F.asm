@@ -17,18 +17,15 @@ BluesHouse2F_MapScriptHeader:
 	def_object_events
 
 BluesHouse2FPCText:
-	text "There's a program"
-	line "simulating a bat-"
-	cont "tle between a"
+	text "There's a program simulating a"
+	line "battle between a Shellmon"
 
-	para "Shellmon and a"
-	line "Kimeramon."
+	para "and a Kimeramon."
 	done
 
 BluesHouse2FSNESText:
-	text "<PLAYER> played the"
-	line "SNES."
+	text "<PLAYER> played the SNES."
 
-	para "Better get going--"
-	line "no time to lose!"
+	para "Better get going--no time"
+	line "to lose!"
 	done

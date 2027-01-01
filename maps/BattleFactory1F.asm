@@ -44,8 +44,7 @@ BattleFactory1FContinueChallenge:
 	; We saved in-between rounds. Resume Battle Factory challenge.
 	opentext
 	writethistext
-		text "We've been waiting"
-		line "for you."
+		text "We've been waiting for you."
 		prompt
 
 	sdefer Script_ReturnToRentalChallenge
@@ -60,16 +59,14 @@ BattleFactory1FContinueChallenge:
 	opentext
 	writethistext
 		text "Excuse me!"
-		line "You didn't save"
 
-		para "before exiting"
+		para "You didn't save before exiting"
 		line "the Battle Room."
 
 		para "I'm awfully sorry,"
-		line "but your challenge"
 
-		para "will be declared"
-		line "invalid."
+		para "but your challenge will be"
+		line "declared invalid."
 		done
 	waitbutton
 	sjumpfwd Script_CommitBattleFactoryResult
@@ -87,11 +84,10 @@ BattleFactory1FContinueChallenge:
 	writethistext
 		text "Congratulations!"
 
-		para "You've beaten all"
-		line "the trainers!"
+		para "You've beaten all the trainers!"
 
-		para "For that, you get"
-		line "this great prize!"
+		para "For that, you get this"
+		line "great prize!"
 		prompt
 	; Commit the challenge result even if the Bag cannot fit the prize.
 	verbosegiveitem_unsafe MINT_LEAF
@@ -102,8 +98,7 @@ Script_CommitBattleFactoryResult:
 	setevent EVENT_BEAT_THORTON
 .WeHopeToServeYouAgain:
 	writethistext
-		text "We hope to serve"
-		line "you again."
+		text "We hope to serve you again."
 		done
 	waitbutton
 	endtext
@@ -111,32 +106,28 @@ Script_CommitBattleFactoryResult:
 BattleFactory1FRulesScript:
 	opentext
 	writethistext
-		text "Battle Factory"
-		line "rules are written"
-		cont "here."
+		text "Battle Factory rules are"
+		line "written here."
 
 		para "Read the rules?"
 		done
 	yesorno
 	iffalse_endtext
 	jumpthisopenedtext
-		text "You are given six"
-		line "rental #mon."
+		text "You are given six rental"
+		line "#mon."
 
-		para "Three #mon may"
-		line "enter battles."
+		para "Three #mon may enter"
+		line "battles."
 
-		para "All three must be"
-		line "different."
+		para "All three must be different."
 
-		para "The items they"
-		line "hold must also be"
-		cont "different."
+		para "The items they hold must also"
+		line "be different."
 
-		para "After winning a"
-		line "battle, you may"
-		cont "trade a #mon"
-		cont "with the opponent."
+		para "After winning a battle, you may"
+		line "trade a #mon with the"
+		cont "opponent."
 		done
 
 BattleFactory1FStreakText:
@@ -153,11 +144,10 @@ BattleFactory1FStreakText:
 BattleFactory1FReceptionistScript:
 	opentext
 	writethistext
-		text "Battle Factory"
-		line "welcomes you!"
+		text "Battle Factory welcomes you!"
 
-		para "I can show you to"
-		line "the Battle Floor."
+		para "I can show you to the"
+		line "Battle Floor."
 		done
 	promptbutton
 	checkevent EVENT_BATTLE_FACTORY_INTRO
@@ -166,49 +156,42 @@ BattleFactory1FReceptionistScript:
 	; only ask once, so set the flag regardless
 	setevent EVENT_BATTLE_FACTORY_INTRO
 	writethistext
-		text "Would you like to"
-		line "hear about this"
-		cont "facility?"
+		text "Would you like to hear about"
+		line "this facility?"
 		done
 	yesorno
 	iffalsefwd .BattleFactoryMenu
 
 .Explanation:
 	writethistext
-		text "Battle Factory is"
-		line "a facility where"
-		cont "you battle using"
+		text "Battle Factory is a facility"
+		line "where you battle using"
 		cont "rental #mon."
 
-		para "Countless #mon"
-		line "trainers gather"
+		para "Countless #mon trainers"
+		line "gather from all over"
 
-		para "from all over to"
-		line "hold battles on"
-		cont "the Battle Floor."
+		para "to hold battles on the"
+		line "Battle Floor."
 
-		para "Each challenge"
-		line "has 7 trainers."
+		para "Each challenge has 7 trainers."
 
-		para "Beat them all to"
-		line "get Battle Points."
+		para "Beat them all to get Battle"
+		line "Points."
 
-		para "To interrupt a"
-		line "session, you must"
+		para "To interrupt a session, you"
+		line "must save."
 
-		para "save. If not, you"
-		line "won't be able to"
-
-		para "resume your Floor"
-		line "challenge."
+		para "If not, you won't be able to"
+		line "resume your Floor challenge."
 		prompt
 	; fallthrough
 .BattleFactoryMenu:
 	; Setscene here in case the player aborted a quicksave prompted by challenge
 	setscene SCENE_BATTLEFACTORY1F_NOOP
 	writethistext
-		text "Want to head onto"
-		line "the Battle Floor?"
+		text "Want to head onto the"
+		line "Battle Floor?"
 		done
 	loadmenu MenuDataHeader_BattleInfoCancel
 	verticalmenu
@@ -216,18 +199,16 @@ BattleFactory1FReceptionistScript:
 	ifequalfwd $1, .Challenge
 	ifequal $2, .Explanation
 	writethistext
-		text "We hope to serve"
-		line "you again."
+		text "We hope to serve you again."
 		prompt
 	endtext
 
 .Challenge:
 	writethistext
-		text "Before entering"
-		line "the Battle Floor,"
+		text "Before entering the Battle"
+		line "Floor,"
 
-		para "your progress will"
-		line "be saved."
+		para "your progress will be saved."
 		done
 	yesorno
 	iffalse .BattleFactoryMenu
@@ -255,8 +236,8 @@ Script_ReturnToRentalChallenge:
 
 	; Everything ready to go for challenge start
 	writethistext
-		text "Right this way to"
-		line "the Battle Floor."
+		text "Right this way to the Battle"
+		line "Floor."
 		done
 	waitbutton
 	closetext
@@ -284,14 +265,11 @@ PokemonJournalThortonScript:
 
 	text "#mon Journal"
 
-	para "Special Feature:"
-	line "Factory Head"
-	cont "Thorton!"
+	para "Special Feature: Factory"
+	line "Head Thorton!"
 
-	para "Thorton is said to"
-	line "only believe in"
+	para "Thorton is said to only believe"
+	line "in what he can prove numerically"
 
-	para "what he can prove"
-	line "numerically with"
-	cont "his inventions."
+	para "with his inventions."
 	done

@@ -37,9 +37,8 @@ TrainerBikerDwayne:
 	endifjustbattled
 	jumpthistextfaceplayer
 
-	text "The Kanto #mon"
-	line "Federation will"
-	cont "never fall!"
+	text "The Kanto #mon Federation"
+	line "will never fall!"
 	done
 
 TrainerBikerHarris:
@@ -49,8 +48,8 @@ TrainerBikerHarris:
 	endifjustbattled
 	jumpthistextfaceplayer
 
-	text "Wiped out by some"
-	line "punk from Johto…"
+	text "Wiped out by some punk"
+	line "from Johto…"
 	done
 
 TrainerBikerZeke:
@@ -60,94 +59,78 @@ TrainerBikerZeke:
 	endifjustbattled
 	jumpthistextfaceplayer
 
-	text "We'll try not to"
-	line "disturb anyone"
-	cont "from now on…"
+	text "We'll try not to disturb anyone"
+	line "from now on…"
 	done
 
 GenericTrainerSupernerdSam:
 	generictrainer SUPER_NERD, SAM, EVENT_BEAT_SUPER_NERD_SAM, SupernerdSamSeenText, SupernerdSamBeatenText
 
-	text "The power of mag-"
-	line "nets is awesome!"
+	text "The power of magnets"
+	line "is awesome!"
 	done
 
 GenericTrainerSupernerdTom:
 	generictrainer SUPER_NERD, TOM, EVENT_BEAT_SUPER_NERD_TOM, SupernerdTomSeenText, SupernerdTomBeatenText
 
-	text "Gym Badges are"
-	line "proof of your"
-	cont "skill at battles."
+	text "Gym Badges are proof of your"
+	line "skill at battles."
 	done
 
 GenericTrainerGentlemanMilton:
 	generictrainer GENTLEMAN, MILTON, EVENT_BEAT_GENTLEMAN_MILTON, GentlemanMiltonSeenText, GentlemanMiltonBeatenText
 
-	text "Stopping in the"
-	line "road for a battle"
-	cont "isn't rude."
+	text "Stopping in the road for a"
+	line "battle isn't rude."
 
-	para "No matter what,"
-	line "I am a gentleman"
-	cont "first!"
+	para "No matter what, I am a"
+	line "gentleman first!"
 	done
 
 GenericTrainerCoupleMoeandlulu1:
 	generictrainer COUPLE, MOEANDLULU1, EVENT_BEAT_COUPLE_MOE_AND_LULU, CoupleMoeandlulu1SeenText, CoupleMoeandlulu1BeatenText
 
-	text "Moe: In short,"
-	line "you're just too"
-	cont "strong…"
+	text "Moe: In short, you're just"
+	line "too strong…"
 	done
 
 GenericTrainerCoupleMoeandlulu2:
 	generictrainer COUPLE, MOEANDLULU2, EVENT_BEAT_COUPLE_MOE_AND_LULU, CoupleMoeandlulu2SeenText, CoupleMoeandlulu2BeatenText
 
-	text "Lulu: It's not that"
-	line "Moe's weak, it's"
-
-	para "that you're too"
-	line "strong!"
+	text "Lulu: It's not that Moe's weak,"
+	line "it's that you're too strong!"
 	done
 
 GenericTrainerLassMeadow:
 	generictrainer LASS, MEADOW, EVENT_BEAT_LASS_MEADOW, LassMeadowSeenText, LassMeadowBeatenText
 
-	text "Oh well, I'm more"
-	line "worried about"
+	text "Oh well,"
 
-	para "having fun than"
-	line "being competitive."
+	para "I'm more worried about having"
+	line "fun than being competitive."
 	done
 
 Route8BikerDwayneProtestText:
-	text "We're the Kanto"
-	line "#mon Federation"
-	cont "trainer group."
+	text "We're the Kanto #mon"
+	line "Federation trainer group."
 
-	para "We're holding a"
-	line "protest!"
+	para "We're holding a protest!"
 	done
 
 Route8BikerZekeProtestText:
-	text "We're the Kanto"
-	line "#mon Federa-"
-	cont "tion!"
+	text "We're the Kanto #mon"
+	line "Federation!"
 
-	para "The cops can't"
-	line "stop us from"
-
-	para "using the Under-"
-	line "ground Path!"
+	para "The cops can't stop us from"
+	line "using the Underground Path!"
 	done
 
 BikerDwayneSeenText:
-	text "We're the Kanto"
-	line "#mon Federation"
-	cont "trainer group."
+	text "We're the Kanto #mon"
+	line "Federation trainer group."
 
-	para "We'll drive you"
-	line "under our wheels!"
+	para "We'll drive you under our"
+	line "wheels!"
 	done
 
 BikerDwayneBeatenText:
@@ -156,11 +139,10 @@ BikerDwayneBeatenText:
 
 Route8BikerHarrisProtestText:
 BikerHarrisSeenText:
-	text "The cops shut down"
-	line "our Underground"
+	text "The cops shut down our"
+	line "Underground Path!"
 
-	para "Path! That really"
-	line "fries me!"
+	para "That really fries me!"
 	done
 
 BikerHarrisBeatenText:
@@ -168,9 +150,8 @@ BikerHarrisBeatenText:
 	done
 
 BikerZekeSeenText:
-	text "We're the Kanto"
-	line "#mon Federa-"
-	cont "tion!"
+	text "We're the Kanto #mon"
+	line "Federation!"
 	cont "Right on!"
 	done
 
@@ -179,44 +160,40 @@ BikerZekeBeatenText:
 	done
 
 SupernerdSamSeenText:
-	text "How does the Mag-"
-	line "net Train work?"
+	text "How does the Magnet Train"
+	line "work?"
 	done
 
 SupernerdSamBeatenText:
-	text "I just want to see"
-	line "the Magnet Train…"
+	text "I just want to see the"
+	line "Magnet Train…"
 	done
 
 SupernerdTomSeenText:
-	text "Hm… You've got"
-	line "many Gym Badges."
+	text "Hm… You've got many Gym"
+	line "Badges."
 	done
 
 SupernerdTomBeatenText:
-	text "Just as I thought…"
-	line "You're tough!"
+	text "Just as I thought… You're"
+	line "tough!"
 	done
 
 GentlemanMiltonSeenText:
-	text "Would you care to"
-	line "join me in a"
-	cont "quick contest?"
+	text "Would you care to join me in a"
+	line "quick contest?"
 	done
 
 GentlemanMiltonBeatenText:
-	text "You were very"
-	line "skillful."
+	text "You were very skillful."
 	done
 
 CoupleMoeandlulu1SeenText:
-	text "Moe: Do I look"
-	line "weak? Don't make"
-	cont "me laugh!"
+	text "Moe: Do I look weak? Don't make"
+	line "me laugh!"
 
-	para "When I'm with Lulu,"
-	line "I've got a hundred"
-	cont "times the courage!"
+	para "When I'm with Lulu, I've got a"
+	line "hundred times the courage!"
 	done
 
 CoupleMoeandlulu1BeatenText:
@@ -224,11 +201,10 @@ CoupleMoeandlulu1BeatenText:
 	done
 
 CoupleMoeandlulu2SeenText:
-	text "Lulu: Moe and I"
-	line "make a great pair!"
+	text "Lulu: Moe and I make a"
+	line "great pair!"
 
-	para "You should prepare"
-	line "yourself!"
+	para "You should prepare yourself!"
 	done
 
 CoupleMoeandlulu2BeatenText:
@@ -236,9 +212,8 @@ CoupleMoeandlulu2BeatenText:
 	done
 
 LassMeadowSeenText:
-	text "I like skirts!"
-	line "They're cute and"
-	cont "comfy to wear!"
+	text "I like skirts! They're cute and"
+	line "comfy to wear!"
 	done
 
 LassMeadowBeatenText:
@@ -248,6 +223,5 @@ LassMeadowBeatenText:
 Route8UndergroundPathSignText:
 	text "The flyer's torn."
 
-	para "It's impossible to"
-	line "read…"
+	para "It's impossible to read…"
 	done

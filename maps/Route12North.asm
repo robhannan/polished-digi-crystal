@@ -18,11 +18,8 @@ Route12North_MapScriptHeader:
 GenericTrainerFisherKyle:
 	generictrainer FISHER, KYLE, EVENT_BEAT_FISHER_KYLE, FisherKyleSeenText, FisherKyleBeatenText
 
-	text "The tug you feel"
-	line "on the Rod when"
-
-	para "you hook a #-"
-	line "mon…"
+	text "The tug you feel on the Rod"
+	line "when you hook a #mon…"
 	done
 
 FisherKyleSeenText:

@@ -46,29 +46,24 @@ PewterGymBrockScript:
 	setevent EVENT_GOT_TM48_ROCK_SLIDE
 	jumpthisopenedtext
 
-	text "It can sometimes"
-	line "cause your foe to"
-	cont "flinch."
+	text "It can sometimes cause your foe"
+	line "to flinch."
 	done
 
 GenericTrainerCamperJerry:
 	generictrainer CAMPER, JERRY, EVENT_BEAT_CAMPER_JERRY, CamperJerrySeenText, CamperJerryBeatenText
 
-	text "Hey, you! Trainer"
-	line "from Johto! Brock"
+	text "Hey, you! Trainer from Johto!"
+	line "Brock is tough."
 
-	para "is tough. He'll"
-	line "punish you if you"
-
-	para "don't take him"
-	line "seriously."
+	para "He'll punish you if you don't"
+	line "take him seriously."
 	done
 
 GenericTrainerHikerEdwin:
 	generictrainer HIKER, EDWIN, EVENT_BEAT_HIKER_EDWIN, HikerEdwinSeenText, HikerEdwinBeatenText
 
-	text "Phew… Broken"
-	line "in pieces."
+	text "Phew… Broken in pieces."
 	done
 
 PewterGymGuyScript:
@@ -76,20 +71,16 @@ PewterGymGuyScript:
 	iftrue_jumptextfaceplayer PewterGymGuyWinText
 	jumpthistextfaceplayer
 
-	text "Yo! Champ in"
-	line "making! You're"
+	text "Yo! Champ in making! You're"
+	line "really rocking."
 
-	para "really rocking."
-	line "Are you battling"
+	para "Are you battling the Gym"
+	line "Leaders of Kanto?"
 
-	para "the Gym Leaders of"
-	line "Kanto?"
+	para "They're strong and dedicated"
+	line "people,"
 
-	para "They're strong and"
-	line "dedicated people,"
-
-	para "just like Johto's"
-	line "Gym Leaders."
+	para "just like Johto's Gym Leaders."
 	done
 
 PewterGymStatue:
@@ -101,87 +92,69 @@ PewterGymStatue:
 	jumpstd gymstatue2
 
 BrockIntroText:
-	text "Brock: Wow, it's"
-	line "not often that we"
+	text "Brock: Wow, it's not often that"
+	line "we get a challenger from Johto."
 
-	para "get a challenger"
-	line "from Johto."
+	para "I'm Brock, the Pewter Gym"
+	line "Leader."
 
-	para "I'm Brock, the"
-	line "Pewter Gym Leader."
+	para "I'm an expert on Rock-type"
+	line "#mon."
 
-	para "I'm an expert on"
-	line "Rock-type #mon."
+	para "My #mon are impervious to"
+	line "most physical attacks."
 
-	para "My #mon are im-"
-	line "pervious to most"
-
-	para "physical attacks."
-	line "You'll have a hard"
-
-	para "time inflicting"
-	line "any damage."
+	para "You'll have a hard time"
+	line "inflicting any damage."
 
 	para "Come on!"
 	done
 
 BrockWinLossText:
-	text "Brock: Your #-"
-	line "mon's powerful at-"
-	cont "tacks overcame my"
-	cont "rock-hard defense…"
+	text "Brock: Your #mon's powerful"
+	line "attacks overcame my rock-hard"
+	cont "defense…"
 
-	para "You're stronger"
-	line "than I expected…"
+	para "You're stronger than I"
+	line "expected…"
 
-	para "Go ahead--take"
-	line "this Badge."
+	para "Go ahead--take this Badge."
 	done
 
 BrockBoulderBadgeText:
-	text "Brock: <PLAYER>,"
-	line "thanks. I enjoyed"
+	text "Brock: <PLAYER>, thanks."
 
-	para "battling you, even"
-	line "though I am a bit"
-	cont "upset."
+	para "I enjoyed battling you, even"
+	line "though I am a bit upset."
 
-	para "I'll give you the"
-	line "TM for Rock Slide,"
-	cont "too."
+	para "I'll give you the TM for Rock"
+	line "Slide, too."
 	done
 
 BrockFightDoneText:
-	text "Brock: The world"
-	line "is huge. There are"
+	text "Brock: The world is huge."
 
-	para "still many strong"
+	para "There are still many strong"
 	line "trainers like you."
 
-	para "Just wait and see."
-	line "I'm going to be-"
-	cont "come a lot strong-"
-	cont "er too."
+	para "Just wait and see. I'm going to"
+	line "become a lot stronger too."
 	done
 
 CamperJerrySeenText:
-	text "The trainers of"
-	line "this Gym use Rock-"
-	cont "type #mon."
+	text "The trainers of this Gym use"
+	line "Rock-type #mon."
 
-	para "The Rock-type has"
-	line "high Defense."
+	para "The Rock-type has high Defense."
 
-	para "Battles could end"
-	line "up going a long"
+	para "Battles could end up going a"
+	line "long time."
 
-	para "time. Are you"
-	line "ready for this?"
+	para "Are you ready for this?"
 	done
 
 CamperJerryBeatenText:
-	text "I have to win"
-	line "these battles…"
+	text "I have to win these battles…"
 	done
 
 HikerEdwinSeenText: ; text > text
@@ -194,15 +167,11 @@ HikerEdwinBeatenText: ; text > text
 
 
 PewterGymGuyWinText:
-	text "Yo! Champ in"
-	line "making! That Gym"
+	text "Yo! Champ in making! That Gym"
+	line "didn't give you much trouble."
 
-	para "didn't give you"
-	line "much trouble."
+	para "The way you took charge was"
+	line "really inspiring."
 
-	para "The way you took"
-	line "charge was really"
-
-	para "inspiring. I mean"
-	line "that seriously."
+	para "I mean that seriously."
 	done

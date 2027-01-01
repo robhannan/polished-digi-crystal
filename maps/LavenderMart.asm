@@ -17,26 +17,19 @@ LavenderMart_MapScriptHeader:
 	object_event  9,  2, SPRITE_ROCKER, SPRITEMOVEDATA_SPINRANDOM_SLOW, 0, 0, -1, PAL_NPC_GREEN, OBJECTTYPE_COMMAND, jumptextfaceplayer, LavenderMartRockerText, -1
 
 LavenderMartPokefanMText:
-	text "Repel is a neces-"
-	line "sity if you are"
+	text "Repel is a necessity if you are"
+	line "going to explore a cave."
 
-	para "going to explore a"
-	line "cave."
+	para "Even though I like exploring,"
 
-	para "Even though I like"
-	line "exploring, I still"
-
-	para "haven't made it to"
-	line "all the caves."
+	para "I still haven't made it to all"
+	line "the caves."
 	done
 
 LavenderMartRockerText:
-	text "I heard about a"
-	line "craftsman who"
+	text "I heard about a craftsman who"
+	line "makes custom Balls in the Johto"
 
-	para "makes custom Balls"
-	line "in the Johto town"
-
-	para "of Azalea. I wish"
-	line "I had some."
+	para "town of Azalea. I wish I"
+	line "had some."
 	done

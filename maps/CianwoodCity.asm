@@ -110,17 +110,13 @@ CianwoodCityChucksWife:
 	iftrue_jumptextfaceplayer ChucksWifeChubbyText
 	jumpthistextfaceplayer
 
-	text "You crossed the"
-	line "sea to get here?"
+	text "You crossed the sea to"
+	line "get here?"
 
-	para "That must have"
-	line "been hard."
+	para "That must have been hard."
 
-	para "It would be much"
-	line "easier if your"
-
-	para "#mon knew how"
-	line "to Fly…"
+	para "It would be much easier if your"
+	line "#mon knew how to Fly…"
 	done
 
 CianwoodCitySuicuneApproachMovement:
@@ -154,39 +150,30 @@ CianwoodCityEusineDepartMovement:
 
 
 ChucksWifeChubbyText:
-	text "That's Cianwood's"
-	line "Gym Badge!"
+	text "That's Cianwood's Gym Badge!"
 
-	para "My husband lost to"
-	line "you, so he needs"
-	cont "to train harder."
+	para "My husband lost to you, so he"
+	line "needs to train harder."
 
-	para "That's good, since"
-	line "he was getting a"
-	cont "little chubby."
+	para "That's good, since he was"
+	line "getting a little chubby."
 
-	para "The waterfalls on"
-	line "Route 47 north of"
+	para "The waterfalls on Route 47"
+	line "north of here"
 
-	para "here are a good"
-	line "training spot."
+	para "are a good training spot."
 	done
 
 CianwoodCityYoungsterText:
-	text "If you use Fly,"
-	line "you can get back"
-
-	para "to Olivine in-"
-	line "stantly."
+	text "If you use Fly, you can get back"
+	line "to Olivine instantly."
 	done
 
 CianwoodCityPokefanMText:
-	text "Boulders to the"
-	line "north of town can"
-	cont "be crushed."
+	text "Boulders to the north of town"
+	line "can be crushed."
 
-	para "They may be hiding"
-	line "something."
+	para "They may be hiding something."
 
 	para "Your #mon could"
 if DEF(FAITHFUL)
@@ -199,104 +186,84 @@ endc
 	done
 
 CianwoodCityLassText:
-	text "Chuck, the Gym"
-	line "Leader, spars with"
-
-	para "his fighting #-"
-	line "mon."
+	text "Chuck, the Gym Leader, spars"
+	line "with his fighting #mon."
 	done
 
 CianwoodCityRocketText:
-	text "This way is off-"
-	line "limits!"
+	text "This way is off-limits!"
 
-	para "Why? Mind your"
-	line "own business!"
+	para "Why? Mind your own business!"
 	done
 
 CianwoodCitySailorText:
-	text "That cave is the"
-	line "only way to reach"
-	cont "Route 47."
+	text "That cave is the only way to"
+	line "reach Route 47."
 	done
 
 CianwoodCityFisherText:
-	text "Cianwood Pharmacy"
-	line "has been in busi-"
-	cont "ness for over"
-	cont "500 years."
+	text "Cianwood Pharmacy has been in"
+	line "business for over 500 years."
 
-	para "That's got to be"
-	line "some kind of"
-	cont "record, right?"
+	para "That's got to be some kind of"
+	line "record, right?"
 	done
 
 EusineSuicuneText:
-	text "Eusine: Yo,"
-	line "<PLAYER>."
+	text "Eusine: Yo, <PLAYER>."
 
-	para "Wasn't that"
-	line "Baihumon just now?"
+	para "Wasn't that Baihumon just now?"
 
-	para "I only caught a"
-	line "quick glimpse, but"
+	para "I only caught a quick glimpse,"
 
-	para "I thought I saw"
-	line "Baihumon running"
-	cont "on the waves."
+	para "but I thought I saw Baihumon"
+	line "running on the waves."
 
-	para "Baihumon is beau-"
-	line "tiful and grand."
+	para "Baihumon is beautiful and grand."
 
-	para "And it races"
-	line "through towns and"
+	para "And it races through towns"
 
-	para "roads at simply"
-	line "awesome speeds."
+	para "and roads at simply awesome"
+	line "speeds."
 
 	para "It's wonderful…"
 
-	para "I want to see"
-	line "Baihumon up close…"
+	para "I want to see Baihumon"
+	line "up close…"
 
 	para "I've decided."
 
-	para "I'll battle you as"
-	line "a trainer to earn"
-	cont "Baihumon's respect!"
+	para "I'll battle you as a trainer to"
+	line "earn Baihumon's respect!"
 
-	para "Come on, <PLAYER>."
-	line "Let's battle now!"
+	para "Come on, <PLAYER>. Let's"
+	line "battle now!"
 	done
 
 EusineBeatenText:
-	text "I hate to admit"
-	line "it, but you win."
+	text "I hate to admit it, but you win."
 	done
 
 EusineLossText:
 	text "Yes!"
 
-	para "Surely Baihumon"
-	line "will recognize"
-	cont "my greatness now!"
+	para "Surely Baihumon will recognize"
+	line "my greatness now!"
 	done
 
 EusineAfterText:
-	text "You're amazing,"
-	line "<PLAYER>!"
+	text "You're amazing, <PLAYER>!"
 
-	para "No wonder #mon"
-	line "gravitate to you."
+	para "No wonder #mon gravitate"
+	line "to you."
 
 	para "I get it now."
 
-	para "I'm going to keep"
-	line "searching for"
-	cont "Baihumon."
+	para "I'm going to keep searching"
+	line "for Baihumon."
 
-	para "I'm sure we'll see"
-	line "each other again."
+	para "I'm sure we'll see each"
+	line "other again."
 
 	para "See you around!"
 	done
@@ -309,57 +276,45 @@ CianwoodCitySignText:
 	done
 
 CianwoodGymSignText:
-	text "Cianwood City"
-	line "#mon Gym"
+	text "Cianwood City #mon Gym"
 
 	para "Leader: Chuck"
 
-	para "His Roaring Fists"
-	line "Do the Talking"
+	para "His Roaring Fists Do the Talking"
 	done
 
 CianwoodPharmacySignText:
-	text "500 Years of"
-	line "Tradition"
+	text "500 Years of Tradition"
 
-	para "Cianwood City"
-	line "Pharmacy"
+	para "Cianwood City Pharmacy"
 
-	para "We Await Your"
-	line "Medicinal Queries"
+	para "We Await Your Medicinal Queries"
 	done
 
 CianwoodPhotoStudioSignText:
-	text "Cianwood City"
-	line "Photo Studio"
+	text "Cianwood City Photo Studio"
 
-	para "Take a Snapshot as"
-	line "a Keepsake!"
+	para "Take a Snapshot as a Keepsake!"
 	done
 
 CianwoodCliffEdgeGateSignText:
 	text "Cliff Edge Gate"
 
-	para "Yellow Forest is"
-	line "just ahead!"
+	para "Yellow Forest is just ahead!"
 	done
 
 CianwoodMoveManiacSignText:
-	text "The Move Maniac"
-	line "Ahead"
+	text "The Move Maniac Ahead"
 	done
 
 CianwoodAdvancedTipsSignText:
 	text "Advanced Tips!"
 
 	para "You can use a"
-	line "# Ball on a"
+	line "# Ball on a #mon you've"
 
-	para "#mon you've"
-	line "caught to change"
-	cont "its Ball!"
+	para "caught to change its Ball!"
 
-	para "But you won't get"
-	line "back the original"
-	cont "# Ball!"
+	para "But you won't get back the"
+	line "original # Ball!"
 	done

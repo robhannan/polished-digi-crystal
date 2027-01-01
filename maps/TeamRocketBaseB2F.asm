@@ -205,41 +205,33 @@ LanceHealsScript:
 GenericTrainerGruntM17:
 	generictrainer GRUNTM, 17, EVENT_BEAT_ROCKET_GRUNTM_17, GruntM17SeenText, GruntM17BeatenText
 
-	text "Heh, I'm just a"
-	line "Grunt."
+	text "Heh, I'm just a Grunt."
 
-	para "I don't know the"
-	line "password. Too bad"
-	cont "for you."
+	para "I don't know the password. Too"
+	line "bad for you."
 	done
 
 GenericTrainerGruntM18:
 	generictrainer GRUNTM, 18, EVENT_BEAT_ROCKET_GRUNTM_18, GruntM18SeenText, GruntM18BeatenText
 
-	text "I got wiped out on"
-	line "the last mission"
-	cont "by a kid too."
+	text "I got wiped out on the last"
+	line "mission by a kid too."
 
-	para "When we were ab-"
-	line "ducting #mon,"
+	para "When we were abducting #mon,"
+	line "this kid with long red hair"
 
-	para "this kid with long"
-	line "red hair and mean-"
-
-	para "looking eyes just"
+	para "and mean-looking eyes just"
 	line "creamed me…"
 	done
 
 GenericTrainerGruntM19:
 	generictrainer GRUNTM, 19, EVENT_BEAT_ROCKET_GRUNTM_19, GruntM19SeenText, GruntM19BeatenText
 
-	text "Heh, only the boss"
-	line "knows the password"
-	cont "for that door."
+	text "Heh, only the boss knows the"
+	line "password for that door."
 
-	para "Where's the boss?"
-	line "Who knows? Go look"
-	cont "for yourself."
+	para "Where's the boss? Who knows?"
+	line "Go look for yourself."
 	done
 
 RocketElectrode1:
@@ -352,22 +344,17 @@ TeamRocketBaseB2FTransmitterScript:
 	iftrue_jumptext .DeactivateTransmitterText
 	jumpthistext
 
-	text "It's the radio"
-	line "transmitter that's"
+	text "It's the radio transmitter that's"
+	line "sending the sinister signal."
 
-	para "sending the"
-	line "sinister signal."
-
-	para "It's working at"
-	line "full capacity."
+	para "It's working at full capacity."
 	done
 
 .DeactivateTransmitterText:
-	text "The radio trans-"
-	line "mitter has finally"
+	text "The radio transmitter has"
+	line "finally"
 
-	para "stopped its evil"
-	line "broadcast."
+	para "stopped its evil broadcast."
 	done
 
 RocketBaseLanceLeavesAfterHealMovement:
@@ -553,244 +540,187 @@ RocketBasePlayerLeavesElectrodesMovement3:
 	step_end
 
 RocketBaseExecutiveFHoldItText:
-	text "Hold it right"
-	line "there!"
+	text "Hold it right there!"
 	done
 
 RocketBaseBossFThrashText:
-	text "We can't have a"
-	line "brat like you on"
-	cont "the loose."
+	text "We can't have a brat like you on"
+	line "the loose."
 
-	para "It's harmful to"
-	line "Team Rocket's"
-	cont "pride, you see."
+	para "It's harmful to Team Rocket's"
+	line "pride, you see."
 
-	para "However strong you"
-	line "may be, you can't"
+	para "However strong you may be,"
 
-	para "take both of us at"
-	line "the same time."
+	para "you can't take both of us at the"
+	line "same time."
 
-	para "Sorry, baby. Now"
-	line "get ready to be"
-	cont "thrashed."
+	para "Sorry, baby. Now get ready to"
+	line "be thrashed."
 	done
 
 RocketBaseLanceShareFunText:
-	text "Hey! Don't be so"
-	line "selfish. Spread"
-	cont "the fun around."
+	text "Hey! Don't be so selfish. Spread"
+	line "the fun around."
 	done
 
 RocketBaseBossDontMeddleText:
-	text "What? You had an"
-	line "accomplice?"
+	text "What? You had an accomplice?"
 
-	para "Where is your"
-	line "sense of honor?"
+	para "Where is your sense of honor?"
 
-	para "As the interim"
-	line "boss in place of"
+	para "As the interim boss in place"
+	line "of Giovanni,"
 
-	para "Giovanni, I'll"
-	line "show you how wrong"
-
-	para "it is to meddle"
-	line "with Team Rocket!"
+	para "I'll show you how wrong it is to"
+	line "meddle with Team Rocket!"
 	done
 
 RocketBaseBossWinText:
-	text "Tch, you really"
-	line "are strong."
+	text "Tch, you really are strong."
 
 	para "It's too bad."
 
-	para "If you were to"
-	line "join Team Rocket,"
+	para "If you were to join Team"
+	line "Rocket,"
 
-	para "you could become"
-	line "an Executive."
+	para "you could become an Executive."
 	done
 
 RocketBaseBossRetreatText:
-	text "…This hideout is"
-	line "done for…"
+	text "…This hideout is done for…"
 
-	para "But that's fine."
-	line "The broadcast ex-"
-	cont "periment was a"
-	cont "total success."
+	para "But that's fine. The broadcast"
+	line "experiment was a total success."
 
-	para "It doesn't matter"
-	line "what happens to"
-	cont "this hideout now."
+	para "It doesn't matter what happens"
+	line "to this hideout now."
 
-	para "We have much big-"
-	line "ger plans."
+	para "We have much bigger plans."
 
-	para "You'll come to"
-	line "appreciate Team"
+	para "You'll come to appreciate"
+	line "Team Rocket's"
 
-	para "Rocket's true"
-	line "power soon enough."
+	para "true power soon enough."
 
-	para "Enjoy yourself"
-	line "while you can…"
+	para "Enjoy yourself while you can…"
 
 	para "Fufufufu…"
 	done
 
 RocketBaseLancePostBattleText:
-	text "Lance: That did"
-	line "it. We defeated"
+	text "Lance: That did it. We defeated"
+	line "all the Rockets here."
 
-	para "all the Rockets"
-	line "here."
+	para "But I'm concerned about the"
+	line "young guy I"
 
-	para "But I'm concerned"
-	line "about the young"
-
-	para "guy I battled in"
-	line "the process…"
+	para "battled in the process…"
 	done
 
 RocketBaseLancePowerOffText:
 	text "Sorry, <PLAYER>."
-	line "I saw how well you"
 
-	para "were doing, so I"
-	line "just hung back."
+	para "I saw how well you were doing,"
+	line "so I just hung back."
 
-	para "Now all there is"
-	line "left to do is to"
-
-	para "turn off that odd"
-	line "radio signal."
+	para "Now all there is left to do is to"
+	line "turn off that odd radio signal."
 	done
 
 RockerBaseLanceElectrodeFaintText:
-	text "It's this machine"
-	line "that's causing all"
-	cont "the problems."
+	text "It's this machine that's causing"
+	line "all the problems."
 
-	para "I don't see a"
-	line "switch on it…"
+	para "I don't see a switch on it…"
 
-	para "We have no choice."
-	line "We have to make"
+	para "We have no choice. We have to"
+	line "make all the Diaboromon faint."
 
-	para "all the Diaboromon"
-	line "faint."
+	para "That should stop this machine"
+	line "from transmitting"
 
-	para "That should stop"
-	line "this machine from"
+	para "that strange signal."
 
-	para "transmitting that"
-	line "strange signal."
+	para "It's no fault of the #mon, so"
+	line "it makes me feel guilty."
 
-	para "It's no fault of"
-	line "the #mon, so it"
-
-	para "makes me feel"
-	line "guilty."
-
-	para "<PLAYER>, let's"
-	line "split the job."
+	para "<PLAYER>, let's split the job."
 	done
 
 RocketBaseLancesSideText:
-	text "Lance: Leave this"
-	line "side to me."
+	text "Lance: Leave this side to me."
 	done
 
 RocketBaseLanceElectrodeDoneText:
-	text "Lance: That odd"
-	line "signal has finally"
-	cont "stopped."
+	text "Lance: That odd signal has"
+	line "finally stopped."
 
-	para "The lake should be"
-	line "back to normal."
+	para "The lake should be back"
+	line "to normal."
 
-	para "You're the hero!"
-	line "Let me thank you"
+	para "You're the hero! Let me thank"
+	line "you on behalf of all the #mon."
 
-	para "on behalf of all"
-	line "the #mon."
+	para "Oh, yes. You should take this."
 
-	para "Oh, yes. You"
-	line "should take this."
-
-	para "I found it here,"
-	line "but I don't have"
-	cont "any need for it."
+	para "I found it here, but I don't have"
+	line "any need for it."
 	done
 
 RocketBaseLanceWhirlpoolText:
 	text "That's Thief."
-	line "I trust you won't"
 
-	para "abuse it the way"
-	line "Team Rocket does."
+	para "I trust you won't abuse it the"
+	line "way Team Rocket does."
 	done
 
 RocketBaseLanceMonMasterText:
 	text "<PLAYER>…"
 
-	para "The journey to be-"
-	line "coming the #mon"
+	para "The journey to becoming the"
+	line "#mon Master is long"
 
-	para "Master is long and"
-	line "difficult."
+	para "and difficult."
 
-	para "Knowing that, will"
-	line "you keep going?"
+	para "Knowing that, will you"
+	line "keep going?"
 
 	para "…"
 
-	para "I see. No, you're"
-	line "right."
+	para "I see. No, you're right."
 
-	para "If you would give"
-	line "up that easily,"
+	para "If you would give up that"
+	line "easily,"
 
-	para "you would have"
-	line "never chased that"
+	para "you would have never chased"
+	line "that dream in the first place."
 
-	para "dream in the first"
-	line "place."
-
-	para "I look forward to"
-	line "seeing you again!"
+	para "I look forward to seeing"
+	line "you again!"
 	done
 
 LanceHealsText1:
-	text "Lance: Are you all"
-	line "right?"
+	text "Lance: Are you all right?"
 
-	para "Your #mon are"
-	line "hurt and tired."
+	para "Your #mon are hurt and tired."
 
-	para "Here, give them"
-	line "some of my medi-"
-	cont "cine."
+	para "Here, give them some of"
+	line "my medicine."
 	done
 
 LanceHealsText2:
-	text "Lance: <PLAYER>,"
-	line "let's give it our"
-	cont "best for #mon."
+	text "Lance: <PLAYER>, let's give it"
+	line "our best for #mon."
 	done
 
 GruntM17SeenText:
-	text "The door won't"
-	line "open?"
+	text "The door won't open?"
 
 	para "Well, duh."
-	line "It has to have a"
 
-	para "password that only"
-	line "Team Rocket knows."
+	para "It has to have a password that"
+	line "only Team Rocket knows."
 	done
 
 GruntM17BeatenText:
@@ -798,11 +728,8 @@ GruntM17BeatenText:
 	done
 
 GruntM18SeenText:
-	text "Oh, a kid? I don't"
-	line "really like this,"
-
-	para "but eliminate you"
-	line "I must."
+	text "Oh, a kid? I don't really like"
+	line "this, but eliminate you I must."
 	done
 
 GruntM18BeatenText:
@@ -810,8 +737,7 @@ GruntM18BeatenText:
 	done
 
 GruntM19SeenText:
-	text "You rotten little"
-	line "pest!"
+	text "You rotten little pest!"
 	done
 
 GruntM19BeatenText:
@@ -821,15 +747,13 @@ GruntM19BeatenText:
 RocketBaseDoorNoPasswordText:
 	text "The door's closed…"
 
-	para "It needs a pass-"
-	line "word to open."
+	para "It needs a password to open."
 	done
 
 RocketBaseDoorKnowPasswordText:
 	text "The door's closed…"
 
-	para "<PLAYER> entered"
-	line "the password."
+	para "<PLAYER> entered the password."
 
 	para "The door opened!"
 	done

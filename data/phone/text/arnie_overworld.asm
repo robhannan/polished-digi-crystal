@@ -1,59 +1,47 @@
 ArnieAskNumber1Text:
-	text "Do you get the"
-	line "feeling that there"
+	text "Do you get the feeling"
 
-	para "are more rare"
+	para "that there are more rare"
 	line "#mon around?"
 
-	para "I'm positive there"
-	line "are, so I look all"
-	cont "the time."
+	para "I'm positive there are, so I look"
+	line "all the time."
 
-	para "If I find one, I"
-	line "want to share the"
+	para "If I find one,"
 
-	para "good news with"
-	line "everyone I know."
+	para "I want to share the good news"
+	line "with everyone I know."
 
-	para "I know! Give me"
-	line "your phone number."
+	para "I know! Give me your phone"
+	line "number."
 	done
 
 ArnieAskNumber2Text:
-	text "I want to let"
-	line "people know if I"
-	cont "see rare #mon."
+	text "I want to let people know if I"
+	line "see rare #mon."
 
-	para "Please give me"
-	line "your phone number!"
+	para "Please give me your phone"
+	line "number!"
 	done
 
 ArnieNumberAcceptedText:
-	text "If I spot any"
-	line "awesome #mon,"
-
-	para "I'll be sure to"
-	line "give you a call!"
+	text "If I spot any awesome #mon,"
+	line "I'll be sure to give you a call!"
 	done
 
 ArnieNumberDeclinedText:
-	text "Aww! I want to"
-	line "tell someone about"
-	cont "my discoveries!"
+	text "Aww! I want to tell someone"
+	line "about my discoveries!"
 	done
 
 ArniePhoneFullText:
-	text "There's no space"
-	line "for my number."
+	text "There's no space for my number."
 
-	para "If you make room,"
-	line "register me!"
+	para "If you make room, register me!"
 	done
 
 ArnieRematchText:
-	text "It's my turn to"
-	line "win now!"
+	text "It's my turn to win now!"
 
-	para "I've turned over a"
-	line "new leaf!"
+	para "I've turned over a new leaf!"
 	done

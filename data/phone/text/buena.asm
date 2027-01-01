@@ -1,79 +1,68 @@
 BuenaPhoneMorningAnswerText:
 	text "Hi, this is Buena…"
 
-	para "Oh! Good morning,"
-	line "<PLAYER>!"
+	para "Oh! Good morning, <PLAYER>!"
 
-	para "I'm kind of foggy"
-	line "in the morning…"
+	para "I'm kind of foggy in the"
+	line "morning…"
 	done
 
 BuenaPhoneDayAnswerText:
-	text "Hi, this is Buena…"
-	line "Oh! Hi, <PLAYER>!"
+	text "Hi, this is Buena… Oh!"
+	line "Hi, <PLAYER>!"
 
-	para "Do you tune into"
-	line "Buena's show?"
+	para "Do you tune into Buena's show?"
 	done
 
 BuenaPhoneMidnightAnswerText:
 	text "This is Buena."
-	line "I can't come to"
 
-	para "the phone right"
-	line "now."
+	para "I can't come to the phone"
+	line "right now."
 
-	para "If you want to"
-	line "chat, tune into"
+	para "If you want to chat, tune into"
+	line "Buena's Password on the radio"
 
-	para "Buena's Password"
-	line "on the radio and"
-
-	para "give me a call"
-	line "after midnight!"
+	para "and give me a call after"
+	line "midnight!"
 	done
 
 BuenaPhoneNiteAnswerText:
-	text "Hi, this is Buena…"
-	line "Oh! Hi, <PLAYER>!"
+	text "Hi, this is Buena… Oh!"
+	line "Hi, <PLAYER>!"
 
-	para "I just got off"
-	line "work."
+	para "I just got off work."
 
-	para "Let me tell you,"
-	line "I'm exhausted!"
+	para "Let me tell you, I'm exhausted!"
 	done
 
 BuenaPhoneMorningText:
 	text "<PLAYER>!"
 	line "Hi, it's Buena!"
 
-	para "I got up early, so"
-	line "I decided to call!"
+	para "I got up early, so I decided"
+	line "to call!"
 	done
 
 BuenaPhoneDayText:
 	text "<PLAYER>!"
 	line "Hi, it's Buena!"
 
-	para "I needed someone"
-	line "to chat with!"
+	para "I needed someone to chat with!"
 	done
 
 BuenaPhoneMidnightText:
 	text "<PLAYER>!"
 	line "Hi, it's Buena!"
 
-	para "I'm just on my"
-	line "break."
+	para "I'm just on my break."
 	done
 
 BuenaPhoneNiteText:
 	text "<PLAYER>!"
 	line "Hi, it's Buena!"
 
-	para "I couldn't sleep,"
-	line "so I called you."
+	para "I couldn't sleep, so I called you."
 	done
 
 BuenaPhoneRocketText:
@@ -81,130 +70,98 @@ BuenaPhoneRocketText:
 
 	para "You are how?"
 
-	para "Aiyee! This isn't"
-	line "the time for me to"
+	para "Aiyee!"
 
-	para "be cracking silly"
-	line "gag greetings!"
+	para "This isn't the time for me to be"
+	line "cracking silly gag greetings!"
 
-	para "The Radio Tower is"
-	line "in deep trouble!"
+	para "The Radio Tower is in"
+	line "deep trouble!"
 
-	para "<PLAYER>, you'd"
-	line "better be careful!"
+	para "<PLAYER>, you'd better"
+	line "be careful!"
 	done
 
 BuenaPhoneWentOutWithBenText:
-	text "The other day, I"
-	line "went out to eat"
+	text "The other day, I went out to"
+	line "eat with DJ Ben! Isn't it great?"
 
-	para "with DJ Ben!"
-	line "Isn't it great?"
+	para "Not only that, he said the music"
+	line "on my program is cool!"
 
-	para "Not only that, he"
-	line "said the music on"
+	para "Oh, wow! Like, what should"
+	line "I do?"
 
-	para "my program is"
-	line "cool!"
-
-	para "Oh, wow! Like,"
-	line "what should I do?"
-
-	para "…Oops, I have to"
-	line "get ready for my"
-
-	para "show! I'll catch"
-	line "you later!"
+	para "…Oops, I have to get ready for"
+	line "my show! I'll catch you later!"
 	done
 
 BuenaPhoneReceptionistText:
-	text "You know the"
-	line "receptionist at"
-	cont "the Radio Tower?"
+	text "You know the receptionist at"
+	line "the Radio Tower?"
 
-	para "“Welcome,” is all"
-	line "she ever says."
+	para "“Welcome,” is all she ever says."
 
-	para "But she's really"
-	line "the chattiest"
+	para "But she's really the chattiest"
+	line "person at the Radio Tower."
 
-	para "person at the"
-	line "Radio Tower."
+	para "So she must be holding back."
 
-	para "So she must be"
-	line "holding back."
-
-	para "Isn't that fun to"
-	line "know?"
+	para "Isn't that fun to know?"
 
 	para "Catch you later!"
 	done
 
 BuenaPhoneLuckyNumberShowText:
 	text "Tell me, <PLAYER>."
-	line "Have you ever won"
 
-	para "a prize on the"
-	line "Lucky Number Show?"
+	para "Have you ever won a prize on"
+	line "the Lucky Number Show?"
 
-	para "Reed moans that"
-	line "he's never won, so"
+	para "Reed moans that he's never won,"
 
-	para "he vows to keep"
-	line "the show on the"
-	cont "air till he does."
+	para "so he vows to keep the show on"
+	line "the air till he does."
 
 	para "Let's chat again!"
 	done
 
 BuenaPhoneStressedFromWorkText:
-	text "You know, last"
-	line "night…"
+	text "You know, last night…"
 
-	para "I was so stressed"
-	line "out from work, I"
+	para "I was so stressed out from"
+	line "work, I ate a ton of junk food!"
 
-	para "ate a ton of junk"
-	line "food!"
-
-	para "Mary and I have"
-	line "this deal about"
-	cont "losing weight…"
+	para "Mary and I have this deal about"
+	line "losing weight…"
 
 	para "This won't do…"
 
-	para "Huh? What's the"
-	line "weight?"
+	para "Huh? What's the weight?"
 
-	para "This has to be a"
-	line "total secret!"
+	para "This has to be a total secret!"
 
 	para "Mary weighs…"
 
 	para "Aiyee! M-Mary!"
 
-	para "Uh… Um… I… Sorry,"
-	line "wrong number!"
+	para "Uh… Um… I… Sorry, wrong"
+	line "number!"
 	done
 
 BuenaPhoneProfessorOakText:
-	text "Yesterday, Prof."
-	line "Oak was in the"
+	text "Yesterday, Prof. Oak was in the"
+	line "studio to tape his show."
 
-	para "studio to tape his"
-	line "show."
+	para "So I went over and introduced"
+	line "myself."
 
-	para "So I went over and"
-	line "introduced myself."
+	para "Get this--he tunes in to"
+	line "my program!"
 
-	para "Get this--he tunes"
-	line "in to my program!"
+	para "Oh! Here comes Prof.Oak again!"
 
-	para "Oh! Here comes"
-	line "Prof.Oak again!"
-
-	para "I'm going to chat"
-	line "him up again!"
+	para "I'm going to chat him up again!"
 
 	para "Catch you later!"
 	done
@@ -212,205 +169,161 @@ BuenaPhoneProfessorOakText:
 BuenaPhoneGotAColdText:
 	text "…Cough, cough!"
 
-	para "Uhm sorry uh got"
-	line "uh code dite now."
+	para "Uhm sorry uh got uh code"
+	line "dite now."
 
-	para "Buh uma pro so uh"
-	line "hav to cover id ub"
+	para "Buh uma pro so uh hav to cover"
+	line "id ub so no un notice"
 
-	para "so no un notice"
-	line "while uhm on air."
+	para "while uhm on air."
 
-	para "Uh fidz muh voice"
-	line "now."
+	para "Uh fidz muh voice now."
 
-	para "I'll catch you on"
-	line "the fly. This has"
-	cont "been Buena!"
+	para "I'll catch you on the fly. This"
+	line "has been Buena!"
 	done
 
 BuenaPhoneRadioCardQuestionsText:
 	text "Hey, <PLAYER>."
-	line "You won that Radio"
+	line "You won that Radio Card"
 
-	para "Card by beating"
-	line "the quiz at the"
+	para "by beating the quiz at the"
+	line "reception desk, didn't you?"
 
-	para "reception desk,"
-	line "didn't you?"
+	para "Guess what? I made up"
+	line "the questions!"
 
-	para "Guess what? I made"
-	line "up the questions!"
+	para "…Were they too easy for you?"
 
-	para "…Were they too"
-	line "easy for you?"
-
-	para "Well, let's chat"
-	line "again!"
+	para "Well, let's chat again!"
 	done
 
 BuenaPhonePikachuFanClubText:
-	text "I'm elated that"
-	line "more people are"
+	text "I'm elated that more people are"
+	line "taking part"
 
-	para "taking part in my"
-	line "Password show."
+	para "in my Password show."
 
-	para "But when Gatomon"
-	line "was the password,"
+	para "But when Gatomon was"
+	line "the password,"
 
-	para "it was uh… whew…"
-	line "overwhelming."
+	para "it was uh… whew… overwhelming."
 
-	para "Fan Club people"
-	line "came in out in"
+	para "Fan Club people came in out in"
+	line "droves, shouting “Gatomon!”"
 
-	para "droves, shouting"
-	line "“Gatomon!” over"
+	para "over and over. I mean, they"
+	line "were loud."
 
-	para "and over. I mean,"
-	line "they were loud."
+	para "Anyone tuning in around then"
+	line "must have been shocked"
 
-	para "Anyone tuning in"
-	line "around then must"
+	para "by the racket!"
 
-	para "have been shocked"
-	line "by the racket!"
-
-	para "Anyway, back to"
-	line "work for me!"
+	para "Anyway, back to work for me!"
 
 	para "Let's chat again!"
 	done
 
 BuenaPhoneRadioTowerDirectorText:
 	text "Guess what?"
-	line "The Radio Tower's"
 
-	para "Director is a big"
-	line "fan of TV!"
+	para "The Radio Tower's Director is a"
+	line "big fan of TV!"
 
-	para "A while ago, a"
-	line "fashion show on TV"
+	para "A while ago,"
 
-	para "said that black"
-	line "suits were in."
+	para "a fashion show on TV said that"
+	line "black suits were in."
 
-	para "Now all he wears"
-	line "are black suits."
+	para "Now all he wears are black"
+	line "suits."
 
-	para "But it's a secret"
-	line "that our Director"
+	para "But it's a secret that our"
+	line "Director is a TV fan,"
 
-	para "is a TV fan, so if"
-	line "you see him, don't"
+	para "so if you see him, don't you"
+	line "dare mention it!"
 
-	para "you dare mention"
-	line "it!"
+	para "Oh! The Director will be"
+	line "here soon!"
 
-	para "Oh! The Director"
-	line "will be here soon!"
-
-	para "Later! Tune into"
-	line "my show!"
+	para "Later! Tune into my show!"
 	done
 
 BuenaPhoneWhenDoYouRelaxText:
 	text "<PLAYER>, tell me."
 
-	para "When do you relax"
-	line "the most?"
+	para "When do you relax the most?"
 
-	para "For me, it has to"
-	line "be in the studio"
+	para "For me, it has to be in the"
+	line "studio right after my show,"
 
-	para "right after my"
-	line "show, enjoying a"
+	para "enjoying a nice cup of tea."
 
-	para "nice cup of tea."
-	line "It's so pleasant"
-
-	para "that it gradually"
-	line "makes me drowsy…"
+	para "It's so pleasant that it"
+	line "gradually makes me drowsy…"
 
 	para "…… …… ……"
 
 	para "…… …… ……Zzz"
 
-	para "Oops, I drifted"
-	line "off just thinking"
+	para "Oops,"
 
-	para "about it! How, uh…"
-	line "embarrassing!"
+	para "I drifted off just thinking about"
+	line "it! How, uh… embarrassing!"
 
-	para "Please forget this"
-	line "happened! Later!"
+	para "Please forget this happened!"
+	line "Later!"
 	done
 
 BuenaPhoneStarterPokemonText:
-	text "<PLAYER>, what was"
-	line "the first #mon"
-	cont "you ever caught?"
+	text "<PLAYER>, what was the first"
+	line "#mon you ever caught?"
 
 	para "…Oh, really?"
 
-	para "I've seen lots of"
-	line "#mon around,"
+	para "I've seen lots of #mon"
+	line "around,"
 
-	para "but I've never"
-	line "caught one."
+	para "but I've never caught one."
 
-	para "I should give it a"
-	line "try sometime."
+	para "I should give it a try sometime."
 
-	para "Did you know that"
-	line "the first #mon"
+	para "Did you know that the first"
+	line "#mon Mary"
 
-	para "Mary caught was a"
-	line "Tapirmon?"
+	para "caught was a Tapirmon?"
 
-	para "Isn't that so out"
-	line "of character?"
+	para "Isn't that so out of character?"
 
-	para "But Mary's Tapirmon"
-	line "kept making her"
+	para "But Mary's Tapirmon kept making"
+	line "her fall asleep on the job,"
 
-	para "fall asleep on the"
-	line "job, so she traded"
+	para "so she traded with a fan for"
+	line "a Gabumon."
 
-	para "with a fan for a"
-	line "Gabumon."
-
-	para "Let's chat about"
-	line "#mon again!"
+	para "Let's chat about #mon again!"
 
 	para "Bye-bye!"
 	done
 
 BuenaPhoneCompanyVacationText:
-	text "Guess what? All of"
-	line "us from the Radio"
+	text "Guess what? All of us from the"
+	line "Radio Tower are going"
 
-	para "Tower are going on"
-	line "a company vacation"
+	para "on a company vacation to the"
+	line "Radio Tower in Lavender."
 
-	para "to the Radio Tower"
-	line "in Lavender."
+	para "We're wasting our vacation on a"
+	line "trip to another Radio Tower?"
 
-	para "We're wasting our"
-	line "vacation on a trip"
+	para "I'd much rather go to the beach!"
 
-	para "to another Radio"
-	line "Tower?"
+	para "<PLAYER>,"
 
-	para "I'd much rather go"
-	line "to the beach!"
-
-	para "<PLAYER>, I hope"
-	line "you have enough"
-
-	para "fun for both of us"
-	line "on your journey!"
+	para "I hope you have enough fun for"
+	line "both of us on your journey!"
 
 	para "Bye-bye!"
 	done
@@ -418,107 +331,86 @@ BuenaPhoneCompanyVacationText:
 BuenaPhoneBenAndFernText:
 	text "Did you know…?"
 
-	para "Ben and Fern talk"
-	line "on the phone for"
+	para "Ben and Fern talk on the phone"
+	line "for hours about what #mon"
 
-	para "hours about what"
-	line "#mon music they"
+	para "music they should play on"
+	line "different days of the week."
 
-	para "should play on"
-	line "different days of"
-	cont "the week."
+	para "One time,"
 
-	para "One time, Fern's"
-	line "rapping style kind"
+	para "Fern's rapping style kind of"
+	line "rubbed off on Ben weirdly."
 
-	para "of rubbed off on"
-	line "Ben weirdly."
+	para "So we ended up enduring Ben's"
+	line "silly, chilly,"
 
-	para "So we ended up"
-	line "enduring Ben's"
-
-	para "silly, chilly, a"
-	line "willy-nilly jive-"
-	cont "talking shtick for"
-	cont "a while."
+	para "a willy-nilly jive-talking shtick"
+	line "for a while."
 
 	para "Let's chat again!"
 	done
 
 BuenaPhoneGoingShoppingText:
-	text "I'm going shopping"
-	line "with Mary and Lily"
-	cont "soon."
+	text "I'm going shopping with Mary"
+	line "and Lily soon."
 
-	para "It'll be great if"
-	line "Goldenrod Dept."
+	para "It'll be great if Goldenrod Dept."
 
-	para "Store has a sale"
-	line "on when we go…"
+	para "Store has a sale on when"
+	line "we go…"
 
-	para "<PLAYER>, maybe we"
-	line "can hook up too!"
+	para "<PLAYER>, maybe we can hook"
+	line "up too!"
 
 	para "Catch you later!"
 	done
 
 BuenaPhoneFavoriteSlotMachineAnswerText:
-	text "I'm thinking of"
-	line "going to the Game"
+	text "I'm thinking of going to the"
+	line "Game Corner tomorrow."
 
-	para "Corner tomorrow."
-	line "It's been a while."
+	para "It's been a while."
 
-	para "You see, I have my"
-	line "favorite machine…"
+	para "You see, I have my favorite"
+	line "machine…"
 
-	para "It pays out a lot,"
-	line "I kid you not!"
+	para "It pays out a lot, I kid you not!"
 
-	para "Huh? Nuh-uh, it's"
-	line "my secret!"
+	para "Huh? Nuh-uh, it's my secret!"
 
-	para "You have to find"
-	line "it yourself!"
+	para "You have to find it yourself!"
 
 	para "Catch you later!"
 	done
 
 BuenaPhonePokegearAnswerText:
-	text "Hey, <PLAYER>. You"
-	line "use your"
-	cont "D-Terminal"
+	text "Hey, <PLAYER>."
 
-	para "to listen to the"
-	line "radio, right?"
+	para "You use your D-Terminal to"
+	line "listen to the radio, right?"
 
-	para "I heard that you"
-	line "can even display"
+	para "I heard that you can even"
+	line "display town maps"
 
-	para "town maps with"
-	line "a D-Terminal."
+	para "with a D-Terminal."
 
-	para "I have a bad sense"
-	line "of direction, so"
+	para "I have a bad sense of direction,"
 
-	para "a D-Terminal would"
+	para "so a D-Terminal would"
 	line "be handy…"
 
-	para "Anyway, thanks for"
-	line "calling! Later!"
+	para "Anyway, thanks for calling!"
+	line "Later!"
 	done
 
 BuenaPhoneCoopedUpInRadioTowerAnswerText:
-	text "Is it sunny"
-	line "outside today?"
+	text "Is it sunny outside today?"
 
-	para "When you're cooped"
-	line "up in the Radio"
+	para "When you're cooped up in the"
+	line "Radio Tower as much as I am,"
 
-	para "Tower as much as I"
-	line "am, you lose touch"
-
-	para "with the outside."
+	para "you lose touch with the outside."
 	line "It can be boring."
 
 	para "Please call again!"

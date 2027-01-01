@@ -16,31 +16,22 @@ SlowpokeWellEntrance_MapScriptHeader:
 	object_event  8,  9, SPRITE_KURT, SPRITEMOVEDATA_SPINRANDOM_SLOW, 0, 0, -1, 0, OBJECTTYPE_COMMAND, jumptextfaceplayer, SlowpokeWellEntranceKurtText, EVENT_SLOWPOKE_WELL_KURT
 
 SlowpokeWellEntranceKurtText:
-	text "Kurt: Hey there,"
-	line "<PLAYER>!"
+	text "Kurt: Hey there, <PLAYER>!"
 
-	para "The guard up top"
-	line "took off when I"
-	cont "shouted at him."
+	para "The guard up top took off when"
+	line "I shouted at him."
 
-	para "But then I took a"
-	line "tumble down the"
-	cont "well."
+	para "But then I took a tumble down"
+	line "the well."
 
-	para "I slammed down"
-	line "hard on my back,"
-	cont "so I can't move."
+	para "I slammed down hard on my"
+	line "back, so I can't move."
 
-	para "Rats! If I were"
-	line "fit, my #mon"
+	para "Rats! If I were fit, my #mon"
+	line "would've punished them…"
 
-	para "would've punished"
-	line "them…"
+	para "Ah, it can't be helped."
 
-	para "Ah, it can't be"
-	line "helped."
-
-	para "<PLAYER>, show them"
-	line "how gutsy you are"
-	cont "in my place!"
+	para "<PLAYER>, show them how gutsy"
+	line "you are in my place!"
 	done

@@ -36,11 +36,10 @@ Route38HideLanternBlocksCallback:
 GenericTrainerBird_keeperToby:
 	generictrainer BIRD_KEEPER, TOBY, EVENT_BEAT_BIRD_KEEPER_TOBY, Bird_keeperTobySeenText, Bird_keeperTobyBeatenText
 
-	text "I plan to train in"
-	line "the Yellow Forest"
+	text "I plan to train in the Yellow"
+	line "Forest"
 
-	para "to teach my #-"
-	line "mon how to Fly."
+	para "to teach my #mon how to Fly."
 	done
 
 TrainerSailorHarry:
@@ -50,11 +49,8 @@ TrainerSailorHarry:
 	endifjustbattled
 	jumpthistextfaceplayer
 
-	text "All kinds of peo-"
-	line "ple around the"
-
-	para "world live happily"
-	line "with #mon."
+	text "All kinds of people around the"
+	line "world live happily with #mon."
 	done
 
 TrainerLassDana1:
@@ -266,156 +262,127 @@ TrainerSchoolboyChad1:
 GenericTrainerBeautyValencia:
 	generictrainer BEAUTY, VALENCIA, EVENT_BEAT_BEAUTY_VALENCIA, BeautyValenciaSeenText, BeautyValenciaBeatenText
 
-	text "When I see #-"
-	line "mon, it seems to"
-	cont "soothe my nerves."
+	text "When I see #mon, it seems to"
+	line "soothe my nerves."
 	done
 
 GenericTrainerBeautyOlivia:
 	generictrainer BEAUTY, OLIVIA, EVENT_BEAT_BEAUTY_OLIVIA, BeautyOliviaSeenText, BeautyOliviaBeatenText
 
-	text "Moomoo Milk is"
-	line "good for beauty"
-	cont "and health."
+	text "Moomoo Milk is good for beauty"
+	line "and health."
 
-	para "I like to buy a"
-	line "dozen bottles at"
-	cont "a time!"
+	para "I like to buy a dozen bottles at"
+	line "a time!"
 	done
 
 Bird_keeperTobySeenText:
-	text "Fly high into the"
-	line "sky, my beloved"
-	cont "bird #mon!"
+	text "Fly high into the sky, my"
+	line "beloved bird #mon!"
 	done
 
 Bird_keeperTobyBeatenText:
-	text "I feel like just"
-	line "flying away now."
+	text "I feel like just flying away now."
 	done
 
 SchoolboyChad1SeenText:
-	text "Let me try some-"
-	line "thing I learned"
-	cont "today."
+	text "Let me try something I"
+	line "learned today."
 	done
 
 SchoolboyChad1BeatenText:
-	text "I didn't study"
-	line "enough, I guess."
+	text "I didn't study enough, I guess."
 	done
 
 SchoolboyChadSoManyTestsText:
-	text "I have to take so"
-	line "many tests, I"
+	text "I have to take so many tests,"
 
-	para "don't have much"
-	line "time for #mon."
+	para "I don't have much time"
+	line "for #mon."
 
-	para "So when I do get"
-	line "to play, I really"
-	cont "concentrate."
+	para "So when I do get to play, I"
+	line "really concentrate."
 	done
 
 LassDana1SeenText:
-	text "You seem to be"
-	line "good at #mon."
+	text "You seem to be good at #mon."
 
-	para "If you are, how"
-	line "about giving me"
-	cont "some advice?"
+	para "If you are, how about giving me"
+	line "some advice?"
 	done
 
 LassDana1BeatenText:
-	text "I see. So you can"
-	line "battle that way."
+	text "I see. So you can battle"
+	line "that way."
 	done
 
 LassDanaMoomooMilkText:
-	text "I know something"
-	line "good!"
+	text "I know something good!"
 
-	para "Moomoo Farm's milk"
-	line "is famous for its"
-	cont "flavor."
+	para "Moomoo Farm's milk is famous"
+	line "for its flavor."
 	done
 
 BeautyValenciaSeenText:
-	text "Hi! Aren't you a"
-	line "cute trainer!"
+	text "Hi! Aren't you a cute trainer!"
 
-	para "May I see your"
-	line "#mon?"
+	para "May I see your #mon?"
 	done
 
 BeautyValenciaBeatenText:
-	text "I'm glad I got to"
-	line "see your #mon!"
-	done
-
-SailorHarrySeenText:
-	text "I've been over-"
-	line "seas, so I know"
-
-	para "about all sorts of"
+	text "I'm glad I got to see your"
 	line "#mon!"
 	done
 
+SailorHarrySeenText:
+	text "I've been overseas, so I know"
+	line "about all sorts of #mon!"
+	done
+
 SailorHarryBeatenText:
-	text "Your skill is"
-	line "world class!"
+	text "Your skill is world class!"
 	done
 
 BeautyOliviaSeenText:
-	text "Don't you think my"
-	line "#mon and I are"
-	cont "beautiful?"
+	text "Don't you think my #mon and I"
+	line "are beautiful?"
 	done
 
 BeautyOliviaBeatenText:
-	text "We drink Moomoo"
-	line "Milk every day."
+	text "We drink Moomoo Milk every day."
 	done
 
 Route38SignText:
 	text "Route 38"
 
-	para "Olivine City -"
-	line "Ecruteak City"
+	para "Olivine City - Ecruteak City"
 	done
 
 Route38TrainerTipsText:
 	text "Trainer Tips"
 
-	para "If a #mon is"
-	line "trying to evolve,"
-	cont "you can stop it."
+	para "If a #mon is trying to evolve,"
+	line "you can stop it."
 
-	para "Press the B But-"
-	line "ton during evolu-"
-	cont "tion."
+	para "Press the B Button during"
+	line "evolution."
 
-	para "That startles the"
-	line "#mon and stops"
-	cont "its evolution."
+	para "That startles the #mon and"
+	line "stops its evolution."
 	done
 
 Route38AdvancedTipsText:
 	text "Advanced Tips!"
 
-	para "Press Start in the"
-	line "PC Storage System"
+	para "Press Start in the PC Storage"
+	line "System"
 
-	para "to quickly focus"
-	line "on the Box name!"
+	para "to quickly focus on the"
+	line "Box name!"
 
-	para "You can change the"
-	line "name and theme of"
-	cont "each Box!"
+	para "You can change the name and"
+	line "theme of each Box!"
 
-	para "Press Select to"
-	line "change what the"
-
-	para "A button does"
-	line "for #mon!"
+	para "Press Select to change what the"
+	line "A button does for #mon!"
 	done

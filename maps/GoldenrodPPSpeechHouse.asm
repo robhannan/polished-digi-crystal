@@ -17,28 +17,17 @@ GoldenrodPPSpeechHouse_MapScriptHeader:
 	object_event  5,  3, SPRITE_CUTE_GIRL, SPRITEMOVEDATA_STANDING_LEFT, 1, 0, -1, PAL_NPC_RED, OBJECTTYPE_COMMAND, jumptextfaceplayer, GoldenrodPPSpeechHouseLassText, -1
 
 GoldenrodPPSpeechHouseFisherText:
-	text "Once while I was"
-	line "battling, my"
+	text "Once while I was battling, my"
+	line "#mon couldn't make any moves."
 
-	para "#mon couldn't"
-	line "make any moves."
-
-	para "The Power Points,"
-	line "or PP, of its"
-
-	para "moves were all"
-	line "gone."
+	para "The Power Points, or PP, of its"
+	line "moves were all gone."
 	done
 
 GoldenrodPPSpeechHouseLassText:
-	text "Sometimes, a"
-	line "healthy #mon"
+	text "Sometimes, a healthy #mon"
+	line "may be unable to use its moves."
 
-	para "may be unable to"
-	line "use its moves."
-
-	para "If that happens,"
-	line "heal it at a #-"
-	cont "mon Center or use"
-	cont "an item."
+	para "If that happens, heal it at a"
+	line "#mon Center or use an item."
 	done

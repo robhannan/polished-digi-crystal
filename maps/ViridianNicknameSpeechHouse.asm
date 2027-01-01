@@ -18,23 +18,19 @@ ViridianNicknameSpeechHouse_MapScriptHeader:
 	pokemon_event  6,  3, MOTIMON, SPRITEMOVEDATA_POKEMON, -1, PAL_MON_WHITE_PURPLE, RatteyText, -1
 
 ViridianNicknameSpeechHousePokefanMText:
-	text "Do you put a lot"
-	line "of thought into"
+	text "Do you put a lot of thought into"
+	line "naming your #mon?"
 
-	para "naming your"
-	line "#mon?"
+	para "Giving them good nicknames"
+	line "adds"
 
-	para "Giving them good"
-	line "nicknames adds to"
-
-	para "the fun of trading"
-	line "with others."
+	para "to the fun of trading with"
+	line "others."
 	done
 
 ViridianNicknameSpeechHouseLassText:
-	text "They're Hooty--"
-	line "a Poromon--and"
-	cont "Rattey--a Motimon."
+	text "They're Hooty--a Poromon--and"
+	line "Rattey--a Motimon."
 	done
 
 HootyText:

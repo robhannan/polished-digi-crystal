@@ -30,25 +30,21 @@ CeladonHotelPoolSwimmerMScript:
 	jumpthisopenedtext
 
 .Text2:
-	text "This is quite a"
-	line "relaxing swim…"
+	text "This is quite a relaxing swim…"
 	done
 
 .Text1:
-	text "For a slow back-"
-	line "stroke, I don't"
-	cont "need my goggles."
+	text "For a slow backstroke, I don't"
+	line "need my goggles."
 
 	para "You can have them."
 	done
 
 CeladonHotelPoolPokefanMText:
-	text "Well, color me"
-	line "impressed."
+	text "Well, color me impressed."
 
-	para "This hotel's"
-	line "facilities are"
-	cont "second-to-none!"
+	para "This hotel's facilities are"
+	line "second-to-none!"
 	done
 
 CeladonHotelPoolChildText:

@@ -17,18 +17,15 @@ BlackthornDragonSpeechHouse_MapScriptHeader:
 	pokemon_event  5,  5, DRATINI, SPRITEMOVEDATA_POKEMON, -1, PAL_MON_WHITE_AZURE, BlackthornDragonSpeechHouseDratiniText, -1
 
 BlackthornDragonSpeechHouseGrannyText:
-	text "A clan of trainers"
-	line "who can freely"
+	text "A clan of trainers who can"
+	line "freely command dragons live"
 
-	para "command dragons"
-	line "live right here in"
-	cont "Blackthorn."
+	para "right here in Blackthorn."
 
-	para "As a result, there"
-	line "are many legends"
+	para "As a result,"
 
-	para "about dragons in"
-	line "this town."
+	para "there are many legends about"
+	line "dragons in this town."
 	done
 
 BlackthornDragonSpeechHouseDratiniText:

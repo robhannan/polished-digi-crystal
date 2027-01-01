@@ -21,26 +21,20 @@ LyrasHouse2F_MapScriptHeader:
 LyrasHouseLyraText:
 	text "Lyra: Hi, <PLAYER>!"
 
-	para "Hmm… My #mon"
-	line "may be putting"
-
-	para "on some weight"
-	line "lately…"
+	para "Hmm… My #mon may be putting"
+	line "on some weight lately…"
 	done
 
 LyrasHousePidgeotText:
-	text "Pegasusmon:"
-	line "Pijiii!"
+	text "Pegasusmon: Pijiii!"
 	done
 
 LyrasHousePCText:
-	text "You shouldn't mess"
-	line "with someone"
-	cont "else's PC!"
+	text "You shouldn't mess with"
+	line "someone else's PC!"
 	done
 
 LyrasHouseN64Text:
-	text "It's a limited-"
-	line "edition Gatomon"
-	cont "N64!"
+	text "It's a limited-edition Gatomon"
+	line "N64!"
 	done

@@ -16,13 +16,11 @@ VioletOnixTradeHouse_MapScriptHeader:
 	object_event  6,  5, SPRITE_SCHOOLBOY, SPRITEMOVEDATA_WALK_UP_DOWN, 2, 0, -1, PAL_NPC_RED, OBJECTTYPE_COMMAND, trade, NPC_TRADE_KYLE, -1
 
 VioletKylesHousePokefanMText:
-	text "A #mon you get"
-	line "in a trade grows"
-	cont "quickly."
+	text "A #mon you get in a trade"
+	line "grows quickly."
 
-	para "But if you don't"
-	line "have the right Gym"
+	para "But if you don't have the right"
+	line "Gym Badge,"
 
-	para "Badge, they may"
-	line "disobey you."
+	para "they may disobey you."
 	done

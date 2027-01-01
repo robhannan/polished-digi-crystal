@@ -35,31 +35,22 @@ WardensGranddaughter:
 .AlreadyMet:
 	jumpthisopenedtext
 
-	text "Many people were"
-	line "disappointed that"
+	text "Many people were disappointed"
 
-	para "the Safari Game"
-	line "closed down,"
+	para "that the Safari Game closed"
+	line "down, but I don't really miss it."
 
-	para "but I don't really"
-	line "miss it."
-
-	para "I just miss my"
-	line "grandpa…"
+	para "I just miss my grandpa…"
 	done
 
 WardensGranddaughterText1:
-	text "My grandpa is the"
-	line "Warden for the"
-	cont "Safari Zone."
+	text "My grandpa is the Warden for"
+	line "the Safari Zone."
 
 	para "At least he was…"
 
-	para "If I tell you"
-	line "the story, do you"
-
-	para "promise not to"
-	line "gossip about it?"
+	para "If I tell you the story, do you"
+	line "promise not to gossip about it?"
 	done
 
 WardensGranddaughterText2:
@@ -67,58 +58,47 @@ WardensGranddaughterText2:
 	done
 
 WardensGranddaughterText3:
-	text "Three years ago,"
-	line "it turned out he"
+	text "Three years ago, it turned out"
+	line "he had allowed Team Rocket"
 
-	para "had allowed Team"
-	line "Rocket to poach"
+	para "to poach #mon from the"
+	line "Safari Zone"
 
-	para "#mon from the"
-	line "Safari Zone to be"
-
-	para "sold at the Rocket"
+	para "to be sold at the Rocket"
 	line "Game Corner."
 
-	para "He took off over-"
-	line "seas to avoid"
-	cont "being arrested."
+	para "He took off overseas to avoid"
+	line "being arrested."
 
 	para "…It's not fair."
 
-	para "I hear Silph's"
-	line "chief was just as"
+	para "I hear Silph's chief was just as"
+	line "involved with Team Rocket,"
 
-	para "involved with Team"
-	line "Rocket, but he"
+	para "but he paid for charity work"
+	line "doing #mon conservation,"
 
-	para "paid for charity"
-	line "work doing #mon"
-
-	para "conservation, and"
-	line "still has his job."
+	para "and still has his job."
 	done
 
 WardenPhotoText:
-	text "It's a photo of a"
-	line "grinning old man"
+	text "It's a photo of a grinning old"
+	line "man who's surrounded"
 
-	para "who's surrounded"
-	line "by #mon."
+	para "by #mon."
 	done
 
 SafariZonePhotoText:
-	text "It's a photo of a"
-	line "huge grassy plain"
+	text "It's a photo of a huge"
+	line "grassy plain"
 
-	para "with rare #mon"
-	line "frolicking in it."
+	para "with rare #mon frolicking"
+	line "in it."
 	done
 
 WardensHouseCuriosText:
-	text "It's a curio"
-	line "cabinet full of"
+	text "It's a curio cabinet full"
+	line "of fossils"
 
-	para "fossils and old"
-	line "#mon merchan-"
-	cont "dise."
+	para "and old #mon merchandise."
 	done

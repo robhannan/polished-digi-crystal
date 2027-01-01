@@ -4,8 +4,7 @@ ParryAnswerPhoneText:
 	text_ram wStringBuffer3
 	text "!"
 
-	para "Hah, and here's"
-	line "<PLAYER>!"
+	para "Hah, and here's <PLAYER>!"
 	done
 
 ParryAnswerPhoneDayText:
@@ -14,8 +13,7 @@ ParryAnswerPhoneDayText:
 	text_ram wStringBuffer3
 	text "!"
 
-	para "Hah, and here's"
-	line "<PLAYER>!"
+	para "Hah, and here's <PLAYER>!"
 	done
 
 ParryAnswerPhoneNiteText:
@@ -24,8 +22,7 @@ ParryAnswerPhoneNiteText:
 	text_ram wStringBuffer3
 	text "!"
 
-	para "Hah, and here's"
-	line "<PLAYER>!"
+	para "Hah, and here's <PLAYER>!"
 	done
 
 ParryGreetText:
@@ -34,8 +31,8 @@ ParryGreetText:
 	text_ram wStringBuffer3
 	text "!"
 
-	para "Have you had a"
-	line "proper breakfast?"
+	para "Have you had a proper"
+	line "breakfast?"
 	done
 
 ParryGreetDayText:
@@ -44,8 +41,7 @@ ParryGreetDayText:
 	text_ram wStringBuffer3
 	text "!"
 
-	para "Have you had a"
-	line "proper lunch?"
+	para "Have you had a proper lunch?"
 	done
 
 ParryGreetNiteText:
@@ -54,19 +50,15 @@ ParryGreetNiteText:
 	text_ram wStringBuffer3
 	text "!"
 
-	para "Have you had a"
-	line "proper dinner?"
+	para "Have you had a proper dinner?"
 	done
 
 ParryGenericText:
-	text "Are your #mon"
-	line "looking good?"
+	text "Are your #mon looking good?"
 
 	para "My "
 	text_ram wStringBuffer4
-	text " and"
-	line "me--we're looking"
 
-	para "mighty dandy!"
-	line "Hahahah!"
+	para "and me--we're looking mighty"
+	line "dandy! Hahahah!"
 	done

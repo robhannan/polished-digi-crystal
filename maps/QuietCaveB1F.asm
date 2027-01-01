@@ -53,68 +53,56 @@ QuietCaveB1FNurseKeikoScript:
 	special RestartMapMusic
 	jumpthistext
 
-	text "See how energetic"
-	line "your #mon are!"
+	text "See how energetic your"
+	line "#mon are!"
 	done
 
 .SeenText:
-	text "You need a Nurse's"
-	line "help?"
+	text "You need a Nurse's help?"
 
-	para "Sure, if you can"
-	line "win against me,"
-	cont "I'll heal you!"
+	para "Sure, if you can win against me,"
+	line "I'll heal you!"
 	done
 
 .BeatenText:
-	text "Do you really"
-	line "need healing?"
+	text "Do you really need healing?"
 	done
 
 .AfterText:
-	text "OK then… Time to"
-	line "give your #mon"
-	cont "some energy!"
+	text "OK then… Time to give your"
+	line "#mon some energy!"
 	done
 
 GenericTrainerBattleGirlKagami:
 	generictrainer BATTLE_GIRL, KAGAMI, EVENT_BEAT_BATTLE_GIRL_KAGAMI, BattleGirlKagamiSeenText, BattleGirlKagamiBeatenText
 
-	text "I come here to"
-	line "train in peace"
-	cont "and solitude."
+	text "I come here to train in peace"
+	line "and solitude."
 	done
 
 GenericTrainerPokemaniacAidan:
 	generictrainer POKEMANIAC, AIDAN, EVENT_BEAT_POKEMANIAC_AIDAN, PokemaniacAidanSeenText, PokemaniacAidanBeatenText
 
-	text "Sometimes a"
-	line "#mon in a"
-
-	para "certain area will"
-	line "know a rare move."
+	text "Sometimes a #mon in a certain"
+	line "area will know a rare move."
 	done
 
 GenericTrainerHikerSteve:
 	generictrainer HIKER, STEVE, EVENT_BEAT_HIKER_STEVE, HikerSteveSeenText, HikerSteveBeatenText
 
-	text "Spelunking is also"
-	line "called caving."
+	text "Spelunking is also called caving."
 
-	para "It means exploring"
-	line "caves!"
+	para "It means exploring caves!"
 	done
 
 GenericTrainerPsychicVirgil:
 	generictrainer PSYCHIC_T, VIRGIL, EVENT_BEAT_PSYCHIC_VIRGIL, PsychicVirgilSeenText, PsychicVirgilBeatenText
 
-	text "The silence helps"
-	line "focus my ESP."
+	text "The silence helps focus my ESP."
 	done
 
 BattleGirlKagamiSeenText:
-	text "Don't disturb my"
-	line "training!"
+	text "Don't disturb my training!"
 	done
 
 BattleGirlKagamiBeatenText:
@@ -124,8 +112,7 @@ BattleGirlKagamiBeatenText:
 PokemaniacAidanSeenText:
 	text "My #mon!"
 
-	para "Let me show"
-	line "you them!"
+	para "Let me show you them!"
 	done
 
 PokemaniacAidanBeatenText: ; text > text
@@ -133,14 +120,12 @@ PokemaniacAidanBeatenText: ; text > text
 	done
 
 HikerSteveSeenText:
-	text "They call me a"
-	line "Hiker, but now"
-	cont "I'm a spelunker!"
+	text "They call me a Hiker, but now"
+	line "I'm a spelunker!"
 	done
 
 HikerSteveBeatenText:
-	text "And now I'm a"
-	line "loser…"
+	text "And now I'm a loser…"
 	done
 
 PsychicVirgilSeenText:
@@ -148,6 +133,5 @@ PsychicVirgilSeenText:
 	done
 
 PsychicVirgilBeatenText:
-	text "Why must battling"
-	line "be so loud?"
+	text "Why must battling be so loud?"
 	done

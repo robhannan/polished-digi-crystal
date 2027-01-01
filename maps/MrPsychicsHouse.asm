@@ -44,17 +44,15 @@ MrPsychicsHouseTutorZenHeadbuttScript:
 .NoSilverLeaf
 	jumpthisopenedtext
 
-	text "You don't have a"
-	line "Silver Leaf…"
+	text "You don't have a Silver Leaf…"
 	done
 
 .TeachMove
 	takeitem SILVER_LEAF
 	jumpthisopenedtext
 
-	text "Your #mon now"
-	line "knows how to use"
-	cont "Zen Headbutt."
+	text "Your #mon now knows how to"
+	line "use Zen Headbutt."
 	done
 
 MrPsychicText:
@@ -66,21 +64,16 @@ MrPsychicText:
 
 	para "…I got it!"
 
-	para "You want to learn"
-	line "Zen Headbutt!"
+	para "You want to learn Zen Headbutt!"
 	done
 
 Text_MrPsychicsHouseTutorZenHeadbutt:
-	text "I will teach your"
-	line "#mon to use Zen"
-
-	para "Headbutt for a"
-	line "Silver Leaf."
+	text "I will teach your #mon to use"
+	line "Zen Headbutt for a Silver Leaf."
 	done
 
 
 Text_MrPsychicsHouseTutorQuestion:
-	text "Should I teach"
-	line "your #mon"
-	cont "Zen Headbutt?"
+	text "Should I teach your #mon"
+	line "Zen Headbutt?"
 	done

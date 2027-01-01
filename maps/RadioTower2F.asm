@@ -38,44 +38,39 @@ RadioTower2FTeacherScript:
 	iftrue_jumptextfaceplayer RadioTower2FTeacherText_Rockets
 	jumpthistextfaceplayer
 
-	text "Lullabies on the"
-	line "radio may make"
-	cont "#mon sleep."
+	text "Lullabies on the radio may make"
+	line "#mon sleep."
 	done
 
 GenericTrainerGruntM4:
 	generictrainer GRUNTM, 4, EVENT_BEAT_ROCKET_GRUNTM_4, GruntM4SeenText, GruntM4BeatenText
 
-	text "We won't let you"
-	line "ruin our plans"
-	cont "for our comeback!"
+	text "We won't let you ruin our plans"
+	line "for our comeback!"
 	done
 
 GenericTrainerGruntM5:
 	generictrainer GRUNTM, 5, EVENT_BEAT_ROCKET_GRUNTM_5, GruntM5SeenText, GruntM5BeatenText
 
-	text "We're not always"
-	line "evil. We just do"
-	cont "whatever we like."
+	text "We're not always evil. We just do"
+	line "whatever we like."
 	done
 
 GenericTrainerGruntM6:
 	generictrainer GRUNTM, 6, EVENT_BEAT_ROCKET_GRUNTM_6, GruntM6SeenText, GruntM6BeatenText
 
-	text "Our Executives are"
-	line "trying to take"
-	cont "this place over."
+	text "Our Executives are trying to"
+	line "take this place over."
 
-	para "They have some big"
-	line "plan. I wonder"
-	cont "what that is?"
+	para "They have some big plan. I"
+	line "wonder what that is?"
 	done
 
 GenericTrainerGruntF2:
 	generictrainer GRUNTF, 2, EVENT_BEAT_ROCKET_GRUNTF_2, GruntF2SeenText, GruntF2BeatenText
 
-	text "You beat me, and"
-	line "I won't forget it!"
+	text "You beat me, and I won't"
+	line "forget it!"
 	done
 
 Buena:
@@ -279,30 +274,23 @@ RadioTower2FPlayerWalksToMicrophoneMovement:
 	step_end
 
 RadioTower2FSuperNerdText:
-	text "You can listen to"
-	line "the radio any-"
-	cont "where. Tune in!"
+	text "You can listen to the radio"
+	line "anywhere. Tune in!"
 	done
 
 RadioTower2FRockerText:
-	text "I have a radio"
-	line "interview to pro-"
+	text "I have a radio interview to"
+	line "promote my latest song."
 
-	para "mote my latest"
-	line "song."
+	para "I've performed in front of big"
+	line "crowds before,"
 
-	para "I've performed in"
-	line "front of big"
-	cont "crowds before,"
-
-	para "but boy am I"
-	line "nervous."
+	para "but boy am I nervous."
 	done
 
 RadioTower2FTeacherText_Rockets:
-	text "Why would they"
-	line "want to take over"
-	cont "the Radio Tower?"
+	text "Why would they want to take"
+	line "over the Radio Tower?"
 	done
 
 RadioTowerJigglypuffText:
@@ -311,58 +299,48 @@ RadioTowerJigglypuffText:
 	done
 
 RadioTower2FBlackBelt1Text:
-	text "Sorry. Authorized"
-	line "personnel only"
-	cont "beyond this point."
+	text "Sorry. Authorized personnel only"
+	line "beyond this point."
 
-	para "It wasn't that way"
-	line "before."
+	para "It wasn't that way before."
 
-	para "There's something"
-	line "wrong with the"
-	cont "Director…"
+	para "There's something wrong with"
+	line "the Director…"
 	done
 
 RadioTower2FBlackBelt2Text:
-	text "Feel free to look"
-	line "around anywhere."
+	text "Feel free to look around"
+	line "anywhere."
 
-	para "The Director is"
-	line "nice again, just"
-	cont "as he was before."
+	para "The Director is nice again, just"
+	line "as he was before."
 	done
 
 GruntM4SeenText:
-	text "Three years ago,"
-	line "Team Rocket was"
-	cont "forced to disband."
+	text "Three years ago, Team Rocket"
+	line "was forced to disband."
 
-	para "But we're making a"
-	line "comeback here!"
+	para "But we're making a comeback"
+	line "here!"
 	done
 
 GruntM4BeatenText:
-	text "Gwah! Don't get"
-	line "cute!"
+	text "Gwah! Don't get cute!"
 	done
 
 GruntM5SeenText:
-	text "We're Team Rocket,"
-	line "the exploiters of"
-	cont "#mon!"
+	text "We're Team Rocket, the"
+	line "exploiters of #mon!"
 
-	para "We love being"
-	line "evil! Scared?"
+	para "We love being evil! Scared?"
 	done
 
 GruntM5BeatenText:
-	text "You think you're a"
-	line "hero?"
+	text "You think you're a hero?"
 	done
 
 GruntM6SeenText:
-	text "Hey, hey! Keep out"
-	line "of our way!"
+	text "Hey, hey! Keep out of our way!"
 	done
 
 GruntM6BeatenText:
@@ -373,13 +351,11 @@ GruntF2SeenText:
 	text "Hahaha!"
 
 	para "How boring."
-	line "It was far too"
 
-	para "easy to take over"
-	line "this place!"
+	para "It was far too easy to take"
+	line "over this place!"
 
-	para "Come on, keep me"
-	line "amused!"
+	para "Come on, keep me amused!"
 	done
 
 GruntF2BeatenText:
@@ -387,121 +363,101 @@ GruntF2BeatenText:
 	done
 
 RadioTower2FBuenaShowIntroductionText:
-	text "Buena: Hi! I'm"
-	line "Buena!"
+	text "Buena: Hi! I'm Buena!"
 
-	para "Do you know about"
-	line "a radio program"
-	cont "called Password?"
+	para "Do you know about a radio"
+	line "program called Password?"
 
-	para "If you can tell me"
-	line "the password from"
+	para "If you can tell me the password"
+	line "from the program,"
 
-	para "the program, you"
-	line "will earn points."
+	para "you will earn points."
 
-	para "Save up those"
-	line "points and trade"
+	para "Save up those points and"
+	line "trade them"
 
-	para "them to that sweet"
-	line "young lady over"
-
-	para "there for some"
-	line "choice prizes!"
+	para "to that sweet young lady over"
+	line "there for some choice prizes!"
 
 	para "Here you go!"
 
-	para "It's your very own"
-	line "point card!"
+	para "It's your very own point card!"
 	done
 
 RadioTower2FBuenaTuneInToMyShowText:
-	text "Buena: Tune in to"
-	line "my Password Show!"
+	text "Buena: Tune in to my Password"
+	line "Show!"
 	done
 
 RadioTower2FBuenaDoYouKnowPasswordText:
 	text "Buena: Hi!"
-	line "Did you tune in to"
-	cont "my radio show?"
+	line "Did you tune in to my radio"
+	cont "show?"
 
-	para "Do you remember"
-	line "today's password?"
+	para "Do you remember today's"
+	line "password?"
 	done
 
 RadioTower2FBuenaJoinTheShowText:
-	text "Buena: Oh, wow!"
-	line "Thank you!"
+	text "Buena: Oh, wow! Thank you!"
 
-	para "What was your name"
-	line "again?"
+	para "What was your name again?"
 
 	para "…<PLAYER>, OK!"
 
-	para "Come on, <PLAYER>."
-	line "Join the show."
+	para "Come on, <PLAYER>. Join"
+	line "the show."
 	done
 
 RadioTower2FBuenaEveryoneSayPasswordText:
-	text "Buena: Everyone"
-	line "ready?"
+	text "Buena: Everyone ready?"
 
-	para "I want to hear you"
-	line "shout out today's"
-
-	para "password for"
-	line "<PLAYER>!"
+	para "I want to hear you shout out"
+	line "today's password for <PLAYER>!"
 	done
 
 RadioTower2FBuenaComeBackAfterListeningText:
-	text "Buena: Come back"
-	line "after you listen"
+	text "Buena: Come back after you"
+	line "listen to my show,"
 
-	para "to my show, OK?"
-	line "Catch ya later!"
+	para "OK? Catch ya later!"
 	done
 
 RadioTower2FBuenaAlreadyPlayedText:
 	text "Buena: Sorry…"
 
-	para "You get just one"
-	line "chance each day."
+	para "You get just one chance"
+	line "each day."
 
-	para "Come back tomorrow"
-	line "for another try!"
+	para "Come back tomorrow for"
+	line "another try!"
 	done
 
 RadioTower2FBuenaCorrectAnswerText:
-	text "Buena: YIPPEE!"
-	line "That's right!"
+	text "Buena: YIPPEE! That's right!"
 
-	para "You did tune in!"
-	line "I'm so happy!"
+	para "You did tune in! I'm so happy!"
 
-	para "You earned one"
-	line "point! Congrats!"
+	para "You earned one point! Congrats!"
 	done
 
 RadioTower2FBuenaDidYouForgetText:
 	text "Buena: Aww…"
 	line "That's not it…"
 
-	para "Did you forget the"
-	line "password?"
+	para "Did you forget the password?"
 	done
 
 RadioTower2FBuenaThanksForComingText:
-	text "Buena: Yup! Our"
-	line "contestant was"
+	text "Buena: Yup!"
 
-	para "<PLAYER>."
+	para "Our contestant was <PLAYER>."
 	line "Thanks for coming!"
 
-	para "I hope all you"
-	line "listeners will"
+	para "I hope all you listeners will"
+	line "come too!"
 
-	para "come too!"
-	line "I'll be waiting!"
+	para "I'll be waiting!"
 	done
 
 RadioTower2FBuenaPasswordIsHelpText:
@@ -512,11 +468,9 @@ RadioTower2FBuenaPasswordIsHelpText:
 	done
 
 RadioTower2FBuenaCardIsFullText:
-	text "Buena: Your Blue"
-	line "Card's full."
+	text "Buena: Your Blue Card's full."
 
-	para "Trade it in for a"
-	line "fabulous prize!"
+	para "Trade it in for a fabulous prize!"
 	done
 
 RadioTower2FBuenaTuneInAfterSixText:
@@ -524,83 +478,68 @@ RadioTower2FBuenaTuneInAfterSixText:
 	line "Password every"
 
 	assert EVE_HOUR == 12 + 5
-	para "night from five"
-	line "to midnight!"
+	para "night from five to midnight!"
 
-	para "Tune in, then drop"
-	line "in for a visit!"
+	para "Tune in, then drop in for"
+	line "a visit!"
 	done
 
 RadioTower2FBuenaNoBlueCardText:
-	text "Buena: Oh? You"
-	line "forgot to bring"
-	cont "your Blue Card?"
+	text "Buena: Oh? You forgot to bring"
+	line "your Blue Card?"
 
-	para "I can't give you"
-	line "points if you"
-	cont "don't have it."
+	para "I can't give you points if you"
+	line "don't have it."
 	done
 
 RadioTower2FBuenaOfferPhoneNumberText:
-	text "Buena: Oh! Your"
-	line "Blue Card reached"
+	text "Buena: Oh!"
 
-	para "{d:BLUE_CARD_POINT_CAP} points today!"
-	line "That's so wild!"
+	para "Your Blue Card reached {d:BLUE_CARD_POINT_CAP}"
+	line "points today! That's so wild!"
 
-	para "Hmm… There isn't a"
-	line "prize for hitting"
-	cont "{d:BLUE_CARD_POINT_CAP} points, but…"
+	para "Hmm… There isn't a prize for"
+	line "hitting {d:BLUE_CARD_POINT_CAP} points, but…"
 
-	para "You came by so"
-	line "often, <PLAYER>."
+	para "You came by so often,"
+	line "<PLAYER>."
 
-	para "I'll make you a"
-	line "special deal!"
+	para "I'll make you a special deal!"
 
-	para "How would you like"
-	line "my phone number?"
+	para "How would you like my"
+	line "phone number?"
 	done
 
 RadioTower2FBuenaOfferNumberAgainText:
-	text "Buena: <PLAYER>,"
-	line "do you want to"
-
-	para "register my phone"
-	line "number?"
+	text "Buena: <PLAYER>, do you want"
+	line "to register my phone number?"
 	done
 
 RadioTower2FRegisteredBuenasNumberText:
-	text "<PLAYER> registered"
-	line "Buena's number."
+	text "<PLAYER> registered Buena's"
+	line "number."
 	done
 
 RadioTower2FBuenaCallMeText:
-	text "Buena: I look"
-	line "forward to hearing"
-	cont "from you!"
+	text "Buena: I look forward to hearing"
+	line "from you!"
 	done
 
 RadioTower2FBuenaSadRejectedText:
-	text "Buena: Aww… It's a"
-	line "special prize…"
+	text "Buena: Aww… It's a special"
+	line "prize…"
 	done
 
 RadioTower2FBuenaYourPhoneIsFullText:
-	text "Buena: <PLAYER>,"
-	line "your phone list"
-
-	para "has no room left"
-	line "for me…"
+	text "Buena: <PLAYER>, your phone"
+	line "list has no room left for me…"
 	done
 
 RadioTower2FBuenaReceptionistNoCardText:
-	text "You can't trade in"
-	line "points without"
-	cont "your Blue Card."
+	text "You can't trade in points"
+	line "without your Blue Card."
 
-	para "Don't forget your"
-	line "Blue Card!"
+	para "Don't forget your Blue Card!"
 	done
 
 RadioTower2FSalesSignText:
@@ -608,14 +547,11 @@ RadioTower2FSalesSignText:
 	done
 
 RadioTower2FOaksPKMNTalkSignText:
-	text "Prof.Oak's #mon"
-	line "Talk"
+	text "Prof.Oak's #mon Talk"
 
-	para "The Hottest Show"
-	line "on the Air!"
+	para "The Hottest Show on the Air!"
 	done
 
 RadioTower2FPokemonRadioSignText:
-	text "Anywhere, Anytime"
-	line "#mon Radio"
+	text "Anywhere, Anytime #mon Radio"
 	done

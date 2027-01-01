@@ -423,15 +423,13 @@ OfficerfMaraScript:
 GenericTrainerBreederJulie:
 	generictrainer BREEDER, JULIE, EVENT_BEAT_BREEDER_JULIE, BreederJulieSeenText, BreederJulieBeatenText
 
-	text "One of my #mon"
-	line "has an Adamant"
+	text "One of my #mon has an"
+	line "Adamant nature."
 
-	para "nature. Another"
-	line "has a Lax nature."
+	para "Another has a Lax nature."
 
-	para "It seems to make"
-	line "a difference in"
-	cont "battle."
+	para "It seems to make a difference"
+	line "in battle."
 	done
 
 Route34RichBoyIrvingScript:
@@ -472,84 +470,68 @@ Route34RichBoyIrvingScript:
 	jumpthisopenedtext
 
 .AfterText2:
-	text "There are some"
-	line "things that money"
-	cont "can't buy."
+	text "There are some things that"
+	line "money can't buy."
 	done
 
 .IntroText:
-	text "I don't need to"
-	line "gamble for Coins."
+	text "I don't need to gamble"
+	line "for Coins."
 
-	para "I'm rich, so I"
-	line "bought my #-"
-	cont "mon with cash!"
+	para "I'm rich, so I bought my #mon"
+	line "with cash!"
 
-	para "They're strong"
-	line "enough that we"
-	cont "beat Azalea's Gym!"
+	para "They're strong enough that we"
+	line "beat Azalea's Gym!"
 
-	para "You want to battle"
-	line "them? Fine--just"
+	para "You want to battle them?"
 
-	para "beat everyone else"
+	para "Fine--just beat everyone else"
 	line "here first!"
 
-	para "Even the Officer,"
-	line "although she may"
-
-	para "not battle you"
-	line "until night."
+	para "Even the Officer, although she"
+	line "may not battle you until night."
 	done
 
 .QuestionText:
-	text "You really did it!"
-	line "Well then,"
-	cont "noblesse oblige."
+	text "You really did it! Well then,"
+	line "noblesse oblige."
 
-	para "Are you ready to"
-	line "fight my top-shelf"
-	cont "team?"
+	para "Are you ready to fight my"
+	line "top-shelf team?"
 	done
 
 .RefusedText:
-	text "Not so desperate"
-	line "for prize money"
-	cont "after all?"
+	text "Not so desperate for prize"
+	line "money after all?"
 	done
 
 .SeenText:
-	text "I'm a cut above"
-	line "the commoners"
-	cont "you beat here!"
+	text "I'm a cut above the commoners"
+	line "you beat here!"
 	done
 
 .BeatenText:
-	text "No! My money"
-	line "wasn't enough…"
+	text "No! My money wasn't enough…"
 	done
 
 .AfterText1:
-	text "You've clearly"
-	line "earned this item."
+	text "You've clearly earned this item."
 
-	para "Sell it and go on"
-	line "a shopping spree,"
+	para "Sell it and go on a shopping"
+	line "spree,"
 
-	para "or keep it as a"
-	line "memento of our"
-	cont "battle."
+	para "or keep it as a memento of"
+	line "our battle."
 	done
 
 GenericTrainerPokefanmBrandon:
 	generictrainer POKEFANM, BRANDON, EVENT_BEAT_POKEFANM_BRANDON, PokefanmBrandonSeenText, PokefanmBrandonBeatenText
 
-	text "My #mon knew"
-	line "moves I didn't"
-	cont "know it had."
+	text "My #mon knew moves I didn't"
+	line "know it had."
 
-	para "That confounded me"
-	line "to no end!"
+	para "That confounded me to no end!"
 	done
 
 TrainerCooltrainerfIrene:
@@ -561,9 +543,8 @@ TrainerCooltrainerfIrene:
 	iftrue_jumptext CooltrainerfIreneAfterText2
 	jumpthistext
 
-	text "Irene: My sister"
-	line "Kate will get you"
-	cont "for this!"
+	text "Irene: My sister Kate will get"
+	line "you for this!"
 	done
 
 TrainerCooltrainerfJenn:
@@ -575,9 +556,8 @@ TrainerCooltrainerfJenn:
 	iftrue_jumptext CooltrainerfJennAfterText2
 	jumpthistext
 
-	text "Jenn: Don't get"
-	line "cocky! My sister"
-	cont "Kate is tough!"
+	text "Jenn: Don't get cocky! My sister"
+	line "Kate is tough!"
 	done
 
 TrainerCooltrainerfKate:
@@ -595,14 +575,12 @@ TrainerCooltrainerfKate:
 	jumpthisopenedtext
 
 CooltrainerfKateAfterText:
-	text "Kate: I'm sorry we"
-	line "jumped you."
+	text "Kate: I'm sorry we jumped you."
 
-	para "We never expected"
-	line "anyone to find us"
+	para "We never expected anyone to"
+	line "find us here."
 
-	para "here. You sure"
-	line "startled us."
+	para "You sure startled us."
 	done
 
 Route34MovementData_DayCareManWalksBackInside_WalkAroundPlayer:
@@ -627,15 +605,12 @@ Route34LyraText_Grandpa:
 	done
 
 Route34LyraGoodWorkText:
-	text "Lyra: Good work,"
-	line "Grandpa!"
+	text "Lyra: Good work, Grandpa!"
 
-	para "The #mon you"
-	line "raised for me is"
-	cont "healthy as can be!"
+	para "The #mon you raised for me"
+	line "is healthy as can be!"
 
-	para "You look fit,"
-	line "too!"
+	para "You look fit, too!"
 	done
 
 Route34LyraGreetingText:
@@ -643,139 +618,118 @@ Route34LyraGreetingText:
 	done
 
 Route34LyraIntroductionText:
-	text "Grandpa, this is"
-	line "my friend!"
+	text "Grandpa, this is my friend!"
 
-	para "<PLAYER> is quite"
-	line "good at raising"
-	cont "#mon."
+	para "<PLAYER> is quite good at"
+	line "raising #mon."
 
-	para "Well, not as good"
-	line "as you, of course!"
+	para "Well, not as good as you,"
+	line "of course!"
 	done
 
 Route34LyraChallengeText:
-	text "<PLAYER>, why don't"
-	line "we show Grandpa"
-	cont "how good you are?"
+	text "<PLAYER>, why don't we show"
+	line "Grandpa how good you are?"
 	done
 
 Route34LyraWinText:
-	text "You're even better"
-	line "than I thought!"
+	text "You're even better than"
+	line "I thought!"
 	done
 
 Route34LyraLossText:
-	text "Well, you're still"
-	line "getting better…"
+	text "Well, you're still getting better…"
 	done
 
 Route34LyraFollowMeText:
-	text "Lyra: Let me"
-	line "introduce you to"
-	cont "Grandma, too!"
+	text "Lyra: Let me introduce you to"
+	line "Grandma, too!"
 	done
 
 BreederJulieSeenText:
-	text "This is where I"
-	line "train my baby"
-	cont "#mon!"
+	text "This is where I train my"
+	line "baby #mon!"
 	done
 
 BreederJulieBeatenText:
-	text "Beaten by a"
-	line "passing stranger!"
+	text "Beaten by a passing stranger!"
 	done
 
 CamperTodd1SeenText:
-	text "I'm confident in"
-	line "my ability to"
-	cont "raise #mon."
+	text "I'm confident in my ability to"
+	line "raise #mon."
 
 	para "Want to see?"
 	done
 
 CamperTodd1BeatenText:
-	text "Did I screw up my"
-	line "training?"
+	text "Did I screw up my training?"
 	done
 
 CamperTodd1AfterText:
-	text "Maybe I should"
-	line "take one to a Day-"
+	text "Maybe I should take one to"
+	line "a Day-Care."
 
-	para "Care. Or maybe use"
-	line "some items…"
+	para "Or maybe use some items…"
 	done
 
 CamperToddSaleText:
-	text "Shopping under the"
-	line "sky!"
+	text "Shopping under the sky!"
 
-	para "It feels so nice"
-	line "up on a rooftop."
+	para "It feels so nice up on a rooftop."
 	done
 
 PicnickerGina1SeenText:
 	text "Are you a trainer?"
 
-	para "Let's have a"
-	line "practice battle."
+	para "Let's have a practice battle."
 	done
 
 PicnickerGina1BeatenText:
-	text "Oh, no! I just"
-	line "can't win…"
+	text "Oh, no! I just can't win…"
 	done
 
 PicnickerGina1AfterText:
-	text "You're too strong"
-	line "to be a practice"
-	cont "partner."
+	text "You're too strong to be a"
+	line "practice partner."
 	done
 
 OfficerfMaraSeenText:
-	text "Who goes there?"
-	line "What are you up"
-	cont "to?"
+	text "Who goes there? What are you"
+	line "up to?"
 	done
 
 OfficerfMaraWinText:
-	text "You're a tough"
-	line "little kid."
+	text "You're a tough little kid."
 	done
 
 OfficerfMaraAfterText:
-	text "Yes, I see nothing"
-	line "wrong today. You"
+	text "Yes, I see nothing wrong today."
 
-	para "be good and stay"
-	line "out of trouble."
+	para "You be good and stay out"
+	line "of trouble."
 	done
 
 OfficerfMaraDaytimeText:
-	text "I'm on patrol for"
-	line "suspicious indi-"
-	cont "viduals."
+	text "I'm on patrol for suspicious"
+	line "individuals."
 	done
 
 PokefanmBrandonSeenText:
-	text "I just got my"
-	line "#mon back from"
-	cont "Day-Care."
+	text "I just got my #mon back"
+	line "from Day-Care."
 
-	para "Let's see how much"
-	line "stronger it got!"
+	para "Let's see how much stronger"
+	line "it got!"
 	done
 
 PokefanmBrandonBeatenText:
-	text "Why does it end"
-	line "this way?"
+	text "Why does it end this way?"
 	done
 
 CooltrainerfIreneSeenText:
-	text "Irene: Kyaaah!"
-	line "Someone found us!"
+	text "Irene: Kyaaah! Someone"
+	line "found us!"
 	done
 
 CooltrainerfIreneBeatenText:
@@ -784,55 +738,45 @@ CooltrainerfIreneBeatenText:
 	done
 
 CooltrainerfIreneAfterText2:
-	text "Irene: Isn't this"
-	line "beach great?"
+	text "Irene: Isn't this beach great?"
 
-	para "It's our secret"
-	line "little getaway!"
+	para "It's our secret little getaway!"
 	done
 
 CooltrainerfJennSeenText:
-	text "Jenn: You can't"
-	line "beat Irene and go"
-	cont "unpunished!"
+	text "Jenn: You can't beat Irene and"
+	line "go unpunished!"
 	done
 
 CooltrainerfJennBeatenText:
-	text "Jenn: So sorry,"
-	line "Irene! Sis!"
+	text "Jenn: So sorry, Irene! Sis!"
 	done
 
 CooltrainerfJennAfterText2:
-	text "Jenn: Sunlight"
-	line "makes your body"
-	cont "stronger."
+	text "Jenn: Sunlight makes your"
+	line "body stronger."
 	done
 
 CooltrainerfKateSeenText:
-	text "Kate: You sure"
-	line "were mean to my"
-	cont "little sisters!"
+	text "Kate: You sure were mean to my"
+	line "little sisters!"
 	done
 
 CooltrainerfKateBeatenText:
-	text "Kate: No! I can't"
-	line "believe I lost."
+	text "Kate: No! I can't believe I lost."
 	done
 
 CooltrainerfKateOfferPowerHerbText:
-	text "Kate: You're too"
-	line "strong. I didn't"
-	cont "stand a chance."
+	text "Kate: You're too strong. I didn't"
+	line "stand a chance."
 
-	para "Here. You deserve"
-	line "this."
+	para "Here. You deserve this."
 	done
 
 Route34SignText:
 	text "Route 34"
 
-	para "Goldenrod City -"
-	line "Azalea Town"
+	para "Goldenrod City - Azalea Town"
 
 	para "Ilex Forest"
 	line "Somewhere Between"
@@ -841,35 +785,31 @@ Route34SignText:
 Route34TrainerTipsText:
 	text "Trainer Tips"
 
-	para "Berry trees grow"
-	line "new Berries"
-	cont "every day."
+	para "Berry trees grow new Berries"
+	line "every day."
 
-	para "Make a note of"
-	line "which trees bear"
-	cont "which Berries."
+	para "Make a note of which trees bear"
+	line "which Berries."
 	done
 
 Route34AdvancedTipsSignText:
 	text "Advanced Tips!"
 
-	para "Some #mon have"
-	line "inherent potential"
+	para "Some #mon have inherent"
+	line "potential"
 
-	para "to be stronger"
-	line "than others!"
+	para "to be stronger than others!"
 
-	para "But all #mon"
-	line "can put in effort"
-	cont "during battle, or"
+	para "But all #mon can put in effort"
+	line "during battle,"
 
-	para "take vitamins,"
-	line "to gain strength!"
+	para "or take vitamins, to gain"
+	line "strength!"
 	done
 
 DayCareSignText:
 	text "Day-Care"
 
-	para "Let Us Raise Your"
-	line "#mon For You!"
+	para "Let Us Raise Your #mon"
+	line "For You!"
 	done

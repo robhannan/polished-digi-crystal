@@ -16,29 +16,23 @@ VermilionSSAnneSpeechHouse_MapScriptHeader:
 	object_event  5,  4, SPRITE_BEAUTY, SPRITEMOVEDATA_STANDING_LEFT, 1, 0, -1, PAL_NPC_PURPLE, OBJECTTYPE_COMMAND, jumptextfaceplayer, VermilionSSAnneSpeechHouseBeautyText, -1
 
 VermilionSSAnneSpeechHouseGrampsText:
-	text "Once a year, a"
-	line "cruise ship named"
+	text "Once a year,"
 
-	para "the S.S.Anne used"
-	line "to dock here in"
-	cont "Vermilion."
+	para "a cruise ship named the S.S.Anne"
+	line "used to dock here in Vermilion."
 
-	para "That is, until one"
-	line "year, when tragedy"
-	cont "struck."
+	para "That is, until one year, when"
+	line "tragedy struck."
 
-	para "Something went"
-	line "wrong and the ship"
+	para "Something went wrong and the"
+	line "ship sank deep into the ocean,"
 
-	para "sank deep into the"
-	line "ocean, never to be"
-	cont "seen again."
+	para "never to be seen again."
 	done
 
 VermilionSSAnneSpeechHouseBeautyText:
-	text "I've seen a model"
-	line "of the S.S.Anne"
+	text "I've seen a model of the"
+	line "S.S.Anne"
 
-	para "in an Oceanic"
-	line "Museum far away."
+	para "in an Oceanic Museum far away."
 	done

@@ -54,28 +54,24 @@ Route46TutorRoute46Script:
 .NoSilverLeaf
 	jumpthisopenedtext
 
-	text "Ah well, you don't"
-	line "have a Silver"
-	cont "Leaf."
+	text "Ah well, you don't have a"
+	line "Silver Leaf."
 	done
 
 .TeachMove
 	takeitem SILVER_LEAF
 	jumpthisopenedtext
 
-	text "All done! Your"
-	line "#mon learned"
-	cont "to use Rollout!"
+	text "All done! Your #mon learned"
+	line "to use Rollout!"
 	done
 
 GenericTrainerCamperTed:
 	generictrainer CAMPER, TED, EVENT_BEAT_CAMPER_TED, CamperTedSeenText, CamperTedBeatenText
 
-	text "I did my best but"
-	line "came up short."
+	text "I did my best but came up short."
 
-	para "No excuses--I"
-	line "admit I lost."
+	para "No excuses--I admit I lost."
 	done
 
 TrainerPicnickerErin1:
@@ -193,59 +189,46 @@ Route46RematchGiftF:
 GenericTrainerHikerBailey:
 	generictrainer HIKER, BAILEY, EVENT_BEAT_HIKER_BAILEY, HikerBaileySeenText, HikerBaileyBeatenText
 
-	text "It's over. I don't"
-	line "mind. We Hikers"
-	cont "are like that."
+	text "It's over. I don't mind. We Hikers"
+	line "are like that."
 	done
 
 Route46HikerText:
-	text "A Donphan charged"
-	line "at me and I roll-"
+	text "A Donphan charged at me and I"
+	line "rolled all the way down here!"
 
-	para "ed all the way"
-	line "down here!"
+	para "Still, it taught me a lesson…"
 
-	para "Still, it taught"
-	line "me a lesson…"
-
-	para "Be careful around"
-	line "angry #mon!"
+	para "Be careful around angry #mon!"
 	done
 
 Text_Route46TutorRollout:
-	text "I'll teach your"
-	line "#mon how to"
-
-	para "use Rollout for"
-	line "a Silver Leaf."
+	text "I'll teach your #mon how to"
+	line "use Rollout for a Silver Leaf."
 	done
 
 
 Text_Route46TutorQuestion:
-	text "Should I teach"
-	line "your #mon"
-	cont "Rollout?"
+	text "Should I teach your #mon"
+	line "Rollout?"
 	done
 
 
 
 HikerBaileySeenText:
-	text "Awright! I'll show"
-	line "you the power of"
-	cont "mountain #mon!"
+	text "Awright! I'll show you the power"
+	line "of mountain #mon!"
 	done
 
 HikerBaileyBeatenText:
-	text "Mercy! You showed"
-	line "me your power!"
+	text "Mercy! You showed me"
+	line "your power!"
 	done
 
 CamperTedSeenText:
-	text "I'm raising #-"
-	line "mon too!"
+	text "I'm raising #mon too!"
 
-	para "Will you battle"
-	line "with me?"
+	para "Will you battle with me?"
 	done
 
 CamperTedBeatenText: ; text > text
@@ -253,11 +236,9 @@ CamperTedBeatenText: ; text > text
 	done
 
 PicnickerErin1SeenText:
-	text "I raise #mon"
-	line "too!"
+	text "I raise #mon too!"
 
-	para "Will you battle"
-	line "with me?"
+	para "Will you battle with me?"
 	done
 
 PicnickerErin1BeatenText:
@@ -265,29 +246,22 @@ PicnickerErin1BeatenText:
 	done
 
 PicnickerErinAfterBattleText:
-	text "I've been to many"
-	line "Gyms, but the Gym"
+	text "I've been to many Gyms, but the"
+	line "Gym in Goldenrod is my favorite."
 
-	para "in Goldenrod is my"
-	line "favorite."
-
-	para "It's filled with"
-	line "pretty flowers!"
+	para "It's filled with pretty flowers!"
 	done
 
 PicnickerErin2BeatenText:
-	text "Aww… I keep losing"
-	line "all the time!"
+	text "Aww… I keep losing all the time!"
 
-	para "I'll just have to"
-	line "try harder!"
+	para "I'll just have to try harder!"
 
-	para "Anyway, thanks for"
-	line "battling me again"
+	para "Anyway, thanks for battling me"
+	line "again and again."
 
-	para "and again. Here's"
-	line "that present from"
-	cont "the other time."
+	para "Here's that present from the"
+	line "other time."
 	done
 
 Route46SignText:
@@ -298,9 +272,8 @@ Route46SignText:
 Route46LassText:
 	text "A dead end…?"
 
-	para "Did I take the"
-	line "wrong path?"
+	para "Did I take the wrong path?"
 
-	para "I didn't know this"
-	line "was only one way."
+	para "I didn't know this was only"
+	line "one way."
 	done

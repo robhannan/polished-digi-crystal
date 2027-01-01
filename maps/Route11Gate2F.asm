@@ -17,23 +17,19 @@ Route11Gate2F_MapScriptHeader:
 Route11Gate2FBinoculars1:
 	jumpthistext
 
-	text "Looked into the"
-	line "binoculars."
+	text "Looked into the binoculars."
 
-	para "It's a beautiful"
-	line "view!"
+	para "It's a beautiful view!"
 	done
 
 Route11Gate2FBinoculars2:
 	jumpthistext
 
-	text "Looked into the"
-	line "binoculars."
+	text "Looked into the binoculars."
 
-	para "The only way to"
-	line "get from Cerulean"
-	cont "City to Lavender"
+	para "The only way to get from"
+	line "Cerulean City"
 
-	para "is by way of the"
+	para "to Lavender is by way of the"
 	line "Rock Tunnel."
 	done

@@ -26,53 +26,44 @@ Route4_MapScriptHeader:
 GenericTrainerYoungsterOliver:
 	generictrainer YOUNGSTER, OLIVER, EVENT_BEAT_YOUNGSTER_OLIVER, YoungsterOliverSeenText, YoungsterOliverBeatenText
 
-	text "People say that"
-	line "I ask too many"
-	cont "questions, but"
+	text "People say that I ask too"
+	line "many questions,"
 
-	para "that's what kids"
-	line "do, right?"
+	para "but that's what kids do, right?"
 	done
 
 GenericTrainerLassJennifer:
 	generictrainer LASS, JENNIFER, EVENT_BEAT_LASS_JENNIFER, LassJenniferSeenText, LassJenniferBeatenText
 
-	text "#mon are so"
-	line "much fun."
-	cont "Don't you agree?"
+	text "#mon are so much fun."
+	line "Don't you agree?"
 	done
 
 GenericTrainerBird_keeperHank:
 	generictrainer BIRD_KEEPER, HANK, EVENT_BEAT_BIRD_KEEPER_HANK, Bird_keeperHankSeenText, Bird_keeperHankBeatenText
 
-	text "If you have a"
-	line "specific #mon"
+	text "If you have a specific #mon"
+	line "that you want to raise,"
 
-	para "that you want to"
-	line "raise, put it out"
+	para "put it out first, then switch it"
+	line "right away."
 
-	para "first, then switch"
-	line "it right away."
-
-	para "That's how to do"
-	line "it."
+	para "That's how to do it."
 	done
 
 GenericTrainerPicnickerHope:
 	generictrainer PICNICKER, HOPE, EVENT_BEAT_PICNICKER_HOPE, PicnickerHopeSeenText, PicnickerHopeBeatenText
 
-	text "I heard Veemon"
-	line "appear at Mt.Moon."
+	text "I heard Veemon appear"
+	line "at Mt.Moon."
 
-	para "But where could"
-	line "they be?"
+	para "But where could they be?"
 	done
 
 GenericTrainerPicnickerSharon:
 	generictrainer PICNICKER, SHARON, EVENT_BEAT_PICNICKER_SHARON, PicnickerSharonSeenText, PicnickerSharonBeatenText
 
-	text "……I'll go train"
-	line "some more…"
+	text "……I'll go train some more…"
 	done
 
 Route4SuperNerd1Script:
@@ -98,8 +89,7 @@ Route4TutorIronHeadScript:
 .TutorRefused
 	jumpthisopenedtext
 
-	text "But it's better"
-	line "than Aqua Tail!"
+	text "But it's better than Aqua Tail!"
 	done
 
 .NoSilverLeaf
@@ -109,9 +99,8 @@ Route4TutorIronHeadScript:
 	takeitem SILVER_LEAF
 	jumpthisopenedtext
 
-	text "Now your #mon"
-	line "knows how to use"
-	cont "Iron Head!"
+	text "Now your #mon knows how to"
+	line "use Iron Head!"
 	done
 
 Route4SuperNerd2Script:
@@ -137,8 +126,7 @@ Route4TutorAquaTailScript:
 .TutorRefused
 	jumpthisopenedtext
 
-	text "But it's better"
-	line "than Iron Head!"
+	text "But it's better than Iron Head!"
 	done
 
 .NoSilverLeaf
@@ -148,28 +136,22 @@ Route4TutorAquaTailScript:
 	takeitem SILVER_LEAF
 	jumpthisopenedtext
 
-	text "Now your #mon"
-	line "knows how to use"
-	cont "Aqua Tail!"
+	text "Now your #mon knows how to"
+	line "use Aqua Tail!"
 	done
 
 YoungsterOliverSeenText:
-	text "Hi! What's your"
-	line "name? Where are"
-	cont "you going?"
+	text "Hi! What's your name? Where are"
+	line "you going?"
 	done
 
 YoungsterOliverBeatenText:
-	text "I was just"
-	line "asking…"
+	text "I was just asking…"
 	done
 
 LassJenniferSeenText:
-	text "I battle every"
-	line "chance I get,"
-
-	para "just to spend time"
-	line "with my #mon."
+	text "I battle every chance I get, just"
+	line "to spend time with my #mon."
 	done
 
 LassJenniferBeatenText:
@@ -177,27 +159,22 @@ LassJenniferBeatenText:
 	done
 
 Bird_keeperHankSeenText:
-	text "I'm raising my"
-	line "#mon. Want to"
-	cont "battle with me?"
+	text "I'm raising my #mon. Want to"
+	line "battle with me?"
 	done
 
 Bird_keeperHankBeatenText:
-	text "Ack! I lost that"
-	line "one…"
+	text "Ack! I lost that one…"
 	done
 
 PicnickerHopeSeenText:
-	text "I have a feeling"
-	line "that I can win."
+	text "I have a feeling that I can win."
 
-	para "Let's see if I'm"
-	line "right!"
+	para "Let's see if I'm right!"
 	done
 
 PicnickerHopeBeatenText:
-	text "Aww, you are too"
-	line "strong."
+	text "Aww, you are too strong."
 	done
 
 PicnickerSharonSeenText: ; text > text
@@ -210,57 +187,49 @@ PicnickerSharonBeatenText: ; text > text
 	done
 
 Route4SuperNerd1Text:
-	text "#mon with tough"
-	line "heads are best!"
+	text "#mon with tough heads"
+	line "are best!"
 
-	para "Kyubimon, Golemon,"
-	line "Snorlax!"
+	para "Kyubimon, Golemon, Snorlax!"
 
 	para "Don't you agree?"
 	done
 
 Route4SuperNerd2Text:
-	text "#mon with long"
-	line "tails are best!"
+	text "#mon with long tails are best!"
 
-	para "Gekomon,"
-	line "Holydramon,"
-	cont "Ikkakumon!"
+	para "Gekomon, Holydramon,"
+	line "Ikkakumon!"
 
 	para "Don't you agree?"
 	done
 
 Text_Route4TutorIronHead:
-	text "If you give me a"
-	line "Silver Leaf, I'll"
+	text "If you give me a Silver Leaf,"
 
-	para "teach your #mon"
-	line "to use Iron Head!"
+	para "I'll teach your #mon to use"
+	line "Iron Head!"
 	done
 
 Text_Route4TutorAquaTail:
-	text "If you give me a"
-	line "Silver Leaf, I'll"
+	text "If you give me a Silver Leaf,"
 
-	para "teach your #mon"
-	line "to use Aqua Tail!"
+	para "I'll teach your #mon to use"
+	line "Aqua Tail!"
 	done
 
 Text_Route4TutorsNoSilverLeaf:
-	text "But you don't have"
-	line "a Silver Leaf."
+	text "But you don't have a Silver Leaf."
 	done
 
 Text_Route4Tutor1Question:
-	text "Should I teach"
-	line "your #mon"
-	cont "Iron Head?"
+	text "Should I teach your #mon"
+	line "Iron Head?"
 	done
 
 Text_Route4Tutor2Question:
-	text "Should I teach"
-	line "your #mon"
-	cont "Aqua Tail?"
+	text "Should I teach your #mon"
+	line "Aqua Tail?"
 	done
 
 MtMoonSignText:

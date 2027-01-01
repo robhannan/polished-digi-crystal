@@ -25,18 +25,16 @@ CeruleanGymBadgeSpeechHouseGentlemanScript:
 	jumpthisopenedtext
 
 .Text2:
-	text "You're collecting"
-	line "Kanto Gym Badges?"
-	cont "Good luck!"
+	text "You're collecting Kanto Gym"
+	line "Badges? Good luck!"
 	done
 
 .Text1:
-	text "We had a spate of"
-	line "burglaries a few"
+	text "We had a spate of burglaries a"
+	line "few years back,"
 
-	para "years back, so now"
-	line "everyone's super"
-	cont "cautious."
+	para "so now everyone's super"
+	line "cautious."
 
 	para "Who are you?"
 	done

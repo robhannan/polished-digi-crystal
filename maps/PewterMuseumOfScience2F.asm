@@ -58,17 +58,15 @@ Museum2FTutorSeismicTossScript:
 .NoSilverLeaf
 	jumpthisopenedtext
 
-	text "You don't have a"
-	line "Silver Leaf!"
+	text "You don't have a Silver Leaf!"
 	done
 
 .TeachMove
 	takeitem SILVER_LEAF
 	jumpthisopenedtext
 
-	text "Now your #mon"
-	line "knows how to use"
-	cont "Seismic Toss!"
+	text "Now your #mon knows how to"
+	line "use Seismic Toss!"
 	done
 
 Museum2FMoonStoneSignpostScript:
@@ -78,99 +76,79 @@ Museum2FMoonStoneSignpostScript:
 	closepokepic
 	jumpthistext
 
-	text "Meteorite that"
-	line "fell on Mt.Moon."
+	text "Meteorite that fell on Mt.Moon."
 	done
 
 Museum2FScientistText:
-	text "Meteorites struck"
-	line "Mt.Moon near"
-	cont "Pewter City."
+	text "Meteorites struck Mt.Moon near"
+	line "Pewter City."
 
-	para "We have one"
-	line "on display."
+	para "We have one on display."
 
-	para "It seems to emit"
-	line "strange energy…"
+	para "It seems to emit strange"
+	line "energy…"
 	done
 
 
 Museum2FLassText:
-	text "#mon revived"
-	line "from fossils are"
+	text "#mon revived from fossils are"
+	line "all part Rock-type."
 
-	para "all part Rock-"
-	line "type."
+	para "Were they always that way,"
 
-	para "Were they always"
-	line "that way, or is it"
-
-	para "a result of the"
-	line "fossilization"
-	cont "process?"
+	para "or is it a result of the"
+	line "fossilization process?"
 	done
 
 Museum2FPokefanMImperialText:
-	text "This space shuttle"
-	line "used to fly 160"
+	text "This space shuttle used to fly"
+	line "160 miles above the earth,"
 
-	para "miles above the"
-	line "earth, defying"
-	cont "gravity!"
+	para "defying gravity!"
 
-	para "You know what else"
-	line "can defy gravity?"
+	para "You know what else can"
+	line "defy gravity?"
 
-	para "Seismic Toss,"
-	line "of course!"
+	para "Seismic Toss, of course!"
 	done
 
 Museum2FChildText:
-	text "Stuff and rocks"
-	line "and rocks and"
-
-	para "stuff. Can we go"
-	line "already?"
+	text "Stuff and rocks and rocks and"
+	line "stuff. Can we go already?"
 	done
 
 Museum2FTeacherText:
-	text "Sigh… My son isn't"
-	line "enjoying the mu-"
+	text "Sigh… My son isn't enjoying the"
+	line "museum as much"
 
-	para "seum as much as I"
-	line "hoped he would."
+	para "as I hoped he would."
 
 	para "Kids, huh?"
 	done
 
 Museum2FPokefanMMetricText:
-	text "This space shuttle"
-	line "used to fly 250"
+	text "This space shuttle used to fly"
+	line "250 kilometers above the earth,"
 
-	para "kilometers above"
-	line "the earth, defy-"
-	cont "ing gravity!"
+	para "defying gravity!"
 
-	para "You know what else"
-	line "can defy gravity?"
+	para "You know what else can"
+	line "defy gravity?"
 
-	para "Seismic Toss,"
-	line "of course!"
+	para "Seismic Toss, of course!"
 	done
 
 Text_Museum2FTutorSeismicToss:
-	text "I can teach your"
-	line "#mon to use"
+	text "I can teach your #mon to use"
+	line "Seismic Toss"
 
-	para "Seismic Toss for"
-	line "one Silver Leaf."
+	para "for one Silver Leaf."
 	done
 
 
 Text_Museum2FTutorQuestion:
-	text "Should I teach"
-	line "your #mon"
-	cont "Seismic Toss?"
+	text "Should I teach your #mon"
+	line "Seismic Toss?"
 	done
 
 
@@ -186,17 +164,15 @@ PokemonJournalStevenScript:
 
 	text "#mon Journal"
 
-	para "Special Feature:"
-	line "Rock Hound Steven!"
+	para "Special Feature: Rock Hound"
+	line "Steven!"
 
-	para "Steven Stone is"
-	line "said to assist"
-	cont "Devon Corp, which"
+	para "Steven Stone is said to assist"
+	line "Devon Corp,"
 
-	para "is run by his fa-"
-	line "ther Joseph Stone,"
+	para "which is run by his father"
+	line "Joseph Stone,"
 
-	para "by hunting down"
-	line "rare minerals and"
-	cont "even fossils."
+	para "by hunting down rare minerals"
+	line "and even fossils."
 	done

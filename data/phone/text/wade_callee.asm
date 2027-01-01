@@ -4,8 +4,7 @@ WadeAnswerPhoneText:
 	text_ram wStringBuffer3
 	text " speaking."
 
-	para "Oh. Hi, <PLAYER>!"
-	line "Good morning!"
+	para "Oh. Hi, <PLAYER>! Good morning!"
 	done
 
 WadeAnswerPhoneDayText:
@@ -23,13 +22,11 @@ WadeAnswerPhoneNiteText:
 	text_ram wStringBuffer3
 	text " speaking."
 
-	para "Oh, hi, <PLAYER>!"
-	line "Good evening!"
+	para "Oh, hi, <PLAYER>! Good evening!"
 	done
 
 WadeGreetText:
-	text "<PLAYER>, good"
-	line "morning!"
+	text "<PLAYER>, good morning!"
 
 	para "It's me, "
 	text_ram wStringBuffer3
@@ -47,8 +44,7 @@ WadeGreetDayText:
 	done
 
 WadeGreetNiteText:
-	text "Good evening,"
-	line "<PLAYER>!"
+	text "Good evening, <PLAYER>!"
 
 	para "It's me, "
 	text_ram wStringBuffer3
@@ -57,14 +53,12 @@ WadeGreetNiteText:
 	done
 
 WadeGenericText:
-	text "How are your"
-	line "#mon doing?"
+	text "How are your #mon doing?"
 
-	para "My #mon have"
-	line "too much energy to"
+	para "My #mon have too much"
+	line "energy to burn."
 
-	para "burn. It gets to"
-	line "be a problem."
+	para "It gets to be a problem."
 
 	para "Of all my #mon,"
 	line ""
@@ -72,6 +66,5 @@ WadeGenericText:
 	text " is the"
 	cont "hardest to handle."
 
-	para "Working with it is"
-	line "exhausting."
+	para "Working with it is exhausting."
 	done

@@ -14,8 +14,7 @@ TiffanyAnswerPhoneDayText:
 	text_ram wStringBuffer3
 	text "."
 
-	para "Oh, <PLAYER>."
-	line "Hello."
+	para "Oh, <PLAYER>. Hello."
 	done
 
 TiffanyAnswerPhoneNiteText:
@@ -24,15 +23,14 @@ TiffanyAnswerPhoneNiteText:
 	text_ram wStringBuffer3
 	text "."
 
-	para "Oh, <PLAYER>, good"
-	line "evening."
+	para "Oh, <PLAYER>, good evening."
 	done
 
 TiffanyGreetText:
 	text "Is this <PLAYER>?"
 
-	para "Good morning. This"
-	line "is "
+	para "Good morning. This is"
+	line ""
 	text_ram wStringBuffer3
 	text "."
 	done
@@ -48,31 +46,25 @@ TiffanyGreetDayText:
 TiffanyGreetNiteText:
 	text "Is this <PLAYER>?"
 
-	para "Good evening. This"
-	line "is "
+	para "Good evening. This is"
+	line ""
 	text_ram wStringBuffer3
 	text "."
 	done
 
 TiffanyGenericText:
-	text "Are your #mon"
-	line "doing well?"
+	text "Are your #mon doing well?"
 
-	para "I hope you take"
-	line "them to a #mon"
-	cont "Center every day."
+	para "I hope you take them to a"
+	line "#mon Center every day."
 
-	para "Don't push them"
-	line "too hard."
+	para "Don't push them too hard."
 
 	para "My "
 	text_ram wStringBuffer4
-	text " is"
-	line "cute and lively"
+	text " is cute"
+	line "and lively precisely"
 
-	para "precisely because"
-	line "I take it to a"
-
-	para "#mon Center"
-	line "every day."
+	para "because I take it to a #mon"
+	line "Center every day."
 	done

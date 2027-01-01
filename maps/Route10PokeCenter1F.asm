@@ -25,15 +25,12 @@ PokemonJournalAgathaScript:
 
 	text "#mon Journal"
 
-	para "Special Feature:"
-	line "Ex-Elite Agatha!"
+	para "Special Feature: Ex-Elite Agatha!"
 
-	para "In their youth,"
-	line "Agatha and Prof."
-	cont "Oak were rivals"
+	para "In their youth, Agatha and Prof."
+	line "Oak were rivals who vied"
 
-	para "who vied for supr-"
-	line "emacy as trainers."
+	para "for supremacy as trainers."
 	done
 
 Route10PokeCenter1FGymGuyScript:
@@ -41,45 +38,34 @@ Route10PokeCenter1FGymGuyScript:
 	iftrue_jumptextfaceplayer .Text2
 	jumpthistextfaceplayer
 
-	text "The Power Plant's"
-	line "Manager is looking"
+	text "The Power Plant's Manager"
+	line "is looking"
 
-	para "for a strong #-"
-	line "mon trainer."
+	para "for a strong #mon trainer."
 
-	para "He needs help"
-	line "getting back"
-
-	para "something that"
-	line "was stolen."
+	para "He needs help getting back"
+	line "something that was stolen."
 	done
 
 .Text2:
-	text "I hear Team Rocket"
-	line "got back together"
+	text "I hear Team Rocket got back"
+	line "together in Johto"
 
-	para "in Johto but fell"
-	line "apart right away."
+	para "but fell apart right away."
 
-	para "I didn't know any-"
-	line "thing about that."
+	para "I didn't know anything"
+	line "about that."
 	done
 
 Route10PokeCenter1FGentlemanText:
-	text "A #mon Center"
-	line "near a cave?"
+	text "A #mon Center near a cave?"
 
-	para "That's mighty"
-	line "convenient."
+	para "That's mighty convenient."
 	done
 
 Route10PokeCenter1FCooltrainerfText:
-	text "When you go out-"
-	line "side, you can see"
+	text "When you go outside, you can"
+	line "see the roof of a big building."
 
-	para "the roof of a big"
-	line "building."
-
-	para "That's the Power"
-	line "Plant."
+	para "That's the Power Plant."
 	done

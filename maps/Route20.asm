@@ -34,16 +34,14 @@ Route20_MapScriptHeader:
 GenericTrainerSwimmerfNicole:
 	generictrainer SWIMMERF, NICOLE, EVENT_BEAT_SWIMMERF_NICOLE, SwimmerfNicoleSeenText, SwimmerfNicoleBeatenText
 
-	text "Swimming exercises"
-	line "your full body."
+	text "Swimming exercises your"
+	line "full body."
 
-	para "It's really good"
-	line "for you."
+	para "It's really good for you."
 	done
 
 SwimmerfNicoleSeenText:
-	text "I feel so much"
-	line "lighter in water."
+	text "I feel so much lighter in water."
 	done
 
 SwimmerfNicoleBeatenText:
@@ -53,17 +51,13 @@ SwimmerfNicoleBeatenText:
 GenericTrainerSwimmerfLori:
 	generictrainer SWIMMERF, LORI, EVENT_BEAT_SWIMMERF_LORI, SwimmerfLoriSeenText, SwimmerfLoriBeatenText
 
-	text "Surf is no longer"
-	line "the only HM move"
-	cont "you use in water."
+	text "Surf is no longer the only HM"
+	line "move you use in water."
 	done
 
 SwimmerfLoriSeenText:
-	text "What an impressive"
-	line "collection of Gym"
-
-	para "Badges. We should"
-	line "battle!"
+	text "What an impressive collection of"
+	line "Gym Badges. We should battle!"
 	done
 
 SwimmerfLoriBeatenText: ; text > text
@@ -73,19 +67,14 @@ SwimmerfLoriBeatenText: ; text > text
 GenericTrainerSwimmerfMayu:
 	generictrainer SWIMMERF, MAYU, EVENT_BEAT_SWIMMERF_MAYU, .SeenText, .BeatenText
 
-	text "I was trying to"
-	line "see how long I"
-
-	para "could hold my"
-	line "breath!"
+	text "I was trying to see how long I"
+	line "could hold my breath!"
 	done
 
 .SeenText:
-	text "Mmph? Mmmph"
-	line "mmmmphh?"
+	text "Mmph? Mmmph mmmmphh?"
 
-	para "Mmmmph"
-	line "mmmmmppphh!"
+	para "Mmmmph mmmmmppphh!"
 	done
 
 .BeatenText:
@@ -95,19 +84,13 @@ GenericTrainerSwimmerfMayu:
 GenericTrainerSwimmerfLeona:
 	generictrainer SWIMMERF, LEONA, EVENT_BEAT_SWIMMERF_LEONA, .SeenText, .BeatenText
 
-	text "Your #mon--are"
-	line "you following the"
-
-	para "latest trend in"
-	line "teams?"
+	text "Your #mon--are you following"
+	line "the latest trend in teams?"
 	done
 
 .SeenText:
-	text "Look! It's my very"
-	line "best swimsuit and"
-
-	para "my very best"
-	line "#mon!"
+	text "Look! It's my very best swimsuit"
+	line "and my very best #mon!"
 	done
 
 .BeatenText:
@@ -117,17 +100,13 @@ GenericTrainerSwimmerfLeona:
 GenericTrainerSwimmermCameron:
 	generictrainer SWIMMERM, CAMERON, EVENT_BEAT_SWIMMERM_CAMERON, SwimmermCameronSeenText, SwimmermCameronBeatenText
 
-	text "Besides the sea, I"
-	line "can also swim in"
-	cont "ponds and rivers."
+	text "Besides the sea, I can also"
+	line "swim in ponds and rivers."
 	done
 
 SwimmermCameronSeenText:
-	text "I guess it's im-"
-	line "possible to swim"
-
-	para "all the way to"
-	line "Johto."
+	text "I guess it's impossible to swim"
+	line "all the way to Johto."
 	done
 
 SwimmermCameronBeatenText:
@@ -137,38 +116,34 @@ SwimmermCameronBeatenText:
 GenericTrainerSwimmermLuis:
 	generictrainer SWIMMERM, SWIMMERM_LUIS, EVENT_BEAT_SWIMMERM_LUIS, .SeenText, .BeatenText
 
-	text "All right! Next"
-	line "time I'll wear"
-	cont "party swim trunks!"
+	text "All right! Next time I'll wear"
+	line "party swim trunks!"
 	done
 
 .SeenText:
-	text "I've worn my best"
-	line "swim trunks today!"
+	text "I've worn my best swim"
+	line "trunks today!"
 	done
 
 .BeatenText:
-	text "Even with my best"
-	line "pants, I just"
-	cont "didn't win."
+	text "Even with my best pants, I just"
+	line "didn't win."
 	done
 
 GenericTrainerSwimmermElmo:
 	generictrainer SWIMMERM, ELMO, EVENT_BEAT_SWIMMERM_ELMO, .SeenText, .BeatenText
 
-	text "Maybe I should go"
-	line "back to fishing…"
+	text "Maybe I should go back"
+	line "to fishing…"
 	done
 
 .SeenText:
-	text "I used to be a"
-	line "Fisherman."
+	text "I used to be a Fisherman."
 
-	para "I've grown to love"
-	line "swimming so much,"
+	para "I've grown to love swimming"
+	line "so much,"
 
-	para "I'm always in my"
-	line "swim trunks!"
+	para "I'm always in my swim trunks!"
 	done
 
 .BeatenText: ; text > text
@@ -178,19 +153,16 @@ GenericTrainerSwimmermElmo:
 GenericTrainerPicnickerCheyenne:
 	generictrainer PICNICKER, CHEYENNE, EVENT_BEAT_PICNICKER_CHEYENNE, .SeenText, .BeatenText
 
-	text "If I'm with #-"
-	line "mon, I don't mind"
-	cont "losing so much!"
+	text "If I'm with #mon, I don't mind"
+	line "losing so much!"
 	done
 
 .SeenText:
-	text "When I was a kid,"
-	line "I only played in-"
-	cont "side the house."
+	text "When I was a kid, I only played"
+	line "inside the house."
 
-	para "Now I love playing"
-	line "outside with #-"
-	cont "mon!"
+	para "Now I love playing outside"
+	line "with #mon!"
 	done
 
 .BeatenText:
@@ -200,16 +172,13 @@ GenericTrainerPicnickerCheyenne:
 GenericTrainerPicnickerAdrian:
 	generictrainer PICNICKER, ADRIAN, EVENT_BEAT_PICNICKER_ADRIAN, .SeenText, .BeatenText
 
-	text "Even though I"
-	line "lost, I had fun!"
+	text "Even though I lost, I had fun!"
 	done
 
 .SeenText:
-	text "Are you in a"
-	line "hurry?"
+	text "Are you in a hurry?"
 
-	para "How about a quick"
-	line "battle break?"
+	para "How about a quick battle break?"
 	done
 
 .BeatenText:
@@ -219,17 +188,15 @@ GenericTrainerPicnickerAdrian:
 GenericTrainerCamperPedro:
 	generictrainer CAMPER, PEDRO, EVENT_BEAT_CAMPER_PEDRO, .SeenText, .BeatenText
 
-	text "If you forget your"
-	line "blanket, you can"
+	text "If you forget your blanket,"
 
-	para "snuggle up to a"
+	para "you can snuggle up to a"
 	line "warm #mon!"
 	done
 
 .SeenText:
-	text "Have you ever gone"
-	line "camping with #-"
-	cont "mon?"
+	text "Have you ever gone camping"
+	line "with #mon?"
 	done
 
 .BeatenText:
@@ -239,46 +206,38 @@ GenericTrainerCamperPedro:
 GenericTrainerBird_keeperBert:
 	generictrainer BIRD_KEEPER, BERT, EVENT_BEAT_BIRD_KEEPER_BERT, .SeenText, .BeatenText
 
-	text "That was an in-"
-	line "credible battle!"
+	text "That was an incredible battle!"
 
-	para "I've got goose"
-	line "bumps!"
+	para "I've got goose bumps!"
 	done
 
 .SeenText:
-	text "Found it! A"
-	line "trainer that I can"
-	cont "enjoy fighting!"
+	text "Found it! A trainer that I can"
+	line "enjoy fighting!"
 	done
 
 .BeatenText:
-	text "I lost with all my"
-	line "strength!"
+	text "I lost with all my strength!"
 	done
 
 GenericTrainerBird_keeperErnie:
 	generictrainer BIRD_KEEPER, ERNIE, EVENT_BEAT_BIRD_KEEPER_ERNIE, .SeenText, .BeatenText
 
-	text "You're something"
-	line "special!"
+	text "You're something special!"
 	done
 
 .SeenText:
-	text "Hey, hey. Will you"
-	line "battle me?"
+	text "Hey, hey. Will you battle me?"
 	done
 
 .BeatenText:
-	text "That was pretty"
-	line "incredible."
+	text "That was pretty incredible."
 	done
 
 CinnabarGymSignText:
 	text "Seafoam Islands"
 
-	para "…What does this"
-	line "notice say?"
+	para "…What does this notice say?"
 
 	para "Cinnabar Gym"
 	line "Leader: Blaine"

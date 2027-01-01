@@ -35,18 +35,16 @@ Route6SetUpPaletteSwap:
 GenericTrainerPokefanmRex:
 	generictrainer POKEFANM, REX, EVENT_BEAT_POKEFANM_REX, PokefanmRexSeenText, PokefanmRexBeatenText
 
-	text "Look how adorable"
-	line "my Phanpy acts!"
+	text "Look how adorable my"
+	line "Phanpy acts!"
 
-	para "Isn't it cute"
-	line "enough to make"
-	cont "your heart melt?"
+	para "Isn't it cute enough to make"
+	line "your heart melt?"
 	done
 
 PokefanmRexSeenText:
-	text "My Phanpy is the"
-	line "cutest in the"
-	cont "world."
+	text "My Phanpy is the cutest in"
+	line "the world."
 	done
 
 PokefanmRexBeatenText:
@@ -56,18 +54,16 @@ PokefanmRexBeatenText:
 GenericTrainerPokefanmAllan:
 	generictrainer POKEFANM, ALLAN, EVENT_BEAT_POKEFANM_ALLAN, PokefanmAllanSeenText, PokefanmAllanBeatenText
 
-	text "Look how adorable"
-	line "my Impmon acts!"
+	text "Look how adorable my"
+	line "Impmon acts!"
 
-	para "Isn't it cute"
-	line "enough to make"
-	cont "your heart melt?"
+	para "Isn't it cute enough to make"
+	line "your heart melt?"
 	done
 
 PokefanmAllanSeenText:
-	text "My Impmon is"
-	line "the cutest in the"
-	cont "world."
+	text "My Impmon is the cutest in"
+	line "the world."
 	done
 
 PokefanmAllanBeatenText:
@@ -81,8 +77,7 @@ GenericTrainerTwinsDayanddani1:
 	done
 
 TwinsDayanddani1SeenText:
-	text "Day: Are you going"
-	line "to beat us?"
+	text "Day: Are you going to beat us?"
 	done
 
 TwinsDayanddani1BeatenText:
@@ -92,13 +87,11 @@ TwinsDayanddani1BeatenText:
 GenericTrainerTwinsDayanddani2:
 	generictrainer TWINS, DAYANDDANI2, EVENT_BEAT_TWINS_DAY_AND_DANI, TwinsDayanddani2SeenText, TwinsDayanddani2BeatenText
 
-	text "Dani: Looks like"
-	line "we got bounced."
+	text "Dani: Looks like we got bounced."
 	done
 
 TwinsDayanddani2SeenText:
-	text "Dani: We'll knock"
-	line "you flat!"
+	text "Dani: We'll knock you flat!"
 	done
 
 TwinsDayanddani2BeatenText:
@@ -108,16 +101,13 @@ TwinsDayanddani2BeatenText:
 GenericTrainerYoungsterChaz:
 	generictrainer YOUNGSTER, CHAZ, EVENT_BEAT_YOUNGSTER_CHAZ, .SeenText, .BeatenText
 
-	text "Me and my big"
-	line "mouth…"
+	text "Me and my big mouth…"
 	done
 
 .SeenText:
-	text "Do I see a strong"
-	line "trainer?"
+	text "Do I see a strong trainer?"
 
-	para "Nope, there's only"
-	line "trash here!"
+	para "Nope, there's only trash here!"
 	done
 
 .BeatenText:
@@ -131,13 +121,11 @@ GenericTrainerGuitaristfWanda:
 	done
 
 .SeenText:
-	text "You'd better"
-	line "scatter and run!"
+	text "You'd better scatter and run!"
 	done
 
 .BeatenText:
-	text "The battle's lost"
-	line "and not won…"
+	text "The battle's lost and not won…"
 	done
 
 OfficerfJennyScript:
@@ -160,46 +148,37 @@ OfficerfJennyScript:
 	endtext
 
 .DaytimeText:
-	text "Us Officers are"
-	line "here to keep the"
-	cont "peace."
+	text "Us Officers are here to keep"
+	line "the peace."
 	done
 
 .SeenText:
-	text "You don't look"
-	line "familiar."
+	text "You don't look familiar."
 
-	para "Garurumon Squad,"
-	line "attack!"
+	para "Garurumon Squad, attack!"
 	done
 
 .BeatenText:
-	text "Garurumon Squad,"
-	line "retreat…"
+	text "Garurumon Squad, retreat…"
 	done
 
 .AfterText:
-	text "Sorry to bother"
-	line "you, kid."
+	text "Sorry to bother you, kid."
 
-	para "I get jumpy at"
-	line "night."
+	para "I get jumpy at night."
 	done
 
 Route6AdvancedTipsSignText:
 	text "Advanced Tips!"
 
-	para "Some items may"
-	line "seem harmful to"
-	cont "the holder, like"
+	para "Some items may seem harmful to"
+	line "the holder,"
 
-	para "an Iron Ball or"
-	line "a Choice Scarf."
+	para "like an Iron Ball or a Choice"
+	line "Scarf."
 
-	para "But with the move"
-	line "Trick, the holder"
+	para "But with the move Trick,"
 
-	para "can swap their"
-	line "item with the"
-	cont "opponent!"
+	para "the holder can swap their item"
+	line "with the opponent!"
 	done

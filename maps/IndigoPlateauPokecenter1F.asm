@@ -197,20 +197,13 @@ PlateauRivalBattleTrigger2:
 PlateauRivalText1:
 	text "Hold it."
 
-	para "You're going to"
-	line "take the #mon"
+	para "You're going to take the #mon"
+	line "League challenge now?"
 
-	para "League challenge"
-	line "now?"
+	para "That's not going to happen."
 
-	para "That's not going"
-	line "to happen."
-
-	para "My super well-"
-	line "trained #mon"
-
-	para "are going to pound"
-	line "you."
+	para "My super well-trained #mon"
+	line "are going to pound you."
 
 	para "<PLAYER>!"
 	line "I challenge you!"
@@ -223,61 +216,54 @@ PlateauRivalWinText:
 	done
 
 PlateauRivalText2:
-	text "…Darn… I still"
-	line "can't win…"
+	text "…Darn… I still can't win…"
 
-	para "I… I have to think"
-	line "more about my"
-	cont "#mon…"
+	para "I… I have to think more about"
+	line "my #mon…"
 
-	para "Humph! Try not to"
-	line "lose!"
+	para "Humph! Try not to lose!"
 	done
 
 PlateauRivalLoseText:
 	text "…"
 
 	para "Whew…"
-	line "With my partners,"
 
-	para "I'm going to be"
-	line "the Champion!"
+	para "With my partners, I'm going to"
+	line "be the Champion!"
 	done
 
 PlateauLyraText1:
 	text "<PLAYER>!"
 
-	para "I've been travel-"
-	line "ing around Johto,"
+	para "I've been traveling around"
+	line "Johto,"
 
-	para "earning Badges and"
-	line "gaining strength."
+	para "earning Badges and gaining"
+	line "strength."
 
-	para "You know what"
-	line "that's like,"
-	cont "<PLAYER>."
+	para "You know what that's like,"
+	line "<PLAYER>."
 
 	para "And now…"
 
-	para "Here I am, at the"
-	line "Indigo Plateau."
+	para "Here I am, at the Indigo"
+	line "Plateau."
 
-	para "Do you know what"
-	line "this means?"
+	para "Do you know what this means?"
 
-	para "I get to challenge"
-	line "you, not only as"
-	cont "my friend, but"
+	para "I get to challenge you, not only"
+	line "as my friend, but"
 	done
 
 PlateauLyraText2:
-	text "as the #mon"
-	line "League Champion!"
+	text "as the #mon League"
+	line "Champion!"
 	done
 
 PlateauLyraWinText:
-	text "So you're still"
-	line "stronger than me…"
+	text "So you're still stronger"
+	line "than me…"
 	done
 
 PlateauLyraLoseText:
@@ -285,26 +271,19 @@ PlateauLyraLoseText:
 	done
 
 PlateauLyraText3:
-	text "I'm not angry that"
-	line "I lost."
+	text "I'm not angry that I lost."
 
-	para "I got to explore"
-	line "Johto, meet new"
-	cont "people, raise my"
+	para "I got to explore Johto, meet"
+	line "new people, raise my #mon"
 
-	para "#mon to be"
-	line "stronger than I"
+	para "to be stronger than I thought"
+	line "they could ever be…"
 
-	para "thought they could"
-	line "ever be…"
+	para "And I got to battle you at my"
+	line "very best."
 
-	para "And I got to"
-	line "battle you at my"
-	cont "very best."
-
-	para "You beat me--now"
-	line "go beat the #-"
-	cont "mon League!"
+	para "You beat me--now go beat the"
+	line "#mon League!"
 	done
 
 PlateauRivalApproachesMovement:
@@ -329,19 +308,16 @@ PokemonJournalGiovanniScript:
 
 	text "#mon Journal"
 
-	para "Special Feature:"
-	line "Boss Giovanni!"
+	para "Special Feature: Boss Giovanni!"
 
-	para "When police sear-"
-	line "ched the abandoned"
-	cont "Viridian Gym, they"
+	para "When police searched the"
+	line "abandoned Viridian Gym,"
 
-	para "discovered that"
-	line "its Leader,"
-	cont "Giovanni, had"
+	para "they discovered that its"
+	line "Leader, Giovanni,"
 
-	para "also been the"
-	line "Team Rocket Boss."
+	para "had also been the Team"
+	line "Rocket Boss."
 	done
 
 IndigoPlateauYellowScript:
@@ -396,73 +372,61 @@ IndigoPlateauYellowScript:
 
 .PartyAndBoxFullText:
 	text "Yellow: Oh…"
-	line "You can't carry"
 
-	para "another #mon"
-	line "either…"
+	para "You can't carry another"
+	line "#mon either…"
 
-	para "And your Box is"
-	line "full, too…"
+	para "And your Box is full, too…"
 	done
 
 .GreetingText:
-	text "Yellow: Hi,"
-	line "<PLAYER>!"
+	text "Yellow: Hi, <PLAYER>!"
 
-	para "I was watching the"
-	line "Elite Four fight."
+	para "I was watching the Elite"
+	line "Four fight."
 
 	para "They're so intense…"
-	line "And they have such"
 
-	para "strong bonds with"
-	line "their #mon…"
+	para "And they have such strong"
+	line "bonds with their #mon…"
 
-	para "One day I'm going"
-	line "to reach their"
-	cont "level."
+	para "One day I'm going to reach"
+	line "their level."
 	done
 
 .QuestionText:
-	text "Yellow: <PLAYER>,"
-	line "can you do me a"
-	cont "favor?"
+	text "Yellow: <PLAYER>, can you do"
+	line "me a favor?"
 
-	para "I have a #mon"
-	line "that I can't raise"
-	cont "myself, and I don't"
+	para "I have a #mon that I can't"
+	line "raise myself,"
 
-	para "want to leave it"
-	line "in PC storage."
+	para "and I don't want to leave it in"
+	line "PC storage."
 
-	para "Will you take it,"
-	line "please?"
+	para "Will you take it, please?"
 	done
 
 .GiveStarterText:
-	text "Yellow: Thanks,"
-	line "<PLAYER>! Here"
-	cont "you go!"
+	text "Yellow: Thanks, <PLAYER>! Here"
+	line "you go!"
 	done
 
 .RefusedText:
 	text "Yellow: Oh…"
-	line "But what about the"
-	cont "#mon?"
+	line "But what about the #mon?"
 	done
 
 .GoodbyeText:
-	text "Yellow: You take"
-	line "good care of that"
+	text "Yellow:"
 
-	para ""
+	para "You take good care of that"
+	line ""
 	text_ram wStringBuffer3
-	text ","
-	line "<PLAYER>!"
+	text ", <PLAYER>!"
 
-	para "I hope we'll meet"
-	line "again."
-	cont "Bye-bye!"
+	para "I hope we'll meet again."
+	line "Bye-bye!"
 	done
 
 .DownMovement:
@@ -488,34 +452,26 @@ IndigoPlateauTeleportGuyScript:
 	end
 
 .Text:
-	text "Ah! You're chal-"
-	line "lenging the Elite"
+	text "Ah! You're challenging the"
+	line "Elite Four?"
 
-	para "Four? Are you sure"
-	line "you're ready?"
+	para "Are you sure you're ready?"
 
-	para "If you need to"
-	line "train some more,"
+	para "If you need to train some more,"
+	line "my Wizardmon can help you."
 
-	para "my Wizardmon can"
-	line "help you."
+	para "It can Teleport you home."
 
-	para "It can Teleport"
-	line "you home."
-
-	para "Would you like to"
-	line "go home now?"
+	para "Would you like to go home now?"
 	done
 
 .YesText:
-	text "OK, OK. Picture"
-	line "your house in your"
-	cont "mind…"
+	text "OK, OK. Picture your house in"
+	line "your mind…"
 	done
 
 .NoText:
-	text "OK, OK. The best"
-	line "of luck to you!"
+	text "OK, OK. The best of luck to you!"
 	done
 
 IndigoPlateauAbraText:
@@ -523,15 +479,11 @@ IndigoPlateauAbraText:
 	done
 
 IndigoPlateauCooltrainermText:
-	text "At the #mon"
-	line "League, you'll get"
+	text "At the #mon League, you'll"
+	line "get tested by the Elite Four."
 
-	para "tested by the"
-	line "Elite Four."
+	para "You have to beat them all."
 
-	para "You have to beat"
-	line "them all. If you"
-
-	para "lose, you have to"
-	line "start all over!"
+	para "If you lose, you have to start"
+	line "all over!"
 	done

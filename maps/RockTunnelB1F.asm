@@ -26,39 +26,30 @@ RockTunnelB1F_MapScriptHeader:
 GenericTrainerFirebreatherCyd:
 	generictrainer FIREBREATHER, CYD, EVENT_BEAT_FIREBREATHER_CYD, FirebreatherCydSeenText, FirebreatherCydBeatenText
 
-	text "A #mon that"
-	line "knows Flash is"
-
-	para "helpful in dark"
-	line "caves like this."
+	text "A #mon that knows Flash is"
+	line "helpful in dark caves like this."
 	done
 
 GenericTrainerHexManiacVivian:
 	generictrainer HEX_MANIAC, VIVIAN, EVENT_BEAT_HEX_MANIAC_VIVIAN, HexManiacVivianSeenText, HexManiacVivianBeatenText
 
-	text "This spooky hex"
-	line "maniac persona"
-
-	para "actually takes"
-	line "effort."
+	text "This spooky hex maniac persona"
+	line "actually takes effort."
 	done
 
 FirebreatherCydSeenText:
-	text "I'm using fire to"
-	line "to see my way out!"
+	text "I'm using fire to see my"
+	line "way out!"
 	done
 
 FirebreatherCydBeatenText:
-	text "Help! The fire"
-	line "went out!"
+	text "Help! The fire went out!"
 	done
 
 HexManiacVivianSeenText:
-	text "Do you hear the"
-	line "voices calling?"
+	text "Do you hear the voices calling?"
 	done
 
 HexManiacVivianBeatenText:
-	text "It was only an"
-	line "echo?!"
+	text "It was only an echo?!"
 	done

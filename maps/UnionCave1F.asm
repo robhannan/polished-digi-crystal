@@ -31,68 +31,60 @@ UnionCave1F_MapScriptHeader:
 GenericTrainerPokemaniacLarry:
 	generictrainer POKEMANIAC, POKEMANIAC_LARRY, EVENT_BEAT_POKEMANIAC_LARRY, PokemaniacLarrySeenText, PokemaniacLarryBeatenText
 
-	text "Every Friday, you"
-	line "can hear #mon"
+	text "Every Friday,"
 
-	para "roars from deep"
-	line "inside the cave."
+	para "you can hear #mon roars from"
+	line "deep inside the cave."
 	done
 
 GenericTrainerHikerRussell:
 	generictrainer HIKER, RUSSELL, EVENT_BEAT_HIKER_RUSSELL, HikerRussellSeenText, HikerRussellBeatenText
 
-	text "All right, then!"
-	line "I've decided."
+	text "All right, then! I've decided."
 
-	para "I'm not leaving"
-	line "until my #mon"
-	cont "get tougher!"
+	para "I'm not leaving until my #mon"
+	line "get tougher!"
 	done
 
 GenericTrainerHikerDaniel:
 	generictrainer HIKER, DANIEL, EVENT_BEAT_HIKER_DANIEL, HikerDanielSeenText, HikerDanielBeatenText
 
-	text "I was conned into"
-	line "buying an"
-	cont "OtamamonTail."
+	text "I was conned into buying"
+	line "an OtamamonTail."
 
-	para "I feel sorry for"
-	line "the poor #mon."
+	para "I feel sorry for the poor"
+	line "#mon."
 	done
 
 GenericTrainerFirebreatherBill:
 	generictrainer FIREBREATHER, BILL, EVENT_BEAT_FIREBREATHER_BILL, FirebreatherBillSeenText, FirebreatherBillBeatenText
 
-	text "On weekends, you"
-	line "can hear strange"
+	text "On weekends,"
 
-	para "roars from deep in"
-	line "the cave."
+	para "you can hear strange roars from"
+	line "deep in the cave."
 	done
 
 GenericTrainerFirebreatherRay:
 	generictrainer FIREBREATHER, RAY, EVENT_BEAT_FIREBREATHER_RAY, FirebreatherRaySeenText, FirebreatherRayBeatenText
 
-	text "It's my #mon's"
-	line "fire that lights"
-	cont "up this cave."
+	text "It's my #mon's fire that lights"
+	line "up this cave."
 	done
 
 GenericTrainerRuin_maniacJones:
 	generictrainer RUIN_MANIAC, JONES, EVENT_BEAT_RUIN_MANIAC_JONES, Ruin_maniacJonesSeenText, Ruin_maniacJonesBeatenText
 
-	text "The Ruins are hid-"
-	line "ing something…"
-	cont "I just know it!"
+	text "The Ruins are hiding something…"
+	line "I just know it!"
 	done
 
 HikerRussellSeenText:
-	text "You're headed to"
-	line "Azalea, are you?"
+	text "You're headed to Azalea,"
+	line "are you?"
 
-	para "Let my #mon see"
-	line "if you are good"
-	cont "enough to battle."
+	para "Let my #mon see if you are"
+	line "good enough to battle."
 	done
 
 HikerRussellBeatenText:
@@ -100,43 +92,35 @@ HikerRussellBeatenText:
 	done
 
 PokemaniacLarrySeenText:
-	text "I roam far and"
-	line "wide in search of"
-	cont "#mon."
+	text "I roam far and wide in search"
+	line "of #mon."
 
-	para "Are you looking"
-	line "for #mon too?"
+	para "Are you looking for #mon"
+	line "too?"
 
-	para "Then you're my"
-	line "collecting rival!"
+	para "Then you're my collecting rival!"
 	done
 
 PokemaniacLarryBeatenText:
-	text "Ugh. My poor #-"
-	line "mon…"
+	text "Ugh. My poor #mon…"
 	done
 
 HikerDanielSeenText:
-	text "Whoa! What a"
-	line "surprise!"
+	text "Whoa! What a surprise!"
 
-	para "I didn't expect to"
-	line "see anyone here!"
+	para "I didn't expect to see anyone"
+	line "here!"
 	done
 
 HikerDanielBeatenText:
-	text "Whoa! I'm beaten"
-	line "big time!"
+	text "Whoa! I'm beaten big time!"
 	done
 
 FirebreatherBillSeenText:
-	text "Pagumon's"
-	line "Supersonic keeps"
-	cont "confusing my"
-	cont "#mon."
+	text "Pagumon's Supersonic keeps"
+	line "confusing my #mon."
 
-	para "I'm seriously"
-	line "upset about that!"
+	para "I'm seriously upset about that!"
 	done
 
 FirebreatherBillBeatenText:
@@ -144,12 +128,10 @@ FirebreatherBillBeatenText:
 	done
 
 FirebreatherRaySeenText:
-	text "If it's light, a"
-	line "cave isn't scary."
+	text "If it's light, a cave isn't scary."
 
-	para "If you're strong,"
-	line "#mon aren't"
-	cont "scary."
+	para "If you're strong, #mon"
+	line "aren't scary."
 	done
 
 FirebreatherRayBeatenText:
@@ -157,8 +139,8 @@ FirebreatherRayBeatenText:
 	done
 
 Ruin_maniacJonesSeenText:
-	text "Have you explored"
-	line "the Ruins of Alph?"
+	text "Have you explored the Ruins"
+	line "of Alph?"
 	done
 
 Ruin_maniacJonesBeatenText:

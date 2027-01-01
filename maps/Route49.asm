@@ -25,119 +25,97 @@ Route49_MapScriptHeader:
 	cuttree_event 20, 15, EVENT_ROUTE_49_CUT_TREE_2
 
 Route49LadyText:
-	text "Look at the grass"
-	line "and trees here!"
+	text "Look at the grass and"
+	line "trees here!"
 
-	para "Valencia is full"
-	line "of unique flora."
+	para "Valencia is full of unique flora."
 	done
 
 Route49YoungsterText:
-	text "This landscape"
-	line "makes me feel like"
+	text "This landscape makes me feel"
+	line "like an adventurer"
 
-	para "an adventurer in"
-	line "the middle of the"
-	cont "jungle!"
+	para "in the middle of the jungle!"
 	done
 
 GenericTrainerSightseermHari:
 	generictrainer SIGHTSEERM, HARI, EVENT_BEAT_SIGHTSEERM_HARI, .SeenText, .BeatenText
 
-	text "I've been traveling"
-	line "a lot just to meet"
+	text "I've been traveling a lot just to"
+	line "meet every #mon Prof."
 
-	para "every #mon"
-	line "Prof."
-
-	para "Wanna see the pho-"
-	line "tos I took?"
+	para "Wanna see the photos I took?"
 	done
 
 .SeenText:
-	text "Hey! I came here"
-	line "to meet Prof.Ivy!"
+	text "Hey! I came here to meet"
+	line "Prof.Ivy!"
 	done
 
 .BeatenText:
-	text "What? You already"
-	line "know her?"
+	text "What? You already know her?"
 	done
 
 GenericTrainerTamerJordan:
 	generictrainer TAMER, JORDAN, EVENT_BEAT_TAMER_JORDAN, .SeenText, .BeatenText
 
-	text "How did you tame"
-	line "your #mon so"
-	cont "well?"
+	text "How did you tame your #mon"
+	line "so well?"
 
-	para "They're strong,"
-	line "but calm at the"
-	cont "same time."
+	para "They're strong, but calm at the"
+	line "same time."
 	done
 
 .SeenText:
-	text "Be careful! #-"
-	line "mon here can be"
-	cont "really wild!"
+	text "Be careful! #mon here can be"
+	line "really wild!"
 	done
 
 .BeatenText:
-	text "Whoa! Looks like"
-	line "yours are wilder."
+	text "Whoa! Looks like yours"
+	line "are wilder."
 	done
 
 GenericTrainerAromaLadyPeony:
 	generictrainer AROMA_LADY, PEONY, EVENT_BEAT_AROMA_LADY_PEONY, .SeenText, .BeatenText
 
-	text "My Dinobeemon"
-	line "loves living on"
-	cont "this"
-
-	para "peaceful little"
-	line "island."
+	text "My Dinobeemon loves living on"
+	line "this peaceful little island."
 	done
 
 .SeenText:
-	text "Do you want to see"
-	line "my Dinobeemon?"
+	text "Do you want to see my"
+	line "Dinobeemon?"
 	done
 
 .BeatenText:
-	text "Aww… Dinobeemon"
-	line "didn't want to"
-	cont "battle…"
+	text "Aww… Dinobeemon didn't want"
+	line "to battle…"
 	done
 
 GenericTrainerGuitaristmGeddy:
 	generictrainer GUITARISTM, GEDDY, EVENT_BEAT_GUITARISTM_GEDDY, .SeenText, .BeatenText
 
-	text "You think that I'm"
-	line "playing a guitar?"
-	cont "Wrong!"
+	text "You think that I'm playing a"
+	line "guitar? Wrong!"
 
-	para "It's a 6-string"
-	line "bass."
+	para "It's a 6-string bass."
 	done
 
 .SeenText:
-	text "It seems to me I"
-	line "could live my life"
+	text "It seems to me I could live my"
+	line "life a lot better"
 
-	para "a lot better than"
-	line "I think I am…"
+	para "than I think I am…"
 
-	para "I guess that's why"
-	line "they call me…"
+	para "I guess that's why they call me…"
 
-	para "They call me the"
-	line "working man!"
+	para "They call me the working man!"
 	done
 
 .BeatenText:
 	text "Good battle!"
-	line "I may write a"
-	cont "song about it."
+	line "I may write a song about it."
 	done
 
 Route49SignText:

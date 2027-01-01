@@ -16,12 +16,10 @@ CeladonHotelRoom3_MapScriptHeader:
 	itemball_event  5,  2, ROOM_SERVICE, 1, EVENT_CELADON_HOTEL_ROOM_3_ROOM_SERVICE
 
 CeladonHotelRoom3GrampsText:
-	text "I've been staying"
-	line "at this hotel"
-	cont "every year since"
-	cont "I was a wee lad."
+	text "I've been staying at this hotel"
+	line "every year since I was a"
+	cont "wee lad."
 
-	para "It almost feels"
-	line "like a second"
-	cont "home!"
+	para "It almost feels like a second"
+	line "home!"
 	done

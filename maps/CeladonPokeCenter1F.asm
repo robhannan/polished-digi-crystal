@@ -26,44 +26,37 @@ PokemonJournalErikaScript:
 
 	text "#mon Journal"
 
-	para "Special Feature:"
-	line "Leader Erika!"
+	para "Special Feature: Leader Erika!"
 
-	para "Rumor has it that"
-	line "if you peek into"
-	cont "Celadon Gym, you"
+	para "Rumor has it that if you peek"
+	line "into Celadon Gym,"
 
-	para "can often see"
-	line "Erika snoozing."
+	para "you can often see Erika"
+	line "snoozing."
 	done
 
 CeladonPokeCenter1FPharmacistText:
-	text "Team Rocket's"
-	line "hideout is in the"
+	text "Team Rocket's hideout is in the"
+	line "basement of the Game Corner."
 
-	para "basement of the"
-	line "Game Corner."
+	para "Oh, wait. That was three"
+	line "years ago."
 
-	para "Oh, wait. That was"
-	line "three years ago."
-
-	para "I wonder what it's"
-	line "used for now?"
+	para "I wonder what it's used"
+	line "for now?"
 	done
 
 CeladonPokeCenter1FCooltrainerfText:
-	text "Erika is a master"
-	line "of grass #mon."
+	text "Erika is a master of grass"
+	line "#mon."
 
-	para "She'll make you"
-	line "pay if you don't"
-	cont "watch yourself."
+	para "She'll make you pay if you don't"
+	line "watch yourself."
 	done
 
 CeladonPokeCenter1FLassText:
-	text "Erika isn't just"
-	line "a Gym Leader."
+	text "Erika isn't just a Gym Leader."
 
-	para "She also lectures"
-	line "at the university."
+	para "She also lectures at the"
+	line "university."
 	done

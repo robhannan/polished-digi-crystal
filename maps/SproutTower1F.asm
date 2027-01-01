@@ -33,41 +33,34 @@ SproutTower1FGrannyScript:
 	iftrue_jumptextfaceplayer .MetricText
 	jumpthistextfaceplayer
 
-	text "A Lalamon over"
-	line "100 feet tall…"
+	text "A Lalamon over 100 feet tall…"
 
-	para "People say that it"
-	line "became the center"
-	cont "pillar here."
+	para "People say that it became the"
+	line "center pillar here."
 	done
 
 .MetricText:
-	text "A Lalamon over"
-	line "30 meters tall…"
+	text "A Lalamon over 30 meters tall…"
 
-	para "People say that it"
-	line "became the center"
-	cont "pillar here."
+	para "People say that it became the"
+	line "center pillar here."
 	done
 
 GenericTrainerSageChow:
 	generictrainer SAGE, CHOW, EVENT_BEAT_SAGE_CHOW, SageChowSeenText, SageChowBeatenText
 
-	text "All living beings"
-	line "coexist through"
-	cont "cooperation."
+	text "All living beings coexist"
+	line "through cooperation."
 
-	para "We must always be"
-	line "thankful for this."
+	para "We must always be thankful"
+	line "for this."
 	done
 
 SageChowSeenText:
-	text "We stand guard in"
-	line "this tower."
+	text "We stand guard in this tower."
 
-	para "Here, we express"
-	line "our gratitude to"
-	cont "honor all #mon."
+	para "Here, we express our gratitude"
+	line "to honor all #mon."
 	done
 
 SageChowBeatenText:
@@ -75,32 +68,25 @@ SageChowBeatenText:
 	done
 
 SproutTower1FSage1Text:
-	text "Only if you reach"
-	line "the top will you"
-	cont "obtain a TM."
+	text "Only if you reach the top will"
+	line "you obtain a TM."
 	done
 
 SproutTower1FSage2Text:
-	text "Sprout Tower was"
-	line "built long ago"
-
-	para "as a place for"
-	line "#mon training."
+	text "Sprout Tower was built long ago"
+	line "as a place for #mon training."
 	done
 
 SproutTower1FTeacherText:
-	text "See the pillar"
-	line "shaking?"
+	text "See the pillar shaking?"
 
-	para "People are train-"
-	line "ing upstairs."
+	para "People are training upstairs."
 	done
 
 SproutTower1FStatueText:
 	text "A #mon statue…"
 
-	para "It looks very"
-	line "distinguished."
+	para "It looks very distinguished."
 	done
 
 KimonoGirlMakoScript:
@@ -135,55 +121,44 @@ KimonoGirlMakoScript:
 	jumpthisopenedtext
 
 .OutroText:
-	text "We Kimono Girls"
-	line "dance, but we also"
-	cont "battle."
+	text "We Kimono Girls dance, but we"
+	line "also battle."
 	done
 
 .IntroText:
 	text "Hello, trainer."
 
-	para "I am a Kimono"
-	line "Girl."
+	para "I am a Kimono Girl."
 
-	para "I journeyed here"
-	line "from Ecruteak"
+	para "I journeyed here from Ecruteak"
+	line "City, through forest and cavern,"
 
-	para "City, through for-"
-	line "est and cavern,"
+	para "to train in this tower."
 
-	para "to train in this"
-	line "tower."
+	para "Have you met my five dancing"
+	line "cousins in Ecruteak?"
 
-	para "Have you met my"
-	line "five dancing cou-"
-	cont "sins in Ecruteak?"
-
-	para "Come back and"
-	line "tell me if you do!"
+	para "Come back and tell me if"
+	line "you do!"
 	done
 
 .SeenText:
 	text "Me oh my…"
-	line "You defeated my"
 
-	para "five dancing"
+	para "You defeated my five dancing"
 	line "cousins?"
 
-	para "Then allow me to"
-	line "challenge you and"
-	cont "your #mon!"
+	para "Then allow me to challenge you"
+	line "and your #mon!"
 	done
 
 .BeatenText:
-	text "Oh, you are"
-	line "truly strong…"
+	text "Oh, you are truly strong…"
 	done
 
 .AfterText:
-	text "Excellent fighting"
-	line "spirit!"
+	text "Excellent fighting spirit!"
 
-	para "You will know what"
-	line "to do with this!"
+	para "You will know what to do"
+	line "with this!"
 	done

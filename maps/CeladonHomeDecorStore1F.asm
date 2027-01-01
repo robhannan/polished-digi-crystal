@@ -24,22 +24,19 @@ CeladonHomeDecorStore1F_MapScriptHeader:
 CeladonHomeDecorStore1FBulbasaurDollScript:
 	jumpthistext
 
-	text "It's a cute"
-	line "Nyokomon doll!"
+	text "It's a cute Nyokomon doll!"
 	done
 
 CeladonHomeDecorStore1FCharmanderDollScript:
 	jumpthistext
 
-	text "It's a tough"
-	line "Guilmon doll!"
+	text "It's a tough Guilmon doll!"
 	done
 
 CeladonHomeDecorStore1FSquirtleDollScript:
 	jumpthistext
 
-	text "It's a cool"
-	line "Garurumon doll!"
+	text "It's a cool Garurumon doll!"
 	done
 
 CeladonHomeDecorStore1FClerkScript:
@@ -126,66 +123,55 @@ CeladonHomeDecorStore1FClerkScript:
 	db "Cancel@"
 
 CeladonHomeDecorStore1FReceptionistText:
-	text "Hello! Welcome to"
-	line "Celadon Dept."
-	cont "Store Home Decor!"
+	text "Hello! Welcome to Celadon Dept."
+	line "Store Home Decor!"
 
-	para "The directory is"
-	line "on the wall."
+	para "The directory is on the wall."
 	done
 
 CeladonHomeDecorStore1FClerkText:
-	text "Welcome! Would you"
-	line "like a doll as a"
-	cont "Celadon souvenir?"
+	text "Welcome! Would you like a doll"
+	line "as a Celadon souvenir?"
 	done
 
 BoughtBulbasaurDollText:
-	text "<PLAYER> bought"
-	line "Nyokomon Doll."
+	text "<PLAYER> bought Nyokomon Doll."
 	done
 
 BulbasaurDollSentText:
-	text "Nyokomon Doll"
-	line "was sent home."
+	text "Nyokomon Doll was sent home."
 	done
 
 BoughtCharmanderDollText:
-	text "<PLAYER> bought"
-	line "Guilmon Doll."
+	text "<PLAYER> bought Guilmon Doll."
 	done
 
 CharmanderDollSentText:
-	text "Guilmon Doll"
-	line "was sent home."
+	text "Guilmon Doll was sent home."
 	done
 
 BoughtSquirtleDollText:
-	text "<PLAYER> bought"
-	line "Garurumon Doll."
+	text "<PLAYER> bought Garurumon"
+	line "Doll."
 	done
 
 SquirtleDollSentText:
-	text "Garurumon Doll"
-	line "was sent home."
+	text "Garurumon Doll was sent home."
 	done
 
 CeladonHomeDecorStore1FNoMoneyText:
-	text "You can't afford"
-	line "that!"
+	text "You can't afford that!"
 	done
 
 CeladonHomeDecorStore1FAlreadyBoughtText:
-	text "You already have"
-	line "that!"
+	text "You already have that!"
 	done
 
 CeladonHomeDecorStore1FCooltrainerfText:
-	text "This new wing"
-	line "feels more upscale"
+	text "This new wing feels more"
+	line "upscale"
 
-	para "than the main"
-	line "Dept.Store."
+	para "than the main Dept.Store."
 	done
 
 CeladonHomeDecorStore1FDirectoryText:

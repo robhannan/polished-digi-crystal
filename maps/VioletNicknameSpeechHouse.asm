@@ -23,29 +23,25 @@ VioletNicknameSpeechHouseBirdScript:
 	end
 
 VioletNicknameSpeechHouseTeacherText:
-	text "She uses the names"
-	line "of her favorite"
-	cont "things to eat."
+	text "She uses the names of her"
+	line "favorite things to eat."
 
-	para "For the nicknames"
-	line "she gives to her"
-	cont "#mon, I mean."
+	para "For the nicknames she gives to"
+	line "her #mon, I mean."
 	done
 
 VioletNicknameSpeechHouseLassText:
-	text "I call my Eevee"
-	line "Strawberry!"
+	text "I call my Eevee Strawberry!"
 	done
 
 VioletNicknameSpeechHouseGrampsText:
-	text "The Zephyr Badge"
-	line "is named after an"
+	text "The Zephyr Badge is named"
+	line "after an ancient god"
 
-	para "ancient god of the"
-	line "west wind."
+	para "of the west wind."
 
-	para "Very fitting for a"
-	line "Flying-type Gym."
+	para "Very fitting for a Flying-type"
+	line "Gym."
 	done
 
 VioletNicknameSpeechHouseBirdText:

@@ -18,34 +18,24 @@ BlackthornMart_MapScriptHeader:
 	object_event 11,  3, SPRITE_POKEMANIAC, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, 0, OBJECTTYPE_COMMAND, jumptextfaceplayer, BlackthornMartSuperNerdText, -1
 
 BlackthornMartCooltrainermText:
-	text "You can't buy Max"
-	line "Revive, but it"
+	text "You can't buy Max Revive, but it"
+	line "fully restores a fainted #mon."
 
-	para "fully restores a"
-	line "fainted #mon."
-
-	para "Beware--it won't"
-	line "restore PP, the"
-
-	para "Power Points"
-	line "needed for moves."
+	para "Beware--it won't restore PP, the"
+	line "Power Points needed for moves."
 	done
 
 BlackthornMartBlackbeltText:
-	text "Max Repel keeps"
-	line "weak #mon away"
-	cont "from you."
+	text "Max Repel keeps weak #mon"
+	line "away from you."
 
-	para "It's the longest"
-	line "lasting of the"
-	cont "Repel sprays."
+	para "It's the longest lasting of the"
+	line "Repel sprays."
 	done
 
 BlackthornMartSuperNerdText:
-	text "The towns in Johto"
-	line "are all named"
-	cont "after plants."
+	text "The towns in Johto are all"
+	line "named after plants."
 
-	para "Did you ever"
-	line "notice?"
+	para "Did you ever notice?"
 	done

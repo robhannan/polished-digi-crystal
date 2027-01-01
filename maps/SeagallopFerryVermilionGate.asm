@@ -51,8 +51,8 @@ SeagallopFerryVermilionGateSailorScript:
 	iftruefwd .use_old_sea_map
 	jumpthisopenedtext
 
-	text "I'm sorry, you don't"
-	line "have a ticket."
+	text "I'm sorry, you don't have"
+	line "a ticket."
 	done
 
 .have_orangeticket
@@ -225,61 +225,51 @@ SeagallopFerryVermilionGateSailorArrive2MovementData:
 	step_end
 
 SeagallopFerryWelcomeText:
-	text "Welcome aboard the"
-	line "Seagallop Ferry!"
+	text "Welcome aboard the Seagallop"
+	line "Ferry!"
 	done
 
 SeagallopFerryGiveOrangeTicketText:
-	text "The man who just"
-	line "left said he didn't"
+	text "The man who just left said he"
+	line "didn't need this ticket."
 
-	para "need this ticket."
-	line "You can have it."
+	para "You can have it."
 	done
 
 
 SeagallopFerryOrangeTicketQuestionText:
-	text "That OrangeTicket"
-	line "is for a ride to"
-	cont "Shamouti Island."
+	text "That OrangeTicket is for a ride"
+	line "to Shamouti Island."
 
-	para "We'll be happy to"
-	line "take you there"
-	cont "any time."
+	para "We'll be happy to take you there"
+	line "any time."
 	done
 
 SeagallopFerryMysticTicketQuestionText:
-	text "Oh! That's a"
-	line "MysticTicket!"
-	cont "Now that is rare."
+	text "Oh! That's a MysticTicket!"
+	line "Now that is rare."
 
-	para "We'll be happy to"
-	line "take you to Navel"
-	cont "Rock any time."
+	para "We'll be happy to take you to"
+	line "Navel Rock any time."
 	done
 
 SeagallopFerryOldSeaMapQuestionText:
-	text "Oh! That Old Sea"
-	line "Map you have…"
+	text "Oh! That Old Sea Map you have…"
 
-	para "It looks like a"
-	line "faraway island."
+	para "It looks like a faraway island."
 
-	para "We'll be happy to"
-	line "take you there"
-	cont "any time."
+	para "We'll be happy to take you there"
+	line "any time."
 	done
 
 SeagallopFerryWhichTicketText:
-	text "Do you have a"
-	line "ticket?"
+	text "Do you have a ticket?"
 	done
 
 SeagallopFerryDepartureText:
 	text "All right!"
 
-	para "All aboard the"
-	line "Seagallop Ferry!"
+	para "All aboard the Seagallop Ferry!"
 	done
 
 SeagallopFerryVermilionCityRefusedText:

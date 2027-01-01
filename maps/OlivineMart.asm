@@ -17,24 +17,19 @@ OlivineMart_MapScriptHeader:
 	object_event  1,  6, SPRITE_CUTE_GIRL, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, PAL_NPC_RED, OBJECTTYPE_COMMAND, jumptextfaceplayer, OlivineMartLassText, -1
 
 OlivineMartCooltrainerFText:
-	text "Do your #mon"
-	line "already know the"
+	text "Do your #mon already know"
+	line "the move"
 
-	para "move for carrying"
-	line "people on water?"
+	para "for carrying people on water?"
 	done
 
 OlivineMartLassText:
-	text "My Stingmon came"
-	line "from my boyfriend"
-	cont "overseas."
+	text "My Stingmon came from my"
+	line "boyfriend overseas."
 
-	para "It carried some"
-	line "Mail from him."
+	para "It carried some Mail from him."
 
-	para "Want to know what"
-	line "it says?"
+	para "Want to know what it says?"
 
-	para "Let's see… Nope!"
-	line "It's a secret!"
+	para "Let's see… Nope! It's a secret!"
 	done

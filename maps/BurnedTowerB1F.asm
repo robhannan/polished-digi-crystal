@@ -182,44 +182,33 @@ BurnedTowerB1FEusineMovement1:
 	step_end
 
 BurnedTowerB1FEusineText:
-	text "Eusine: I dug a"
-	line "hole here, too…"
+	text "Eusine: I dug a hole here, too…"
 
 	para "I was shocked!"
 
-	para "Baihumon raced by"
-	line "like a blur, right"
+	para "Baihumon raced by like a blur,"
+	line "right in front of my eyes!"
 
-	para "in front of my"
-	line "eyes!"
+	para "For ten years I chased"
+	line "Baihumon,"
 
-	para "For ten years I"
-	line "chased Baihumon,"
-
-	para "and I finally got"
-	line "to see it."
+	para "and I finally got to see it."
 
 	para "I'm all choked up!"
 
-	para "<PLAYER>, I owe"
-	line "this all to you!"
+	para "<PLAYER>, I owe this all to you!"
 
 	para "Thank you!"
 
-	para "I heard that the"
-	line "legendary #mon"
+	para "I heard that the legendary"
+	line "#mon of Ecruteak test chosen"
 
-	para "of Ecruteak test"
-	line "chosen humans by"
-
-	para "allowing them to"
+	para "humans by allowing them to"
 	line "get close."
 
-	para "I'm going to track"
-	line "Baihumon."
+	para "I'm going to track Baihumon."
 
-	para "<PLAYER>, let's"
-	line "meet again!"
+	para "<PLAYER>, let's meet again!"
 
 	para "Farewell!"
 	done

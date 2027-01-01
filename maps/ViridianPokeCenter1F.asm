@@ -25,15 +25,12 @@ PokemonJournalBlueScript:
 
 	text "#mon Journal"
 
-	para "Special Feature:"
-	line "Leader Blue!"
+	para "Special Feature: Leader Blue!"
 
-	para "Blue supposedly"
-	line "visits his cher-"
-	cont "ished #mon"
+	para "Blue supposedly visits his"
+	line "cherished #mon every year"
 
-	para "every year in the"
-	line "House of Souls."
+	para "in the House of Souls."
 	done
 
 ViridianPokeCenter1FCooltrainermScript:
@@ -41,33 +38,28 @@ ViridianPokeCenter1FCooltrainermScript:
 	iftrue_jumptextfaceplayer .BlueText
 	jumpthistextfaceplayer
 
-	text "Where in the world"
-	line "is Viridian's Gym"
+	text "Where in the world is Viridian's"
+	line "Gym Leader?"
 
-	para "Leader? I wanted"
-	line "to challenge him."
+	para "I wanted to challenge him."
 	done
 
 .BlueText:
-	text "There are strong"
-	line "Gym Trainers at"
-	cont "the Viridian Gym."
+	text "There are strong Gym Trainers"
+	line "at the Viridian Gym."
 
-	para "Someday I'm going"
-	line "to join them!"
+	para "Someday I'm going to join them!"
 	done
 
 ViridianPokeCenter1FCooltrainerfText:
-	text "I heard that the"
-	line "Gym in Cinnabar is"
-	cont "gone."
+	text "I heard that the Gym in"
+	line "Cinnabar is gone."
 
-	para "I wonder what be-"
-	line "came of Blaine,"
-	cont "the Gym Leader."
+	para "I wonder what became of Blaine,"
+	line "the Gym Leader."
 	done
 
 ViridianPokeCenter1FBugCatcherText:
-	text "My dream is to be-"
-	line "come a Gym Leader."
+	text "My dream is to become a"
+	line "Gym Leader."
 	done

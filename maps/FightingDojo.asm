@@ -174,12 +174,11 @@ FightingDojoBlackBelt:
 
 	text "Hello!"
 
-	para "Karate King, the"
-	line "Fighting Dojo's"
+	para "Karate King, the Fighting"
+	line "Dojo's master,"
 
-	para "master, is in a"
-	line "cave in Johto for"
-	cont "training."
+	para "is in a cave in Johto for"
+	line "training."
 	done
 
 MapFightingDojoSignpost2Script:
@@ -234,8 +233,7 @@ MapFightingDojoSignpost2Script:
 	iftruefwd .saturday_agatha
 	jumpthisopenedtext
 
-	text "Saturday: Whitney,"
-	line "Chuck, ???"
+	text "Saturday: Whitney, Chuck, ???"
 	done
 .saturday_agatha
 	jumpthisopenedtext
@@ -245,25 +243,20 @@ MapFightingDojoSignpost2Script:
 	done
 
 BlackBeltText_ExplainsRematches:
-	text "Gym Leaders from"
-	line "Kanto and Johto"
+	text "Gym Leaders from Kanto and"
+	line "Johto come"
 
-	para "come to this"
-	line "Fighting Dojo"
-	cont "to train."
+	para "to this Fighting Dojo to train."
 
-	para "You should join"
-	line "them!"
+	para "You should join them!"
 	done
 
 FightingDojoSign1Text:
-	text "What goes around"
-	line "comes around!"
+	text "What goes around comes around!"
 	done
 
 FightingDojoSign2Text:
-	text "Enemies on every"
-	line "side!"
+	text "Enemies on every side!"
 	done
 
 MACRO rematch_script
@@ -372,148 +365,117 @@ FightingDojoRematch3Script:
 	rematch_script Agatha, AGATHA, 3
 
 BrockText_Greeting:
-	text "I like Rock-type"
-	line "#mon best."
+	text "I like Rock-type #mon best."
 
-	para "They're solid and"
-	line "rough, yet brittle"
-	cont "at the same time."
+	para "They're solid and rough, yet"
+	line "brittle at the same time."
 
-	para "You'll see how"
-	line "much stronger my"
-
-	para "rock #mon have"
-	line "become!"
+	para "You'll see how much stronger my"
+	line "rock #mon have become!"
 	done
 
 MistyText_Greeting:
-	text "I've heard a lot"
-	line "of good things"
+	text "I've heard a lot of good things"
+	line "about you since our last battle."
 
-	para "about you since"
-	line "our last battle."
-
-	para "Let me test how"
-	line "good you are!"
+	para "Let me test how good you are!"
 	done
 
 SurgeText_Greeting:
-	text "I can feel great"
-	line "electric power"
+	text "I can feel great electric"
+	line "power around"
 
-	para "around the Magnet"
-	line "Train station!"
+	para "the Magnet Train station!"
 
-	para "I'm psyched for"
-	line "an electrifying"
-	cont "battle!"
+	para "I'm psyched for an electrifying"
+	line "battle!"
 	done
 
 ErikaText_Greeting:
-	text "Good to see you"
-	line "again!"
+	text "Good to see you again!"
 
 	para "How are you?"
 
-	para "This place doesn't"
-	line "really suit me,"
-	cont "but…"
+	para "This place doesn't really suit"
+	line "me, but…"
 
-	para "let's ignore that"
-	line "and battle!"
+	para "let's ignore that and battle!"
 	done
 
 JanineText_Greeting:
-	text "I can't use my"
-	line "ninja technique,"
-
-	para "but I won't let"
-	line "you win!"
+	text "I can't use my ninja technique,"
+	line "but I won't let you win!"
 	done
 
 SabrinaText_Greeting:
-	text "I knew you'd come"
-	line "battle me again."
+	text "I knew you'd come battle"
+	line "me again."
 
 	para "I had a feeling."
 	done
 
 BlaineText_Greeting:
-	text "My Gym is still"
-	line "gone, so let's"
-
-	para "hold our rematch"
-	line "right here!"
+	text "My Gym is still gone, so let's"
+	line "hold our rematch right here!"
 	done
 
 BlueText_Greeting:
-	text "Good! You're"
-	line "here too."
+	text "Good! You're here too."
 
-	para "Thanks for coming"
-	line "to lose to me!"
+	para "Thanks for coming to lose"
+	line "to me!"
 	done
 
 FalknerText_Greeting:
-	text "I'm in top form"
-	line "today."
+	text "I'm in top form today."
 
-	para "It's a pleasure to"
-	line "be able to battle"
-	cont "you again!"
+	para "It's a pleasure to be able to"
+	line "battle you again!"
 	done
 
 BugsyText_Greeting:
-	text "Good to see you"
-	line "again! Behold my"
-	cont "bug research!"
+	text "Good to see you again! Behold"
+	line "my bug research!"
 	done
 
 WhitneyText_Greeting:
 	text "Hi, <PLAYER>!"
-	line "Since we're both"
 
-	para "here, let's have"
+	para "Since we're both here, let's have"
 	line "a battle!"
 
 	para "Are you ready?"
 	done
 
 MortyText_Greeting:
-	text "The legendary"
-	line "#mon did not"
-	cont "choose me…"
+	text "The legendary #mon did not"
+	line "choose me…"
 
-	para "But that does not"
-	line "mean I have lost"
+	para "But that does not mean I have"
+	line "lost out on my future."
 
-	para "out on my future."
-	line "Let's battle!"
+	para "Let's battle!"
 	done
 
 ChuckText_Greeting:
 	text "There you are!"
 
-	para "Taste my 24-hour"
-	line "training!"
+	para "Taste my 24-hour training!"
 	done
 
 JasmineText_Greeting:
-	text "Hello, <PLAYER>…"
-	line "How are you?"
-	cont "I'm doing well…"
+	text "Hello, <PLAYER>… How are you?"
+	line "I'm doing well…"
 
-	para "Anyway, are you"
-	line "prepared to"
-	cont "battle me again?"
+	para "Anyway, are you prepared to"
+	line "battle me again?"
 	done
 
 PryceText_Greeting:
 	text "No need for words."
-	line "A #mon battle"
 
-	para "is the way for us"
-	line "to communicate."
+	para "A #mon battle is the way for"
+	line "us to communicate."
 	done
 
 ClairText_Greeting:
@@ -523,34 +485,22 @@ ClairText_Greeting:
 	done
 
 PalmerText_Greeting:
-	text "So, you've come"
-	line "this far!"
+	text "So, you've come this far!"
 
-	para "As the Tower"
-	line "Tycoon, I'll have"
+	para "As the Tower Tycoon, I'll have"
+	line "to give you my best effort."
 
-	para "to give you my"
-	line "best effort."
+	para "That's how the best trainers"
+	line "show respect to each other."
 
-	para "That's how the best"
-	line "trainers show"
-
-	para "respect to each"
-	line "other."
-
-	para "By battling all-"
-	line "out as dedicated"
-
-	para "students of"
-	line "#mon!"
+	para "By battling all-out as dedicated"
+	line "students of #mon!"
 	done
 
 LoreleiText_Greeting:
-	text "Hello again,"
-	line "<PLAYER>."
+	text "Hello again, <PLAYER>."
 
-	para "We're on my home"
-	line "ground now."
+	para "We're on my home ground now."
 
 	para "I won't lose!"
 	done
@@ -558,32 +508,22 @@ LoreleiText_Greeting:
 AgathaText_Greeting:
 	text "Hello, child."
 
-	para "You're still"
-	line "filling a Digivice"
+	para "You're still filling a Digivice for"
+	line "that old duff Oak?"
 
-	para "for that old duff"
-	line "Oak?"
+	para "#mon are for battling!"
 
-	para "#mon are for"
-	line "battling!"
-
-	para "Show me your"
-	line "real talent"
-	cont "as a trainer!"
+	para "Show me your real talent as"
+	line "a trainer!"
 	done
 
 WalkerText_Greeting:
-	text "Hey there,"
-	line "<PLAYER>!"
+	text "Hey there, <PLAYER>!"
 
-	para "Seems like I just"
-	line "missed my son"
+	para "Seems like I just missed my son"
+	line "Falkner here earlier…"
 
-	para "Falkner here"
-	line "earlier…"
-
-	para "How about if we"
-	line "battle instead?"
+	para "How about if we battle instead?"
 	done
 
 YellowText_Greeting:
@@ -591,104 +531,87 @@ YellowText_Greeting:
 
 	para "Let me see…"
 
-	para "Yes! You still"
-	line "take good care of"
-	cont "your #mon!"
+	para "Yes! You still take good care of"
+	line "your #mon!"
 
-	para "You've gotten"
-	line "stronger, but so"
-	cont "have I!"
+	para "You've gotten stronger, but so"
+	line "have I!"
 	done
 
 BrockText_WinLoss:
 	text "I've lost again…"
 
-	para "You aren't adven-"
-	line "turing around"
-	cont "for nothing!"
+	para "You aren't adventuring around"
+	line "for nothing!"
 	done
 
 MistyText_WinLoss:
-	text "Wow! You're"
-	line "getting stronger"
-	cont "by the battle!"
+	text "Wow! You're getting stronger by"
+	line "the battle!"
 	done
 
 SurgeText_WinLoss:
-	text "You're very"
-	line "strong!"
+	text "You're very strong!"
 
-	para "But I'll repay my"
-	line "debt someday!"
+	para "But I'll repay my debt someday!"
 	done
 
 ErikaText_WinLoss:
-	text "You have grown"
-	line "even stronger…"
+	text "You have grown even stronger…"
 	done
 
 JanineText_WinLoss:
-	text "I lost today, but"
-	line "I'll win next time!"
+	text "I lost today, but I'll win"
+	line "next time!"
 	done
 
 SabrinaText_WinLoss:
-	text "I know… we will"
-	line "meet again some-"
-	cont "time."
+	text "I know… we will meet again"
+	line "sometime."
 	done
 
 BlaineText_WinLoss:
-	text "Waaah! I've burned"
-	line "out again!"
+	text "Waaah! I've burned out again!"
 	done
 
 BlueText_WinLoss:
-	text "Just as I"
-	line "expected!"
+	text "Just as I expected!"
 
-	para "No wonder you've"
-	line "become the"
-	cont "Champion…"
+	para "No wonder you've become"
+	line "the Champion…"
 	done
 
 FalknerText_WinLoss:
-	text "Mmm… It's still a"
-	line "long way to become"
-	cont "the best trainer…"
+	text "Mmm… It's still a long way to"
+	line "become the best trainer…"
 	done
 
 BugsyText_WinLoss:
-	text "You must have"
-	line "studied a lot"
-	cont "about #mon!"
+	text "You must have studied a lot"
+	line "about #mon!"
 	done
 
 WhitneyText_WinLoss:
-	text "You really are"
-	line "strong!"
+	text "You really are strong!"
 
-	para "But I won't lose"
-	line "next time!"
+	para "But I won't lose next time!"
 	done
 
 MortyText_WinLoss:
 	text "I've lost again…"
-	line "You have something"
 
-	para "more than just"
-	line "strength."
+	para "You have something more than"
+	line "just strength."
 	done
 
 ChuckText_WinLoss:
 	text "Wahaha!"
-	line "A battle with you"
-	cont "is never boring!"
+	line "A battle with you is never"
+	cont "boring!"
 	done
 
 JasmineText_WinLoss:
-	text "True to your"
-	line "reputation…"
+	text "True to your reputation…"
 	done
 
 PryceText_WinLoss:
@@ -699,14 +622,12 @@ ClairText_WinLoss:
 	text "Way to go."
 	line "…"
 
-	para "Now give it"
-	line "your all!"
+	para "Now give it your all!"
 	done
 
 PalmerText_WinLoss:
-	text "Bravo! I feel"
-	line "inspired in my"
-	cont "heart!"
+	text "Bravo! I feel inspired in"
+	line "my heart!"
 	done
 
 LoreleiText_WinLoss:
@@ -718,8 +639,7 @@ AgathaText_WinLoss:
 	done
 
 WalkerText_WinLoss:
-	text "I was no match"
-	line "for you!"
+	text "I was no match for you!"
 	done
 
 YellowText_WinLoss:
@@ -747,61 +667,50 @@ LoreleiText_Done:
 AgathaText_Done:
 WalkerText_Done:
 YellowText_Done:
-	text "I'm done battling"
-	line "for today."
+	text "I'm done battling for today."
 	done
 
 FightingDojoScheduleQuestionText:
-	text "It's a training"
-	line "schedule! Read it?"
+	text "It's a training schedule!"
+	line "Read it?"
 	done
 
 FightingDojoScheduleSundayText:
-	text "Sunday: Jasmine,"
-	line "Erika, Sabrina"
+	text "Sunday: Jasmine, Erika, Sabrina"
 	done
 
 FightingDojoScheduleMondayText:
-	text "Monday: Falkner,"
-	line "Janine, ???"
+	text "Monday: Falkner, Janine, ???"
 	done
 
 FightingDojoScheduleMondayWalkerText:
-	text "Monday: Falkner,"
-	line "Janine, Walker"
+	text "Monday: Falkner, Janine, Walker"
 	done
 
 FightingDojoScheduleTuesdayText:
-	text "Tuesday: Pryce,"
-	line "Blaine, ???"
+	text "Tuesday: Pryce, Blaine, ???"
 	done
 
 FightingDojoScheduleTuesdayLoreleiText:
-	text "Tuesday: Pryce,"
-	line "Blaine, Lorelei"
+	text "Tuesday: Pryce, Blaine, Lorelei"
 	done
 
 FightingDojoScheduleWednesdayText:
-	text "Wednesday: Brock,"
-	line "Misty, Blue"
+	text "Wednesday: Brock, Misty, Blue"
 	done
 
 FightingDojoScheduleThursdayText:
-	text "Thursday: Bugsy,"
-	line "???, Morty"
+	text "Thursday: Bugsy, ???, Morty"
 	done
 
 FightingDojoScheduleThursdayPalmerText:
-	text "Thursday: Bugsy,"
-	line "Palmer, Morty"
+	text "Thursday: Bugsy, Palmer, Morty"
 	done
 
 FightingDojoScheduleFridayText:
-	text "Friday: Lt.Surge,"
-	line "???, Clair"
+	text "Friday: Lt.Surge, ???, Clair"
 	done
 
 FightingDojoScheduleFridayYellowText:
-	text "Friday: Lt.Surge,"
-	line "Yellow, Clair"
+	text "Friday: Lt.Surge, Yellow, Clair"
 	done

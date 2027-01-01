@@ -143,55 +143,44 @@ CeladonUniversityHyperTestRoomWestwoodScript:
 	playsound SFX_WRONG
 	jumpthisopenedtext
 
-	text "I'm sorry, that's"
-	line "incorrect!"
+	text "I'm sorry, that's incorrect!"
 
-	para "You may try and"
-	line "retake the Hyper"
-	cont "Test tomorrow."
+	para "You may try and retake the"
+	line "Hyper Test tomorrow."
 	done
 
 .GreetingText:
-	text "Prof.Westwood?"
-	line "That would be me."
+	text "Prof.Westwood? That would"
+	line "be me."
 	done
 
 .IntroText:
-	text "A researcher"
-	line "extraordinaire!"
+	text "A researcher extraordinaire!"
 
-	para "My findings are"
-	line "second to none."
+	para "My findings are second to none."
 
-	para "No doubt I'll win"
-	line "a commendation"
-	cont "before long…"
+	para "No doubt I'll win a commendation"
+	line "before long…"
 	done
 
 .QuestionText:
-	text "Ahem. What was"
-	line "that?"
+	text "Ahem. What was that?"
 
-	para "You came to take"
-	line "the Celadon Univ-"
-	cont "ersity Hyper Test?"
+	para "You came to take the Celadon"
+	line "University Hyper Test?"
 	done
 
 .BeginText:
 	text "Excellent!"
 
-	para "The Hyper Test is"
-	line "a series of six"
-	cont "questions, testing"
+	para "The Hyper Test is a series of"
+	line "six questions,"
 
-	para "all of your senses"
+	para "testing all of your senses"
 	line "under pressure!"
 
-	para "If you pass, you'll"
-	line "receive a prize"
-
-	para "worthy of our"
-	line "university!"
+	para "If you pass, you'll receive a"
+	line "prize worthy of our university!"
 	done
 
 .CorrectText:
@@ -204,8 +193,8 @@ CeladonUniversityHyperTestRoomWestwoodScript:
 	done
 
 .Question1QuestionText:
-	text "What #mon's sil-"
-	line "houette is this?"
+	text "What #mon's silhouette"
+	line "is this?"
 	done
 
 .Question2IntroText:
@@ -214,8 +203,7 @@ CeladonUniversityHyperTestRoomWestwoodScript:
 	done
 
 .Question2QuestionText:
-	text "What #mon's cry"
-	line "is this?"
+	text "What #mon's cry is this?"
 	done
 
 .Question3IntroText:
@@ -223,8 +211,7 @@ CeladonUniversityHyperTestRoomWestwoodScript:
 	done
 
 .Question3QuestionText:
-	text "Which medicine"
-	line "tastes bitter?"
+	text "Which medicine tastes bitter?"
 	done
 
 .Question4IntroText:
@@ -232,8 +219,7 @@ CeladonUniversityHyperTestRoomWestwoodScript:
 	done
 
 .Question4QuestionText:
-	text "Which #mon"
-	line "has Dry Skin?"
+	text "Which #mon has Dry Skin?"
 	done
 
 .Question5IntroText:
@@ -241,8 +227,7 @@ CeladonUniversityHyperTestRoomWestwoodScript:
 	done
 
 .Question5QuestionText:
-	text "Which Berry"
-	line "smells blue?"
+	text "Which Berry smells blue?"
 	done
 
 .Question6IntroText:
@@ -251,51 +236,43 @@ CeladonUniversityHyperTestRoomWestwoodScript:
 	done
 
 .Question6QuestionText:
-	text "Who is the most"
-	line "accomplished"
-	cont "professor?"
+	text "Who is the most accomplished"
+	line "professor?"
 	done
 
 .CongratulationsText:
 	text "Congratulations!"
 
-	para "You passed the"
-	line "Hyper Test with"
-	cont "flying colors!"
+	para "You passed the Hyper Test with"
+	line "flying colors!"
 
-	para "Here's your prize--"
-	line "a uniquely bred"
+	para "Here's your prize--a uniquely"
+	line "bred Swimmon"
 
-	para "Swimmon that"
-	line "knows Dragon Rage!"
+	para "that knows Dragon Rage!"
 	done
 
 .TestOverText:
-	text "Our students have"
-	line "the tenacity of a"
+	text "Our students have the tenacity"
+	line "of a Swimmon struggling"
 
-	para "Swimmon strugg-"
-	line "ling to evolve."
-	cont "And so do you!"
+	para "to evolve. And so do you!"
 	done
 
 .PartyAndBoxFullText:
-	text "Oh no! Your party"
-	line "and Box are full…"
+	text "Oh no! Your party and Box"
+	line "are full…"
 	done
 
 .RefusedText:
-	text "Well, if you're"
-	line "certain."
+	text "Well, if you're certain."
 	done
 
 .AlreadyTookText:
-	text "But you already"
-	line "attempted the test"
-	cont "today!"
+	text "But you already attempted the"
+	line "test today!"
 
-	para "You may retake"
-	line "it tomorrow."
+	para "You may retake it tomorrow."
 	done
 
 
@@ -384,27 +361,24 @@ CeladonUniversityHyperTestRoomWestwoodScript:
 	db "Prof.Westwood@"
 
 CeladonUniversityHyperTestRoomScientistText:
-	text "The Hyper Test is"
-	line "a rite of passage"
+	text "The Hyper Test is a rite"
+	line "of passage"
 
-	para "for all Celadon"
-	line "University grad-"
-	cont "uates."
+	para "for all Celadon University"
+	line "graduates."
 
-	para "It tests all of"
-	line "their faculties to"
-	cont "the utmost!"
+	para "It tests all of their faculties to"
+	line "the utmost!"
 	done
 
 CeladonUniversityHyperTestRoomTwin1Text:
-	text "I'll pass the Hyper"
-	line "Test before you!"
+	text "I'll pass the Hyper Test"
+	line "before you!"
 	done
 
 CeladonUniversityHyperTestRoomTwin2Text:
-	text "No, I'll pass the"
-	line "Hyper Test before"
-	cont "you!"
+	text "No, I'll pass the Hyper Test"
+	line "before you!"
 	done
 
 CeladonUniversityHyperTestRoomMagikarpSign:
@@ -415,33 +389,27 @@ CeladonUniversityHyperTestRoomMagikarpSign:
 	closepokepic
 	jumpthistext
 
-	text "A Swimmon is"
-	line "swimming around."
+	text "A Swimmon is swimming around."
 	done
 
 CeladonUniversityHyperTestRoomBookshelf1Text:
-	text "This book has a"
-	line "bookmark in it."
+	text "This book has a bookmark in it."
 
-	para "Someone's not done"
-	line "with it yet!"
+	para "Someone's not done with it yet!"
 	done
 
 CeladonUniversityHyperTestRoomBookshelf2Text:
-	text "It's a copy of"
-	line "Nintendo Power!"
+	text "It's a copy of Nintendo Power!"
 
-	para "A Gatomon picture"
-	line "fills the front"
-	cont "cover."
+	para "A Gatomon picture fills the"
+	line "front cover."
 	done
 
 CeladonUniversityHyperTestRoomComputer:
 	jumpthistext
 
-	text "There's a file on"
-	line "the desktop named"
-	cont "questions.txt."
+	text "There's a file on the desktop"
+	line "named questions.txt."
 
 	para "Better not cheat!"
 	done

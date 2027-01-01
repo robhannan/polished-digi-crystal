@@ -81,72 +81,59 @@ KogaScript:
 .SeenText:
 	text "Fwahahahaha!"
 
-	para "I am Koga of the"
-	line "Elite Four."
+	para "I am Koga of the Elite Four."
 
-	para "I live in shadows,"
-	line "a ninja!"
+	para "I live in shadows, a ninja!"
 
-	para "My intricate style"
-	line "will confound and"
-	cont "destroy you!"
+	para "My intricate style will confound"
+	line "and destroy you!"
 
-	para "Confusion, sleep,"
-	line "poison…"
+	para "Confusion, sleep, poison…"
 
-	para "Prepare to be the"
-	line "victim of my sin-"
-	cont "ister technique!"
+	para "Prepare to be the victim of my"
+	line "sinister technique!"
 
 	para "Fwahahahaha!"
 
-	para "#mon is not"
-	line "merely about brute"
+	para "#mon is not merely about"
+	line "brute force--you"
 
-	para "force--you shall"
-	line "see soon enough!"
+	para "shall see soon enough!"
 	done
 
 .BeatenText:
 	text "Ah!"
-	line "You have proven"
-	cont "your worth!"
+	line "You have proven your worth!"
 	done
 
 .AfterText:
-	text "I subjected you to"
-	line "everything I could"
-	cont "muster."
+	text "I subjected you to everything I"
+	line "could muster."
 
-	para "But my efforts"
-	line "failed. I must"
-	cont "hone my skills."
+	para "But my efforts failed. I must"
+	line "hone my skills."
 
-	para "Go on to the next"
-	line "room, and put your"
-	cont "abilities to test!"
+	para "Go on to the next room, and put"
+	line "your abilities to test!"
 	done
 
 .SeenRematchText:
-	text "Your arrival is"
-	line "indeed impressive,"
-	cont "as is your look of"
-	cont "resolve."
+	text "Your arrival is indeed"
+	line "impressive, as is your look"
+	cont "of resolve."
 
 	para "Fwahahahaha!"
 
-	para "My skill will be"
-	line "hard to overcome!"
+	para "My skill will be hard to"
+	line "overcome!"
 
-	para "Let me show you"
-	line "what I mean!"
+	para "Let me show you what I mean!"
 	done
 
 .AfterRematchText:
-	text "Never have I met"
-	line "the likes of you."
+	text "Never have I met the likes"
+	line "of you."
 
-	para "I must devote"
-	line "myself to my"
-	cont "training."
+	para "I must devote myself to"
+	line "my training."
 	done

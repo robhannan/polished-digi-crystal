@@ -31,22 +31,18 @@ CeladonUniversityNursesOfficeNurseScript:
 
 CeladonUniversityNursesOfficeNurseText:
 	text "Come in, dear."
-	line "Are you feeling"
-	cont "well?"
+	line "Are you feeling well?"
 
-	para "Or are your #-"
-	line "mon tuckered out?"
+	para "Or are your #mon tuckered"
+	line "out?"
 
-	para "Please rest here"
-	line "for a while!"
+	para "Please rest here for a while!"
 	done
 
 CeladonUniversityNursesOfficeSignText:
-	text "A healthy #mon"
-	line "is a happy #-"
-	cont "mon!"
+	text "A healthy #mon is a"
+	line "happy #mon!"
 
-	para "Don't let your"
-	line "friends faint"
-	cont "during battle!"
+	para "Don't let your friends faint"
+	line "during battle!"
 	done

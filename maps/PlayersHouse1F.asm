@@ -105,37 +105,32 @@ MomEventScript:
 	end
 
 PlayersHouse1FFridgeText:
-	text "Let's see what's"
-	line "in the fridge…"
+	text "Let's see what's in the fridge…"
 
-	para "Fresh Water and"
-	line "tasty Lemonade!"
+	para "Fresh Water and tasty"
+	line "Lemonade!"
 	done
 
 PlayersHouse1FSinkText:
-	text "The sink is spot-"
-	line "less. Mom likes it"
-	cont "clean."
+	text "The sink is spotless. Mom likes"
+	line "it clean."
 	done
 
 PlayersHouse1FStoveText:
 	text "Mom's specialty!"
 
-	para "Cinnabar Volcano"
-	line "Burger!"
+	para "Cinnabar Volcano Burger!"
 	done
 
 PlayersHouse1FTVScript:
 	jumpthistext
 
-	text "There's a movie on"
-	line "TV: Stars dot the"
+	text "There's a movie on TV:"
 
-	para "sky as two boys"
+	para "Stars dot the sky as two boys"
 	line "ride on a train…"
 
-	para "I'd better get"
-	line "rolling too!"
+	para "I'd better get rolling too!"
 	done
 
 MomScript:
@@ -153,8 +148,7 @@ MomScript:
 	iftrue_jumpopenedtext MomErrandText
 	jumpthisopenedtext
 
-	text "Prof.Elm is wait-"
-	line "ing for you."
+	text "Prof.Elm is waiting for you."
 
 	para "Hurry up, baby!"
 	done
@@ -172,103 +166,78 @@ MomScript:
 
 MomIntroText:
 if DEF(DEBUG)
-	text "Don't forget to use"
-	line "your debug radio!"
+	text "Don't forget to use your"
+	line "debug radio!"
 	done
 else
 	text "Oh, <PLAYER>!"
 	line "You're awake."
 
-	para "Your friend Lyra"
-	line "was just here."
+	para "Your friend Lyra was just here."
 
-	para "She said that our"
-	line "neighbor, Prof."
+	para "She said that our neighbor,"
+	line "Prof. Elm, was looking for you."
 
-	para "Elm, was looking"
-	line "for you."
+	para "Oh! I almost forgot!"
 
-	para "Oh! I almost for-"
-	line "got! Your"
-
-	para "D-Terminal is back"
-	line "from the repair"
-	cont "shop."
+	para "Your D-Terminal is back from"
+	line "the repair shop."
 
 	para "Here you go!"
 	done
 endc
 
 MomPokegearText:
-	text "Your D-Terminal is"
-	line "essential if you"
+	text "Your D-Terminal is essential if"
+	line "you want to be a good trainer."
 
-	para "want to be a good"
-	line "trainer."
+	para "Oh, the day of the week"
+	line "isn't set."
 
-	para "Oh, the day of the"
-	line "week isn't set."
-
-	para "You mustn't forget"
-	line "that!"
+	para "You mustn't forget that!"
 	done
 
 MomDSTText:
-	text "Is it Daylight"
-	line "Saving Time now?"
+	text "Is it Daylight Saving Time now?"
 	done
 
 MomRunningShoesText:
-	text "Come home to"
-	line "adjust your clock"
+	text "Come home to adjust your clock"
+	line "for Daylight Saving Time."
 
-	para "for Daylight"
-	line "Saving Time."
-
-	para "By the way, do"
-	line "you know how to"
-
-	para "use your new"
-	line "Running Shoes?"
+	para "By the way, do you know how to"
+	line "use your new Running Shoes?"
 	done
 
 MomInstructionsText:
-	text "I'll read the"
-	line "instructions."
+	text "I'll read the instructions."
 
-	para "Just hold down the"
-	line "B Button to run,"
-	cont "indoors or out."
+	para "Just hold down the B Button to"
+	line "run, indoors or out."
 
-	para "Or use the Option"
-	line "to always run, and"
-	cont "hold B to walk."
+	para "Or use the Option to always"
+	line "run, and hold B to walk."
 	done
 
 MomOutroText:
-	text "Gee, aren't they"
-	line "convenient?"
+	text "Gee, aren't they convenient?"
 	done
 
 MomErrandText:
-	text "So, what was Prof."
-	line "Elm's errand?"
+	text "So, what was Prof. Elm's errand?"
 
 	para "…"
 
-	para "That does sound"
-	line "challenging."
+	para "That does sound challenging."
 
-	para "But, you should be"
-	line "proud that people"
-	cont "rely on you."
+	para "But, you should be proud that"
+	line "people rely on you."
 	done
 
 MomDoItText:
 	text "<PLAYER>, do it!"
 
-	para "I'm behind you all"
-	line "the way!"
+	para "I'm behind you all the way!"
 	done
 
 NeighborScript:
@@ -304,8 +273,7 @@ NeighborScript:
 	end
 
 .MornIntroText:
-	text "Good morning,"
-	line "<PLAYER>!"
+	text "Good morning, <PLAYER>!"
 
 	para "I'm visiting!"
 	done
@@ -316,22 +284,16 @@ NeighborScript:
 	done
 
 .NiteIntroText:
-	text "Good evening,"
-	line "<PLAYER>!"
+	text "Good evening, <PLAYER>!"
 
 	para "I'm visiting!"
 	done
 
 .NeighborText:
-	text "<PLAYER>, have you"
-	line "heard?"
+	text "<PLAYER>, have you heard?"
 
-	para "My daughter is"
-	line "adamant about"
+	para "My daughter is adamant about"
+	line "becoming Prof. Elm's assistant."
 
-	para "becoming Prof."
-	line "Elm's assistant."
-
-	para "She really loves"
-	line "#mon!"
+	para "She really loves #mon!"
 	done

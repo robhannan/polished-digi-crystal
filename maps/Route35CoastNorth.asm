@@ -23,32 +23,27 @@ Route35CoastNorth_MapScriptHeader:
 GenericTrainerLassRose:
 	generictrainer LASS, ROSE, EVENT_BEAT_LASS_ROSE, LassRoseSeenText, LassRoseBeatenText
 
-	text "You hurt my poor"
-	line "worldly #mon!"
+	text "You hurt my poor worldly"
+	line "#mon!"
 
-	para "I demand that you"
-	line "heal them at a"
-	cont "#mon Center!"
+	para "I demand that you heal them at"
+	line "a #mon Center!"
 	done
 
 LassRoseSeenText:
-	text "I collected these"
-	line "#mon from all"
-	cont "around the world!"
+	text "I collected these #mon from"
+	line "all around the world!"
 	done
 
 LassRoseBeatenText:
 	text "Oh no!"
-	line "I went around the"
-	cont "world for these!"
+	line "I went around the world"
+	cont "for these!"
 	done
 
 Route35CoastNorthAdvancedTipsSignText:
 	text "Advanced Tips!"
 
-	para "You can cast a"
-	line "fishing line even"
-
-	para "from a Surfing"
-	line "#mon's back!"
+	para "You can cast a fishing line even"
+	line "from a Surfing #mon's back!"
 	done

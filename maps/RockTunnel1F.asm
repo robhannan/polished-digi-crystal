@@ -27,9 +27,8 @@ RockTunnel1F_MapScriptHeader:
 GenericTrainerHikerSeamus:
 	generictrainer HIKER, SEAMUS, EVENT_BEAT_HIKER_SEAMUS, HikerSeamusSeenText, HikerSeamusBeatenText
 
-	text "Was Rock Tunnel"
-	line "always this much"
-	cont "of a trek?"
+	text "Was Rock Tunnel always this"
+	line "much of a trek?"
 	done
 
 HikerSeamusSeenText:
@@ -38,6 +37,5 @@ HikerSeamusSeenText:
 	done
 
 HikerSeamusBeatenText:
-	text "Where do you get"
-	line "your energy?"
+	text "Where do you get your energy?"
 	done

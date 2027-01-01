@@ -4,8 +4,7 @@ VanceMonHasBecomeTougherText:
 	text "'s"
 	line "become tougher."
 
-	para "We've achieved"
-	line "liftoff!"
+	para "We've achieved liftoff!"
 	done
 
 VanceDefeatedMonText:
@@ -14,20 +13,19 @@ VanceDefeatedMonText:
 	text_ram wStringBuffer4
 	text "!"
 
-	para "…Huh? You too?"
-	line "Isn't that great?"
+	para "…Huh? You too? Isn't that"
+	line "great?"
 	done
 
 VanceLostAMonText:
-	text "But get this, a"
-	line "wild "
+	text "But get this,"
+
+	para "a wild "
 	text_ram wStringBuffer4
+	text " just"
+	line "barely eluded us."
 
-	para "just barely eluded"
-	line "us."
-
-	para "I wanted to Fly"
-	line "after it…"
+	para "I wanted to Fly after it…"
 	done
 
 VanceBattleRematchText:
@@ -36,11 +34,10 @@ VanceBattleRematchText:
 	text_ram wStringBuffer5
 	text "."
 
-	para "You know, where I"
-	line "first met you?"
+	para "You know, where I first"
+	line "met you?"
 
-	para "Want to battle?"
-	line "I'll wait here."
+	para "Want to battle? I'll wait here."
 	done
 
 VanceHangUpText:
@@ -48,14 +45,12 @@ VanceHangUpText:
 	done
 
 VanceLookingForwardText:
-	text "I'll be looking"
-	line "forward to our"
-	cont "next battle!"
+	text "I'll be looking forward to our"
+	line "next battle!"
 	done
 
 VanceHurryHurryText:
-	text "Oh, <PLAYER>!"
-	line "Hurry, hurry!"
+	text "Oh, <PLAYER>! Hurry, hurry!"
 
 	para ""
 	text_ram wStringBuffer5

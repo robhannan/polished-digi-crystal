@@ -106,77 +106,59 @@ HallOfFameEnterScene:
 	step_end
 
 .LanceText1:
-	text "Lance: It's been a"
-	line "long time since I"
-	cont "last came here."
+	text "Lance: It's been a long time"
+	line "since I last came here."
 
-	para "This is where we"
-	line "honor the League"
+	para "This is where we honor the"
+	line "League Champions"
 
-	para "Champions for all"
-	line "eternity."
+	para "for all eternity."
 
-	para "Their courageous"
-	line "#mon are also"
-	cont "inducted."
+	para "Their courageous #mon are"
+	line "also inducted."
 	done
 
 .LanceTrophyText:
-	text "Take this as a"
-	line "memento of what"
-
-	para "you accomplished"
-	line "here today."
+	text "Take this as a memento of what"
+	line "you accomplished here today."
 	done
 
 .LanceText2:
-	text "Here today, we"
-	line "witnessed the rise"
+	text "Here today,"
 
-	para "of a new League"
-	line "Champion--a"
+	para "we witnessed the rise of a new"
+	line "League Champion--a trainer"
 
-	para "trainer who feels"
-	line "compassion for,"
+	para "who feels compassion for, and"
+	line "trust toward, all #mon."
 
-	para "and trust toward,"
-	line "all #mon."
+	para "A trainer who succeeded through"
+	line "perseverance and determination."
 
-	para "A trainer who"
-	line "succeeded through"
+	para "The new League Champion"
 
-	para "perseverance and"
-	line "determination."
-
-	para "The new League"
-	line "Champion who has"
-
-	para "all the makings"
+	para "who has all the makings"
 	line "of greatness!"
 
-	para "<PLAYER>, allow me"
-	line "to register you"
+	para "<PLAYER>,"
 
-	para "and your partners"
-	line "as Champions!"
+	para "allow me to register you and"
+	line "your partners as Champions!"
 	done
 
 .GoldTrophyText:
-	text "<PLAYER> received"
-	line "Gold Trophy."
+	text "<PLAYER> received Gold Trophy."
 	done
 
 .GoldTrophySentText:
-	text "Gold Trophy"
-	line "was sent home."
+	text "Gold Trophy was sent home."
 	done
 
 .SilverTrophyText:
-	text "<PLAYER> received"
-	line "Silver Trophy."
+	text "<PLAYER> received Silver"
+	line "Trophy."
 	done
 
 .SilverTrophySentText:
-	text "Silver Trophy"
-	line "was sent home."
+	text "Silver Trophy was sent home."
 	done

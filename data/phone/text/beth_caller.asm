@@ -1,6 +1,6 @@
 BethExhilaratingRideText:
-	text "Do you remember my"
-	line "sweet "
+	text "Do you remember my sweet"
+	line ""
 	text_ram wStringBuffer4
 	text "?"
 
@@ -9,67 +9,56 @@ BethExhilaratingRideText:
 	text " runs"
 	line "very fast."
 
-	para "It's exhilarating"
-	line "to ride on its"
-
-	para "back when it"
-	line "really gets going."
+	para "It's exhilarating to ride on its"
+	line "back when it really gets going."
 	done
 
 BethDefeatedMonText:
-	text "Oh, have you ever"
-	line "seen a "
+	text "Oh, have you ever seen a"
+	line ""
 	text_ram wStringBuffer4
-	cont "before?"
+	text " before?"
 
-	para "I just battled"
-	line "one…"
+	para "I just battled one…"
 
-	para "It was much faster"
-	line "than I expected."
+	para "It was much faster than"
+	line "I expected."
 
-	para "I was a little"
-	line "shocked."
+	para "I was a little shocked."
 
-	para "I still won, of"
-	line "course."
+	para "I still won, of course."
 	done
 
 BethLostAMonText:
-	text "Oh, I just saw a"
-	line "wild "
+	text "Oh, I just saw a wild"
+	line ""
 	text_ram wStringBuffer4
 	text "."
 
-	para "I was trying to"
-	line "catch it when I"
+	para "I was trying to catch it when"
+	line "I noticed"
 
-	para "noticed that I was"
-	line "all out of #"
-	cont "Balls."
+	para "that I was all out of # Balls."
 
-	para "If you don't check"
-	line "your items, you"
+	para "If you don't check your items,"
 
-	para "may run out at the"
+	para "you may run out at the"
 	line "worst time."
 
-	para "I hope you learn"
-	line "from my mistake."
+	para "I hope you learn from"
+	line "my mistake."
 	done
 
 BethBattleRematchText:
-	text "Do you want to"
-	line "battle? I'm going"
-	cont "to win this time!"
+	text "Do you want to battle? I'm going"
+	line "to win this time!"
 
-	para "I'll be waiting"
-	line "for you around"
-
-	para ""
+	para "I'll be waiting for you"
+	line "around "
 	text_ram wStringBuffer5
 	text "."
-	line "Look for me, OK?"
+
+	para "Look for me, OK?"
 	done
 
 BethHangUpText:
@@ -77,21 +66,18 @@ BethHangUpText:
 	done
 
 BethLetsBattleAgainSometimeText:
-	text "Let's battle again"
-	line "sometime!"
+	text "Let's battle again sometime!"
 	done
 
 BethReminderText:
 	text "Um… <PLAYER>?"
 	line "What's wrong?"
 
-	para "Did you forget our"
-	line "deal?"
+	para "Did you forget our deal?"
 
 	para ""
 	text_ram wStringBuffer5
 	text "."
 
-	para "That's where I'm"
-	line "waiting."
+	para "That's where I'm waiting."
 	done

@@ -26,14 +26,12 @@ PokemonJournalLoreleiScript:
 
 	text "#mon Journal"
 
-	para "Special Feature:"
-	line "Ex-Elite Lorelei!"
+	para "Special Feature: Ex-Elite Lorelei!"
 
-	para "Lorelei is said to"
-	line "have a complete"
+	para "Lorelei is said to have"
+	line "a complete"
 
-	para "collection of"
-	line "#mon dolls."
+	para "collection of #mon dolls."
 	done
 
 ShamoutiPokeCenter1FIvyScript:
@@ -54,11 +52,8 @@ ShamoutiPokeCenter1FIvyScript:
 	ifequalfwd $3, .Squirtle
 	jumpthisopenedtext
 
-	text "Ivy: Hm, I thought"
-	line "you'd be happy to"
-
-	para "raise a rare"
-	line "#mon…"
+	text "Ivy: Hm, I thought you'd be"
+	line "happy to raise a rare #mon…"
 	done
 
 .Bulbasaur:
@@ -110,88 +105,71 @@ ShamoutiPokeCenter1FIvyScript:
 	end
 
 .NoRoomText:
-	text "Alas, it seems"
-	line "there's no room in"
-	cont "either your party"
-	cont "or your Box…"
+	text "Alas, it seems there's no room"
+	line "in either your party or"
+	cont "your Box…"
 	done
 
 .GreetingText:
-	text "Ivy: Oh! You're"
-	line "<PLAYER>, the new"
-	cont "Champion!"
+	text "Ivy: Oh! You're <PLAYER>, the"
+	line "new Champion!"
 
-	para "Pleased to meet"
-	line "you!"
+	para "Pleased to meet you!"
 
-	para "I'm Ivy, a #mon"
-	line "professor."
+	para "I'm Ivy, a #mon professor."
 
-	para "I'm studying local"
-	line "variation in #-"
-	cont "mon phenotypes."
+	para "I'm studying local variation in"
+	line "#mon phenotypes."
 
-	para "Did you know that"
-	line "some wild #mon"
+	para "Did you know that some wild"
+	line "#mon know moves unique"
 
-	para "know moves unique"
-	line "to their habitat?"
+	para "to their habitat?"
 
-	para "And even two of"
-	line "the same #mon"
+	para "And even two of the same"
+	line "#mon in one area"
 
-	para "in one area can"
-	line "have different"
-	cont "colors…"
+	para "can have different colors…"
 
-	para "Ah, sorry, I get"
-	line "carried away some-"
-	cont "times."
+	para "Ah, sorry, I get carried"
+	line "away sometimes."
 	done
 
 .OfferText:
-	text "Ivy: So you're"
-	line "taking a whole new"
+	text "Ivy: So you're taking a whole"
+	line "new Gym challenge"
 
-	para "Gym challenge in"
-	line "a new region…"
+	para "in a new region…"
 
-	para "Aha! Why don't I"
-	line "give you a new"
-	cont "#mon too?"
+	para "Aha! Why don't I give you a new"
+	line "#mon too?"
 
-	para "Which one do you"
-	line "want?"
+	para "Which one do you want?"
 	done
 
 .ChoseKantoStarterText:
-	text "Ivy: I think"
-	line "that's a great"
-	cont "#mon too!"
+	text "Ivy: I think that's a great"
+	line "#mon too!"
 	done
 
 .GoodbyeText:
-	text "Ivy: Prof.Elm"
-	line "trusted you with"
-	cont "a #mon, and"
+	text "Ivy: Prof.Elm trusted you with"
+	line "a #mon,"
 
-	para "Prof.Oak gave you"
-	line "a Digivice, so I"
+	para "and Prof.Oak gave you"
+	line "a Digivice,"
 
-	para "know you'll take"
-	line "good care of that"
-	cont ""
+	para "so I know you'll take good care"
+	line "of that "
 	text_ram wStringBuffer3
 	text "."
 
-	para "Well, I need to"
-	line "take a ferry back"
+	para "Well,"
 
-	para "to my lab on"
-	line "Valencia Island."
+	para "I need to take a ferry back to"
+	line "my lab on Valencia Island."
 
-	para "Say hi to Prof.Oak"
-	line "for me!"
+	para "Say hi to Prof.Oak for me!"
 	done
 
 .DownMovement:

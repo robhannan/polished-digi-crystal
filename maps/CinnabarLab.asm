@@ -374,12 +374,10 @@ CinnabarLabRoom3SignText:
 	done
 
 CinnabarLabRoom4SignText:
-	text "Project Amber"
-	line "Testing Room"
+	text "Project Amber Testing Room"
 
-	para "ABSOLUTELY NO"
-	line "ENTRY WITHOUT"
-	cont "LEVEL 5 CLEARANCE"
+	para "ABSOLUTELY NO ENTRY WITHOUT"
+	line "LEVEL 5 CLEARANCE"
 	done
 
 CinnabarLabLockedDoorText:
@@ -387,29 +385,24 @@ CinnabarLabLockedDoorText:
 	done
 
 CinnabarLabContinueTestingText:
-	text "Continue the"
-	line "tests. Your"
+	text "Continue the tests."
 
-	para "creation has per-"
-	line "formed very well"
-	cont "so far, Dr.Fu--"
+	para "Your creation has performed"
+	line "very well so far, Dr.Fu--"
 	done
 
 CinnabarLabGiovanniWhoAreYouText:
 	text "Who are you?!"
-	line "You aren't part"
-	cont "of Team Rocket."
+	line "You aren't part of Team Rocket."
 
-	para "Are you a spy for"
-	line "the police?"
+	para "Are you a spy for the police?"
 
-	para "…Fine. You want to"
-	line "know about Team"
-	cont "Rocket's business?"
-	cont "I'll show you."
+	para "…Fine. You want to know about"
+	line "Team Rocket's business? I'll"
+	cont "show you."
 
-	para "The world's most"
-	line "powerful #mon…"
+	para "The world's most powerful"
+	line "#mon…"
 	done
 
 CinnabarLabGiovanniAttackText:
@@ -417,22 +410,18 @@ CinnabarLabGiovanniAttackText:
 	done
 
 CinnabarLabGiovanniBeatenText:
-	text "Giovanni: What?!"
-	line "Impossible!"
+	text "Giovanni: What?! Impossible!"
 	done
 
 CinnabarLabGiovanniAfterText:
-	text "Giovanni: How was"
-	line "a kid like you"
+	text "Giovanni: How was a kid like"
+	line "you able"
 
-	para "able to beat the"
-	line "perfect #mon?"
+	para "to beat the perfect #mon?"
 
-	para "It was created to"
-	line "fight for me!"
+	para "It was created to fight for me!"
 
-	para "It shouldn't be"
-	line "this useless!"
+	para "It shouldn't be this useless!"
 	done
 
 CinnabarLabMewtwoText:
@@ -440,8 +429,7 @@ CinnabarLabMewtwoText:
 	done
 
 CinnabarLabGiovanniStopText:
-	text "Giovanni: Stop"
-	line "this now!"
+	text "Giovanni: Stop this now!"
 	done
 
 CinnabarLabCelebiText:

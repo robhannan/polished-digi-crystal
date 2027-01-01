@@ -29,39 +29,32 @@ GoldenrodDeptStore2FClerk2Script:
 	pokemart MARTTYPE_STANDARD, MART_GOLDENROD_2F_2_EEVEE
 
 GoldenrodDeptStore2FYoungsterText:
-	text "A D-Terminal has"
-	line "no storage limit."
+	text "A D-Terminal has no storage"
+	line "limit."
 
-	para "But getting too"
-	line "many phone calls"
-	cont "can be annoying."
+	para "But getting too many phone"
+	line "calls can be annoying."
 	done
 
 GoldenrodDeptStore2FCooltrainerFText:
-	text "I got my Wizardmon"
-	line "at the Game"
-	cont "Corner."
+	text "I got my Wizardmon at the"
+	line "Game Corner."
 
-	para "Now it's my best"
-	line "partner."
+	para "Now it's my best partner."
 	done
 
 GoldenrodDeptStore2FGentlemanText:
-	text "This Dept.Store"
-	line "makes me realize"
+	text "This Dept.Store makes"
+	line "me realize"
 
-	para "that Goldenrod is"
-	line "a big city."
+	para "that Goldenrod is a big city."
 
-	para "The selection here"
-	line "is unmatched any-"
-	cont "where else."
+	para "The selection here is unmatched"
+	line "anywhere else."
 	done
 
 GoldenrodDeptStore2FDirectoryText:
-	text "Your Travel"
-	line "Companion"
+	text "Your Travel Companion"
 
-	para "2F Trainer's"
-	line "   Market"
+	para "2F Trainer's Market"
 	done

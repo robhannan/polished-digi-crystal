@@ -23,23 +23,18 @@ Route34Coast_MapScriptHeader:
 GenericTrainerSwimmermFrank:
 	generictrainer SWIMMERM, FRANK, EVENT_BEAT_SWIMMERM_FRANK, .SeenText, .BeatenText
 
-	text "Sea, sand, sun,"
-	line "and #mon!"
+	text "Sea, sand, sun, and #mon!"
 
-	para "What more could a"
-	line "guy need?"
+	para "What more could a guy need?"
 	done
 
 .SeenText:
-	text "I'm vacationing"
-	line "with my wife, but"
-	cont "OK--I'll battle"
-	cont "you."
+	text "I'm vacationing with my wife, but"
+	line "OK--I'll battle you."
 	done
 
 .BeatenText:
-	text "I don't care,"
-	line "I'm on vacation!"
+	text "I don't care, I'm on vacation!"
 	done
 
 TrainerSwimmermNadar:
@@ -49,64 +44,52 @@ TrainerSwimmermNadar:
 	endifjustbattled
 	jumpthistextfaceplayer
 
-	text "Practice swimming,"
-	line "or train with my"
-	cont "#mon?"
+	text "Practice swimming, or train with"
+	line "my #mon?"
 
 	para "What a dilemma."
 	done
 
 .SeenText:
-	text "Swimming is my"
-	line "speciality!"
+	text "Swimming is my speciality!"
 
-	para "#mon battles"
-	line "are too!"
+	para "#mon battles are too!"
 	done
 
 .BeatenText:
-	text "I lost at my own"
-	line "speciality?"
+	text "I lost at my own speciality?"
 	done
 
 GenericTrainerSwimmermConrad:
 	generictrainer SWIMMERM, CONRAD, EVENT_BEAT_SWIMMERM_CONRAD, .SeenText, .BeatenText
 
-	text "UV rays are refle-"
-	line "cted by the waves."
+	text "UV rays are reflected by"
+	line "the waves."
 
-	para "Always remember"
-	line "sun lotion."
+	para "Always remember sun lotion."
 	done
 
 .SeenText:
-	text "Lotion on, goggles"
-	line "down… I'm all"
-
-	para "fired up to hit"
-	line "the waves!"
+	text "Lotion on, goggles down… I'm all"
+	line "fired up to hit the waves!"
 	done
 
 .BeatenText:
-	text "Oof! The waves"
-	line "hit me this time."
+	text "Oof! The waves hit me this time."
 	done
 
 GenericTrainerSwimmerfCaroline:
 	generictrainer SWIMMERF, CAROLINE, EVENT_BEAT_SWIMMERF_CAROLINE, .SeenText, .BeatenText
 
-	text "We're staying in"
-	line "Goldenrod, but"
+	text "We're staying in Goldenrod,"
 
-	para "this Route makes"
-	line "for a lovely"
-	cont "excursion!"
+	para "but this Route makes for a"
+	line "lovely excursion!"
 	done
 
 .SeenText:
-	text "My husband and I"
-	line "are here on a"
-	cont "vacation."
+	text "My husband and I are here on"
+	line "a vacation."
 	done
 
 .BeatenText:
@@ -116,19 +99,16 @@ GenericTrainerSwimmerfCaroline:
 GenericTrainerSwimmerfNatalia:
 	generictrainer SWIMMERF, NATALIA, EVENT_BEAT_SWIMMERF_NATALIA, .SeenText, .BeatenText
 
-	text "I think I bought"
-	line "the wrong bikini."
+	text "I think I bought the wrong"
+	line "bikini."
 
-	para "This really isn't"
-	line "my color."
+	para "This really isn't my color."
 	done
 
 .SeenText:
-	text "I bought a new"
-	line "bikini."
+	text "I bought a new bikini."
 
-	para "It's the latest"
-	line "fashion."
+	para "It's the latest fashion."
 	done
 
 .BeatenText:
@@ -138,39 +118,33 @@ GenericTrainerSwimmerfNatalia:
 GenericTrainerFisherFrancis:
 	generictrainer FISHER, FRANCIS, EVENT_BEAT_FISHER_FRANCIS, .SeenText, .BeatenText
 
-	text "It doesn't matter"
-	line "if I win or lose."
+	text "It doesn't matter if I win"
+	line "or lose."
 
-	para "I just want to"
-	line "have fun and keep"
-	cont "fishing."
+	para "I just want to have fun and"
+	line "keep fishing."
 	done
 
 .SeenText:
-	text "I like fishing for"
-	line "#mon in exotic"
-	cont "places."
+	text "I like fishing for #mon in"
+	line "exotic places."
 	done
 
 .BeatenText:
-	text "Oh! What a great"
-	line "hit!"
+	text "Oh! What a great hit!"
 	done
 
 GenericTrainerBird_keeperTony:
 	generictrainer BIRD_KEEPER, BIRD_KEEPER_TONY, EVENT_BEAT_BIRD_KEEPER_TONY, .SeenText, .BeatenText
 
-	text "Everybody's heard"
-	line "that the bird is"
-	cont "the word."
+	text "Everybody's heard that the bird"
+	line "is the word."
 	done
 
 .SeenText:
-	text "Have you heard"
-	line "about the bird?"
+	text "Have you heard about the bird?"
 	done
 
 .BeatenText:
-	text "Don't you know"
-	line "about the bird?"
+	text "Don't you know about the bird?"
 	done

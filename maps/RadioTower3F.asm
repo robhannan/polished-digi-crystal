@@ -40,15 +40,11 @@ RadioTower3FGymGuideScript:
 	iftrue_jumptextfaceplayer RadioTower3FGymGuideText
 	jumpthistextfaceplayer
 
-	text "To trainers, #-"
-	line "mon are their"
-	cont "beloved partners."
+	text "To trainers, #mon are their"
+	line "beloved partners."
 
-	para "It's terrible how"
-	line "Team Rocket is"
-
-	para "trying to control"
-	line "#mon."
+	para "It's terrible how Team Rocket is"
+	line "trying to control #mon."
 	done
 
 RadioTower3FCooltrainerFScript:
@@ -60,15 +56,12 @@ RadioTower3FCooltrainerFScript:
 	iftrue_jumptextfaceplayer RadioTower3FCooltrainerFIsDirectorSafeText
 	jumpthistextfaceplayer
 
-	text "The Team Rocket"
-	line "boss has locked"
-	cont "himself in."
+	text "The Team Rocket boss has"
+	line "locked himself in."
 
-	para "But the Director"
-	line "can open it."
+	para "But the Director can open it."
 
-	para "He's up on the"
-	line "fifth floor."
+	para "He's up on the fifth floor."
 
 	para "Please save him!"
 	done
@@ -89,29 +82,24 @@ RadioTower3FCooltrainerFScript:
 GenericTrainerGruntM7:
 	generictrainer GRUNTM, 7, EVENT_BEAT_ROCKET_GRUNTM_7, GruntM7SeenText, GruntM7BeatenText
 
-	text "I failed in my"
-	line "duties…"
+	text "I failed in my duties…"
 
-	para "I'll be docked pay"
-	line "for this…"
+	para "I'll be docked pay for this…"
 	done
 
 GenericTrainerGruntM8:
 	generictrainer GRUNTM, 8, EVENT_BEAT_ROCKET_GRUNTM_8, GruntM8SeenText, GruntM8BeatenText
 
-	text "I feel lousy over"
-	line "losing!"
+	text "I feel lousy over losing!"
 
-	para "Darn it! I hate"
-	line "useless #mon!"
+	para "Darn it! I hate useless #mon!"
 	done
 
 GenericTrainerGruntM9:
 	generictrainer GRUNTM, 9, EVENT_BEAT_ROCKET_GRUNTM_9, GruntM9SeenText, GruntM9BeatenText
 
-	text "What?! You made it"
-	line "past our men in"
-	cont "the Underground?"
+	text "What?! You made it past our"
+	line "men in the Underground?"
 
 	para "How could you?"
 	done
@@ -121,9 +109,8 @@ GenericTrainerRocketScientistMarc:
 
 	text "Bwahahaha…"
 
-	para "I can transmit as"
-	line "strong a signal as"
-	cont "I need from here."
+	para "I can transmit as strong a"
+	line "signal as I need from here."
 	done
 
 CardKeySlotScript::
@@ -150,75 +137,62 @@ CardKeySlotScript::
 	end
 
 RadioTower3FSuperNerdText:
-	text "We have recordings"
-	line "of the cries of"
+	text "We have recordings of the cries"
+	line "of all #mon"
 
-	para "all #mon that"
-	line "have been found."
+	para "that have been found."
 
-	para "We must have about"
-	line "200 kinds."
+	para "We must have about 200 kinds."
 	done
 
 
 RadioTower3FGymGuideText:
-	text "We run 24 hours a"
-	line "day to broadcast"
+	text "We run 24 hours a day to"
+	line "broadcast entertaining programs."
 
-	para "entertaining pro-"
-	line "grams."
-
-	para "I'll do my best to"
-	line "run around the"
-	cont "clock too!"
+	para "I'll do my best to run around"
+	line "the clock too!"
 	done
 
 RadioTower3FCooltrainerFIsDirectorSafeText:
-	text "Is the Director"
-	line "safe?"
+	text "Is the Director safe?"
 	done
 
 RadioTower3FCooltrainerFYoureMyHeroText:
 	text "Thank you!"
 	line "You're my hero!"
 
-	para "This is a token of"
-	line "my appreciation."
+	para "This is a token of my"
+	line "appreciation."
 	done
 
 RadioTower3FCooltrainerFItsAGBCSoundsText:
 	text "That's GBC Sounds."
 
-	para "It's chock full of"
-	line "songs you can"
+	para "It's chock full of songs you"
+	line "can listen"
 
-	para "listen to any-"
-	line "where, even"
-	cont "during battles."
+	para "to anywhere, even during"
+	line "battles."
 
-	para "It has special"
-	line "features to adjust"
-	cont "pitch or tempo,"
+	para "It has special features to"
+	line "adjust pitch or tempo,"
 
-	para "but the controls"
-	line "are a bit fiddly."
+	para "but the controls are a"
+	line "bit fiddly."
 
-	para "Just play around"
-	line "with it!"
+	para "Just play around with it!"
 	done
 
 RadioTower3FCooltrainerFYouWereMarvelousText:
-	text "You were simply"
-	line "marvelous!"
+	text "You were simply marvelous!"
 	done
 
 GruntM7SeenText:
-	text "I've been given"
-	line "strict orders."
+	text "I've been given strict orders."
 
-	para "I'm to crush any-"
-	line "one who challenges"
-	cont "Team Rocket!"
+	para "I'm to crush anyone who"
+	line "challenges Team Rocket!"
 	done
 
 GruntM7BeatenText:
@@ -226,9 +200,8 @@ GruntM7BeatenText:
 	done
 
 GruntM8SeenText:
-	text "It feels great"
-	line "ordering #mon"
-	cont "to commit crimes."
+	text "It feels great ordering #mon"
+	line "to commit crimes."
 	done
 
 GruntM8BeatenText:
@@ -236,11 +209,10 @@ GruntM8BeatenText:
 	done
 
 GruntM9SeenText:
-	text "Why did the shut-"
-	line "ter open? Did you"
+	text "Why did the shutter open?"
 
-	para "have something to"
-	line "do with this?"
+	para "Did you have something to do"
+	line "with this?"
 	done
 
 GruntM9BeatenText:
@@ -248,25 +220,23 @@ GruntM9BeatenText:
 	done
 
 RocketScientistMarcSeenText:
-	text "An unknown child"
-	line "wandering here?"
+	text "An unknown child wandering"
+	line "here?"
 
 	para "Who are you?"
 	done
 
 RocketScientistMarcBeatenText:
-	text "Tch! I took you"
-	line "too lightly!"
+	text "Tch! I took you too lightly!"
 	done
 
 RadioTower3FCardKeySlotText:
-	text "It's the Card Key"
-	line "slot."
+	text "It's the Card Key slot."
 	done
 
 InsertedTheCardKeyText:
-	text "<PLAYER> inserted"
-	line "the Card Key."
+	text "<PLAYER> inserted the"
+	line "Card Key."
 	done
 
 RadioTower3FPersonnelSignText:
@@ -274,6 +244,5 @@ RadioTower3FPersonnelSignText:
 	done
 
 RadioTower3FPokemonMusicSignText:
-	text "#mon Music with"
-	line "Host DJ Ben"
+	text "#mon Music with Host DJ Ben"
 	done

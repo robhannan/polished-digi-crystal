@@ -70,36 +70,26 @@ SetupFairyBookScript:
 	endcallback
 
 ValeriesHouseValerieText:
-	text "Valerie: My"
-	line "fashion designs"
+	text "Valerie: My fashion designs are"
+	line "said to be rather mystifying."
 
-	para "are said to be"
-	line "rather mystifying."
-	cont "Do you agree with"
-	cont "that?"
+	para "Do you agree with that?"
 
-	para "I've always wanted"
-	line "to be a #mon,"
-	cont "you see."
+	para "I've always wanted to be a"
+	line "#mon, you see."
 
-	para "That desire is my"
-	line "inspiration and"
+	para "That desire is my inspiration"
+	line "and what I try"
 
-	para "what I try to"
-	line "achieve by"
-	cont "designing."
+	para "to achieve by designing."
 
-	para "And yet… the only"
-	line "time I feel truly"
+	para "And yet… the only time I feel"
+	line "truly one"
 
-	para "one with #mon"
-	line "is when we are"
+	para "with #mon is when we are"
+	line "embroiled in desperate battle."
 
-	para "embroiled in"
-	line "desperate battle."
-
-	para "I wonder why that"
-	line "is…"
+	para "I wonder why that is…"
 	done
 
 ValeriesHouseFairyBookScript:
@@ -117,60 +107,52 @@ ValeriesHouseFairyBookScript:
 .Sunday
 	jumpthisopenedtext
 
-	text "A man is being"
-	line "led by a turtle"
-	cont "under the sea…"
+	text "A man is being led by a turtle"
+	line "under the sea…"
 	done
 
 .Monday
 	jumpthisopenedtext
 
-	text "A peasant's house"
-	line "has become a fine"
-	cont "palace overnight…"
+	text "A peasant's house has become a"
+	line "fine palace overnight…"
 	done
 
 .Tuesday
 	jumpthisopenedtext
 
-	text "A girl with very"
-	line "long hair is lock-"
-	cont "ed in a tower…"
+	text "A girl with very long hair is"
+	line "locked in a tower…"
 	done
 
 .Wednesday
 	jumpthisopenedtext
 
-	text "A beautiful girl"
-	line "is talking to a"
-	cont "horse's head…"
+	text "A beautiful girl is talking to a"
+	line "horse's head…"
 	done
 
 .Thursday
 	jumpthisopenedtext
 
-	text "A talking fish"
-	line "claims that it can"
-	cont "grant wishes…"
+	text "A talking fish claims that it can"
+	line "grant wishes…"
 	done
 
 .Friday
 	jumpthisopenedtext
 
-	text "A golden apple"
-	line "tree stands atop"
-	cont "a glass mountain…"
+	text "A golden apple tree stands atop"
+	line "a glass mountain…"
 	done
 
 .Saturday
 	jumpthisopenedtext
 
-	text "A dog digs in the"
-	line "garden and finds"
-	cont "golden treasure…"
+	text "A dog digs in the garden and"
+	line "finds golden treasure…"
 	done
 
 ValeriesHouseFairyBookText:
-	text "It's a book of"
-	line "fairy tales."
+	text "It's a book of fairy tales."
 	done

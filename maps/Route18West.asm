@@ -33,23 +33,19 @@ Route18WestBikeCheckScript:
 GenericTrainerBikerCharles:
 	generictrainer BIKER, CHARLES, EVENT_BEAT_BIKER_CHARLES, BikerCharlesSeenText, BikerCharlesBeatenText
 
-	text "Reckless driving"
-	line "causes accidents!"
-	cont "Take it easy!"
+	text "Reckless driving causes"
+	line "accidents! Take it easy!"
 	done
 
 BikerCharlesSeenText:
-	text "We're fearless"
-	line "highway stars!"
+	text "We're fearless highway stars!"
 	done
 
 BikerCharlesBeatenText:
-	text "Arrrgh! Crash and"
-	line "burn!"
+	text "Arrrgh! Crash and burn!"
 	done
 
 Route18WestBikeWarningText:
-	text "You have to be on"
-	line "a Bicycle to go"
-	cont "on Cycling Road!"
+	text "You have to be on a Bicycle to"
+	line "go on Cycling Road!"
 	done

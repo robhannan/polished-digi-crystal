@@ -40,23 +40,18 @@ DimCave2FBouldersLand:
 GenericTrainerEngineerLang:
 	generictrainer ENGINEER, LANG, EVENT_BEAT_ENGINEER_LANG, .SeenText, .BeatenText
 
-	text "Three years ago"
-	line "the Power Plant"
-	cont "was a wreck."
+	text "Three years ago the Power"
+	line "Plant was a wreck."
 
-	para "We got it up and"
-	line "running to power"
+	para "We got it up and running"
 
-	para "the Magnet Train"
+	para "to power the Magnet Train"
 	line "to Johto."
 	done
 
 .SeenText:
-	text "We mined ore from"
-	line "this mountain to"
-
-	para "refurbish the"
-	line "Power Plant!"
+	text "We mined ore from this mountain"
+	line "to refurbish the Power Plant!"
 	done
 
 .BeatenText:
@@ -66,26 +61,20 @@ GenericTrainerEngineerLang:
 GenericTrainerHikerDerrick:
 	generictrainer HIKER, DERRICK, EVENT_BEAT_HIKER_DERRICK, .SeenText, .BeatenText
 
-	text "It goes without"
-	line "saying, but I love"
-
-	para "hiking with my"
-	line "#mon."
+	text "It goes without saying, but I"
+	line "love hiking with my #mon."
 	done
 
 .SeenText:
-	text "♪ A-hiking we"
-	line "will go, a-hiking"
-	cont "we will go… ♪"
+	text "♪ A-hiking we will go, a-hiking"
+	line "we will go… ♪"
 	done
 
 .BeatenText:
-	text "♪ Eee-iiii-ah-"
-	line "dee-oh, a-hiking"
-	cont "we will go! ♪"
+	text "♪ Eee-iiii-ah-dee-oh, a-hiking we"
+	line "will go! ♪"
 	done
 
 DimCaveFallenBoulderText:
-	text "It's stuck on the"
-	line "button."
+	text "It's stuck on the button."
 	done

@@ -103,11 +103,11 @@ CeladonCafeFisher3:
 ChefText_Eatathon:
 	text "Hi!"
 
-	para "We're holding an"
-	line "eatathon contest."
+	para "We're holding an eatathon"
+	line "contest."
 
-	para "We can't serve you"
-	line "right now. Sorry."
+	para "We can't serve you right"
+	line "now. Sorry."
 	done
 
 Fisher1Text_Snarfle:
@@ -117,8 +117,7 @@ Fisher1Text_Snarfle:
 Fisher1Text_Concentration:
 	text "Don't talk to me!"
 
-	para "You'll break my"
-	line "concentration!"
+	para "You'll break my concentration!"
 	done
 
 Fisher2Text_GulpChew:
@@ -126,11 +125,9 @@ Fisher2Text_GulpChew:
 	done
 
 Fisher2Text_Quantity:
-	text "I take quantity"
-	line "over quality!"
+	text "I take quantity over quality!"
 
-	para "I'm happy when I'm"
-	line "full!"
+	para "I'm happy when I'm full!"
 	done
 
 Fisher3Text_MunchMunch:
@@ -138,9 +135,8 @@ Fisher3Text_MunchMunch:
 	done
 
 Fisher3Text_GoldenrodIsBest:
-	text "The food is good"
-	line "here, but Golden-"
-	cont "rod has the best"
+	text "The food is good here, but"
+	line "Goldenrod has the best"
 	cont "food anywhere."
 	done
 
@@ -149,11 +145,10 @@ TeacherText_CrunchCrunch:
 	done
 
 TeacherText_NoCoinCase:
-	text "Nobody here will"
-	line "give you a Coin"
+	text "Nobody here will give you a"
+	line "Coin Case."
 
-	para "Case. You should"
-	line "look in Johto."
+	para "You should look in Johto."
 	done
 
 TeacherText_KeepEating:
@@ -167,37 +162,29 @@ TeacherText_MoreChef:
 	done
 
 MayleneText1:
-	text "Maylene: Munch"
-	line "munch munch…"
+	text "Maylene: Munch munch munch…"
 	done
 
 MayleneText2:
-	text "The eatathon"
-	line "contest!"
+	text "The eatathon contest!"
 
-	para "I never dreamed of"
-	line "such a wonderful"
-	cont "thing."
+	para "I never dreamed of such a"
+	line "wonderful thing."
 
-	para "After a strict"
-	line "diet during train-"
-	cont "ing, I can eat"
-	cont "like a Snorlax."
+	para "After a strict diet during"
+	line "training, I can eat like"
+	cont "a Snorlax."
 
-	para "The winner eats"
-	line "for free, too."
+	para "The winner eats for free, too."
 
-	para "That's just a"
-	line "dream come true!"
+	para "That's just a dream come true!"
 	done
 
 MayleneText3:
-	text "I'm starting to"
-	line "feel full…"
+	text "I'm starting to feel full…"
 
-	para "Um, as a break,"
-	line "do you want to"
-	cont "battle with me?"
+	para "Um, as a break, do you want to"
+	line "battle with me?"
 	done
 
 MayleneRefusedText:
@@ -207,51 +194,40 @@ MayleneRefusedText:
 MayleneSeenText:
 	text "OK! Rei!"
 
-	para "Oh, that's my bow"
-	line "before a match."
+	para "Oh, that's my bow before"
+	line "a match."
 
-	para "I'm throwing every-"
-	line "thing I have at"
-	cont "you!"
+	para "I'm throwing everything I have"
+	line "at you!"
 	done
 
 MayleneBeatenText:
-	text "I'm forced to admit"
-	line "defeat…"
+	text "I'm forced to admit defeat…"
 
-	para "You are much too"
-	line "strong."
+	para "You are much too strong."
 	done
 
 MayleneAfterText:
-	text "Thank you,"
-	line "<PLAYER>!"
+	text "Thank you, <PLAYER>!"
 
-	para "I'm ready to keep"
-	line "on eating!"
+	para "I'm ready to keep on eating!"
 	done
 
 CeladonCafeBakerText:
-	text "I'm working here"
-	line "'cause I get to"
-
-	para "eat any time I"
-	line "want. Simple."
+	text "I'm working here 'cause I get to"
+	line "eat any time I want. Simple."
 	done
 
 EatathonContestPosterText:
-	text "Eatathon Contest!"
-	line "No time limit!"
+	text "Eatathon Contest! No time limit!"
 
-	para "A battle without"
-	line "end! The biggest"
+	para "A battle without end!"
 
-	para "muncher gets it"
-	line "all for free!"
+	para "The biggest muncher gets it all"
+	line "for free!"
 	done
 
 EatathonContestTrashCanText:
-	text "The trash is full"
-	line "of eatathon left-"
-	cont "overs…"
+	text "The trash is full of eatathon"
+	line "leftovers…"
 	done

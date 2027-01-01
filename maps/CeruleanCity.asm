@@ -79,18 +79,15 @@ CeruleanCityCooltrainerMScript:
 	iftrue_jumptextfaceplayer CeruleanCityCooltrainerMText2
 	jumpthistextfaceplayer
 
-	text "Kanto's Power"
-	line "Plant?"
+	text "Kanto's Power Plant?"
 
-	para "It's near the end"
-	line "of Route 9, the"
+	para "It's near the end of Route 9,"
 
-	para "road that heads"
-	line "east from here."
+	para "the road that heads east"
+	line "from here."
 
-	para "I think there was"
-	line "an accident of"
-	cont "some sort there."
+	para "I think there was an accident of"
+	line "some sort there."
 	done
 
 CeruleanCityCooltrainerFScript:
@@ -143,27 +140,21 @@ CeruleanCityYoungsterScript:
 
 	text "Ayuh?"
 
-	para "My Itemfinder is"
-	line "responding…"
+	para "My Itemfinder is responding…"
 	done
 
 
 CeruleanCityCooltrainerMText2:
-	text "You're collecting"
-	line "every single kind"
-	cont "of #mon?"
+	text "You're collecting every single"
+	line "kind of #mon?"
 
-	para "That must be quite"
-	line "a challenge, but"
-	cont "it sounds fun too."
+	para "That must be quite a challenge,"
+	line "but it sounds fun too."
 	done
 
 CeruleanCitySuperNerdText:
-	text "The Cape in the"
-	line "north is a good"
-
-	para "place for dates."
-	line "Girls like it!"
+	text "The Cape in the north is a good"
+	line "place for dates. Girls like it!"
 	done
 
 CeruleanCitySlowbroText:
@@ -171,14 +162,13 @@ CeruleanCitySlowbroText:
 	done
 
 CeruleanCityCooltrainerFText1:
-	text "My Gekomon and I"
-	line "make an awesome"
-	cont "combination!"
+	text "My Gekomon and I make an"
+	line "awesome combination!"
 	done
 
 CeruleanCityCooltrainerFText2:
-	text "Gekomon, show me"
-	line "your Confusion!"
+	text "Gekomon, show me your"
+	line "Confusion!"
 	done
 
 CeruleanCityCooltrainerFText3: ; text > text
@@ -186,49 +176,42 @@ CeruleanCityCooltrainerFText3: ; text > text
 	done
 
 CeruleanCityFisherText:
-	text "I'm a huge fan of"
-	line "Cerulean Gym's"
-	cont "Misty."
+	text "I'm a huge fan of Cerulean"
+	line "Gym's Misty."
 	done
 
 CeruleanCityFisherRocketTipText:
-	text "I saw this shady"
-	line "guy go off toward"
-	cont "Cerulean Cape."
+	text "I saw this shady guy go off"
+	line "toward Cerulean Cape."
 	done
 
 CeruleanCityYoungsterText1:
-	text "There's a cave"
-	line "here with scary-"
-	cont "powerful #mon"
-	cont "in it."
+	text "There's a cave here with"
+	line "scary-powerful #mon in it."
 	done
 
 
 CeruleanCityYoungsterText:
-	text "My Itemfinder"
-	line "stopped respond-"
-	cont "ing…"
+	text "My Itemfinder stopped"
+	line "responding…"
 
-	para "Someone must have"
-	line "beat me to it."
+	para "Someone must have beat me"
+	line "to it."
 	done
 
 CeruleanCaveGuardText:
 	text "This is…"
 
-	para "The notorious"
-	line "Cerulean Cave!"
+	para "The notorious Cerulean Cave!"
 
-	para "Horribly powerful"
-	line "#mon live here."
+	para "Horribly powerful #mon"
+	line "live here."
 
-	para "Only those who"
-	line "have defeated all"
+	para "Only those who have defeated"
+	line "all eight"
 
-	para "eight Kanto Gym"
-	line "Leaders are allow-"
-	cont "ed inside."
+	para "Kanto Gym Leaders are"
+	line "allowed inside."
 	done
 
 CeruleanCitySignText:
@@ -239,53 +222,42 @@ CeruleanCitySignText:
 	done
 
 CeruleanGymSignText:
-	text "Cerulean City"
-	line "#mon Gym"
-	cont "Leader: Misty"
+	text "Cerulean City #mon Gym"
+	line "Leader: Misty"
 
-	para "The Tomboyish"
-	line "Mermaid"
+	para "The Tomboyish Mermaid"
 	done
 
 CeruleanBikeShopSignText:
-	text "Trendsetter of"
-	line "the Bicycle Boom"
+	text "Trendsetter of the Bicycle Boom"
 
 	para "Miracle Cycle"
 	done
 
 CeruleanPoliceSignText:
-	text "There's a notice"
-	line "here…"
+	text "There's a notice here…"
 
-	para "Stamp out thievery"
-	line "and make the city"
+	para "Stamp out thievery and make"
+	line "the city a friendlier,"
 
-	para "a friendlier, more"
-	line "cheerful place!"
+	para "more cheerful place!"
 
 	para "Cerulean Police"
 	done
 
 CeruleanCapeSignText:
-	text "Cerulean Cape"
-	line "Ahead"
+	text "Cerulean Cape Ahead"
 	done
 
 CeruleanBubblerText:
-	text "The water"
-	line "tastes good!"
+	text "The water tastes good!"
 	done
 
 CeruleanTrainerTipsText:
 	text "Trainer Tips"
 
-	para "Even without an"
-	line "Itemfinder, you"
+	para "Even without an Itemfinder, you"
+	line "can find useful items in trees,"
 
-	para "can find useful"
-	line "items in trees,"
-
-	para "beneath rocks,"
-	line "or under water."
+	para "beneath rocks, or under water."
 	done

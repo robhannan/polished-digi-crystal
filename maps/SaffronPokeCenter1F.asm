@@ -25,16 +25,13 @@ PokemonJournalSabrinaScript:
 
 	text "#mon Journal"
 
-	para "Special Feature:"
-	line "Leader Sabrina!"
+	para "Special Feature: Leader Sabrina!"
 
-	para "People say that"
-	line "Sabrina can com-"
-	cont "municate with her"
+	para "People say that Sabrina"
+	line "can communicate"
 
-	para "#mon during"
-	line "battle without"
-	cont "speaking."
+	para "with her #mon during battle"
+	line "without speaking."
 	done
 
 SaffronPokeCenter1FFisherScript:
@@ -42,53 +39,41 @@ SaffronPokeCenter1FFisherScript:
 	iftrue_jumptextfaceplayer .Text2
 	jumpthistextfaceplayer
 
-	text "I just happened to"
-	line "come through Rock"
+	text "I just happened to come through"
+	line "Rock Tunnel."
 
-	para "Tunnel. There was"
-	line "some commotion at"
-	cont "the Power Plant."
+	para "There was some commotion at"
+	line "the Power Plant."
 	done
 
 .Text2:
-	text "Caves collapse"
-	line "easily."
+	text "Caves collapse easily."
 
-	para "Several caves have"
-	line "disappeared in the"
+	para "Several caves have disappeared"
+	line "in the past few years,"
 
-	para "past few years,"
-	line "like the one out-"
-	cont "side Cerulean."
+	para "like the one outside Cerulean."
 
-	para "As a pro Hiker,"
-	line "that's common"
-	cont "knowledge."
+	para "As a pro Hiker, that's common"
+	line "knowledge."
 	done
 
 SaffronPokeCenter1FTeacherText:
-	text "What are Johto's"
-	line "#mon Centers"
-	cont "like?"
+	text "What are Johto's #mon"
+	line "Centers like?"
 
-	para "…Oh, I see. So"
-	line "they're not much"
+	para "…Oh, I see."
 
-	para "different from the"
-	line "ones in Kanto."
+	para "So they're not much different"
+	line "from the ones in Kanto."
 
-	para "I can go to Johto"
-	line "without worrying,"
-	cont "then!"
+	para "I can go to Johto without"
+	line "worrying, then!"
 	done
 
 SaffronPokeCenter1FYoungsterText:
-	text "Silph Co.'s Head"
-	line "Office and the"
+	text "Silph Co.'s Head Office and the"
+	line "Magnet Train Station--they're"
 
-	para "Magnet Train Sta-"
-	line "tion--they're the"
-
-	para "places to see in"
-	line "Saffron."
+	para "the places to see in Saffron."
 	done

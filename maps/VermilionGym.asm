@@ -88,52 +88,39 @@ VermilionGymSurgeScript:
 	setevent EVENT_GOT_TM57_WILD_CHARGE
 	jumpthisopenedtext
 
-	text "That TM contains"
-	line "Wild Charge. Use"
-
-	para "it to go like"
-	line "lightning!"
+	text "That TM contains Wild Charge."
+	line "Use it to go like lightning!"
 	done
 
 GenericTrainerGentlemanGregory:
 	generictrainer GENTLEMAN, GREGORY, EVENT_BEAT_GENTLEMAN_GREGORY, GentlemanGregorySeenText, GentlemanGregoryBeatenText
 
-	text "When I was still"
-	line "in the army, Lt."
-
-	para "Surge saved my"
-	line "life."
+	text "When I was still in the army, Lt."
+	line "Surge saved my life."
 	done
 
 GenericTrainerGuitaristmVincent:
 	generictrainer GUITARISTM, VINCENT, EVENT_BEAT_GUITARISTM_VINCENT, GuitaristmVincentSeenText, GuitaristmVincentBeatenText
 
-	text "Lt.Surge is pro-"
-	line "tected by electric"
+	text "Lt.Surge is protected by"
+	line "electric fences"
 
-	para "fences so you"
-	line "won't underestimate"
-	cont "his strength!"
+	para "so you won't underestimate"
+	line "his strength!"
 	done
 
 GenericTrainerJugglerHorton:
 	generictrainer JUGGLER, HORTON, EVENT_BEAT_JUGGLER_HORTON, JugglerHortonSeenText, JugglerHortonBeatenText
 
-	text "Don't get too com-"
-	line "fortable about"
-
-	para "beating me…"
-	line "Lt.Surge is tough."
+	text "Don't get too comfortable about"
+	line "beating me… Lt.Surge is tough."
 	done
 
 GenericTrainerGuitaristfJanet:
 	generictrainer GUITARISTF, JANET, EVENT_BEAT_GUITARISTF_JANET, GuitaristfJanetSeenText, GuitaristfJanetBeatenText
 
-	text "Lt.Surge hid both"
-	line "switches for the"
-
-	para "electric fences"
-	line "in the trash."
+	text "Lt.Surge hid both switches for"
+	line "the electric fences in the trash."
 	done
 
 VermilionGymGuyScript:
@@ -141,22 +128,16 @@ VermilionGymGuyScript:
 	iftrue_jumptextfaceplayer VermilionGymGuyWinText
 	jumpthistextfaceplayer
 
-	text "Yo! Champ in"
-	line "making!"
+	text "Yo! Champ in making!"
 
-	para "Lt.Surge is very"
-	line "cautious. He has"
+	para "Lt.Surge is very cautious. He"
+	line "has traps set all over the Gym."
 
-	para "traps set all over"
-	line "the Gym."
+	para "But you're good at Gym puzzles"
+	line "by now, aren't you?"
 
-	para "But you're good at"
-	line "Gym puzzles by"
-	cont "now, aren't you?"
-
-	para "You'll have no"
-	line "problem getting to"
-	cont "Lt.Surge."
+	para "You'll have no problem getting"
+	line "to Lt.Surge."
 	done
 
 VermilionGymTrashCanScript:
@@ -211,85 +192,66 @@ VermilionGymStatue:
 	jumpstd gymstatue2
 
 LtSurgeIntroText:
-	text "Surge: Hey, you"
-	line "little tyke!"
+	text "Surge: Hey, you little tyke!"
 
-	para "I have to hand it"
-	line "to you. It may not"
+	para "I have to hand it to you."
 
-	para "be very smart to"
-	line "challenge me, but"
-	cont "it takes guts!"
+	para "It may not be very smart to"
+	line "challenge me, but it takes guts!"
 
-	para "When it comes to"
-	line "electric #mon,"
-	cont "I'm number one!"
+	para "When it comes to electric"
+	line "#mon, I'm number one!"
 
-	para "I've never lost on"
-	line "the battlefield."
+	para "I've never lost on the"
+	line "battlefield."
 
-	para "I'll zap you just"
-	line "like I did my"
-	cont "enemies in war!"
+	para "I'll zap you just like I did my"
+	line "enemies in war!"
 	done
 
 LtSurgeWinLossText:
 	text "Surge: Arrrgh!"
 	line "You are strong!"
 
-	para "OK, kid. You get"
-	line "the Thunder Badge!"
+	para "OK, kid. You get the Thunder"
+	line "Badge!"
 	done
 
 LtSurgeThunderBadgeText:
-	text "Surge: Consider it"
-	line "proof that you"
-	cont "defeated me."
+	text "Surge: Consider it proof that"
+	line "you defeated me."
 
-	para "Looks good on your"
-	line "Trainer Card,"
-	cont "doesn't it?"
+	para "Looks good on your Trainer"
+	line "Card, doesn't it?"
 
-	para "You wear it"
-	line "proudly, hear?"
+	para "You wear it proudly, hear?"
 
-	para "And here's a great"
-	line "TM for you!"
+	para "And here's a great TM for you!"
 	done
 
 
 LtSurgeFightDoneText:
-	text "Surge: Hey, kid!"
-	line "Still slugging and"
-	cont "chugging away?"
+	text "Surge: Hey, kid! Still slugging"
+	line "and chugging away?"
 
-	para "My #mon and I"
-	line "are still at it!"
+	para "My #mon and I are still at it!"
 	done
 
 GentlemanGregorySeenText:
-	text "You're here to"
-	line "defeat Lt.Surge?"
+	text "You're here to defeat Lt.Surge?"
 
-	para "Not if I can help"
-	line "it!"
+	para "Not if I can help it!"
 	done
 
 GentlemanGregoryBeatenText:
-	text "Sorry I failed"
-	line "you, Lt.Surge,"
-	cont "sir!"
+	text "Sorry I failed you, Lt.Surge, sir!"
 	done
 
 GuitaristmVincentSeenText:
-	text "Lt.Surge recog-"
-	line "nized my potential"
+	text "Lt.Surge recognized my potential"
+	line "with Electric #mon."
 
-	para "with Electric"
-	line "#mon."
-
-	para "Think you can beat"
-	line "me?"
+	para "Think you can beat me?"
 	done
 
 GuitaristmVincentBeatenText:
@@ -297,9 +259,8 @@ GuitaristmVincentBeatenText:
 	done
 
 JugglerHortonSeenText:
-	text "I'm going to take"
-	line "you down! Prepare"
-	cont "to be shocked!"
+	text "I'm going to take you down!"
+	line "Prepare to be shocked!"
 	done
 
 JugglerHortonBeatenText:
@@ -308,9 +269,8 @@ JugglerHortonBeatenText:
 	done
 
 GuitaristfJanetSeenText:
-	text "I'm a lightweight,"
-	line "but I'm good with"
-	cont "electricity!"
+	text "I'm a lightweight, but I'm good"
+	line "with electricity!"
 	done
 
 GuitaristfJanetBeatenText:
@@ -319,47 +279,40 @@ GuitaristfJanetBeatenText:
 
 
 VermilionGymGuyWinText:
-	text "Whew! That was an"
-	line "electrifying bout!"
+	text "Whew! That was an electrifying"
+	line "bout!"
 
-	para "It sure made me"
-	line "nervous."
+	para "It sure made me nervous."
 	done
 
 VermilionGymFoundSwitchText:
-	text "A secret switch"
-	line "beneath the trash?"
+	text "A secret switch beneath"
+	line "the trash?"
 
 	para "Better press it."
 	done
 
 VermilionGymFoundFirstSwitchText:
-	text "The first electric"
-	line "fence unlocked!"
+	text "The first electric fence"
+	line "unlocked!"
 	done
 
 VermilionGymFoundSecondSwitchText:
-	text "The second"
-	line "electric fence"
-
-	para "unlocked! The"
-	line "path is clear!"
+	text "The second electric fence"
+	line "unlocked! The path is clear!"
 	done
 
 VermilionGymResetSwitchesText:
-	text "Oh no, the elec-"
-	line "tric fence locked"
-	cont "again!"
+	text "Oh no, the electric fence"
+	line "locked again!"
 	done
 
 VermilionGymTrashCanText:
-	text "Nope! Nothing here"
-	line "but trash."
+	text "Nope! Nothing here but trash."
 	done
 
 VermilionGymElectricFenceText:
-	text "An electric fence!"
-	line "Don't touch it!"
+	text "An electric fence! Don't touch it!"
 	done
 
 SampleVermilionGymTrashCans:

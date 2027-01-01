@@ -29,30 +29,27 @@ CherrygroveMartCooltrainerMScript:
 	iftrue_jumptextfaceplayer CherrygroveMartCooltrainerMText_PokeBallsInStock
 	jumpthistextfaceplayer
 
-	text "They're fresh out"
-	line "of # Balls!"
+	text "They're fresh out of # Balls!"
 
-	para "When will they get"
-	line "more of them?"
+	para "When will they get more"
+	line "of them?"
 	done
 
 CherrygroveMartCooltrainerMText_PokeBallsInStock:
-	text "# Balls are in"
-	line "stock! Now I can"
-	cont "catch #mon!"
+	text "# Balls are in stock! Now I"
+	line "can catch #mon!"
 	done
 
 CherrygroveMartYoungsterText:
-	text "When I was walking"
-	line "in the grass, a"
+	text "When I was walking in"
+	line "the grass,"
 
-	para "bug #mon poi-"
-	line "soned my #mon!"
+	para "a bug #mon poisoned"
+	line "my #mon!"
 
-	para "I just kept going,"
-	line "and my #mon"
-	cont "barely recovered."
+	para "I just kept going, and my"
+	line "#mon barely recovered."
 
-	para "You should keep an"
-	line "Antidote with you."
+	para "You should keep an Antidote"
+	line "with you."
 	done

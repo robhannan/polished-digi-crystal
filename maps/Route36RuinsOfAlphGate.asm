@@ -18,20 +18,16 @@ Route36RuinsOfAlphGate_MapScriptHeader:
 	object_event  7,  5, SPRITE_GRAMPS, SPRITEMOVEDATA_WANDER, 2, 1, -1, 0, OBJECTTYPE_COMMAND, jumptextfaceplayer, Route36RuinsOfAlphGateGrampsText, -1
 
 Route36RuinsOfAlphGateOfficerText:
-	text "Don't you wonder"
-	line "who'd make some-"
-	cont "thing like this?"
-	cont "And why?"
+	text "Don't you wonder who'd make"
+	line "something like this? And why?"
 	done
 
 Route36RuinsOfAlphGateGrampsText:
-	text "Did you see that"
-	line "strange tree in"
-	cont "the road?"
+	text "Did you see that strange tree in"
+	line "the road?"
 
-	para "That may explain"
-	line "why fewer people"
+	para "That may explain why fewer"
+	line "people are visiting"
 
-	para "are visiting the"
-	line "Ruins of Alph."
+	para "the Ruins of Alph."
 	done

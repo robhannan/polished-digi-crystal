@@ -21,15 +21,12 @@ PokemonJournalBrunoScript:
 
 	text "#mon Journal"
 
-	para "Special Feature:"
-	line "Elite Four Bruno!"
+	para "Special Feature: Elite Four"
+	line "Bruno!"
 
-	para "Bruno apparently"
-	line "joined the Elite"
+	para "Bruno apparently joined the"
+	line "Elite Four out of his burning"
 
-	para "Four out of his"
-	line "burning ambition"
-
-	para "to battle the"
+	para "ambition to battle the"
 	line "best trainers."
 	done

@@ -185,18 +185,15 @@ CeladonGameCornerRichBoyTobin:
 	jumpthistextfaceplayer
 
 .SeenText:
-	text "What're you doing"
-	line "snooping around"
-	cont "here?"
+	text "What're you doing snooping"
+	line "around here?"
 
-	para "You better not be"
-	line "messing with Team"
-	cont "Valor!"
+	para "You better not be messing with"
+	line "Team Valor!"
 	done
 
 .BeatenText:
-	text "I didn't see that"
-	line "coming…"
+	text "I didn't see that coming…"
 	done
 
 .AfterScript
@@ -218,12 +215,10 @@ CeladonGameCornerRichBoyTobin:
 	end
 
 .AfterText
-	text "Fine! There's"
-	line "nothing here"
-	cont "anyway!"
+	text "Fine! There's nothing here"
+	line "anyway!"
 
-	para "The poster? Ha!"
-	line "It's just decor!"
+	para "The poster? Ha! It's just decor!"
 	done
 
 .LeaveMovementPlayerUp
@@ -248,127 +243,101 @@ endr
 CeladonGameCornerReceptionistText:
 	text "Welcome!"
 
-	para "You may exchange"
-	line "your coins for"
-
-	para "fabulous prizes"
-	line "next door."
+	para "You may exchange your coins"
+	line "for fabulous prizes next door."
 	done
 
 CeladonGameCornerPokefanMText:
-	text "The slot machines"
-	line "are all state of"
-	cont "the art."
+	text "The slot machines are all state"
+	line "of the art."
 	done
 
 CeladonGameCornerTeacherText:
-	text "It's this machine"
-	line "I want."
+	text "It's this machine I want."
 
-	para "It cleaned me out"
-	line "yesterday, so it"
-
-	para "should pay out"
-	line "today."
+	para "It cleaned me out yesterday, so"
+	line "it should pay out today."
 	done
 
 CeladonGameCornerFishingGuruText:
-	text "I think this slot"
-	line "machine will pay"
-	cont "out…"
+	text "I think this slot machine will"
+	line "pay out…"
 
-	para "The odds vary"
-	line "among machines."
+	para "The odds vary among machines."
 	done
 
 CeladonGameCornerFisherText1:
 	text "Gahahaha!"
 
-	para "The coins just"
-	line "keep popping out!"
+	para "The coins just keep popping"
+	line "out!"
 
-	para "Hm? What, kid? You"
-	line "want to play?"
+	para "Hm? What, kid? You want"
+	line "to play?"
 
-	para "I'll share my luck"
-	line "with you!"
+	para "I'll share my luck with you!"
 	done
 
 CeladonGameCornerFisherText2:
 	text "Gahahaha!"
 
-	para "It makes me feel"
-	line "good to do nice"
-
-	para "things for other"
-	line "people!"
+	para "It makes me feel good to do"
+	line "nice things for other people!"
 	done
 
 CeladonGameCornerFisherNoCoinCaseText:
-	text "Hey, you don't"
-	line "have a Coin Case."
+	text "Hey, you don't have a Coin"
+	line "Case."
 
-	para "How am I supposed"
-	line "to give you any"
-	cont "coins, kid?"
+	para "How am I supposed to give you"
+	line "any coins, kid?"
 	done
 
 CeladonGameCornerFisherFullCoinCaseText:
-	text "Hey, your Coin"
-	line "Case is full, kid."
+	text "Hey, your Coin Case is full, kid."
 
-	para "You must be riding"
-	line "a winning streak"
-	cont "too."
+	para "You must be riding a winning"
+	line "streak too."
 	done
 
 CeladonGameCornerReceived18CoinsText:
-	text "<PLAYER> received"
-	line "18 Coins!"
+	text "<PLAYER> received 18 Coins!"
 	done
 
 FisherOfferText:
-	text "Hm? What, kid? You"
-	line "still want to"
-	cont "play?"
+	text "Hm? What, kid? You still want"
+	line "to play?"
 
-	para "I know! I'll let"
-	line "you play for 50"
-	cont "coins."
+	para "I know! I'll let you play for"
+	line "50 coins."
 
 	para "How about it?"
 	done
 
 FisherNotEnoughText:
-	text "Hey, your Coin"
-	line "Case is almost"
-	cont "empty, kid."
+	text "Hey, your Coin Case is almost"
+	line "empty, kid."
 
-	para "Your luck must"
-	line "be running dry."
+	para "Your luck must be running dry."
 	done
 
 CeladonGymGuyText:
-	text "Hey! Champ in"
-	line "making!"
+	text "Hey! Champ in making!"
 
-	para "Are you playing"
-	line "the slots too?"
+	para "Are you playing the slots too?"
 
-	para "I'm trying to get"
-	line "enough coins for a"
-	cont "prize #mon."
+	para "I'm trying to get enough coins"
+	line "for a prize #mon."
 
-	para "But I don't have"
-	line "enough coins yet…"
+	para "But I don't have enough"
+	line "coins yet…"
 	done
 
 CeladonGameCornerGrampsText:
-	text "Hmmm… The odds are"
-	line "surely better for"
+	text "Hmmm… The odds are surely"
+	line "better for Gatomon's line,"
 
-	para "Gatomon's line,"
-	line "but… What to do?"
+	para "but… What to do?"
 	done
 
 CeladonGameCornerPosterScript:
@@ -386,29 +355,25 @@ CeladonGameCornerPosterScript:
 	end
 
 .AlreadyPushedText
-	text "The switch has"
-	line "already been"
-	cont "pushed."
+	text "The switch has already"
+	line "been pushed."
 	done
 
 .PushSwitchText
 	text "Hey!"
 
-	para "A switch behind"
-	line "the poster?!"
-	cont "Let's push it!"
+	para "A switch behind the poster?!"
+	line "Let's push it!"
 	done
 
 CeladonGameCornerLighterText:
-	text "There's a lighter"
-	line "here."
+	text "There's a lighter here."
 	done
 
 CeladonGameCornerSodaCanText:
 	text "A can of soda…"
 
-	para "Someone must be"
-	line "coming back…"
+	para "Someone must be coming back…"
 
 	para "Huh? It's empty!"
 	done

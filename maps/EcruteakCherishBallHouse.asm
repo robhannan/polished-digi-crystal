@@ -28,31 +28,23 @@ EcruteakCherishBallHouseGrampsScript:
 	jumpthisopenedtext
 
 .Text2:
-	text "I will always"
-	line "cherish the time"
-
-	para "I spent with"
-	line "#mon."
+	text "I will always cherish the time I"
+	line "spent with #mon."
 	done
 
 .Text1:
-	text "I've lived a long"
-	line "life, and I have"
+	text "I've lived a long life,"
 
-	para "memories that I"
-	line "will cherish for-"
-	cont "ever."
+	para "and I have memories that I will"
+	line "cherish forever."
 
-	para "Take this and make"
-	line "a new memory to"
-	cont "cherish."
+	para "Take this and make a new"
+	line "memory to cherish."
 	done
 
 EcruteakCherishBallHouseGrannyText:
-	text "Fashions change"
-	line "over the years,"
+	text "Fashions change over the years,"
 
-	para "but Ecruteak re-"
-	line "mains as trad-"
-	cont "itional as ever."
+	para "but Ecruteak remains as"
+	line "traditional as ever."
 	done

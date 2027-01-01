@@ -224,8 +224,9 @@ class Checker:
 	def run_asm(self, path, i, lines):
 		"""Follow the texts that code in the middle of a message can carry on with."""
 		lines = [line.stop() for line in lines]
+		routine = self.files[path][i - 1][0]
 		for scope, line in self.files[path][i:]:
-			if STRING.match(line) or COMMAND.match(line):
+			if scope != routine or STRING.match(line) or COMMAND.match(line):
 				return
 			found = re.match(r'ld hl, (\.?\w+)$', line)
 			if found and any(line.text for line in lines):
