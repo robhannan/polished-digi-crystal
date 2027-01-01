@@ -29,7 +29,7 @@ Kuramon: L7 neglect > Pagumon; L7 > Tsumemon
 ## In-Training
 Koromon: L14 neglect > Chuumon; L14 friend > Guilmon; L14 wins20 > Betamon; L14 night > Candlemon; L14 > Agumon
 Tanemon: L16 neglect > Mushroommon; L16 friend > Lalamon; L16 night > Floramon; L16 > Palmon
-Bukamon: L18 neglect > Gizamon; L18 friend > Betamon; L18 wins20 > Crabmon; L18 night > Otamamon; L18 > Gomamon
+Bukamon: L18 neglect > Gizamon; L18 friend night > Swimmon; L18 friend > Betamon; L18 wins20 > Crabmon; L18 night > Otamamon; L18 > Gomamon
 Tokomon: L14 neglect > Kunemon; L14 friend > Armadillomon; L14 night > Tapirmon; L14 > Patamon
 Tsunomon: L14 neglect > Goblimon; L14 friend > Elecmon; L14 > Gabumon
 Motimon: L14 friend > Fanbeemon; L14 wins20 > Gotsumon; L14 night > Hagurumon; L14 > Tentomon
@@ -46,7 +46,7 @@ Kokomon: L16 neglect > Demidevimon; L16 > Lopmon
 ## Rookie
 Agumon: L28 neglect > Numemon; L28 friend > Meramon; L28 wins40 > Tyrannomon; L28 > Greymon
 Palmon: L32 neglect > Sukemon; L32 friend > Kiwimon; L32 night > Woodmon; L32 > Togemon
-Gomamon: L30 neglect > Numemon; L30 friend > Coelamon; L30 > Ikkakumon
+Gomamon: L30 neglect > Numemon; L30 friend > Coelamon; L30 wins40 > Shellmon; L30 > Ikkakumon
 Veemon: digimental Courage > Flamedramon; digimental Friendship > Raidramon; L30 atk > ExVeemon; L30 def > Veedramon
 Hawkmon: digimental Love > Halsemon; digimental Sincerity > Shurimon; L26 > Aquilamon
 Armadillomon: digimental Knowledge > Digmon; digimental Reliability > Submarimon; L26 > Ankylomon
@@ -77,7 +77,7 @@ Lalamon: L26 night > Woodmon; L26 > Togemon
 Tapirmon: L26 friend > Wizardmon; L26 night > Monochromon; L26 > Boarmon
 Chuumon: L24 neglect > Numemon; L24 friend > Gatomon; L24 > Sukemon
 Gotsumon: L26 night > Golemon; L26 > Monochromon
-Betamon: L28 friend > Coelamon; L28 night > Gekomon; L28 > Seadramon
+Betamon: L28 friend > Coelamon; L28 wins40 > Shellmon; L28 night > Gekomon; L28 > Seadramon
 Otamamon: L26 neglect > Raremon; L26 friend > Seadramon; L26 > Gekomon
 Crabmon: L26 friend > Shellmon; L26 night > Gesomon; L26 > Coelamon
 Gizamon: L26 neglect > Raremon; L26 wins40 > Seadramon; L26 > Gesomon

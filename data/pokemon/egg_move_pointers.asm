@@ -128,7 +128,7 @@ EggSpeciesMovesPointers::
 	dw ParrotmonEggSpeciesMoves         ; Magmar
 	dw PinsirEggSpeciesMoves            ; Pinsir
 	dw NoEggSpeciesMoves                ; Tauros
-	dw SwimmonEggSpeciesMoves           ; Swimmon
+	dw BukamonEggSpeciesMoves           ; Swimmon
 	dw SwimmonEggSpeciesMoves           ; Gyarados
 	dw BukamonEggSpeciesMoves           ; Seadramon
 	dw NoEggSpeciesMoves                ; Ditto
@@ -210,7 +210,7 @@ EggSpeciesMovesPointers::
 	dw DemiveemonEggSpeciesMoves        ; Ankylomon
 	dw TsunomonEggSpeciesMoves          ; Elecmon
 	dw PagumonEggSpeciesMoves           ; Leomon
-	dw DemiveemonEggSpeciesMoves        ; Submarimon
+	dw BukamonEggSpeciesMoves           ; Submarimon
 	dw MotimonPlainEggSpeciesMoves      ; Hunybeemon
 	dw TokomonEggSpeciesMoves           ; Shakkoumon
 	dw MinomonEggSpeciesMoves           ; Shadramon

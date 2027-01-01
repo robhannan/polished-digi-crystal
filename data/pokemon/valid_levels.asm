@@ -129,7 +129,7 @@ ValidPokemonLevels: ; for Wonder Trade
 	db  20,  46 ; Magmar
 	db  10, 100 ; Pinsir
 	db  20, 100 ; Tauros
-	db  12,  37 ; Swimmon
+	db  18,  37 ; Swimmon
 	db  20, 100 ; Gyarados
 	db  26,  49 ; Seadramon
 	db   1, 100 ; Ditto
