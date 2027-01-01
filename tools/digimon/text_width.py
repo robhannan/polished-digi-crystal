@@ -394,6 +394,32 @@ def check_yes_no(font):
 				problems.append(f'{path}: {word!r} is not as in {FONT[1]}')
 
 
+def check_lost_letters():
+	"""The letters that "Yes" and "No" replace are only left in the narrow font, so only messages can have them."""
+	constants, charmap = read('constants/text_constants.asm'), read('constants/charmap.asm')
+	lost = set()
+	for word in 'YES_TILE', 'NO_TILE':
+		first = int(re.search(rf'^DEF {word} +EQU \$(\w+)', constants, re.M)[1], 16)
+		lost |= {first, first + 1}
+	found = {char for char, code in re.findall(r'^\tcharmap "(.+?)", +\$(\w\w)', charmap, re.M) if int(code, 16) in lost}
+	if len(found) != len(lost):
+		problems.append(f'the letters in the place of Yes and No are {found}')
+	letters = re.compile('[' + ''.join(found) + ']')
+	messages = 0
+	for path in sorted(Path('.').glob('**/*.asm')):
+		if path == Path('constants/charmap.asm'):
+			continue
+		for number, line in enumerate(read(path).splitlines(), 1):
+			if not any(letters.search(string) for string in re.findall(r'^[^;"]*"[^"]*"|(?<=,)[^;"]*"[^"]*"|\'[^\']\'', line)):
+				continue
+			if path.parts[0] == 'maps' and re.match(r'\t(text|line|cont|para) "', line):
+				messages += 1
+			else:
+				problems.append(f'{path}:{number}: {line.strip()} has letters that only messages can show')
+	if not messages:
+		problems.append('no messages with the letters in the place of Yes and No were found')
+
+
 def check_start_menu(font):
 	"""Whatever the player has, the start menu can't share tiles with the save box or a message on top of it."""
 	constants, menu = read('constants/text_constants.asm'), read('engine/menus/start_menu.asm')
@@ -563,6 +589,7 @@ def find_problems(font, strict=False):
 	check_lists(font)
 	check_labels(font)
 	check_yes_no(font)
+	check_lost_letters()
 	check_start_menu(font)
 	check_menus(font)
 	check_map_tiles()
