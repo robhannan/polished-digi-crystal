@@ -153,11 +153,11 @@ PokemonJournalWalkerScript:
 	para "Special Feature: Ex-Leader"
 	line "Walker!"
 
-	para "Falkner's father Walker"
-	line "is rumored"
+	para "Walker left the Violet Gym to"
+	line "Yolei."
 
-	para "to be wandering around Johto"
-	line "as a vagabond."
+	para "He is rumored to be wandering"
+	line "around Johto as a vagabond."
 	done
 
 AcademyEarlSpinMovement:

@@ -82,16 +82,15 @@ LizRuinsOfAlphGossipText:
 LizFalknerGossipText:
 	text "Listen, listen!"
 
-	para "Don't you think Falkner of Violet"
-	line "Gym is cool and handsome?"
+	para "Don't you think Yolei of Violet"
+	line "Gym is cool?"
 
-	para "But they say his dad, who's out"
-	line "training on the road,"
+	para "They say she took over from"
+	line "Walker, who's out training on"
 
-	para "is even more cool and handsome"
-	line "than Falkner."
+	para "the road."
 
-	para "I wish I could meet him!"
+	para "I wish I could be like her!"
 	done
 
 LizEarlGossipText:
@@ -163,8 +162,10 @@ LizSalonGossipText:
 LizWhitneyGossipText:
 	text "Listen, listen!"
 
-	para "Goldenrod Gym's Whitney began"
-	line "battling only a little while ago!"
+	para "Goldenrod Gym's Catherine came"
+	line "from Paris only a little while"
+
+	para "ago!"
 
 	para "But the #mon League chose"
 	line "her as a Gym Leader!"

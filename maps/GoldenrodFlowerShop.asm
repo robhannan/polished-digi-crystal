@@ -154,10 +154,11 @@ GoldenrodFlowerShopTeacherAskWantToBorrowWaterBottleText:
 	done
 
 GoldenrodFlowerShopTeacherBetterThanWhitneyText:
-	text "Oh, you're better than Whitney."
+	text "Oh, you're better than"
+	line "Catherine."
 
-	para "Do you know about that"
-	line "wiggly tree?"
+	para "Do you know about that wiggly"
+	line "tree?"
 
 	para "If you wet it with a water"
 	line "bottle, it attacks."
@@ -167,7 +168,8 @@ GoldenrodFlowerShopTeacherBetterThanWhitneyText:
 	done
 
 GoldenrodFlowerShopTeacherHeresTheSquirtbottleText:
-	text "Oh, you're better than Whitney…"
+	text "Oh, you're better than"
+	line "Catherine…"
 
 	para "You'll be OK, then. Here's my"
 	line "water bottle!"
@@ -183,12 +185,12 @@ GoldenrodFlowerShopFloriaWonderIfSisWillLendWaterBottleText:
 
 	para "she told me it's dangerous."
 
-	para "If I beat Whitney, I wonder if"
+	para "If I beat Catherine, I wonder if"
 	line "she'll lend me her water bottle…"
 	done
 
 GoldenrodFlowerShopFloriaYouBeatWhitneyText:
-	text "Wow, you beat Whitney? Cool!"
+	text "Wow, you beat Catherine? Cool!"
 
 	para "Maybe you can take care of the"
 	line "jiggly tree."

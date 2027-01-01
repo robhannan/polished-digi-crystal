@@ -384,7 +384,7 @@ TrainerPicnickerGina1:
 
 .LeafStone:
 	callstd giftf
-	verbosegiveitem DIGIMENTAL_SINCERITY, iffalsefwd .BagFull
+	verbosegiveitem MIRACLE_SEED, iffalsefwd .BagFull
 	clearflag ENGINE_GINA_HAS_LEAF_STONE
 	setevent EVENT_GINA_GAVE_LEAF_STONE
 	jumpstd numberacceptedf

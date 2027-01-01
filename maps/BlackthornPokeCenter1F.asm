@@ -26,12 +26,13 @@ PokemonJournalClairScript:
 
 	text "#mon Journal"
 
-	para "Special Feature: Leader Clair!"
+	para "Special Feature: Leader Davis!"
 
-	para "Clair's bright blue outfit"
+	para "Davis says that his dream is to"
+	line "run a noodle cart."
 
-	para "and cape have made her the"
-	line "latest name in fashion."
+	para "His #mon taste all of his"
+	line "recipes."
 	done
 
 ProfOaksAide4Script:

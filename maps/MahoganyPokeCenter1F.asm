@@ -25,17 +25,14 @@ PokemonJournalPryceScript:
 
 	text "#mon Journal"
 
-	para "Special Feature: Leader Pryce!"
+	para "Special Feature: Leader Willis!"
 
-	para "Pryce's middle name is Willow."
+	para "Willis is a whiz with computers."
 
-	para "His fighting style is said to be"
-	line "as flexible"
+	para "He is said to have made his"
+	line "first program when he was only"
 
-	para "as a willow tree in winter,"
-
-	para "which has earned him the"
-	line "nickname “the winter trainer”."
+	para "a small child."
 	done
 
 MahoganyPokeCenter1FPokefanmText:

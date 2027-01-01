@@ -50,7 +50,7 @@ AzaleaGymStatue:
 
 AzaleaGymBugsyScript:
 	checkevent EVENT_BEAT_BUGSY
-	iftrue_jumptextfaceplayer .AfterText
+	iftruefwd .FightDone
 	showtextfaceplayer .SeenText
 	winlosstext .BeatenText, 0
 	loadtrainer BUGSY, 1
@@ -64,23 +64,18 @@ AzaleaGymBugsyScript:
 	setevent EVENT_BEAT_BUG_CATCHER_BENNY
 	setevent EVENT_BEAT_BUG_CATCHER_AL
 	setevent EVENT_BEAT_BUG_CATCHER_JOSH
-	writethistext
-		text "Do you know the benefits of the"
-		line "Hive Badge?"
+	sjumpfwd .GiveRewards
 
-		para "If you have it,"
-
-		para "#mon up to <LV>30 will obey"
-		line "you, even traded ones."
-
-		para "#mon that know Cut will"
-		line "be able"
-
-		para "to use it outside of battle too."
-
-		para "Here, I also want you to"
-		line "have this."
-		done
+.FightDone:
+	checkevent EVENT_GOT_TM69_U_TURN
+	iftrue_jumptextfaceplayer .AfterText
+	faceplayer
+	opentext
+.GiveRewards:
+	writetext .BadgeText
+	promptbutton
+	verbosegiveitem DIGIMENTAL_KNOWLEDGE, iffalse_endtext
+	writetext .DigimentalText
 	promptbutton
 	verbosegivetmhm TM_U_TURN
 	setevent EVENT_GOT_TM69_U_TURN
@@ -91,37 +86,63 @@ AzaleaGymBugsyScript:
 	para "It lets your #mon attack,"
 	line "then switch out right away."
 
-	para "Isn't that great?"
-	line "I discovered it!"
+	para "Knowing when to step back is a"
+	line "strength too."
+	done
+
+.BadgeText:
+	text "With the Hive Badge, #mon up"
+	line "to <LV>30 will obey you, even"
+
+	para "traded ones."
+
+	para "#mon that know Cut will be"
+	line "able to use it outside of battle"
+
+	para "too."
+
+	para "I would also like you to have"
+	line "this."
+	done
+
+.DigimentalText:
+	text "That is the Digimental of"
+	line "Knowledge."
+
+	para "With it, an Armadillomon can"
+	line "Armor Digivolve into Digmon."
+
+	para "Please take this as well."
 	done
 
 .SeenText:
-	text "I'm Bugsy!"
+	text "Good day. I am Cody, the Leader"
+	line "of the Azalea Gym."
 
-	para "I never lose when it comes to"
-	line "bug #mon."
+	para "My grandfather teaches me"
+	line "kendo."
 
-	para "My research is going to make me"
-	line "the authority on bug #mon!"
+	para "He says to face every opponent"
+	line "with honesty and respect."
 
-	para "Let me demonstrate what I've"
-	line "learned from my studies."
+	para "Armadillomon and I will give you"
+	line "our very best!"
 	done
 
 .BeatenText:
-	text "Whoa, amazing! You're an expert"
-	line "on #mon!"
+	text "That was a splendid battle. I"
+	line "have much to learn."
 
-	para "My research isn't complete yet."
-
-	para "OK, you win. Take this Badge."
+	para "Please accept this Badge."
 	done
 
 .AfterText:
-	text "Bug #mon are deep. There are"
-	line "many mysteries to be explored."
+	text "Thank you for the lesson."
 
-	para "Study your favorites thoroughly."
+	para "Grandfather says that a loss"
+	line "only matters if you learn"
+
+	para "nothing from it."
 	done
 
 AzaleaGymGuyScript:
@@ -131,19 +152,18 @@ AzaleaGymGuyScript:
 
 	text "Yo, challenger!"
 
-	para "Bugsy's young,"
+	para "Cody's young, but don't let that"
+	line "fool you. He's as steady as a"
 
-	para "but his knowledge of bug"
-	line "#mon is for real."
+	para "rock!"
 
-	para "It's going to be tough without"
-	line "my advice."
+	para "Armadillomon has a tough shell,"
+	line "and a Ground-type shrugs off"
 
-	para "Let's see… Bug #mon don't"
-	line "like fire."
+	para "electricity."
 
-	para "Flying-type moves are super"
-	line "effective too."
+	para "Water, Grass and Ice-type"
+	line "moves will get through to it!"
 	done
 
 .WinText:

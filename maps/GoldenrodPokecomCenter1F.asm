@@ -265,10 +265,13 @@ PokemonJournalWhitneyScript:
 
 	text "#mon Journal"
 
-	para "Special Feature: Leader Whitney!"
+	para "Special Feature: Leader"
+	line "Catherine!"
 
-	para "Whitney is said to admire Bruno"
-	line "of the Elite Four."
+	para "Catherine is said to have"
+	line "brought flower seeds from Paris"
+
+	para "to plant all over Goldenrod."
 	done
 
 JudgeMachineScript:

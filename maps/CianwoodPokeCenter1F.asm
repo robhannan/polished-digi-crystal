@@ -26,15 +26,12 @@ PokemonJournalChuckScript:
 
 	text "#mon Journal"
 
-	para "Special Feature: Leader Chuck!"
+	para "Special Feature: Leader Michael!"
 
-	para "Chuck is said to really like"
-	line "sweet desserts."
+	para "Michael's father is a movie star,"
+	line "but Michael says he would"
 
-	para "However, he has also been seen"
-	line "training under a heavy waterfall"
-
-	para "to work them off."
+	para "rather play baseball."
 	done
 
 CianwoodGymGuyScript:

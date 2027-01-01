@@ -370,10 +370,10 @@ OlivineCityYoungster2Text:
 	done
 
 OlivineCityLass2Text:
-	text "Jasmine, our Gym Leader, is a"
-	line "shy girl."
+	text "Ryo, our Gym Leader, is a real"
+	line "adventurer."
 
-	para "She's no pushover, mind!"
+	para "He's the coolest!"
 	done
 
 OlivineCitySignText:
@@ -390,9 +390,9 @@ OlivineCityPortSignText:
 
 OlivineGymSignText:
 	text "Olivine City #mon Gym"
-	line "Leader: Jasmine"
+	line "Leader: Ryo"
 
-	para "The Steel-Clad Defense Girl"
+	para "The Legendary Tamer"
 	done
 
 OlivineLighthouseSignText:

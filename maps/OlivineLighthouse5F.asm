@@ -45,8 +45,8 @@ GenericTrainerSailorErnest:
 	done
 
 SailorErnestSeenText:
-	text "I wanted to battle Jasmine, but"
-	line "she's not up to it now."
+	text "I wanted to battle Ryo, but he's"
+	line "not up to it now."
 
 	para "So, how about you?"
 	done

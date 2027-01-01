@@ -642,9 +642,9 @@
 
 ; More Johto story events
 	const EVENT_WARPED_FROM_ROUTE_35_NATIONAL_PARK_GATE
-	const_skip ; unused
-	const_skip ; unused
-	const_skip ; unused
+	const EVENT_GOT_DIGIMENTAL_OF_HOPE
+	const EVENT_GOT_DIGIMENTAL_OF_LIGHT
+	const EVENT_GOT_DIGIMENTAL_OF_MIRACLES
 	const_skip ; unused
 	const EVENT_DOOR_1_OPEN
 	const EVENT_DOOR_2_OPEN

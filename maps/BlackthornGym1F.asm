@@ -55,7 +55,7 @@ BlackthornGymStatue:
 
 BlackthornGymClairScript:
 	checkflag ENGINE_RISINGBADGE
-	iftrue_jumptextfaceplayer ClairPokemonLeagueDirectionsText
+	iftruefwd .HasBadge
 	checkevent EVENT_BEAT_CLAIR
 	iftrue_jumptextfaceplayer .TooMuchToExpectText
 	showtextfaceplayer .IntroText
@@ -75,85 +75,91 @@ BlackthornGymClairScript:
 	clearevent EVENT_BLACKTHORN_CITY_GRAMPS_NOT_BLOCKING_DRAGONS_DEN
 	end
 
+.HasBadge:
+	; Davis gives the Digimental in Dragon's Den, unless the Bag was full.
+	checkevent EVENT_GOT_TM59_DRAGON_PULSE
+	iffalse_jumptextfaceplayer ClairPokemonLeagueDirectionsText
+	checkevent EVENT_GOT_DIGIMENTAL_OF_MIRACLES
+	iftrue_jumptextfaceplayer ClairPokemonLeagueDirectionsText
+	faceplayer
+	opentext
+	writetext ClairMiraclesText ; in DragonsDenB1F.asm
+	promptbutton
+	verbosegiveitem DIGIMENTAL_MIRACLES, iffalse_endtext
+	setevent EVENT_GOT_DIGIMENTAL_OF_MIRACLES
+	jumpopenedtext ClairPokemonLeagueDirectionsText
+
 .IntroText:
-	text "I am Clair."
+	text "Yo! I'm Davis, the best Gym"
+	line "Leader in Johto!"
 
-	para "The world's best dragon master."
+	para "OK, so maybe I'm the only one"
+	line "who says that."
 
-	para "I can hold my own against even"
-	line "the #mon League's Elite Four."
+	para "But Veemon believes in me, and"
+	line "that's all I need!"
 
-	para "Do you still want to take"
-	line "me on?"
+	para "I never give up, no matter who"
+	line "I'm up against."
 
-	para "…Fine."
-	line "Let's do it!"
-
-	para "As a Gym Leader,"
-
-	para "I will use my full power against"
-	line "any opponent!"
+	para "Ready? Let's kick it up a notch!"
 	done
 
 .WinText:
-	text "I lost?"
+	text "Aw, man! We lost?"
 
-	para "I don't believe it. There must be"
-	line "some mistake…"
+	para "And I was so sure we had you!"
 	done
 
 .GoToDragonsDenText:
-	text "I won't admit this."
+	text "That was some battle! But I"
+	line "can't just hand over the last"
 
-	para "I may have lost,"
+	para "Badge."
 
-	para "but you're still not ready for"
-	line "the #mon League."
+	para "The Master says everyone has"
+	line "to take the Dragon-master"
 
-	para "I know. You should take the"
-	line "Dragon-master challenge."
+	para "challenge first. I had to do it"
+	line "too!"
 
 	para "Behind this Gym is a place"
 	line "called Dragon's Den."
 
-	para "There is a small shrine at"
-	line "its center."
-	cont "Go there."
+	para "There's a small shrine at its"
+	line "center. Go there."
 
-	para "If you can prove that you've"
-	line "lost your lazy ideals,"
+	para "If you prove what's in your"
+	line "heart, I'll give you the Badge"
 
-	para "I will recognize you as a trainer"
-	line "worthy of a Gym Badge!"
+	para "myself!"
 	done
 
 .TooMuchToExpectText:
 	text "What's the matter?"
 
-	para "Is it too much to expect"
-	line "of you?"
+	para "You're not giving up, are you?"
+	line "No way!"
 	done
 
 ClairPokemonLeagueDirectionsText:
-	text "What's the matter?"
-
-	para "Aren't you headed to the"
-	line "#mon League?"
+	text "Aren't you headed to the #mon"
+	line "League?"
 
 	para "Do you know how to get there?"
 
 	para "From here, go to New Bark Town."
 	line "Then Surf east."
 
-	para "The route there is very tough."
+	para "It's a really tough route."
 
 	para "Don't you dare lose at the"
 	line "#mon League!"
 
-	para "If you do, I'll feel even worse"
-	line "about having lost to you!"
+	para "You beat me, so you're carrying"
+	line "my pride too. Give it everything"
 
-	para "Give it everything you've got."
+	para "you've got!"
 	done
 
 BlackthornGymGuyScript:
@@ -166,20 +172,22 @@ BlackthornGymGuyScript:
 	para "It's been a long journey, but we"
 	line "are almost done! Count on me!"
 
-	para "Clair uses the mythical and"
-	line "sacred Dragon-type #mon."
+	para "Davis is a hothead, and his"
+	line "Dragon-type #mon hit just as"
 
-	para "You can't damage them"
-	line "very easily."
+	para "hard!"
 
-	para "But you know,"
+	para "You can't damage them very"
+	line "easily."
 
-	para "they're supposed to be weak"
-	line "against Ice-type moves."
+	para "But you know, they're supposed"
+	line "to be weak against Ice-type"
+
+	para "moves."
 	done
 
 .WinText:
-	text "You were great to beat Clair!"
+	text "You were great to beat Davis!"
 
 	para "All that's left is the #mon"
 	line "League challenge."

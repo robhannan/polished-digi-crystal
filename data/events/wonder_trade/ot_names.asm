@@ -107,14 +107,14 @@ WonderTradeOTNames1:
 	rawchar "Rudy@@@" ; $68
 	rawchar "Luana@@" ; $69
 	rawchar "Prima@@" ; $6a
-	rawchar "Falkner" ; $6b
-	rawchar "Bugsy@@" ; $6c
-	rawchar "Whitney" ; $6d
-	rawchar "Morty@@" ; $6e
-	rawchar "Chuck@@" ; $6f
-	rawchar "Jasmine" ; $70
-	rawchar "Pryce@@" ; $71
-	rawchar "Clair@@" ; $72
+	rawchar "Yolei@@" ; $6b
+	rawchar "Cody@@@" ; $6c
+	rawchar "Cathy@@" ; $6d
+	rawchar "Ken@@@@" ; $6e
+	rawchar "Michael" ; $6f
+	rawchar "Ryo@@@@" ; $70
+	rawchar "Willis@" ; $71
+	rawchar "Davis@@" ; $72
 	rawchar "Will@@@" ; $73
 	rawchar "Koga@@@" ; $74
 	rawchar "Karen@@" ; $75

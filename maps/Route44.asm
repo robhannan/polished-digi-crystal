@@ -398,7 +398,7 @@ GenericTrainerCooltrainermAllen:
 	para "No wonder you're so tough."
 
 	para "I wonder if Ecruteak Gym's"
-	line "Morty is still in training?"
+	line "Ken is still in training?"
 
 	para "He really hammered me."
 	done

@@ -31,7 +31,7 @@ GenericTrainerLassConnie:
 
 	para "I'll pray for the #mon here,"
 
-	para "so Jasmine can come back to"
+	para "so Ryo can come back to"
 	line "the Gym."
 	done
 
@@ -51,10 +51,10 @@ SailorKentScript:
 	done
 
 SailorKentSeenText:
-	text "Jasmine must be worried sick"
-	line "about the #mon here."
+	text "Ryo must be worried sick about"
+	line "the #mon here."
 
-	para "She won't even smile these days."
+	para "He won't even smile these days."
 	done
 
 SailorKentBeatenText:
@@ -69,14 +69,13 @@ SailorKentFinalText:
 	done
 
 LassConnieSeenText:
-	text "Jasmine is this city's Gym"
-	line "Leader."
+	text "Ryo is this city's Gym Leader."
 
-	para "I mean to bring her back"
-	line "with me."
+	para "I mean to bring him back with"
+	line "me."
 
-	para "Nobody had better get in"
-	line "my way!"
+	para "Nobody had better get in my"
+	line "way!"
 	done
 
 LassConnieBeatenText:

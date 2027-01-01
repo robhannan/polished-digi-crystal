@@ -29,6 +29,12 @@ BillsGrandpa:
 	promptbutton
 	setevent EVENT_MET_BILLS_GRANDPA
 .MetGrandpa:
+	; His Digimentals are second copies, so they wait for six Gyms.
+	checkevent EVENT_GOT_EVERSTONE_FROM_BILLS_GRANDPA
+	iffalsefwd .NoWait
+	checkevent EVENT_BEAT_JASMINE
+	iffalse_jumpopenedtext BillsGrandpaComeAgainText
+.NoWait:
 	checkevent EVENT_SHOWED_DEMIVEEMON_TO_BILLS_GRANDPA
 	iftrue .ShowedDemiveemon
 	checkevent EVENT_SHOWED_MURKROW_TO_BILLS_GRANDPA

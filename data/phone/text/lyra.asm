@@ -114,7 +114,7 @@ LyraPhoneSpecialText_FirstBadge:
 
 	para "I just got my first Gym Badge!"
 
-	para "Falkner's Pegasusmon is strong,"
+	para "Yolei's Hawkmon is strong,"
 	line "but mine beat him!"
 
 	para "I just had to tell you,"

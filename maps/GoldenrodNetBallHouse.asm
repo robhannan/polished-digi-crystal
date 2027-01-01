@@ -49,5 +49,5 @@ GoldenrodNetBallHouseBugCatcherText:
 
 	para "in National Park on Route 35."
 
-	para "Sometimes even Bugsy competes."
+	para "Sometimes even Ken competes."
 	done

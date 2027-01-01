@@ -29,12 +29,12 @@ PokemonJournalJasmineScript:
 
 	text "#mon Journal"
 
-	para "Special Feature: Leader Jasmine!"
+	para "Special Feature: Leader Ryo!"
 
-	para "Rumor has it that Jasmine and"
-	line "Erika, the Celadon Gym Leader,"
+	para "Rumor has it that Ryo once"
+	line "vanished for months and came"
 
-	para "chat about fashion together."
+	para "home with a dragon at his side."
 	done
 
 BeautyCharlotteScript:

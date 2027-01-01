@@ -41,12 +41,15 @@ OlivineGymJasmineScript:
 	iftrue_jumpopenedtext Jasmine_GoodLuck
 	writetext Jasmine_BadgeSpeech
 	promptbutton
+	verbosegiveitem DIGIMENTAL_FRIENDSHIP, iffalse_endtext
+	writetext Jasmine_BadgeSpeech2
+	promptbutton
 	verbosegivetmhm TM_IRON_TAIL
 	setevent EVENT_GOT_TM23_IRON_TAIL
 	jumpthisopenedtext
 
-	text "…You could use that TM to"
-	line "teach Iron Tail."
+	text "You can use that TM to teach"
+	line "Iron Tail."
 	done
 
 OlivineGymGuyScript:
@@ -56,10 +59,13 @@ OlivineGymGuyScript:
 	iffalse_jumptextfaceplayer OlivineGymGuyPreText
 	jumpthistextfaceplayer
 
-	text "Jasmine uses the newly"
-	line "discovered Steel-type."
+	text "Ryo is a legend. They say he"
+	line "can outlast anybody!"
 
-	para "I don't know very much about it."
+	para "His #mon are mostly dragons."
+
+	para "Bring Ice, Dragon or Fairy-type"
+	line "moves if you have them!"
 	done
 
 OlivineGymLassConnie:
@@ -76,7 +82,7 @@ OlivineGymLassConnie:
 	line "are from the Lighthouse."
 
 	para "It's time you showed that"
-	line "to Jasmine!"
+	line "to Ryo!"
 
 	para "Good luck!"
 	done
@@ -135,62 +141,69 @@ OlivineGymStatue:
 	jumpstd gymstatue3
 
 Jasmine_SteelTypeIntro:
-	text "…Thank you for your help at"
-	line "the Lighthouse…"
+	text "Thanks for your help at the"
+	line "Lighthouse. I owe you one."
 
-	para "But this is different. Please"
-	line "allow me to introduce myself."
+	para "But I don't go easy on anyone,"
+	line "friend or not."
 
-	para "I am Jasmine, a Gym Leader. I"
-	line "use the Steel-type."
+	para "I'm Ryo. I've crossed more worlds"
+	line "than I can count, and fought my"
 
-	para "…Do you know about the"
-	line "Steel-type?"
+	para "way out of most of them."
 
-	para "They are very hard, cold, sharp,"
-	line "and really strong."
+	para "Strikedramon still charges in"
+	line "first and thinks later."
 
-	para "…Um… May I begin?"
+	para "Think you can keep up with us?"
 	done
 
 Jasmine_BetterTrainer:
-	text "…You are a better trainer than"
-	line "me, in both skill and kindness."
+	text "Ha! I haven't had a battle like"
+	line "that in a long time."
 
-	para "In accordance with League rules,"
-	line "I confer upon you this Badge."
+	para "By the League's rules, this"
+	line "Badge is yours."
+	done
+
+Jasmine_BadgeSpeech2:
+	text "The Digimental of Friendship. It"
+	line "turns a Veemon into Raidramon."
+
+	para "Friends are what got me home."
+	line "Here, this is for you too."
 	done
 
 Jasmine_BadgeSpeech:
 	text "With that Badge, all #mon up"
-	line "to <LV>70, even traded ones,"
+	line "to <LV>70, even traded ones, will"
 
-	para "will obey you without question."
+	para "obey you without question."
 
-	para "…Um… Please take this too…"
+	para "This one isn't in the rules. It's"
+	line "from me."
 	done
 
 Jasmine_GoodLuck:
-	text "Um… I don't know how to say"
-	line "this, but good luck…"
+	text "The road ahead gets rough, but"
+	line "you've got good partners."
+
+	para "Good luck out there."
 	done
 
 OlivineGymGuyWinText:
 	text "That was awesome."
 
-	para "The Steel-type, huh?"
-
-	para "That was a close encounter of"
-	line "an unknown kind!"
+	para "You just beat a living legend!"
 	done
 
 OlivineGymGuyPreText:
-	text "Jasmine, the Gym Leader, is at"
-	line "the Lighthouse."
+	text "Ryo, the Gym Leader, is at the"
+	line "Lighthouse."
 
-	para "She's been tending to a"
-	line "sick #mon."
+	para "He's been tending to a sick"
+	line "#mon."
 
-	para "A strong trainer has to"
-	line "be compassionate."
+	para "A strong trainer has to be"
+	line "compassionate."
 	done

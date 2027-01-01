@@ -233,13 +233,14 @@ MapFightingDojoSignpost2Script:
 	iftruefwd .saturday_agatha
 	jumpthisopenedtext
 
-	text "Saturday: Whitney, Chuck, ???"
+	text "Saturday: Catherine,"
+	line "Michael, ???"
 	done
 .saturday_agatha
 	jumpthisopenedtext
 
-	text "Saturday: Whitney,"
-	line "Chuck, Agatha"
+	text "Saturday: Catherine,"
+	line "Michael, Agatha"
 	done
 
 BlackBeltText_ExplainsRematches:
@@ -427,19 +428,21 @@ BlueText_Greeting:
 	done
 
 FalknerText_Greeting:
-	text "I'm in top form today."
+	text "Hey, <PLAYER>! Hawkmon and I"
+	line "have been practicing!"
 
-	para "It's a pleasure to be able to"
-	line "battle you again!"
+	para "Ready for round two?"
 	done
 
 BugsyText_Greeting:
-	text "Good to see you again! Behold"
-	line "my bug research!"
+	text "It is good to see you again."
+
+	para "I have been training every day."
+	line "Please do not hold back!"
 	done
 
 WhitneyText_Greeting:
-	text "Hi, <PLAYER>!"
+	text "Bonjour, <PLAYER>!"
 
 	para "Since we're both here, let's have"
 	line "a battle!"
@@ -448,40 +451,42 @@ WhitneyText_Greeting:
 	done
 
 MortyText_Greeting:
-	text "The legendary #mon did not"
-	line "choose me…"
+	text "We meet again, <PLAYER>."
 
-	para "But that does not mean I have"
-	line "lost out on my future."
+	para "I have built something I'm proud"
+	line "of with my partners. Let me"
 
-	para "Let's battle!"
+	para "show you."
 	done
 
 ChuckText_Greeting:
 	text "There you are!"
 
-	para "Taste my 24-hour training!"
+	para "Top of the ninth, bases loaded."
+	line "Let's go!"
 	done
 
 JasmineText_Greeting:
-	text "Hello, <PLAYER>… How are you?"
-	line "I'm doing well…"
+	text "Hey, <PLAYER>. Still standing, I"
+	line "see."
 
-	para "Anyway, are you prepared to"
-	line "battle me again?"
+	para "So is Cyberdramon, and he"
+	line "wants a rematch!"
 	done
 
 PryceText_Greeting:
-	text "No need for words."
+	text "Hey, <PLAYER>! Terriermon and"
+	line "Lopmon missed you."
 
-	para "A #mon battle is the way for"
-	line "us to communicate."
+	para "Want to play?"
 	done
 
 ClairText_Greeting:
-	text "…So you are here."
+	text "Yo, <PLAYER>! I knew you'd"
+	line "show up!"
 
-	para "Now let's battle!"
+	para "We've got a brand new trick."
+	line "Let's go!"
 	done
 
 PalmerText_Greeting:
@@ -520,8 +525,8 @@ AgathaText_Greeting:
 WalkerText_Greeting:
 	text "Hey there, <PLAYER>!"
 
-	para "Seems like I just missed my son"
-	line "Falkner here earlier…"
+	para "Seems like I just missed my"
+	line "successor Yolei here earlier…"
 
 	para "How about if we battle instead?"
 	done
@@ -582,47 +587,46 @@ BlueText_WinLoss:
 	done
 
 FalknerText_WinLoss:
-	text "Mmm… It's still a long way to"
-	line "become the best trainer…"
+	text "Aww! And I had it all figured"
+	line "out!"
 	done
 
 BugsyText_WinLoss:
-	text "You must have studied a lot"
-	line "about #mon!"
+	text "I still have much to learn from"
+	line "you."
 	done
 
 WhitneyText_WinLoss:
 	text "You really are strong!"
 
-	para "But I won't lose next time!"
+	para "But I won't cry this time!"
 	done
 
 MortyText_WinLoss:
-	text "I've lost again…"
+	text "I lost, and yet I feel glad."
 
-	para "You have something more than"
-	line "just strength."
+	para "The old me would never"
+	line "understand."
 	done
 
 ChuckText_WinLoss:
-	text "Wahaha!"
-	line "A battle with you is never"
-	cont "boring!"
+	text "Ha! A battle with you is never"
+	line "boring!"
 	done
 
 JasmineText_WinLoss:
-	text "True to your reputation…"
+	text "You live up to your reputation."
 	done
 
 PryceText_WinLoss:
-	text "Mmm… Impressive!"
+	text "Momentai! It was fun."
 	done
 
 ClairText_WinLoss:
-	text "Way to go."
-	line "…"
+	text "Man, so close!"
 
-	para "Now give it your all!"
+	para "But I never give up. See you"
+	line "next time!"
 	done
 
 PalmerText_WinLoss:
@@ -676,23 +680,23 @@ FightingDojoScheduleQuestionText:
 	done
 
 FightingDojoScheduleSundayText:
-	text "Sunday: Jasmine, Erika, Sabrina"
+	text "Sunday: Ryo, Erika, Sabrina"
 	done
 
 FightingDojoScheduleMondayText:
-	text "Monday: Falkner, Janine, ???"
+	text "Monday: Yolei, Janine, ???"
 	done
 
 FightingDojoScheduleMondayWalkerText:
-	text "Monday: Falkner, Janine, Walker"
+	text "Monday: Yolei, Janine, Walker"
 	done
 
 FightingDojoScheduleTuesdayText:
-	text "Tuesday: Pryce, Blaine, ???"
+	text "Tuesday: Willis, Blaine, ???"
 	done
 
 FightingDojoScheduleTuesdayLoreleiText:
-	text "Tuesday: Pryce, Blaine, Lorelei"
+	text "Tuesday: Willis, Blaine, Lorelei"
 	done
 
 FightingDojoScheduleWednesdayText:
@@ -700,17 +704,17 @@ FightingDojoScheduleWednesdayText:
 	done
 
 FightingDojoScheduleThursdayText:
-	text "Thursday: Bugsy, ???, Morty"
+	text "Thursday: Cody, ???, Ken"
 	done
 
 FightingDojoScheduleThursdayPalmerText:
-	text "Thursday: Bugsy, Palmer, Morty"
+	text "Thursday: Cody, Palmer, Ken"
 	done
 
 FightingDojoScheduleFridayText:
-	text "Friday: Lt.Surge, ???, Clair"
+	text "Friday: Lt.Surge, ???, Davis"
 	done
 
 FightingDojoScheduleFridayYellowText:
-	text "Friday: Lt.Surge, Yellow, Clair"
+	text "Friday: Lt.Surge, Yellow, Davis"
 	done

@@ -77,6 +77,15 @@ DragonsDenB1FClairTrigger:
 	setevent EVENT_GOT_TM59_DRAGON_PULSE
 	writetext .DescribeDragonPulseText
 	promptbutton
+	writetext ClairMiraclesText
+	promptbutton
+	verbosegiveitem DIGIMENTAL_MIRACLES, iffalsefwd .NoRoom
+	setevent EVENT_GOT_DIGIMENTAL_OF_MIRACLES
+	sjumpfwd .GaveMiracles
+.NoRoom:
+	writetext .NoRoomText
+	promptbutton
+.GaveMiracles:
 	writetext ClairPokemonLeagueDirectionsText ; in BlackthornGym1F.asm
 	waitbutton
 	closetext
@@ -95,16 +104,21 @@ DragonsDenB1FClairTrigger:
 	done
 
 .GiveTMText:
-	text "Clair: I'm sorry about this."
+	text "Davis: Sorry for making you jump"
+	line "through all those hoops."
 
-	para "Here, take this as my apology."
+	para "Here, take this! You've earned"
+	line "it."
 	done
 
 .DescribeDragonPulseText:
-	text "That contains Dragon Pulse."
+	text "That contains Dragon Pulse. It's"
+	line "one of Paildramon's favorites!"
+	done
 
-	para "If you don't want it, you don't"
-	line "have to take it."
+.NoRoomText:
+	text "Your Bag's full? I'll hold on to"
+	line "it. Come see me at the Gym!"
 	done
 
 .WalksToYouMovement:
@@ -120,6 +134,14 @@ DragonsDenB1FClairTrigger:
 	slow_step_left
 	slow_step_left
 	step_end
+
+ClairMiraclesText:
+	text "This is the big one. The"
+	line "Digimental of Miracles!"
+
+	para "Use it on a Veemon, and it goes"
+	line "straight to Magnamon!"
+	done
 
 DragonsDenShrineSignText:
 	text "Dragon Shrine"
