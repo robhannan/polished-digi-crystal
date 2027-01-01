@@ -5,18 +5,16 @@ ParryAskNumber1Text:
 	para "We should meet again!"
 
 	para "How about giving me your"
-	line "number?"
+	line "mail address?"
 	done
 
 ParryAskNumber2Text:
-	text "So you want to register my"
-	line "phone number"
-
-	para "for a rematch, huh?"
+	text "So you want to register my mail"
+	line "address for a rematch, huh?"
 	done
 
 ParryNumberAcceptedText:
-	text "I'll call you whenever I feel"
+	text "I'll write you whenever I feel"
 	line "like battling!"
 	done
 
@@ -31,7 +29,7 @@ ParryNumberDeclinedText:
 
 ParryPhoneFullText:
 	text "Oh? There's no room to register"
-	line "my phone number."
+	line "my address."
 	done
 
 ParryRematchText:

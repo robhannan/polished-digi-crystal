@@ -216,7 +216,7 @@ DEF FIRST_REGULAR_TEXT_CHAR EQU $7f
 	charmap "↓",        $f3
 	charmap "′",        $f4
 	charmap "″",        $f5
-	charmap "<PHONE>",  $f6
+	charmap "<MAIL>",   $f6
 	charmap "<BLACK>",  $f7
 
 ; frame:

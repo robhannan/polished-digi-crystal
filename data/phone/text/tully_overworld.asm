@@ -7,16 +7,14 @@ TullyAskNumber1Text:
 	para "If I find any more items by the"
 	line "water, I'll give you some."
 
-	para "Just give me your phone"
-	line "number."
+	para "Just give me your mail address."
 	done
 
 TullyAskNumber2Text:
 	text "If I find any more items by the"
 	line "water, I'll give you some."
 
-	para "Just give me your phone"
-	line "number."
+	para "Just give me your mail address."
 	done
 
 TullyNumberAcceptedText:
@@ -30,7 +28,8 @@ TullyNumberDeclinedText:
 	done
 
 TullyPhoneFullText:
-	text "Your phone list is all filled up."
+	text "Your address book is all"
+	line "filled up."
 
 	para "Come back if you make room"
 	line "for me."

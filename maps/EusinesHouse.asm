@@ -218,10 +218,10 @@ EusineShowsSuicuneText:
 	done
 
 EusinesHouseGrampsThankYouGiftText:
-	text "My grandson Eusine called."
+	text "My grandson Eusine wrote to me."
 
-	para "He's doing well."
-	line "I'm happy for him!"
+	para "He's doing well. I'm happy"
+	line "for him!"
 
 	para "Thank you for checking on"
 	line "me, <PLAYER>!"

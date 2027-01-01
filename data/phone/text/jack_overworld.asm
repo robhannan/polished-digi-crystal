@@ -5,35 +5,36 @@ JackAskNumber1Text:
 
 	para "Want to trade battle tips?"
 
-	para "I'll phone if I get good info."
+	para "I'll write if I get good info."
 
-	para "Would you tell me your number?"
+	para "Would you tell me your"
+	line "mail address?"
 	done
 
 JackAskNumber2Text:
 	text "Want to trade battle tips?"
 
-	para "I'll phone if I get good info."
+	para "I'll write if I get good info."
 
-	para "Would you tell me your number?"
+	para "Would you tell me your"
+	line "mail address?"
 	done
 
 JackNumberAcceptedText:
-	text "I'll call you if I hear anything!"
+	text "I'll write you if I hear anything!"
 	done
 
 JackNumberDeclinedText:
 	text "Oh, OK. Too bad…"
 
 	para "Well, if you ever want my"
-	line "number, come see me, OK?"
+	line "address, come see me, OK?"
 	done
 
 JackPhoneFullText:
-	text "Oh?"
-	line "Your phone's full."
+	text "Oh? Your D-Terminal's full."
 
-	para "It can't register my number."
+	para "It can't register my address."
 	done
 
 JackRematchText:

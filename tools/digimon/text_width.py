@@ -91,15 +91,15 @@ MAP_TILES = (('NARROW_TEXT_TILE', 36, None), ('NARROW_MAP_TILE', 16, None), ('NA
 
 # Texts where RAM only ever holds something shorter than a name
 SHORT = {
-	('BrentAnswerPhoneText', 'wStringBuffer3'): 'Brent',
-	('BrentAnswerPhoneDayText', 'wStringBuffer3'): 'Brent',
-	('BrentAnswerPhoneNiteText', 'wStringBuffer3'): 'Brent',
 	('ErinMonIsMuchStrongerText', 'wStringBuffer3'): 'Erin',
 	('_PnP_Text4', 'wStringBuffer2'): '<CLASS>',
 	('_PnP_Text4', 'wStringBuffer1'): '<TRAINER>',
 	('TMMartCostsThisMuchText', 'wStringBuffer2'): 'TM00',
 	('ContestResults_PlayerWonAPrizeText', 'wStringBuffer3'): '1',
 }
+
+# These only name the trainer who sends the mail
+MAIL_SENDER = re.compile(r'\w+(?:AnswerPhone|Greet)(?:Day|Nite)?Text$'), 'wStringBuffer3'
 
 LABEL = re.compile(r'(\w+|(?=\.))(\.\w+)?:')
 STRING = re.compile(r'(text|line|cont|para|wrap|next1?|page|done|prompt)\b\s*(.*)')
@@ -177,6 +177,12 @@ def all_names():
 	"""Every name that a string buffer could hold, apart from those of Digimon, people, and partner items."""
 	return [name for path in NAMES for name in re.findall(r'\b(?:li|rawchar) "([^"@]+)', read(path))
 		if not PARTNER_ITEM.match(name)]
+
+
+def contact_names():
+	"""The trainers who send mail. Their constants are their names and a number."""
+	trainers = re.findall(r'^\tphone (?!TRAINER_NONE)\w+, +([A-Z]+)\d+,', read('data/phone/phone_contacts.asm'), re.M)
+	return [name.capitalize() for name in trainers]
 
 
 class Line:
@@ -260,6 +266,8 @@ class Checker:
 			if (scope, args[0]) in SHORT:
 				text = SHORT[scope, args[0]]
 				return self.font.inserts.get(text, text)
+			if MAIL_SENDER[0].match(scope) and args[0] == MAIL_SENDER[1]:
+				return self.font.widest(contact_names())
 			if (scope, args[0]) in PARTNER_ITEM_TEXTS:
 				self.shown.add((scope, args[0]))
 				names = re.findall(r'\bli "([^"]+)"', read('data/items/key_names.asm'))

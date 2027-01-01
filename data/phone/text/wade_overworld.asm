@@ -1,6 +1,5 @@
 WadeAskNumber1Text:
-	text "You're awesome!"
-	line "I like you!"
+	text "You're awesome! I like you!"
 
 	para "I look for #mon here"
 	line "every day."
@@ -10,7 +9,7 @@ WadeAskNumber1Text:
 
 	para "If you'd like, I'll share some."
 
-	para "Could I get your phone number?"
+	para "Could I get your mail address?"
 	done
 
 WadeAskNumber2Text:
@@ -19,7 +18,7 @@ WadeAskNumber2Text:
 
 	para "If you'd like, I'll share some."
 
-	para "Could I get your phone number?"
+	para "Could I get your mail address?"
 	done
 
 WadeNumberAcceptedText:
@@ -31,12 +30,12 @@ WadeNumberAcceptedText:
 
 WadeNumberDeclinedText:
 	text "Oh well. Don't be shy if you"
-	line "want to get my number."
+	line "want to get my address."
 	done
 
 WadePhoneFullText:
-	text "Your phone list has no room for"
-	line "my number."
+	text "Your address book has no room"
+	line "for me."
 	done
 
 WadeRematchText:

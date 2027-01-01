@@ -18,13 +18,11 @@ JackDefeatedMonText:
 	done
 
 JackLostAMonText:
-	text "Oh, and listen."
-	line "I missed catching"
-
-	para "a "
+	text "Oh, and guess what. I missed"
+	line "catching a "
 	text_ram wStringBuffer4
-	text " by just a"
-	line "tiny bit."
+
+	para "by just a tiny bit."
 
 	para "If I'd been a bit more informed,"
 	line "I'm sure I would've caught it…"
@@ -38,8 +36,7 @@ JackBattleRematchText:
 	text_ram wStringBuffer5
 	text "."
 
-	para "Give me a shout if you're"
-	line "nearby."
+	para "Drop me a line if you're nearby."
 	done
 
 JackHangUpText:
@@ -147,8 +144,8 @@ JackHeardSomeGreatTipsText:
 
 	para "He's going to let me in on some."
 
-	para "When he tells me, I'll call right"
-	line "away and tell you."
+	para "When he tells me, I'll write you"
+	line "right away."
 	done
 
 JackReminderText:

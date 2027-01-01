@@ -2,17 +2,17 @@ HueyAskNumber1Text:
 	text "Cool! That's the first time I've"
 	line "lost in a while!"
 
-	para "Hey, give me your phone number."
+	para "Hey, give me your mail address."
 
 	para "You'd be fun to battle, so I'll"
-	line "call you when I get stronger!"
+	line "write you when I get stronger!"
 	done
 
 HueyAskNumber2Text:
-	text "Hey, give me your phone number."
+	text "Hey, give me your mail address."
 
 	para "You'd be fun to battle, so I'll"
-	line "call you when I get stronger!"
+	line "write you when I get stronger!"
 	done
 
 HueyNumberAcceptedText:
@@ -24,7 +24,8 @@ HueyNumberDeclinedText:
 	done
 
 HueyPhoneFullText:
-	text "Hey! Your phone's already full!"
+	text "Hey! Your D-Terminal's"
+	line "already full!"
 	done
 
 HueyRematchText:

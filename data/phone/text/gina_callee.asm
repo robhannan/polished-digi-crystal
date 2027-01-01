@@ -1,58 +1,54 @@
 GinaAnswerPhoneText:
-	text "Hello? This is"
-	line ""
-	text_ram wStringBuffer3
-	text "…"
+	text "Good morning, <PLAYER>!"
 
-	para "Oh, <PLAYER>!"
-	line "Good morning!"
+	para "This is "
+	text_ram wStringBuffer3
+	text ". Thank you for"
+	line "your mail!"
 	done
 
 GinaAnswerPhoneDayText:
-	text "Hello? This is"
-	line ""
-	text_ram wStringBuffer3
-	text "…"
+	text "Hi, <PLAYER>, how are you?"
 
-	para "Oh, <PLAYER>!"
-	line "Hi, how are you?"
+	para "This is "
+	text_ram wStringBuffer3
+	text ". Thank you for"
+	line "your mail!"
 	done
 
 GinaAnswerPhoneNiteText:
-	text "Hello? This is"
-	line ""
-	text_ram wStringBuffer3
-	text "…"
+	text "Good evening, <PLAYER>!"
 
-	para "Oh, <PLAYER>!"
-	line "Good evening!"
+	para "This is "
+	text_ram wStringBuffer3
+	text ". Thank you for"
+	line "your mail!"
 	done
 
 GinaGreetText:
-	text "<PLAYER>?"
+	text "Hi, <PLAYER>!"
 
 	para "It's "
 	text_ram wStringBuffer3
-	text "."
-	line "Good morning!"
+	text ". Good morning!"
 	done
 
 GinaGreetDayText:
-	text "<PLAYER>?"
+	text "Hi, <PLAYER>!"
 
 	para "It's "
 	text_ram wStringBuffer3
-	text ". Is this"
-	line "a bad time?"
+	text ". I hope you aren't"
+	line "too busy."
 	done
 
 GinaGreetNiteText:
-	text "<PLAYER>?"
+	text "Hi, <PLAYER>!"
 
 	para "It's "
 	text_ram wStringBuffer3
-	text ". Got"
-	line "time to chat?"
+	text ". Got time to"
+	line "read this?"
 	done
 
 GinaGenericText:

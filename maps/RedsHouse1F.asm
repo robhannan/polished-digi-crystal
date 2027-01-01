@@ -26,7 +26,7 @@ RedsMom:
 
 	para "Red's been away for a long time."
 
-	para "He hasn't called either,"
+	para "He hasn't written either,"
 
 	para "so I have no idea where he is"
 	line "or what he's been doing."

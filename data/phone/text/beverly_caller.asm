@@ -30,7 +30,7 @@ BeverlyLostAMonText:
 	done
 
 BeverlyHangUpText:
-	text "You can expect a call from me."
+	text "You can expect mail from me."
 	done
 
 BeverlyFoundItemText:
@@ -50,12 +50,12 @@ BeverlyFoundItemText:
 BeverlyLetsChatAboutMonAgainText:
 	text "Are your #mon in prime form?"
 
-	para "Let's chat about #mon again."
+	para "Let's write about #mon again."
 	done
 
 BeverlyComePickUpText:
-	text "Pardon?"
-	line "Oh, the Nugget?"
+	text "Oh, you're asking about"
+	line "the Nugget?"
 
 	para "There's no need to hurry. Come"
 	line "see me in "

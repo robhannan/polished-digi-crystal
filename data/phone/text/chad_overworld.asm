@@ -9,18 +9,18 @@ ChadAskNumber1Text:
 	line "#mon researcher like Prof.Oak."
 
 	para "May I please have your"
-	line "phone number?"
+	line "mail address?"
 
-	para "We should chat about Prof.Oak."
+	para "We should write about Prof.Oak."
 
 	para "I'm sure it will be loads of fun!"
 	done
 
 ChadAskNumber2Text:
 	text "May I please have your"
-	line "phone number?"
+	line "mail address?"
 
-	para "We should chat about Prof.Oak."
+	para "We should write about Prof.Oak."
 
 	para "I'm sure it will be loads of fun!"
 	done
@@ -36,7 +36,7 @@ ChadNumberDeclinedText:
 	done
 
 ChadPhoneFullText:
-	text "Your phone list is completely"
+	text "Your address book is completely"
 	line "full!"
 	done
 

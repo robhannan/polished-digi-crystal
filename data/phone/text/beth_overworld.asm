@@ -14,7 +14,7 @@ BethAskNumber1Text:
 	para "So how about it?"
 
 	para "Would you give me your"
-	line "phone number?"
+	line "mail address?"
 	done
 
 BethAskNumber2Text:
@@ -26,7 +26,7 @@ BethAskNumber2Text:
 	para "So how about it?"
 
 	para "Would you give me your"
-	line "phone number?"
+	line "mail address?"
 	done
 
 BethNumberAcceptedText:
@@ -41,7 +41,7 @@ BethNumberDeclinedText:
 	done
 
 BethPhoneFullText:
-	text "Oh no. Your phone is out"
+	text "Oh no. Your D-Terminal is out"
 	line "of memory."
 	done
 

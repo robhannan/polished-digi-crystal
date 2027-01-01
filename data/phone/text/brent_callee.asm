@@ -1,36 +1,32 @@
 BrentAnswerPhoneText:
-	text "Yes? "
 	text_ram wStringBuffer3
 	text " here…"
 
-	para "Ah, <PLAYER>. What can I do"
-	line "for you?"
+	para "Ah, <PLAYER>. I read your mail."
+	line "What can I do for you?"
 	done
 
 BrentAnswerPhoneDayText:
-	text "Yes? "
 	text_ram wStringBuffer3
 	text " here…"
 
-	para "Ah, <PLAYER>. What can I do"
-	line "for you?"
+	para "Ah, <PLAYER>. I read your mail."
+	line "What can I do for you?"
 	done
 
 BrentAnswerPhoneNiteText:
-	text "Yes? "
 	text_ram wStringBuffer3
 	text " here…"
 
-	para "Ah, <PLAYER>. What can I do"
-	line "for you?"
+	para "Ah, <PLAYER>. I read your mail."
+	line "What can I do for you?"
 	done
 
 BrentGreetText:
 	text "Hiya, <PLAYER>. How are"
 	line "you doing?"
 
-	para "Hey! It's me,"
-	line ""
+	para "Hey! It's me, "
 	text_ram wStringBuffer3
 	text "."
 	done
@@ -39,8 +35,7 @@ BrentGreetDayText:
 	text "Hiya, <PLAYER>, how are"
 	line "you doing?"
 
-	para "Hey, it's me,"
-	line ""
+	para "Hey, it's me, "
 	text_ram wStringBuffer3
 	text "."
 	done
@@ -49,8 +44,7 @@ BrentGreetNiteText:
 	text "Hiya, <PLAYER>, how are"
 	line "you doing?"
 
-	para "Hey, it's me,"
-	line ""
+	para "Hey, it's me, "
 	text_ram wStringBuffer3
 	text "."
 	done

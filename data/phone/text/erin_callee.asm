@@ -1,28 +1,28 @@
 ErinAnswerPhoneText:
-	text "Yes, this is"
-	line ""
-	text_ram wStringBuffer3
-	text "…"
+	text "<PLAYER>, good morning!"
 
-	para "Oh. Hi, <PLAYER>! Good morning!"
+	para "It's "
+	text_ram wStringBuffer3
+	text "! Yay, you wrote"
+	line "to me!"
 	done
 
 ErinAnswerPhoneDayText:
-	text "Yes, this is"
-	line ""
-	text_ram wStringBuffer3
-	text "…"
+	text "<PLAYER>, yahoo!"
 
-	para "Oh, hi, <PLAYER>! Yahoo!"
+	para "It's "
+	text_ram wStringBuffer3
+	text "! Yay, you wrote"
+	line "to me!"
 	done
 
 ErinAnswerPhoneNiteText:
-	text "Yes, this is"
-	line ""
-	text_ram wStringBuffer3
-	text "…"
+	text "<PLAYER>, hi!"
 
-	para "Oh, hi, <PLAYER>!"
+	para "It's "
+	text_ram wStringBuffer3
+	text "! Yay, you wrote"
+	line "to me!"
 	done
 
 ErinGreetText:
@@ -30,8 +30,7 @@ ErinGreetText:
 
 	para "It's "
 	text_ram wStringBuffer3
-	text "!"
-	line "Good morning!"
+	text "! Good morning!"
 	done
 
 ErinGreetDayText:
@@ -39,8 +38,7 @@ ErinGreetDayText:
 
 	para "It's "
 	text_ram wStringBuffer3
-	text "!"
-	line "Working hard?"
+	text "! Working hard?"
 	done
 
 ErinGreetNiteText:
@@ -48,8 +46,7 @@ ErinGreetNiteText:
 
 	para "It's "
 	text_ram wStringBuffer3
-	text "! Were"
-	line "you up?"
+	text "! Are you up?"
 	done
 
 ErinGenericText:

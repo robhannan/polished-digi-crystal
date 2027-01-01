@@ -22,6 +22,7 @@ DEF MAP_LENGTH EQU _RS   ; 7
 	const SIGN_ROUTE
 	const SIGN_WATER
 	const SIGN_BUILDING
+	const SIGN_MAIL ; not used by maps
 DEF NUM_SIGNS EQU const_value
 
 ; map environments (wEnvironment)

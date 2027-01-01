@@ -1,47 +1,44 @@
 RalphAnswerPhoneText:
-	text "Yes? Ah, <PLAYER>."
+	text "Ah, <PLAYER>."
 
-	para "You're courteous enough to"
-	line "state your name"
+	para "You're courteous enough"
 
-	para "when you call on the phone."
+	para "to sign your name at the end of"
+	line "your mail."
 	done
 
 RalphAnswerPhoneDayText:
-	text "Yes? Ah, <PLAYER>."
+	text "Ah, <PLAYER>."
 
-	para "You're courteous enough to"
-	line "state your name"
+	para "You're courteous enough"
 
-	para "when you call on the phone."
+	para "to sign your name at the end of"
+	line "your mail."
 	done
 
 RalphAnswerPhoneNiteText:
-	text "Yes? Ah, <PLAYER>."
+	text "Ah, <PLAYER>."
 
-	para "You're courteous enough to"
-	line "state your name"
+	para "You're courteous enough"
 
-	para "when you call on the phone."
+	para "to sign your name at the end of"
+	line "your mail."
 	done
 
 RalphGreetText:
-	text "Hiya, it's Uncle"
-	line ""
+	text "Hiya, it's Uncle "
 	text_ram wStringBuffer3
 	text "."
 	done
 
 RalphGreetDayText:
-	text "Hiya, it's Uncle"
-	line ""
+	text "Hiya, it's Uncle "
 	text_ram wStringBuffer3
 	text "."
 	done
 
 RalphGreetNiteText:
-	text "Hiya, it's Uncle"
-	line ""
+	text "Hiya, it's Uncle "
 	text_ram wStringBuffer3
 	text "."
 	done

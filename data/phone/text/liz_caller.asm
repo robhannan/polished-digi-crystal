@@ -1,5 +1,5 @@
 LizMonAlwaysWantsToNuzzleText:
-	text "Oh, you have to hear this."
+	text "Oh, I have to tell you this."
 
 	para "My "
 	text_ram wStringBuffer4
@@ -30,14 +30,14 @@ LizLostAMonText:
 	text_ram wStringBuffer4
 	text "."
 
-	para "But I was on the phone, so it"
+	para "But I was busy typing, so it"
 	line "got away."
 
 	para "It made us really angry!"
 	done
 
 LizBattleRematchText:
-	text "Hi! Do you have some free time?"
+	text "Do you have some free time?"
 
 	para "I've got all sorts of time."
 
@@ -49,7 +49,7 @@ LizBattleRematchText:
 	text_ram wStringBuffer5
 	text "."
 
-	para "Let me know when you get here!"
+	para "Come and find me!"
 	done
 
 LizWrongNumberText:
@@ -58,16 +58,16 @@ LizWrongNumberText:
 
 	para "I'm fine, but I'm bored silly!"
 
-	para "Huh… Wrong number? Oops!"
-	line "Sorry!"
+	para "P.S. Oops! Is this <PLAYER>'s"
+	line "address? Sorry!"
 	done
 
 LizHangUpText:
-	text "OK, I'll call you later!"
+	text "OK, I'll write you later!"
 	done
 
 LizRuinsOfAlphGossipText:
-	text "Listen, listen!"
+	text "Guess what, guess what!"
 
 	para "I was listening to the radio in"
 	line "the Ruins of Alph"
@@ -80,21 +80,21 @@ LizRuinsOfAlphGossipText:
 	done
 
 LizFalknerGossipText:
-	text "Listen, listen!"
+	text "Guess what, guess what!"
 
 	para "Don't you think Yolei of Violet"
 	line "Gym is cool?"
 
-	para "They say she took over from"
-	line "Walker, who's out training on"
+	para "They say she took over"
+	line "from Walker,"
 
-	para "the road."
+	para "who's out training on the road."
 
 	para "I wish I could be like her!"
 	done
 
 LizEarlGossipText:
-	text "Listen, listen!"
+	text "Guess what, guess what!"
 
 	para "Do you know Earl,"
 
@@ -108,7 +108,7 @@ LizEarlGossipText:
 	done
 
 LizSurfPikachuGossipText:
-	text "Listen, listen!"
+	text "Guess what, guess what!"
 
 	para "I collect #mon plush dolls."
 
@@ -123,7 +123,7 @@ LizSurfPikachuGossipText:
 	done
 
 LizMooMooMilkGossipText:
-	text "Listen, listen!"
+	text "Guess what, guess what!"
 
 	para "Do you know about Moomoo"
 	line "Milk?"
@@ -138,7 +138,7 @@ LizMooMooMilkGossipText:
 	done
 
 LizSalonGossipText:
-	text "Listen, listen!"
+	text "Guess what, guess what!"
 
 	para "There's a #mon Salon in"
 	line "Goldenrod that's run"
@@ -160,12 +160,12 @@ LizSalonGossipText:
 	done
 
 LizWhitneyGossipText:
-	text "Listen, listen!"
+	text "Guess what, guess what!"
 
 	para "Goldenrod Gym's Catherine came"
-	line "from Paris only a little while"
+	line "from Paris only a little"
 
-	para "ago!"
+	para "while ago!"
 
 	para "But the #mon League chose"
 	line "her as a Gym Leader!"
@@ -175,7 +175,7 @@ LizWhitneyGossipText:
 	done
 
 LizBugCatchingContestGossipText:
-	text "Listen, listen!"
+	text "Guess what, guess what!"
 
 	para "Have you ever taken part in a"
 	line "Bug-Catching Contest"
@@ -192,7 +192,7 @@ LizBugCatchingContestGossipText:
 	done
 
 LizBeautifulMonGossipText:
-	text "Listen, listen!"
+	text "Guess what, guess what!"
 
 	para "I saw a beautiful"
 	line ""
@@ -206,21 +206,21 @@ LizBeautifulMonGossipText:
 	done
 
 LizForgotGossipText:
-	text "Listen, listen!"
+	text "Guess what, guess what!"
 
 	para "Uh… Um… Whoops!"
 
 	para "I forgot what I was going"
-	line "to say!"
+	line "to write!"
 	done
 
 LizFawningOverMonText:
-	text "Listen, listen!"
+	text "Guess what, guess what!"
 
 	para "My "
 	text_ram wStringBuffer4
-	text "…"
-	line "it… so pretty…"
+	text "… it…"
+	line "so pretty…"
 
 	para "and… giggle… so awesome…"
 	line "yes… but…"
@@ -234,13 +234,13 @@ LizFawningOverMonText:
 
 	para "pretty… sigh… So nice… Cute…"
 
-	para "…Oops! Look at the time! I"
-	line "chatted too long!"
+	para "…Oops! Look how long this"
+	line "mail is!"
 
 	para "I'm sorry I took so much of"
 	line "your time!"
 
-	para "I love chatting!"
+	para "I love writing!"
 	done
 
 LizReminderText:

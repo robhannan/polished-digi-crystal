@@ -4,7 +4,7 @@ DoBattleTransition:
 	call DelayFrame
 
 	ld de, .TrainerBattlePokeballTile
-	ld hl, vTiles0 tile '<PHONE>'
+	ld hl, vTiles0 tile '<MAIL>'
 	lb bc, BANK(.TrainerBattlePokeballTile), 1
 	call Request2bpp
 
@@ -612,7 +612,7 @@ StartTrainerBattle_LoadPokeBallGraphics:
 	jr nc, .no_load
 
 	; poke ball tile; use PAL_BG_GRAY, bank 0, no flips or priority
-	ld [hl], '<PHONE>'
+	ld [hl], '<MAIL>'
 	push hl
 	push bc
 	ld bc, wAttrmap - wTilemap

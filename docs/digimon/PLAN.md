@@ -32,7 +32,7 @@ Source: `Digidex.xlsx`. Every row is captured in [`roster.csv`](roster.csv), whi
 - **Gargomon is a Champion**, between Terriermon and Rapidmon.
 - **`???` is a real type** for Kimeramon, the three Millenniummon and Eater: neutral both ways, with no resistances, weaknesses or immunities. Use the existing `UNKNOWN_T`, which already has a name, icon and colours. It has no entries in either type chart, and missing entries count as neutral.
 - **No new moves for now.** Existing moves are likely to be rebranded later, so learnsets use the current moves as they are, and `???` Digimon go without a same-type attack until then.
-- **The Digivice replaces the Pokédex and the D-Terminal replaces the Pokégear.** Names and dialogue are done. Internal names such as `ENGINE_POKEDEX` stay, as does the staff credit for Pokédex text. The Digivice's list has its own colors and icon, and shows the stage of each caught Digimon from `data/pokemon/stages.asm`. Its Evo page lists what a caught Digimon can turn into: `???` and a hint at first, the name and picture once seen, and the exact way once caught. The texts are in `data/pokedex_evo.asm`. The D-Terminal looks like a pale blue LCD, with text tabs and narrow text, and the town map shares its colors: `engine/pokegear/screen.asm` draws it, and `gfx/pokegear/pokegear.pal` has the colors.
+- **The Digivice replaces the Pokédex and the D-Terminal replaces the Pokégear.** Names and dialogue are done. Internal names such as `ENGINE_POKEDEX` stay, as does the staff credit for Pokédex text. The Digivice's list has its own colors and icon, and shows the stage of each caught Digimon from `data/pokemon/stages.asm`. Its Evo page lists what a caught Digimon can turn into: `???` and a hint at first, the name and picture once seen, and the exact way once caught. The texts are in `data/pokedex_evo.asm`. The D-Terminal looks like a pale blue LCD, with text tabs and narrow text, and the town map shares its colors: `engine/pokegear/screen.asm` draws it, and `gfx/pokegear/pokegear.pal` has the colors. Phone calls are mail: trainers leave mail that waits in the Mail tab (`wUnreadMail`) until it is read, and reading it runs their caller script, so rematches, gifts and swarms start then. Mail for the story opens at once. Code and file names still say phone and call. Anyone who used to phone in dialogue writes instead.
 
 ## Still open
 
@@ -116,7 +116,11 @@ Split by line, so each evolution family has one owner. Each worker edits only `b
 
 ## Pull requests
 
-One concern per pull request, each buildable and titled with gitmoji. Waves 0 and 1 are a stack, each based on the one before:
+One concern per pull request, each buildable and titled with gitmoji.
+
+A pull request with visible changes shows one or two pictures of them in its description, preferably GIFs recorded in the emulator. To host them, commit them on the branch, link to them by that commit (`raw.githubusercontent.com/.../<commit>/...`), and remove them in the next commit, so a squash merge keeps them out of `main`.
+
+Waves 0 and 1 are a stack, each based on the one before:
 
 1. 📝 plan and roster
 2. 🔧 tools

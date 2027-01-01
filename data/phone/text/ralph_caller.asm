@@ -55,25 +55,22 @@ RalphBattleRematchText:
 	done
 
 RalphHangUpText:
-	text "You call your mom sometimes"
+	text "You write your mom sometimes"
 	line "too!"
 	done
 
 RalphItemText:
-	text "Listen, I… Yowch!"
-
-	para "Uh, sorry! See,"
-	line ""
+	text "Get this! "
 	text_ram wStringBuffer4
-	text " are biting"
+	line "are biting like there is no"
 
-	para "like there is no tomorrow over"
-	line "here on "
+	para "tomorrow over here on"
+	line ""
 	text_ram wStringBuffer5
 	text "!"
 
-	para "Aiyee! Ouch!"
-	line "One jabbed me!"
+	para "Yowch! One jabbed me while I"
+	line "was typing!"
 
 	para "Heh, they're some kind"
 	line "of feisty!"

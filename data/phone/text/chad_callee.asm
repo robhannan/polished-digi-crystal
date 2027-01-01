@@ -1,29 +1,28 @@
 ChadAnswerPhoneText:
-	text "Hello, this is"
-	line ""
-	text_ram wStringBuffer3
-	text "…"
+	text "Hi, <PLAYER>, good morning!"
 
-	para "Hi, <PLAYER>!"
-	line "Good morning!"
+	para "This is "
+	text_ram wStringBuffer3
+	text ". Your mail"
+	line "just arrived!"
 	done
 
 ChadAnswerPhoneDayText:
-	text "Hello, this is"
-	line ""
-	text_ram wStringBuffer3
-	text "…"
+	text "Hi, <PLAYER>, good day!"
 
-	para "Hi, <PLAYER>, good day!"
+	para "This is "
+	text_ram wStringBuffer3
+	text ". Your mail"
+	line "just arrived!"
 	done
 
 ChadAnswerPhoneNiteText:
-	text "Hello, this is"
-	line ""
-	text_ram wStringBuffer3
-	text "…"
+	text "Hi, <PLAYER>, good evening!"
 
-	para "Hi, <PLAYER>, good evening!"
+	para "This is "
+	text_ram wStringBuffer3
+	text ". Your mail"
+	line "just arrived!"
 	done
 
 ChadGreetText:
@@ -31,8 +30,7 @@ ChadGreetText:
 
 	para "It's "
 	text_ram wStringBuffer3
-	text ". How"
-	line "are you?"
+	text ". How are you?"
 	done
 
 ChadGreetDayText:
@@ -40,8 +38,7 @@ ChadGreetDayText:
 
 	para "It's "
 	text_ram wStringBuffer3
-	text ". How"
-	line "are you?"
+	text ". How are you?"
 	done
 
 ChadGreetNiteText:
@@ -49,8 +46,7 @@ ChadGreetNiteText:
 
 	para "It's "
 	text_ram wStringBuffer3
-	text ". How"
-	line "are you?"
+	text ". How are you?"
 	done
 
 ChadGenericText:

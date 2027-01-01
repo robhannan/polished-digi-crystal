@@ -3,8 +3,8 @@ ErinAskNumber1Text:
 
 	para "I'll have to train much harder…"
 
-	para "Here's my number. I'm Erin--don't"
-	line "forget!"
+	para "Here's my address. I'm Erin--"
+	line "don't forget!"
 
 	para "Want to battle me again?"
 	done
@@ -13,11 +13,11 @@ ErinAskNumber2Text:
 	text "I want to battle with you again."
 
 	para "Do you want to exchange"
-	line "numbers?"
+	line "mail addresses?"
 	done
 
 ErinNumberAcceptedText:
-	text "I'll remember to call when I"
+	text "I'll remember to write when I"
 	line "want to battle again!"
 	done
 
@@ -29,7 +29,7 @@ ErinNumberDeclinedText:
 	done
 
 ErinPhoneFullText:
-	text "Oh no. Your phone is all"
+	text "Oh no. Your D-Terminal is all"
 	line "filled up."
 	done
 

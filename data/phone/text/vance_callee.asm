@@ -1,29 +1,27 @@
 VanceAnswerPhoneText:
-	text "Yes, hello? "
+	text "Morning, <PLAYER>! It's "
 	text_ram wStringBuffer3
-	line "here!"
+	text "!"
 
-	para "Morning, <PLAYER>!"
-
-	para "Are you using bird #mon?"
+	para "Your mail flew right in! Are you"
+	line "using bird #mon?"
 	done
 
 VanceAnswerPhoneDayText:
-	text "Yes, hello? "
+	text "Hi, <PLAYER>! It's "
 	text_ram wStringBuffer3
-	line "here!"
+	text "!"
 
-	para "Hi, <PLAYER>!"
-
-	para "Are your bird #mon flying?"
+	para "Your mail flew right in! Are your"
+	line "bird #mon flying?"
 	done
 
 VanceAnswerPhoneNiteText:
-	text "Yes, hello? "
+	text "Evening, <PLAYER>! It's "
 	text_ram wStringBuffer3
-	line "here!"
+	text "!"
 
-	para "Evening, <PLAYER>!"
+	para "Your mail flew right in!"
 
 	para "Are you letting your bird"
 	line "#mon see some action?"
@@ -34,8 +32,7 @@ VanceGreetText:
 
 	para "It's "
 	text_ram wStringBuffer3
-	text "!"
-	line "Good morning!"
+	text "! Good morning!"
 	done
 
 VanceGreetDayText:
@@ -43,8 +40,7 @@ VanceGreetDayText:
 
 	para "It's "
 	text_ram wStringBuffer3
-	text "!"
-	line "Remember me?"
+	text "! Remember me?"
 	done
 
 VanceGreetNiteText:
@@ -52,8 +48,7 @@ VanceGreetNiteText:
 
 	para "It's "
 	text_ram wStringBuffer3
-	text "! Are"
-	line "you free now?"
+	text "! Are you free now?"
 	done
 
 VanceGenericText:

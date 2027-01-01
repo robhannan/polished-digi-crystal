@@ -1,55 +1,47 @@
 DanaAnswerPhoneText:
-	text "Hi, "
-	text_ram wStringBuffer3
-	text " on"
-	line "the line."
+	text "Hey! I got mail from <PLAYER>!"
 
-	para "Hey! It's <PLAYER>!"
+	para "It's "
+	text_ram wStringBuffer3
+	text "!"
 	done
 
 DanaAnswerPhoneDayText:
-	text "Hi, "
-	text_ram wStringBuffer3
-	text " on"
-	line "the line."
+	text "I knew it! Mail from <PLAYER>!"
 
-	para "I know!"
-	line "It's <PLAYER>!"
+	para "It's "
+	text_ram wStringBuffer3
+	text "!"
 	done
 
 DanaAnswerPhoneNiteText:
-	text "Hi, "
-	text_ram wStringBuffer3
-	text " on"
-	line "the line."
+	text "<PLAYER>? What's up?"
 
-	para "<PLAYER>?"
-	line "What's up?"
+	para ""
+	text_ram wStringBuffer3
+	text " here!"
 	done
 
 DanaGreetText:
-	text "Uh, <PLAYER>?"
+	text "Hey, <PLAYER>!"
 
-	para "It's me!"
-	line "It's me, "
+	para "It's me! It's me, "
 	text_ram wStringBuffer3
 	text "!"
 	done
 
 DanaGreetDayText:
-	text "Uh, <PLAYER>?"
+	text "Hey, <PLAYER>!"
 
-	para "It's me!"
-	line "It's me, "
+	para "It's me! It's me, "
 	text_ram wStringBuffer3
 	text "!"
 	done
 
 DanaGreetNiteText:
-	text "Uh, <PLAYER>?"
+	text "Hey, <PLAYER>!"
 
-	para "It's me!"
-	line "It's me, "
+	para "It's me! It's me, "
 	text_ram wStringBuffer3
 	text "!"
 	done

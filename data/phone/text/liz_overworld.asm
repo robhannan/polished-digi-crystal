@@ -3,7 +3,7 @@ LizAskNumber1Text:
 	line "see the sights? Neat!"
 
 	para "Let's be friends! Can I have"
-	line "your phone number?"
+	line "your mail address?"
 
 	para "I want to hear about everything"
 	line "you've seen!"
@@ -11,14 +11,14 @@ LizAskNumber1Text:
 
 LizAskNumber2Text:
 	text "Let's be friends! Can I have"
-	line "your phone number?"
+	line "your mail address?"
 
 	para "I want to hear about everything"
 	line "you've seen!"
 	done
 
 LizNumberAcceptedText:
-	text "I'll telephone you if I hear"
+	text "I'll write you if I hear"
 	line "anything interesting."
 	done
 
@@ -27,7 +27,7 @@ LizNumberDeclinedText:
 	done
 
 LizPhoneFullText:
-	text "Wait! Your phone list is"
+	text "Wait! Your address book is"
 	line "filled up!"
 	done
 

@@ -91,25 +91,24 @@ AnthonySwarmText:
 AnthonyWasntPayingAttentionText:
 	text "Rare #mon?"
 
-	para "Hey, sorry!"
+	para "Sorry, <PLAYER>!"
 
 	para "I was too focused on my hike,"
 	line "so I wasn't paying attention."
 	done
 
 AnthonyReminderText:
-	text "Hello! You haven't forgotten"
-	line "about our battle, have you?"
+	text "You haven't forgotten about our"
+	line "battle, have you?"
 
 	para ""
 	text_ram wStringBuffer5
-	text "!"
-	line "I'm waiting!"
+	text "! I'm"
+	line "waiting!"
 	done
 
 AnthonyHurryText:
-	text "Hello? What? Where is"
-	line "Kudamon?"
+	text "Where is Kudamon, you ask?"
 
 	para "Dark Cave! Hurry!"
 

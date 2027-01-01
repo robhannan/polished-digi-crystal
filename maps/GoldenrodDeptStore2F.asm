@@ -32,8 +32,8 @@ GoldenrodDeptStore2FYoungsterText:
 	text "A D-Terminal has no storage"
 	line "limit."
 
-	para "But getting too many phone"
-	line "calls can be annoying."
+	para "But getting too much mail can"
+	line "be annoying."
 	done
 
 GoldenrodDeptStore2FCooltrainerFText:

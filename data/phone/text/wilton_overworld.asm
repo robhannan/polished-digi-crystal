@@ -6,15 +6,15 @@ WiltonAskNumber1Text:
 	para "I sometimes snag items that"
 	line "people have dropped."
 
-	para "Do you want them? What's"
-	line "the number?"
+	para "Do you want them? What's your"
+	line "mail address?"
 	done
 
 WiltonAskNumber2Text:
-	text "If I snag an item while"
-	line "I'm fishing,"
+	text "If I snag an item while I'm"
+	line "fishing, it's yours."
 
-	para "it's yours. What's your number?"
+	para "What's your mail address?"
 	done
 
 WiltonNumberAcceptedText:
@@ -29,7 +29,7 @@ WiltonNumberDeclinedText:
 
 WiltonPhoneFullText:
 	text "You can't register another"
-	line "number."
+	line "address."
 	done
 
 WiltonRematchText:

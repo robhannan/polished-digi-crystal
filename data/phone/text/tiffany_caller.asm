@@ -55,13 +55,13 @@ TiffanyBattleRematchText:
 	done
 
 TiffanyItsAwfulText:
+	text "Dear "
 	text_ram wStringBuffer4
-	text "!"
+	text ","
 
-	para "It's awful."
-	line "My Veemon…"
+	para "It's awful. My Veemon…"
 
-	para "Huh? <PLAYER>?"
+	para "Huh? This went to <PLAYER>?"
 
 	para "Oh, sorry! I was in a hurry,"
 	line "and I…"

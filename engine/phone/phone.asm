@@ -1,11 +1,27 @@
 PhoneFlagAction:
-; Valid contacts start from index 1, but the flag array starts at index 0.
+	ld hl, wPhoneList
+	; fallthrough
+ContactFlagAction:
+; Valid contacts start from index 1, but the flag arrays start at index 0.
 	push bc
 	dec c
 	ld d, 0
-	ld hl, wPhoneList
 	farcall SmallFlagAction
 	pop bc
+	ret
+
+UnreadMailFlagAction:
+	ld hl, wUnreadMail
+	jr ContactFlagAction
+
+CheckUnreadMail:
+; Returns nz if contact c has sent a mail that hasn't been opened.
+	push hl
+	push de
+	ld b, CHECK_FLAG
+	call UnreadMailFlagAction
+	pop de
+	pop hl
 	ret
 
 AddPhoneNumber::
@@ -21,6 +37,7 @@ DelCellNum::
 	ccf
 	ret c
 	ld b, RESET_FLAG
+	call UnreadMailFlagAction
 	; fallthrough
 DoAddOrDelPhoneNumber:
 	call PhoneFlagAction
@@ -37,7 +54,8 @@ CheckCellNum::
 	ret
 
 CheckPhoneCall::
-; Check if the phone is ringing in the overworld.
+; Check if one of the contacts sends a mail. It can be read in the D-Terminal at any time,
+; so this only shows a sign. Always returns nc.
 
 	ld a, [wPlayerTileCollision]
 	cp COLL_DOOR
@@ -63,13 +81,13 @@ CheckPhoneCall::
 	call ChooseRandomCaller
 	jr nc, .no_call
 
-	ld e, a
-	call LoadCallerScript
-	ld a, BANK(Script_ReceivePhoneCall)
-	ld hl, Script_ReceivePhoneCall
-	call CallScript
-	scf
-	ret
+	ld c, a
+	ld b, SET_FLAG
+	call UnreadMailFlagAction
+	farcall ShowMailSign
+	ld de, SFX_CALL
+	call PlaySFX
+	farcall InitCallReceiveDelay
 
 .no_call
 	xor a
@@ -130,6 +148,10 @@ ChooseRandomCaller:
 	pop de
 	jr nc, .invalid
 
+	; Their last mail has to be read before they send another one.
+	call CheckUnreadMail
+	jr nz, .invalid
+
 	; Check if the trainer is active during this time.
 	ld a, c
 	ld hl, PhoneContacts + PHONE_CONTACT_SCRIPT2_TIME
@@ -139,7 +161,7 @@ ChooseRandomCaller:
 	and [hl]
 	jr z, .invalid
 
-	; Don't let trainers call us if they're in the same map as us.
+	; Trainers don't write to us if they're in the same map as us.
 	ld bc, PHONE_CONTACT_MAP_GROUP - PHONE_CONTACT_SCRIPT2_TIME
 	add hl, bc
 	ld a, [wMapGroup]
@@ -225,16 +247,20 @@ SpecialCallWhereverYouAre:
 	scf
 	ret
 
-MakePhoneCallFromPokegear:
-	; Don't do the call if you're in a link communication
-	ld a, [wLinkMode]
-	and a
-	jr nz, .OutOfArea
-	; If you're in an area without phone service, don't do the call
-	call GetMapPhoneService
-	and a
-	jr nz, .OutOfArea
-	; If the person can't take a call at that time, don't do the call
+ReadMailFromPokegear:
+; Open the mail from contact b.
+	ld c, b
+	push bc
+	ld b, RESET_FLAG
+	call UnreadMailFlagAction
+	pop bc
+	call GetContactToMail
+	ld hl, PHONE_CONTACT_SCRIPT2_BANK
+	assert PHONE_CONTACT_SCRIPT2_ADDR == PHONE_CONTACT_SCRIPT2_BANK + 1
+	jr RunContactScript
+
+GetContactToMail:
+; Return the data of contact b in de.
 	ld a, b
 	ld [wCurCaller], a
 	ld hl, PhoneContacts
@@ -242,44 +268,62 @@ MakePhoneCallFromPokegear:
 	rst AddNTimes
 	ld d, h
 	ld e, l
+	ret
+
+MakePhoneCallFromPokegear:
+; Write to contact b. Their answer comes right back.
+	; Don't do this if you're in a link communication
+	ld a, [wLinkMode]
+	and a
+	jr nz, .OutOfArea
+	; The mail can't be sent from an area without service
+	call GetMapPhoneService
+	and a
+	jr nz, .OutOfArea
+	; Not everyone answers at any time
+	call GetContactToMail
 	ld hl, PHONE_CONTACT_SCRIPT1_TIME
 	add hl, de
 	ld a, [hl]
 	call CheckPhoneContactTimeOfDay
 	jr z, .OutOfArea
-	; If we're in the same map as the person we're calling,
+	; If we're in the same map as the person we're writing to,
 	; use the "Just talk to that person" script.
 	ld hl, PHONE_CONTACT_MAP_GROUP
 	add hl, de
 	ld a, [wMapGroup]
 	cp [hl]
-	jr nz, .GetPhoneScript
+	jr nz, .Answer
 	ld hl, PHONE_CONTACT_MAP_NUMBER
 	add hl, de
 	ld a, [wMapNumber]
 	cp [hl]
-	jr nz, .GetPhoneScript
+	jr nz, .Answer
 	ld b, BANK(PhoneScript_JustTalkToThem)
 	ld hl, PhoneScript_JustTalkToThem
-	jr .DoPhoneCall
-
-.GetPhoneScript:
-	ld hl, PHONE_CONTACT_SCRIPT1_BANK
-	add hl, de
-	ld b, [hl]
-	ld hl, PHONE_CONTACT_SCRIPT1_ADDR
-	add hl, de
-	ld a, [hli]
-	ld h, [hl]
-	ld l, a
-	jr .DoPhoneCall
+	jr RunPhoneScript
 
 .OutOfArea:
 	ld b, BANK(LoadOutOfAreaScript)
 	ld de, LoadOutOfAreaScript
 	jmp ExecuteCallbackScript
 
-.DoPhoneCall:
+.Answer:
+	ld hl, PHONE_CONTACT_SCRIPT1_BANK
+	assert PHONE_CONTACT_SCRIPT1_ADDR == PHONE_CONTACT_SCRIPT1_BANK + 1
+	; fallthrough
+
+RunContactScript:
+; Run the script whose bank and address are hl bytes into the contact data at de.
+	add hl, de
+	ld a, [hli]
+	ld b, a
+	ld a, [hli]
+	ld h, [hl]
+	ld l, a
+	; fallthrough
+
+RunPhoneScript:
 	ld a, b
 	ld [wPhoneScriptBank], a
 	ld a, l
@@ -307,11 +351,11 @@ PhoneScript_JustTalkToThem:
 	end
 
 Script_ReceivePhoneCall:
+; For mails that are part of the story, which open right away.
 	reanchormap
-	callasm RingTwice_StartCall
+	callasm ShowSenderOfMail
 	memcall wCallerContact + PHONE_CONTACT_SCRIPT2_BANK
 	waitbutton
-	callasm HangUp
 	closetext
 	callasm InitCallReceiveDelay
 	end
@@ -327,61 +371,50 @@ Script_SpecialBillCall::
 LoadCallerScript:
 	ld a, e
 	ld [wCurCaller], a
-	and a
-	jr nz, .actualcaller
-	ld a, BANK(WrongNumber)
-	ld hl, WrongNumber
-	jr .proceed
-
-.actualcaller
 	ld hl, PhoneContacts
 	ld bc, PHONE_CONTACT_SIZE
 	ld a, e
 	rst AddNTimes
 	ld a, BANK(PhoneContacts)
-.proceed
 	ld de, wCallerContact
 	ld bc, PHONE_CONTACT_SIZE
 	jmp FarCopyBytes
 
-WrongNumber:
-	db TRAINER_NONE, PHONE_00
-	dba .script
-.script
-	farjumptext _PhoneWrongNumberText
-
-RingTwice_StartCall:
-	call .Ring
-.Ring:
-	call Phone_StartRinging
-	call Phone_Wait20Frames
-	call Phone_CallerTextboxWithName
-	call Phone_Wait20Frames
-	call Phone_CallerTextbox
-	call Phone_Wait20Frames
-Phone_CallerTextboxWithName:
-	call Phone_CallerTextbox
+ShowSenderOfMail:
+	call WaitSFX
+	ld de, SFX_CALL
+	call PlaySFX
+	hlcoord 0, 0
+	lb bc, 2, SCREEN_WIDTH - 2
+	call Textbox
 	hlcoord 1, 1
-	ld [hl], '<PHONE>'
+	ld [hl], '<MAIL>'
 	hlcoord 3, 1
 	ld a, [wCurCaller]
 	ld c, a
-	and a
-	ld de, .NoCaller
-	jr z, .place_string
 	push bc
 	call GetCallerName
 	rst PlaceString
-	ld a, ':'
-	ld [bc], a
 	pop bc
 	call GetCallerClass
 	hlcoord 4, 2 ; "Digimon Trainer" just fits
-.place_string
 	rst PlaceString
-	ret
+	call UpdateSprites
+	call ApplyTilemap
+	ld c, 40
+	jmp DelayFrames
 
-.NoCaller: db "----------@"
+CopyCallerName:
+; Copy the name of contact c to wStringBuffer2.
+	call GetCallerName
+	ld hl, wStringBuffer2
+.loop
+	ld a, [de]
+	inc de
+	ld [hli], a
+	cp '@'
+	jr nz, .loop
+	ret
 
 PlaceCallerNameAndClass:
 ; Print who contact c is at hl, for the list in the D-Terminal, with bank 1 tiles from b onwards.
@@ -455,50 +488,6 @@ GetNonTrainerCallerName:
 	ld e, a
 	xor a
 	ret
-
-Phone_NoSignal:
-	ld de, SFX_NO_SIGNAL
-	call PlaySFX
-	jr Phone_CallEnd
-
-HangUp::
-	ld hl, PhoneClickText
-	call PrintText
-	ld de, SFX_HANG_UP
-	call PlaySFX
-	call Phone_Wait20Frames
-	; fallthrough
-Phone_CallEnd:
-	call .BoopWaitTextWait
-	call .BoopWaitTextWait
-	; fallthrough
-.BoopWaitTextWait:
-	ld hl, PhoneEllipseText
-	call PrintText
-	call Phone_Wait20Frames
-	call SpeechTextbox
-	; fallthrough
-Phone_Wait20Frames:
-	ld c, 20
-	call DelayFrames
-	jmp ApplyTilemap
-
-PhoneClickText:
-	text_farend _PhoneClickText
-PhoneEllipseText:
-	text_farend _PhoneEllipseText
-Phone_StartRinging:
-	call WaitSFX
-	ld de, SFX_CALL
-	call PlaySFX
-	call Phone_CallerTextbox
-	call UpdateSprites
-	jmp ApplyTilemap
-
-Phone_CallerTextbox:
-	hlcoord 0, 0
-	lb bc, 2, SCREEN_WIDTH - 2
-	jmp Textbox
 
 CheckCanDeletePhoneNumber:
 	ld a, c

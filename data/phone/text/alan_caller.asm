@@ -61,7 +61,8 @@ AlanFoundItemText:
 AlanHaventPickedUpAnythingText:
 	text "I haven't picked up anything yet."
 
-	para "I'll call you if I find something."
+	para "I'll write you if I find"
+	line "something."
 	done
 
 AlanReminderText:

@@ -17,6 +17,7 @@ CaveSignGFX::     INCBIN "gfx/signs/cave.2bpp.lzp"
 RouteSignGFX::    INCBIN "gfx/signs/route.2bpp.lzp"
 WaterSignGFX::    INCBIN "gfx/signs/water.2bpp.lzp"
 BuildingSignGFX:: INCBIN "gfx/signs/building.2bpp.lzp"
+MailSignGFX::     INCBIN "gfx/signs/mail.2bpp.lzp"
 
 
 SECTION "Overworld Effect Graphics", ROMX

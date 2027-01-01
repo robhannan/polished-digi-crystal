@@ -1,30 +1,28 @@
 GavenAnswerPhoneText:
-	text "Hello, this is"
-	line ""
-	text_ram wStringBuffer3
-	text " speaking…"
+	text "Hi, <PLAYER>! Good morning!"
 
-	para "Hi, <PLAYER>!"
-	line "Good morning!"
+	para "This is "
+	text_ram wStringBuffer3
+	text ". It's good to"
+	line "hear from you."
 	done
 
 GavenAnswerPhoneDayText:
-	text "Hello, this is"
-	line ""
-	text_ram wStringBuffer3
-	text " speaking…"
+	text "Hi, <PLAYER>!"
 
-	para "Hi, <PLAYER>!"
+	para "This is "
+	text_ram wStringBuffer3
+	text ". It's good to"
+	line "hear from you."
 	done
 
 GavenAnswerPhoneNiteText:
-	text "Hello, this is"
-	line ""
-	text_ram wStringBuffer3
-	text " speaking…"
+	text "Hi, <PLAYER>! Good evening!"
 
-	para "Hi, <PLAYER>!"
-	line "Good evening!"
+	para "This is "
+	text_ram wStringBuffer3
+	text ". It's good to"
+	line "hear from you."
 	done
 
 GavenGreetText:
@@ -32,8 +30,8 @@ GavenGreetText:
 
 	para "It's me, "
 	text_ram wStringBuffer3
-	text "."
-	line "How are you doing?"
+	text ". How are"
+	line "you doing?"
 	done
 
 GavenGreetDayText:
@@ -41,8 +39,8 @@ GavenGreetDayText:
 
 	para "It's me, "
 	text_ram wStringBuffer3
-	text "."
-	line "How are you doing?"
+	text ". How are"
+	line "you doing?"
 	done
 
 GavenGreetNiteText:
@@ -50,8 +48,8 @@ GavenGreetNiteText:
 
 	para "It's me, "
 	text_ram wStringBuffer3
-	text "."
-	line "How are you doing?"
+	text ". How are"
+	line "you doing?"
 	done
 
 GavenGenericText:

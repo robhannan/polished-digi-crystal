@@ -1,8 +1,7 @@
 IrwinHangUpText:
-	text "I hate having to hang up"
-	line "on you!"
+	text "I hate having to stop typing!"
 
-	para "Call you later!"
+	para "I'll write you later!"
 	done
 
 IrwinRocketTakeoverRumorText:
@@ -70,15 +69,13 @@ IrwinRisingBadgeGossipText:
 	done
 
 IrwinEliteFourGossipText:
-	text "Yesterday, I went out to"
-	line "New Bark"
+	text "Yesterday, I went out to New"
+	line "Bark Town."
 
-	para "Town.  There was a"
-	line "lady who looked a"
+	para "There was a lady who looked a"
+	line "lot like you, <PLAYER>."
 
-	para "lot like you, <PLAYER>."
-
-	para "What? That lady was your mom?"
+	para "She says she's your mom!"
 
 	para "Aww, I should've introduced"
 	line "myself!"
@@ -120,10 +117,10 @@ IrwinTrainPassGossipText:
 	para "you can zip back anytime!"
 	line "That's reassuring!"
 
-	para "What? You can Fly back"
-	line "anytime?"
+	para "Someone told me that you can"
+	line "Fly back anytime."
 
-	para "What do you mean by Fly?"
+	para "What do they mean by Fly?"
 	done
 
 IrwinSnorlaxGossipText:
@@ -157,7 +154,7 @@ IrwinMtSilverGossipText:
 	done
 
 IrwinCalledRightAwayText:
-	text "Hehe, I called right away!"
+	text "Hehe, I wrote right away!"
 
 	para "I think we can be good friends!"
 	done
@@ -165,8 +162,7 @@ IrwinCalledRightAwayText:
 IrwinFogBadgeGossipText:
 	text "I saw, I heard!"
 
-	para "You beat Ken of Ecruteak"
-	line "Gym!"
+	para "You beat Ken of Ecruteak Gym!"
 
 	para "Th-that's just incredible!"
 
@@ -202,9 +198,9 @@ IrwinYourEscapadesRockText:
 	done
 
 IrwinGoodMatchText:
-	text "I'm so glad you called!"
+	text "I'm so glad you wrote!"
 
-	para "I was just about to call"
+	para "I was just about to write"
 	line "you too!"
 
 	para "I guess we must be a good"
@@ -231,8 +227,8 @@ IrwinSoMuchToChatAboutText:
 	para "Is it going to be sunny"
 	line "tomorrow?"
 
-	para "Arrgh, there's so much I want to"
-	line "chat about!"
+	para "Arrgh, there's so much I want"
+	line "to ask!"
 
-	para "This is going nowhere!"
+	para "It won't all fit in one mail!"
 	done

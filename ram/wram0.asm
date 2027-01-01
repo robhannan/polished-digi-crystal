@@ -730,6 +730,7 @@ wPokegearPhoneCursorPosition:: db
 wPokegearPhoneScrollPosition:: db
 wPokegearPhoneSelectedPerson:: db
 wPokegearPhoneSubmenuCursor:: db
+wPokegearPhoneReadMail:: db ; whether to open a mail or to write one
 wPokegearMapCursorObjectPointer:: dw
 wPokegearMapCursorLandmark:: db
 wPokegearMapPlayerIconLandmark:: db
@@ -1055,7 +1056,8 @@ wPrevDexEntry:: db
 
 wPrevLandmark:: db
 wCurLandmark:: db
-wLandmarkSignTimer:: dw
+wLandmarkSignTimer:: db
+wMailSignSender:: db ; 0 for the name of a landmark
 wLinkMode::
 ; 0 not in link battle
 ; 1 link battle

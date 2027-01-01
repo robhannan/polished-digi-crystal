@@ -1,7 +1,7 @@
 JoseMonsStickHasADeliciousAromaText:
-	text "Hey listen,"
+	text "Hey, guess what!"
 
-	para "my "
+	para "My "
 	text_ram wStringBuffer4
 	text "'s stick"
 	line "has this really delicious aroma."
@@ -74,7 +74,8 @@ JoseHaventGottenItemYetText:
 	text "I haven't gotten what I promised"
 	line "you yet."
 
-	para "I'll call you as soon as I get it,"
+	para "I'll write you as soon as I"
+	line "get it,"
 
 	para "so could you wait a little"
 	line "longer?"

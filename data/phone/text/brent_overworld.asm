@@ -7,20 +7,20 @@ BrentAskNumber1Text:
 
 	para "Do you know Bill?"
 
-	para "He's an incredible #Maniac."
-	line "I revere him."
+	para "He's an incredible #Maniac. I"
+	line "revere him."
 
 	para "I'll teach you all I know"
 	line "about Bill,"
 
-	para "so leave me your phone number."
+	para "so leave me your mail address."
 	done
 
 BrentAskNumber2Text:
 	text "I'll teach you all I know"
 	line "about Bill,"
 
-	para "so leave me your phone number."
+	para "so leave me your mail address."
 	done
 
 BrentNumberAcceptedText:
@@ -39,7 +39,7 @@ BrentNumberDeclinedText:
 	done
 
 BrentPhoneFullText:
-	text "Huh? Your phone list's full."
+	text "Huh? Your address book's full."
 
 	para "A #Maniac has to be"
 	line "more tidy!"

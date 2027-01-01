@@ -283,7 +283,7 @@ Text_TellMomIfLeaving:
 	done
 
 Text_CallMomOnGear:
-	text "Call your mom on your"
+	text "Write to your mom on your"
 	line "D-Terminal"
 
 	para "to let her know how you're"

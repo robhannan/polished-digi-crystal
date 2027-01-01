@@ -10,22 +10,24 @@ GinaAskNumber1Text:
 	para "If I get anything, you can"
 	line "have it!"
 
-	para "Want to give me your number?"
+	para "Want to give me your mail"
+	line "address?"
 
-	para "I'll call as soon as I get"
-	line "anything."
+	para "I'll write as soon as I"
+	line "get anything."
 	done
 
 GinaAskNumber2Text:
 	text "If I find an item, you can"
 	line "have it!"
 
-	para "Want to give me your number?"
+	para "Want to give me your mail"
+	line "address?"
 	done
 
 GinaNumberAcceptedText:
-	text "I'll call as soon as I get"
-	line "anything!"
+	text "I'll write as soon as I"
+	line "get anything!"
 	done
 
 GinaNumberDeclinedText:
@@ -34,7 +36,8 @@ GinaNumberDeclinedText:
 	done
 
 GinaPhoneFullText:
-	text "But your phone is all filled up!"
+	text "But your D-Terminal is all"
+	line "filled up!"
 	done
 
 GinaRematchText:

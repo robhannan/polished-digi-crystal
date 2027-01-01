@@ -18,8 +18,8 @@ TullyDefeatedMonText:
 
 	para "It was huge, like this big even."
 
-	para "Heh, I guess you can't tell over"
-	line "the phone…"
+	para "Heh, I guess you can't tell from"
+	line "a mail…"
 	done
 
 TullyLostAMonText:
@@ -30,8 +30,8 @@ TullyLostAMonText:
 
 	para "It was huge, like this big even."
 
-	para "Heh, I guess you can't tell over"
-	line "the phone…"
+	para "Heh, I guess you can't tell from"
+	line "a mail…"
 	done
 
 TullyBattleRematchText:

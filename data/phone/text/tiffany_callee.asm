@@ -1,42 +1,40 @@
 TiffanyAnswerPhoneText:
-	text "Yes? This is"
-	line ""
-	text_ram wStringBuffer3
-	text "."
+	text "<PLAYER>, good morning."
 
-	para "Oh, <PLAYER>."
-	line "Good morning."
+	para "This is "
+	text_ram wStringBuffer3
+	text ". Veemon and I"
+	line "loved your mail!"
 	done
 
 TiffanyAnswerPhoneDayText:
-	text "Yes? This is"
-	line ""
-	text_ram wStringBuffer3
-	text "."
+	text "<PLAYER>, hello."
 
-	para "Oh, <PLAYER>. Hello."
+	para "This is "
+	text_ram wStringBuffer3
+	text ". Veemon and I"
+	line "loved your mail!"
 	done
 
 TiffanyAnswerPhoneNiteText:
-	text "Yes? This is"
-	line ""
-	text_ram wStringBuffer3
-	text "."
+	text "<PLAYER>, good evening."
 
-	para "Oh, <PLAYER>, good evening."
+	para "This is "
+	text_ram wStringBuffer3
+	text ". Veemon and I"
+	line "loved your mail!"
 	done
 
 TiffanyGreetText:
-	text "Is this <PLAYER>?"
+	text "Dear <PLAYER>,"
 
-	para "Good morning. This is"
-	line ""
+	para "Good morning. This is "
 	text_ram wStringBuffer3
 	text "."
 	done
 
 TiffanyGreetDayText:
-	text "Is this <PLAYER>?"
+	text "Dear <PLAYER>,"
 
 	para "Hi, it's "
 	text_ram wStringBuffer3
@@ -44,10 +42,9 @@ TiffanyGreetDayText:
 	done
 
 TiffanyGreetNiteText:
-	text "Is this <PLAYER>?"
+	text "Dear <PLAYER>,"
 
-	para "Good evening. This is"
-	line ""
+	para "Good evening. This is "
 	text_ram wStringBuffer3
 	text "."
 	done

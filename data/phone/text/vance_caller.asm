@@ -13,8 +13,7 @@ VanceDefeatedMonText:
 	text_ram wStringBuffer4
 	text "!"
 
-	para "…Huh? You too? Isn't that"
-	line "great?"
+	para "You too, I bet! Isn't that great?"
 	done
 
 VanceLostAMonText:

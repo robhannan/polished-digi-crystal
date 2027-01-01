@@ -236,16 +236,16 @@ DayCareLyraForgotText:
 	line "I almost forgot!"
 
 	para "Here! This is my D-Terminal"
-	line "number!"
+	line "address!"
 	done
 
 GotLyrasNumberText:
-	text "<PLAYER> got Lyra's phone"
-	line "number."
+	text "<PLAYER> got Lyra's mail"
+	line "address."
 	done
 
 DayCareLyraHasInfoText:
-	text "Call me any time you want!"
+	text "Write to me any time you want!"
 
 	para "Grandma and Grandpa taught me"
 	line "a lot about raising #mon,"
@@ -261,7 +261,7 @@ DayCareLyraEmbarassedText:
 	para "We're both trainers,"
 
 	para "and we're supposed to exchange"
-	line "numbers. That's all."
+	line "addresses. That's all."
 	done
 
 Text_GrampsLookingForYou:

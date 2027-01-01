@@ -1,45 +1,43 @@
 AlanAnswerPhoneText:
-	text "Yup, it's "
-	text_ram wStringBuffer3
-	text "!"
+	text "Thanks for the mail, <PLAYER>!"
 
-	para "Is this <PLAYER>? Good"
-	line "morning!"
+	para "It's me, "
+	text_ram wStringBuffer3
+	text "! Good morning!"
 	done
 
 AlanAnswerPhoneDayText:
-	text "Yup, it's "
+	text "Thanks for the mail, <PLAYER>!"
+
+	para "It's me, "
 	text_ram wStringBuffer3
 	text "!"
-
-	para "Is that <PLAYER>?"
 	done
 
 AlanAnswerPhoneNiteText:
-	text "Yup, it's "
-	text_ram wStringBuffer3
-	text "!"
+	text "Thanks for the mail, <PLAYER>!"
 
-	para "Is that <PLAYER>? Good"
-	line "evening!"
+	para "It's me, "
+	text_ram wStringBuffer3
+	text "! Good evening!"
 	done
 
 AlanGreetText:
-	text "Hello! It's me,"
+	text "Hello, <PLAYER>! It's me,"
 	line ""
 	text_ram wStringBuffer3
 	text "!"
 	done
 
 AlanGreetDayText:
-	text "Hello! It's me,"
+	text "Hello, <PLAYER>! It's me,"
 	line ""
 	text_ram wStringBuffer3
 	text "!"
 	done
 
 AlanGreetNiteText:
-	text "Hello! It's me,"
+	text "Hello, <PLAYER>! It's me,"
 	line ""
 	text_ram wStringBuffer3
 	text "!"

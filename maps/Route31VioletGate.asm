@@ -24,5 +24,5 @@ Route31VioletGateOfficerText:
 
 Route31VioletGateCooltrainerFText:
 	text "I came too far out. I'd better"
-	line "phone home!"
+	line "write home!"
 	done

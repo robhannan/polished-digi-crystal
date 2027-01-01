@@ -1,28 +1,28 @@
 TullyAnswerPhoneText:
-	text "Hello, this is"
-	line ""
-	text_ram wStringBuffer3
-	text "…"
+	text "Good morning, <PLAYER>."
 
-	para "Oh, Good morning, <PLAYER>."
+	para "This is "
+	text_ram wStringBuffer3
+	text ". You caught me"
+	line "with your mail!"
 	done
 
 TullyAnswerPhoneDayText:
-	text "Hello, this is"
-	line ""
-	text_ram wStringBuffer3
-	text "…"
+	text "Hello, <PLAYER>."
 
-	para "That voice… <PLAYER>, right?"
+	para "This is "
+	text_ram wStringBuffer3
+	text ". You caught me"
+	line "with your mail!"
 	done
 
 TullyAnswerPhoneNiteText:
-	text "Hello, this is"
-	line ""
-	text_ram wStringBuffer3
-	text "…"
+	text "Good evening, <PLAYER>."
 
-	para "This must be <PLAYER>!"
+	para "This is "
+	text_ram wStringBuffer3
+	text ". You caught me"
+	line "with your mail!"
 	done
 
 TullyGreetText:

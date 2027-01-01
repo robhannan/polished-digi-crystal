@@ -1061,9 +1061,10 @@ ElmDirectionsText1:
 	line "so you can't miss it."
 
 	para "But just in case, here's my"
-	line "phone number."
+	line "mail address."
 
-	para "Call me if anything comes up!"
+	para "Write to me if anything"
+	line "comes up!"
 	done
 
 ElmDirectionsText2:
@@ -1078,8 +1079,8 @@ ElmDirectionsText3:
 	done
 
 GotElmsNumberText:
-	text "<PLAYER> got Elm's phone"
-	line "number."
+	text "<PLAYER> got Elm's mail"
+	line "address."
 	done
 
 ElmDescribesMrPokemonText:
@@ -1160,8 +1161,7 @@ ElmAfterTheftText6:
 	done
 
 ElmAfterTheftText7:
-	text "And give me a call sometimes"
-	line "too."
+	text "And write to me sometimes too."
 
 	para "If you want to know how your"
 	line "#mon might evolve,"
@@ -1171,7 +1171,7 @@ ElmAfterTheftText7:
 	done
 
 ElmStudyingEggText:
-	text "Elm: Don't give up! I'll call if I"
+	text "Elm: Don't give up! I'll write if I"
 	line "learn anything about that Egg!"
 	done
 
@@ -1237,7 +1237,7 @@ ElmGiveOddSouvenirText2:
 	done
 
 ElmText_CallYou:
-	text "Elm: <PLAYER>, I'll call you if"
+	text "Elm: <PLAYER>, I'll write you if"
 	line "anything comes up."
 	done
 
@@ -1303,7 +1303,7 @@ ElmGiveMasterBallText2:
 ElmGiveTicketText1:
 	text "Elm: <PLAYER>! There you are!"
 
-	para "I called because I have"
+	para "I wrote to you because I have"
 	line "something for you."
 
 	para "See? It's an S.S.Ticket."

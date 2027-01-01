@@ -70,8 +70,7 @@ BethLetsBattleAgainSometimeText:
 	done
 
 BethReminderText:
-	text "Um… <PLAYER>?"
-	line "What's wrong?"
+	text "Um… <PLAYER>? What's wrong?"
 
 	para "Did you forget our deal?"
 

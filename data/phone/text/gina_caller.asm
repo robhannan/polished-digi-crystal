@@ -42,7 +42,7 @@ GinaBattleRematchText:
 	done
 
 GinaHangUpText:
-	text "Bye! Let's chat again!"
+	text "Bye! Write back soon!"
 	done
 
 GinaRocketTakeoverRumorText:
@@ -59,8 +59,8 @@ GinaFoundItemText:
 	text "I picked up something"
 	line "nice today."
 
-	para "I want you to have it, so"
-	line "I called!"
+	para "I want you to have it, so I'm"
+	line "writing you!"
 
 	para "You will come for it, won't you?"
 

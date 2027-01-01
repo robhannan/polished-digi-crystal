@@ -839,10 +839,11 @@ CamperRolandBeatenText:
 	done
 
 PicnickerLiz1SeenText:
-	text "Uh-huh. Yeah, and you know…"
+	text "“Dear Tania, and you know"
+	line "what else…”"
 
-	para "Pardon? Battle?"
-	line "I'm on the phone."
+	para "Pardon? Battle? I'm writing"
+	line "a mail."
 
 	para "Oh, all right. But make it fast."
 	done
@@ -852,7 +853,8 @@ PicnickerLiz1BeatenText:
 	done
 
 PicnickerLiz1AfterText:
-	text "I was having a nice chat too."
+	text "I was writing such a nice"
+	line "mail too."
 	done
 
 Bird_keeperPeterSeenText:

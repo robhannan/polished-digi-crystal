@@ -1,52 +1,46 @@
 AnthonyAnswerPhoneText:
-	text "Yeah, "
 	text_ram wStringBuffer3
-	text " the"
-	line "Hiker here."
+	text " the Hiker here."
 
-	para "Ah, <PLAYER>!"
+	para "Nice to get your mail, <PLAYER>!"
 	done
 
 AnthonyAnswerPhoneDayText:
-	text "Yeah, "
 	text_ram wStringBuffer3
-	text " the"
-	line "Hiker here."
+	text " the Hiker here."
 
-	para "Ah, <PLAYER>, right?"
+	para "Got your mail, <PLAYER>!"
 	done
 
 AnthonyAnswerPhoneNiteText:
-	text "Yeah, "
 	text_ram wStringBuffer3
-	text " the"
-	line "Hiker here."
+	text " the Hiker here."
 
-	para "Ah, <PLAYER>, isn't it?"
+	para "Mail at this hour, <PLAYER>?"
 	done
 
 AnthonyGreetText:
-	text "Yo, <PLAYER>?"
+	text "Yo, <PLAYER>!"
 
 	para "This is "
 	text_ram wStringBuffer3
-	line "the Hiker!"
+	text " the Hiker!"
 	done
 
 AnthonyGreetDayText:
-	text "Hey, is this <PLAYER>?"
+	text "Hey there, <PLAYER>!"
 
 	para "This is "
 	text_ram wStringBuffer3
-	line "the Hiker!"
+	text " the Hiker!"
 	done
 
 AnthonyGreetNiteText:
-	text "<PLAYER>, you still awake?"
+	text "<PLAYER>, are you still awake?"
 
 	para "This is "
 	text_ram wStringBuffer3
-	line "the Hiker!"
+	text " the Hiker!"
 	done
 
 AnthonyGenericText:

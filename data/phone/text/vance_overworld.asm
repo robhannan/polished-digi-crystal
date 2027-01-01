@@ -5,7 +5,7 @@ VanceAskNumber1Text:
 	line "slink off…"
 
 	para "I know! Could I get your"
-	line "number?"
+	line "mail address?"
 
 	para "Let's meet up for more battles!"
 	done
@@ -14,7 +14,7 @@ VanceAskNumber2Text:
 	text "I want to battle tough trainers"
 	line "as often as I can!"
 
-	para "Could I get your number?"
+	para "Could I get your mail address?"
 
 	para "Let's meet up for more battles!"
 	done
@@ -32,8 +32,8 @@ VanceNumberDeclinedText:
 	done
 
 VancePhoneFullText:
-	text "Your phone's out of memory."
-	line "Delete a number for me!"
+	text "Your D-Terminal's out of memory."
+	line "Delete an address for me!"
 	done
 
 VanceRematchText:

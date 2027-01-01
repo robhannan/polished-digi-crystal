@@ -80,8 +80,8 @@ SilphCo1FCooltrainerfText:
 	para "to ask the receptionist out on"
 	line "a date."
 
-	para "Just as soon as she's done on"
-	line "the phone…"
+	para "Just as soon as she's done"
+	line "answering her mail…"
 	done
 
 SilphCoElevatorText:

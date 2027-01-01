@@ -78,7 +78,7 @@ WiltonNotBitingText:
 WiltonWantThisText:
 	text "Don't you want this item?"
 
-	para "Hah? You don't know where?"
+	para "You don't know where I am?"
 
 	para ""
 	text_ram wStringBuffer5

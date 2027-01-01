@@ -50,8 +50,7 @@ WadeBattleRematchText:
 	text "'s where"
 	line "I'll be."
 
-	para "Let me know when you"
-	line "get there."
+	para "Come and find me there."
 	done
 
 WadeHangUpText:
@@ -84,7 +83,7 @@ WadeNoBerriesText:
 
 	para "Sorry, I haven't found any yet."
 
-	para "I'll call you if I find any. Will"
+	para "I'll write you if I find any. Will"
 	line "you please wait?"
 	done
 

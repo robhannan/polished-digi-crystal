@@ -59,7 +59,7 @@ GoldenrodBikeShopClerkAgreedText:
 	text "Really? Great!"
 
 	para "Give me your name and"
-	line "phone number,"
+	line "mail address,"
 
 	para "and I'll loan you a Bicycle."
 	done

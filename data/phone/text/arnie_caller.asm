@@ -41,11 +41,11 @@ ArnieBattleRematchText:
 	done
 
 ArnieHangUpText:
-	text "Let's talk again, huh?"
+	text "Write back, huh?"
 	done
 
 ArnieSwarmText:
-	text "Boy, am I glad I caught you!"
+	text "Boy, you have to read this!"
 
 	para "A whole bunch of"
 	line ""
@@ -76,7 +76,7 @@ ArnieReminderText:
 	done
 
 ArnieHurryText:
-	text "Hello? Are you coming or what?"
+	text "Are you coming or what?"
 
 	para "You're missing out on seeing"
 	line "Yanma!"

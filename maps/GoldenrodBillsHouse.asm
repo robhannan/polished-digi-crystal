@@ -282,13 +282,13 @@ BillsMom:
 	text "Oh, you collect #mon? My son"
 	line "Bill is an expert."
 
-	para "He just got called to the"
+	para "He just got asked to the"
 	line "#mon Center in Ecruteak City."
 
 	para "My husband went off to the"
 	line "Game Corner"
 
-	para "without being called…"
+	para "without being asked…"
 	done
 
 BillsSister:
@@ -323,7 +323,7 @@ BillsSister:
 	line "storage system."
 
 	para "I was going to give you"
-	line "Bill's number…"
+	line "Bill's address…"
 	done
 
 BillsGrandpaIntroText:
@@ -478,15 +478,16 @@ BillsMomText_AfterEcruteak:
 BillsSisterUsefulNumberText:
 	text "Are you a trainer?"
 
-	para "I've got a useful phone number"
+	para "I've got a useful mail address"
 	line "for you."
 	done
 
 RecordedBillsNumberText:
-	text "<PLAYER> recorded Bill's number."
+	text "<PLAYER> recorded Bill's"
+	line "address."
 	done
 
 BillsSisterPhoneFullText:
 	text "You can't record any more"
-	line "numbers."
+	line "addresses."
 	done
