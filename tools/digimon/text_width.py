@@ -31,7 +31,8 @@ FONT = ('gfx/font/space.png', 'gfx/font/vwf.png')
 SCREEN_COLUMNS = 20
 MENU_FILES = {'engine/events/std_scripts.asm': 'MAP', 'engine/events/fossils.asm': 'ROOM', 'engine/events/mom.asm': 'MAP',
 	'engine/items/mart.asm': 'MAP', 'engine/pokemon/mail.asm': 'MAP', 'engine/overworld/decorations.asm': 'MAP',
-	'engine/items/pack.asm': 'SCREEN', 'engine/pokemon/mon_menu.asm': 'PARTY'}
+	'engine/items/pack.asm': 'SCREEN', 'engine/pokemon/mon_menu.asm': 'PARTY',
+	'engine/pokemon/party_menu.asm': 'SCREEN', 'engine/battle/core.asm': 'SCREEN'}
 REGULAR_FONTS = [f'gfx/font/{name}.png' for name in
 	('normal', 'narrow', 'bold', 'italic', 'serif', 'chicago', 'micr', 'unown')]
 MAX_WIDTH = 144
