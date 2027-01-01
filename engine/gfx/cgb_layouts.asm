@@ -1076,6 +1076,18 @@ LoadFirstTwoTrainerCardPals:
 	ld a, $1
 	call FillBoxWithByte
 
+	; name, ID and money
+	ld a, BG_BANK1
+	hlcoord 2, 2, wAttrmap
+	ld bc, 9
+	rst ByteFill
+	hlcoord 2, 3, wAttrmap
+	ld c, 3
+	rst ByteFill
+	hlcoord 2, 6, wAttrmap
+	ld c, 4
+	rst ByteFill
+
 	pop de
 	ret
 
