@@ -418,10 +418,17 @@ class Smoke(Game):
 	# Strings in narrow cells. The game's own calls tell what they should say.
 
 	def start_cells(self, _):
-		self.drawing = [self.boy.register_file.C, []]
+		self.drawing, self.cell_position = [self.boy.register_file.C, []], None
 
 	def draw_cell_char(self, _):
 		registers = self.boy.register_file
+		# An interrupt on this very instruction calls the hook twice for one letter. Otherwise
+		# the position moves on, unless the text is being cut off.
+		where = self.sym['wNarrowCellPos'][1]
+		position = self.boy.memory[where:where + 3]
+		if position == self.cell_position and position[2] < 0xf0:
+			return
+		self.cell_position = position
 		line = self.drawing[1]
 		if not line or line[-1][0] != registers.HL:
 			line.append([registers.HL, []])
@@ -462,6 +469,9 @@ class Smoke(Game):
 		pixels, oam = screen.ndarray[:, :, :3], memory[0xfe00:0xfea0]
 		size = 16 if memory[0xff40] & 4 else 8
 		found, before, self.rows = {}, self.rows, [self.visible(row) for row in range(18)]
+		# The summary screen scrolls its last lines up in the middle of the frame.
+		target = memory[self.sym['hLCDInterruptFunctionTarget'][1]] | memory[self.sym['hLCDInterruptFunctionTarget'][1] + 1] << 8
+		scrolled = self.sym['LCDSummaryScreenHideWindow'][1] <= target <= self.sym['LCDSummaryScreenScrollBackground'][1]
 		for row, (tiles, attrs) in enumerate(self.rows):
 			if before[row:row + 1] != [[tiles, attrs]]:
 				continue  # this may have changed since the pixels were drawn
@@ -472,7 +482,8 @@ class Smoke(Game):
 				if any(row * 8 - size < y - 16 < row * 8 + 8 and col * 8 - 8 < x - 8 < (col + width) * 8
 						for y, x in zip(oam[::4], oam[1::4])):
 					continue
-				box = pixels[row * 8:row * 8 + 8, col * 8:(col + width) * 8]
+				top = row * 8 - (4 if scrolled and row == 17 else 0)
+				box = pixels[top:top + 8, col * 8:(col + width) * 8]
 				light = box[:, :, 1]
 				paper = light.max()
 				if paper < 150 or paper - light.min() < 120:

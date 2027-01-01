@@ -912,14 +912,12 @@ PlaceNarrowCellChar:
 	ld b, a
 	xor c
 	ld hl, wNarrowCellOffset
-	ld l, [hl]
-	assert LOW(wNarrowCellTiles) == 0
-	ld h, HIGH(wNarrowCellTiles)
-	add l
+	add [hl]
 	ld l, a
-	jr nc, .got_tile
-	inc h
-.got_tile
+	assert LOW(wNarrowCellTiles) == 0
+	adc HIGH(wNarrowCellTiles)
+	sub l
+	ld h, a
 
 	ldh a, [rWBK]
 	push af
@@ -1068,7 +1066,7 @@ _StartNarrowDescription::
 	push de
 	push bc
 	call CheckNarrowDescription
-	ld a, FALSE
+	ld a, FALSE ; no-optimize a = 0
 	jr z, .got_cells
 	push hl
 	call GetNarrowTileBase
@@ -1314,8 +1312,8 @@ PlaceNarrowListName::
 
 .found
 	dec hl
-	ld d, [hl]
-	inc hl
+	ld a, [hli]
+	ld d, a
 	inc hl
 	ld b, [hl]
 	call .MoveToFront
