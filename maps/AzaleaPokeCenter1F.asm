@@ -26,13 +26,12 @@ PokemonJournalBugsyScript:
 
 	text "#mon Journal"
 
-	para "Special Feature: Leader Bugsy!"
+	para "Special Feature: Leader Cody!"
 
-	para "Bugsy is reported to have won"
-	line "the Bug-Catching Contest"
+	para "Cody trains at kendo with his"
+	line "grandfather every morning"
 
-	para "so often that he no longer"
-	line "participates."
+	para "before he opens the Gym."
 	done
 
 AzaleaPokeCenter1FCooltrainermScript:

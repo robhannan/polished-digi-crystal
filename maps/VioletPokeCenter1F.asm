@@ -30,13 +30,12 @@ PokemonJournalFalknerScript:
 
 	text "#mon Journal"
 
-	para "Special Feature: Leader Falkner!"
+	para "Special Feature: Leader Yolei!"
 
-	para "People say that Falkner reveres"
-	line "his father,"
+	para "Yolei is said to memorize the"
+	line "price of everything in her"
 
-	para "who led the Violet Gym"
-	line "before him."
+	para "family's store."
 	done
 
 VioletPokeCenter1FElmsAideScript:

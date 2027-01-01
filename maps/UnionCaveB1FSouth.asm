@@ -28,7 +28,7 @@ UnionCaveB1FSouth_MapScriptHeader:
 	strengthboulder_event  8, 32
 	smashrock_event 11, 15
 	smashrock_event 12, 24
-	itemball_event 14, 20, DIGIMENTAL_KNOWLEDGE, 1, EVENT_UNION_CAVE_B1F_SOUTH_DUSK_STONE
+	itemball_event 14, 20, SOFT_SAND, 1, EVENT_UNION_CAVE_B1F_SOUTH_DUSK_STONE
 	itemball_event  8, 26, SUPER_REPEL, 1, EVENT_UNION_CAVE_B1F_SOUTH_SUPER_REPEL
 	itemball_event  2, 28, LIGHT_CLAY, 1, EVENT_UNION_CAVE_B1F_SOUTH_LIGHT_CLAY
 

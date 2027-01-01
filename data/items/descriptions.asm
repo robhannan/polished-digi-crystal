@@ -109,15 +109,6 @@ ItemDescriptions:
 	dw GuardSpecDesc
 	dw AbilityCapDesc
 	dw AbilityPatchDesc
-	dw SincerityDigimentalDesc
-	dw CourageDigimentalDesc
-	dw ReliabilityDigimentalDesc
-	dw FriendshipDigimentalDesc
-	dw MiraclesDigimentalDesc
-	dw LoveDigimentalDesc
-	dw HopeDigimentalDesc
-	dw KnowledgeDigimentalDesc
-	dw LightDigimentalDesc
 	dw EverstoneDesc
 	dw ExpShareDesc
 	dw SilkScarfDesc
@@ -221,7 +212,6 @@ ItemDescriptions:
 	dw MagmarizerDesc
 	dw RazorFangDesc
 	dw DigicoreDesc
-	dw FateDigimentalDesc
 	dw OddSouvenirDesc
 	dw LinkingCordDesc
 	dw SilverLeafDesc
@@ -293,6 +283,16 @@ KeyItemDescriptions:
 	dw HarshLureDesc
 	dw PotentLureDesc
 	dw MalignLureDesc
+	dw SincerityDigimentalDesc
+	dw CourageDigimentalDesc
+	dw ReliabilityDigimentalDesc
+	dw FriendshipDigimentalDesc
+	dw MiraclesDigimentalDesc
+	dw LoveDigimentalDesc
+	dw HopeDigimentalDesc
+	dw KnowledgeDigimentalDesc
+	dw LightDigimentalDesc
+	dw FateDigimentalDesc
 	dw ShinyCharmDesc
 	dw OvalCharmDesc
 	dw CatchCharmDesc

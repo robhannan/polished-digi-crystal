@@ -72,10 +72,9 @@ BlackthornCitySignText:
 
 BlackthornGymSignText:
 	text "Blackthorn City #mon Gym"
-	line "Leader: Clair"
+	line "Leader: Davis"
 
-	para "The Blessed User"
-	line "of Dragon #mon"
+	para "The Kid Who Never Gives Up!"
 	done
 
 MoveDeletersHouseSignText:
@@ -160,7 +159,7 @@ BlackthornDragonTamer1Script:
 
 	text "I am sorry."
 
-	para "Clair, our Gym Leader,"
+	para "Davis, our Gym Leader,"
 
 	para "entered the Dragon's Den behind"
 	line "the Gym."
@@ -170,7 +169,7 @@ BlackthornDragonTamer1Script:
 	done
 
 .ClairIsInText:
-	text "Clair, our Gym Leader, is"
+	text "Davis, our Gym Leader, is"
 	line "waiting for you."
 
 	para "However,"
@@ -180,14 +179,14 @@ BlackthornDragonTamer1Script:
 	done
 
 .ClairIsBeatenText:
-	text "You defeated Clair?"
+	text "You defeated Davis?"
 
 	para "That's amazing!"
 
-	para "I've never heard of her losing"
+	para "He never knows when to quit,"
+	line "so he must have gone down"
 
-	para "to anyone other than her"
-	line "cousin Lance."
+	para "fighting!"
 	done
 
 BlackthornBlackbeltScript:
@@ -213,9 +212,8 @@ BlackthornGramps1Text:
 	done
 
 BlackthornGramps2Text:
-	text "If Clair allows it, her"
-	line "grandfather--our Master--will"
-	cont "also."
+	text "If Davis allows it, our Master"
+	line "will also."
 
 	para "You may enter."
 	done

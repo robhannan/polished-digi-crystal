@@ -151,176 +151,164 @@ DEF NUM_BERRIES EQU const_value - FIRST_BERRY
 	const ABILITY_CAP  ; 6c
 	const ABILITYPATCH ; 6d
 
-DEF FIRST_STONE EQU const_value
-	const DIGIMENTAL_SINCERITY   ; 6e
-	const DIGIMENTAL_COURAGE     ; 6f
-	const DIGIMENTAL_RELIABILITY ; 70
-	const DIGIMENTAL_FRIENDSHIP  ; 71
-	const DIGIMENTAL_MIRACLES    ; 72
-	const DIGIMENTAL_LOVE        ; 73
-	const DIGIMENTAL_HOPE        ; 74
-	const DIGIMENTAL_KNOWLEDGE   ; 75
-	const DIGIMENTAL_LIGHT       ; 76
-	const EVERSTONE    ; 77
-DEF NUM_STONES EQU const_value - FIRST_STONE
+	const EVERSTONE    ; 6e
 
-	const EXP_SHARE    ; 78
+	const EXP_SHARE    ; 6f
 
-	const SILK_SCARF   ; 79
-	const BLACK_BELT   ; 7a
-	const SHARP_BEAK   ; 7b
-	const POISON_BARB  ; 7c
-	const SOFT_SAND    ; 7d
-	const HARD_STONE   ; 7e
-	const SILVERPOWDER ; 7f
-	const SPELL_TAG    ; 80
-	const METAL_COAT   ; 81
-	const CHARCOAL     ; 82
-	const MYSTIC_WATER ; 83
-	const MIRACLE_SEED ; 84
-	const MAGNET       ; 85
-	const TWISTEDSPOON ; 86
-	const NEVERMELTICE ; 87
-	const DRAGON_FANG  ; 88
-	const BLACKGLASSES ; 89
-	const FAIRYFEATHER ; 8a
+	const SILK_SCARF   ; 70
+	const BLACK_BELT   ; 71
+	const SHARP_BEAK   ; 72
+	const POISON_BARB  ; 73
+	const SOFT_SAND    ; 74
+	const HARD_STONE   ; 75
+	const SILVERPOWDER ; 76
+	const SPELL_TAG    ; 77
+	const METAL_COAT   ; 78
+	const CHARCOAL     ; 79
+	const MYSTIC_WATER ; 7a
+	const MIRACLE_SEED ; 7b
+	const MAGNET       ; 7c
+	const TWISTEDSPOON ; 7d
+	const NEVERMELTICE ; 7e
+	const DRAGON_FANG  ; 7f
+	const BLACKGLASSES ; 80
+	const FAIRYFEATHER ; 81
 
-	const BERSERK_GENE ; 8b
-	const BRIGHTPOWDER ; 8c
-	const QUICK_CLAW   ; 8d
-	const KINGS_ROCK   ; 8e
-	const AMULET_COIN  ; 8f
-	const CLEANSE_TAG  ; 90
-	const SMOKE_BALL   ; 91
-	const FOCUS_BAND   ; 92
-	const LUCKY_EGG    ; 93
-	const LEFTOVERS    ; 94
+	const BERSERK_GENE ; 82
+	const BRIGHTPOWDER ; 83
+	const QUICK_CLAW   ; 84
+	const KINGS_ROCK   ; 85
+	const AMULET_COIN  ; 86
+	const CLEANSE_TAG  ; 87
+	const SMOKE_BALL   ; 88
+	const FOCUS_BAND   ; 89
+	const LUCKY_EGG    ; 8a
+	const LEFTOVERS    ; 8b
 
-	const SOOTHE_BELL  ; 95
-	const SHELL_BELL   ; 96
+	const SOOTHE_BELL  ; 8c
+	const SHELL_BELL   ; 8d
 
-	const MUSCLE_BAND  ; 97
-	const WISE_GLASSES ; 98
-	const EXPERT_BELT  ; 99
-	const LIGHT_CLAY   ; 9a
-	const LIFE_ORB     ; 9b
-	const FOCUS_SASH   ; 9c
-	const METRONOME_I  ; 9d
-	const IRON_BALL    ; 9e
-	const LAGGING_TAIL ; 9f
-	const DESTINY_KNOT ; a0
-	const GRIP_CLAW    ; a1
-	const SHED_SHELL   ; a2
-	const BIG_ROOT     ; a3
+	const MUSCLE_BAND  ; 8e
+	const WISE_GLASSES ; 8f
+	const EXPERT_BELT  ; 90
+	const LIGHT_CLAY   ; 91
+	const LIFE_ORB     ; 92
+	const FOCUS_SASH   ; 93
+	const METRONOME_I  ; 94
+	const IRON_BALL    ; 95
+	const LAGGING_TAIL ; 96
+	const DESTINY_KNOT ; 97
+	const GRIP_CLAW    ; 98
+	const SHED_SHELL   ; 99
+	const BIG_ROOT     ; 9a
 
-	const EVIOLITE     ; a4
-	const ROCKY_HELMET ; a5
-	const AIR_BALLOON  ; a6
-	const RED_CARD     ; a7
-	const BINDING_BAND ; a8
-	const EJECT_BUTTON ; a9
+	const EVIOLITE     ; 9b
+	const ROCKY_HELMET ; 9c
+	const AIR_BALLOON  ; 9d
+	const RED_CARD     ; 9e
+	const BINDING_BAND ; 9f
+	const EJECT_BUTTON ; a0
 
-	const WEAK_POLICY  ; aa
-	const ASSAULT_VEST ; ab
-	const SAFE_GOGGLES ; ac
+	const WEAK_POLICY  ; a1
+	const ASSAULT_VEST ; a2
+	const SAFE_GOGGLES ; a3
 
-	const PROTECT_PADS ; ad
+	const PROTECT_PADS ; a4
 
-	const THROAT_SPRAY ; ae
-	const EJECT_PACK   ; af
-	const HEAVY_BOOTS  ; b0
-	const BLUNDRPOLICY ; b1
-	const ROOM_SERVICE ; b2
+	const THROAT_SPRAY ; a5
+	const EJECT_PACK   ; a6
+	const HEAVY_BOOTS  ; a7
+	const BLUNDRPOLICY ; a8
+	const ROOM_SERVICE ; a9
 
-	const CLEAR_AMULET ; b3
-	const MIRROR_HERB  ; b4
-	const PUNCHINGLOVE ; b5
-	const COVERT_CLOAK ; b6
-	const LOADED_DICE  ; b7
+	const CLEAR_AMULET ; aa
+	const MIRROR_HERB  ; ab
+	const PUNCHINGLOVE ; ac
+	const COVERT_CLOAK ; ad
+	const LOADED_DICE  ; ae
 
-	const LIGHT_BALL   ; b8
-	const LEEK         ; b9
-	const THICK_CLUB   ; ba
-	const LUCKY_PUNCH  ; bb
-	const METAL_POWDER ; bc
-	const QUICK_POWDER ; bd
-	const ARMOR_SUIT   ; be
+	const LIGHT_BALL   ; af
+	const LEEK         ; b0
+	const THICK_CLUB   ; b1
+	const LUCKY_PUNCH  ; b2
+	const METAL_POWDER ; b3
+	const QUICK_POWDER ; b4
+	const ARMOR_SUIT   ; b5
 
-	const SCOPE_LENS   ; bf
-	const WIDE_LENS    ; c0
-	const ZOOM_LENS    ; c1
+	const SCOPE_LENS   ; b6
+	const WIDE_LENS    ; b7
+	const ZOOM_LENS    ; b8
 
-	const MENTAL_HERB  ; c2
-	const POWER_HERB   ; c3
-	const WHITE_HERB   ; c4
+	const MENTAL_HERB  ; b9
+	const POWER_HERB   ; ba
+	const WHITE_HERB   ; bb
 
-	const DAMP_ROCK    ; c5
-	const HEAT_ROCK    ; c6
-	const SMOOTH_ROCK  ; c7
-	const ICY_ROCK     ; c8
+	const DAMP_ROCK    ; bc
+	const HEAT_ROCK    ; bd
+	const SMOOTH_ROCK  ; be
+	const ICY_ROCK     ; bf
 
-	const CHOICE_BAND  ; c9
-	const CHOICE_SCARF ; ca
-	const CHOICE_SPECS ; cb
+	const CHOICE_BAND  ; c0
+	const CHOICE_SCARF ; c1
+	const CHOICE_SPECS ; c2
 
-	const FLAME_ORB    ; cc
-	const TOXIC_ORB    ; cd
-	const BLACK_SLUDGE ; ce
+	const FLAME_ORB    ; c3
+	const TOXIC_ORB    ; c4
+	const BLACK_SLUDGE ; c5
 
-	const MACHO_BRACE  ; cf
-	const POWER_WEIGHT ; d0
-	const POWER_BRACER ; d1
-	const POWER_BELT   ; d2
-	const POWER_LENS   ; d3
-	const POWER_BAND   ; d4
-	const POWER_ANKLET ; d5
+	const MACHO_BRACE  ; c6
+	const POWER_WEIGHT ; c7
+	const POWER_BRACER ; c8
+	const POWER_BELT   ; c9
+	const POWER_LENS   ; ca
+	const POWER_BAND   ; cb
+	const POWER_ANKLET ; cc
 
-	const DRAGON_SCALE ; d6
-	const ZHUQIAO_CORE ; d7
-	const AZULONG_CORE ; d8
-	const BAIHU_CORE ; d9
-	const ELECTIRIZER  ; da
-	const MAGMARIZER   ; db
-	const RAZOR_FANG   ; dc
-	const EBONWU_CORE ; dd
-	const DIGIMENTAL_FATE ; de
-	const ODD_SOUVENIR ; df
-	const LINKING_CORD ; e0
+	const DRAGON_SCALE ; cd
+	const ZHUQIAO_CORE ; ce
+	const AZULONG_CORE ; cf
+	const BAIHU_CORE ; d0
+	const ELECTIRIZER  ; d1
+	const MAGMARIZER   ; d2
+	const RAZOR_FANG   ; d3
+	const EBONWU_CORE ; d4
+	const ODD_SOUVENIR ; d5
+	const LINKING_CORD ; d6
 
-	const SILVER_LEAF  ; e1
-	const GOLD_LEAF    ; e2
-	const MINT_LEAF    ; e3
-	const BOTTLE_CAP   ; e4
+	const SILVER_LEAF  ; d7
+	const GOLD_LEAF    ; d8
+	const MINT_LEAF    ; d9
+	const BOTTLE_CAP   ; da
 
-	const NUGGET       ; e5
-	const BIG_NUGGET   ; e6
-	const TINYMUSHROOM ; e7
-	const BIG_MUSHROOM ; e8
-	const BALMMUSHROOM ; e9
-	const PEARL        ; ea
-	const BIG_PEARL    ; eb
-	const PEARL_STRING ; ec
-	const STARDUST     ; ed
-	const STAR_PIECE   ; ee
-	const BRICK_PIECE  ; ef
-	const RARE_BONE    ; f0
-	const SLOWPOKETAIL ; f1
+	const NUGGET       ; db
+	const BIG_NUGGET   ; dc
+	const TINYMUSHROOM ; dd
+	const BIG_MUSHROOM ; de
+	const BALMMUSHROOM ; df
+	const PEARL        ; e0
+	const BIG_PEARL    ; e1
+	const PEARL_STRING ; e2
+	const STARDUST     ; e3
+	const STAR_PIECE   ; e4
+	const BRICK_PIECE  ; e5
+	const RARE_BONE    ; e6
+	const SLOWPOKETAIL ; e7
 
-	const HELIX_FOSSIL ; f2
-	const DOME_FOSSIL  ; f3
-	const OLD_AMBER    ; f4
+	const HELIX_FOSSIL ; e8
+	const DOME_FOSSIL  ; e9
+	const OLD_AMBER    ; ea
 
 DEF FIRST_MAIL EQU const_value
-	const FLOWER_MAIL  ; f5
-	const SURF_MAIL    ; f6
-	const LITEBLUEMAIL ; f7
-	const PORTRAITMAIL ; f8
-	const LOVELY_MAIL  ; f9
-	const EON_MAIL     ; fa
-	const MORPH_MAIL   ; fb
-	const BLUESKY_MAIL ; fc
-	const MUSIC_MAIL   ; fd
-	const MIRAGE_MAIL  ; fe
+	const FLOWER_MAIL  ; eb
+	const SURF_MAIL    ; ec
+	const LITEBLUEMAIL ; ed
+	const PORTRAITMAIL ; ee
+	const LOVELY_MAIL  ; ef
+	const EON_MAIL     ; f0
+	const MORPH_MAIL   ; f1
+	const BLUESKY_MAIL ; f2
+	const MUSIC_MAIL   ; f3
+	const MIRAGE_MAIL  ; f4
 DEF NUM_MAILS EQU const_value - FIRST_MAIL
 DEF NUM_ITEMS EQU const_value - 1
 
@@ -374,7 +362,6 @@ endc
 	const NAM_CHOICE_SPECS
 	const NAM_CLEANSE_TAG
 	const NAM_CLEAR_AMULET
-	const NAM_DIGIMENTAL_COURAGE
 	const NAM_COVERT_CLOAK
 	const NAM_CUSTAP_BERRY
 	const NAM_DAMP_ROCK
@@ -403,14 +390,12 @@ endc
 	const NAM_EXPERT_BELT
 	const NAM_FAIRYFEATHER
 	const NAM_FAST_BALL
-	const NAM_DIGIMENTAL_FATE
 	const NAM_FIGY_BERRY
 	const NAM_FLAME_ORB
 	const NAM_FLOWER_MAIL
 	const NAM_FOCUS_BAND
 	const NAM_FOCUS_SASH
 	const NAM_FRESH_WATER
-	const NAM_DIGIMENTAL_FRIENDSHIP
 	const NAM_FRIEND_BALL
 	const NAM_FULL_HEAL
 	const NAM_FULL_RESTORE
@@ -431,7 +416,6 @@ endc
 if DEF(FAITHFUL)
 	const NAM_SWEET_HONEY
 endc
-	const NAM_DIGIMENTAL_HOPE
 	const NAM_HP_UP
 	const NAM_HYPER_POTION
 	const NAM_ICE_HEAL
@@ -442,7 +426,6 @@ endc
 	const NAM_KEE_BERRY
 	const NAM_KELPSY_BERRY
 	const NAM_KINGS_ROCK
-	const NAM_DIGIMENTAL_KNOWLEDGE
 	const NAM_LAGGING_TAIL
 	const NAM_LANSAT_BERRY
 	const NAM_LEEK
@@ -452,13 +435,11 @@ endc
 	const NAM_LEVEL_BALL
 	const NAM_LIECHI_BERRY
 	const NAM_LIFE_ORB
-	const NAM_DIGIMENTAL_LIGHT
 	const NAM_LIGHT_BALL
 	const NAM_LIGHT_CLAY
 	const NAM_LINKING_CORD
 	const NAM_LITEBLUEMAIL
 	const NAM_LOADED_DICE
-	const NAM_DIGIMENTAL_LOVE
 	const NAM_LOVE_BALL
 	const NAM_LOVELY_MAIL
 	const NAM_LUCKY_EGG
@@ -481,7 +462,6 @@ endc
 	const NAM_METAL_POWDER
 	const NAM_METRONOME_I
 	const NAM_MINT_LEAF
-	const NAM_DIGIMENTAL_MIRACLES
 	const NAM_MIRACLE_SEED
 	const NAM_MIRAGE_MAIL
 	const NAM_MIRROR_HERB
@@ -537,7 +517,6 @@ endc
 	const NAM_RAWST_BERRY
 	const NAM_RAZOR_FANG
 	const NAM_RED_CARD
-	const NAM_DIGIMENTAL_RELIABILITY
 	const NAM_REPEAT_BALL
 	const NAM_REPEL
 	const NAM_REVIVAL_HERB
@@ -556,7 +535,6 @@ endc
 	const NAM_SILK_SCARF
 	const NAM_SILVER_LEAF
 	const NAM_SILVERPOWDER
-	const NAM_DIGIMENTAL_SINCERITY
 	const NAM_SITRUS_BERRY
 	const NAM_SLOWPOKETAIL
 	const NAM_SMOKE_BALL
@@ -670,11 +648,21 @@ DEF NUM_CANDIES EQU const_value - 1
 	const HARSH_LURE   ; 21
 	const POTENT_LURE  ; 22
 	const MALIGN_LURE  ; 23
+	const DIGIMENTAL_SINCERITY   ; 24
+	const DIGIMENTAL_COURAGE     ; 25
+	const DIGIMENTAL_RELIABILITY ; 26
+	const DIGIMENTAL_FRIENDSHIP  ; 27
+	const DIGIMENTAL_MIRACLES    ; 28
+	const DIGIMENTAL_LOVE        ; 29
+	const DIGIMENTAL_HOPE        ; 2a
+	const DIGIMENTAL_KNOWLEDGE   ; 2b
+	const DIGIMENTAL_LIGHT       ; 2c
+	const DIGIMENTAL_FATE        ; 2d
 DEF CHARMS_START EQU const_value
 	; Only charms below this point!
-	const SHINY_CHARM  ; 24
-	const OVAL_CHARM   ; 25
-	const CATCH_CHARM  ; 26
+	const SHINY_CHARM  ; 2e
+	const OVAL_CHARM   ; 2f
+	const CATCH_CHARM  ; 30
 DEF NUM_KEY_ITEMS EQU const_value - 1
 
 ; Alphabetical order (see data/items/name_order.asm)
@@ -688,16 +676,24 @@ DEF NUM_KEY_ITEMS EQU const_value - 1
 	const NAM_CATCH_CHARM
 	const NAM_CLEAR_BELL
 	const NAM_COIN_CASE
+	const NAM_DIGIMENTAL_COURAGE
+	const NAM_DIGIMENTAL_FATE
+	const NAM_DIGIMENTAL_FRIENDSHIP
 	const NAM_GBC_SOUNDS
 	const NAM_GO_GOGGLES
 	const NAM_GOOD_ROD
 	const NAM_GS_BALL
 	const NAM_HARSH_LURE
+	const NAM_DIGIMENTAL_HOPE
 	const NAM_ITEMFINDER
+	const NAM_DIGIMENTAL_KNOWLEDGE
 	const NAM_LIFT_KEY
+	const NAM_DIGIMENTAL_LIGHT
 	const NAM_LOST_ITEM
+	const NAM_DIGIMENTAL_LOVE
 	const NAM_MACHINE_PART
 	const NAM_MALIGN_LURE
+	const NAM_DIGIMENTAL_MIRACLES
 	const NAM_MYSTERY_EGG
 	const NAM_MYSTICTICKET
 	const NAM_OLD_ROD
@@ -708,11 +704,13 @@ DEF NUM_KEY_ITEMS EQU const_value - 1
 	const NAM_POTENT_LURE
 	const NAM_RAINBOW_WING
 	const NAM_RED_SCALE
+	const NAM_DIGIMENTAL_RELIABILITY
 	const NAM_S_S_TICKET
 	const NAM_SECRETPOTION
 	const NAM_SHINY_CHARM
 	const NAM_SILPHSCOPE2
 	const NAM_SILVER_WING
+	const NAM_DIGIMENTAL_SINCERITY
 	const NAM_SQUIRTBOTTLE
 	const NAM_SUPER_ROD
 	const NAM_TYPE_CHART

@@ -76,8 +76,8 @@ PsychicInverScript:
 
 .Score7_9
 	writetext InverseBattle7_9PointRewardText
-	random NUM_STONES
-	addval FIRST_STONE
+	random FAIRYFEATHER - SILK_SCARF + 1 ; items that power up a type
+	addval SILK_SCARF
 	sjump .Reward
 
 PsychicInverGreetingText:

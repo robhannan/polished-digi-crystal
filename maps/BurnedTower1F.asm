@@ -267,16 +267,20 @@ BurnedTower1FEusineText:
 	done
 
 BurnedTower1FMortyText:
-	text "Morty: Ecruteak's Gym Leader"
-	line "has to study what are said"
+	text "Ken: I've heard that legendary"
+	line "#mon sleep here--Baihumon,"
 
-	para "to be the legendary #mon--"
-	line "Baihumon, Entei and Raikou."
+	para "Entei and Raikou."
 
-	para "Eusine is here,"
+	para "I know what it's like when"
+	line "someone tries to control"
 
-	para "so I've decided to investigate"
-	line "the Tower with him."
+	para "#mon."
+
+	para "Eusine is here to look for them,"
+	line "so I came along to make sure"
+
+	para "they're left in peace."
 	done
 
 HexManiacTamaraSeenText:

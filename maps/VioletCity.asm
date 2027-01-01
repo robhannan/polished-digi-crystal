@@ -216,13 +216,13 @@ VioletCityCooltrainerFText:
 	done
 
 VioletCityGrampsText:
-	text "Falkner, from the Violet #mon"
+	text "Yolei, from the Violet #mon"
 	line "Gym, is a fine trainer!"
 
-	para "He inherited his father's gym"
+	para "She took over the Gym from"
+	line "Walker and has done a great job"
 
-	para "and has done a great job"
-	line "with it."
+	para "with it."
 	done
 
 VioletCityYoungsterText:
@@ -257,10 +257,9 @@ VioletCitySignText:
 
 VioletGymSignText:
 	text "Violet City #mon Gym"
-	line "Leader: Falkner"
+	line "Leader: Yolei"
 
-	para "The Elegant Master"
-	line "of Flying #mon"
+	para "The Girl Who Rules the Sky"
 	done
 
 SproutTowerSignText:

@@ -70,8 +70,8 @@ CeladonUniversityLibrary2FArtistScript:
 	end
 
 .Text1:
-	text "“Jasmine gazed into Erika's"
-	line "deep brown eyes…”"
+	text "“Ryo gazed into Erika's deep"
+	line "brown eyes…”"
 	done
 
 .Text2:

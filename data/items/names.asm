@@ -156,15 +156,6 @@ endc
 	li "Ability Cap"
 	li "AbilityPatch"
 
-	li "Sincerity"
-	li "Courage"
-	li "Reliability"
-	li "Friendship"
-	li "Miracles"
-	li "Love"
-	li "Hope"
-	li "Knowledge"
-	li "Light"
 	li "Everstone"
 
 	li "Exp.Share"
@@ -286,7 +277,6 @@ endc
 	li "Magmarizer"
 	li "Razor Fang"
 	li "Ebonwu Core"
-	li "Fate"
 	li "Odd Souvenir"
 	li "Linking Cord"
 

@@ -719,10 +719,10 @@ class Smoke(Game):
 			data += encode('<' + line.upper() + '>') if isinstance(line, str) else encode(TEXT[line[0]]) + encode(line[1])
 		return self.write(data)
 
-	def script(self, *commands, mark=None):
+	def script(self, *commands):
 		"""Run commands like ('writetext', address) on the map, then mark the end."""
 		data = []
-		for command in commands + (('callasm', mark or (self.bank, self.mark)), 'end'):
+		for command in commands + (('callasm', (self.bank, self.mark)), 'end'):
 			name, *values = (command,) if isinstance(command, str) else command
 			data.append(COMMANDS[name])
 			for value in values:
@@ -1198,30 +1198,28 @@ def script_menus(game):
 			count, rest = re.search(r'^\tdb (\d+)(?: +; items)?\n(.*)', data, re.M | re.S).groups()
 			items = re.findall(r'^\tdb "([^"]*)@"', rest, re.M)[:int(count)]
 			names = [re.split('  |{', item)[0] for item in items]
-			# Scripts find their menus in their own bank.
-			bank, free, ours = game.bank, game.free, game.sym[menu][0]
-			kept = bytes(game.boy.memory[ours, 0x7f00:0x7f80])
-			game.bank, game.free = ours, 0x7f00
-			try:
-				text = game.text(('text', 'Which one would'), ('line', 'you like, Gennai?'), 'done')
-				game.script('opentext', ('writetext', text), ('loadmenu', game.sym[menu][1]), 'verticalmenu', 'closewindow', 'closetext',
-					mark=(bank, game.mark))
-				game.wait(lambda: game.cursor_at(''), 600, f'{menu}')
-				game.tick(20)
-				game.snap(menu[-20:])
-				rows = game.screen_text()
-				for item in names:
-					row = next((row for row, text in enumerate(rows) if re.search(rf'[│ ▶]{re.escape(item)}( |│|$)', text)), None)
-					if row is None:
-						game.record.error('missing', f'{item!r} of {menu} in {rows}', game.boy.screen.image)
-					elif item[0] not in ' ×0123456789' and not any(attr & 8 for attr in game.visible(row)[1]):
-						game.record.error('wide entry', f'{item!r} of {menu}', game.boy.screen.image)
-				game.press(*['down'] * (len(items) - 1), after=8)
-				game.press('a')
-				game.wait(game.ended, 600, 'the menu to close')
-			finally:
-				game.boy.memory[ours, 0x7f00:0x7f80] = list(kept)
-				game.bank, game.free = bank, free
+			# Scripts find their menus in their own bank, so copy each menu to the same place in the empty one.
+			bank, where = game.sym[menu]
+			free, size = game.free, min(0x200, 0x7fff - where)
+			if where < free + 0x100:
+				raise Failure(f'{menu} is where the script goes')
+			game.boy.memory[game.bank, where:where + size] = list(game.boy.memory[bank, where:where + size])
+			text = game.text(('text', 'Which one would'), ('line', 'you like, Gennai?'), 'done')
+			game.script('opentext', ('writetext', text), ('loadmenu', where), 'verticalmenu', 'closewindow', 'closetext')
+			game.wait(lambda: game.cursor_at(''), 600, f'{menu}')
+			game.tick(20)
+			game.snap(menu[-20:])
+			rows = game.screen_text()
+			for item in names:
+				row = next((row for row, text in enumerate(rows) if re.search(rf'[│ ▶]{re.escape(item)}( |│|$)', text)), None)
+				if row is None:
+					game.record.error('missing', f'{item!r} of {menu} in {rows}', game.boy.screen.image)
+				elif item[0] not in ' ×0123456789' and not any(attr & 8 for attr in game.visible(row)[1]):
+					game.record.error('wide entry', f'{item!r} of {menu}', game.boy.screen.image)
+			game.press(*['down'] * (len(items) - 1), after=8)
+			game.press('a')
+			game.wait(game.ended, 600, 'the menu to close')
+			game.free = free
 			shown += 1
 	if shown < 30:
 		game.record.error('missing', f'only {shown} menus found')
@@ -1540,6 +1538,53 @@ def bag(game):
 	game.leave()
 	return ('Repels weak Digimon for 100 steps.', 'Kimeramon recovered', 'Kimeramon grew to level 44!',
 		'Kimeramon wants to learn Crunch!', 'forgot Leer.', 'Kimeramon learned Crunch!', 'What? Nyokomon is evolving!')
+
+
+def digimentals(game):
+	"""Digimentals are key items: they work at any level, can be used again, and do nothing for the wrong Digimon."""
+	owned = [ITEMS[name] for name in ('DIGIMENTAL_COURAGE', 'DIGIMENTAL_MIRACLES', 'DIGIMENTAL_HOPE')]
+	game.add('VEEMON', 5)
+	game.add('WORMMON', 5)
+	game.add('FLAMEDRMON', 30)
+	game.add('PATAMON', 20, Item=ITEMS['EVERSTONE'])
+	game.add('AGUMON', 20)
+	game.poke('wKeyItems', *owned, 0)
+	game.press('start', after=60)
+	game.choose('Bag')
+	game.tick(90)
+	for _ in range(8):
+		if any('Courage' in row for row in game.screen_text()):
+			break
+		game.press('right', after=60)
+	game.check_list('Courage', 'Miracles', 'Hope')
+	for item, name, result in (('Miracles', 'Flamedrmon', None), ('Courage', 'Agumon', None), ('Hope', 'Patamon', None),
+			('Courage', 'Wormmon', 'Shadramon'), ('Miracles', 'Veemon', 'Magnamon')):
+		game.press('up', 'up', 'up', after=10)
+		if result:
+			game.use(item)
+			game.tick(60)
+			game.check_rows([rf'{name}.*'])
+			game.choose(name)
+			game.mash(f'evolved into {result}!')
+		else:
+			seen = game.record.text().count('any effect')
+			game.use(item, name)
+			game.mash(lambda: game.record.text().count('any effect') > seen, what='no effect')
+		game.back(item)
+	# Again, on a Digimon caught later
+	game.leave()
+	game.add('VEEMON', 5)
+	game.press('start', after=60)
+	game.choose('Bag')
+	game.tick(90)
+	game.use('Miracles', 'Veemon')
+	game.mash(lambda: game.record.text().count('evolved into Magnamon!') == 2, what='the second Magnamon')
+	game.back('Miracles')
+	game.leave()
+	where = game.address('wKeyItems')
+	if [game.boy.memory[where[0], where[1] + i] for i in range(4)] != owned + [0]:
+		game.record.error('key items', 'a Digimental was used up')
+	return 'evolved into Shadramon!', 'evolved into Magnamon!'
 
 
 def lists(game):
@@ -2729,7 +2774,7 @@ def screens(game):
 	return 'Choose a Digimon.', 'Back on the map, safe and sound.',
 
 
-SCENARIOS = [intro, speeds, paragraphs, sign, yes_no, mart, items, phone, pokegear, pc, save, start_menu, short_start_menu, script_menus, pc_menus, submenus, yes_no_screens, egg, bag, lists, long_lists, item_pc, long_item_pc, mailbox, main_menu, reset_clock, clock, card, naming, cases, apricorns, fruit_trees, moves, party, long_party, summary, summary_pages, summary_elsewhere, move_screens, wild, win, faint, trainer, large_pictures, picture,
+SCENARIOS = [intro, speeds, paragraphs, sign, yes_no, mart, items, phone, pokegear, pc, save, start_menu, short_start_menu, script_menus, pc_menus, submenus, yes_no_screens, egg, bag, digimentals, lists, long_lists, item_pc, long_item_pc, mailbox, main_menu, reset_clock, clock, card, naming, cases, apricorns, fruit_trees, moves, party, long_party, summary, summary_pages, summary_elsewhere, move_screens, wild, win, faint, trainer, large_pictures, picture,
 	center, screens]
 
 

@@ -169,7 +169,7 @@ Route32CooltrainerMTrigger:
 
 .SeenText:
 	text "My training in Sprout Tower"
-	line "overcame even Falkner."
+	line "overcame even Yolei."
 
 	para "Let's see how you compare!"
 	done
@@ -859,7 +859,7 @@ Bird_keeperPeterSeenText:
 	text "That Badge! It's from Violet"
 	line "City!"
 
-	para "You beat Falkner?"
+	para "You beat Yolei?"
 	done
 
 Bird_keeperPeterBeatenText:

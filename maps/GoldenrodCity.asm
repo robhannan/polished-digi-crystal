@@ -376,7 +376,7 @@ GoldenrodCityRocket6Text:
 	done
 
 GoldenrodCityGymLassText:
-	text "Whitney isn't here right now."
+	text "Catherine isn't here right now."
 
 	para "She bolted out of here"
 	line "and shouted,"
@@ -401,9 +401,9 @@ GoldenrodDeptStoreSignText:
 
 GoldenrodGymSignText:
 	text "Goldenrod City #mon Gym"
-	line "Leader: Whitney"
+	line "Leader: Catherine"
 
-	para "The Incredibly Pretty Girl!"
+	para "The Flower of Paris!"
 	done
 
 GoldenrodCitySignText:

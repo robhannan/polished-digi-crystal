@@ -34,8 +34,8 @@ OlivineLighthouseJasmine:
 .ExplainedSickness:
 	jumpthisopenedtext
 
-	text "…May I ask you to get some"
-	line "medicine for me? Please?"
+	text "Could you get some medicine for"
+	line "me? Please?"
 	done
 
 .BroughtSecretpotion:
@@ -153,60 +153,57 @@ OlivineLighthouseJasmineLeavesRightMovement:
 	step_end
 
 JasmineCianwoodPharmacyText:
-	text "Jasmine: …This #mon always"
-	line "kept the sea lit at night."
+	text "Ryo: This #mon always kept"
+	line "the sea lit at night."
 
-	para "…But it suddenly got sick… It's"
+	para "But it suddenly got sick. It's"
 	line "gasping for air…"
 
-	para "…I understand that there"
+	para "I hear there's a great Pharmacy"
+	line "in Cianwood, but that's across"
 
-	para "is a wonderful Pharmacy"
-	line "in Cianwood…"
+	para "the sea."
 
-	para "But that's across the sea…"
-
-	para "And I can't leave Amphy"
-	line "unattended…"
+	para "I'd go myself, but I won't leave"
+	line "Amphy alone."
 	done
 
 
 JasmineCureAmphyText:
-	text "Jasmine: …Will that medicine"
-	line "cure Amphy?"
+	text "Ryo: Will that medicine cure"
+	line "Amphy?"
 	done
 
 PlayerHandedSecretpotionText:
 	text "<PLAYER> handed the"
-	line "SecretPotion to Jasmine."
+	line "SecretPotion to Ryo."
 	done
 
 JasmineDontBeOffendedText:
-	text "Jasmine: …Um, please don't"
-	line "be offended…"
+	text "Ryo: Don't take this the wrong"
+	line "way, but Amphy won't eat from"
 
-	para "…Amphy will not take anything"
-	line "from anyone but me…"
+	para "anyone but me."
 	done
 
 JasmineAmphyHowAreYouFeelingText:
-	text "Jasmine: …"
+	text "Ryo: There you go."
 
 	para "Amphy, how are you feeling?"
 	done
 
 JasmineThankYouText:
-	text "Jasmine: …Oh, I'm so relieved…"
+	text "Ryo: Whew. That's a relief."
 
-	para "This is just so wonderful…"
+	para "You really came through for us."
+	line "Thank you."
 
-	para "Thank you so very, very much."
-
-	para "…I will return to the Gym…"
+	para "I'd better get back to the Gym."
+	line "Come and see me there!"
 	done
 
 JasmineISeeText:
-	text "Jasmine: …I see…"
+	text "Ryo: I see…"
 	done
 
 

@@ -331,7 +331,7 @@ YellowForestWalkerBeatenText:
 
 YellowForestWalkerAfterText:
 	text "Walker: Well, I can see why you"
-	line "won against Falkner."
+	line "won against Yolei."
 
 	para "You know your #mon inside"
 	line "and out!"

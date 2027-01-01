@@ -70,6 +70,9 @@ GoldenrodGymWhitneyScript:
 .GotPlainBadge:
 	writetext WhitneyPlainBadgeText
 	promptbutton
+	verbosegivekeyitem DIGIMENTAL_SINCERITY
+	writetext WhitneyPlainBadgeText2
+	promptbutton
 	verbosegivetmhm TM_ATTRACT
 	setevent EVENT_GOT_TM45_ATTRACT
 	jumpthisopenedtext
@@ -107,7 +110,7 @@ GenericTrainerSrandjrJoandcath1:
 	generictrainer SR_AND_JR, JOANDCATH1, EVENT_BEAT_SR_AND_JR_JO_AND_CATH, SrandjrJoandcath1SeenText, SrandjrJoandcath1BeatenText
 
 	text "Jo: I'm helping my junior Cath to"
-	line "earn a Badge from Whitney."
+	line "earn a Badge from Catherine."
 
 	para "She's improving gradually."
 	done
@@ -116,7 +119,7 @@ GenericTrainerSrandjrJoandcath2:
 	generictrainer SR_AND_JR, JOANDCATH2, EVENT_BEAT_SR_AND_JR_JO_AND_CATH, SrandjrJoandcath2SeenText, SrandjrJoandcath2BeatenText
 
 	text "Cath: I keep on losing to"
-	line "Whitney. It's depressing."
+	line "Catherine. It's depressing."
 
 	para "I'm OK! If I lose, I'll just try"
 	line "harder next time!"
@@ -143,16 +146,16 @@ GoldenrodGymGuyScript:
 
 	text "Yo! Champ in making!"
 
-	para "This Gym is home to"
-	line "Normal-type #mon trainers."
+	para "Catherine fills her team with"
+	line "Grass-type #mon."
 
-	para "I recommend you use"
-	line "Fighting-type #mon."
+	para "I recommend Fire or Flying-type"
+	line "moves."
 
-	para "But be careful--Fairy #mon"
-	line "resist Fighting-type moves,"
+	para "But be careful! Powders and"
+	line "spores will stop you in your"
 
-	para "and they're used here too!"
+	para "tracks."
 	done
 
 GoldenrodGymStatue:
@@ -178,15 +181,16 @@ JoWalksAwayMovement:
 	step_end
 
 WhitneyBeforeText:
-	text "Hi! I'm Whitney!"
+	text "Bonjour! I'm Catherine! I came"
+	line "all the way from Paris!"
 
-	para "Everyone was into #mon, so I"
-	line "got into it too!"
+	para "Floramon and I adore the"
+	line "flowers in Goldenrod."
 
-	para "#mon are super cute!"
+	para "But don't think we're delicate!"
+	line "Even a rose has thorns."
 
-	para "You want to battle? I'm warning"
-	line "you--I'm good!"
+	para "En garde!"
 	done
 
 WhitneyShouldntBeSoSeriousText:
@@ -195,8 +199,8 @@ WhitneyShouldntBeSoSeriousText:
 	para "…Waaaaaaah!"
 	line "You're mean!"
 
-	para "You shouldn't be so serious!"
-	line "You… you child, you!"
+	para "You trampled all over my poor"
+	line "flowers!"
 	done
 
 
@@ -210,19 +214,28 @@ WhitneyWhatDoYouWantText:
 	line "I forgot. Here's the Plain Badge."
 	done
 
+WhitneyPlainBadgeText2:
+	text "The Digimental of Sincerity! It"
+	line "turns a Hawkmon into Shurimon."
+
+	para "My own Shurimon is magnifique,"
+	line "non? And this is for you too!"
+	done
+
 WhitneyPlainBadgeText:
 	text "The Plain Badge lets your"
-	line "#mon use"
+	line "#mon use Strength outside of"
 
-	para "Strength outside of battle."
+	para "battle."
 
-	para "Oh, you can have this too!"
+	para "Oh, and take this! It's a gift"
+	line "from the heart."
 	done
 
 WhitneyGoodCryText:
 	text "Ah, that was a good cry!"
 
-	para "Come for a visit again! Bye-bye!"
+	para "Come and visit again! Au revoir!"
 	done
 
 LassCathySeenText:
@@ -235,8 +248,10 @@ LassCathyBeatenText:
 	done
 
 SrandjrJoandcath1SeenText:
-	text "Jo: If you want to face Whitney,"
-	line "you'll have to go through me!"
+	text "Jo: If you want to face"
+	line "Catherine, you'll have to go"
+
+	para "through me!"
 
 	para "Cath, did that sound cool?"
 	done
@@ -246,10 +261,10 @@ SrandjrJoandcath1BeatenText:
 	done
 
 SrandjrJoandcath2SeenText:
-	text "Cath: I'm trying to beat Whitney,"
+	text "Cath: I'm trying to beat"
+	line "Catherine, but my senior and I"
 
-	para "but my senior and I can beat"
-	line "you first!"
+	para "can beat you first!"
 	done
 
 SrandjrJoandcath2BeatenText:
@@ -257,7 +272,7 @@ SrandjrJoandcath2BeatenText:
 	done
 
 JoWhitneyCriesText:
-	text "Oh, no. You made Whitney cry."
+	text "Oh, no. You made Catherine cry."
 
 	para "It's OK. She'll stop soon. She"
 	line "always cries when she loses."

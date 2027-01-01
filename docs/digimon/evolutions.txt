@@ -47,7 +47,7 @@ Kokomon: L16 neglect > Demidevimon; L16 > Lopmon
 Agumon: L28 neglect > Numemon; L28 friend > Meramon; L28 wins40 > Tyrannomon; L28 > Greymon
 Palmon: L32 neglect > Sukemon; L32 friend > Kiwimon; L32 night > Woodmon; L32 > Togemon
 Gomamon: L30 neglect > Numemon; L30 friend > Coelamon; L30 wins40 > Shellmon; L30 > Ikkakumon
-Veemon: digimental Courage > Flamedramon; digimental Friendship > Raidramon; L30 atk > ExVeemon; L30 def > Veedramon
+Veemon: digimental Courage > Flamedramon; digimental Friendship > Raidramon; digimental Miracles > Magnamon; L30 atk > ExVeemon; L30 def > Veedramon
 Hawkmon: digimental Love > Halsemon; digimental Sincerity > Shurimon; L26 > Aquilamon
 Armadillomon: digimental Knowledge > Digmon; digimental Reliability > Submarimon; L26 > Ankylomon
 Patamon: digimental Hope > Pegasusmon; L28 neglect > Devimon; L28 > Angemon
@@ -91,8 +91,8 @@ Ikkakumon: L40 friend > Whamon; L40 > Zudomon
 ExVeemon: dna Stingmon 40 > Paildramon; L40 friend > MagnaAngemon; L40 > Aeroveedramon
 Stingmon: dna ExVeemon 40 > Dinobeemon; L40 friend > Megakabuterimon; L40 > Okuwamon
 Veedramon: L40 wins60 > Cyberdramon; L40 > Aeroveedramon
-Flamedramon: digimental Miracles > Magnamon; L40 > Aeroveedramon
-Raidramon: digimental Miracles > Magnamon; L40 > Cyberdramon
+Flamedramon: L40 > Aeroveedramon
+Raidramon: L40 > Cyberdramon
 Aquilamon: dna Gatomon 40 > Silphymon; L40 friend > Aeroveedramon; L40 > Garudamon
 Halsemon: L40 night > Parrotmon; L40 > Garudamon
 Shurimon: L40 night > Taomon; L40 > Lilymon

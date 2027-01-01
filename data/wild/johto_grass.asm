@@ -386,7 +386,7 @@
 	wildmon 12, PATAMON
 	wildmon 13, POROMON
 	wildmon 14, KOKOMON
-	wildmon 14, POROMON
+	wildmon 14, HAWKMON
 	wildmon 10, KUNEMON
 	wildmon 12, KUNEMON
 	wildmon 12, KUNEMON
@@ -1532,7 +1532,7 @@
 	wildmon 13, YANMA
 	; nite
 	wildmon 13, TAPIRMON
-	wildmon 14, POROMON
+	wildmon 14, HAWKMON
 	wildmon 14, PATAMON
 	wildmon 14, POROMON
 	wildmon 12, CANDLEMON
@@ -1582,14 +1582,14 @@
 	wildmon 14, WORMMON
 	wildmon 14, RENAMON
 	wildmon 15, KUDAMON
-	wildmon 16, RENAMON
+	wildmon 16, TERRIERMON
 	wildmon 14, SMEARGLE
 	wildmon 15, WORMMON
 	wildmon 16, PATAMON
 	; nite
 	wildmon 13, KOKOMON
 	wildmon 15, STANTLER
-	wildmon 14, POROMON
+	wildmon 14, HAWKMON
 	wildmon 16, STANTLER
 	wildmon 16, LOPMON
 	wildmon 15, HOUNDOUR
@@ -1657,7 +1657,7 @@
 	; morn
 	wildmon 20, GAZIMON, ARBOK_JOHTO_FORM
 	wildmon 22, TAPIRMON
-	wildmon 22, TENTOMON
+	wildmon 22, TERRIERMON
 	wildmon 23, GABUMON
 	wildmon 21, PATAMON
 	wildmon 24, DEVIMON, PLAIN_FORM
@@ -1665,7 +1665,7 @@
 	; day
 	wildmon 20, GAZIMON, ARBOK_JOHTO_FORM
 	wildmon 22, TAPIRMON
-	wildmon 22, TENTOMON
+	wildmon 22, TERRIERMON
 	wildmon 23, GABUMON
 	wildmon 21, PATAMON
 	wildmon 24, DEVIMON, PLAIN_FORM

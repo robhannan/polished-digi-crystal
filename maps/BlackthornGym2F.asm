@@ -82,15 +82,15 @@ GenericTrainerCooltrainermCody:
 GenericTrainerCooltrainerfFran:
 	generictrainer COOLTRAINERF, FRAN, EVENT_BEAT_COOLTRAINERF_FRAN, .SeenText, .BeatenText
 
-	text "Uh-oh… Clair is going to"
-	line "be mad…"
+	text "Uh-oh… Davis is never going to"
+	line "let me forget this…"
 	done
 
 .SeenText:
 	text "I can't allow a nameless trainer"
 	line "past me!"
 
-	para "Clair would be livid if I did!"
+	para "Davis is counting on me!"
 	done
 
 .BeatenText:

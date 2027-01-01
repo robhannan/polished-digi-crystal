@@ -63,6 +63,9 @@ VioletGymFalknerScript:
 	specialphonecall SPECIALCALL_ASSISTANT
 	writetext FalknerZephyrBadgeText
 	promptbutton
+	verbosegivekeyitem DIGIMENTAL_LOVE
+	writetext FalknerZephyrBadgeText2
+	promptbutton
 	verbosegivetmhm TM_ROOST
 	setevent EVENT_GOT_TM31_ROOST
 	jumpthisopenedtext
@@ -82,7 +85,7 @@ VioletGymFalknerScript:
 GenericTrainerBird_keeperRod:
 	generictrainer BIRD_KEEPER, ROD, EVENT_BEAT_BIRD_KEEPER_ROD, Bird_keeperRodSeenText, Bird_keeperRodBeatenText
 
-	text "Falkner's skills are for real!"
+	text "Yolei's skills are for real!"
 
 	para "Don't get cocky just because you"
 	line "beat me!"
@@ -111,8 +114,8 @@ VioletGymGuyScript:
 	para "You believe?"
 	line "Then listen."
 
-	para "The Grass-type is weak against"
-	line "the Flying-type."
+	para "The Flying-type is weak against"
+	line "Electric and Ice-type moves."
 
 	para "Keep this in mind."
 	done
@@ -130,53 +133,64 @@ VioletGymStatue:
 	jumpstd gymstatue3
 
 FalknerIntroText:
-	text "I'm Falkner, the Violet #mon"
-	line "Gym Leader!"
+	text "Hi there! I'm Yolei, the Leader"
+	line "of the Violet Gym!"
 
-	para "People say you can clip"
-	line "Flying-type #mon's wings"
+	para "My family runs a store, so I"
+	line "know a good deal when I see"
 
-	para "with a jolt of electricity…"
+	para "one."
 
-	para "I won't allow such insults to"
-	line "bird #mon!"
+	para "And you look like a good deal of"
+	line "trouble!"
 
-	para "I'll show you the real power of"
-	line "the magnificent bird #mon!"
+	para "Hawkmon and I have the sky"
+	line "covered. Prodigious!"
+
+	para "Let's see what you've got!"
 	done
 
 FalknerWinLossText:
-	text "…Darn! My dad's cherished"
-	line "bird #mon…"
+	text "Aww! And we were doing so well!"
 
-	para "All right."
-	line "Take this."
+	para "Oh, fine. You earned it fair and"
+	line "square."
 
-	para "It's the official #mon League"
-	line "Zephyr Badge."
+	para "Here's the official #mon"
+	line "League Zephyr Badge."
+	done
+
+FalknerZephyrBadgeText2:
+	text "The Digimental of Love! Use it"
+	line "on a Hawkmon, and it will Armor"
+
+	para "Digivolve into Halsemon!"
+
+	para "You can have this TM too."
 	done
 
 FalknerZephyrBadgeText:
-	text "The Zephyr Badge enables you"
-	line "to command #mon,"
+	text "The Zephyr Badge lets you"
+	line "command #mon up to <LV>20,"
 
-	para "even traded ones, up to <LV>20."
+	para "even traded ones."
 
-	para "Here--take this too."
+	para "And this is from me and"
+	line "Hawkmon!"
 	done
 
 
 FalknerFightDoneText:
-	text "There are #mon Gyms in"
+	text "There are more Gyms in the"
 	line "cities and towns ahead."
 
-	para "You should test your skills at"
-	line "these Gyms."
+	para "The next Leader is Cody, in"
+	line "Azalea Town. He's the serious"
 
-	para "I'm going to train harder"
+	para "one!"
 
-	para "to become the greatest"
-	line "bird master!"
+	para "Hawkmon and I will keep on"
+	line "training!"
 	done
 
 Bird_keeperRodSeenText:
@@ -196,7 +210,7 @@ Bird_keeperRodBeatenText:
 
 Bird_keeperAbeSeenText:
 	text "Let me see if you are good"
-	line "enough to face Falkner!"
+	line "enough to face Yolei!"
 	done
 
 Bird_keeperAbeBeatenText:
@@ -212,13 +226,13 @@ VioletGymGuyWinText:
 	done
 
 VioletGymGuyFalknerAwayText:
-	text "Hey! You can't challenge Falkner"
+	text "Hey! You can't challenge Yolei"
 	line "right now."
 
-	para "He's in Dark Cave taming"
-	line "an Ursaring"
+	para "She's in Dark Cave, calming down"
+	line "a Monzaemon that attacked a"
 
-	para "that attacked a young trainer."
+	para "young trainer."
 
 	para "Come back later."
 	done

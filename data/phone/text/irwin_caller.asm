@@ -19,7 +19,7 @@ IrwinRocketTakeoverRumorText:
 IrwinPlainBadgeGossipText:
 	text "<PLAYER>, I heard!"
 
-	para "You defeated that Whitney?"
+	para "You defeated that Catherine?"
 
 	para "It makes me proud to be"
 	line "your friend!"
@@ -165,7 +165,7 @@ IrwinCalledRightAwayText:
 IrwinFogBadgeGossipText:
 	text "I saw, I heard!"
 
-	para "You beat Morty of Ecruteak"
+	para "You beat Ken of Ecruteak"
 	line "Gym!"
 
 	para "Th-that's just incredible!"

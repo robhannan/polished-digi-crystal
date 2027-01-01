@@ -434,18 +434,18 @@ GruntM3BeatenText:
 	done
 
 RadioTower1FWhitney1Text:
-	text "Hi! I'm Whitney!"
+	text "Bonjour! I'm Catherine!"
 
 	para "I heard about the quiz to win a"
-	line "Radio Card,"
+	line "Radio Card, so I came here to"
 
-	para "so I came here to get one…"
+	para "get one…"
 
 	para "But this quiz is so hard!"
 	done
 
 RadioTower1FWhitney2Text:
-	text "Whitney: Wow, you did it!"
+	text "Catherine: Wow, you did it!"
 
 	para "I thought the fourth answer"
 	line "was apricots…"

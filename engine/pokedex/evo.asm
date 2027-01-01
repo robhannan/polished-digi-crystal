@@ -722,6 +722,8 @@ Pokedex_BuildEvoText:
 	ld a, b
 	cp EVOLVE_MOVE
 	jmp z, GetMoveName
+	cp EVOLVE_ITEM
+	jmp z, GetKeyItemName ; Digimentals
 	jmp GetItemName
 .landmark
 	ld a, [wPokedex_EvoLevel]

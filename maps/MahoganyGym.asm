@@ -57,6 +57,9 @@ MahoganyGymPryceScript:
 	setevent EVENT_BEAT_BOARDER_DOUGLAS
 	writetext PryceText_GlacierBadgeSpeech
 	promptbutton
+	verbosegivekeyitem DIGIMENTAL_FATE
+	writetext PryceText_GlacierBadgeSpeech2
+	promptbutton
 	verbosegivetmhm TM_AVALANCHE
 	setevent EVENT_GOT_TM67_AVALANCHE
 	jumpthisopenedtext
@@ -66,8 +69,8 @@ MahoganyGymPryceScript:
 	para "It deals more damage if the"
 	line "user was hurt first."
 
-	para "It demonstrates the harshness"
-	line "of winter."
+	para "Mahogany winters are rough,"
+	line "huh?"
 	done
 
 GenericTrainerSkierRoxanne:
@@ -103,14 +106,14 @@ GenericTrainerBoarderBrad:
 GenericTrainerBoarderDouglas:
 	generictrainer BOARDER, DOUGLAS, EVENT_BEAT_BOARDER_DOUGLAS, BoarderDouglasSeenText, BoarderDouglasBeatenText
 
-	text "The secret behind Pryce's"
+	text "The secret behind Willis's"
 	line "power…"
 
-	para "He meditates under a waterfall"
-	line "daily"
+	para "He raised two partners side by"
+	line "side since he was little."
 
-	para "to strengthen his mind"
-	line "and body."
+	para "They know each other's moves"
+	line "by heart!"
 	done
 
 MahoganyGymGuyScript:
@@ -118,16 +121,16 @@ MahoganyGymGuyScript:
 	iftrue_jumptextfaceplayer MahoganyGymGuyWinText
 	jumpthistextfaceplayer
 
-	text "Pryce is a veteran who has"
-	line "trained #mon"
+	text "Willis came here all the way"
+	line "from America."
 
-	para "for some 50 years."
+	para "His twin partners cover for each"
+	line "other, and Rapidmon is as fast"
 
-	para "He's said to be good at freezing"
-	line "opponents with ice-type moves."
+	para "as they come."
 
-	para "That means you should melt him"
-	line "with your burning ambition!"
+	para "Fighting-type moves hit"
+	line "Rapidmon hard. Bring some!"
 	done
 
 MahoganyGymStatue:
@@ -143,56 +146,61 @@ MahoganyGymStatue:
 	jumpstd gymstatue3
 
 PryceText_Intro:
-	text "#mon have many experiences"
-	line "in their lives, just like we do."
+	text "Hey, welcome! I'm Willis, from"
+	line "Colorado."
 
-	para "I, too, have seen and suffered"
-	line "much in my life."
+	para "I grew up with twin partners,"
+	line "Terriermon and Lopmon."
 
-	para "Since I am your elder, let me"
-	line "show you what I mean."
+	para "Then one day one of them got"
+	line "lost, and for years I kept"
 
-	para "I have been with #mon since"
-	line "before you were born."
+	para "running after the past."
 
-	para "I do not lose easily."
+	para "I don't run anymore. We face"
+	line "things together now."
 
-	para "I, Pryce--the winter trainer--"
-	line "shall demonstrate my power!"
+	para "So come on! Two partners are"
+	line "better than one!"
 	done
 
 PryceText_Impressed:
-	text "Ah, I am impressed by"
-	line "your prowess."
+	text "Momentai! That's what"
+	line "Terriermon always says."
 
-	para "With your strong will,"
+	para "It means take it easy. I guess I"
+	line "took it too easy!"
 
-	para "I know you will overcome all"
-	line "life's obstacles."
+	para "You deserve this Badge."
+	done
 
-	para "You are worthy of this Badge!"
+PryceText_GlacierBadgeSpeech2:
+	text "That's the Digimental of Fate."
+	line "It's one of the golden ones!"
+
+	para "It takes a Terriermon straight"
+	line "to Rapidmon Armor. No kidding!"
+
+	para "Oh, and you can have this too."
 	done
 
 PryceText_GlacierBadgeSpeech:
 	text "That Badge will let your #mon"
-	line "use Whirlpool"
+	line "use Whirlpool to cross"
 
-	para "to cross whirlpools."
+	para "whirlpools."
 
-	para "And this… This is a gift"
-	line "from me!"
+	para "And this is a gift from all three"
+	line "of us."
 	done
 
 PryceText_CherishYourPokemon:
-	text "When the ice and snow melt,"
-	line "spring arrives."
+	text "You and your #mon will be"
+	line "together for many years to"
 
-	para "You and your #mon will"
-	line "be together"
+	para "come."
 
-	para "for many years to come."
-
-	para "Cherish your time together!"
+	para "Don't ever let go of them!"
 	done
 
 BoarderRonaldSeenText:
@@ -218,15 +226,15 @@ BoarderBradBeatenText:
 	done
 
 BoarderDouglasSeenText:
-	text "I know Pryce's secret."
+	text "I know Willis's secret."
 	done
 
 BoarderDouglasBeatenText:
-	text "OK. I'll tell you Pryce's secret."
+	text "OK. I'll tell you Willis's secret."
 	done
 
 SkierRoxanneSeenText:
-	text "To get to Pryce, our Gym"
+	text "To get to Willis, our Gym"
 	line "Leader,"
 
 	para "you need to think before"
@@ -247,9 +255,9 @@ SkierClarissaBeatenText:
 
 
 MahoganyGymGuyWinText:
-	text "Pryce is something, but you're"
+	text "Willis is something, but you're"
 	line "something else!"
 
-	para "That was a hot battle that"
-	line "bridged the generation gap!"
+	para "That battle sure warmed this"
+	line "place up!"
 	done

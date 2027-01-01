@@ -16,7 +16,7 @@ CeladonUniversityPool_MapScriptHeader:
 	object_event  9,  1, SPRITE_CUTE_GIRL, SPRITEMOVEDATA_WALK_LEFT_RIGHT, 0, 2, -1, PAL_NPC_GREEN, OBJECTTYPE_COMMAND, jumptextfaceplayer, CeladonUniversityPoolLassText, -1
 	object_event  4,  4, SPRITE_SWIMMER_GIRL, SPRITEMOVEDATA_SWIM_UP_DOWN, 1, 0, -1, 0, OBJECTTYPE_COMMAND, jumptextfaceplayer, CeladonUniversityPoolSwimmer_girlText, -1
 	object_event  3,  8, SPRITE_POKEFAN_F, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, PAL_NPC_BLUE, OBJECTTYPE_COMMAND, jumptextfaceplayer, CeladonUniversityPoolTeacherText, -1
-	itemball_event 12,  8, DIGIMENTAL_RELIABILITY, 1, EVENT_CELADON_UNIVERSITY_POOL_WATER_STONE
+	itemball_event 12,  8, MYSTIC_WATER, 1, EVENT_CELADON_UNIVERSITY_POOL_WATER_STONE
 
 	object_const_def
 	const CELADONUNIVERSITYPOOL_FERGUS

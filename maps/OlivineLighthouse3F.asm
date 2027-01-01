@@ -100,7 +100,7 @@ OlivineLighthouse3FBattleGirlEmy:
 	line "tower?"
 
 	para "Then you have one opponent"
-	line "left--Chuck's own student--me!"
+	line "left--Ryo's sparring partner--me!"
 
 	para "Ready to spar?"
 	done
@@ -149,8 +149,11 @@ Bird_keeperTheoScript:
 GenericTrainerGentlemanPreston:
 	generictrainer GENTLEMAN, PRESTON, EVENT_BEAT_GENTLEMAN_PRESTON, GentlemanPrestonSeenText, GentlemanPrestonBeatenText
 
-	text "Jasmine used to use Rock"
-	line "#mon like Armdilomon."
+	text "Ryo never stays in one place"
+	line "for long."
+
+	para "This Lighthouse must be special"
+	line "to him."
 	done
 
 GenericTrainerSailorTerrell:
