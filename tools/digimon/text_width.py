@@ -34,7 +34,7 @@ MOVE = 'Transcendent Sword'
 TYPED_LENGTH = 7  # the player, the rival and the trendy phrase
 WEEKDAY = 'Wednesday'
 NAMES = ('data/moves/names.asm', 'data/items/names.asm', 'data/items/key_names.asm',
-	'data/abilities/names.asm', 'data/maps/landmarks.asm')
+	'data/items/apricorn_names.asm', 'data/abilities/names.asm', 'data/maps/landmarks.asm')
 SPECIES = re.compile(r'Nickname|Species|MonOrItem')
 
 # Text shown on its own screen, or in a list or menu, instead of a message box
@@ -46,7 +46,7 @@ DEX_COLUMNS = 19  # for two lines in engine/pokemon/abilities.asm
 
 # Lists of the bag and shops, with the pixels that NARROW_LIST_NAME_TILES and NARROW_LIST_MOVE_CELLS have
 LISTS = (('data/items/names.asm', 112), ('data/items/key_names.asm', 112), ('data/items/exp_candy_names.asm', 112),
-	('data/moves/names.asm', 88), ('data/items/wing_names.asm', 56), ('data/items/apricorn_names.asm', 56))
+	('data/moves/names.asm', 88), ('data/items/wing_names.asm', 56), ('data/items/apricorn_names.asm', 72))
 PLANNED = {112: ('Digimental of Friendship', 'Digimental of Reliability', 'Digimental of Knowledge', 'Digimental of Sincerity'),
 	88: (MOVE,)}
 
@@ -69,7 +69,7 @@ LABELS = (
 )
 # Bank 1 tiles for those on top of maps, and the tilesets of the maps (None for all of them)
 MAP_TILES = (('NARROW_MAP_TILE', 15, None), ('NARROW_MAP_TILE_2', 9, None), ('NARROW_MAIL_TILE', 35, 'PC'),
-	('NARROW_MAIL_TILE', 42, 'TRADITIONAL_HOUSE'))
+	('KURT_APRICORN_TILE', 54, 'TRADITIONAL_HOUSE'))
 
 # Texts where RAM only ever holds something shorter than a name
 SHORT = {

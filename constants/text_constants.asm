@@ -6,6 +6,7 @@ DEF MON_NAME_LENGTH    EQU 11
 DEF MOVE_NAME_LENGTH   EQU 13
 DEF ITEM_NAME_LENGTH   EQU 13
 DEF TRAINER_CLASS_NAME_LENGTH EQU 13
+DEF APRICORN_NAME_LENGTH EQU 16
 
 ; see home/text.asm
 DEF BORDER_WIDTH   EQU 2
@@ -65,7 +66,9 @@ DEF NARROW_MAP_TILE_2  EQU $f7 ; to $ff
 DEF NARROW_MAIL_TILE   EQU $80 ; to $a2
 DEF NARROW_MAIL_CELLS  EQU 7
 ; So does Kurt's house, where the same tiles have the names of Apricorns.
-DEF KURT_APRICORN_TILE EQU NARROW_MAIL_TILE + NARROW_MAIL_CELLS * 5 ; to $a9
+DEF KURT_APRICORN_TILE  EQU $80 ; to $b5, the last 9 for the quantity box
+DEF KURT_APRICORN_CELLS EQU 9
+DEF KURT_APRICORN_SLOTS EQU 5 ; one more than on screen
 
 ; Screens of their own have all of bank 1 below $80 for labels, except that the main
 ; menu comes back after the clock has been reset.

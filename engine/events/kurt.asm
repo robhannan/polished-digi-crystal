@@ -14,8 +14,8 @@ Kurt_PrintTextHowMany:
 	text_farend _HowManyShouldIMakeText
 Special_SelectApricornForKurt:
 	call LoadStandardMenuHeader
-	lb bc, NARROW_MAIL_TILE, 5
-	ld e, NARROW_MAIL_CELLS
+	lb bc, KURT_APRICORN_TILE, KURT_APRICORN_SLOTS
+	ld e, KURT_APRICORN_CELLS
 	farcall InitNarrowListNamesInBank1
 	ld c, $1
 	xor a
@@ -156,7 +156,7 @@ Kurt_SelectQuantity:
 	ld a, [wCurItem]
 	ld [wNamedObjectIndex], a
 	call GetApricornName
-	lb bc, KURT_APRICORN_TILE, NARROW_MAIL_CELLS
+	lb bc, KURT_APRICORN_TILE + KURT_APRICORN_SLOTS * KURT_APRICORN_CELLS, KURT_APRICORN_CELLS
 	jmp PlaceMenuLabel
 
 .PlaceApricornQuantity:

@@ -1419,7 +1419,7 @@ def cases(game):
 
 def apricorns(game):
 	"""Choosing some for Kurt, then the box with all of them where tiles for footprints are needed."""
-	names = [f'{color} Apricorn' for color in ('Red', 'Blu', 'Ylw', 'Grn', 'Wht', 'Blk', 'Pnk')]
+	names = [f'{color} Apricorn' for color in ('Red', 'Blue', 'Yellow', 'Green', 'White', 'Black', 'Pink')]
 	game.poke('wApricorns', *range(11, 78, 11))
 	game.go('KURTS_HOUSE', 4, 5)
 	before = game.map_looks()
@@ -1427,17 +1427,15 @@ def apricorns(game):
 	game.mash(lambda: game.cursor_at(names[0]), what='the list')
 	game.tick(30)
 	game.check_list(*names[:4])
-	for _ in range(5):
-		game.press('down', after=12)
-	game.check_list(*names[2:6])
-	game.press('a', after=30)
-	game.mash(lambda: any('×01' in row for row in game.screen_text()), what='the number')
-	game.check_rows([r'│Blk Apricorn'])
-	game.press('up', after=12)
-	game.check_rows([r'×02'])
-	game.press('b', after=30)
-	game.mash(lambda: game.cursor_at(''), what='the list')
-	for _ in range(4):
+	for i, name in enumerate(names):
+		game.check_list(*names[max(0, i - 3):max(4, i + 1)])
+		game.press('a', after=30)
+		game.mash(lambda: any('×01' in row for row in game.screen_text()), what='the number')
+		game.check_rows([f'│{name} *│'])
+		game.press('up', after=12)
+		game.check_rows([f'│{name} *│', r'×02'])
+		game.press('b', after=30)
+		game.mash(lambda: game.cursor_at(name), what='the list')
 		game.press('down', after=12)
 	game.check_rows(['Cancel'])
 	game.press('a', after=30)
@@ -1463,6 +1461,31 @@ def apricorns(game):
 	game.same_map(before, 'the save box')
 	game.go('PLAYERS_HOUSE_2F', *game.home)
 	return ()
+
+
+def fruit_trees(game):
+	"""Picking three, two, and one that is the last with room in the box."""
+	game.poke('wKeyItems', ITEMS['APRICORN_BOX'], 0)
+	game.poke('wApricorns', 0, 0, 0, 0, 0, 0, 98)
+	bank, start = game.sym['GetFruitTreeCount']
+	code = game.boy.memory[bank, start:start + 5]  # ld a, 3 / call RandomRange
+	if code[:3] != [0x3e, 3, 0xcd]:
+		raise Failure('GetFruitTreeCount has changed')
+	for x, count in (29, 3), (28, 2), (27, 3):
+		game.go('ROUTE_42', x, 17)
+		game.press('up', after=30)
+		if count == 2:  # once is enough, as the game's clock runs on a lot each time
+			before = game.map_looks()
+		game.boy.memory[bank, start:start + 5] = [0x3e, count - 1, 0, 0, 0]
+		game.press('a')
+		game.mash(lambda: not game.box, what='the message to close')
+		game.boy.memory[bank, start:start + 5] = code
+		game.tick(30)
+		if count == 2:
+			game.same_map(before, 'the tree')
+	game.go('PLAYERS_HOUSE_2F', *game.home)
+	return [text for name, count, some in (('Yellow', 'three', 's'), ('Green', 'two', 's'), ('Pink', 'a', '')) for text in (
+		f"Hey! It's {name} Apricorn!", f'Obtained {count}', f' {name} Apricorn{some}!', f'put the {name} Apricorn{some} in the Apricorn Box.')]
 
 
 def reset_clock(game):
@@ -2015,7 +2038,7 @@ def screens(game):
 	return 'Choose a Digimon.', 'Back on the map, safe and sound.',
 
 
-SCENARIOS = [intro, speeds, paragraphs, sign, yes_no, mart, items, phone, pokegear, pc, save, egg, bag, lists, long_lists, item_pc, long_item_pc, mailbox, main_menu, reset_clock, clock, card, naming, cases, apricorns, moves, party, long_party, summary, wild, win, faint, trainer, large_pictures, picture,
+SCENARIOS = [intro, speeds, paragraphs, sign, yes_no, mart, items, phone, pokegear, pc, save, egg, bag, lists, long_lists, item_pc, long_item_pc, mailbox, main_menu, reset_clock, clock, card, naming, cases, apricorns, fruit_trees, moves, party, long_party, summary, wild, win, faint, trainer, large_pictures, picture,
 	center, screens]
 
 
