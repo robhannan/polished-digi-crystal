@@ -73,3 +73,21 @@ DEF DEXLIST_WIDTH EQU 5
 
 DEF POKEDEX_SCROLLTILE_TOP EQU $75
 DEF POKEDEX_SCROLLTILE_BAR EQU $76
+
+; Digimon stages (see data/pokemon/stages.asm and gfx/pokedex/stages.png)
+	const_def
+	const STAGE_FRESH
+	const STAGE_IN_TRAINING
+	const STAGE_ROOKIE
+	const STAGE_CHAMPION
+	const STAGE_ULTIMATE
+	const STAGE_MEGA
+	const STAGE_ULTRA
+DEF NUM_STAGES EQU const_value
+DEF STAGE_NONE EQU -1
+
+DEF STAGE_LABEL_WIDTH EQU 4 ; tiles
+; The labels are split between two gaps in the bank 1 sprite tiles.
+DEF NUM_STAGES_1 EQU 3
+DEF STAGE_TILE_1 EQU $70 ; to $7b
+DEF STAGE_TILE_2 EQU $f0 ; to $ff

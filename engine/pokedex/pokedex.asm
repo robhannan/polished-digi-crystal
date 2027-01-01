@@ -5,6 +5,7 @@ Pokedex:
 	ld [wPokedex_Offset], a
 
 	call StackDexGraphics
+	call Pokedex_LoadStageLabels
 	call Pokedex_Main
 
 	ld a, [wDexPrevCursorPos]
@@ -16,6 +17,22 @@ Pokedex:
 	ld [wDexPrevCursorPos], a
 	ld a, [wPokedex_Offset]
 	ld [wDexPrevOffset], a
+	ret
+
+Pokedex_LoadStageLabels:
+; Only the list shows these, so leave the tiles alone for new dex entries.
+	ld a, 1
+	ldh [rVBK], a
+	ld de, PokedexStageGFX
+	ld hl, vTiles3 tile STAGE_TILE_1
+	lb bc, BANK(PokedexStageGFX), NUM_STAGES_1 * STAGE_LABEL_WIDTH
+	call Get1bpp
+	ld de, PokedexStageGFX + NUM_STAGES_1 * STAGE_LABEL_WIDTH * TILE_1BPP_SIZE
+	ld hl, vTiles3 tile STAGE_TILE_2
+	lb bc, BANK(PokedexStageGFX), (NUM_STAGES - NUM_STAGES_1) * STAGE_LABEL_WIDTH
+	call Get1bpp
+	xor a
+	ldh [rVBK], a
 	ret
 
 Pokedex_LoadTilemap:
@@ -1554,6 +1571,9 @@ Pokedex_Main:
 	ld a, 16
 	ld [wPokedexOAM_DexNoY], a
 
+	ld hl, PokedexStripPal
+	call Pokedex_LoadBGPal5
+
 	ld hl, DexTilemap_Main
 	call Pokedex_LoadTilemapWithPokepic
 
@@ -1624,6 +1644,8 @@ Pokedex_Bio:
 	ld [wPokedex_DisplayMode], a
 
 	; Load the bio tilemap.
+	ld hl, PokedexPals + 3 palettes ; misc pals
+	call Pokedex_LoadBGPal5
 	ld hl, DexTilemap_Bio
 	call Pokedex_LoadTilemapWithIconAndForm
 
@@ -1858,6 +1880,8 @@ _Pokedex_Stats:
 	ld [wPokedex_DisplayMode], a
 
 	; Load the stats tilemap.
+	ld hl, PokedexPals + 3 palettes ; misc pals
+	call Pokedex_LoadBGPal5
 	ld hl, DexTilemap_Stats
 	call Pokedex_LoadTilemapWithIconAndForm
 
@@ -2050,6 +2074,13 @@ Pokedex_SetModeSearchPals:
 	ld bc, 1 palettes
 	rst CopyBytes
 	ret
+
+Pokedex_LoadBGPal5:
+; The list uses BG5 for its top strip, and the other pages for misc colors.
+	ld de, wBGPals1 palette 5
+	ld bc, 1 palettes
+	ld a, BANK(PokedexPals)
+	jmp FarCopyBytesToColorWRAM
 
 Pokedex_ResetModeSearchPals:
 ; Sets BG2 to white/black/white/black, BG3:0 to white. Mid 2 are irrelevant.

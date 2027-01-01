@@ -681,6 +681,7 @@ INCLUDE "engine/items/print_item_description.asm"
 SECTION "Pokemon Body Data", ROMX
 
 INCLUDE "data/pokemon/body_data.asm"
+INCLUDE "data/pokemon/stages.asm"
 
 
 SECTION "Pokemon Names", ROMX

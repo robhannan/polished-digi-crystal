@@ -183,7 +183,7 @@ StackDexGraphics:
 	ldh [rVBK], a
 	ld de, wDex2bpp tile $40
 	ld hl, vTiles5 tile $00
-	ld c, $3a
+	ld c, $3d
 	call Get2bpp
 
 	; area
@@ -369,8 +369,17 @@ Pokedex_RefreshOAM:
 	ld a, [wPokedexOAM_DexNoY]
 	ld c, a
 	ld hl, wDexNoStr
-	lb de, 6, 34 ; length, OAM index
+	lb de, 1, 34 ; length, OAM index
 	xor a ; attributes
+	call Pokedex_WriteOAMFromHL
+	; The list has the number on a dark strip, so print it in white there.
+	ld d, 5
+	ld a, [wPokedex_DisplayMode]
+	and a ; cp DEXDISP_MAIN
+	ld a, 4
+	jr z, .got_number_pal
+	xor a
+.got_number_pal
 	call Pokedex_WriteOAMFromHL
 
 	ld a, [wPokedex_DisplayMode]
@@ -493,7 +502,7 @@ Pokedex_RefreshOAM:
 	; Write (static) slowpoke frame.
 	ld c, 120
 	ld e, 15
-	lb hl, OAM_BANK1, $40
+	lb hl, OAM_BANK1 | 3, $40
 	ld a, 3
 .search_loop
 	ld b, 120
@@ -632,7 +641,32 @@ Pokedex_GetMainOAM:
 	ld [hli], a
 	ld a, 1
 	ld [hli], a
-	ret
+
+	; Stage, right-aligned on the top strip
+	ld a, [wPokedexOAM_IsCaught]
+	and a
+	ret z
+	call Pokedex_GetCursorSpecies
+	call GetNationalDexNumber
+	ld hl, DigimonStages - 1
+	add hl, bc
+	ld a, BANK(DigimonStages)
+	call GetFarByte
+	cp NUM_STAGES
+	ret nc ; STAGE_NONE
+	assert STAGE_LABEL_WIDTH == 4
+	add a
+	add a
+	add STAGE_TILE_1
+	cp STAGE_TILE_1 + NUM_STAGES_1 * STAGE_LABEL_WIDTH
+	jr c, .got_stage_tile
+	add STAGE_TILE_2 - (STAGE_TILE_1 + NUM_STAGES_1 * STAGE_LABEL_WIDTH)
+.got_stage_tile
+	ld l, a
+	ld h, OAM_BANK1 | 4
+	lb bc, 133, 16 ; xy
+	lb de, STAGE_LABEL_WIDTH, 30 ; length, OAM index
+	jmp Pokedex_WriteOAM
 
 Pokedex_UnsafeSetHBlankFunction:
 ; Can be used by H-blank functions for sequential triggers, since those use
