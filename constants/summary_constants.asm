@@ -61,6 +61,95 @@ DEF SUMMARY_TILE_ITEM                       EQU $56
 ; vTiles3
 DEF SUMMARY_TILE_TYPE_START                 EQU $04
 
+; Text in the narrow font. It is drawn in wSummaryScreenTiles, and all of it replaces the
+; text of the last page during VBlank, so every page can use the same tiles.
+; The bottom panel has the letters of the regular font, which nothing else on this screen
+; needs. Digits and symbols come after them.
+DEF SUMMARY_TILE_TEXT                       EQU $80 ; to $b1
+DEF SUMMARY_TEXT_TILES                      EQU 50
+	assert SUMMARY_TILE_TEXT + SUMMARY_TEXT_TILES <= '-'
+; The side panel has the end of bank 1, above the animation frames of any Pokémon.
+DEF SUMMARY_TILE_SIDE_TEXT                  EQU $d1 ; to $ff
+DEF SUMMARY_SIDE_TEXT_TILES                 EQU $100 - SUMMARY_TILE_SIDE_TEXT
+
+; The background changes in two steps, each during a VBlank.
+DEF SUMMARY_TOP_ROWS                        EQU 12
+DEF SUMMARY_LAST_LCD_INTERRUPT              EQU 127
+
+; summary_text name
+MACRO summary_text
+	lb bc, SUMMARY_TILE_\1, SUMMARY_CELLS_\1
+ENDM
+
+; summary_cells name, cells
+; Define the first tile and the number of cells of the next text on a page.
+MACRO summary_cells
+	DEF SUMMARY_TILE_\1 RB \2
+	DEF SUMMARY_CELLS_\1 EQU \2
+ENDM
+
+; end_summary_page tiles
+MACRO end_summary_page
+	assert _RS <= \1, "too much text on this page"
+ENDM
+
+	rsset SUMMARY_TILE_SIDE_TEXT
+	summary_cells NUMBER_LABEL, 2
+	summary_cells NICKNAME, 8
+	summary_cells SPECIES, 12
+	summary_cells OT, 10
+	summary_cells ID_LABEL, 4
+	end_summary_page SUMMARY_TILE_SIDE_TEXT + SUMMARY_SIDE_TEXT_TILES
+	rsset SUMMARY_TILE_TEXT
+	summary_cells EXP_LABEL, 6
+	summary_cells LEVEL_UP_LABEL, 5
+	summary_cells TO_LABEL, 2
+	end_summary_page SUMMARY_TILE_TEXT + SUMMARY_TEXT_TILES
+
+	rsset SUMMARY_TILE_SIDE_TEXT
+	summary_cells HP_LABEL, 2
+	summary_cells STAT_LABELS, 5
+	rsset _RS + 4 * SUMMARY_CELLS_STAT_LABELS ; one for each stat
+	end_summary_page SUMMARY_TILE_SIDE_TEXT + SUMMARY_SIDE_TEXT_TILES
+
+; The blue and green pages have a name and a description in the bottom panel.
+	rsset SUMMARY_TILE_TEXT
+	summary_cells NAME, 14
+	summary_cells DESCRIPTION, 2 * TEXTBOX_INNERW
+	end_summary_page SUMMARY_TILE_TEXT + SUMMARY_TEXT_TILES
+
+	rsset SUMMARY_TILE_SIDE_TEXT
+	summary_cells MOVES, 11
+	rsset _RS + (NUM_MOVES - 1) * SUMMARY_CELLS_MOVES
+	end_summary_page SUMMARY_TILE_SIDE_TEXT + SUMMARY_SIDE_TEXT_TILES
+
+	rsset SUMMARY_TILE_SIDE_TEXT
+	summary_cells NATURE_LABEL, 4
+	summary_cells NATURE, 11
+	summary_cells CHARACTER_LABEL, 6
+	summary_cells CHARACTER, 11
+	rsset _RS + SUMMARY_CELLS_CHARACTER ; it can have two lines
+	end_summary_page SUMMARY_TILE_SIDE_TEXT + SUMMARY_SIDE_TEXT_TILES
+	rsset SUMMARY_TILE_TEXT
+	summary_cells MET, TEXTBOX_INNERW
+	summary_cells LOCATION, TEXTBOX_INNERW
+	end_summary_page SUMMARY_TILE_TEXT + SUMMARY_TEXT_TILES
+
+	rsset SUMMARY_TILE_SIDE_TEXT
+	summary_cells EGG_NUMBER, 5
+	summary_cells EGG_NAME, 2
+	summary_cells EGG_OT, 7
+	summary_cells EGG_ID, 8
+	end_summary_page SUMMARY_TILE_SIDE_TEXT + SUMMARY_SIDE_TEXT_TILES
+	rsset SUMMARY_TILE_TEXT
+	summary_cells EGG_STATUS, TEXTBOX_INNERW
+	rsset _RS + SUMMARY_CELLS_EGG_STATUS
+	end_summary_page SUMMARY_TILE_TEXT + SUMMARY_TEXT_TILES
+
+; wSummaryScreenNewText
+DEF SUMMARY_NEW_TEXT_F      EQU 0
+DEF SUMMARY_NEW_SIDE_TEXT_F EQU 1
+
 ; bg palettes
 DEF SUMMARY_PAL_LOWER_WINDOW                EQU $00
 DEF SUMMARY_PAL_POKEMON                     EQU $01

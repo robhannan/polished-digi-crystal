@@ -35,8 +35,6 @@ DEF NO_TILE  EQU $ce ; to $cf
 	const NARROW_CELLS   ; draw whole strings before showing them in narrow cells
 	const NARROW_REDRAWN ; go through letters that are already on the message box lines
 
-DEF NARROW_SUMMARY_TILE EQU $d1 ; to $f4, for descriptions on the summary screen
-
 ; The cursor of a list is right beside the picture, and names go from there to the
 ; edge of the screen.
 DEF NARROW_LIST_X EQU 5

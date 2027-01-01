@@ -12,8 +12,25 @@ SummaryScreen_BluePage:
 	set NO_LINE_SPACING_F, a
 	ld [wTextboxFlags], a
 	hlbgcoord 0, 0, wSummaryScreenWindowBuffer
+	summary_text HP_LABEL
 	ld de, .HPString
-	rst PlaceString
+	call SummaryScreen_PlaceText
+	hlbgcoord 0, 2, wSummaryScreenWindowBuffer
+	summary_text STAT_LABELS
+	ld de, .StatStrings
+.stat_label
+	call SummaryScreen_PlaceText
+	ld a, b
+	add c
+	ld b, a
+	push bc
+	ld bc, TILEMAP_WIDTH
+	add hl, bc
+	pop bc
+	inc de ; after the '@'
+	ld a, b
+	cp SUMMARY_TILE_STAT_LABELS + 5 * SUMMARY_CELLS_STAT_LABELS
+	jr nz, .stat_label
 	hlbgcoord 0, 2, wSummaryScreenWindowBuffer
 	ld bc, 8
 	farcall PrintTempMonStats
@@ -45,7 +62,13 @@ SummaryScreen_BluePage:
 
 	push bc
 	hlcoord 1, 13
+	summary_text NAME
+	call SummaryScreen_StartText
+	pop bc
+	push bc
 	farcall PrintAbility
+	summary_text NAME
+	call SummaryScreen_FinishText
 	pop bc
 	farcall PrintAbilityDescription
 
@@ -115,6 +138,13 @@ INCLUDE "gfx/stats/blue_hp_bars.pal"
 
 .HPString:
 	db "HP@"
+
+.StatStrings:
+	db "Attack@"
+	db "Defense@"
+	db "Sp.Atk@"
+	db "Sp.Def@"
+	db "Speed@"
 
 .AbilityTiles:
 	db '<BOLDH>', '1', '2', '<BOLDH>'

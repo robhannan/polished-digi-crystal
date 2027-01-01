@@ -67,7 +67,8 @@ SummaryScreen_GreenPage:
 	ld [wCurItem], a
 	call .GetItemName
 	hlcoord 1, 13
-	rst PlaceString
+	summary_text NAME
+	call SummaryScreen_PlaceText
 	call .PrintItemDescription
 
 .GetItemName:
@@ -91,31 +92,42 @@ INCLUDE "gfx/stats/green_page.pal"
 .NoHeldItemString:
 	db "No held item@"
 
-.PrintMoves
-	; Clear move names
-	hlbgcoord 0, 0, wSummaryScreenWindowBuffer
-	ld de, 64 - 12
-	ld a, ' '
-	ld bc, 12
-	rst ByteFill
-	ld c, 12
-	add hl, de
-	rst ByteFill
-	ld c, 12
-	add hl, de
-	rst ByteFill
-	ld c, 12
-	add hl, de
-	rst ByteFill
+.NoMoveString:
+	db "-@"
 
-	ld hl, wTempMonMoves
-	ld de, wListMoves_MoveIndicesBuffer
-	ld bc, NUM_MOVES
-	rst CopyBytes
+.PrintMoves
 	hlbgcoord 0, 0, wSummaryScreenWindowBuffer
-	ld a, TILEMAP_WIDTH * 2
-	ld [wListMovesLineSpacing], a
-	farcall ListMoves
+	summary_text MOVES
+	ld de, wTempMonMoves
+.move_name
+	push de
+	ld a, [de]
+	and a
+	jr z, .no_move
+	ld [wNamedObjectIndex], a
+	ld a, e
+	sub LOW(wTempMonMoves)
+	ld [wNumMoves], a ; for ListMovePP
+	push hl
+	push bc
+	call GetMoveName
+	pop bc
+	pop hl
+	jr .got_name
+.no_move
+	ld de, .NoMoveString
+.got_name
+	call SummaryScreen_PlaceText
+	ld a, b
+	add c
+	ld b, a
+	ld de, TILEMAP_WIDTH * 2
+	add hl, de
+	pop de
+	inc de
+	cp SUMMARY_TILE_MOVES + NUM_MOVES * SUMMARY_CELLS_MOVES
+	jr nz, .move_name
+
 	hlbgcoord 4, 1, wSummaryScreenWindowBuffer
 	ld a, TILEMAP_WIDTH * 2
 	ld [wListMovesLineSpacing], a
@@ -431,41 +443,4 @@ SummaryScreen_UpdateGFX:
 	ld de, wShadowOAM
 	ld bc, wShadowOAMEnd - wShadowOAM
 	rst CopyBytes
-	; fallthrough
-SummaryScreen_TransferTilemap:
-; Show the tilemap, with the cells of any narrow description in their own bank.
-	farcall HDMATransferTileMapToWRAMBank3
-	hlcoord 1, 15
-	farcall UpdateNarrowDescriptionCells
-	; This is the start of a frame, so there is time before these rows are drawn.
-	hlcoord 1, 15, wAttrmap
-	debgcoord 1, 15
-	call .CopyAttributes
-	hlcoord 1, 17, wAttrmap
-	debgcoord 1, 17
-.CopyAttributes:
-	ld c, TEXTBOX_INNERW / 6
-.loop
-	di
-	ld a, 1
-	ldh [rVBK], a
-	; wait for the next HBlank to start
-.wait_no_hblank
-	ldh a, [rSTAT]
-	and STAT_MODE
-	jr z, .wait_no_hblank
-.wait_hblank
-	ldh a, [rSTAT]
-	and STAT_MODE
-	jr nz, .wait_hblank
-rept 6
-	ld a, [hli]
-	ld [de], a
-	inc de
-endr
-	xor a
-	ldh [rVBK], a
-	ei
-	dec c
-	jr nz, .loop
-	ret
+	jmp SummaryScreen_TransferBottomPanel

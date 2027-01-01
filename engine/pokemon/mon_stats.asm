@@ -79,13 +79,6 @@ PrintTempMonStats:
 ; Print wTempMon's stats at hl, with spacing bc.
 	push bc
 	push hl
-	ld de, MostStatNames
-	rst PlaceString
-	pop hl
-	pop bc
-
-	push bc
-	push hl
 	push hl
 	ld a, [wTempMonNature]
 	ld b, a
@@ -120,9 +113,8 @@ endr
 	ret
 
 AllStatNames:
-	db   "Health<NEXT>"
-MostStatNames:
-	db   "Attack"
+	db   "Health"
+	next "Attack"
 	next "Defense"
 	next "Sp.Atk"
 	next "Sp.Def"

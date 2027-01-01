@@ -108,6 +108,7 @@ SummaryScreenInit:
 	call ClearSprites
 	call ClearBGPalettes
 	call ClearTileMap
+	call LoadStandardFont ; its letters were replaced
 
 	; restore old values
 	pop bc
@@ -288,7 +289,9 @@ SummaryScreen_InitMon:
 	lb bc, 5, 20
 	call ClearBox
 
-	call SummaryScreen_TransferTilemap
+	xor a
+	ld [wSummaryScreenNewText], a
+	farcall HDMATransferTileMapToWRAMBank3
 
 	; Disable window rendering
 	ldh a, [rLCDC]
@@ -554,15 +557,17 @@ SummaryScreen_LoadPage:
 	bit MON_IS_EGG_F, a
 	jr z, .not_egg
 	call SummaryScreen_Egg
-	jr .frontpic_done
+	jr .got_page
 .not_egg
-	call .PageTilemap
+	; This needs wDecompressScratch, where the text goes after it.
 	ld hl, wSummaryScreenFlags
 	bit SUMMARY_FLAGS_PLACE_FRONTPIC_F, [hl]
 	call nz, SummaryScreen_PlaceFrontpic
-.frontpic_done
+	call .PageTilemap
+.got_page
 	call SummaryScreen_SwitchPage
-	call SummaryScreen_TransferTilemap
+	call SummaryScreen_TransferBottomPanel
+	call SummaryScreen_CopyBottomPalette
 	ld a, 7 + 64
 	ldh [hWX], a
 	ld a, 16
@@ -660,7 +665,13 @@ INCLUDE "engine/pokemon/summary/egg_page.asm"
 ;
 ; At rLY == 128, the new hblank routine is set up for toggling the window and scrolling the background.
 ; See home/lcd.asm
+;
+; The tiles of the text in the window are copied during the next VBlank, along with the
+; part of the background that is beside it.
 SummaryScreen_SwitchPage:
+	hlcoord 0, 0
+	ld b, SUMMARY_TOP_ROWS
+	call SummaryScreen_BufferRows
 	xor a
 	ldh [rVBK], a
 	ld a, HIGH(wSummaryScreenWindowBuffer)
@@ -772,17 +783,23 @@ SummaryScreen_SwitchPage:
 	ldh [rBGPI], a
 	call .CopyPalettes
 
-.l60
-	ldh a, [rLY]
-	cp 62
-	jr nc, .l60
-
-	ld c, 1 * 2
-	ld hl, wSummaryScreenPals
-	call .WaitUntilHBlank
-	ld a, BGPI_AUTOINC
-	ldh [rBGPI], a
-	assert @ == .CopyPalettes, "Can't fallthrough to .CopyPalettes" ; fallthrough
+	call SummaryScreen_StartTransfer
+	ld de, vBGMap0
+	ld c, SUMMARY_TOP_ROWS * 2 - 1
+	call SummaryScreen_TransferRows
+	ld hl, wSummaryScreenNewText
+	bit SUMMARY_NEW_SIDE_TEXT_F, [hl]
+	res SUMMARY_NEW_SIDE_TEXT_F, [hl]
+	jmp z, SummaryScreen_FinishTransfer
+	ld a, 1
+	ldh [rVBK], a
+	ld hl, wSummaryScreenTiles tile (SUMMARY_TILE_SIDE_TEXT - $80)
+	ld de, vTiles1 tile (SUMMARY_TILE_SIDE_TEXT - $80)
+	ld c, SUMMARY_SIDE_TEXT_TILES - 1
+	call SummaryScreen_TransferBlocks
+	xor a
+	ldh [rVBK], a
+	jmp SummaryScreen_FinishTransfer
 
 ; copies c palettes during hblanks
 ; assumed to be called durring hblank
@@ -884,6 +901,147 @@ endr
 	db 111, SUMMARY_LCD_SCROLL_BACKGROUND
 	db 123, SUMMARY_LCD_SCROLL_BACKGROUND
 	db -1
+
+; Show the rows of the bottom panel, along with any new text in it. This has to take less
+; than a VBlank, whose handler still has to copy the sprites and maybe the palettes.
+SummaryScreen_TransferBottomPanel:
+	hlcoord 0, SUMMARY_TOP_ROWS
+	ld b, SCREEN_HEIGHT - SUMMARY_TOP_ROWS
+	call SummaryScreen_BufferRows
+	call SummaryScreen_StartTransfer
+	ld de, vBGMap0 + SUMMARY_TOP_ROWS * TILEMAP_WIDTH
+	ld c, (SCREEN_HEIGHT - SUMMARY_TOP_ROWS) * 2 - 1
+	call SummaryScreen_TransferRows
+	ld hl, wSummaryScreenNewText
+	bit SUMMARY_NEW_TEXT_F, [hl]
+	res SUMMARY_NEW_TEXT_F, [hl]
+	ld hl, wSummaryScreenTiles tile (SUMMARY_TILE_TEXT - $80)
+	ld de, vTiles1 tile (SUMMARY_TILE_TEXT - $80)
+	ld c, SUMMARY_TEXT_TILES - 1
+	call nz, SummaryScreen_TransferBlocks
+	; fallthrough
+
+SummaryScreen_FinishTransfer:
+	ld a, BANK("WRAM 1")
+	ldh [rWBK], a
+	reti
+
+SummaryScreen_BufferRows:
+; Copy b rows of the screen at hl to wScratchTileMap.
+	ld a, BANK(wScratchTileMap)
+	ldh [rWBK], a
+	ld de, wScratchTileMap
+.row
+	ld c, SCREEN_WIDTH
+.tile
+	ld a, [hli]
+	ld [de], a
+	inc de
+	dec c
+	jr nz, .tile
+	ld a, e
+	add TILEMAP_WIDTH - SCREEN_WIDTH
+	ld e, a
+	adc d
+	sub e
+	ld d, a
+	dec b
+	jr nz, .row
+	ld a, BANK("WRAM 1")
+	ldh [rWBK], a
+	ret
+
+SummaryScreen_StartTransfer:
+; Wait for VBlank, but don't let its handler go first.
+	ldh a, [rLY]
+	cp SUMMARY_LAST_LCD_INTERRUPT + 1
+	jr c, SummaryScreen_StartTransfer
+	cp SCREEN_HEIGHT_PX
+	jr nc, SummaryScreen_StartTransfer
+	di
+.wait
+	ldh a, [rLY]
+	cp SCREEN_HEIGHT_PX
+	jr nz, .wait
+	xor a
+	ldh [rVBK], a
+	assert BANK(wScratchTileMap) == BANK(wSummaryScreenTiles)
+	ld a, BANK(wScratchTileMap)
+	ldh [rWBK], a
+	ret
+
+SummaryScreen_TransferRows:
+	ld hl, wScratchTileMap
+	; fallthrough
+SummaryScreen_TransferBlocks:
+; Copy c + 1 blocks of 16 bytes from hl to de at once.
+	ld a, h
+	ldh [rVDMA_SRC_HIGH], a
+	ld a, l
+	ldh [rVDMA_SRC_LOW], a
+	ld a, d
+	ldh [rVDMA_DEST_HIGH], a
+	ld a, e
+	ldh [rVDMA_DEST_LOW], a
+	ld a, c
+	ldh [rVDMA_LEN], a
+	ret
+
+SummaryScreen_CopyBottomPalette:
+	ldh a, [rLY]
+	cp 62
+	jr nc, SummaryScreen_CopyBottomPalette
+
+	ld c, 1 * 2
+	ld hl, wSummaryScreenPals
+	call SummaryScreen_SwitchPage.WaitUntilHBlank
+	ld a, BGPI_AUTOINC
+	ldh [rBGPI], a
+	jmp SummaryScreen_SwitchPage.CopyPalettes
+
+SummaryScreen_StartText:
+; Place the c cells of a text at hl, with tiles from b onwards, and draw the next strings
+; for them. This can be in wTilemap or in wSummaryScreenWindowBuffer.
+	push hl
+	push bc
+	ld a, b
+.tile
+	ld [hli], a
+	inc a
+	dec c
+	jr nz, .tile
+	pop bc
+	pop hl
+	ld a, b
+	cp SUMMARY_TILE_SIDE_TEXT
+	jr c, .got_cells
+	push hl
+	push de
+	push bc
+	ld de, 16
+	add hl, de
+	ld a, SUMMARY_PAL_SIDE_WINDOW | BG_BANK1
+.attribute
+	ld [hli], a
+	dec c
+	jr nz, .attribute
+	pop bc
+	pop de
+	pop hl
+.got_cells
+	farjp StartMenuString
+
+SummaryScreen_PlaceText:
+; Print string de in the c cells at hl, with tiles from b onwards.
+	call SummaryScreen_StartText
+	push hl
+	push bc
+	rst PlaceString
+	pop bc
+	pop hl
+	; fallthrough
+SummaryScreen_FinishText:
+	farjp FinishSummaryString
 
 ; Animated PokePic
 
