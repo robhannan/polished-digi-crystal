@@ -244,24 +244,27 @@ StartMenu::
 
 .GetRow10Tile:
 ; One of the entries above is missing then, so its tiles or those of its label are left.
-	ld a, [wStatusFlags2]
-	bit STATUSFLAGS2_BUG_CONTEST_TIMER_F, a
-	ld b, CONTEST_MENU_TILE + 8
-	ret nz
-	ld b, SAVE_BOX_LABEL_TILE + 8
-	ld a, [wLinkMode]
-	and a
-	ret nz
 	ld a, [wStatusFlags]
 	bit STATUSFLAGS_POKEDEX_F, a
-	ret z
-	ld b, START_MENU_ROW_10_TILE
-	; Nobody can have a Digivice without any Digimon, but that would leave this in row 10
-	; along with a D-Terminal, and no tiles for it.
-	ld a, [wPartyCount]
+	jr z, .no_pokedex_label
+	ld a, [wLinkMode]
 	and a
+	jr nz, .no_pokedex_label
+	ld a, [wStatusFlags2]
+	bit STATUSFLAGS2_BUG_CONTEST_TIMER_F, a
+	jr nz, .contest
+	; With the D-Terminal too, only the party can be missing, and everyone gets that before
+	; the Digivice. No other tiles would be left for that.
+	ld a, [wPokegearFlags]
+	bit POKEGEAR_OBTAINED_F, a
 	ret nz
-	ld b, START_MENU_LINE_TILE + 10
+	ld b, START_MENU_ROW_10_TILE
+	ret
+.contest
+	ld b, CONTEST_MENU_TILE + 8
+	ret
+.no_pokedex_label
+	ld b, SAVE_BOX_LABEL_TILE + 8
 	ret
 
 .GetMenuItemPointer:

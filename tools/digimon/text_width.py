@@ -416,7 +416,7 @@ def check_start_menu(font):
 	allowed = {*range(values['NARROW_TEXT_TILE'], values['NARROW_MAP_TILE'] + 16),
 		*range(values['NARROW_MAP_TILE_2'], values['NARROW_MAP_TILE_2'] + 9)}
 	for mode, pokedex, party, gear in product(('map', 'link', 'contest'), *[(False, True)] * 3):
-		if not party and (pokedex or mode != 'map'):
+		if not party and (pokedex and gear or mode != 'map'):
 			continue
 		shown = ['POKEDEX'] * pokedex + ['POKEMON'] * party + ['PACK'] * (mode == 'map') + ['POKEGEAR'] * gear + ['STATUS']
 		shown += {'map': ['SAVE'], 'link': [], 'contest': ['QUIT']}[mode] + ['OPTION', 'EXIT']
@@ -425,8 +425,8 @@ def check_start_menu(font):
 			count, *first = room[item]
 			first = first[mode == 'contest']
 			if row == 10 and item in ('SAVE', 'OPTION', 'EXIT'):
-				first = (values['CONTEST_MENU_TILE'] + 8 if mode == 'contest' else
-					labels + 8 if mode == 'link' or not pokedex else values['START_MENU_ROW_10_TILE'])
+				first = (labels + 8 if mode == 'link' or not pokedex else
+					values['CONTEST_MENU_TILE'] + 8 if mode == 'contest' else values['START_MENU_ROW_10_TILE'])
 			for i in range(count):
 				if first + i in where or first + i not in allowed:
 					problems.append(f'start menu: {item} has a tile that is taken, in {mode} with {shown}')
