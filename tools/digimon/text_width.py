@@ -1,11 +1,15 @@
 #!/usr/bin/env python3
-"""Check that message box lines fit in 144 pixels with the narrow font.
+"""Check that message box lines and descriptions fit in the narrow font.
 
 Usage: python3 tools/digimon/text_width.py [--top N] [--strict] [--chars]
 
 Names and numbers put in while the game runs count as the widest they can be.
 The game only prints a `wrap` as a space when what follows it fits on the line,
 so the text between two of them is checked as if it had a line of its own.
+Descriptions of items, moves and abilities get two lines. Those of abilities also
+have to fit in the regular font, which the Pokédex still uses. Names in the bag
+and in shops get one row, and those of moves come after the number of a TM. The
+longest names that are planned are checked along with those in the game.
 Exits 1 on any problem.
 """
 
@@ -33,8 +37,17 @@ NAMES = ('data/moves/names.asm', 'data/items/names.asm', 'data/items/key_names.a
 SPECIES = re.compile(r'Nickname|Species|MonOrItem')
 
 # Text shown on its own screen, or in a list or menu, instead of a message box
-MENUS = re.compile(r'data/pokemon/dex_entries|data/(items|moves|abilities)/descriptions|data/options/'
+MENUS = re.compile(r'data/pokemon/dex_entries|data/options/'
 	r'|engine/pokemon/summary/|data/credits_strings|engine/movie/bsod')
+
+DESCRIPTIONS = 'data/{}/descriptions.asm'
+DEX_COLUMNS = 19  # for two lines in engine/pokemon/abilities.asm
+
+# Lists of the bag and shops, with the pixels that NARROW_LIST_NAME_TILES and NARROW_LIST_MOVE_CELLS have
+LISTS = (('data/items/names.asm', 112), ('data/items/key_names.asm', 112), ('data/items/exp_candy_names.asm', 112),
+	('data/moves/names.asm', 88))
+PLANNED = {112: ('Digimental of Friendship', 'Digimental of Reliability', 'Digimental of Knowledge', 'Digimental of Sincerity'),
+	88: (MOVE,)}
 
 # Texts where RAM only ever holds something shorter than a name
 SHORT = {
@@ -281,6 +294,63 @@ class Checker:
 				i += 1
 
 
+def check_descriptions(font):
+	"""Each one is a `text` and at most one `next`."""
+	for kind in 'items', 'moves', 'abilities':
+		path = DESCRIPTIONS.format(kind)
+		number, lines = 0, []
+		for i, line in enumerate(read(path).splitlines(), 1):
+			string = STRING.match(line.strip())
+			if string and string[1] == 'text':
+				number, lines = i, []
+			if string and string[2]:
+				lines += QUOTED.findall(string[2])
+			if string and string[1] not in ('text', 'next', 'done'):
+				problems.append(f'{path}:{i}: `{string[1]}` in a description')
+			if not string or string[1] != 'done':
+				continue
+			if len(lines) > 2:
+				problems.append(f'{path}:{number}: {len(lines)} lines')
+			words = font.token.findall(font.expand(' '.join(lines)))
+			if kind == 'abilities' and wrap(words, DEX_COLUMNS) > 2:
+				problems.append(f'{path}:{number}: too long for the Pokédex: {" ".join(lines)}')
+
+
+def check_lists(font):
+	names = [(path, name, room) for path, room in LISTS for name in re.findall(r'^\tli "([^"]*)"', read(path), re.M)]
+	for path, name, room in names + [('planned', name, room) for room in PLANNED for name in PLANNED[room]]:
+		if font.width(name) > room:
+			problems.append(f'{path}: {name} is {font.width(name)} pixels wide, but lists have {room}')
+
+
+def check_labels(font):
+	"""Labels in the party menu say how many cells they have."""
+	path = 'engine/pokemon/party_menu.asm'
+	labels = re.findall(r'^\tparty_label [^,]+, ([^,]+), "([^"]*)@"', read(path), re.M)
+	if not labels:
+		problems.append(f'{path}: no labels found')
+	for cells, label in labels:
+		cells = int(cells) if cells.isdigit() else int(re.search(rf'^DEF {cells} EQU (\d+)',
+			read('constants/text_constants.asm'), re.M)[1])
+		if font.width(label) - 1 > cells * 8:
+			problems.append(f'{path}: {label} does not fit in {cells} cells')
+
+
+def wrap(chars, columns):
+	"""Count the lines that characters take when they break after spaces and hyphens."""
+	lines, used, word = 1, 0, 0
+	for char in chars + [' ']:
+		if char not in ' -':
+			word += 1
+			continue
+		word += char == '-'
+		if used + word > columns:
+			lines, used = lines + 1, 0
+		used += word + (char == ' ')
+		word = 0
+	return lines
+
+
 def find_problems(font, strict=False):
 	"""Fill in the problems, and return the longest name and every line from the widest."""
 	font = Font()
@@ -294,6 +364,9 @@ def find_problems(font, strict=False):
 	for path in paths:
 		if not MENUS.search(path):
 			checker.run_file(path)
+	check_descriptions(font)
+	check_lists(font)
+	check_labels(font)
 
 	widest = sorted(checker.done.items(), key=lambda item: (-item[1], item[0]))
 	for (path, number, text), width in widest:

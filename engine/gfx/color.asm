@@ -30,7 +30,18 @@ endr
 
 InitPartyMenuPalettes:
 	call LoadPartyMenuPalettes
-	; fallthrough
+	; The prompt can still be on screen, and its tiles are in bank 1.
+	ldh a, [hBGMapMode]
+	push af
+	xor a
+	assert NO_BG_MAP_TRANSFER == 0
+	ldh [hBGMapMode], a
+	call WipeAttrMap
+	farcall KeepNarrowTextCells
+	pop af
+	ldh [hBGMapMode], a
+	ret
+
 WipeAttrMap:
 	hlcoord 0, 0, wAttrmap
 	ld bc, SCREEN_AREA
@@ -481,7 +492,7 @@ ApplyPartyMenuHPPals:
 	dec a
 	jr .loop
 .done
-	lb bc, 2, 8
+	lb bc, 1, 8
 	ld a, e
 	jmp FillBoxWithByte
 

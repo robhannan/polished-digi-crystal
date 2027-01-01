@@ -164,790 +164,709 @@ AbilityDescriptions:
 	assert_table_length NUM_ABILITIES
 
 NoAbilityDescription:
-	text "Abilities are"
-	next "disabled."
+	text "Abilities are disabled."
 	done
 
 StenchDescription:
-	text "May cause the foe"
-	next "to flinch."
+	text "May cause the foe to flinch."
 	done
 
 DrizzleDescription:
-	text "Summons rain when"
-	next "switched in."
+	text "Summons rain when switched in."
 	done
 
 SpeedBoostDescription:
-	text "Its Speed stat is"
-	next "gradually boosted."
+	text "Its Speed stat is gradually"
+	next "boosted."
 	done
 
 BattleArmorDescription:
 ShellArmorDescription:
-	text "Protects from"
-	next "critical hits."
+	text "Protects from critical hits."
 	done
 
 SturdyDescription:
-	text "Cannot be knocked"
-	next "out with one hit."
+	text "Cannot be knocked out with one"
+	next "hit."
 	done
 
 DampDescription:
-	text "Prevents self-"
-	next "destructing moves."
+	text "Prevents self-destructing moves."
 	done
 
 LimberDescription:
-	text "Protects from"
-	next "paralysis."
+	text "Protects from paralysis."
 	done
 
 SandVeilDescription:
-	text "Boosts evasion in"
-	next "a sandstorm."
+	text "Boosts evasion in a sandstorm."
 	done
 
 StaticDescription:
-	text "Contact may cause"
-	next "paralysis."
+	text "Contact may cause paralysis."
 	done
 
 VoltAbsorbDescription:
-	text "Restores HP if hit"
-	next "by Electric moves."
+	text "Restores HP if hit by Electric"
+	next "moves."
 	done
 
 WaterAbsorbDescription:
-	text "Restores HP if hit"
-	next "by Water moves."
+	text "Restores HP if hit by Water"
+	next "moves."
 	done
 
 ObliviousDescription:
-	text "Prevents it from"
-	next "being infatuated."
+	text "Prevents it from being"
+	next "infatuated."
 	done
 
 CloudNineDescription:
-	text "Eliminates effects"
-	next "of weather."
+	text "Eliminates effects of weather."
 	done
 
 CompoundEyesDescription:
-	text "Boosts the Digi-"
-	next "mon's accuracy."
+	text "Boosts the Digimon's accuracy."
 	done
 
 InsomniaDescription:
 VitalSpiritDescription:
-	text "Prevents it from"
-	next "falling asleep."
+	text "Prevents it from falling asleep."
 	done
 
 ImmunityDescription:
 PastelVeilDescription:
-	text "Prevents it from"
-	next "getting poisoned."
+	text "Prevents it from getting"
+	next "poisoned."
 	done
 
 FlashFireDescription:
-	text "Boosts Fire moves"
-	next "if hit by one."
+	text "Boosts Fire moves if hit by one."
 	done
 
 ShieldDustDescription:
-	text "Blocks additional"
-	next "attack effects."
+	text "Blocks additional attack effects."
 	done
 
 OwnTempoDescription:
-	text "Prevents it from"
-	next "becoming confused."
+	text "Prevents it from becoming"
+	next "confused."
 	done
 
 SuctionCupsDescription:
-	text "Negates forced"
-	next "switch-outs."
+	text "Negates forced switch-outs."
 	done
 
 IntimidateDescription:
-	text "Lowers the foe's"
-	next "Attack stat."
+	text "Lowers the foe's Attack stat."
 	done
 
 ShadowTagDescription:
-	text "Prevents the foe"
-	next "from escaping."
+	text "Prevents the foe from escaping."
 	done
 
 LevitateDescription:
-	text "Gives immunity to"
-	next "Ground-type moves."
+	text "Gives immunity to Ground-type"
+	next "moves."
 	done
 
 EffectSporeDescription:
-	text "Contact may cause"
-	next "Par, Psn, or Slp."
+	text "Contact may cause Par, Psn, or"
+	next "Slp."
 	done
 
 SynchronizeDescription:
-	text "Passes Psn, Par,"
-	next "or Brn to foes."
+	text "Passes Psn, Par, or Brn to foes."
 	done
 
 ClearBodyDescription:
 WhiteSmokeDescription:
-	text "Prevents foes from"
-	next "lowering stats."
+	text "Prevents foes from lowering"
+	next "stats."
 	done
 
 NaturalCureDescription:
-	text "Switch-outs heal"
-	next "status problems."
+	text "Switch-outs heal status"
+	next "problems."
 	done
 
 LightningRodDescription:
-	text "Electric moves"
-	next "boost Sp.Atk."
+	text "Electric moves boost Sp.Atk."
 	done
 
 SereneGraceDescription:
-	text "Boosts the rate of"
-	next "added effects."
+	text "Boosts the rate of added"
+	next "effects."
 	done
 
 SwiftSwimDescription:
-	text "Boosts its Speed"
-	next "in rain."
+	text "Boosts its Speed in rain."
 	done
 
 ChlorophyllDescription:
-	text "Boosts its Speed"
-	next "in sunshine."
+	text "Boosts its Speed in sunshine."
 	done
 
 IlluminateDescription:
-	text "Raises the rate"
-	next "of wild #mon."
+	text "Raises the rate of wild #mon."
 	done
 
 TraceDescription:
-	text "Copies the foe's"
-	next "Ability."
+	text "Copies the foe's Ability."
 	done
 
 HugePowerDescription:
-	text "Boosts its Attack"
-	next "stat."
+	text "Boosts its Attack stat."
 	done
 
 PoisonPointDescription:
-	text "Contact may poison"
-	next "the foe."
+	text "Contact may poison the foe."
 	done
 
 InnerFocusDescription:
-	text "Protects it from"
-	next "flinching."
+	text "Protects it from flinching."
 	done
 
 MagmaArmorDescription:
-	text "Prevents it from"
-	next "becoming frozen."
+	text "Prevents it from becoming"
+	next "frozen."
 	done
 
 WaterVeilDescription:
-	text "Prevents it from"
-	next "getting a burn."
+	text "Prevents it from getting a burn."
 	done
 
 MagnetPullDescription:
-	text "Prevents escape by"
-	next "Steel-type foes."
+	text "Prevents escape by Steel-type"
+	next "foes."
 	done
 
 SoundproofDescription:
-	text "Gives immunity to"
-	next "sound-based moves."
+	text "Gives immunity to sound-based"
+	next "moves."
 	done
 
 RainDishDescription:
-	text "Gradually regains"
-	next "HP in rain."
+	text "Gradually regains HP in rain."
 	done
 
 SandStreamDescription:
-	text "Summons sandstorm"
-	next "when switched in."
+	text "Summons sandstorm when"
+	next "switched in."
 	done
 
 PressureDescription:
-	text "Raises the foe's"
-	next "PP usage."
+	text "Raises the foe's PP usage."
 	done
 
 ThickFatDescription:
-	text "Ups resistance to"
-	next "Fire and Ice."
+	text "Ups resistance to Fire and Ice."
 	done
 
 EarlyBirdDescription:
-	text "Awakens quickly"
-	next "from sleep."
+	text "Awakens quickly from sleep."
 	done
 
 FlameBodyDescription:
-	text "Contact may burn"
-	next "the foe."
+	text "Contact may burn the foe."
 	done
 
 RunAwayDescription:
-	text "Sure getaway from"
-	next "wild #mon."
+	text "Sure getaway from wild #mon."
 	done
 
 KeenEyeDescription:
-	text "Prevents foes from"
-	next "lowering accuracy."
+	text "Prevents foes from lowering"
+	next "accuracy."
 	done
 
 HyperCutterDescription:
-	text "Prevents foes from"
-	next "lowering Attack."
+	text "Prevents foes from lowering"
+	next "Attack."
 	done
 
 PickupDescription:
-	text "The #mon may"
-	next "pick up items."
+	text "The #mon may pick up items."
 	done
 
 HustleDescription:
-	text "Boosts Attack, but"
-	next "lowers accuracy."
+	text "Boosts Attack, but lowers"
+	next "accuracy."
 	done
 
 CuteCharmDescription:
-	text "Contact may cause"
-	next "infatuation."
+	text "Contact may cause infatuation."
 	done
 
 StickyHoldDescription:
-	text "Protects it from"
-	next "item theft."
+	text "Protects it from item theft."
 	done
 
 ShedSkinDescription:
-	text "May heal its own"
-	next "status problems."
+	text "May heal its own status"
+	next "problems."
 	done
 
 GutsDescription:
-	text "Boosts Attack on"
-	next "status problems."
+	text "Boosts Attack on status"
+	next "problems."
 	done
 
 MarvelScaleDescription:
-	text "Boosts Defense on"
-	next "status problems."
+	text "Boosts Defense on status"
+	next "problems."
 	done
 
 LiquidOozeDescription:
-	text "Damages foes using"
-	next "draining moves."
+	text "Damages foes using draining"
+	next "moves."
 	done
 
 OvergrowDescription:
-	text "Boosts Grass moves"
-	next "in a pinch."
+	text "Boosts Grass moves in a pinch."
 	done
 
 BlazeDescription:
-	text "Boosts Fire moves"
-	next "in a pinch."
+	text "Boosts Fire moves in a pinch."
 	done
 
 TorrentDescription:
-	text "Boosts Water moves"
-	next "in a pinch."
+	text "Boosts Water moves in a pinch."
 	done
 
 SwarmDescription:
-	text "Boosts Bug moves"
-	next "in a pinch."
+	text "Boosts Bug moves in a pinch."
 	done
 
 RockHeadDescription:
-	text "Protects it from"
-	next "recoil damage."
+	text "Protects it from recoil damage."
 	done
 
 DroughtDescription:
-	text "Summons sunlight"
-	next "when switched in."
+	text "Summons sunlight when switched"
+	next "in."
 	done
 
 ArenaTrapDescription:
-	text "Prevents the foe"
-	next "from fleeing."
+	text "Prevents the foe from fleeing."
 	done
 
 TangledFeetDescription:
-	text "Boosts evasion if"
-	next "it is confused."
+	text "Boosts evasion if it is confused."
 	done
 
 MotorDriveDescription:
-	text "Electric moves"
-	next "boost Speed."
+	text "Electric moves boost Speed."
 	done
 
 RivalryDescription:
-	text "Boosts damage to"
-	next "same-gender foes."
+	text "Boosts damage to same-gender"
+	next "foes."
 	done
 
 SteadfastDescription:
-	text "Boosts Speed when"
-	next "it flinches."
+	text "Boosts Speed when it flinches."
 	done
 
 SnowCloakDescription:
-	text "Boosts evasion in"
-	next "hailstorms."
+	text "Boosts evasion in hailstorms."
 	done
 
 GluttonyDescription:
-	text "Encourages early"
-	next "Berry use."
+	text "Encourages early Berry use."
 	done
 
 AngerPointDescription:
-	text "Maxes Attack after"
-	next "a critical hit."
+	text "Maxes Attack after a critical hit."
 	done
 
 UnburdenDescription:
-	text "Boosts Speed when"
-	next "held item is lost."
+	text "Boosts Speed when held item is"
+	next "lost."
 	done
 
 DrySkinDescription:
-	text "Reduces HP in sun."
-	next "Water restores HP."
+	text "Reduces HP in sun. Water"
+	next "restores HP."
 	done
 
 DownloadDescription:
-	text "Adjusts stats based"
-	next "on foe's defenses."
+	text "Adjusts stats based on foe's"
+	next "defenses."
 	done
 
 IronFistDescription:
-	text "Boosts power of"
-	next "punching moves."
+	text "Boosts power of punching moves."
 	done
 
 PoisonHealDescription:
-	text "Restores HP if"
-	next "it is poisoned."
+	text "Restores HP if it is poisoned."
 	done
 
 AdaptabilityDescription:
-	text "Powers up same-"
-	next "type moves."
+	text "Powers up same-type moves."
 	done
 
 SkillLinkDescription:
-	text "Increases multi-"
-	next "strike move hits."
-	done
-
-HydrationDescription:
-	text "Heals status"
-	next "problems in rain."
-	done
-
-SolarPowerDescription:
-	text "Boosts Sp.Atk but"
-	next "lowers HP in sun."
-	done
-
-QuickFeetDescription:
-	text "Boosts Speed with"
-	next "status problems."
-	done
-
-SniperDescription:
-	text "Powers up critical"
+	text "Increases multi-strike move"
 	next "hits."
 	done
 
+HydrationDescription:
+	text "Heals status problems in rain."
+	done
+
+SolarPowerDescription:
+	text "Boosts Sp.Atk but lowers HP in"
+	next "sun."
+	done
+
+QuickFeetDescription:
+	text "Boosts Speed with status"
+	next "problems."
+	done
+
+SniperDescription:
+	text "Powers up critical hits."
+	done
+
 MagicGuardDescription:
-	text "Only takes damage"
-	next "from attacks."
+	text "Only takes damage from attacks."
 	done
 
 NoGuardDescription:
-	text "Ensures attacks by"
-	next "or against it hit."
+	text "Ensures attacks by or against it"
+	next "hit."
 	done
 
 TechnicianDescription:
-	text "Powers up its"
-	next "weaker moves."
+	text "Powers up its weaker moves."
 	done
 
 LeafGuardDescription:
-	text "Prevents status"
-	next "problems in sun."
+	text "Prevents status problems in"
+	next "sun."
 	done
 
 MoldBreakerDescription:
-	text "Moves disregard"
-	next "the foe's ability."
+	text "Moves disregard the foe's"
+	next "ability."
 	done
 
 SuperLuckDescription:
-	text "Boosts the rate"
-	next "of critical hits."
+	text "Boosts the rate of critical hits."
 	done
 
 AftermathDescription:
-	text "Damages the foe on"
-	next "fainting."
+	text "Damages the foe on fainting."
 	done
 
 AnticipationDescription:
-	text "Senses the foe's"
-	next "dangerous moves."
+	text "Senses the foe's dangerous"
+	next "moves."
 	done
 
 ForewarnDescription:
-	text "Determines the"
-	next "foe's moves."
+	text "Determines the foe's moves."
 	done
 
 UnawareDescription:
-	text "Ignores the foe's"
-	next "stat changes."
+	text "Ignores the foe's stat changes."
 	done
 
 TintedLensDescription:
-	text "Powers up not very"
-	next "effective moves."
+	text "Powers up not very effective"
+	next "moves."
 	done
 
 FilterDescription:
 SolidRockDescription:
-	text "Reduces super"
-	next "effective damage."
+	text "Reduces super effective damage."
 	done
 
 ScrappyDescription:
-	text "Enables moves to"
-	next "hit Ghost-types."
+	text "Enables moves to hit"
+	next "Ghost-types."
 	done
 
 IceBodyDescription:
-	text "Gradually regains"
-	next "HP in hail."
+	text "Gradually regains HP in hail."
 	done
 
 SnowWarningDescription:
-	text "Summons hailstorm"
-	next "when switched in."
+	text "Summons hailstorm when"
+	next "switched in."
 	done
 
 HoneyGatherDescription:
-	text "The #mon may"
 if DEF(FAITHFUL)
-	next "gather Honey."
+	text "The #mon may gather Honey."
 else
-	next "find Sweet Honey."
+	text "The #mon may find Sweet"
+	next "Honey."
 endc
 	done
 
 FriskDescription:
-	text "Checks the foe's"
-	next "held item."
+	text "Checks the foe's held item."
 	done
 
 RecklessDescription:
-	text "Powers up moves"
-	next "that recoil."
+	text "Powers up moves that recoil."
 	done
 
 BadDreamsDescription:
-	text "Reduces a sleeping"
-	next "foe's HP."
+	text "Reduces a sleeping foe's HP."
 	done
 
 PickpocketDescription:
-	text "Steals foe's item"
-	next "when contacted."
+	text "Steals foe's item when"
+	next "contacted."
 	done
 
 SheerForceDescription:
-	text "Removes effects to"
-	next "increase damage."
+	text "Removes effects to increase"
+	next "damage."
 	done
 
 ContraryDescription:
-	text "Inverts the effect"
-	next "of stat changes."
+	text "Inverts the effect of stat"
+	next "changes."
 	done
 
 UnnerveDescription:
-	text "Prevents foes from"
-	next "eating Berries."
+	text "Prevents foes from eating"
+	next "Berries."
 	done
 
 DefiantDescription:
-	text "Boosts Attack when"
-	next "stats are lowered."
+	text "Boosts Attack when stats are"
+	next "lowered."
 	done
 
 CursedBodyDescription:
-	text "May disable a move"
-	next "used on it."
+	text "May disable a move used on it."
 	done
 
 WeakArmorDescription:
-	text "Physical attacks"
-	next "trade Def for Spe."
+	text "Physical attacks trade Def for"
+	next "Spe."
 	done
 
 LightMetalDescription:
-	text "Halves the Digi-"
-	next "mon's weight."
+	text "Halves the Digimon's weight."
 	done
 
 MultiscaleDescription:
-	text "Reduces damage"
-	next "when HP is full."
+	text "Reduces damage when HP is full."
 	done
 
 HarvestDescription:
-	text "May recreate a"
-	next "Berry after use."
+	text "May recreate a Berry after use."
 	done
 
 MoodyDescription:
-	text "Raises a stat and"
-	next "lowers another."
+	text "Raises a stat and lowers"
+	next "another."
 	done
 
 OvercoatDescription:
-	text "Protects it from"
-	next "weather damage."
+	text "Protects it from weather"
+	next "damage."
 	done
 
 PoisonTouchDescription:
-	text "May poison the foe"
-	next "on contact."
+	text "May poison the foe on contact."
 	done
 
 RegeneratorDescription:
-	text "Restores HP when"
-	next "withdrawn."
+	text "Restores HP when withdrawn."
 	done
 
 BigPecksDescription:
-	text "Prevents foes from"
-	next "lowering Defense."
+	text "Prevents foes from lowering"
+	next "Defense."
 	done
 
 SandRushDescription:
-	text "Boosts Speed in"
-	next "a sandstorm."
+	text "Boosts Speed in a sandstorm."
 	done
 
 WonderSkinDescription:
-	text "Makes status moves"
-	next "miss more often."
+	text "Makes status moves miss more"
+	next "often."
 	done
 
 AnalyticDescription:
-	text "Boosts move power"
-	next "when moving last."
+	text "Boosts move power when moving"
+	next "last."
 	done
 
 ImposterDescription:
-	text "Transforms itself"
-	next "into the foe."
+	text "Transforms itself into the foe."
 	done
 
 InfiltratorDescription:
-	text "Attacks bypass the"
-	next "foe's barriers."
+	text "Attacks bypass the foe's"
+	next "barriers."
 	done
 
 MoxieDescription:
-	text "Boosts Attack when"
-	next "knocking out foes."
+	text "Boosts Attack when knocking out"
+	next "foes."
 	done
 
 JustifiedDescription:
-	text "Boosts Attack when"
-	next "hit by Dark moves."
-	done
-
-RattledDescription:
-	text "Dark, Ghost or Bug"
-	next "moves boost Speed."
-	done
-
-MagicBounceDescription:
-	text "Reflects status-"
-	next "changing moves."
-	done
-
-SapSipperDescription:
-	text "Boosts Attack when"
-	next "hit by Grass."
-	done
-
-PranksterDescription:
-	text "Gives priority to"
-	next "a status move."
-	done
-
-SandForceDescription:
-	text "Ups Rock, Ground,"
-	next "and Steel in sand."
-	done
-
-IronBarbsDescription:
-	text "Hurts foes who"
-	next "make contact."
-	done
-
-FurCoatDescription:
-	text "Halves damage from"
-	next "physical moves."
-	done
-
-BulletproofDescription:
-	text "Protects from ball"
-	next "and bomb moves."
-	done
-
-CompetitiveDescription:
-	text "Boosts Sp.Atk on"
-	next "stat reduction."
-	done
-
-MegaLauncherDescription:
-	text "Powers up aura"
-	next "and pulse moves."
-	done
-
-ToughClawsDescription:
-	text "Boosts moves that"
-	next "makes contact."
-	done
-
-PixilateDescription:
-	text "Normal-type moves"
-	next "become Fairy-type."
-	done
-
-ParentalBondDescription:
-	text "Parent and child"
-	next "attack together."
-	done
-
-BerserkDescription:
-	text "Boosts Sp.Atk when"
-	next "damaged over half."
-	done
-
-SlushRushDescription:
-	text "Boosts Speed in"
-	next "a hailstorm."
-	done
-
-GalvanizeDescription:
-	text "Normal-type moves"
-	next "become Electric."
-	done
-
-CorrosionDescription:
-	text "Foes of any type"
-	next "can be poisoned."
-	done
-
-InnardsOutDescription:
-	text "Hurts foe equally"
-	next "if knocked out."
-	done
-
-FluffyDescription:
-	text "Resists contact,"
-	next "but weak to Fire."
-	done
-
-TanglingHairDescription:
-	text "Contact may lower"
-	next "the foe's Speed."
-	done
-
-GorillaTacticsDescription:
-	text "Boosts Attack, but"
-	next "allows one move."
-	done
-
-NeutralizingGasDescription:
-	text "Suppresses all"
-	next "other Abilities."
-	done
-
-QuickDrawDescription:
-	text "Moves first"
-	next "occasionally."
-	done
-
-WindRiderDescription:
-	text "Gives immunity to"
-	next "wind-based moves."
-	done
-
-SteelySpiritDescription:
-	text "Boosts Steel-type"
+	text "Boosts Attack when hit by Dark"
 	next "moves."
 	done
 
+RattledDescription:
+	text "Dark, Ghost or Bug moves boost"
+	next "Speed."
+	done
+
+MagicBounceDescription:
+	text "Reflects status-changing moves."
+	done
+
+SapSipperDescription:
+	text "Boosts Attack when hit by"
+	next "Grass."
+	done
+
+PranksterDescription:
+	text "Gives priority to a status move."
+	done
+
+SandForceDescription:
+	text "Ups Rock, Ground, and Steel in"
+	next "sand."
+	done
+
+IronBarbsDescription:
+	text "Hurts foes who make contact."
+	done
+
+FurCoatDescription:
+	text "Halves damage from physical"
+	next "moves."
+	done
+
+BulletproofDescription:
+	text "Protects from ball and bomb"
+	next "moves."
+	done
+
+CompetitiveDescription:
+	text "Boosts Sp.Atk on stat reduction."
+	done
+
+MegaLauncherDescription:
+	text "Powers up aura and pulse"
+	next "moves."
+	done
+
+ToughClawsDescription:
+	text "Boosts moves that makes"
+	next "contact."
+	done
+
+PixilateDescription:
+	text "Normal-type moves become"
+	next "Fairy-type."
+	done
+
+ParentalBondDescription:
+	text "Parent and child attack"
+	next "together."
+	done
+
+BerserkDescription:
+	text "Boosts Sp.Atk when damaged"
+	next "over half."
+	done
+
+SlushRushDescription:
+	text "Boosts Speed in a hailstorm."
+	done
+
+GalvanizeDescription:
+	text "Normal-type moves become"
+	next "Electric."
+	done
+
+CorrosionDescription:
+	text "Foes of any type can be"
+	next "poisoned."
+	done
+
+InnardsOutDescription:
+	text "Hurts foe equally if knocked"
+	next "out."
+	done
+
+FluffyDescription:
+	text "Resists contact, but weak to"
+	next "Fire."
+	done
+
+TanglingHairDescription:
+	text "Contact may lower the foe's"
+	next "Speed."
+	done
+
+GorillaTacticsDescription:
+	text "Boosts Attack, but allows one"
+	next "move."
+	done
+
+NeutralizingGasDescription:
+	text "Suppresses all other Abilities."
+	done
+
+QuickDrawDescription:
+	text "Moves first occasionally."
+	done
+
+WindRiderDescription:
+	text "Gives immunity to wind-based"
+	next "moves."
+	done
+
+SteelySpiritDescription:
+	text "Boosts Steel-type moves."
+	done
+
 PerishBodyDescription:
-	text "Contact causes Pe-"
-	next "rish Song status."
+	text "Contact causes Perish Song"
+	next "status."
 	done
 
 ScreenCleanerDescription:
-	text "Removes screens"
-	next "when switched in."
+	text "Removes screens when switched"
+	next "in."
 	done
 
 CudChewDescription:
-	text "Eats a Berry again"
-	next "after first use."
+	text "Eats a Berry again after first"
+	next "use."
 	done
 
 SharpnessDescription:
-	text "Boosts power of"
-	next "slicing moves."
+	text "Boosts power of slicing moves."
 	done
 
 ArmorTailDescription:
-	text "Stops foes using"
-	next "priority moves."
+	text "Stops foes using priority moves."
 	done
 
 MindsEyeDescription:
-	text "Bypass evasion and"
-	next "Ghost immunity."
+	text "Bypass evasion and Ghost"
+	next "immunity."
 	done
 
 MegaSolDescription:
-	text "Uses moves as if"
-	next "harsh sun is up."
+	text "Uses moves as if harsh sun is"
+	next "up."
 	done

@@ -265,8 +265,8 @@ Move00Description:
 	done
 
 LowKickDescription:
-	text "Deals more damage"
-	next "to heavier foes."
+	text "Deals more damage to heavier"
+	next "foes."
 	done
 
 KarateChopDescription:
@@ -281,8 +281,7 @@ StoneEdgeDescription:
 if !DEF(FAITHFUL)
 XScissorDescription:
 endc
-	text "Has a high criti-"
-	next "cal hit ratio."
+	text "Has a high critical hit ratio."
 	done
 
 SwiftDescription:
@@ -290,8 +289,7 @@ FeintAttackDescription:
 DisarmVoiceDescription:
 AerialAceDescription:
 AuraSphereDescription:
-	text "An attack that"
-	next "never misses."
+	text "An attack that never misses."
 	done
 
 AbsorbDescription:
@@ -299,51 +297,46 @@ MegaDrainDescription:
 LeechLifeDescription:
 GigaDrainDescription:
 DrainPunchDescription:
-	text "Steals 1/2 of the"
-	next "damage inflicted."
+	text "Steals 1/2 of the damage"
+	next "inflicted."
 	done
 
 DrainKissDescription:
-	text "Steals 3/4 of the"
-	next "damage inflicted."
+	text "Steals 3/4 of the damage"
+	next "inflicted."
 	done
 
 DoubleSlapDescription:
-	text "Repeatedly slaps"
-	next "2-5 times."
+	text "Repeatedly slaps 2-5 times."
 	done
 
 FuryStrikesDescription:
-	text "Scratches or jabs"
-	next "2-5 times."
+	text "Scratches or jabs 2-5 times."
 	done
 
 PinMissileDescription:
-	text "Fires pins that"
-	next "strike 2-5 times."
+	text "Fires pins that strike 2-5 times."
 	done
 
 IcicleSpearDescription:
-	text "Fires icicles to"
-	next "hit 2-5 times."
+	text "Fires icicles to hit 2-5 times."
 	done
 
 RockBlastDescription:
-	text "Hurls boulders to"
-	next "hit 2-5 times."
+	text "Hurls boulders to hit 2-5 times."
 	done
 
 TakeDownDescription:
 DoubleEdgeDescription:
-	text "A tackle that also"
-	next "hurts the user."
+	text "A tackle that also hurts the"
+	next "user."
 	done
 
 FlareBlitzDescription:
 WildChargeDescription:
 BraveBirdDescription:
-	text "A charge that also"
-	next "hurts the user."
+	text "A charge that also hurts the"
+	next "user."
 	done
 
 StompDescription:
@@ -359,16 +352,16 @@ ExtrasensoryDescription:
 DarkPulseDescription:
 AstonishDescription:
 IcicleCrashDescription:
-	text "An attack that may"
-	next "cause flinching."
+	text "An attack that may cause"
+	next "flinching."
 	done
 
 PoisonStingDescription:
 SludgeBombDescription:
 PoisonJabDescription:
 GunkShotDescription:
-	text "An attack that may"
-	next "poison the foe."
+	text "An attack that may poison the"
+	next "foe."
 	done
 
 EmberDescription:
@@ -376,8 +369,8 @@ FlamethrowerDescription:
 FireBlastDescription:
 SacredFireDescription:
 ScaldDescription:
-	text "An attack that may"
-	next "inflict a burn."
+	text "An attack that may inflict a"
+	next "burn."
 	done
 
 BodySlamDescription:
@@ -386,19 +379,18 @@ ThunderboltDescription:
 ThunderDescription:
 LickDescription:
 SparkDescription:
-	text "An attack that may"
-	next "cause paralysis."
+	text "An attack that may cause"
+	next "paralysis."
 	done
 
 ZapCannonDescription:
-	text "An attack that"
-	next "always paralyzes."
+	text "An attack that always paralyzes."
 	done
 
 IceBeamDescription:
 BlizzardDescription:
-	text "An attack that may"
-	next "freeze the foe."
+	text "An attack that may freeze the"
+	next "foe."
 	done
 
 PsybeamDescription:
@@ -406,76 +398,71 @@ ConfusionDescription:
 DizzyPunchDescription:
 WaterPulseDescription:
 HurricaneDescription:
-	text "An attack that may"
-	next "confuse the foe."
+	text "An attack that may confuse the"
+	next "foe."
 	done
 
 DynamicpunchDescription:
-	text "An attack that"
-	next "confuses the foe."
+	text "An attack that confuses the foe."
 	done
 
 MetalClawDescription:
-	text "An attack that may"
-	next "up user's Attack."
+	text "An attack that may up user's"
+	next "Attack."
 	done
 
 SteelWingDescription:
-	text "An attack that may"
-	next "up user's Defense."
+	text "An attack that may up user's"
+	next "Defense."
 	done
 
 FlameChargeDescription:
-	text "An attack that may"
-	next "up user's Speed."
+	text "An attack that may up user's"
+	next "Speed."
 	done
 
 AncientpowerDescription:
-	text "An attack that may"
-	next "raise all stats."
+	text "An attack that may raise all"
+	next "stats."
 	done
 
 CloseCombatDescription:
-	text "Lowers the user's"
-	next "Def and Sp.Def."
+	text "Lowers the user's Def and"
+	next "Sp.Def."
 	done
 
 AuroraBeamDescription:
 PlayRoughDescription:
-	text "An attack that may"
-	next "lower Attack."
+	text "An attack that may lower Attack."
 	done
 
 RockSmashDescription:
 if !DEF(FAITHFUL)
-	text "Removes Reflect"
-	next "and Light Screen."
+	text "Removes Reflect and Light"
+	next "Screen."
 	done
 endc
 CrunchDescription:
 IronTailDescription:
-	text "An attack that may"
-	next "lower Defense."
+	text "An attack that may lower"
+	next "Defense."
 	done
 
 BubbleBeamDescription:
-	text "An attack that may"
-	next "lower Speed."
+	text "An attack that may lower Speed."
 	done
 
 BulldozeDescription:
-	text "A Ground attack"
-	next "that lowers Speed."
+	text "A Ground attack that lowers"
+	next "Speed."
 	done
 
 IcyWindDescription:
-	text "An icy attack that"
-	next "lowers Speed."
+	text "An icy attack that lowers Speed."
 	done
 
 MoonblastDescription:
-	text "An attack that may"
-	next "lower Sp.Atk."
+	text "An attack that may lower Sp.Atk."
 	done
 
 AcidDescription:
@@ -486,777 +473,706 @@ EarthPowerDescription:
 EnergyBallDescription:
 FlashCannonDescription:
 FocusBlastDescription:
-	text "An attack that may"
-	next "lower Sp.Def."
+	text "An attack that may lower Sp.Def."
 	done
 
 MudSlapDescription:
-	text "An attack that"
-	next "lowers accuracy."
+	text "An attack that lowers accuracy."
 	done
 
 OctazookaDescription:
-	text "An attack that may"
-	next "lower accuracy."
+	text "An attack that may lower"
+	next "accuracy."
 	done
 
 SonicboomDescription:
-	text "Always inflicts"
-	next "20HP damage."
+	text "Always inflicts 20HP damage."
 	done
 
 DragonRageDescription:
-	text "Always inflicts"
-	next "40HP damage."
+	text "Always inflicts 40HP damage."
 	done
 
 SeismicTossDescription:
 NightShadeDescription:
-	text "Damage equals the"
-	next "user's level."
+	text "Damage equals the user's level."
 	done
 
 PoisonpowderDescription:
-	text "A move that may"
-	next "poison the foe."
+	text "A move that may poison the foe."
 	done
 
 WillOWispDescription:
-	text "A move that may"
-	next "burn the foe."
+	text "A move that may burn the foe."
 	done
 
 ThunderWaveDescription:
-	text "A move that"
-	next "paralyzes the foe."
+	text "A move that paralyzes the foe."
 	done
 
 StunSporeDescription:
 GlareDescription:
-	text "A move that may"
-	next "paralyze the foe."
+	text "A move that may paralyze the"
+	next "foe."
 	done
 
 SingDescription:
 SleepPowderDescription:
 HypnosisDescription:
-	text "May cause the foe"
-	next "to fall asleep."
+	text "May cause the foe to fall"
+	next "asleep."
 	done
 
 SporeDescription:
-	text "A move that puts"
-	next "the foe to sleep."
+	text "A move that puts the foe to"
+	next "sleep."
 	done
 
 ToxicDescription:
-	text "A Poison move with"
-	next "increasing damage."
+	text "A Poison move with increasing"
+	next "damage."
 	done
 
 ConfuseRayDescription:
 SupersonicDescription:
 SweetKissDescription:
-	text "A move that may"
-	next "confuse the foe."
+	text "A move that may confuse the"
+	next "foe."
 	done
 
 DefenseCurlDescription:
-	text "Raises the user's"
-	next "Defense."
+	text "Raises the user's Defense."
 	done
 
 DoubleTeamDescription:
-	text "Raises the user's"
-	next "evasiveness."
+	text "Raises the user's evasiveness."
 	done
 
 FocusEnergyDescription:
-	text "Raises the criti-"
-	next "cal hit ratio."
+	text "Raises the critical hit ratio."
 	done
 
 SwordsDanceDescription:
-	text "Sharply raises the"
-	next "user's Attack."
+	text "Sharply raises the user's Attack."
 	done
 
 BarrierDescription:
-	text "Sharply raises the"
-	next "user's Defense."
+	text "Sharply raises the user's"
+	next "Defense."
 	done
 
 AgilityDescription:
-	text "Sharply raises the"
-	next "user's Speed."
+	text "Sharply raises the user's Speed."
 	done
 
 NastyPlotDescription:
-	text "Sharply raises the"
-	next "user's Sp.Atk."
+	text "Sharply raises the user's Sp.Atk."
 	done
 
 AmnesiaDescription:
-	text "Sharply raises the"
-	next "user's Sp.Def."
+	text "Sharply raises the user's Sp.Def."
 	done
 
 MinimizeDescription:
-	text "Sharply raises the"
-	next "user's evasiveness."
+	text "Sharply raises the user's"
+	next "evasiveness."
 	done
 
 GrowthDescription:
-	text "Raises the user's"
-	next "Atk and Sp.Atk."
+	text "Raises the user's Atk and Sp.Atk."
 	done
 
 BulkUpDescription:
-	text "Raises the user's"
-	next "Atk and Def."
+	text "Raises the user's Atk and Def."
 	done
 
 CalmMindDescription:
-	text "Raises the user's"
-	next "Sp.Atk and Sp.Def."
+	text "Raises the user's Sp.Atk and"
+	next "Sp.Def."
 	done
 
 DragonDanceDescription:
-	text "Raises the user's"
-	next "Attack and Speed."
+	text "Raises the user's Attack and"
+	next "Speed."
 	done
 
 HoneClawsDescription:
-	text "Raises the user's"
-	next "Atk and accuracy."
+	text "Raises the user's Atk and"
+	next "accuracy."
 	done
 
 GrowlDescription:
-	text "A move that lowers"
-	next "the foe's Attack."
+	text "A move that lowers the foe's"
+	next "Attack."
 	done
 
 LeerDescription:
-	text "A move that lowers"
-	next "the foe's Defense."
+	text "A move that lowers the foe's"
+	next "Defense."
 	done
 
 StringShotDescription:
-	text "A move that lowers"
-	next "the foe's Speed."
+	text "A move that lowers the foe's"
+	next "Speed."
 	done
 
 SmokescreenDescription:
 FlashDescription:
-	text "A move that lowers"
-	next "the foe's accuracy."
+	text "A move that lowers the foe's"
+	next "accuracy."
 	done
 
 CharmDescription:
-	text "Sharply lowers the"
-	next "foe's Attack."
+	text "Sharply lowers the foe's Attack."
 	done
 
 ScreechDescription:
-	text "Sharply lowers the"
-	next "foe's Defense."
+	text "Sharply lowers the foe's"
+	next "Defense."
 	done
 
 ScaryFaceDescription:
-	text "Sharply lowers the"
-	next "foe's Speed."
+	text "Sharply lowers the foe's Speed."
 	done
 
 HazeDescription:
-	text "Eliminates all"
-	next "stat changes."
+	text "Eliminates all stat changes."
 	done
 
 SafeguardDescription:
-	text "Prevents all"
-	next "status problems."
+	text "Prevents all status problems."
 	done
 
 ReflectDescription:
-	text "Raises Defense"
-	next "with a barrier."
+	text "Raises Defense with a barrier."
 	done
 
 LightScreenDescription:
-	text "Raises Sp.Def with"
-	next "a wall of light."
+	text "Raises Sp.Def with a wall of"
+	next "light."
 	done
 
 RecoverDescription:
-	text "Restores HP by 1/2"
-	next "the max HP."
+	text "Restores HP by 1/2 the max HP."
 	done
 
 FreshSnackDescription:
-	text "Restores HP by 1/2"
-	next "the user's max HP."
+	text "Restores HP by 1/2 the user's"
+	next "max HP."
 	done
 
 RoostDescription:
-	text "Lands to restore"
-	next "1/2 the max HP."
+	text "Lands to restore 1/2 the max"
+	next "HP."
 	done
 
 ThrashDescription:
 PetalDanceDescription:
 OutrageDescription:
-	text "Works 2-3 turns"
-	next "and confuses user."
+	text "Works 2-3 turns and confuses"
+	next "user."
 	done
 
 FireSpinDescription:
 WhirlpoolDescription:
 WrapDescription:
-	text "Traps the foe for"
-	next "2-5 turns."
+	text "Traps the foe for 2-5 turns."
 	done
 
 TrickRoomDescription:
-	text "Slow #mon move"
-	next "first for 5 turns."
+	text "Slow #mon move first for 5"
+	next "turns."
 	done
 
 ExplosionDescription:
-	text "Very powerful but"
-	next "makes user faint."
+	text "Very powerful but makes user"
+	next "faint."
 	done
 
 EndureDescription:
-	text "Endures any hit"
-	next "with at least 1HP."
+	text "Endures any hit with at least"
+	next "1HP."
 	done
 
 FalseSwipeDescription:
-	text "Leaves the foe"
-	next "with at least 1HP."
+	text "Leaves the foe with at least"
+	next "1HP."
 	done
 
 SolarBeamDescription:
-	text "1st turn: Prepare"
-	next "2nd turn: Attack"
+	text "1st turn: Prepare 2nd turn:"
+	next "Attack"
 	done
 
 FlyDescription:
-	text "1st turn: Fly"
-	next "2nd turn: Attack"
+	text "1st turn: Fly 2nd turn: Attack"
 	done
 
 HyperBeamDescription:
 GigaImpactDescription:
-	text "1st turn: Attack"
-	next "2nd turn: Rest"
+	text "1st turn: Attack 2nd turn: Rest"
 	done
 
 DigDescription:
-	text "1st turn: Burrow"
-	next "2nd turn: Attack"
+	text "1st turn: Burrow 2nd turn:"
+	next "Attack"
 	done
 
 AcrobaticsDescription:
-	text "Damage doubles if"
-	next "user has no item."
+	text "Damage doubles if user has no"
+	next "item."
 	done
 
 HexDescription:
-	text "Damage doubles if"
-	next "foe has status."
+	text "Damage doubles if foe has"
+	next "status."
 	done
 
 AvalancheDescription:
-	text "Damage doubles if"
-	next "user is hit first."
+	text "Damage doubles if user is hit"
+	next "first."
 	done
 
 VenoshockDescription:
-	text "Damage doubles if"
-	next "foe is poisoned."
+	text "Damage doubles if foe is"
+	next "poisoned."
 	done
 
 RainDanceDescription:
-	text "Boosts Water-type"
-	next "moves for 5 turns."
+	text "Boosts Water-type moves for 5"
+	next "turns."
 	done
 
 SunnyDayDescription:
-	text "Boosts Fire-type"
-	next "moves for 5 turns."
+	text "Boosts Fire-type moves for 5"
+	next "turns."
 	done
 
 SandstormDescription:
 HailDescription:
-	text "Inflicts damage"
-	next "every turn."
+	text "Inflicts damage every turn."
 	done
 
 UTurnDescription:
 VoltSwitchDescription:
-	text "Switches out after"
-	next "making its attack."
+	text "Switches out after making its"
+	next "attack."
 	done
 
 FirePunchDescription:
-	text "A fiery punch. May"
-	next "cause a burn."
+	text "A fiery punch. May cause a burn."
 	done
 
 IcePunchDescription:
-	text "An icy punch. May"
-	next "cause freezing."
+	text "An icy punch. May cause"
+	next "freezing."
 	done
 
 ThunderpunchDescription:
-	text "An electric punch."
-	next "It may paralyze."
+	text "An electric punch. It may"
+	next "paralyze."
 	done
 
 CounterDescription:
-	text "Returns a physical"
-	next "attack double."
+	text "Returns a physical attack"
+	next "double."
 	done
 
 MirrorCoatDescription:
-	text "Returns a special"
-	next "attack double."
+	text "Returns a special attack double."
 	done
 
 SpikesDescription:
-	text "Hurts foes when"
-	next "they switch in."
+	text "Hurts foes when they switch in."
 	done
 
 ToxicSpikesDescription:
-	text "Poisons foes when"
-	next "they switch in."
+	text "Poisons foes when they switch"
+	next "in."
 	done
 
 QuickAttackDescription:
-	text "Lets the user get"
-	next "in the first hit."
+	text "Lets the user get in the first"
+	next "hit."
 	done
 
 AquaJetDescription:
-	text "A speedy lunge."
-	next "Always goes first."
+	text "A speedy lunge. Always goes"
+	next "first."
 	done
 
 IceShardDescription:
-	text "Hurls icy shards."
-	next "Always goes first."
+	text "Hurls icy shards. Always goes"
+	next "first."
 	done
 
 MachPunchDescription:
-	text "A fast punch that"
-	next "always goes first."
+	text "A fast punch that always goes"
+	next "first."
 	done
 
 BulletPunchDescription:
-	text "A tough punch that"
-	next "always goes first."
+	text "A tough punch that always goes"
+	next "first."
 	done
 
 ExtremespeedDescription:
-	text "A powerful first-"
-	next "strike attack."
+	text "A powerful first-strike attack."
 	done
 
 ScratchDescription:
-	text "Scratches with"
-	next "sharp claws."
+	text "Scratches with sharp claws."
 	done
 
 PeckDescription:
-	text "Jabs the foe with"
-	next "a beak, etc."
+	text "Jabs the foe with a beak, etc."
 	done
 
 VineWhipDescription:
-	text "Whips the foe with"
-	next "slender vines."
+	text "Whips the foe with slender"
+	next "vines."
 	done
 
 DragonClawDescription:
-	text "Slashes the foe"
-	next "with sharp claws."
+	text "Slashes the foe with sharp"
+	next "claws."
 	done
 
 CutDescription:
-	text "Cuts using claws,"
-	next "scythes, etc."
+	text "Cuts using claws, scythes, etc."
 	done
 
 if DEF(FAITHFUL)
 XScissorDescription:
-	text "Slashes foe with"
-	next "scythes or claws."
+	text "Slashes foe with scythes or"
+	next "claws."
 	done
 endc
 
 GustDescription:
-	text "Whips up a strong"
-	next "gust of wind."
+	text "Whips up a strong gust of wind."
 	done
 
 WingAttackDescription:
-	text "Strikes the foe"
-	next "with wings."
+	text "Strikes the foe with wings."
 	done
 
 TackleDescription:
-	text "A full-body charge"
-	next "attack."
+	text "A full-body charge attack."
 	done
 
 HornAttackDescription:
-	text "An attack using a"
-	next "horn to jab."
+	text "An attack using a horn to jab."
 	done
 
 DoubleKickDescription:
-	text "A double kicking"
-	next "attack."
+	text "A double kicking attack."
 	done
 
 PayDayDescription:
-	text "Throws coins. Gets"
-	next "them back later."
+	text "Throws coins. Gets them back"
+	next "later."
 	done
 
 SuckerPunchDescription:
-	text "Attacks before the"
-	next "foe does."
+	text "Attacks before the foe does."
 	done
 
 DazzlingleamDescription:
-	text "Dazzles with a"
-	next "powerful flash."
+	text "Dazzles with a powerful flash."
 	done
 
 RoarDescription:
-	text "Scares wild foes"
-	next "to end battle."
+	text "Scares wild foes to end battle."
 	done
 
 DisableDescription:
-	text "Disables the foe's"
-	next "most recent move."
+	text "Disables the foe's most recent"
+	next "move."
 	done
 
 WaterGunDescription:
-	text "Squirts water to"
-	next "attack."
+	text "Squirts water to attack."
 	done
 
 SurfDescription:
-	text "A strong Water-"
-	next "type attack."
+	text "A strong Water-type attack."
 	done
 
 HydroPumpDescription:
-	text "A powerful Water-"
-	next "type attack."
+	text "A powerful Water-type attack."
 	done
 
 DrillPeckDescription:
-	text "A strong, spin-"
-	next "ning-peck attack."
+	text "A strong, spinning-peck attack."
 	done
 
 StrengthDescription:
-	text "A powerful physi-"
-	next "cal attack."
+	text "A powerful physical attack."
 	done
 
 LeechSeedDescription:
-	text "Steals HP from the"
-	next "foe on every turn."
+	text "Steals HP from the foe on every"
+	next "turn."
 	done
 
 RockThrowDescription:
-	text "Drops rocks on the"
-	next "enemy."
+	text "Drops rocks on the enemy."
 	done
 
 EarthquakeDescription:
-	text "Tough but useless"
-	next "vs. flying foes."
+	text "Tough but useless vs. flying"
+	next "foes."
 	done
 
 RageDescription:
-	text "Raises Attack if"
-	next "the user is hit."
+	text "Raises Attack if the user is hit."
 	done
 
 TeleportDescription:
-	text "A move for fleeing"
-	next "from battle."
+	text "A move for fleeing from battle."
 	done
 
 DragonPulseDescription:
-	text "Attacks foe with"
-	next "a shock wave."
+	text "Attacks foe with a shock wave."
 	done
 
 AquaTailDescription:
-	text "Swings tail like a"
-	next "wave in a storm."
+	text "Swings tail like a wave in a"
+	next "storm."
 	done
 
 MetronomeDescription:
-	text "Randomly uses any"
-	next "#mon move."
+	text "Randomly uses any #mon"
+	next "move."
 	done
 
 SkillSwapDescription:
-	text "Swaps abilities"
-	next "with the foe."
+	text "Swaps abilities with the foe."
 	done
 
 HiJumpKickDescription:
-	text "May miss and hurt"
-	next "the user."
+	text "May miss and hurt the user."
 	done
 
 DreamEaterDescription:
-	text "Steals HP from a"
-	next "sleeping victim."
+	text "Steals HP from a sleeping"
+	next "victim."
 	done
 
 TransformDescription:
-	text "The user assumes"
-	next "the foe's guise."
+	text "The user assumes the foe's"
+	next "guise."
 	done
 
 SplashDescription:
-	text "Has no effect"
-	next "whatsoever."
+	text "Has no effect whatsoever."
 	done
 
 BonemerangDescription:
-	text "An attack that"
-	next "strikes twice."
+	text "An attack that strikes twice."
 	done
 
 RestDescription:
-	text "Sleep for 2 turns"
-	next "to fully recover."
+	text "Sleep for 2 turns to fully"
+	next "recover."
 	done
 
 ConversionDescription:
-	text "Change user's type"
-	next "to a move's type."
+	text "Change user's type to a move's"
+	next "type."
 	done
 
 TriAttackDescription:
-	text "Fires three kinds"
-	next "of beams at once."
+	text "Fires three kinds of beams at"
+	next "once."
 	done
 
 SuperFangDescription:
-	text "Cuts the foe's HP"
-	next "by 1/2."
+	text "Cuts the foe's HP by 1/2."
 	done
 
 SubstituteDescription:
-	text "Makes a decoy with"
-	next "1/4 user's max HP."
+	text "Makes a decoy with 1/4 user's"
+	next "max HP."
 	done
 
 StruggleDescription:
-	text "Used only if all"
-	next "PP are exhausted."
+	text "Used only if all PP are"
+	next "exhausted."
 	done
 
 SketchDescription:
-	text "Copies the foe's"
-	next "move permanently."
+	text "Copies the foe's move"
+	next "permanently."
 	done
 
 ThiefDescription:
-	text "An attack that may"
-	next "steal a held item."
+	text "An attack that may steal a held"
+	next "item."
 	done
 
 FacadeDescription:
-	text "Double damage with"
-	next "Psn, Brn, or Prz."
+	text "Double damage with Psn, Brn, or"
+	next "Prz."
 	done
 
 HyperVoiceDescription:
-	text "Attack the foe"
-	next "with sound waves."
+	text "Attack the foe with sound"
+	next "waves."
 	done
 
 CurseDescription:
-	text "Works differently"
-	next "for Ghost-types."
+	text "Works differently for"
+	next "Ghost-types."
 	done
 
 ReversalDescription:
-	text "Stronger if the"
-	next "user's HP is low."
+	text "Stronger if the user's HP is low."
 	done
 
 SeedBombDescription:
-	text "Slams a barrage of"
-	next "seeds at the foe."
+	text "Slams a barrage of seeds at the"
+	next "foe."
 	done
 
 ProtectDescription:
-	text "Foils attack that"
-	next "turn. It may fail."
+	text "Foils attack that turn. It may"
+	next "fail."
 	done
 
 BellyDrumDescription:
-	text "Sacrifices HP to"
-	next "maximize Attack."
+	text "Sacrifices HP to maximize"
+	next "Attack."
 	done
 
 ForesightDescription:
-	text "Negates foe's eva-"
-	next "sion and immunity."
+	text "Negates foe's evasion and"
+	next "immunity."
 	done
 
 DestinyBondDescription:
-	text "The foe faints if"
-	next "the user does."
+	text "The foe faints if the user does."
 	done
 
 PerishSongDescription:
-	text "Both user and foe"
-	next "faint in 3 turns."
+	text "Both user and foe faint in 3"
+	next "turns."
 	done
 
 PowerGemDescription:
-	text "Attacks with a ray"
-	next "of gem-like light."
+	text "Attacks with a ray of gem-like"
+	next "light."
 	done
 
 RolloutDescription:
-	text "Attacks 5 turns"
-	next "with rising power."
+	text "Attacks 5 turns with rising"
+	next "power."
 	done
 
 SwaggerDescription:
-	text "Causes confusion"
-	next "but raises Attack."
+	text "Causes confusion but raises"
+	next "Attack."
 	done
 
 ShellSmashDescription:
-	text "Lowers defenses,"
-	next "raises offenses."
+	text "Lowers defenses, raises"
+	next "offenses."
 	done
 
 BugBiteDescription:
-	text "Bites the foe and"
-	next "eats a held Berry."
+	text "Bites the foe and eats a held"
+	next "Berry."
 	done
 
 MeanLookDescription:
-	text "Prevents fleeing"
-	next "or switching."
+	text "Prevents fleeing or switching."
 	done
 
 AttractDescription:
-	text "Makes the opposite"
-	next "gender infatuated."
+	text "Makes the opposite gender"
+	next "infatuated."
 	done
 
 SleepTalkDescription:
-	text "Randomly attacks"
-	next "while asleep."
+	text "Randomly attacks while asleep."
 	done
 
 HealBellDescription:
-	text "Eliminates all"
-	next "status problems."
+	text "Eliminates all status problems."
 	done
 
 ReturnDescription:
-	text "An attack that is"
-	next "based on loyalty."
+	text "An attack that is based on"
+	next "loyalty."
 	done
 
 PsystrikeDescription:
-	text "A wave that does"
-	next "physical damage."
+	text "A wave that does physical"
+	next "damage."
 	done
 
 PainSplitDescription:
-	text "Adds user & foe's"
-	next "HPs. Shares total."
+	text "Adds user & foe's HPs. Shares"
+	next "total."
 	done
 
 MagnitudeDescription:
-	text "A Ground attack"
-	next "with random power."
+	text "A Ground attack with random"
+	next "power."
 	done
 
 MegahornDescription:
-	text "A powerful charge"
-	next "attack."
+	text "A powerful charge attack."
 	done
 
 PowerWhipDescription:
-	text "A violent lash"
-	next "attack."
+	text "A violent lash attack."
 	done
 
 DragonbreathDescription:
-	text "A strong breath"
-	next "attack."
+	text "A strong breath attack."
 	done
 
 BatonPassDescription:
-	text "Switches while"
-	next "keeping effects."
+	text "Switches while keeping effects."
 	done
 
 EncoreDescription:
-	text "Makes the foe re-"
-	next "peat 2-6 times."
+	text "Makes the foe repeat 2-6 times."
 	done
 
 PursuitDescription:
-	text "Heavily strikes"
-	next "switching #mon."
+	text "Heavily strikes switching"
+	next "#mon."
 	done
 
 RapidSpinDescription:
-	text "A high-speed"
-	next "spinning attack."
+	text "A high-speed spinning attack."
 	done
 
 HealingLightDescription:
-	text "Restores HP based"
-	next "on weather."
+	text "Restores HP based on weather."
 	done
 
 KnockOffDescription:
-	text "Slaps down the"
-	next "foe's held item."
+	text "Slaps down the foe's held item."
 	done
 
 HiddenPowerDescription:
-	text "The type varies"
-	next "with the #mon."
+	text "The type varies with the"
+	next "#mon."
 	done
 
 FutureSightDescription:
-	text "An attack that"
-	next "hits on 3rd turn."
+	text "An attack that hits on 3rd turn."
 	done
 
 GyroBallDescription:
-	text "Does more damage"
-	next "at lower speed."
+	text "Does more damage at lower"
+	next "speed."
 	done
 
 TrickDescription:
-	text "Swaps held items"
-	next "with the foe."
+	text "Swaps held items with the foe."
 	done

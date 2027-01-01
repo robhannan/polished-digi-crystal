@@ -17,7 +17,7 @@ TMHM_PocketLoop:
 	call TMHM_DisplayPocketItems
 	ld a, 2
 	ld [w2DMenuCursorInitY], a
-	ld a, 7
+	ld a, NARROW_LIST_X
 	ld [w2DMenuCursorInitX], a
 	ld a, 1
 	ld [w2DMenuNumCols], a
@@ -76,9 +76,7 @@ TMHM_JoypadLoop:
 	ret nz
 TMHM_ShowTMMoveDescription:
 	call TMHM_GetCurrentTMHM
-	hlcoord 0, 12
-	lb bc, 4, SCREEN_WIDTH - 2
-	call Textbox
+	farcall StartDescriptionBox
 	ld a, [wCurTMHM]
 	cp NUM_TMS + NUM_HMS + 1
 	jr nc, .Cancel
@@ -94,6 +92,7 @@ TMHM_ShowTMMoveDescription:
 	jr TMHM_JoypadLoop
 
 .Cancel:
+	farcall ClearDescription
 	farcall ClearTMHMIcon
 	jr TMHM_JoypadLoop
 
@@ -217,14 +216,13 @@ TMHM_DisplayPocketItems:
 .okay
 	farcall GetTMHMMove
 	ld a, [wTempTMHM]
-	ld [wPutativeTMHMMove], a
-	call GetMoveName
+	ld e, a
 	pop hl
-	ld bc, 3
-	add hl, bc
-	push hl
-	rst PlaceString
-	pop hl
+	inc hl
+	inc hl
+	inc hl
+	ld d, NARROW_LIST_MOVE
+	farcall PlaceNarrowListName
 	pop bc
 	pop de
 	pop hl
@@ -234,17 +232,10 @@ TMHM_DisplayPocketItems:
 
 .NotTMHM:
 	call TMHMPocket_GetCurrentLineCoord
-	inc hl
-	inc hl
-	inc hl
-	push de
-	ld de, TMHM_String_Cancel
-	rst PlaceString
-	pop de
-	ret
+	jr TMHM_PlaceCancel
 
 TMHMPocket_GetCurrentLineCoord:
-	hlcoord 5, 0
+	hlcoord NARROW_LIST_X + 1, 0
 	ld bc, 2 * SCREEN_WIDTH
 	ld a, 6
 	sub d
@@ -255,9 +246,6 @@ TMHMPocket_GetCurrentLineCoord:
 	dec e
 	jr nz, .loop
 	ret
-
-TMHM_String_Cancel:
-	db "Cancel@"
 
 TMHM_GetCurrentPocketPosition:
 	ld a, [wTMHMPocketScrollPosition]
@@ -278,10 +266,11 @@ TMHM_GetCurrentPocketPosition:
 	ret
 
 Tutorial_TMHMPocket:
-	hlcoord 9, 3
+	hlcoord NARROW_LIST_X + 1, 3
+TMHM_PlaceCancel:
 	push de
-	ld de, TMHM_String_Cancel
-	rst PlaceString
+	lb de, NARROW_LIST_ITEM, -1
+	farcall PlaceNarrowListName
 	pop de
 	ret
 
@@ -345,8 +334,7 @@ PrintMoveDesc:
 	ld d, h
 	ld e, l
 	pop hl
-	rst PlaceString
-	ret
+	jmp PlaceNarrowDescription
 
 ; input: a = move ID
 PrintMoveDescInBattle:

@@ -22,6 +22,49 @@ DEF TEXTBOX_INNERY EQU TEXTBOX_Y + 2
 DEF NARROW_TEXT_TILE        EQU $bd ; to $e0
 DEF NARROW_PIC_TEXT_TILE    EQU $d1 ; to $f4, above the animation frames of any Pokémon
 DEF NARROW_PC_TEXT_TILE     EQU $45 ; to $68, in the block below $80
+; wNarrowTextEnabled values
+	const_def 1
+	const NARROW_LETTERS ; draw every letter on the message box lines at once
+	const NARROW_CELLS   ; draw whole strings before showing them in narrow cells
+
+DEF NARROW_SUMMARY_TILE EQU $d1 ; to $f4, for descriptions on the summary screen
+
+; The cursor of a list is right beside the picture, and names go from there to the
+; edge of the screen.
+DEF NARROW_LIST_X EQU 5
+DEF NARROW_LIST_NAME_TILES EQU SCREEN_WIDTH - NARROW_LIST_X - 1
+DEF NARROW_LIST_MOVE_CELLS EQU NARROW_LIST_NAME_TILES - 3 ; these come after a number
+DEF NARROW_LIST_NAME_ENTRY EQU 3 ; size of an entry of wNarrowListNames
+DEF MAX_NARROW_LIST_NAMES EQU 6 ; one more than the longest list has on screen
+
+; For the names of four moves during a battle, or when using an item on one of them.
+; These are bank 1 tiles that moving pictures have while they play.
+DEF NARROW_MOVE_TILE EQU $41 ; to $6c
+DEF NARROW_MOVE_CELLS EQU 11
+
+; For the party menu. Names are in bank 1 and end where the HP starts, and "Cancel"
+; can come after any number of them. The labels are in engine/pokemon/party_menu.asm.
+DEF PARTY_NAME_TILE EQU $10 ; to $57
+DEF PARTY_NAME_CELLS EQU 12
+DEF PARTY_HP_TILE EQU $10 ; to $2d
+DEF PARTY_HP_CELLS EQU 5
+DEF PARTY_CANCEL_TILE EQU PARTY_HP_TILE + 6 * PARTY_HP_CELLS
+DEF PARTY_CANCEL_CELLS EQU 4
+DEF PARTY_LABEL_TILE EQU PARTY_CANCEL_TILE + PARTY_CANCEL_CELLS ; to $47
+
+; For the label at the top of a shop
+DEF MART_LABEL_TILE EQU $6d
+DEF MART_LABEL_TILES EQU 5
+
+; Kinds of names in wNarrowListNames
+	const_def
+	const NARROW_LIST_ITEM
+	const NARROW_LIST_KEY_ITEM
+	const NARROW_LIST_EXP_CANDY
+	const NARROW_LIST_TMHM
+	const NARROW_LIST_MOVE
+DEF NUM_NARROW_LIST_KINDS EQU const_value
+
 DEF NARROW_LINE_LENGTH      EQU TEXTBOX_INNERW * 8 / 3 ; most letters are at least 3 pixels wide
 
 ; see gfx/frames/*.png

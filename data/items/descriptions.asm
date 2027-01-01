@@ -308,375 +308,320 @@ ExpCandyDescriptions:
 	assert_table_length NUM_CANDIES
 
 PokeBallDesc:
-	text "An item for catch-"
-	next "ing #mon."
+	text "An item for catching #mon."
 	done
 
 GreatBallDesc:
-	text "A Ball with a de-"
-	next "cent success rate."
+	text "A Ball with a decent success"
+	next "rate."
 	done
 
 UltraBallDesc:
-	text "A Ball with a high"
-	next "rate of success."
+	text "A Ball with a high rate of"
+	next "success."
 	done
 
 MasterBallDesc:
-	text "The best Ball. It"
-	next "never misses."
+	text "The best Ball. It never misses."
 	done
 
 SafariBallDesc:
-	text "The Safari Game"
-	next "Ball."
+	text "The Safari Game Ball."
 	done
 
 LevelBallDesc:
-	text "A Ball for lower-"
-	next "level #mon."
+	text "A Ball for lowerlevel #mon."
 	done
 
 LureBallDesc:
-	text "A Ball for #mon"
-	next "hooked by a Rod."
+	text "A Ball for #mon hooked by a"
+	next "Rod."
 	done
 
 MoonBallDesc:
-	text "A Ball for Moon"
-	next "Stone evolvers."
+	text "A Ball for Moon Stone evolvers."
 	done
 
 FriendBallDesc:
-	text "A Ball that makes"
-	next "#mon friendly."
+	text "A Ball that makes #mon"
+	next "friendly."
 	done
 
 FastBallDesc:
-	text "A Ball for catch-"
-	next "ing fast #mon."
+	text "A Ball for catching fast #mon."
 	done
 
 HeavyBallDesc:
-	text "A Ball for catch-"
-	next "ing heavy #mon."
+	text "A Ball for catching heavy"
+	next "#mon."
 	done
 
 LoveBallDesc:
-	text "A Ball for the"
-	next "opposite gender."
+	text "A Ball for the opposite gender."
 	done
 
 AbilityPatchDesc:
-	text "Switches to a"
-	next "rare ability."
+	text "Switches to a rare ability."
 	done
 
 RepeatBallDesc:
-	text "A Ball for #mon"
-	next "caught before."
+	text "A Ball for #mon caught before."
 	done
 
 TimerBallDesc:
-	text "A Ball for late"
-	next "in a battle."
+	text "A Ball for late in a battle."
 	done
 
 NestBallDesc:
-	text "A Ball for weaker"
-	next "#mon."
+	text "A Ball for weaker #mon."
 	done
 
 NetBallDesc:
-	text "A Ball for Water"
-	next "or Bug #mon."
+	text "A Ball for Water or Bug #mon."
 	done
 
 DiveBallDesc:
-	text "A Ball for under-"
-	next "water #mon."
+	text "A Ball for underwater #mon."
 	done
 
 LuxuryBallDesc:
-	text "A cozy Ball to"
-	next "befriend #mon."
+	text "A cozy Ball to befriend #mon."
 	done
 
 HealBallDesc:
-	text "A remedial Ball to"
-	next "heal #mon."
+	text "A remedial Ball to heal #mon."
 	done
 
 QuickBallDesc:
-	text "A Ball for early"
-	next "in a battle."
+	text "A Ball for early in a battle."
 	done
 
 DuskBallDesc:
-	text "A Ball for night-"
-	next "time or caves."
+	text "A Ball for nighttime or caves."
 	done
 
 DreamBallDesc:
-	text "A Ball for sleep-"
-	next "ing #mon."
+	text "A Ball for sleeping #mon."
 	done
 
 PremierBallDesc:
-	text "A rare commemor-"
-	next "ative Ball."
+	text "A rare commemorative Ball."
 	done
 
 CherishBallDesc:
-	text "A quite rare com-"
-	next "memorative Ball."
+	text "A quite rare commemorative Ball."
 	done
 
 PotionDesc:
-	text "Restores #mon"
-	next "HP by 20."
+	text "Restores #mon HP by 20."
 	done
 
 SuperPotionDesc:
-	text "Restores #mon"
-	next "HP by 60."
+	text "Restores #mon HP by 60."
 	done
 
 HyperPotionDesc:
-	text "Restores #mon"
-	next "HP by 120."
+	text "Restores #mon HP by 120."
 	done
 
 MaxPotionDesc:
-	text "Fully restores"
-	next "#mon HP."
+	text "Fully restores #mon HP."
 	done
 
 AntidoteDesc:
-	text "Cures poisoned"
-	next "#mon."
+	text "Cures poisoned #mon."
 	done
 
 BurnHealDesc:
-	text "Heals burned"
-	next "#mon."
+	text "Heals burned #mon."
 	done
 
 ParalyzeHealDesc:
-	text "Heals paralyzed"
-	next "#mon."
+	text "Heals paralyzed #mon."
 	done
 
 AwakeningDesc:
-	text "Awakens sleeping"
-	next "#mon."
+	text "Awakens sleeping #mon."
 	done
 
 IceHealDesc:
-	text "Defrosts frozen"
-	next "#mon."
+	text "Defrosts frozen #mon."
 	done
 
 FullHealDesc:
 RageCandyBarDesc:
 PewterCrunchDesc:
-	text "Eliminates all"
-	next "status problems."
+	text "Eliminates all status problems."
 	done
 
 FullRestoreDesc:
-	text "Fully restores HP"
-	next "& status."
+	text "Fully restores HP & status."
 	done
 
 ReviveDesc:
-	text "Restores a fainted"
-	next "#mon to 1/2 HP."
+	text "Restores a fainted #mon to"
+	next "1/2 HP."
 	done
 
 MaxReviveDesc:
-	text "Fully restores a"
-	next "fainted #mon."
+	text "Fully restores a fainted #mon."
 	done
 
 EtherDesc:
-	text "Restores PP of one"
-	next "move by 10."
+	text "Restores PP of one move by 10."
 	done
 
 MaxEtherDesc:
-	text "Fully restores PP"
-	next "of one move."
+	text "Fully restores PP of one move."
 	done
 
 ElixirDesc:
-	text "Restores PP of all"
-	next "moves by 10."
+	text "Restores PP of all moves by 10."
 	done
 
 MaxElixirDesc:
-	text "Fully restores the"
-	next "PP of one #mon."
+	text "Fully restores the PP of one"
+	next "#mon."
 	done
 
 HPUpDesc:
-	text "Raises the HP of"
-	next "one #mon."
+	text "Raises the HP of one #mon."
 	done
 
 ProteinDesc:
-	text "Raises Attack of"
-	next "one #mon."
+	text "Raises Attack of one #mon."
 	done
 
 IronDesc:
-	text "Raises Defense of"
-	next "one #mon."
+	text "Raises Defense of one #mon."
 	done
 
 CarbosDesc:
-	text "Raises Speed of"
-	next "one #mon."
+	text "Raises Speed of one #mon."
 	done
 
 CalciumDesc:
-	text "Raises Sp.Atk of"
-	next "one #mon."
+	text "Raises Sp.Atk of one #mon."
 	done
 
 ZincDesc:
-	text "Raises Sp.Def of"
-	next "one #mon."
+	text "Raises Sp.Def of one #mon."
 	done
 
 RareCandyDesc:
-	text "Raises level of a"
-	next "#mon by one."
+	text "Raises level of a #mon by"
+	next "one."
 	done
 
 PPUpDesc:
-	text "Raises max PP of"
-	next "a selected move."
+	text "Raises max PP of a selected"
+	next "move."
 	done
 
 PPMaxDesc:
-	text "Maximizes PP of"
-	next "a selected move."
+	text "Maximizes PP of a selected"
+	next "move."
 	done
 
 FreshWaterDesc:
-	text "Restores #mon"
-	next "HP by 30."
+	text "Restores #mon HP by 30."
 	done
 
 SodaPopDesc:
-	text "Restores #mon"
-	next "HP by 50."
+	text "Restores #mon HP by 50."
 	done
 
 LemonadeDesc:
-	text "Restores #mon"
-	next "HP by 70."
+	text "Restores #mon HP by 70."
 	done
 
 MoomooMilkDesc:
-	text "Restores #mon"
-	next "HP by 100."
+	text "Restores #mon HP by 100."
 	done
 
 SacredAshDesc:
-	text "Fully revives all"
-	next "fainted #mon."
+	text "Fully revives all fainted"
+	next "#mon."
 	done
 
 EnergyPowderDesc:
-	text "Restores #mon"
-	next "HP by 60. Bitter."
+	text "Restores #mon HP by 60."
+	next "Bitter."
 	done
 
 EnergyRootDesc:
-	text "Restores #mon"
-	next "HP by 120. Bitter."
+	text "Restores #mon HP by 120."
+	next "Bitter."
 	done
 
 HealPowderDesc:
-	text "Cures all status"
-	next "problems. Bitter."
+	text "Cures all status problems."
+	next "Bitter."
 	done
 
 RevivalHerbDesc:
-	text "Revives fainted"
-	next "#mon. Bitter."
+	text "Revives fainted #mon. Bitter."
 	done
 
 XAttackDesc:
-	text "Raises Attack."
-	next "(1 battle)"
+	text "Raises Attack. (1 battle)"
 	done
 
 XDefendDesc:
-	text "Raises Defense."
-	next "(1 battle)"
+	text "Raises Defense. (1 battle)"
 	done
 
 XSpeedDesc:
-	text "Raises Speed."
-	next "(1 battle)"
+	text "Raises Speed. (1 battle)"
 	done
 
 XSpAtkDesc:
-	text "Raises Sp.Atk."
-	next "(1 battle)"
+	text "Raises Sp.Atk. (1 battle)"
 	done
 
 XSpDefDesc:
-	text "Raises Sp.Def."
-	next "(1 battle)"
+	text "Raises Sp.Def. (1 battle)"
 	done
 
 DireHitDesc:
-	text "Ups critical hit"
-	next "ratio. (1 battle)"
+	text "Ups critical hit ratio. (1 battle)"
 	done
 
 GuardSpecDesc:
-	text "Prevents stat"
-	next "drops. (1 battle)"
+	text "Prevents stat drops. (1 battle)"
 	done
 
 XAccuracyDesc:
-	text "Raises accuracy."
-	next "(1 battle)"
+	text "Raises accuracy. (1 battle)"
 	done
 
 RepelDesc:
-	text "Repels weak #-"
-	next "mon for 100 steps."
+	text "Repels weak #mon for 100"
+	next "steps."
 	done
 
 SuperRepelDesc:
-	text "Repels weak #-"
-	next "mon for 200 steps."
+	text "Repels weak #mon for 200"
+	next "steps."
 	done
 
 MaxRepelDesc:
-	text "Repels weak #-"
-	next "mon for 250 steps."
+	text "Repels weak #mon for 250"
+	next "steps."
 	done
 
 EscapeRopeDesc:
-	text "Use for escaping"
-	next "from caves, etc."
+	text "Use for escaping from caves,"
+	next "etc."
 	done
 
 PokeDollDesc:
-	text "Use to escape from"
-	next "a wild #mon."
+	text "Use to escape from a wild"
+	next "#mon."
 	done
 
 AbilityCapDesc:
-	text "Switches a #-"
-	next "mon's ability."
+	text "Switches a #mon's ability."
 	done
 
 SincerityDigimentalDesc:
@@ -689,881 +634,785 @@ KnowledgeDigimentalDesc:
 LightDigimentalDesc:
 MiraclesDigimentalDesc:
 FateDigimentalDesc:
-	text "A Digimental that"
-	next "evolves #mon."
+	text "A Digimental that evolves"
+	next "#mon."
 	done
 
 LinkingCordDesc:
-	text "Evolves certain"
-	next "kinds of #mon."
+	text "Evolves certain kinds of"
+	next "#mon."
 	done
 
 EverstoneDesc:
-	text "Stops evolution."
-	next "(Hold)"
+	text "Stops evolution. (Hold)"
 	done
 
 ExpShareDesc:
-	text "Shares battle Exp."
-	next "Points. (Hold)"
+	text "Shares battle Exp. Points. (Hold)"
 	done
 
 CheriBerryDesc:
-	text "A self-cure for"
-	next "paralysis. (Hold)"
+	text "A self-cure for paralysis. (Hold)"
 	done
 
 ChestoBerryDesc:
-	text "A self-awakening"
-	next "for sleep. (Hold)"
+	text "A self-awakening for sleep."
+	next "(Hold)"
 	done
 
 PechaBerryDesc:
-	text "A self-cure for"
-	next "poison. (Hold)"
+	text "A self-cure for poison. (Hold)"
 	done
 
 RawstBerryDesc:
-	text "A self-heal for a"
-	next "burn. (Hold)"
+	text "A self-heal for a burn. (Hold)"
 	done
 
 AspearBerryDesc:
-	text "A self-cure for"
-	next "freezing. (Hold)"
+	text "A self-cure for freezing. (Hold)"
 	done
 
 LeppaBerryDesc:
-	text "A self-restore"
-	next "item. (10<BOLDP><BOLDP>, Hold)"
+	text "A self-restore item. (10<BOLDP><BOLDP>, Hold)"
 	done
 
 OranBerryDesc:
-	text "A self-restore"
-	next "item. (10HP, Hold)"
+	text "A self-restore item. (10HP, Hold)"
 	done
 
 PersimBerryDesc:
-	text "A self-cure for"
-	next "confusion. (Hold)"
+	text "A self-cure for confusion. (Hold)"
 	done
 
 LumBerryDesc:
-	text "Cures all status"
-	next "problems. (Hold)"
+	text "Cures all status problems."
+	next "(Hold)"
 	done
 
 SitrusBerryDesc:
-	text "Self-restore item."
-	next "(1/4 max HP, Hold)"
+	text "Self-restore item. (1/4 max HP,"
+	next "Hold)"
 	done
 
 FigyBerryDesc:
-	text "Self-restore item."
-	next "(1/3 max HP, Hold)"
+	text "Self-restore item. (1/3 max HP,"
+	next "Hold)"
 	done
 
 PomegBerryDesc:
-	text "Raises friendship"
-	next "but lowers HP."
+	text "Raises friendship but lowers HP."
 	done
 
 KelpsyBerryDesc:
-	text "Raises friendship"
-	next "but lowers Attack."
+	text "Raises friendship but lowers"
+	next "Attack."
 	done
 
 QualotBerryDesc:
-	text "Raises friendship,"
-	next "lowers Defense."
+	text "Raises friendship, lowers"
+	next "Defense."
 	done
 
 HondewBerryDesc:
-	text "Raises friendship"
-	next "but lowers Sp.Atk."
+	text "Raises friendship but lowers"
+	next "Sp.Atk."
 	done
 
 GrepaBerryDesc:
-	text "Raises friendship"
-	next "but lowers Sp.Def."
+	text "Raises friendship but lowers"
+	next "Sp.Def."
 	done
 
 TamatoBerryDesc:
-	text "Raises friendship"
-	next "but lowers Speed."
+	text "Raises friendship but lowers"
+	next "Speed."
 	done
 
 LiechiBerryDesc:
-	text "Raises Attack in"
-	next "a pinch."
+	text "Raises Attack in a pinch."
 	done
 
 GanlonBerryDesc:
-	text "Raises Defense in"
-	next "a pinch."
+	text "Raises Defense in a pinch."
 	done
 
 SalacBerryDesc:
-	text "Raises Speed in"
-	next "a pinch."
+	text "Raises Speed in a pinch."
 	done
 
 PetayaBerryDesc:
-	text "Raises Sp.Atk in"
-	next "a pinch."
+	text "Raises Sp.Atk in a pinch."
 	done
 
 ApicotBerryDesc:
-	text "Raises Sp.Def in"
-	next "a pinch."
+	text "Raises Sp.Def in a pinch."
 	done
 
 LansatBerryDesc:
-	text "Ups critical hit"
-	next "ratio in a pinch."
+	text "Ups critical hit ratio in a pinch."
 	done
 
 StarfBerryDesc:
-	text "Ups a random stat"
-	next "in a pinch."
+	text "Ups a random stat in a pinch."
 	done
 
 EnigmaBerryDesc:
-	text "Restores HP on su-"
-	next "per-effective hit."
+	text "Restores HP on super-effective"
+	next "hit."
 	done
 
 CustapBerryDesc:
-	text "Moves first in"
-	next "a pinch."
+	text "Moves first in a pinch."
 	done
 
 JabocaBerryDesc:
-	text "Damages foe on"
-	next "a physical hit."
+	text "Damages foe on a physical hit."
 	done
 
 RowapBerryDesc:
-	text "Damages foe on"
-	next "a special hit."
+	text "Damages foe on a special hit."
 	done
 
 KeeBerryDesc:
-	text "Raises Defense on"
-	next "a physical hit."
+	text "Raises Defense on a physical"
+	next "hit."
 	done
 
 MarangaBerryDesc:
-	text "Raises Sp.Def on"
-	next "a special hit."
+	text "Raises Sp.Def on a special hit."
 	done
 
 BerryJuiceDesc:
-	text "A self-restore"
-	next "item. (20HP, Hold)"
+	text "A self-restore item. (20HP, Hold)"
 	done
 
 SilkScarfDesc:
-	text "Powers up Normal-"
-	next "type moves. (Hold)"
+	text "Powers up Normal-type moves."
+	next "(Hold)"
 	done
 
 BlackBeltDesc:
-	text "Boosts Fighting-"
-	next "type moves. (Hold)"
+	text "Boosts Fighting-type moves."
+	next "(Hold)"
 	done
 
 SharpBeakDesc:
-	text "Powers up Flying-"
-	next "type moves. (Hold)"
+	text "Powers up Flying-type moves."
+	next "(Hold)"
 	done
 
 PoisonBarbDesc:
-	text "Powers up Poison-"
-	next "type moves. (Hold)"
+	text "Powers up Poison-type moves."
+	next "(Hold)"
 	done
 
 SoftSandDesc:
-	text "Powers up Ground-"
-	next "type moves. (Hold)"
+	text "Powers up Ground-type moves."
+	next "(Hold)"
 	done
 
 HardStoneDesc:
-	text "Powers up Rock-"
-	next "type moves. (Hold)"
+	text "Powers up Rock-type moves."
+	next "(Hold)"
 	done
 
 SilverPowderDesc:
-	text "Powers up Bug-type"
-	next "moves. (Hold)"
+	text "Powers up Bug-type moves."
+	next "(Hold)"
 	done
 
 SpellTagDesc:
-	text "Powers up Ghost-"
-	next "type moves. (Hold)"
+	text "Powers up Ghost-type moves."
+	next "(Hold)"
 	done
 
 MetalCoatDesc:
-	text "Powers up Steel-"
-	next "type moves. (Hold)"
+	text "Powers up Steel-type moves."
+	next "(Hold)"
 	done
 
 CharcoalDesc:
-	text "Powers up Fire-"
-	next "type moves. (Hold)"
+	text "Powers up Fire-type moves."
+	next "(Hold)"
 	done
 
 MysticWaterDesc:
-	text "Powers up Water-"
-	next "type moves. (Hold)"
+	text "Powers up Water-type moves."
+	next "(Hold)"
 	done
 
 MiracleSeedDesc:
-	text "Powers up Grass-"
-	next "type moves. (Hold)"
+	text "Powers up Grass-type moves."
+	next "(Hold)"
 	done
 
 MagnetDesc:
-	text "Boosts Electric-"
-	next "type moves. (Hold)"
+	text "Boosts Electric-type moves."
+	next "(Hold)"
 	done
 
 TwistedSpoonDesc:
-	text "Powers up Psychic-"
-	next "type moves. (Hold)"
+	text "Powers up Psychic-type moves."
+	next "(Hold)"
 	done
 
 NeverMeltIceDesc:
-	text "Powers up Ice-type"
-	next "moves. (Hold)"
+	text "Powers up Ice-type moves."
+	next "(Hold)"
 	done
 
 DragonFangDesc:
-	text "Powers up Dragon-"
-	next "type moves. (Hold)"
+	text "Powers up Dragon-type moves."
+	next "(Hold)"
 	done
 
 BlackGlassesDesc:
-	text "Powers up Dark-"
-	next "type moves. (Hold)"
+	text "Powers up Dark-type moves."
+	next "(Hold)"
 	done
 
 FairyFeatherDesc:
-	text "Powers up Fairy-"
-	next "type moves. (Hold)"
+	text "Powers up Fairy-type moves."
+	next "(Hold)"
 	done
 
 BrightPowderDesc:
-	text "Lowers the foe's"
-	next "accuracy. (Hold)"
+	text "Lowers the foe's accuracy. (Hold)"
 	done
 
 ScopeLensDesc:
 QuickClawDesc:
-	text "Boosts chances of"
-	next "moving 1st. (Hold)"
+	text "Boosts chances of moving 1st."
+	next "(Hold)"
 	done
 
 KingsRockDesc:
 RazorFangDesc:
-	text "May make the foe"
-	next "flinch. (Hold)"
+	text "May make the foe flinch. (Hold)"
 	done
 
 FocusBandDesc:
-	text "May prevent faint-"
-	next "ing. (Hold)"
+	text "May prevent fainting. (Hold)"
 	done
 
 LeftoversDesc:
-	text "Restores HP during"
-	next "battle. (Hold)"
+	text "Restores HP during battle."
+	next "(Hold)"
 	done
 
 LuckyEggDesc:
-	text "Earns extra Exp."
-	next "points. (Hold)"
+	text "Earns extra Exp. points. (Hold)"
 	done
 
 AmuletCoinDesc:
-	text "Doubles monetary"
-	next "earnings. (Hold)"
+	text "Doubles monetary earnings."
+	next "(Hold)"
 	done
 
 CleanseTagDesc:
-	text "Helps repel wild"
-	next "#mon. (Hold)"
+	text "Helps repel wild #mon. (Hold)"
 	done
 
 SmokeBallDesc:
-	text "Escape from wild"
-	next "#mon. (Hold)"
+	text "Escape from wild #mon. (Hold)"
 	done
 
 BerserkGeneDesc:
-	text "Boosts Attack but"
-	next "causes confusion."
+	text "Boosts Attack but causes"
+	next "confusion."
 	done
 
 LightBallDesc:
-	text "Boost Gatomon's"
-	next "Attack and Sp.Atk."
+	text "Boost Gatomon's Attack and"
+	next "Sp.Atk."
 	done
 
 LeekDesc:
-	text "An ordinary leek."
-	next "Sell low."
+	text "An ordinary leek. Sell low."
 	done
 
 ThickClubDesc:
-	text "Boost Hawkmon's and"
-	next "Coelamon's Attack."
+	text "Boost Hawkmon's and Coelamon's"
+	next "Attack."
 	done
 
 LuckyPunchDesc:
-	text "Ups critical hit"
-	next "ratio of Eater."
+	text "Ups critical hit ratio of Eater."
 	done
 
 MetalPowderDesc:
-	text "Raises Defense of"
-	next "Ditto. (Hold)"
+	text "Raises Defense of Ditto. (Hold)"
 	done
 
 QuickPowderDesc:
-	text "Raises Speed of"
-	next "Ditto. (Hold)"
+	text "Raises Speed of Ditto. (Hold)"
 	done
 
 ArmorSuitDesc:
-	text "A suit of armor"
-	next "for some #mon."
+	text "A suit of armor for some"
+	next "#mon."
 	done
 
 AirBalloonDesc:
-	text "Avoids Ground att-"
-	next "acks until popped."
+	text "Avoids Ground attacks until"
+	next "popped."
 	done
 
 AssaultVestDesc:
-	text "Boosts Sp.Def, but"
-	next "bans status moves."
+	text "Boosts Sp.Def, but bans status"
+	next "moves."
 	done
 
 BigRootDesc:
-	text "Powers up draining"
-	next "moves. (Hold)"
+	text "Powers up draining moves. (Hold)"
 	done
 
 BindingBandDesc:
-	text "Powers up trapping"
-	next "moves. (Hold)"
+	text "Powers up trapping moves."
+	next "(Hold)"
 	done
 
 DestinyKnotDesc:
-	text "Infatuates the foe"
-	next "back. (Hold)"
+	text "Infatuates the foe back. (Hold)"
 	done
 
 ExpertBeltDesc:
-	text "Ups super effect-"
-	next "ive moves. (Hold)"
+	text "Ups super effective moves."
+	next "(Hold)"
 	done
 
 FocusSashDesc:
-	text "Endures one OHKO"
-	next "move at full HP."
+	text "Endures one OHKO move at full"
+	next "HP."
 	done
 
 GripClawDesc:
-	text "Extends duration"
-	next "of trapping moves."
+	text "Extends duration of trapping"
+	next "moves."
 	done
 
 LifeOrbDesc:
-	text "Powers up moves"
-	next "with HP. (Hold)"
+	text "Powers up moves with HP. (Hold)"
 	done
 
 LightClayDesc:
-	text "Extends duration"
-	next "of barrier moves."
+	text "Extends duration of barrier"
+	next "moves."
 	done
 
 MetronomeIDesc:
-	text "Powers up moves"
-	next "used again. (Hold)"
+	text "Powers up moves used again."
+	next "(Hold)"
 	done
 
 ProtectPadsDesc:
-	text "Protects from"
-	next "contact effects."
+	text "Protects from contact effects."
 	done
 
 RockyHelmetDesc:
-	text "Damages foe on"
-	next "contact. (Hold)"
+	text "Damages foe on contact. (Hold)"
 	done
 
 SafeGogglesDesc:
-	text "Protects from"
-	next "weather damage."
+	text "Protects from weather damage."
 	done
 
 ShedShellDesc:
-	text "Allows switching"
-	next "out. (Hold)"
+	text "Allows switching out. (Hold)"
 	done
 
 ShellBellDesc:
-	text "Self-restore item."
-	next "(1/8 damage, Hold)"
+	text "Self-restore item. (1/8 damage,"
+	next "Hold)"
 	done
 
 SootheBellDesc:
-	text "Calms and fosters"
-	next "friendship. (Hold)"
+	text "Calms and fosters friendship."
+	next "(Hold)"
 	done
 
 WeakPolicyDesc:
-	text "Super effective"
-	next "hit ups offenses."
+	text "Super effective hit ups"
+	next "offenses."
 	done
 
 WideLensDesc:
-	text "Slightly boosts"
-	next "accuracy. (Hold)"
+	text "Slightly boosts accuracy. (Hold)"
 	done
 
 ZoomLensDesc:
-	text "Boosts accuracy"
-	next "when moving 2nd."
+	text "Boosts accuracy when moving"
+	next "2nd."
 	done
 
 MentalHerbDesc:
-	text "A self-cure for"
-	next "infatuation."
+	text "A self-cure for infatuation."
 	done
 
 PowerHerbDesc:
-	text "Skips charging"
-	next "of moves. (Hold)"
+	text "Skips charging of moves. (Hold)"
 	done
 
 WhiteHerbDesc:
-	text "A self-cure for"
-	next "lowered stats."
+	text "A self-cure for lowered stats."
 	done
 
 DampRockDesc:
-	text "Extends duration"
-	next "of rain. (Hold)"
+	text "Extends duration of rain. (Hold)"
 	done
 
 HeatRockDesc:
-	text "Extends duration"
-	next "of sun. (Hold)"
+	text "Extends duration of sun. (Hold)"
 	done
 
 SmoothRockDesc:
-	text "Extends duration"
-	next "of sandstorms."
+	text "Extends duration of sandstorms."
 	done
 
 IcyRockDesc:
-	text "Extends duration"
-	next "of hail. (Hold)"
+	text "Extends duration of hail. (Hold)"
 	done
 
 ChoiceBandDesc:
-	text "Boosts Attack, but"
-	next "allows one move."
+	text "Boosts Attack, but allows one"
+	next "move."
 	done
 
 ChoiceScarfDesc:
-	text "Boosts Speed, but"
-	next "allows one move."
+	text "Boosts Speed, but allows one"
+	next "move."
 	done
 
 ChoiceSpecsDesc:
-	text "Boosts Sp.Atk, but"
-	next "allows one move."
+	text "Boosts Sp.Atk, but allows one"
+	next "move."
 	done
 
 FlameOrbDesc:
-	text "Causes a burn."
-	next "(Hold)"
+	text "Causes a burn. (Hold)"
 	done
 
 ToxicOrbDesc:
-	text "Causes bad poison."
-	next "(Hold)"
+	text "Causes bad poison. (Hold)"
 	done
 
 BlackSludgeDesc:
-	text "Restores HP for"
-	next "Poison #mon."
+	text "Restores HP for Poison #mon."
 	done
 
 MachoBraceDesc:
-	text "Boosts stat gain,"
-	next "but lowers Speed."
+	text "Boosts stat gain, but lowers"
+	next "Speed."
 	done
 
 PowerWeightDesc:
-	text "Boosts HP gain,"
-	next "but lowers Speed."
+	text "Boosts HP gain, but lowers"
+	next "Speed."
 	done
 
 PowerBracerDesc:
-	text "Ups Attack gain,"
-	next "but lowers Speed."
+	text "Ups Attack gain, but lowers"
+	next "Speed."
 	done
 
 PowerBeltDesc:
-	text "Ups Defense gain,"
-	next "but lowers Speed."
+	text "Ups Defense gain, but lowers"
+	next "Speed."
 	done
 
 PowerLensDesc:
-	text "Ups Sp.Atk gain,"
-	next "but lowers Speed."
+	text "Ups Sp.Atk gain, but lowers"
+	next "Speed."
 	done
 
 PowerBandDesc:
-	text "Ups Sp.Def gain,"
-	next "but lowers Speed."
+	text "Ups Sp.Def gain, but lowers"
+	next "Speed."
 	done
 
 PowerAnkletDesc:
-	text "Ups Speed gain,"
-	next "but lowers Speed."
+	text "Ups Speed gain, but lowers"
+	next "Speed."
 	done
 
 MulchDesc:
-	text "Plant fertilizer"
-	next "for Berry trees."
+	text "Plant fertilizer for Berry trees."
 	done
 
 SweetHoneyDesc:
-	text "The aroma attracts"
-	next "wild #mon."
+	text "The aroma attracts wild #mon."
 	done
 
 EvioliteDesc:
-	text "Ups Def and Sp.Def"
-	next "of evolvers."
+	text "Ups Def and Sp.Def of evolvers."
 	done
 
 MuscleBandDesc:
-	text "Powers up physical"
-	next "moves. (Hold)"
+	text "Powers up physical moves. (Hold)"
 	done
 
 WiseGlassesDesc:
-	text "Powers up special"
-	next "moves. (Hold)"
+	text "Powers up special moves. (Hold)"
 	done
 
 DigicoreDesc:
-	text "The Digicore of a"
-	next "wild holy beast."
+	text "The Digicore of a wild holy"
+	next "beast."
 	done
 
 DragonScaleDesc:
-	text "A rare Dragon-type"
-	next "item."
+	text "A rare Dragon-type item."
 	done
 
 ElectirizerDesc:
-	text "A box packed with"
-	next "electric energy."
+	text "A box packed with electric"
+	next "energy."
 	done
 
 MagmarizerDesc:
-	text "A box packed with"
-	next "magma energy."
+	text "A box packed with magma"
+	next "energy."
 	done
 
 OddSouvenirDesc:
-	text "An ornament from"
-	next "a far-away place."
+	text "An ornament from a far-away"
+	next "place."
 	done
 
 NuggetDesc:
-	text "Made of pure gold."
-	next "Sell high."
+	text "Made of pure gold. Sell high."
 	done
 
 BigNuggetDesc:
-	text "Made of pure gold."
-	next "Sell very high."
-	done
-
-TinyMushroomDesc:
-	text "An ordinary mush-"
-	next "room. Sell low."
-	done
-
-BigMushroomDesc:
-	text "A rare mushroom."
-	next "Sell high."
-	done
-
-BalmMushroomDesc:
-	text "A rare mushroom."
-	next "Sell very high."
-	done
-
-PearlDesc:
-	text "A beautiful pearl."
-	next "Sell low."
-	done
-
-BigPearlDesc:
-	text "A big, beautiful"
-	next "pearl. Sell high."
-	done
-
-PearlStringDesc:
-	text "Big, shiny pearls."
-	next "Sell very high."
-	done
-
-StardustDesc:
-	text "Pretty, red sand."
-	next "Sell high."
-	done
-
-StarPieceDesc:
-	text "A hunk of red gem."
-	next "Sell very high."
-	done
-
-BrickPieceDesc:
-	text "A chunk of tile."
-	next "Sell low."
-	done
-
-RareBoneDesc:
-	text "A rare bone."
-	next "Sell high."
-	done
-
-SilverLeafDesc:
-	text "A strange, silver-"
-	next "colored leaf."
-	done
-
-GoldLeafDesc:
-	text "A strange, gold-"
-	next "colored leaf."
-	done
-
-SlowpokeTailDesc:
-	text "Very tasty. Sell"
+	text "Made of pure gold. Sell very"
 	next "high."
 	done
 
+TinyMushroomDesc:
+	text "An ordinary mushroom. Sell low."
+	done
+
+BigMushroomDesc:
+	text "A rare mushroom. Sell high."
+	done
+
+BalmMushroomDesc:
+	text "A rare mushroom. Sell very high."
+	done
+
+PearlDesc:
+	text "A beautiful pearl. Sell low."
+	done
+
+BigPearlDesc:
+	text "A big, beautiful pearl. Sell high."
+	done
+
+PearlStringDesc:
+	text "Big, shiny pearls. Sell very high."
+	done
+
+StardustDesc:
+	text "Pretty, red sand. Sell high."
+	done
+
+StarPieceDesc:
+	text "A hunk of red gem. Sell very"
+	next "high."
+	done
+
+BrickPieceDesc:
+	text "A chunk of tile. Sell low."
+	done
+
+RareBoneDesc:
+	text "A rare bone. Sell high."
+	done
+
+SilverLeafDesc:
+	text "A strange, silver-colored leaf."
+	done
+
+GoldLeafDesc:
+	text "A strange, gold-colored leaf."
+	done
+
+SlowpokeTailDesc:
+	text "Very tasty. Sell high."
+	done
+
 BottleCapDesc:
-	text "A shiny, rare"
-	next "bottle cap."
+	text "A shiny, rare bottle cap."
 	done
 
 HelixFossilDesc:
 DomeFossilDesc:
-	text "A fossilized"
-	next "#mon shell."
+	text "A fossilized #mon shell."
 	done
 
 OldAmberDesc:
-	text "Fossilized resin"
-	next "containing DNA."
+	text "Fossilized resin containing DNA."
 	done
 
 FlowerMailDesc:
-	text "Flower-print Mail."
-	next "(Hold)"
+	text "Flower-print Mail. (Hold)"
 	done
 
 SurfMailDesc:
-	text "Seadramon-print"
-	next "Mail. (Hold)"
+	text "Seadramon-print Mail. (Hold)"
 	done
 
 LiteBlueMailDesc:
-	text "Dratini-print"
-	next "Mail. (Hold)"
+	text "Dratini-print Mail. (Hold)"
 	done
 
 PortraitMailDesc:
-	text "Mail featuring the"
-	next "holder's likeness."
+	text "Mail featuring the holder's"
+	next "likeness."
 	done
 
 LovelyMailDesc:
-	text "Heart-print Mail."
-	next "(Hold)"
+	text "Heart-print Mail. (Hold)"
 	done
 
 EonMailDesc:
-	text "Eevee-print Mail."
-	next "(Hold)"
+	text "Eevee-print Mail. (Hold)"
 	done
 
 MorphMailDesc:
-	text "Ditto-print Mail."
-	next "(Hold)"
+	text "Ditto-print Mail. (Hold)"
 	done
 
 BlueSkyMailDesc:
-	text "Sky-print Mail."
-	next "(Hold)"
+	text "Sky-print Mail. (Hold)"
 	done
 
 MusicMailDesc:
-	text "Veedramon Mail."
-	next "(Hold)"
+	text "Veedramon Mail. (Hold)"
 	done
 
 MirageMailDesc:
-	text "Mew-print Mail."
-	next "(Hold)"
+	text "Mew-print Mail. (Hold)"
 	done
 
 EjectButtonDesc:
-	text "Switches out when"
-	next "hit. (Hold)"
+	text "Switches out when hit. (Hold)"
 	done
 
 LaggingTailDesc:
-	text "Always moves last."
-	next "(Hold)"
+	text "Always moves last. (Hold)"
 	done
 
 IronBallDesc:
-	text "Lowers Speed and"
-	next "grounds. (Hold)"
+	text "Lowers Speed and grounds."
+	next "(Hold)"
 	done
 
 RedCardDesc:
-	text "Switches out foe"
-	next "when hit. (Hold)"
+	text "Switches out foe when hit."
+	next "(Hold)"
 	done
 
 ClearAmuletDesc:
-	text "Prevents stat-"
-	next "lowering by foes."
+	text "Prevents stat-lowering by foes."
 	done
 
 MirrorHerbDesc:
-	text "Copies foe's stat-"
-	next "boost once."
+	text "Copies foe's stat boost once."
 	done
 
 PunchinGloveDesc:
-	text "Powers punch moves"
-	next "with no contact."
+	text "Powers punch moves with no"
+	next "contact."
 	done
 
 CovertCloakDesc:
-	text "Blocks additional"
-	next "attack effects."
+	text "Blocks additional attack effects."
 	done
 
 EjectPackDesc:
-	text "Switches out when"
-	next "stats fall. (Hold)"
+	text "Switches out when stats fall."
+	next "(Hold)"
 	done
 
 RoomServiceDesc:
-	text "Lowers Speed in"
-	next "Trick Room. (Hold)"
+	text "Lowers Speed in Trick Room."
+	next "(Hold)"
 	done
 
 BlundrPolicyDesc:
-	text "Raises Speed when"
-	next "a move misses."
+	text "Raises Speed when a move"
+	next "misses."
 	done
 
 ThroatSprayDesc:
-	text "Raises Sp.Atk on"
-	next "a sound move."
+	text "Raises Sp.Atk on a sound move."
 	done
 
 HeavyBootsDesc:
-	text "Protects from"
-	next "traps. (Hold)"
+	text "Protects from traps. (Hold)"
 	done
 
 LoadedDiceDesc:
-	text "Multi-hit moves"
-	next "hit more often."
+	text "Multi-hit moves hit more often."
 	done
 
 MintLeafDesc:
-	text "A fragrant sprig"
-	next "of mint."
+	text "A fragrant sprig of mint."
 	done
 
 BicycleDesc:
-	text "A collapsible bike"
-	next "for fast movement."
+	text "A collapsible bike for fast"
+	next "movement."
 	done
 
 OldRodDesc:
-	text "Use by water to"
-	next "fish for #mon."
-	done
-
-GoodRodDesc:
-	text "A good Rod for"
-	next "catching #mon."
-	done
-
-SuperRodDesc:
-	text "The best Rod for"
-	next "catching #mon."
-	done
-
-CoinCaseDesc:
-	text "Holds up to 50K"
-	next "game coins."
-	done
-
-ItemfinderDesc:
-	text "Checks for unseen"
-	next "items in the area."
-	done
-
-MysteryEggDesc:
-	text "An Egg obtained"
-	next "from Mr.#mon."
-	done
-
-SquirtBottleDesc:
-	text "A bottle used for"
-	next "watering plants."
-	done
-
-GoGogglesDesc:
-	text "Nifty goggles for"
-	next "sand or hail."
-	done
-
-SecretPotionDesc:
-	text "Fully heals any"
+	text "Use by water to fish for"
 	next "#mon."
 	done
 
+GoodRodDesc:
+	text "A good Rod for catching #mon."
+	done
+
+SuperRodDesc:
+	text "The best Rod for catching"
+	next "#mon."
+	done
+
+CoinCaseDesc:
+	text "Holds up to 50K game coins."
+	done
+
+ItemfinderDesc:
+	text "Checks for unseen items in the"
+	next "area."
+	done
+
+MysteryEggDesc:
+	text "An Egg obtained from Mr.#mon."
+	done
+
+SquirtBottleDesc:
+	text "A bottle used for watering"
+	next "plants."
+	done
+
+GoGogglesDesc:
+	text "Nifty goggles for sand or hail."
+	done
+
+SecretPotionDesc:
+	text "Fully heals any #mon."
+	done
+
 RedScaleDesc:
-	text "A scale from the"
-	next "red Gyarados."
+	text "A scale from the red Gyarados."
 	done
 
 CardKeyDesc:
-	text "Opens shutters in"
-	next "the Radio Tower."
+	text "Opens shutters in the Radio"
+	next "Tower."
 	done
 
 BasementKeyDesc:
@@ -1571,124 +1420,107 @@ BasementKeyDesc:
 	done
 
 SSTicketDesc:
-	text "A ticket for the"
-	next "S.S.Aqua."
+	text "A ticket for the S.S.Aqua."
 	done
 
 PassDesc:
-	text "A ticket for the"
-	next "Magnet Train."
+	text "A ticket for the Magnet Train."
 	done
 
 MachinePartDesc:
-	text "A machine part for"
-	next "the Power Plant."
+	text "A machine part for the Power"
+	next "Plant."
 	done
 
 LostItemDesc:
-	text "The # Doll lost"
-	next "by the Copycat."
+	text "The # Doll lost by the"
+	next "Copycat."
 	done
 
 RainbowWingDesc:
-	text "A mystical feather"
-	next "of rainbow colors."
+	text "A mystical feather of rainbow"
+	next "colors."
 	done
 
 SilverWingDesc:
-	text "A strange, silver-"
-	next "colored feather."
+	text "A strange, silver-colored"
+	next "feather."
 	done
 
 ClearBellDesc:
-	text "Makes a gentle"
-	next "ringing."
+	text "Makes a gentle ringing."
 	done
 
 GSBallDesc:
-	text "The mysterious"
-	next "Ball."
+	text "The mysterious Ball."
 	done
 
 GBCSoundsDesc:
-	text "A music player"
-	next "filled with songs."
+	text "A music player filled with songs."
 	done
 
 BlueCardDesc:
-	text "Card to save"
-	next "points."
+	text "Card to save points."
 	done
 
 OrangeTicketDesc:
 MysticTicketDesc:
-	text "A ticket for the"
-	next "Seagallop Ferry."
+	text "A ticket for the Seagallop Ferry."
 	done
 
 OldSeaMapDesc:
-	text "A faded sea chart"
-	next "of a small island."
+	text "A faded sea chart of a small"
+	next "island."
 	done
 
 HarshLureDesc:
-	text "A bottle with a"
-	next "cruel scent."
+	text "A bottle with a cruel scent."
 	done
 
 PotentLureDesc:
-	text "A bottle with a"
-	next "strong smell."
+	text "A bottle with a strong smell."
 	done
 
 MalignLureDesc:
-	text "A bottle with a"
-	next "malevolent odor."
+	text "A bottle with a malevolent odor."
 	done
 
 LiftKeyDesc:
-	text "Operates the lift"
-	next "in a building."
+	text "Operates the lift in a building."
 	done
 
 ShinyCharmDesc:
-	text "A charm for find-"
-	next "ing shiny #mon."
+	text "A charm for finding shiny"
+	next "#mon."
 	done
 
 OvalCharmDesc:
-	text "A charm for find-"
-	next "ing Eggs."
+	text "A charm for finding Eggs."
 	done
 
 CatchCharmDesc:
-	text "A charm for catch-"
-	next "ing #mon."
+	text "A charm for catching #mon."
 	done
 
 SilphScope2Desc:
-	text "A scope to see in-"
-	next "visible #mon."
+	text "A scope to see invisible #mon."
 	done
 
 ApricornBoxDesc:
-	text "Holds up to 99 of"
-	next "each Apricorn."
+	text "Holds up to 99 of each Apricorn."
 	done
 
 TypeChartDesc:
-	text "Summarizes all"
-	next "type advantages."
+	text "Summarizes all type advantages."
 	done
 
 WingCaseDesc:
-	text "Holds up to 999 of"
-	next "each Wing."
+	text "Holds up to 999 of each Wing."
 	done
 
 CandyJarDesc:
-	text "Holds up to 99 of"
-	next "each Exp.Candy."
+	text "Holds up to 99 of each"
+	next "Exp.Candy."
 	done
 
 ExpCandyXSDesc:
@@ -1696,6 +1528,5 @@ ExpCandySDesc:
 ExpCandyMDesc:
 ExpCandyLDesc:
 ExpCandyXLDesc:
-	text "A candy that"
-	next "gives Exp.Points."
+	text "A candy that gives Exp.Points."
 	done

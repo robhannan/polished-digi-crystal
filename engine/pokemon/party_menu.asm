@@ -32,9 +32,8 @@ BT_SwapRentals:
 
 .loop
 	call InitPartyMenuLayout
-	hlcoord 1, 16
 	ld de, .TradeWhichPKMN
-	rst PlaceString
+	call PlacePartyPrompt
 	call ApplyTilemapInVBlank
 	ld a, CGB_PARTY_MENU
 	call GetCGBLayout
@@ -45,9 +44,8 @@ BT_SwapRentals:
 	farcall FreezeMonIcons
 
 	call InitPartySwap
-	hlcoord 1, 16
 	ld de, .TradeWhichPKMN
-	rst PlaceString
+	call PlacePartyPrompt
 	call ApplyTilemapInVBlank
 	call SetDefaultBGPAndOBP
 	call DelayFrame
@@ -171,12 +169,12 @@ BT_SwapRentals:
 	farjp BT_SetRentalOT
 
 .MustSwapBetweenTeams:
-	text "You must trade <PK><MN>"
+	text "You must trade #mon"
 	line "between the teams!"
 	prompt
 
 .TradeWhichPKMN:
-	db "Trade which <PK><MN>?   @"
+	db "Trade which #mon?@"
 
 BT_PartySelect:
 	ld a, PARTYMENUACTION_BATTLE_TOWER
@@ -330,9 +328,8 @@ BT_ConfirmPartySelection:
 	call SetDefaultBGPAndOBP
 	call InitPartyMenuLayout
 	farcall FreezeMonIcons
-	hlcoord 1, 16
 	ld de, BTText_EnterBattle
-	rst PlaceString
+	call PlacePartyPrompt
 	ld hl, .YesNoMenuHeader
 	call BT_DisplayMenu
 	ld a, [wMenuCursorY]
@@ -517,6 +514,13 @@ LoadPartyMenuGFX:
 	ld de, vTiles2 tile $00
 	lb bc, BANK(GFX_StatusIcons), 8 * 2
 	call DecompressRequest2bpp
+	; Names are in bank 1, and menus on top of them don't change that. Every other
+	; row has names, so those menus only have their frames and spaces there.
+	ld a, 1
+	ldh [rVBK], a
+	call LoadFrame
+	xor a
+	ldh [rVBK], a
 	farcall InitPartyMenuPalettes
 	jmp ClearSpriteAnims2
 
@@ -583,12 +587,24 @@ PlacePartyNicknames:
 .loop
 	push bc
 	push hl
+	ld a, b
+	push af
 	push hl
 	ld hl, wPartyMonNicknames
-	ld a, b
 	call GetNickname
 	pop hl
-	rst PlaceString
+	pop af ; which one
+	assert PARTY_NAME_CELLS == 12
+	ld b, a
+	add a
+	add b
+	add a
+	add a
+	add PARTY_NAME_TILE
+	ld b, a
+	ld c, PARTY_NAME_CELLS
+	farcall PlaceNarrowCellsInBank1
+	call PlaceMenuString
 	pop hl
 	ld de, 2 * SCREEN_WIDTH
 	add hl, de
@@ -600,12 +616,30 @@ PlacePartyNicknames:
 .end
 	dec hl
 	dec hl
-	ld de, .Cancel
-	rst PlaceString
-	ret
+	ld de, PartyLabel_Cancel
+	; fallthrough
 
-.Cancel:
-	db "Cancel@"
+PlacePartyLabel:
+; Print label de, which starts with its tile and length, at hl.
+	ld a, [de]
+	ld b, a
+	inc de
+	ld a, [de]
+	ld c, a
+	inc de
+	farcall PlaceNarrowCells
+	jmp PlaceMenuString
+
+MACRO party_label
+	db \1, \2, \3
+ENDM
+
+PartyLabel_Able:
+	party_label PARTY_LABEL_TILE, 3, "Able@"
+PartyLabel_NotAble:
+	party_label PARTY_LABEL_TILE + 3, 5, "Not able@"
+PartyLabel_Cancel:
+	party_label PARTY_CANCEL_TILE, PARTY_CANCEL_CELLS, "Cancel@"
 
 PlacePartyHPBar:
 	ld a, [wPartyCount]
@@ -652,34 +686,18 @@ PlacePartyHPBar:
 
 ; print digits
 	pop bc
-	hlcoord 13, 1
 .loop2
 	push bc
-	push hl
 	call PartyMenuCheckEgg
 	jr nz, .skip2
-	push hl
 	ld a, b
-	ld bc, PARTYMON_STRUCT_LENGTH
 	ld hl, wPartyMon1HP
-	rst AddNTimes
-	ld e, l
+	call GetPartyLocation
 	ld d, h
-	pop hl
-	push de
-	lb bc, 2, 3
-	call PrintNum
-	pop de
-	ld a, '/'
-	ld [hli], a
-	inc de
-	inc de
-	lb bc, 2, 3
-	call PrintNum
+	ld e, l
+	ld a, b
+	farcall PlacePartyMonHP
 .skip2
-	pop hl
-	ld de, 2 * SCREEN_WIDTH
-	add hl, de
 	pop bc
 	inc b
 	dec c
@@ -845,7 +863,7 @@ PlacePartyMonTMHMCompatibility:
 	farcall CanLearnTMHMMove
 	pop hl
 	call .PlaceAbleNotAble
-	rst PlaceString
+	call PlacePartyLabel
 
 .next
 	ld hl, wCurPartyMon
@@ -864,7 +882,7 @@ PlacePartyMonTMHMCompatibility:
 	pop hl
 
 	ld de, .string_learned
-	rst PlaceString
+	call PlacePartyLabel
 	jr .next
 
 .PlaceAbleNotAble:
@@ -873,21 +891,15 @@ PlacePartyMonTMHMCompatibility:
 	jr nz, .able
 
 .not_able
-	ld de, .string_not_able
+	ld de, PartyLabel_NotAble
 	ret
 
 .able
-	ld de, .string_able
+	ld de, PartyLabel_Able
 	ret
 
-.string_able
-	db "Able@"
-
-.string_not_able
-	db "Not able@"
-
 .string_learned
-	db "Learned@"
+	party_label PARTY_LABEL_TILE + 8, 5, "Learned@"
 
 PlacePartyMonEvoStoneCompatibility:
 	ld a, [wPartyCount]
@@ -931,7 +943,7 @@ PlacePartyMonEvoStoneCompatibility:
 	pop hl
 	ld a, [wCurItem]
 	ld b, a
-	ld de, .string_not_able
+	ld de, PartyLabel_NotAble
 .loop2
 	ld a, b
 	cp LINKING_CORD
@@ -960,10 +972,10 @@ PlacePartyMonEvoStoneCompatibility:
 	jr nz, .loop2
 	cp b
 	jr nz, .loop2
-	ld de, .string_able
+	ld de, PartyLabel_Able
 .done
 	pop hl
-	rst PlaceString
+	call PlacePartyLabel
 
 .next
 	pop hl
@@ -974,11 +986,6 @@ PlacePartyMonEvoStoneCompatibility:
 	dec c
 	jr nz, .loop
 	ret
-
-.string_able
-	db "Able@"
-.string_not_able
-	db "Not able@"
 
 PlacePartyMonGender:
 	ld a, [wPartyCount]
@@ -1045,7 +1052,7 @@ PlacePartyMonRemindable:
 	farcall GetForgottenMoves
 	pop hl
 	call .PlaceAbleNotAble
-	rst PlaceString
+	call PlacePartyLabel
 
 .next
 	pop hl
@@ -1061,18 +1068,12 @@ PlacePartyMonRemindable:
 	ld a, c
 	and a
 	jr nz, .able
-	ld de, .string_not_able
+	ld de, PartyLabel_NotAble
 	ret
 
 .able
-	ld de, .string_able
+	ld de, PartyLabel_Able
 	ret
-
-.string_able
-	db "Able@"
-
-.string_not_able
-	db "Not able@"
 
 PlacePartyMonBattleTower:
 	ld bc, 0
@@ -1087,7 +1088,7 @@ PlacePartyMonBattleTower:
 
 	ld de, .Banned
 	jr c, .next
-	ld de, .Able
+	ld de, PartyLabel_Able
 	jr z, .next
 	dec a
 	ld de, .First
@@ -1102,7 +1103,7 @@ PlacePartyMonBattleTower:
 .next
 	push hl
 	push bc
-	rst PlaceString
+	call PlacePartyLabel
 	pop bc
 	pop hl
 	ld de, SCREEN_WIDTH * 2
@@ -1111,22 +1112,19 @@ PlacePartyMonBattleTower:
 	jr .loop
 
 .Banned
-	db "Banned@"
-
-.Able
-	db "Able@"
+	party_label PARTY_LABEL_TILE + 3, 4, "Banned@"
 
 .First
-	db "First@"
+	party_label PARTY_LABEL_TILE + 7, 3, "First@"
 
 .Second
-	db "Second@"
+	party_label PARTY_LABEL_TILE + 10, 4, "Second@"
 
 .Third
-	db "Third@"
+	party_label PARTY_LABEL_TILE + 14, 3, "Third@"
 
 .LastFoe
-	db "Last foe@"
+	party_label PARTY_LABEL_TILE + 17, 5, "Last foe@"
 
 PartyMenuCheckEgg:
 	push hl
@@ -1309,11 +1307,15 @@ PlacePartyMenuText:
 	push af
 	set NO_TEXT_SCROLL, a
 	ld [wOptions1], a
-	hlcoord 1, 16
-	rst PlaceString
+	call PlacePartyPrompt
 	pop af
 	ld [wOptions1], a
 	ret
+
+PlacePartyPrompt:
+; Print string de in the box at the bottom.
+	farcall PlaceNarrowPrompt
+	jmp PlaceMenuString
 
 PartyMenuStrings:
 	table_width 2
@@ -1332,22 +1334,22 @@ PartyMenuStrings:
 ChooseAMonString:
 	db "Choose a #mon.@"
 UseOnWhichPKMNString:
-	db "Use on which <PK><MN>?@"
+	db "Use on which #mon?@"
 WhichPKMNString:
-	db "Which <PK><MN>?@"
+	db "Which #mon?@"
 TeachWhichPKMNString:
-	db "Teach which <PK><MN>?@"
+	db "Teach which #mon?@"
 TutorWhichPKMNString:
-	db "Tutor which <PK><MN>?@"
+	db "Tutor which #mon?@"
 Choose3MonString:
-	db "Choose 3 battle <PK><MN>@"
+	db "Choose 3 battle #mon@"
 MoveToWhereString:
 	db "Move to where?@"
 ToWhichPKMNString:
-	db "To which <PK><MN>?@"
+	db "To which #mon?@"
 
 YouHaveNoPKMNString:
-	db "You have no <PK><MN>!@"
+	db "You have no #mon!@"
 
 PrintPartyMenuActionText:
 	ld a, [wCurPartyMon]

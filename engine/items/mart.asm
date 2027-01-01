@@ -508,6 +508,9 @@ BuyMenu_InitGFX:
 	ld de, vTiles2 tile $01
 	lb bc, BANK(PackInterfaceGFX), 38
 	call DecompressRequest2bpp
+	lb bc, $27, 5
+	assert $27 + 5 * NARROW_LIST_NAME_TILES <= MART_LABEL_TILE
+	farcall InitNarrowListNames
 ; This is where the items themselves will be listed.
 ;	hlcoord 5, 3
 ;	lb bc, 9, 15
@@ -1154,28 +1157,28 @@ Text_AdventurerMart_CostsThisMuch:
 	text_farend _MartFinalPriceText
 MenuDataHeader_Buy:
 	db MENU_BACKUP_TILES
-	menu_coords 6, 3, 19, 11
+	menu_coords NARROW_LIST_X, 3, 19, 11
 	dw .menudata2
 	db 1 ; default option
 
 .menudata2
-	db $30 ; pointers
-	db 4, 8 ; rows, columns
+	db $31 ; pointers
+	db 4, 9 ; rows, columns
 	db 1 ; horizontal spacing
 	dbw 0, wCurMart
-	dba PlaceMenuItemName
+	dba PlaceMenuNarrowItemName
 	dba MartMenu_PrintBCDPrices
 	dba UpdateItemIconAndDescriptionAndBagQuantity
 
 MenuDataHeader_ExpCandyBuy:
 	db MENU_BACKUP_TILES
-	menu_coords 6, 3, 19, 11
+	menu_coords NARROW_LIST_X, 3, 19, 11
 	dw .menudata2
 	db 1 ; default option
 
 .menudata2
-	db $30 ; pointers
-	db 4, 8 ; rows, columns
+	db $31 ; pointers
+	db 4, 9 ; rows, columns
 	db 1 ; horizontal spacing
 	dbw 0, wCurMart
 	dba PlaceMenuExpCandyName
@@ -1184,13 +1187,13 @@ MenuDataHeader_ExpCandyBuy:
 
 TMMenuDataHeader_Buy:
 	db MENU_BACKUP_TILES
-	menu_coords 6, 3, 19, 11
+	menu_coords NARROW_LIST_X, 3, 19, 11
 	dw .menudata2
 	db 1 ; default option
 
 .menudata2
-	db $30 ; pointers
-	db 4, 8 ; rows, columns
+	db $31 ; pointers
+	db 4, 9 ; rows, columns
 	db 1 ; horizontal spacing
 	dbw 0, wCurMart
 	dba PlaceMenuTMHMName
@@ -1213,16 +1216,16 @@ MartMenu_PrintBCDPrices:
 
 BlueCardMenuDataHeader_Buy:
 	db MENU_BACKUP_TILES
-	menu_coords 6, 3, 19, 11
+	menu_coords NARROW_LIST_X, 3, 19, 11
 	dw .menudata2
 	db 1 ; default option
 
 .menudata2
-	db $30 ; pointers
-	db 4, 8 ; rows, columns
+	db $31 ; pointers
+	db 4, 9 ; rows, columns
 	db 1 ; horizontal spacing
 	dbw 0, wCurMart
-	dba PlaceMenuItemName
+	dba PlaceMenuNarrowItemName
 	dba .PrintPointCosts
 	dba UpdateItemIconAndDescriptionAndBagQuantity
 
@@ -1241,16 +1244,16 @@ BlueCardMenuDataHeader_Buy:
 
 BTMenuDataHeader_Buy:
 	db MENU_BACKUP_TILES
-	menu_coords 6, 3, 19, 11
+	menu_coords NARROW_LIST_X, 3, 19, 11
 	dw .menudata2
 	db 1 ; default option
 
 .menudata2
-	db $30 ; pointers
-	db 4, 8 ; rows, columns
+	db $31 ; pointers
+	db 4, 9 ; rows, columns
 	db 1 ; horizontal spacing
 	dbw 0, wCurMart
-	dba PlaceMenuItemName
+	dba PlaceMenuNarrowItemName
 	dba .PrintPointCosts
 	dba UpdateItemIconAndDescriptionAndBagQuantity
 

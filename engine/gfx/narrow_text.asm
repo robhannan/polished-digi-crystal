@@ -29,6 +29,20 @@ GetNarrowTileBase:
 	ld a, b
 	ret
 
+GetDescriptionTileBase:
+; Return the first of the two sets of tiles for a description at hl in a and b.
+; Only the summary screen has those at rows 15 and 17. The picture beside them keeps
+; moving, so their tiles have to come after the animation frames of any Pokémon.
+	ld a, l
+	cp LOW(wTilemap + 15 * SCREEN_WIDTH + 1)
+	jr z, .summary
+	cp LOW(wTilemap + 17 * SCREEN_WIDTH + 1)
+	jr nz, GetNarrowTileBase
+.summary
+	ld a, NARROW_SUMMARY_TILE
+	ld b, a
+	ret
+
 _StartNarrowText::
 ; Prepare both lines of the message box for narrow text. If they already are,
 ; then this is a continuation, and what they show is kept.
@@ -191,6 +205,10 @@ BlankNarrowTiles:
 	; fallthrough
 UploadNarrowTiles:
 ; Copy c 1bpp tiles at de (in WRAM0 or this bank) to the line tiles from a onwards.
+	ld b, 1
+	; fallthrough
+UploadNarrowTilesToBank:
+; Copy c 1bpp tiles at de to the tiles from a onwards in VRAM bank b.
 	; hl = a * TILE_SIZE
 	swap a
 	ld l, a
@@ -210,7 +228,7 @@ UploadNarrowTiles:
 	ldh [hBGMapMode], a
 	ldh a, [rVBK]
 	push af
-	ld a, 1
+	ld a, b
 	ldh [rVBK], a
 	ld b, BANK(@)
 	call Get1bpp
@@ -229,6 +247,9 @@ _PlaceNarrowChar::
 	push bc
 	push de
 	ld e, a
+	ld a, [wNarrowTextEnabled]
+	cp NARROW_CELLS
+	jmp z, PlaceNarrowCellChar
 
 	; Is this where the last letter left off?
 	ld a, [wNarrowTextPos]
@@ -840,4 +861,801 @@ GetNarrowTextX::
 	add a
 	add a
 	add a
+	ret
+
+PlaceNarrowCellChar:
+; Continue _PlaceNarrowChar by drawing character e into wNarrowCellTiles. The
+; coordinates in hl stay the same until the string goes on to another line.
+	push hl
+	ld a, [wNarrowCellPos]
+	cp l
+	jr nz, .new_line
+	ld a, [wNarrowCellPos + 1]
+	cp h
+	jr z, .got_line
+.new_line
+	call StartNarrowCells
+	ld a, [wNarrowCellCount]
+	add a
+	add a
+	add a
+	ld [wNarrowCellOffset], a
+.got_line
+	ld a, e
+	call GetNarrowCharWidth
+	ld d, a
+
+	; Drop anything that doesn't fit, including any narrower letters after it.
+	; The last column of a letter is blank, so it doesn't have to.
+	ld a, [wNarrowCellCount]
+	add a
+	add a
+	add a
+	add 2
+	ld b, a
+	ld a, [wNarrowCellX]
+	ld c, a
+	add d
+	cp b
+	jr c, .fits
+	ld a, $ff - TILE_WIDTH
+	ld [wNarrowCellX], a
+	jr .done
+
+.fits
+	ld [wNarrowCellX], a
+	; de = letter graphics
+	ld a, e
+	sub FIRST_VWF_CHAR
+	jr nc, .valid
+	ld a, FAILSAFE_VWF_CHAR - FIRST_VWF_CHAR
+.valid
+	ld l, a
+	ld h, 0
+	add hl, hl
+	add hl, hl
+	add hl, hl
+	ld de, VWFCharacterGFX
+	add hl, de
+	ld d, h
+	ld e, l
+	; hl = the tile that the letter starts in
+	ld a, c
+	and TILE_WIDTH - 1
+	ld b, a
+	xor c
+	ld hl, wNarrowCellOffset
+	add [hl]
+	ld l, a
+	assert LOW(wNarrowCellTiles) == 0
+	adc HIGH(wNarrowCellTiles)
+	sub l
+	ld h, a
+
+	ldh a, [rWBK]
+	push af
+	ld a, BANK(wNarrowCellTiles)
+	ldh [rWBK], a
+	; Draw the letter from where it starts in that tile.
+	ld a, b
+	ld bc, .drawn
+	push bc
+	push hl
+	add a
+	add LOW(.Shifts)
+	ld l, a
+	adc HIGH(.Shifts)
+	sub l
+	ld h, a
+	ld a, [hli]
+	ld b, [hl]
+	ld c, a
+	pop hl
+	push bc
+	ret ; jumps to one of .Shifts, which returns to .drawn
+
+.drawn
+	pop af
+	ldh [rWBK], a
+
+.done
+	pop hl
+	pop de
+	pop bc
+	ret
+
+.Shifts:
+for x, TILE_WIDTH
+	dw .Shift{d:x}
+endr
+
+for x, TILE_WIDTH
+.Shift{d:x}:
+	if x
+		push de
+	endc
+.left_row{d:x}
+	ld a, [de]
+	inc de
+	if x >= 4
+		swap a
+		and $0f
+		rept x - 4
+			srl a
+		endr
+	else
+		rept x
+			srl a
+		endr
+	endc
+	or [hl]
+	ld [hli], a
+	ld a, l
+	and TILE_1BPP_SIZE - 1
+	jr nz, .left_row{d:x}
+	if x
+		pop de
+		; Most letters fit in one tile. wNarrowCellX is already at the next one.
+		ld a, [wNarrowCellX]
+		dec a
+		and TILE_WIDTH - 1
+		cp x
+		ret nc
+.right_row{d:x}
+		ld a, [de]
+		inc de
+		rept TILE_WIDTH - x
+			add a
+		endr
+		or [hl]
+		ld [hli], a
+		ld a, l
+		and TILE_1BPP_SIZE - 1
+		jr nz, .right_row{d:x}
+	endc
+	ret
+endr
+
+StartNarrowCells:
+; Go to the cells at hl for the next letter.
+	ld a, l
+	ld [wNarrowCellPos], a
+	ld a, h
+	ld [wNarrowCellPos + 1], a
+	xor a
+	ld [wNarrowCellX], a
+	ret
+
+UploadNarrowCells:
+; Show what has been drawn for c cells at hl, including those on a second line.
+; The cells tell which tiles to use, so they should already be in place.
+	ld a, [hl]
+	push af
+	ld de, NARROW_TILEMAP_TO_ATTRMAP
+	add hl, de
+	ld b, 0
+	bit B_BG_BANK1, [hl]
+	jr z, .got_bank
+	inc b
+.got_bank
+	ldh a, [rWBK]
+	ld h, a
+	ld a, BANK(wNarrowCellTiles)
+	ldh [rWBK], a
+	pop af
+	push hl
+	ld de, wNarrowCellTiles
+	call UploadNarrowTilesToBank
+	pop af
+	ldh [rWBK], a
+	ret
+
+EnableNarrowCells:
+; Draw strings in lines of up to c cells, the first of which is at hl.
+	ld a, c
+	ld [wNarrowCellCount], a
+	xor a
+	ld [wNarrowCellOffset], a
+	call StartNarrowCells
+	ld a, NARROW_CELLS
+	ld [wNarrowTextEnabled], a
+	push hl
+	ldh a, [rWBK]
+	push af
+	ld a, BANK(wNarrowCellTiles)
+	ldh [rWBK], a
+	ld hl, wNarrowCellTiles
+	ld bc, (TEXTBOX_INNERW * 2 + 1) * TILE_1BPP_SIZE
+	xor a
+	rst ByteFill
+	pop af
+	ldh [rWBK], a
+	pop hl
+	ret
+
+_StartNarrowDescription::
+; Prepare two lines of cells for a description at hl. If they are still there
+; from the last one, then only their tiles have to change.
+	push de
+	push bc
+	call CheckNarrowDescription
+	ld a, FALSE ; no-optimize a = 0
+	jr z, .got_cells
+	push hl
+	call GetDescriptionTileBase
+	call PlaceNarrowTileRow
+	pop hl
+	push hl
+	ld de, SCREEN_WIDTH * 2
+	add hl, de
+	call PlaceNarrowTileRow
+	pop hl
+	ld a, TRUE
+.got_cells
+	ld [wNarrowDescriptionIsNew], a
+	ld c, TEXTBOX_INNERW
+	call EnableNarrowCells
+	pop bc
+	pop de
+	ret
+
+_FinishNarrowDescription::
+	push hl
+	push de
+	push bc
+	xor a
+	ld [wNarrowTextEnabled], a
+	ld hl, wNarrowCellPos
+	ld a, [hli]
+	ld h, [hl]
+	ld l, a
+	ld a, [wNarrowCellOffset]
+	and a
+	jr z, .got_first_line
+	ld de, -SCREEN_WIDTH * 2
+	add hl, de
+.got_first_line
+	push hl
+	call GetDescriptionTileBase
+	cp NARROW_SUMMARY_TILE
+	jr z, .summary
+	; The text that this replaces might still be on screen. Copying a tile takes a
+	; scanline, so finish that before the lines are drawn, or start after them.
+.wait
+	ldh a, [rLY]
+	cp (TEXTBOX_INNERY + 2) * TILE_WIDTH - TEXTBOX_INNERW * 2 - 4
+	jr c, .not_drawn
+	cp (TEXTBOX_INNERY + 3) * TILE_WIDTH
+	jr c, .wait
+.not_drawn
+	ld c, TEXTBOX_INNERW * 2
+	call UploadNarrowCells
+.uploaded
+	pop hl
+	ld a, [wNarrowDescriptionIsNew]
+	and a
+	jr z, .done
+	; Cells in a message box have to appear along with their attributes.
+	ld a, l
+	cp LOW(wTilemap + TEXTBOX_INNERY * SCREEN_WIDTH + TEXTBOX_INNERX)
+	jr nz, .done
+	farcall CopyTextboxRowsWithoutTransfer
+.done
+	jmp PopBCDEHL
+
+.summary
+; The summary screen needs its LCD interrupts on time, but copying tiles delays them.
+; The last ones before the text are at scanlines 91 and 127, which isn't enough time
+; for every tile, so copy the last 16 during VBlank, just before that.
+.wait_vblank
+	ldh a, [rLY]
+	cp 17 * TILE_WIDTH
+	jr c, .wait_vblank
+	ld a, NARROW_SUMMARY_TILE + TEXTBOX_INNERW * 2 - 16
+	ld de, wNarrowCellTiles + (TEXTBOX_INNERW * 2 - 16) * TILE_1BPP_SIZE
+	ld c, 16
+	call .UploadSummaryTiles
+.wait_interrupts
+	ldh a, [rLY]
+	cp 92
+	jr c, .wait_interrupts
+	cp 127 - (TEXTBOX_INNERW * 2 - 16) - 4
+	jr nc, .wait_interrupts
+	ld a, NARROW_SUMMARY_TILE
+	ld de, wNarrowCellTiles
+	ld c, TEXTBOX_INNERW * 2 - 16
+	call .UploadSummaryTiles
+	jr .uploaded
+
+.UploadSummaryTiles:
+	ld b, a
+	ldh a, [rWBK]
+	push af
+	ld a, BANK(wNarrowCellTiles)
+	ldh [rWBK], a
+	ld a, b
+	ld b, 1
+	call UploadNarrowTilesToBank
+	pop af
+	ldh [rWBK], a
+	ret
+
+CheckDescriptionBox::
+; Return z if there is a message box with cells for a description.
+	lda_coord TEXTBOX_X, TEXTBOX_Y
+	cp '┌'
+	ret nz
+	lda_coord SCREEN_WIDTH - 1, SCREEN_HEIGHT - 1
+	cp '┘'
+	ret nz
+	hlcoord TEXTBOX_INNERX, TEXTBOX_INNERY
+	; fallthrough
+CheckNarrowDescription:
+; Return z if both lines at hl have the cells of a description.
+	push hl
+	push bc
+	call GetDescriptionTileBase
+	call .Row
+	ld bc, SCREEN_WIDTH * 2 - TEXTBOX_INNERW
+	add hl, bc
+	call z, .Row
+	pop bc
+	pop hl
+	ret
+
+.Row:
+	ld c, TEXTBOX_INNERW
+.loop
+	cp [hl]
+	ret nz
+	push hl
+	ld de, NARROW_TILEMAP_TO_ATTRMAP
+	add hl, de
+	bit B_BG_BANK1, [hl]
+	pop hl
+	jr z, .no
+	inc hl
+	inc a
+	dec c
+	jr nz, .loop
+	ret
+
+.no
+	or 1
+	ret
+
+UpdateNarrowDescriptionCells::
+; Give both lines at hl the attributes that go with their tiles.
+	call .Row
+	ld de, SCREEN_WIDTH * 2
+	add hl, de
+.Row:
+	push hl
+	call GetDescriptionTileBase
+	cp [hl]
+	jr z, .check
+	add TEXTBOX_INNERW
+.check
+	ld c, TEXTBOX_INNERW
+.check_loop
+	cp [hl]
+	ld b, 0
+	jr nz, .got_bank
+	inc hl
+	inc a
+	dec c
+	jr nz, .check_loop
+	ld b, BG_BANK1
+.got_bank
+	pop hl
+	push hl
+	ld de, NARROW_TILEMAP_TO_ATTRMAP
+	add hl, de
+	ld c, TEXTBOX_INNERW
+.loop
+	ld a, [hl]
+	and ~BG_BANK1
+	or b
+	ld [hli], a
+	dec c
+	jr nz, .loop
+	pop hl
+	ret
+
+StartMenuString::
+; Draw the next string for c cells at hl.
+	push de
+	push bc
+	call EnableNarrowCells
+	jr FinishMenuString.popped
+
+FinishMenuString::
+; Show the string in the c cells at hl, which already have their tiles.
+	push de
+	push bc
+	xor a
+	ld [wNarrowTextEnabled], a
+	; A prompt may be on screen already, so don't change its tiles while it is drawn.
+	ld a, l
+	cp LOW(wTilemap + (TEXTBOX_INNERY + 2) * SCREEN_WIDTH + TEXTBOX_INNERX)
+	jr nz, .not_drawn
+.wait
+	ldh a, [rLY]
+	cp (TEXTBOX_INNERY + 2) * TILE_WIDTH - TEXTBOX_INNERW - 1
+	jr c, .not_drawn
+	cp (TEXTBOX_INNERY + 3) * TILE_WIDTH
+	jr c, .wait
+.not_drawn
+	push hl
+	call UploadNarrowCells
+	pop hl
+.popped
+	pop bc
+	pop de
+	ret
+
+PlaceNarrowCells::
+; Place c cells at hl, with tiles from b onwards. Advances b.
+	push hl
+	push bc
+	ld a, b
+.loop
+	ld [hli], a
+	inc a
+	dec c
+	jr nz, .loop
+	pop bc
+	ld b, a
+	pop hl
+	ret
+
+InitNarrowListNames::
+; Use the tiles from b onwards for a list with names in c slots. That has to be one
+; more than can be on screen, so that a name which scrolls in has one to itself.
+	ld a, c
+	ld [wNarrowListNameCount], a
+	ld hl, wNarrowListNames
+.loop
+	ld a, -1
+	ld [hli], a
+	ld [hli], a
+	ld a, b
+	ld [hli], a
+	add NARROW_LIST_NAME_TILES
+	ld b, a
+	dec c
+	jr nz, .loop
+	ret
+
+PlaceNarrowListName::
+; Place the name with index e (or -1 for "Cancel") of kind d at hl in a list. It's
+; only drawn if that hasn't been done since it was last on screen.
+	push hl
+	ld hl, wNarrowListNames
+	ld a, [wNarrowListNameCount]
+	ld b, a
+	ld c, 0
+.find
+	ld a, [hli]
+	cp d
+	jr nz, .next
+	ld a, [hl]
+	cp e
+	jr z, .found
+.next
+	inc hl
+	inc hl
+	ld a, c
+	add NARROW_LIST_NAME_ENTRY
+	ld c, a
+	dec b
+	jr nz, .find
+
+	; Replace the name that hasn't been used for the longest time.
+	dec hl
+	ld b, [hl]
+	ld a, c
+	sub NARROW_LIST_NAME_ENTRY
+	ld c, a
+	call .MoveToFront
+	push bc
+	push de
+	call .GetName
+.got_name
+	pop de
+	pop bc
+	pop hl
+	call .PlaceCells
+	push bc
+	push hl
+	call EnableNarrowCells
+	ld de, wStringBuffer1
+	rst PlaceString
+	pop hl
+	pop bc
+	jr FinishMenuString
+
+.found
+	dec hl
+	ld a, [hli]
+	ld d, a
+	inc hl
+	ld b, [hl]
+	call .MoveToFront
+	pop hl
+	; fallthrough
+
+.PlaceCells:
+; Place cells for the first name, with tiles from b onwards, and return how many in c.
+	ld a, [wNarrowListNames]
+	cp NARROW_LIST_MOVE
+	ld c, NARROW_LIST_MOVE_CELLS
+	jr z, PlaceNarrowCells
+	ld c, NARROW_LIST_NAME_TILES
+	jr PlaceNarrowCells
+
+.MoveToFront:
+; Put entry deb first, and the c bytes before the one that ends at hl after it.
+	ld a, c
+	and a
+	jr z, .moved
+.move
+	dec hl
+	dec hl
+	dec hl
+	ld a, [hli]
+	inc hl
+	inc hl
+	ld [hld], a
+	dec c
+	jr nz, .move
+.moved
+	ld a, b
+	ld [hld], a
+	ld a, e
+	ld [hld], a
+	ld [hl], d
+	ret
+
+.GetName:
+; Get name e of kind d in wStringBuffer1.
+	ld a, e
+	inc a
+	jr z, .cancel
+	dec a
+	ld [wNamedObjectIndex], a
+	ld a, d
+	call StackJumpTable
+
+.Jumptable:
+	table_width 2
+	dw GetItemName
+	dw GetKeyItemName
+	dw GetExpCandyName
+	dw GetTMHMName
+	dw GetMoveName
+	assert_table_length NUM_NARROW_LIST_KINDS
+
+.cancel
+	ld hl, .CancelString
+	ld de, wStringBuffer1
+	ld bc, .CancelStringEnd - .CancelString
+	rst CopyBytes
+	ret
+
+.CancelString:
+	db "Cancel@"
+.CancelStringEnd:
+
+PlaceNarrowMoveList::
+; List the moves in wListMoves_MoveIndicesBuffer on four rows at hl, in a box that
+; has just been drawn, and put it on screen. Expects [hBGMapMode] to be off.
+	; The box has replaced any message, so its lines don't need their attributes.
+	call CheckNarrowTextCells
+	push hl
+	ld de, wListMoves_MoveIndicesBuffer
+	lb bc, NARROW_MOVE_TILE, 0
+.loop
+	push bc
+	push de
+	push hl
+	ld a, [de]
+	ld de, .NoMove
+	and a
+	jr z, .got_name
+	ld [wNamedObjectIndex], a
+	ld a, c
+	ld [wNumMoves], a
+	push bc
+	call GetMoveName
+	pop bc
+.got_name
+	ld c, NARROW_MOVE_CELLS
+	call PlaceNarrowCellsInBank1
+	push bc
+	push hl
+	call EnableNarrowCells
+	rst PlaceString
+	pop hl
+	pop bc
+	; These tiles might already be on screen, if the order of the moves has changed.
+.wait
+	ldh a, [rLY]
+	cp (17 - NUM_MOVES * 2) * TILE_WIDTH - NARROW_MOVE_CELLS - 1
+	jr c, .not_drawn
+	cp 17 * TILE_WIDTH
+	jr c, .wait
+.not_drawn
+	call FinishMenuString
+	pop hl
+	ld de, SCREEN_WIDTH
+	add hl, de
+	pop de
+	inc de
+	pop bc
+	ld a, b
+	add NARROW_MOVE_CELLS
+	ld b, a
+	inc c
+	ld a, c
+	cp NUM_MOVES
+	jr nz, .loop
+	pop hl
+	ld a, l
+	cp LOW(wTilemap + (17 - NUM_MOVES) * SCREEN_WIDTH + 6)
+	jr z, .in_message_box
+	ld b, 0
+	jmp SafeCopyTilemapAtOnce
+.in_message_box
+	farjp CopyTextboxRowsAtOnce
+
+.NoMove:
+	db "-@"
+
+CloseNarrowMoveList::
+; Bring back what was in the message box before the above, along with its attributes.
+	hlcoord 6, 17 - NUM_MOVES, wAttrmap
+	bit B_BG_BANK1, [hl]
+	ret z
+	ldh a, [hBGMapMode]
+	push af
+	xor a
+	assert NO_BG_MAP_TRANSFER == 0
+	ldh [hBGMapMode], a
+	ld b, NUM_MOVES
+.row
+	ld c, NARROW_MOVE_CELLS
+.cell
+	res B_BG_BANK1, [hl]
+	inc hl
+	dec c
+	jr nz, .cell
+	ld de, SCREEN_WIDTH - NARROW_MOVE_CELLS
+	add hl, de
+	dec b
+	jr nz, .row
+	call LoadTempTileMapToTileMap
+	farcall CopyTextboxRowsAtOnce
+	pop af
+	ldh [hBGMapMode], a
+	ret
+
+PlaceNarrowCellsInBank1::
+; Place c cells at hl, with bank 1 tiles from b onwards.
+	push hl
+	push de
+	push bc
+	call PlaceNarrowCells
+	ld de, NARROW_TILEMAP_TO_ATTRMAP
+	add hl, de
+.loop
+	set B_BG_BANK1, [hl]
+	inc hl
+	dec c
+	jr nz, .loop
+	jmp PopBCDEHL
+
+DEF NARROW_DIGIT_WIDTH EQU 5
+DEF NARROW_SLASH_WIDTH EQU 4
+
+PlacePartyMonHP::
+; Print the HP and max HP at de, which are both big-endian, for party slot a.
+; The string buffers can have a name for the message that comes next.
+	push af
+	add sp, -8
+	ld hl, sp + 0
+	push hl
+	push de
+	ld a, ' '
+	ld bc, STRLEN("nnn/nnn")
+	rst ByteFill
+	ld [hl], '@'
+	pop de
+	pop hl
+	push hl
+	push de
+	lb bc, 2, 3
+	call PrintNum
+	pop de
+	ld a, '/'
+	ld [hli], a
+	inc de
+	inc de
+	lb bc, 2, 3
+	call PrintNum
+	pop de ; string
+	ld hl, sp + 9
+	ld a, [hl] ; party slot
+	push af
+	hlcoord SCREEN_WIDTH - PARTY_HP_CELLS, 1
+	ld bc, 2 * SCREEN_WIDTH
+	rst AddNTimes
+	pop af
+	assert PARTY_HP_CELLS == 5
+	ld b, a
+	add a
+	add a
+	add b
+	add PARTY_HP_TILE
+	ld b, a
+	ld c, PARTY_HP_CELLS
+	call PlaceNarrowCells
+	call StartMenuString
+	; Spaces are narrower than digits, so every character gets a position of its
+	; own to line the numbers up.
+	ld a, PARTY_HP_CELLS * TILE_WIDTH - 6 * NARROW_DIGIT_WIDTH - NARROW_SLASH_WIDTH
+.loop
+	ld [wNarrowCellX], a
+	ld b, a
+	ld a, [de]
+	inc de
+	cp '@'
+	jr z, .done
+	ld c, NARROW_DIGIT_WIDTH
+	cp '/'
+	jr nz, .got_width
+	ld c, NARROW_SLASH_WIDTH
+.got_width
+	cp ' '
+	call nz, _PlaceNarrowChar
+	ld a, b
+	add c
+	jr .loop
+
+.done
+	ld c, PARTY_HP_CELLS
+	call FinishMenuString
+	add sp, 8
+	pop af
+	ret
+
+PlaceNarrowPrompt::
+; Place cells for a single line of text in the box at the bottom, which can be
+; lower than a message box, and return them in hl and c for PlaceMenuString.
+	push de
+	ld a, [wNarrowTextCells]
+	push af
+	call GetNarrowTileBase
+	add TEXTBOX_INNERW
+	ld b, a
+	ld c, TEXTBOX_INNERW
+	hlcoord TEXTBOX_INNERX, TEXTBOX_INNERY + 2
+	call PlaceNarrowCellsInBank1
+	ld hl, wNarrowTextSerial
+	inc [hl]
+	call UpdateNarrowTextCells
+	; If another message is on screen, then don't let this one show up inside it.
+	pop af
+	and a
+	jr z, .done
+	push bc
+	ld a, b
+	call BlankNarrowTiles
+	pop bc
+	push bc
+	farcall CopyTextboxRowsAtOnce
+	pop bc
+.done
+	hlcoord TEXTBOX_INNERX, TEXTBOX_INNERY + 2
+	pop de
 	ret

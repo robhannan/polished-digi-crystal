@@ -431,4 +431,41 @@ SummaryScreen_UpdateGFX:
 	ld de, wShadowOAM
 	ld bc, wShadowOAMEnd - wShadowOAM
 	rst CopyBytes
-	farjp HDMATransferTileMapToWRAMBank3
+	; fallthrough
+SummaryScreen_TransferTilemap:
+; Show the tilemap, with the cells of any narrow description in their own bank.
+	farcall HDMATransferTileMapToWRAMBank3
+	hlcoord 1, 15
+	farcall UpdateNarrowDescriptionCells
+	; This is the start of a frame, so there is time before these rows are drawn.
+	hlcoord 1, 15, wAttrmap
+	debgcoord 1, 15
+	call .CopyAttributes
+	hlcoord 1, 17, wAttrmap
+	debgcoord 1, 17
+.CopyAttributes:
+	ld c, TEXTBOX_INNERW / 6
+.loop
+	di
+	ld a, 1
+	ldh [rVBK], a
+	; wait for the next HBlank to start
+.wait_no_hblank
+	ldh a, [rSTAT]
+	and STAT_MODE
+	jr z, .wait_no_hblank
+.wait_hblank
+	ldh a, [rSTAT]
+	and STAT_MODE
+	jr nz, .wait_hblank
+rept 6
+	ld a, [hli]
+	ld [de], a
+	inc de
+endr
+	xor a
+	ldh [rVBK], a
+	ei
+	dec c
+	jr nz, .loop
+	ret

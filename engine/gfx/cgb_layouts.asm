@@ -777,7 +777,7 @@ endr
 
 	call WipeAttrMap
 
-	hlcoord 6, 4, wAttrmap
+	hlcoord NARROW_LIST_X, 4, wAttrmap
 	lb bc, 7, 1
 	ld a, $2
 	call FillBoxWithByte
@@ -844,13 +844,14 @@ endr
 	ld [hl], a
 
 	ld a, $1
-	ldcoord_a 7, 2, wAttrmap
-	ldcoord_a 7, 4, wAttrmap
-	ldcoord_a 7, 6, wAttrmap
-	ldcoord_a 7, 8, wAttrmap
-	ldcoord_a 7, 10, wAttrmap
+	ldcoord_a NARROW_LIST_X, 2, wAttrmap
+	ldcoord_a NARROW_LIST_X, 4, wAttrmap
+	ldcoord_a NARROW_LIST_X, 6, wAttrmap
+	ldcoord_a NARROW_LIST_X, 8, wAttrmap
+	ldcoord_a NARROW_LIST_X, 10, wAttrmap
 	hlcoord 0, 2, wAttrmap
 	lb bc, 5, 5
+	ld a, $1 | BG_BANK1
 	call FillBoxWithByte
 
 	hlcoord 1, 8, wAttrmap

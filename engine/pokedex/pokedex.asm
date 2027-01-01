@@ -2038,14 +2038,8 @@ Pokedex_PrintAbilityWithDescription:
 	push bc
 	farcall PrintAbility
 	pop bc
-	ld a, [wTextboxFlags]
-	push af
-	set NO_LINE_SPACING_F, a
-	ld [wTextboxFlags], a
-	farcall PrintAbilityDescription
-	pop af
-	ld [wTextboxFlags], a
-	ret
+	hlcoord 1, 15
+	farjp PrintWideAbilityDescription
 
 Pokedex_SetModeSearchPals:
 	ld a, BANK(wBGPals1)

@@ -176,8 +176,8 @@ GiveTakePartyMonItem:
 	call GetItemName
 	ld de, wStringBuffer1
 .not_holding_anything
-	hlcoord 1, 16
-	rst PlaceString
+	farcall PlaceNarrowPrompt
+	call PlaceMenuString
 	ld hl, GiveTakeItemMenuData
 	call LoadMenuHeader
 	call VerticalMenu
@@ -200,6 +200,7 @@ GiveTakePartyMonItem:
 	call ClearPalettes
 	call .GiveItem
 	call ClearPalettes
+	call DelayFrame ; the names of items use the same tiles
 	call LoadFontsBattleExtra
 	call ExitMenu
 	xor a
@@ -1614,7 +1615,7 @@ MoveScreen_ListMovesFast:
 	jr z, .not_swapping
 	hlcoord 1, 14
 	ld de, String_MoveSwap
-	rst PlaceString
+	call PlaceNarrowDescription
 	ld a, TRANSFER_TILEMAP
 	ldh [hBGMapMode], a
 	ret

@@ -184,6 +184,23 @@ ShowInstantText:
 	ret z
 	farjp _ShowInstantText
 
+PlaceMenuString::
+; Print string de in the narrow font in the c cells at hl. Their tiles have to be in
+; the tilemap already, and the attributes tell which bank those are in.
+	farcall StartMenuString
+	push hl
+	push bc
+	rst PlaceString
+	pop bc
+	pop hl
+	farjp FinishMenuString
+
+PlaceNarrowDescription::
+; Print string de in the narrow font on two lines, of which the first is at hl.
+	farcall _StartNarrowDescription
+	rst PlaceString
+	farjp _FinishNarrowDescription
+
 PlaceNarrowString::
 ; PlaceString over a message box that has narrow text.
 	ld a, TRUE
@@ -368,9 +385,7 @@ ContText::
 	ld a, [wLinkMode]
 	or a
 	call z, UnloadBlinkingCursor
-	call TextScroll
-	call TextScroll
-	farcall _NextNarrowTextLine
+	call ScrollTextLine
 	hlcoord TEXTBOX_INNERX, TEXTBOX_INNERY + 2
 	pop de
 	jmp NextChar
@@ -594,6 +609,12 @@ INCLUDE "data/text/plural_table.asm"
 
 TextScroll::
 	farjp _TextScroll
+
+ScrollTextLine::
+; Move the bottom line of a message up to the top one.
+	call TextScroll
+	call TextScroll
+	farjp _NextNarrowTextLine
 
 Text_WaitBGMap::
 	call ShowInstantText

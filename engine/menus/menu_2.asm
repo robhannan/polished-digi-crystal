@@ -1,11 +1,11 @@
 PlaceMenuKeyItemName:
-; places a star near the name if registered
+; If it's registered, show how below the end of the name, where other items have a count.
 	push hl
 	push de
-	dec de
-	dec de
-	ld a, ' '
-	ld [de], a
+	ld hl, SCREEN_WIDTH + NARROW_LIST_NAME_TILES - 1
+	add hl, de
+	ld d, h
+	ld e, l
 	ld a, [wMenuSelection]
 	push bc
 	and a
@@ -46,41 +46,48 @@ PlaceMenuKeyItemName:
 	pop hl
 
 	; Now, handle the item name itself.
-	push de
-	ld de, GetKeyItemName
 	ld a, [wMenuSelection]
 	and a
-	jr _PlaceMenuItemName
-PlaceMenuItemName:
-	push de
-	ld de, GetItemName
-	ld a, [wMenuSelection]
-	cp CANCEL
-	; fallthrough
-_PlaceMenuItemName:
-	jr z, .cancel
-	ld [wNamedObjectIndex], a
-	call _de_
-	jr .got_string
-.cancel
-	ld de, ScrollingMenu_CancelString ; found in scrolling_menu.asm
-.got_string
-	pop hl
-	rst PlaceString
-	ret
+	jr nz, .got_name
+	dec a
+.got_name
+	ld h, d
+	ld l, e
+	ld d, NARROW_LIST_KEY_ITEM
+	jr PlaceMenuNarrowName
+
+PlaceMenuNarrowItemName:
+	ld h, d
+	ld l, e
+	ld d, NARROW_LIST_ITEM
+	jr PlaceMenuNarrowSelection
 
 PlaceMenuExpCandyName:
-	push de
-	ld de, GetExpCandyName
-	ld a, [wMenuSelection]
-	cp CANCEL
-	jr _PlaceMenuItemName
+	ld h, d
+	ld l, e
+	ld d, NARROW_LIST_EXP_CANDY
+	jr PlaceMenuNarrowSelection
 
 PlaceMenuTMHMName:
-	push de
+	ld h, d
+	ld l, e
+	ld d, NARROW_LIST_TMHM
+PlaceMenuNarrowSelection:
 	ld a, [wMenuSelection]
+PlaceMenuNarrowName:
+	ld e, a
+	farjp PlaceNarrowListName
+
+PlaceMenuItemName:
+; for lists on top of a map, which don't have tiles for the narrow font
+	push de
+	ld de, ScrollingMenu_CancelString ; found in scrolling_menu.asm
+	ld a, [wMenuSelection]
+	cp CANCEL
+	jr z, .got_string
 	ld [wNamedObjectIndex], a
-	call GetTMHMName
+	call GetItemName
+.got_string
 	pop hl
 	rst PlaceString
 	ret

@@ -1949,6 +1949,10 @@ wAbilityFlags:: db
 wAbilityDisplaySpeed:: db ; (Characters - 1) per DelayFrame
 NEXTU
 wWeatherScratch:: ds SCREEN_HEIGHT_PX + 2 * TILE_WIDTH
+NEXTU
+	ds $e00
+; 1bpp tiles of the string that is being drawn for narrow cells
+wNarrowCellTiles:: ds (TEXTBOX_INNERW * 2 + 1) * TILE_1BPP_SIZE
 ENDU
 
 
