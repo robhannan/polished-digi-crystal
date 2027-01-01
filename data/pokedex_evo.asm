@@ -9,6 +9,7 @@ DEF EVOTEXT_ENTRY_SIZE EQU 9
 Pokedex_EvoTexts:
 	evo_text EVOLVE_LEVEL, .ReachLevelOnly, .Empty, .GrowHint1, .GrowHint2
 	evo_text EVOLVE_ITEM, .UseItem, .Name, .ItemHint1, .ItemHint2
+	evo_text EVOTEXT_CREST, .UseCrest, .CrestWarp, .CrestHint1, .CrestHint2
 	evo_text EVOLVE_TRADE, .TradeHolding, .Name, .TradeHint1, .TradeHint2
 	evo_text EVOLVE_HOLDING, .LevelHolding, .Name, .HoldHint1, .HoldHint2
 	evo_text EVOLVE_LOCATION, .LevelAt, .Name, .PlaceHint1, .PlaceHint2
@@ -51,6 +52,8 @@ Pokedex_EvoTexts:
 .AttackAbove: db "with Attack above Defense.@"
 .AttackNotAbove: db "with Attack not above Defense.@"
 .UseItem: db "Use the Digimental of@"
+.UseCrest: db "Use the ", EVOTEXT_NAME, "@"
+.CrestWarp: db "to warp straight to it.@"
 .TradeHolding: db "Trade it while it holds:@"
 .LevelHolding: db "Gain a level while holding:@"
 .LevelAt: db "Gain a level at this place:@"
@@ -71,6 +74,8 @@ Pokedex_EvoTexts:
 .GrowHint2: db "grow stronger.@"
 .ItemHint1: db "Hint: The right Digimental@"
 .ItemHint2: db "awakens it.@"
+.CrestHint1: db "Hint: One of the Crests@"
+.CrestHint2: db "lets it skip ahead.@"
 .TradeHint1: db "Hint: Trade it along with@"
 .TradeHint2: db "something special.@"
 .HoldHint1: db "Hint: It needs to hold@"

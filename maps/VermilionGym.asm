@@ -77,7 +77,8 @@ VermilionGymSurgeScript:
 	setevent EVENT_BEAT_JUGGLER_HORTON
 	setevent EVENT_BEAT_GUITARISTF_JANET
 	opentext
-	givebadge THUNDERBADGE, KANTO_REGION
+	setflag ENGINE_THUNDERBADGE
+	verbosegivekeyitem CREST_KNOWLEDGE
 	callstd kantopostgymevents
 .FightDone:
 	checkevent EVENT_GOT_TM57_WILD_CHARGE
@@ -213,16 +214,13 @@ LtSurgeWinLossText:
 	text "Surge: Arrrgh!"
 	line "You are strong!"
 
-	para "OK, kid. You get the Thunder"
-	line "Badge!"
+	para "OK, kid. You get the Crest of"
+	line "Knowledge!"
 	done
 
 LtSurgeThunderBadgeText:
 	text "Surge: Consider it proof that"
 	line "you defeated me."
-
-	para "Looks good on your Trainer"
-	line "Card, doesn't it?"
 
 	para "You wear it proudly, hear?"
 

@@ -48,7 +48,8 @@ FuchsiaGymJanineScript:
 	variablesprite SPRITE_FUCHSIA_GYM_4, SPRITE_SCHOOLBOY
 	special RefreshSprites
 	opentext
-	givebadge MARSHBADGE, KANTO_REGION
+	setflag ENGINE_MARSHBADGE
+	verbosegivekeyitem CREST_HOPE
 	callstd kantopostgymevents
 	sjumpfwd .AfterBattle
 .FightDone:
@@ -227,12 +228,8 @@ JanineText_ToughOne:
 	text "Janine: You're a tough one. You"
 	line "definitely won…"
 
-if DEF(FAITHFUL)
-	para "Here's the Soul"
-else
-	para "Here's the Marsh"
-endc
-	line "Badge. Take it."
+	para "Here's the Crest of Hope."
+	line "Take it."
 	done
 
 JanineText_ToxicSpeech:

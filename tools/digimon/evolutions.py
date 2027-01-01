@@ -18,6 +18,9 @@ LIST = 'docs/digimon/evolutions.txt'
 DIGIMENTALS = {'Courage', 'Friendship', 'Love', 'Sincerity', 'Knowledge', 'Reliability', 'Hope', 'Light', 'Miracles', 'Fate'}
 # These lead straight to a Mega.
 GOLDEN = {'digimental Miracles', 'digimental Fate'}
+# Crest -> the Mega that a Rookie, Champion or Ultimate warps to.
+CRESTS = {'Courage': 'Wargreymon', 'Friendship': 'Metalgarurumon', 'Love': 'Phoenixmon',
+	'Knowledge': 'HerculesKabuterimon', 'Sincerity': 'Rosemon', 'Reliability': 'Vikemon', 'Hope': 'Seraphimon', 'Light': 'Ophanimon'}
 LEVEL = re.compile(r'L(\d+)((?: (?:day|night|atk|def|friend|neglect|faint|wins\d+))*)')
 CONDITIONS = {'day': 'EVO_DAY', 'night': 'EVO_NIGHT', 'friend': 'EVO_FRIENDLY', 'neglect': 'EVO_NEGLECTED'}
 # Holy beast -> the item that only wild ones carry.
@@ -56,7 +59,7 @@ def find_problems(links, stages):
 	for name, method, result in links:
 		routes[name].append((method, result))
 		if stages[result] != stages[name] + 1 and not (
-				method in GOLDEN or method.startswith('dna') or stages[name] >= 5):
+				method in GOLDEN or method.startswith(('dna', 'crest')) or stages[name] >= 5):
 			problems.append(f'{name} skips a stage to {result}')
 		if method.startswith('dna '):
 			partner, level = method[4:].rsplit(' ', 1)
@@ -68,6 +71,9 @@ def find_problems(links, stages):
 		elif method.startswith('digimental '):
 			if method[11:] not in DIGIMENTALS:
 				problems.append(f'{name}: unknown Digimental {method}')
+		elif method.startswith('crest '):
+			if CRESTS.get(method[6:]) != result or stages[name] not in (2, 3, 4):
+				problems.append(f'{name}: {method} does not lead to {result}')
 		elif method == 'hold core':
 			if result not in CORES:
 				problems.append(f'{name}: {result} has no core')
@@ -76,6 +82,7 @@ def find_problems(links, stages):
 		elif (wins := re.search(r'wins(\d+)', method)) and int(wins[1]) not in range(10, 151, 10):
 			problems.append(f'{name}: {wins[0]} is not a multiple of 10 up to 150')
 	for name, found in routes.items():
+		found = [(m, b) for m, b in found if not m.startswith('crest')]  # a crest can lead to the usual Mega
 		if len({b for _, b in found}) < len({m for m, _ in found if not m.startswith('dna')}):
 			problems.append(f'{name} reaches the same Digimon twice')
 		levels = [m for m, _ in found if m.startswith('L')]
@@ -96,6 +103,8 @@ def evo_lines(links, constants):
 			continue
 		if kind == 'digimental':
 			lines[name].append(f'EVOLVE_ITEM, DIGIMENTAL_{rest[0].upper()}, {result}')
+		elif kind == 'crest':
+			lines[name].append(f'EVOLVE_ITEM, CREST_{rest[0].upper()}, {result}')
 		elif kind == 'hold':
 			lines[name].append(f'EVOLVE_HOLDING, {CORES[beast]}, TR_ANYTIME, {result}')
 		elif not rest:
@@ -119,6 +128,8 @@ def babies(links, stages):
 	costs = {name: (0, name) for name in stages if stages[name] <= 1}
 	for _ in stages:
 		for name, method, result in links:
+			if method.startswith('crest'):
+				continue  # the plain route is the same family
 			if name in costs and stages[name] >= 1:
 				cost = 1 if ' ' not in method else 5 if method.startswith('dna') else 2
 				route = (costs[name][0] + cost, costs[name][1])
@@ -135,6 +146,8 @@ def levels(links, stages):
 	"""Digimon -> the lowest and highest level Wonder Trade offers it at."""
 	lowest, highest = {}, {name: 100 for name in stages}
 	for name, method, result in links:
+		if method.startswith('crest'):
+			continue  # Wonder Trade keeps to the usual level
 		found = re.match(r'(?:L|dna .* )(\d+)(.*)', method)
 		level = max(int(found[1]) if found else 0, FLOORS[stages[result]])
 		lowest[result] = min(level, lowest.get(result, 100))

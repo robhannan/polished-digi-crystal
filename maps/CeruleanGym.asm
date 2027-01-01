@@ -78,7 +78,8 @@ CeruleanGymMistyScript:
 	setevent EVENT_BEAT_SAILOR_PARKER
 	setevent EVENT_BEAT_SAILOR_EDDIE
 	opentext
-	givebadge CASCADEBADGE, KANTO_REGION
+	setflag ENGINE_CASCADEBADGE
+	verbosegivekeyitem CREST_RELIABILITY
 	callstd kantopostgymevents
 .FightDone:
 	checkevent EVENT_GOT_TM63_WATER_PULSE
@@ -269,8 +270,8 @@ MistyWinLossText:
 
 	para "I'll admit that you are skilled…"
 
-	para "Here you go. It's the Cascade"
-	line "Badge."
+	para "Here you go. It's the Crest of"
+	line "Reliability."
 	done
 
 MistyGiveTMText:

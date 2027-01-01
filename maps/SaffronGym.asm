@@ -75,7 +75,8 @@ SaffronGymSabrinaScript:
 	setevent EVENT_BEAT_PSYCHIC_FRANKLIN
 	setevent EVENT_BEAT_MEDIUM_REBECCA
 	opentext
-	givebadge SOULBADGE, KANTO_REGION
+	setflag ENGINE_SOULBADGE
+	verbosegivekeyitem CREST_LIGHT
 	callstd kantopostgymevents
 .FightDone:
 	checkevent EVENT_GOT_TM29_PSYCHIC
@@ -181,12 +182,12 @@ SabrinaIntroText:
 	para "Three years ago I had a vision"
 	line "of your arrival."
 
-	para "You're after my Badge."
+	para "You're after my Crest."
 
 	para "I don't enjoy battling, but it's"
 	line "my duty as a Leader"
 
-	para "to confer Badges on anyone who"
+	para "to give a Crest to anyone who"
 	line "has proven themselves worthy."
 
 	para "Since you wish it, I will show"
@@ -201,13 +202,8 @@ SabrinaWinLossText:
 	para "Maybe it isn't possible to fully"
 	line "predict what the future holds…"
 
-	para "OK, you win. You"
-	line "earned yourself"
-if DEF(FAITHFUL)
-	cont "the Marsh Badge."
-else
-	cont "the Soul Badge."
-endc
+	para "OK, you win. You earned the"
+	line "Crest of Light."
 	done
 
 SabrinaMarshBadgeText:

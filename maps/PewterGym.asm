@@ -35,7 +35,8 @@ PewterGymBrockScript:
 	setevent EVENT_BEAT_CAMPER_JERRY
 	setevent EVENT_BEAT_HIKER_EDWIN
 	opentext
-	givebadge BOULDERBADGE, KANTO_REGION
+	setflag ENGINE_BOULDERBADGE
+	verbosegivekeyitem CREST_LOVE
 	callstd kantopostgymevents
 .FightDone:
 	checkevent EVENT_GOT_TM48_ROCK_SLIDE
@@ -118,7 +119,7 @@ BrockWinLossText:
 	para "You're stronger than I"
 	line "expected…"
 
-	para "Go ahead--take this Badge."
+	para "Go ahead--take this Crest."
 	done
 
 BrockBoulderBadgeText:

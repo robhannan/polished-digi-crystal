@@ -11,6 +11,7 @@ DEF EVOTEXT_MEMBER  EQU $04 ; the next partner in a DNA group
 DEF EVOTEXT_DNA       EQU $20
 DEF EVOTEXT_DNA_GROUP EQU $21
 DEF EVOTEXT_NONE      EQU $22
+DEF EVOTEXT_CREST     EQU $23 ; EVOLVE_ITEM with a crest
 DEF EVOTEXT_IF        EQU $40 ; + EVO_* conditions, with any number of wins as EVO_TEN_WINS
 DEF EVOTEXT_STAT      EQU $80 ; + ATK_*_DEF
 DEF EVOTEXT_HAPPINESS EQU $90 ; + TR_*
@@ -417,7 +418,7 @@ Pokedex_GetEvoRoute:
 .evolution
 	call .GetEvoByte
 	cp -1
-	jr z, .fusions
+	jmp z, .fusions
 	ld [wPokedex_EvoKey], a
 	ld b, a
 	call .GetEvoByte
@@ -462,6 +463,8 @@ Pokedex_GetEvoRoute:
 	ld a, EVOTEXT_STAT
 	jr z, .combine
 	ld a, b
+	cp EVOLVE_ITEM
+	jr z, .key_item
 	cp EVOLVE_HAPPINESS
 	scf
 	ret nz
@@ -470,6 +473,15 @@ Pokedex_GetEvoRoute:
 	ld a, EVOTEXT_HAPPINESS
 .combine
 	add c
+	ld [wPokedex_EvoKey], a
+	scf
+	ret
+
+.key_item
+	ld a, [wPokedex_EvoLevel]
+	cp CRESTS_START
+	ret c ; a Digimental
+	ld a, EVOTEXT_CREST
 	ld [wPokedex_EvoKey], a
 	scf
 	ret
@@ -723,7 +735,9 @@ Pokedex_BuildEvoText:
 	cp EVOLVE_MOVE
 	jmp z, GetMoveName
 	cp EVOLVE_ITEM
-	jmp z, GetKeyItemName ; Digimentals
+	jmp z, GetKeyItemName
+	cp EVOTEXT_CREST
+	jmp z, GetKeyItemName
 	jmp GetItemName
 .landmark
 	ld a, [wPokedex_EvoLevel]

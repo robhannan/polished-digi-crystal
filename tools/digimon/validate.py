@@ -126,7 +126,9 @@ def check_evo_texts():
 		elif method == 'EVOLVE_STAT':
 			key = f'EVOTEXT_STAT+{condition}'
 		elif method == 'EVOLVE_ITEM':
-			check(value.startswith('DIGIMENTAL_'), f'pokedex_evo.asm: {value} is not a Digimental')
+			check(value.startswith(('DIGIMENTAL_', 'CREST_')), f'pokedex_evo.asm: {value} is not a Digimental or a crest')
+			if value.startswith('CREST_'):
+				key = 'EVOTEXT_CREST'
 		check(key in texts, f'pokedex_evo.asm: no text for {method}, {value}, {condition}')
 
 

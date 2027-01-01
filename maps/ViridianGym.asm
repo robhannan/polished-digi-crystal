@@ -41,7 +41,8 @@ ViridianGymBlueScript:
 	setevent EVENT_BEAT_COOLTRAINERF_BONITA
 	setevent EVENT_BEAT_ACE_DUO_ELAN_AND_IDA
 	opentext
-	givebadge EARTHBADGE, KANTO_REGION
+	setflag ENGINE_EARTHBADGE
+	verbosegivekeyitem CREST_COURAGE
 	setevent EVENT_FINAL_BATTLE_WITH_LYRA
 .FightDone:
 	checkevent EVENT_GOT_TM71_STONE_EDGE
@@ -64,7 +65,7 @@ ViridianGymBlueScript:
 
 	para "You are a good trainer."
 
-	para "With eight Badges from Kanto,"
+	para "With eight Crests from Kanto,"
 
 	para "you can challenge the Elite"
 	line "Four again."
@@ -189,7 +190,7 @@ LeaderBlueWinText:
 	para "…"
 
 	para "Tch, all right… Here, take this--"
-	line "it's the Earth Badge."
+	line "it's the Crest of Courage."
 	done
 
 LeaderBlueAfterText:

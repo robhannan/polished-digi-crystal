@@ -293,6 +293,14 @@ KeyItemDescriptions:
 	dw KnowledgeDigimentalDesc
 	dw LightDigimentalDesc
 	dw FateDigimentalDesc
+	dw CourageCrestDesc
+	dw FriendshipCrestDesc
+	dw LoveCrestDesc
+	dw KnowledgeCrestDesc
+	dw SincerityCrestDesc
+	dw ReliabilityCrestDesc
+	dw HopeCrestDesc
+	dw LightCrestDesc
 	dw ShinyCharmDesc
 	dw OvalCharmDesc
 	dw CatchCharmDesc
@@ -622,6 +630,46 @@ PokeDollDesc:
 
 AbilityCapDesc:
 	text "Switches a #mon's ability."
+	done
+
+CourageCrestDesc:
+	text "Warps Agumon and its kin to"
+	next "Wargreymon."
+	done
+
+FriendshipCrestDesc:
+	text "Warps Gabumon and its kin to"
+	next "Metalgarurumon."
+	done
+
+LoveCrestDesc:
+	text "Warps Biyomon and its kin to"
+	next "Phoenixmon."
+	done
+
+KnowledgeCrestDesc:
+	text "Warps Tentomon and its kin to"
+	next "HerculesKabuterimon."
+	done
+
+SincerityCrestDesc:
+	text "Warps Palmon and its kin to"
+	next "Rosemon."
+	done
+
+ReliabilityCrestDesc:
+	text "Warps Gomamon and its kin to"
+	next "Vikemon."
+	done
+
+HopeCrestDesc:
+	text "Warps Patamon and its kin to"
+	next "Seraphimon."
+	done
+
+LightCrestDesc:
+	text "Warps Salamon and its kin to"
+	next "Ophanimon."
 	done
 
 SincerityDigimentalDesc:

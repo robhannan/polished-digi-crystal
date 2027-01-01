@@ -41,7 +41,8 @@ CeladonGymErikaScript:
 	setevent EVENT_BEAT_AROMA_LADY_DAHLIA
 	setevent EVENT_BEAT_TWINS_JO_AND_ZOE
 	opentext
-	givebadge RAINBOWBADGE, KANTO_REGION
+	setflag ENGINE_RAINBOWBADGE
+	verbosegivekeyitem CREST_SINCERITY
 	callstd kantopostgymevents
 .FightDone:
 	checkevent EVENT_GOT_TM19_GIGA_DRAIN
@@ -138,8 +139,8 @@ ErikaBeatenText:
 
 	para "You are remarkably strong…"
 
-	para "I shall give you the Rainbow"
-	line "Badge…"
+	para "I shall give you the Crest of"
+	line "Sincerity…"
 	done
 
 ErikaExplainTMText:
