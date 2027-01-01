@@ -1344,6 +1344,127 @@ def main_menu(game):
 	return 'Would you like to save the game?', 'saved the game.'
 
 
+COLORS = [r'Red +Blue', r'Yellow +Green', r'White +Black', 'Pink']
+
+
+def cases(game):
+	"""The lists of wings and candies on top of the party, and the Apricorn Box on top of the bag."""
+	game.add('KIMERAMON', 40)
+	game.poke('wKeyItems', ITEMS['WING_CASE'], ITEMS['CANDY_JAR'], ITEMS['APRICORN_BOX'], 0)
+	game.poke('wWingAmounts', *sum(([(111 * i) >> 8, 111 * i & 0xff] for i in range(6)), []))
+	game.poke('wCandyAmounts', 5, 14, 23, 32, 0)
+	game.poke('wApricorns', *range(11, 78, 11))
+	game.press('start', after=60)
+	game.choose('Bag')
+	game.tick(90)
+	for _ in range(8):
+		if any('Wing Case' in row for row in game.screen_text()):
+			break
+		game.press('right', after=60)
+	wings = ['Health Wing', 'Muscle Wing', 'Resist Wing', 'Genius Wing', 'Clever Wing', 'Swift Wing']
+	numbers = dict(zip(wings, (0, 111, 222, 444, 555, 333)))
+
+	game.use('Wing Case', 'Kimeramon')
+	game.tick(60)
+	game.check_list(*wings[:5], numbers=numbers)
+	game.check_rows(['Swift Wing', 'Cancel', r'Raises Health\.'])
+	game.press('a', after=30)
+	game.check_rows([r"You don't have any\."])
+	game.press('a', after=60)
+	game.choose('Kimeramon')
+	game.tick(60)
+	for stat in 'Attack', 'Defense', r'Sp\.Atk', r'Sp\.Def', 'Speed':
+		game.press('down', after=20)
+		game.check_rows([f'Raises {stat}'])
+	game.press('down', after=20)
+	game.check_rows([r"Don't use\."])
+	game.press('up', 'up', after=20)
+	game.press('a', after=40)
+	game.check_rows([r'Use how many\?'])
+	game.press('a')
+	game.mash(lambda: game.cursor_at('Yes'), what='the question')
+	game.press('a')
+	game.mash(lambda: game.cursor_at('Kimeramon'), what='the party')
+	game.choose('Kimeramon')
+	game.tick(60)
+	numbers['Clever Wing'] -= 1
+	game.check_list(*wings[:5], numbers=numbers)
+	game.back('Wing Case')
+
+	game.use('Candy Jar', 'Kimeramon')
+	game.tick(60)
+	game.check_rows(['XS', 'S +', 'M', 'L', 'XL', 'Cancel', r'Gives 100 Exp\.'])
+	for amount in 800, 3000, 10000, 30000:
+		game.press('down', after=20)
+		game.check_rows([rf'Gives {amount} Exp\.'])
+	game.press('a', after=30)
+	game.check_rows([r"You don't have any\."])
+	game.press('a', after=60)
+	game.choose('Kimeramon')
+	game.tick(60)
+	game.press('a', after=40)
+	game.check_rows([r'Use how many\?'])
+	game.press('a')
+	game.mash(lambda: game.cursor_at('Kimeramon'), what='the party')
+	game.back('Candy Jar')
+
+	game.choose('Apricorn Box')
+	game.choose('Use')
+	game.tick(60)
+	game.check_rows(COLORS + ['×11 +×22', '×33 +×44', '×55 +×66', '×77'])
+	game.back('Apricorn Box')
+	game.leave()
+	return '1 will be applied. Proceed?',
+
+
+def apricorns(game):
+	"""Choosing some for Kurt, then the box with all of them where tiles for footprints are needed."""
+	names = [f'{color} Apricorn' for color in ('Red', 'Blu', 'Ylw', 'Grn', 'Wht', 'Blk', 'Pnk')]
+	game.poke('wApricorns', *range(11, 78, 11))
+	game.go('KURTS_HOUSE', 4, 5)
+	before = game.map_looks()
+	game.script('opentext', game.special('Special_SelectApricornForKurt'), 'closetext')
+	game.mash(lambda: game.cursor_at(names[0]), what='the list')
+	game.tick(30)
+	game.check_list(*names[:4])
+	for _ in range(5):
+		game.press('down', after=12)
+	game.check_list(*names[2:6])
+	game.press('a', after=30)
+	game.mash(lambda: any('×01' in row for row in game.screen_text()), what='the number')
+	game.check_rows([r'│Blk Apricorn'])
+	game.press('up', after=12)
+	game.check_rows([r'×02'])
+	game.press('b', after=30)
+	game.mash(lambda: game.cursor_at(''), what='the list')
+	for _ in range(4):
+		game.press('down', after=12)
+	game.check_rows(['Cancel'])
+	game.press('a', after=30)
+	game.mash(game.ended, what='the map')
+	game.tick(30)
+	game.same_map(before, 'the list')
+	game.go('ROUTE_32_COAST', 17, 50)
+	before = game.map_looks()
+	game.script('opentext', ('callasm', game.sym['ApricornBox']), 'closetext')
+	game.tick(60)
+	game.check_rows(COLORS)
+	game.press('a')
+	game.mash(game.ended, what='the map')
+	game.tick(30)
+	game.same_map(before, 'the Apricorn Box')
+	game.press('start', after=60)
+	game.choose('Save')
+	game.wait('save the game?')
+	game.tick(40)
+	game.check_rows(['Player', 'Badges', 'Time'])
+	game.press('b', after=90)
+	game.press('b', after=90)
+	game.same_map(before, 'the save box')
+	game.go('PLAYERS_HOUSE_2F', *game.home)
+	return ()
+
+
 def reset_clock(game):
 	"""The day and time have to be set again after the clock has been off for too long."""
 	game.press('start', after=60)
@@ -1894,7 +2015,7 @@ def screens(game):
 	return 'Choose a Digimon.', 'Back on the map, safe and sound.',
 
 
-SCENARIOS = [intro, speeds, paragraphs, sign, yes_no, mart, items, phone, pokegear, pc, save, egg, bag, lists, long_lists, item_pc, long_item_pc, mailbox, main_menu, reset_clock, clock, card, naming, moves, party, long_party, summary, wild, win, faint, trainer, large_pictures, picture,
+SCENARIOS = [intro, speeds, paragraphs, sign, yes_no, mart, items, phone, pokegear, pc, save, egg, bag, lists, long_lists, item_pc, long_item_pc, mailbox, main_menu, reset_clock, clock, card, naming, cases, apricorns, moves, party, long_party, summary, wild, win, faint, trainer, large_pictures, picture,
 	center, screens]
 
 
