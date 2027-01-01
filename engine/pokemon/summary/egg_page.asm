@@ -18,19 +18,41 @@ SummaryScreen_Egg:
 	ld hl, wSummaryScreenOAMSprite03YCoord
 	ld [hl], a
 
+	; This needs wDecompressScratch, where the text goes after it.
+	ld a, [wCurPartySpecies]
+	push af
+	ld a, EGG
+	ld [wCurPartySpecies], a
+	hlcoord 0, 1
+	call PrepMonFrontpic
+	call .AnimateEgg
+	pop af
+	ld [wCurPartySpecies], a
+
 	ld de, .NoString
 	hlbgcoord 0, 0, wSummaryScreenWindowBuffer
-	rst PlaceString
+	summary_text EGG_NUMBER
+	call SummaryScreen_PlaceText
 	ld de, .EggString
 	hlbgcoord 0, 1, wSummaryScreenWindowBuffer
-	rst PlaceString
+	summary_text EGG_NAME
+	call SummaryScreen_PlaceText
 	ld de, .OTString
 	hlbgcoord 0, 4, wSummaryScreenWindowBuffer
-	rst PlaceString
+	summary_text EGG_OT
+	call SummaryScreen_PlaceText
 	ld de, .IDString
-	hlbgcoord 2, 5, wSummaryScreenWindowBuffer
-	rst PlaceString
+	hlbgcoord 1, 5, wSummaryScreenWindowBuffer
+	summary_text EGG_ID
+	call SummaryScreen_PlaceText
 
+	; Place the second line first, so that the strings start on the other one.
+	hlcoord 1, 15
+	lb bc, SUMMARY_TILE_EGG_STATUS + SUMMARY_CELLS_EGG_STATUS, SUMMARY_CELLS_EGG_STATUS
+	call SummaryScreen_StartText
+	hlcoord 1, 13
+	summary_text EGG_STATUS
+	call SummaryScreen_StartText
 	ld a, [wTempMonHappiness] ; egg status
 	ld de, .SoonString
 	cp $6
@@ -43,8 +65,9 @@ SummaryScreen_Egg:
 	jr c, .picked
 	ld de, .ALotMoreTimeString
 .picked
-	hlcoord 1, 13
 	rst PlaceString
+	lb bc, SUMMARY_TILE_EGG_STATUS, 2 * SUMMARY_CELLS_EGG_STATUS
+	call SummaryScreen_FinishText
 
 	ld hl, .EggPalettes
 	ld bc, 1 palettes
@@ -57,16 +80,6 @@ SummaryScreen_Egg:
 	ld de, wSummaryScreenPals palette SUMMARY_PAL_SHINY_POKERUS
 	rst CopyBytes
 
-	ld a, [wCurPartySpecies]
-	push af
-	ld a, EGG
-	ld [wCurPartySpecies], a
-	hlcoord 0, 1
-	call PrepMonFrontpic
-	call .AnimateEgg
-	pop af
-	ld [wCurPartySpecies], a
-
 	ld a, [wTempMonHappiness]
 	cp 6
 	ret nc
@@ -77,44 +90,32 @@ SummaryScreen_Egg:
 INCLUDE "gfx/stats/egg_page.pal"
 
 .NoString:
-	text "№.???"
-	done
+	db "No. ???@"
 
 .EggString:
-	text "Egg"
-	done
+	db "Egg@"
 
 .OTString:
-	text "OT/?????"
-	done
+	db "OT/ ?????@"
 
 .IDString:
-	text "<ID>№.?????"
-	done
+	db " ID No. ?????@"
 
 .SoonString:
-	text "It's making sounds"
-	next "inside. It's going"
-	next "to hatch soon!"
-	done
+	db   "It's making sounds inside."
+	next "It's going to hatch soon!@"
 
 .CloseString:
-	text "It moves around"
-	next "sometimes. It's"
-	next "close to hatching."
-	done
+	db   "It moves around sometimes."
+	next "It's close to hatching.@"
 
 .MoreTimeString:
-	text "Wonder what's"
-	next "inside? It needs"
-	next "more time, though."
-	done
+	db   "Wonder what's inside?"
+	next "It needs more time, though.@"
 
 .ALotMoreTimeString:
-	text "This Egg needs a"
-	next "lot more time to"
-	next "hatch."
-	done
+	db   "This Egg needs a lot more"
+	next "time to hatch.@"
 
 .AnimateEgg:
 	call SummaryScreen_GetAnimationParam

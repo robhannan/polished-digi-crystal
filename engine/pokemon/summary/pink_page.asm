@@ -40,10 +40,12 @@ SummaryScreen_PinkPage:
 	ld d, b
 	ld e, c
 	hlbgcoord 0, 0, wSummaryScreenWindowBuffer
-	ld a, '№'
-	ld [hli], a
-	ld a, '.'
-	ld [hli], a
+	push de
+	summary_text NUMBER_LABEL
+	ld de, .NumberStr
+	call SummaryScreen_PlaceText
+	pop de
+	hlbgcoord SUMMARY_CELLS_NUMBER_LABEL, 0, wSummaryScreenWindowBuffer
 	lb bc, PRINTNUM_LEADINGZEROS | 2, 3
 	call PrintNumFromReg ; sets de
 
@@ -51,14 +53,21 @@ SummaryScreen_PinkPage:
 	ld hl, wTempMonNickname
 	call CopyNickname
 	hlbgcoord 0, 1, wSummaryScreenWindowBuffer
-	rst PlaceString
-	hlbgcoord 1, 2, wSummaryScreenWindowBuffer
-	ld a, '/'
-	ld [hli], a
-	push hl
+	summary_text NICKNAME
+	call SummaryScreen_PlaceText
 	call GetPartyPokemonName
-	pop hl
+	hlbgcoord 0, 2, wSummaryScreenWindowBuffer
+	summary_text SPECIES
+	call SummaryScreen_StartText
+	push bc
+	push de
+	ld de, .SpeciesStr
 	rst PlaceString
+	pop de
+	hlbgcoord 0, 2, wSummaryScreenWindowBuffer
+	rst PlaceString
+	pop bc
+	call SummaryScreen_FinishText
 
 	; Place ball
 	hlbgcoord 8, 3, wSummaryScreenWindowBuffer
@@ -85,9 +94,6 @@ SummaryScreen_PinkPage:
 	ld bc, 8
 	ld de, wSummaryScreenOAMSprite14
 	rst CopyBytes
-
-	ld c, 4
-	call DelayFrames
 
 	ld d, 0 | 8
 	ld a, [wBaseType1]
@@ -121,7 +127,8 @@ SummaryScreen_PinkPage:
 
 	ld de, .ExpPointStr
 	hlcoord 1, 13
-	rst PlaceString
+	summary_text EXP_LABEL
+	call SummaryScreen_PlaceText
 	hlcoord 12, 13
 	lb bc, 3, 7
 	ld de, wTempMonExp
@@ -133,10 +140,12 @@ SummaryScreen_PinkPage:
 	call PrintNum
 	ld de, .LevelUpStr
 	hlcoord 1, 15
-	rst PlaceString
+	summary_text LEVEL_UP_LABEL
+	call SummaryScreen_PlaceText
 	ld de, .ToStr
 	hlcoord 13, 17
-	rst PlaceString
+	summary_text TO_LABEL
+	call SummaryScreen_PlaceText
 	hlcoord 16, 17
 	call .PrintNextLevel
 	hlcoord 3, 17
@@ -217,25 +226,30 @@ SummaryScreen_PinkPage:
 	farcall BT_InRentalMode
 	hlbgcoord 0, 4, wSummaryScreenWindowBuffer
 	jr nz, .not_rental_mon
+	summary_text OT
 	ld de, .Rental_OT
-	rst PlaceString
-	ret
+	jmp SummaryScreen_PlaceText
 
 .not_rental_mon
+	summary_text OT
+	call SummaryScreen_StartText
+	push bc
 	ld de, .OTStr
 	rst PlaceString
-	ld de, .IDStr
-	hlbgcoord 2, 5, wSummaryScreenWindowBuffer
+	ld hl, wTempMonOT
+	call CopyNickname
+	hlbgcoord 0, 4, wSummaryScreenWindowBuffer
 	rst PlaceString
+	pop bc
+	call SummaryScreen_FinishText
+	ld de, .IDStr
+	hlbgcoord 1, 5, wSummaryScreenWindowBuffer
+	summary_text ID_LABEL
+	call SummaryScreen_PlaceText
 	hlbgcoord 5, 5, wSummaryScreenWindowBuffer
 	lb bc, PRINTNUM_LEADINGZEROS | 2, 5
 	ld de, wTempMonID
-	call PrintNum
-	ld hl, wTempMonOT
-	call CopyNickname
-	hlbgcoord 4, 4, wSummaryScreenWindowBuffer
-	rst PlaceString
-	ret
+	jmp PrintNum
 
 .PinkPalettes:
 INCLUDE "gfx/stats/pink_page.pal"
@@ -249,20 +263,22 @@ INCLUDE "gfx/stats/pink_page.pal"
 	db 31, 128, SUMMARY_TILE_OAM_STATUS + 1, 5
 
 .OTStr:
-	text "OT/"
-	done
+	db "OT/ @"
 
-.IDStr
-	text "<ID>№."
-	done
+.IDStr:
+	db " ID No.@"
 
 .Rental_OT:
-	text  "Rental"
-	next1 "  #mon"
-	done
+	db "Rental Digimon@"
+
+.NumberStr:
+	db "No.@"
+
+.SpeciesStr:
+	db "/@"
 
 .ExpPointStr:
-	db "Exp.Points@"
+	db "Exp. Points@"
 
 .LevelUpStr:
 	db "Level Up@"

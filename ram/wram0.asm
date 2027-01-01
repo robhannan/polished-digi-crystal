@@ -886,10 +886,11 @@ wSummaryScreenInterrupts:: ds 2 * 16
 wSummaryScreenPage:: db
 wSummaryScreenMoveCount:: db
 wSummaryMoveSwap:: db
+wSummaryScreenNewText:: db ; which panels have text or colors that aren't on screen yet
 
 ; Used to align window buffer for DMA copying
 ; Feel free to use or move data, an assert will fail if the memory becomes misaligned
-ds 9
+ds 8
 assert @ % 16 == 0
 
 wSummaryScreenWindowBuffer:: ds 32 * 10

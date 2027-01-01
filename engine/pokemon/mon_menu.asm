@@ -1473,10 +1473,31 @@ SetUpMoveScreenBG:
 	hlcoord 2, 0
 	lb bc, 2, 3
 	call ClearBox
-	ld de, wTempMonNickname
+	; The cells of names have their attributes before their tiles.
+	farcall SummaryScreen_LoadTextboxSpaceGFX
 	hlcoord 5, 1
+	ld c, MOVE_SCREEN_NICKNAME_CELLS
+	farcall StartMenuString
+	ld de, wTempMonNickname
 	rst PlaceString
-	hlcoord 15, 1
+	; The border goes on right after the last letter.
+	ld a, [wNarrowCellX]
+	add TILE_WIDTH - 2
+	rrca
+	rrca
+	rrca
+	and %11111
+	ld c, a
+	ld b, MOVE_SCREEN_NICKNAME_TILE
+	hlcoord 5, 1
+	farcall PlaceNarrowCellsInBank1
+	farcall FinishMenuString
+	ld de, String_PP
+	hlcoord MOVE_SCREEN_PP_X + 2, 2
+	lb bc, MOVE_SCREEN_PP_TILE, MOVE_SCREEN_PP_CELLS
+	call PlaceMenuLabel
+	; The level is beside the longest nickname, to have only the border above the heading.
+	hlcoord 13, 1
 	call PrintLevel
 	call SetDefaultBGPAndOBP
 	hlcoord 16, 0
@@ -1486,12 +1507,24 @@ SetUpMoveScreenBG:
 MoveScreen_ListMoves:
 	ld c, 2
 	call DelayFrames
-	hlcoord 1, 2
-	lb bc, 14, 18
-	call ClearBox
 	xor a
 	assert NO_BG_MAP_TRANSFER == 0
 	ldh [hBGMapMode], a
+	; Use the tiles that aren't on screen.
+	lda_coord MOVE_SCREEN_NAME_X, 3
+	cp MOVE_SCREEN_TILE
+	ld a, MOVE_SCREEN_TILE
+	jr nz, .got_tile
+	ld a, MOVE_SCREEN_TILE_2
+.got_tile
+	push af
+	; The heading of the PP column stays, but there may be an arrow beside it.
+	hlcoord 18, 2
+	ld [hl], ' '
+	hlcoord 1, 3
+	lb bc, 13, 18
+	call ClearBox
+	xor a
 	ld hl, wMoveScreenMoves
 	ld b, a
 	ld a, [wMoveScreenOffset]
@@ -1500,10 +1533,37 @@ MoveScreen_ListMoves:
 	ld de, wListMoves_MoveIndicesBuffer
 	ld bc, NUM_MOVES
 	rst CopyBytes
-	ld a, SCREEN_WIDTH * 2 ; move list spacing
+	pop bc ; b = first tile
+	ld c, MOVE_SCREEN_CELLS
+	hlcoord MOVE_SCREEN_NAME_X, 3
+	xor a
+.name_loop
+	push af
+	add LOW(wListMoves_MoveIndicesBuffer)
+	ld e, a
+	adc HIGH(wListMoves_MoveIndicesBuffer)
+	sub e
+	ld d, a
+	ld a, [de]
+	ld de, String_NoMove
+	and a
+	jr z, .got_name
+	ld [wNamedObjectIndex], a
+	push hl
+	push bc
+	call GetMoveName
+	pop bc
+	pop hl
+.got_name
+	call PlaceMenuLabel
+	ld de, SCREEN_WIDTH * 2 ; move list spacing
+	add hl, de
+	pop af
+	inc a
+	cp NUM_MOVES
+	jr nz, .name_loop
+	ld a, SCREEN_WIDTH * 2
 	ld [wListMovesLineSpacing], a
-	hlcoord 2, 3
-	farcall ListMoves
 
 	; Get PP -- either current PP, or default PP for the move
 	ld a, [wMoveScreenMode]
@@ -1556,8 +1616,19 @@ MoveScreen_ListMoves:
 
 .got_pp
 	; Now we have things set up correctly
-	hlcoord 10, 4
-	farcall ListMovePP
+	hlcoord MOVE_SCREEN_PP_X, 3
+	ld de, SCREEN_WIDTH * 2 - 1
+	ld c, NUM_MOVES
+	ld a, '-'
+.dash_loop
+	; The numbers of a move replace these.
+	ld [hli], a
+	ld [hl], a
+	add hl, de
+	dec c
+	jr nz, .dash_loop
+	hlcoord MOVE_SCREEN_PP_X, 3
+	farcall ListMovePPNumbers
 	hlcoord 1, 12, wAttrmap
 	ld bc, 6
 	xor a
@@ -1711,6 +1782,12 @@ MoveScreen_ListMovesFast:
 	ld a, TRANSFER_TILEMAP
 	ldh [hBGMapMode], a
 	ret
+
+String_NoMove:
+	db "-@"
+
+String_PP:
+	db "PP@"
 
 String_na:
 	db "---@"
