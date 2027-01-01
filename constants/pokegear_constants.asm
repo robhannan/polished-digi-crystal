@@ -30,7 +30,9 @@ DEF GEAR_UNREAD_TILE EQU $43
 DEF GEAR_ARROWS_TILE EQU $44
 
 ; Tiles in bank 1
-DEF GEAR_TABS_TILE  EQU $80 ; to $af
+DEF GEAR_TABS_TILE  EQU $80 ; to $a5
+DEF GEAR_LOGO_TILE  EQU $a6 ; to $ab
+DEF GEAR_SMALL_LOGO_TILE EQU $ac ; to $ad
 DEF GEAR_PHONE_TILE EQU $e1 ; to $ff, for the phone and the radio
 
 ; Labels are in bank 1 too. Each page draws its own after the last one is gone.
@@ -56,6 +58,12 @@ DEF PHONE_COUNT_CELLS     EQU 5
 ; Otherwise, the row whose contact has to be drawn
 DEF PHONE_DRAW_NOTHING    EQU $fe
 DEF PHONE_DRAW_EVERYTHING EQU $ff
+
+; The logo in the message box of the mail page
+DEF MAIL_LOGO_X      EQU 16
+DEF MAIL_LOGO_Y      EQU 14
+DEF MAIL_LOGO_WIDTH  EQU 3
+DEF MAIL_LOGO_HEIGHT EQU 2
 
 ; The name of the radio station
 DEF STATION_NAME_X     EQU 6

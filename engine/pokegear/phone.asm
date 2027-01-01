@@ -18,8 +18,7 @@ PokegearPhone_Init:
 
 	call InitPokegearTilemap
 	call ExitPokegearRadio_HandleMusic
-	ld hl, PokegearText_WhomToWrite
-	jmp PrintText
+	jmp PokegearPhone_AskWhom
 
 PokegearPhone_Joypad:
 	ld hl, hJoyPressed
@@ -154,8 +153,27 @@ PokegearPhone_FinishPhoneCall:
 PokegearPhone_ReturnToList:
 	ld a, POKEGEARSTATE_PHONEJOYPAD
 	ld [wJumptableIndex], a
+	; fallthrough
+
+PokegearPhone_AskWhom:
+; The logo has room next to this. Other texts replace the whole message box.
 	ld hl, PokegearText_WhomToWrite
-	jmp PrintText
+	call PrintText
+	xor a
+	assert NO_BG_MAP_TRANSFER == 0
+	ldh [hBGMapMode], a
+	hlcoord MAIL_LOGO_X, MAIL_LOGO_Y
+	lb bc, MAIL_LOGO_HEIGHT, MAIL_LOGO_WIDTH
+	ld e, GEAR_LOGO_TILE
+	call PlacePokegearLogo
+	; The upper row has cells of the text, which would otherwise get bank 0 again.
+	assert MAIL_LOGO_Y == TEXTBOX_INNERY && MAIL_LOGO_WIDTH == 3
+	xor a
+	ld hl, wNarrowTextCellMap + MAIL_LOGO_X - TEXTBOX_INNERX
+	ld [hli], a
+	ld [hli], a
+	ld [hl], a
+	jmp ShowPokegearChanges
 
 PokegearPhone_GetDPad:
 	ld hl, hJoyLast
@@ -546,8 +564,7 @@ PokegearPhoneContactSubmenu:
 	jmp JumpTable
 
 .Cancel:
-	ld hl, PokegearText_WhomToWrite
-	call PrintText
+	call PokegearPhone_AskWhom
 	scf
 	ret
 
@@ -565,8 +582,7 @@ PokegearPhoneContactSubmenu:
 	ld a, PHONE_DRAW_EVERYTHING
 	call PokegearPhone_UpdateDisplayList
 	call ShowPokegearChanges
-	ld hl, PokegearText_WhomToWrite
-	call PrintText
+	call PokegearPhone_AskWhom
 	scf
 	ret
 

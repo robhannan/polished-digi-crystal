@@ -2,6 +2,10 @@ DEF POPUP_MAP_NAME_START  EQU $e0
 DEF POPUP_MAP_NAME_SIZE   EQU 18
 DEF POPUP_MAP_FRAME_START EQU $f3
 DEF POPUP_MAP_FRAME_SPACE EQU $fb
+; The logo is on the left of a mail sign, and as high as the sign
+DEF POPUP_MAIL_LOGO_START EQU $d7
+DEF POPUP_MAIL_LOGO_WIDTH EQU 3
+DEF POPUP_MAIL_NAME_SIZE  EQU POPUP_MAP_NAME_SIZE - POPUP_MAIL_LOGO_WIDTH - 1
 
 ; wLandmarkSignTimer
 DEF MAPSIGNSTAGE_1_SLIDEOLD EQU $74
@@ -241,6 +245,14 @@ LoadMapNameSignGFX:
 	ld de, vTiles0 tile POPUP_MAP_FRAME_START
 	lb bc, BANK("Map Name Sign Graphics"), 8
 	call DecompressRequest2bpp
+	ld a, [wMailSignSender]
+	and a
+	jr z, .no_logo
+	ld hl, MailSignLogoGFX
+	ld de, vTiles0 tile POPUP_MAIL_LOGO_START
+	lb bc, BANK("Map Name Sign Graphics"), POPUP_MAIL_LOGO_WIDTH * 3
+	call DecompressRequest2bpp
+.no_logo
 	; clear landmark name area
 	ld hl, vTiles0 tile POPUP_MAP_NAME_START
 	ld e, POPUP_MAP_NAME_SIZE
@@ -269,9 +281,19 @@ LoadMapNameSignGFX:
 .got_length
 	pop hl
 	; a = tile offset to center landmark name
-	ld a, SCREEN_WIDTH - 2
+	ld a, [wMailSignSender]
+	and a
+	jr z, .center
+	ld a, POPUP_MAIL_NAME_SIZE
 	sub c
 	srl a
+	add POPUP_MAP_NAME_SIZE - POPUP_MAIL_NAME_SIZE
+	jr .got_offset
+.center
+	ld a, POPUP_MAP_NAME_SIZE
+	sub c
+	srl a
+.got_offset
 	; bc = byte offset to center landmark name (a * 16, assumes a < 16)
 	swap a
 	ld c, a
@@ -384,7 +406,7 @@ LoadMapNameSignGFX:
 	jr .CopyString
 
 ; These fit with a name of seven letters.
-.MailFrom: db "Mail from @"
+.MailFrom: db "Mail: @"
 .MailEnd:  db "!@"
 
 INCLUDE "data/maps/map_name_signs.asm"
@@ -447,6 +469,24 @@ InitMapNameFrame:
 	; bottom right
 	dec a ; $f8
 	ld [hl], a
+; PlaceMailLogo
+	ld a, [wMailSignSender]
+	and a
+	ret z
+	hlcoord 1, 0
+	ld a, POPUP_MAIL_LOGO_START
+	ld b, 3
+.logo_row
+	ld c, POPUP_MAIL_LOGO_WIDTH
+.logo_tile
+	ld [hli], a
+	inc a
+	dec c
+	jr nz, .logo_tile
+	ld de, SCREEN_WIDTH - POPUP_MAIL_LOGO_WIDTH
+	add hl, de
+	dec b
+	jr nz, .logo_row
 	ret
 
 .FillTopBottom:
