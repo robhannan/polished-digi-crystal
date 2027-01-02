@@ -101,6 +101,12 @@ COMMANDS = {name[:-len('_command')]: value for name, value in read_constants('ma
 TEXT = {'text': '<START>', 'line': '<LINE>', 'cont': '<CONT>', 'para': '<PARA>', 'next': '<NEXT>'}
 
 
+# The bank 0 tiles with the names beside the HP bars, of the foe (True) and the player
+HUD_TILES = {True: [*range(0xbd, 0xc8)], False: [*range(0xd0, 0xd6), *range(0xf2, 0xf7)]}
+MENU_LEFT = [CODES[char] for char in '┌│└']
+NAME_LAG = 2  # frames until another name has to be there
+
+
 def encode(string):
 	"""Turn 'Rare <PK>' into the game's bytes."""
 	codes = []
@@ -319,7 +325,8 @@ class Smoke(Game):
 				('PlaceNarrowMoveList.got_name', self.rename), ('StartMenuString', self.rename),
 				('BillsPC_DrawMonNames.got_species', self.rename),
 				('UploadNarrowTiles', self.upload_line), ('BlankNarrowTiles', self.upload_line), ('DisableLCD', self.forget_cells),
-				('InitBattleDisplay', self.forget_cells)):
+				('InitBattleDisplay', self.forget_cells), ('DrawPlayerHUDName.got_name', self.start_name),
+				('DrawEnemyHUDName.got_name', self.start_name), ('UploadHUDNameTiles', self.upload_name)):
 			if name in self.sym:
 				self.boy.hook_register(*self.sym[name], called, None)
 		self.crashed, self.marks = [], []
@@ -333,6 +340,8 @@ class Smoke(Game):
 			raise RuntimeError('GetPokeBallWobble has changed')
 		self.boy.hook_register(bank, compare, self.wobble, None)
 		self.shown = []  # the cells on screen a frame ago
+		self.hud_names, self.hud_rows, self.hud_lag, self.old_hud_sprites = {}, {}, {}, []
+		self.hud_moved, self.hud_seen = False, {}
 		self.boy.hook_register(*self.sym['Crash'], self.crashed.append, 1)
 		frames = []
 		self.boy.hook_register(*self.sym['HandleMap'], frames.append, None)
@@ -359,6 +368,7 @@ class Smoke(Game):
 		self.boy.load_state(state)
 		self.cells, self.wrong_cells, self.rows = {}, {}, []
 		self.breaks_free = self.only_damage = False
+		self.hud_names, self.hud_rows, self.hud_seen, self.commands_shown = {}, {}, {}, -9
 
 	def tick(self, frames=1):
 		for _ in range(frames):
@@ -401,6 +411,7 @@ class Smoke(Game):
 		self.blanks = [self.visible(row) for row in range(18)]
 		self.check_cells(record, screen)
 		self.check_commands(record, screen)
+		self.check_hud_names(record, screen)
 		self.box = (tiles[16][0], tiles[17][0], tiles[17][19]) == tuple(map(CODES.get, '│└┘')) and not self.on_card
 		on_lcd = self.get('wInPokegear')
 		self.box |= bool(on_lcd) and tiles[BOX_TOP][0] == LCD_CORNER == last[BOX_TOP][0]  # pages appear a frame after their tiles
@@ -579,6 +590,112 @@ class Smoke(Game):
 						record.error('wrong cells', f'row {row} column {col} reads {shown!r} instead of {text!r}', screen.image)
 		self.wrong_cells = found
 
+	# The names beside the HP bars in battle.
+
+	def start_name(self, _):
+		"""A name is about to be drawn. Names that are longer than any the game can store are put in free WRAM0."""
+		registers, memory = self.boy.register_file, self.boy.memory
+		where = registers.D << 8 | registers.E
+		enemy = registers.PC - self.sym['DrawEnemyHUDName.got_name'][1] in range(4)
+
+		def codes(where):
+			text = memory[where:where + 24]
+			if CODES['@'] not in text:
+				self.record.error('wrong name', 'there is no end', self.boy.screen.image)
+				return [SPACE]
+			return text[:text.index(CODES['@'])]
+
+		name = self.fonts.string(codes(where), False)
+		if name in self.names:
+			where = self.sym['wInPokegear'][1] + (1 if enemy else 25)
+			if any(where <= at < where + 24 for bank, at in self.sym.values() if not bank):
+				raise RuntimeError('WRAM0 has no room for names')
+			for i, code in enumerate(encode(self.names[name] + '@')):
+				memory[where + i] = code
+			registers.D, registers.E = where >> 8, where & 0xff
+		# The tiles change a moment later.
+		_, now = self.hud_names.get(enemy, (None, None))
+		self.hud_names[enemy] = now, (name, self.draw_name(codes(where), enemy))
+
+	def upload_name(self, _):
+		"""The tiles change below both names and before the end of the frame, so never while one is drawn."""
+		line = self.boy.memory[0xff44]
+		if self.boy.memory[0xff40] & 0x80 and not 64 <= line < 128:
+			self.record.error('torn name', f'its tiles change from line {line} on', self.boy.screen.image)
+
+	def draw_name(self, codes, enemy):
+		"""How a name should look, as columns of 11 cells: one of ours is two cells to the right if there's room."""
+		glyphs = {code: columns for columns, code in self.fonts.narrow.items()}
+		line = b''.join(glyphs[code] for code in codes)
+		return (bytes(0 if enemy else max(0, min(16, 89 - len(line)))) + line).ljust(88, b'\0')[:88]
+
+	def check_hud_names(self, record, screen):
+		"""Whenever a name is beside its HP bar, all of it is, and its tiles are nowhere else."""
+		if 'DrawEnemyHUDName' not in self.sym or not self.hud_names or not self.boy.memory[0xff40] & 0x80:
+			self.hud_rows = {}
+			return
+		memory, kind, fighting = self.boy.memory, self.get('wBattleType'), self.get('wBattleMode')
+		before, self.hud_rows = self.hud_rows, {row: self.visible(row) for row in range(18)}
+		sprites, self.old_hud_sprites = self.old_hud_sprites, memory[0xfe00:0xfea0]
+		oam = self.old_hud_sprites + sprites  # the picture can be older than these
+		# Lines move on their own in some animations, and the whole screen can shake.
+		was_moved, self.hud_moved = self.hud_moved, memory[0xff42] or memory[0xff43] or memory[self.sym['hLCDCPointer'][1]]
+		if self.hud_moved or was_moved:
+			return
+		for enemy, (row, col, name) in {True: (0, 1, 'wEnemyMonNickname'), False: (7, 9, 'wBattleMonNickname')}.items():
+			who, wanted = 'foe' if enemy else 'player', HUD_TILES[enemy]
+			if enemy not in self.hud_names:
+				continue
+			looks = self.hud_names[enemy][1][1]
+			look = b''.join(self.fonts.columns(memory[0, at:at + 16:2]) for at in (0x8000 + tile * 16 for tile in wanted))
+			for other, (tiles, attrs) in self.hud_rows.items():
+				if before.get(other) != self.hud_rows[other]:
+					continue  # this may have changed since the pixels were drawn
+				# A menu can cover the right side of a name.
+				shown = sum(tile in wanted for tile in tiles)
+				if other == row and tiles[col:col + shown] == wanted[:shown] and (shown == 11 or tiles[col + shown] in MENU_LEFT):
+					continue
+				for x in range(SCREEN_COLS):
+					if tiles[x] not in wanted or attrs[x] & 8:
+						continue
+					# Once the font is back, other screens can have these tiles.
+					part = slice(wanted.index(tiles[x]) * 8, wanted.index(tiles[x]) * 8 + 8)
+					if look[part] == looks[part] and numpy.ptp(screen.ndarray[other * 8:other * 8 + 8, x * 8:x * 8 + 8, 1]) > 60:
+						record.error('name tiles', f'tile {tiles[x]:02x} at row {other} column {x}', screen.image)
+			tiles, attrs = self.hud_rows[row]
+			box = screen.ndarray[row * 8:row * 8 + 8, col * 8:col * 8 + 88, :3].astype(int)
+			seen = tiles[col:col + 11] == wanted and before.get(row) == self.hud_rows[row] and numpy.ptp(box[:, :, 1]) > 60
+			if self.commands_shown == record.frames and not seen and before.get(row) == self.hud_rows[row] and (enemy or kind not in (FLAGS['BATTLETYPE_SAFARI'], FLAGS['BATTLETYPE_TUTORIAL'])):
+				record.error('missing name', f'of the {who}, above the command menu', screen.image)
+			if not seen or not fighting:
+				continue
+			record.count(f'frames with the name of the {who}')
+			old, new = self.hud_names.get(enemy, (None, None))
+			if not new or look not in [name[1] for name in (old, new) if name]:
+				record.error('wrong name', f'the tiles of the {who} are not {new and new[0]!r}', screen.image)
+				continue
+			if old and look == new[1]:
+				self.hud_names[enemy] = None, new
+			if look == new[1]:
+				self.hud_seen[enemy] = record.frames
+			where = self.sym[name][1]
+			nickname = 'Ghost' if enemy and kind == FLAGS['BATTLETYPE_GHOST'] else self.fonts.string(memory[where:where + 11], False).split('@')[0]
+			shown = new if look == new[1] else old
+			self.hud_lag[enemy] = self.hud_lag.get(enemy, 0) + 1 if nickname != shown[0] else 0
+			if self.hud_lag[enemy] == NAME_LAG:
+				record.error('wrong name', f'{shown[0]!r} is shown for {nickname!r}', screen.image)
+			if any(attr != attrs[col] for attr in attrs[col:col + 11]):
+				record.error('name colours', f'attributes {attrs[col:col + 11]}', screen.image)
+			if any(row * 8 - 16 < y - 16 < row * 8 + 8 and col * 8 - 8 < x - 8 < (col + 11) * 8 for y, x in zip(oam[::4], oam[1::4])):
+				record.count('names behind a sprite')
+				continue
+			for _, look in (name for name in (new, old) if name):
+				ink = numpy.array([[column >> y & 1 for column in look] for y in range(8)], bool)
+				if numpy.ptp(box[ink], axis=0).max() <= 8 and numpy.ptp(box[~ink], axis=0).max() <= 8:
+					break
+			else:
+				record.error('torn name', f'the pixels are not {new[0]!r}', screen.image)
+
 	def check_commands(self, record, screen):
 		"""Every frame with the command menu of a battle has all of its words, and nothing else in the box."""
 		if not self.get('wBattleMode'):
@@ -624,6 +741,13 @@ class Smoke(Game):
 		self.snap(label)
 		if self.record.frames != self.commands_shown:
 			self.record.error('command menu', f'it went away {label}', self.boy.screen.image)
+
+	def turn(self, label, foe, player, cursor='Fight'):
+		"""Go on to the command menu, below the given names."""
+		self.commands(label, cursor)
+		for enemy, name in (True, foe), (False, player):
+			if name and (self.hud_seen.get(enemy) != self.record.frames or self.hud_names[enemy][1][1] != self.draw_name(encode(name), enemy)):
+				self.record.error('wrong name', f'{name!r} is not shown {label}', self.boy.screen.image)
 
 	def covered_rows(self):
 		"""Text rows with a sprite in front, which would spoil the reading."""
@@ -1087,7 +1211,8 @@ TRAINERS = read_constants('constants/trainer_constants.asm')
 EVENTS = read_constants('constants/event_flags.asm')
 MARTS = read_constants('constants/mart_constants.asm')
 PHONE = read_constants('constants/phone_constants.asm')
-FLAGS = {**read_constants('constants/ram_constants.asm'), **read_constants('constants/battle_constants.asm')}
+FLAGS = {**read_constants('constants/ram_constants.asm'), **read_constants('constants/battle_constants.asm'),
+	**read_constants('constants/serial_constants.asm')}
 
 
 # Scenarios. Each starts in the player's room, ends back on the map, and
@@ -3270,6 +3395,228 @@ def command_menus(game):
 	return 'Kimeramon transformed into Magmortar!', 'Kimeramon grew to level 44!'
 
 
+def battle_names(game):
+	"""The names beside the HP bars, as long as they can be, through whatever redraws or hides them."""
+	foe, longest, widest = 'Moon=Millenniummon', LONG_SPECIES, 'WWWWWMWWWW'
+	game.add('KIMERAMON', 43, ['GROWL', 'TACKLE', 'TRANSFORM', 'BITE'], Exp=tuple((5 * 44 ** 3 // 4 - 1).to_bytes(3, 'big')))
+	game.add('NYOKOMON', 20, ['ABSORB', 'GROWL'])
+	game.poke('wPartyMon2Nickname', *encode(widest + '@'))
+	game.names.update({'Kimeramon': longest, 'Magmortar': foe})
+	game.fill('Balls', ('POKE_BALL', 5))
+	game.fill('Medicine', ('POTION', 5))
+	game.fight('MAGMORTAR', 60, ['GROWL'])
+	game.turn('at the start', foe, longest)
+	# Names that change while they are on screen do so in one frame.
+	for i in range(8):
+		game.names.update(zip(('Kimeramon', 'Magmortar'), (foe, longest) if i % 2 == 0 else (longest, foe)))
+		game.poke('wEnemyHUDNameLost', 1)
+		game.poke('wPlayerHUDNameLost', 1)
+		game.press('a', after=30 + i % 3)
+		game.press('b', after=0)
+		game.turn(f'after change {i}', game.names['Magmortar'], game.names['Kimeramon'])
+	for move in 'Growl', 'Transform':
+		game.attack(move)
+		game.turn(f'after {move}', foe, longest)
+	game.battle_menu('Digimon')
+	game.tick(90)
+	game.choose(widest)
+	game.choose('Summary')
+	game.tick(120)
+	game.press('right', after=60)
+	game.back(widest)
+	game.press('b', after=30)
+	game.turn('after the summary', foe, longest, 'Digimon')
+	game.battle_menu('Digimon')
+	game.tick(90)
+	game.choose(widest)
+	game.choose('Switch')
+	game.turn('after switching', foe, widest)
+	game.battle_menu('Bag')
+	game.tick(60)
+	game.press('b', after=60)
+	game.turn('after the bag', foe, widest, 'Bag')
+	game.battle_menu('Bag')
+	game.tick(60)
+	for _ in range(4):
+		if game.cursor_at('Digi Ball'):
+			break
+		game.press('right', after=40)
+	game.break_free()
+	game.use('Digi Ball')
+	game.turn('after a ball', foe, widest, 'Bag')
+	game.poke('wBattleMonHP', 0, 1)
+	game.teach_enemy(['TACKLE'])
+	game.attack('Growl')
+	game.mash(lambda: game.cursor_at('Yes'), what='the question')
+	game.press('a', after=60)
+	game.choose(longest)
+	game.turn('after fainting', foe, longest)
+	game.poke('wEnemyMonHP', 0, 1)
+	game.attack('Bite')
+	game.mash(game.ended)
+	game.tick(60)
+
+	# The shortest names, and two of them on a trainer's side.
+	game.names.update({'Kimeramon': 'I', 'Magmortar': 'Nyokomon', 'Ditto': foe})
+	(bank, start), (_, end) = game.sym['wOTPartyMon1'], game.sym['wOTPartyMon2']
+	speech, party = game.sym['InitialRadioText1'][1], []
+
+	def change_party(_):
+		first = game.boy.memory[bank, start:end]
+		game.poke('wOTPartyCount', 2, MONS['DITTO'], MONS['DITTO'], 0xff)
+		game.poke('wOTPartyMon2', *first)
+		game.poke('wOTPartyMonNicknames', *encode('Ditto@@@@@@Ditto@@@@@@'))
+		for slot in 1, 2:
+			for name, values in ('', [MONS['DITTO']]), ('Form', [1]), ('Item', [0]), ('Moves', [MOVES['GROWL'], 0, 0, 0]), ('HP', [0, 1, 0, 40]):
+				game.poke(f'wOTPartyMon{slot}{name}', *values)
+		party.append(1)
+
+	game.poke('wPartyMon1HP', 0, 100)
+	game.poke('wPartyMon2HP', 0, 30)
+	options = game.get('wOptions2')
+	game.set('wOptions2', options & ~(3 << FLAGS['BATTLE_SWITCH']) | 1 << FLAGS['BATTLE_SWITCH'])
+	game.boy.hook_register(*game.sym['BattleStartMessage'], change_party, None)
+	try:
+		game.script(('loadtrainer', TRAINERS['YOUNGSTER'], TRAINERS['JOEY2']), ('winlosstext', speech, speech),
+			'startbattle', 'reloadmapafterbattle')
+		game.turn('against a trainer', foe, 'I')
+		game.attack('Bite')
+		game.mash(lambda: game.cursor_at('Yes') and not any('forget' in row for row in game.screen_text()), what='the offer to switch')
+		game.tick(20)
+		picture = game.boy.screen.ndarray[48:88, :64, :3].copy()
+		game.press('a', after=90)
+		game.press('b')
+		game.mash(lambda: game.cursor_at('Yes'), what='the offer again')
+		game.tick(20)
+		if (game.boy.screen.ndarray[48:88, :64, :3] != picture).any():
+			game.record.error('picture', 'it is not the same after the party menu', game.boy.screen.image)
+		game.press('a', after=90)
+		game.choose(widest)
+		game.turn('after the offer', foe, widest)
+		game.poke('wBattleMonAttack', 1, 0)
+		game.attack('Absorb')
+		game.wait(lambda: game.ended() or game.press('a', after=30), 9000, 'the end')
+	finally:
+		game.boy.hook_deregister(*game.sym['BattleStartMessage'])
+		game.set('wOptions2', options)
+	return f'Go! {widest}!', f'{widest} fainted!'
+
+
+def battle_kinds(game):
+	"""The names in battles that go in other ways: a ghost, the Safari Zone, contests, and a new species in the middle of it."""
+	game.add('KIMERAMON', 43, ['GROWL', 'BITE'])
+	game.names.update({'Kimeramon': LONG_SPECIES, 'Clodsire': 'Moon=Millenniummon'})
+	foe = game.names['Clodsire']
+	for kind, balls, shown in (('BATTLETYPE_GHOST', None, ('Ghost', LONG_SPECIES)), ('BATTLETYPE_SAFARI', 'wSafariBallsRemaining', (foe, None)),
+			('BATTLETYPE_CONTEST', 'wParkBallsRemaining', (foe, LONG_SPECIES))):
+		first = 'Ball' if kind == 'BATTLETYPE_SAFARI' else 'Fight'
+		if balls:
+			game.set(balls, 10)
+		game.fight('CLODSIRE', 60, ['GROWL'], kind)
+		game.turn(kind, *shown, first)
+		if balls:
+			game.poke('wEnemyMonSpeed', 0, 0)
+			game.teach_enemy(['GROWL'])
+			game.press('up', 'left') if first == 'Ball' else game.press('down', 'left')
+			game.break_free()
+			game.press('a')
+			game.turn('after a ball', *shown, 'Ball')
+		game.press('down', 'right')
+		game.press('a')
+		game.mash(game.ended)
+		game.tick(60)
+
+	# After a link battle, the names of both players are in the regular font.
+	players, seen = ('A:♂♀', "B'd<PK>"), []
+	link = next(game.sym[name] for name in game.sym if name.endswith('.HandleEndOfBattle'))
+
+	def end(_):
+		game.set('wLinkMode', FLAGS['LINK_COLOSSEUM'])
+		for name, player in zip(('wPlayerName', 'wOTPlayerName'), players):
+			game.poke(name, *encode(player + '@'))
+
+	def result(_):
+		game.set('wLinkMode', 0)
+		seen.extend(game.fonts.string(game.fonts.read_fixed(numpy.packbits(game.boy.screen.ndarray[top:top + 8, 32:80, 1] < 100,
+			axis=0, bitorder='little').tobytes())) for top in (40, 80))
+
+	game.boy.hook_register(*link, end, None)
+	game.boy.hook_register(*game.sym['ShowLinkBattleResult'], result, None)
+	try:
+		game.fight('CLODSIRE', 60, ['GROWL'])
+		game.turn('before the end', foe, LONG_SPECIES)
+		game.press('down', 'right')
+		game.press('a')
+		game.mash(game.ended)
+	finally:
+		game.boy.hook_deregister(*link)
+		game.boy.hook_deregister(*game.sym['ShowLinkBattleResult'])
+	game.tick(60)
+	if seen != [*players]:
+		game.record.error('wrong text', f'{seen} instead of {players} after a link battle', game.boy.screen.image)
+
+	# A new species opens the Digivice, which has height and numbers in the regular font.
+	game.set('wStatusFlags', game.get('wStatusFlags') | 1)
+	game.fill('Balls', ('MASTER_BALL', 5))
+	game.fight('CLODSIRE', 60, ['GROWL'])
+	game.turn('before a catch', foe, LONG_SPECIES)
+	game.battle_menu('Bag')
+	game.tick(60)
+	for _ in range(4):
+		if game.cursor_at('Master Ball'):
+			break
+		game.press('right', after=40)
+	game.use('Master Ball')
+	game.mash('newly added to')
+	game.mash(lambda: not game.box, what='the Digivice')
+	game.tick(200)
+	game.snap('Digivice')
+	for char in '№′″':
+		at = 0x8000 + CODES[char] * 16
+		if game.fonts.columns(game.boy.memory[0, at:at + 16:2]) != game.fonts.glyphs[CODES[char] - 0x80]:
+			game.record.error('wrong text', f'{char} in the Digivice', game.boy.screen.image)
+	game.mash(lambda: game.cursor_at('Yes'), what='the nickname')
+	game.press('b')
+	game.wait(game.ended, 900, 'the map')
+	game.tick(60)
+
+	# Nyokomon gets to level 7 and another name while the battle goes on.
+	game.names['Nyokomon'], game.names['Yokomon'] = LONG_SPECIES, 'Moon=Millenniummon'
+	game.poke('wPartyCount', 0, 0xff)
+	game.add('NYOKOMON', 6, ['TACKLE'], Exp=(0, 0, 200))
+	speech = game.sym['InitialRadioText1'][1]
+	(bank, start), (_, end) = game.sym['wOTPartyMon1'], game.sym['wOTPartyMon2']
+
+	def change_party(_):
+		game.poke('wOTPartyMon2', *game.boy.memory[bank, start:end])
+		game.poke('wOTPartyCount', 2, *[game.boy.memory[bank, start]] * 2, 0xff)
+		game.poke('wOTPartyMonNicknames', *encode('Clodsire@@@' * 2))
+		for slot in 1, 2:
+			game.poke(f'wOTPartyMon{slot}HP', 0, 1)
+			game.poke(f'wOTPartyMon{slot}Moves', MOVES['GROWL'], 0, 0, 0)
+			game.poke(f'wOTPartyMon{slot}Ability', 0)
+
+	options = game.get('wInitialOptions2')
+	game.set('wInitialOptions2', options | 1 << FLAGS['EVOLVE_IN_BATTLE_OPT'])
+	game.boy.hook_register(*game.sym['BattleStartMessage'], change_party, None)
+	try:
+		game.script(('loadtrainer', TRAINERS['YOUNGSTER'], TRAINERS['JOEY2']), ('winlosstext', speech, speech),
+			'startbattle', 'reloadmapafterbattle')
+		game.turn('before the new species', foe, LONG_SPECIES)
+		game.attack('Tackle')
+		game.mash('Digivolved into')
+		game.mash(lambda: game.cursor_at('Yes') or game.cursor_at('Fight'), what='the next turn')
+		if game.cursor_at('Yes'):
+			game.press('b')
+		game.turn('after the new species', foe, game.names['Yokomon'])
+		game.attack('Tackle')
+		game.wait(lambda: game.ended() or game.press('a', after=30), 9000, 'the end')
+	finally:
+		game.boy.hook_deregister(*game.sym['BattleStartMessage'])
+		game.set('wInitialOptions2', options)
+	return 'Nyokomon grew to level 7!',
+
+
 def tutorial(game):
 	"""Lyra catches a Digimon, and picks the commands herself."""
 	game.add('KIMERAMON')
@@ -4253,7 +4600,7 @@ def contest_boxes(game):
 	return 'Play with three coins?', 'Choose a card.'
 
 
-SCENARIOS = [intro, speeds, paragraphs, sign, yes_no, mart, items, phone, pokegear, pc, save, start_menu, short_start_menu, script_menus, pc_menus, submenus, yes_no_screens, egg, bag, digimentals, crests, lists, long_lists, item_pc, long_item_pc, mailbox, main_menu, options, initial_options, reset_clock, clock, card, naming, cases, apricorns, fruit_trees, moves, signature_moves, party, party_hp, long_party, summary, summary_pages, summary_elsewhere, move_screens, wild, win, faint, trainer, command_menus, tutorial, large_pictures, picture,
+SCENARIOS = [intro, speeds, paragraphs, sign, yes_no, mart, items, phone, pokegear, pc, save, start_menu, short_start_menu, script_menus, pc_menus, submenus, yes_no_screens, egg, bag, digimentals, crests, lists, long_lists, item_pc, long_item_pc, mailbox, main_menu, options, initial_options, reset_clock, clock, card, naming, cases, apricorns, fruit_trees, moves, signature_moves, party, party_hp, long_party, summary, summary_pages, summary_elsewhere, move_screens, wild, win, faint, trainer, command_menus, battle_names, battle_kinds, tutorial, large_pictures, picture,
 	center, screens, box_details, box_menus, box_moves, small_boxes, decorations, contest_boxes]
 
 
