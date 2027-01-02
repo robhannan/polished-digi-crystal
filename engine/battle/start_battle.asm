@@ -33,7 +33,7 @@ FindFirstAliveMonAndStartBattle:
 	ld a, [hl]
 	ld [wBattleMonLevel], a
 	farcall DoBattleTransition
-	farcall _LoadBattleFontsHPBar
+	farcall LoadBattleFontsHPBar
 	ld a, TRANSFER_TILEMAP
 	ldh [hBGMapMode], a
 	call ClearSprites

@@ -211,6 +211,7 @@ INCBIN "gfx/battle/balls.2bpp"
 
 _ShowLinkBattleParticipants:
 	call ClearBGPalettes
+	call LoadStandardFont ; the names beside the HP bars replaced some of it
 	call LoadFrame
 	hlcoord 2, 3
 	lb bc, 9, 14

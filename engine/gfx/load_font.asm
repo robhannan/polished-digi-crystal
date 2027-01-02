@@ -11,6 +11,16 @@ _LoadStandardFont::
 	xor a
 _LoadStandardMaybeOpaqueFont:
 	push af
+	; This replaces the names beside the HP bars.
+	ldh a, [rWBK]
+	push af
+	ld a, BANK("HUD Names")
+	ldh [rWBK], a
+	ld a, TRUE
+	ld [wEnemyHUDNameLost], a
+	ld [wPlayerHUDNameLost], a
+	pop af
+	ldh [rWBK], a
 	call LoadStandardFontPointer
 	ld d, h
 	ld e, l

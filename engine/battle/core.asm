@@ -3991,16 +3991,7 @@ CheckDanger:
 	ret
 
 PrintPlayerHUD:
-	ld de, wBattleMonNickname
-	hlcoord 11, 7
-	ld a, [wBattleMonNickname + MON_NAME_LENGTH - 2]
-	cp '@'
-	jr z, .short_name
-	dec hl ; hlcoord 10, 7
-.short_name
-	rst PlaceString
-
-	push bc
+	farcall PlacePlayerHUDName
 
 	ld a, [wCurBattleMon]
 	ld hl, wPartyMon1DVs
@@ -4028,9 +4019,6 @@ endr
 	ld a, [hl]
 	ld [wCurForm], a
 	call GetBaseData
-
-	pop hl
-	dec hl
 
 	ld bc, wBattleMonShiny
 	farcall CheckShininess
@@ -4086,17 +4074,7 @@ DrawEnemyHUD:
 	ld [wCurForm], a
 	call GetBaseData
 
-	ld a, [wBattleType]
-	cp BATTLETYPE_GHOST
-	ld de, GhostNicknameText
-	jr z, .got_nickname
-	ld de, wEnemyMonNickname
-.got_nickname
-	hlcoord 1, 0
-	rst PlaceString
-	ld h, b
-	ld l, c
-	dec hl
+	farcall PlaceEnemyHUDName
 
 	farcall GetEnemyMonDVs
 	ld de, wTempMonDVs
@@ -6338,9 +6316,12 @@ BattleWinSlideInEnemyTrainerFrontpic:
 	jmp PopBCDEHL
 
 _LoadBattleFontsHPBar:
+; Also get the names beside the HP bars back, in case another screen loaded the font.
+	farcall RestoreHUDNames
 	farjp LoadBattleFontsHPBar
 
 _LoadStatusIcons:
+	farcall RestoreHUDNames
 	farjp LoadStatusIcons
 
 _BattleRandom::
@@ -8660,7 +8641,8 @@ InitBattleDisplay:
 	lb bc, 3, 7
 	call ClearBox
 	call LoadStandardFont
-	call _LoadBattleFontsHPBar
+	farcall InitHUDNames
+	farcall LoadBattleFontsHPBar
 	call .BlankBGMap
 	xor a
 	ldh [hMapAnims], a
