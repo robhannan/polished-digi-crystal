@@ -297,6 +297,13 @@ endc
 	fardw BattleAnim_DiamondStorm
 	fardw BattleAnim_TalismanOfLight
 	fardw BattleAnim_SpiritStrike
+	fardw BattleAnim_DemiDart
+	fardw BattleAnim_GrislyWing
+	fardw BattleAnim_GroundZero
+	fardw BattleAnim_GigaCannon
+	fardw BattleAnim_WebWrecker
+	fardw BattleAnim_ShadowScythe
+	fardw BattleAnim_DarknessZone
 	farbank "Battle Animations"
 	assert_table_length ANIM_SLP
 	fardw BattleAnim_Slp

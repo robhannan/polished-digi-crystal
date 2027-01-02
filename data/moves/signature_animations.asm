@@ -613,6 +613,139 @@ BattleAnim_SpiritStrike:
 	anim_wait 16
 	anim_ret
 
+BattleAnim_DemiDart:
+; Throws syringes
+	anim_setobjpal PAL_BATTLE_OB_GRAY, PAL_BTLCUSTOM_PURPLE
+	anim_2gfx ANIM_GFX_SYRINGE, ANIM_GFX_HIT
+.loop
+	anim_sound 6, 2, SFX_RAZOR_WIND
+	anim_obj ANIM_OBJ_SYRINGE, 64, 92, $6
+	anim_wait 14
+	anim_sound 0, 1, SFX_POISON_STING
+	anim_obj ANIM_OBJ_HIT_SMALL_YFIX, 136, 56, $0
+	anim_wait 4
+	anim_loop 3, .loop
+	anim_wait 24
+	anim_ret
+
+BattleAnim_GrislyWing:
+; A swarm of bats
+	anim_setobjpal PAL_BATTLE_OB_GRAY, PAL_BTLCUSTOM_PURPLE
+	anim_2gfx ANIM_GFX_BAT, ANIM_GFX_HIT
+.loop
+	anim_sound 6, 2, SFX_WING_ATTACK
+	anim_obj ANIM_OBJ_BAT, 48, 84, $0
+	anim_wait 6
+	anim_obj ANIM_OBJ_BAT, 56, 100, $0
+	anim_wait 6
+	anim_sound 6, 2, SFX_WING_ATTACK
+	anim_obj ANIM_OBJ_BAT, 40, 92, $0
+	anim_wait 6
+	anim_loop 3, .loop
+	anim_bgeffect ANIM_BG_SHAKE_SCREEN_X, $30, $2, $0
+.loop2
+	anim_sound 0, 1, SFX_BITE
+	anim_obj ANIM_OBJ_HIT_SMALL_YFIX, 128, 56, $0
+	anim_wait 8
+	anim_sound 0, 1, SFX_BITE
+	anim_obj ANIM_OBJ_HIT_SMALL_YFIX, 144, 48, $0
+	anim_wait 8
+	anim_loop 3, .loop2
+	anim_wait 24
+	anim_ret
+
+BattleAnim_GroundZero:
+; One big living missile
+	anim_setobjpal PAL_BATTLE_OB_RED, PAL_BTLCUSTOM_FIRE
+	anim_2gfx ANIM_GFX_BONE_MISSILE, ANIM_GFX_EXPLOSION
+	anim_sound 0, 1, SFX_MEGA_PUNCH
+	anim_obj ANIM_OBJ_BONE_MISSILE, 56, 88, $0
+	anim_wait 24
+	anim_clearobjs
+	anim_sound 0, 1, SFX_HYDRO_PUMP
+	anim_obj ANIM_OBJ_BONE_MISSILE, 56, 88, $3
+	anim_wait 27
+	anim_bgeffect ANIM_BG_FLASH_INVERTED, $0, $8, $4
+	anim_bgeffect ANIM_BG_SHAKE_SCREEN_X, $58, $4, $0
+	anim_call BattleAnimSub_Explosions
+	anim_call BattleAnimSub_Explosions
+	anim_call BattleAnimSub_Explosions
+	anim_wait 24
+	anim_ret
+
+BattleAnim_GigaCannon:
+; A huge shot from each of the two cannons
+	anim_2gfx ANIM_GFX_FOCUS_BLAST, ANIM_GFX_EXPLOSION
+	anim_setobjpal PAL_BATTLE_OB_RED, PAL_BTLCUSTOM_FIRE
+	anim_bgp $1b
+.loop
+	anim_sound 0, 1, SFX_ZAP_CANNON
+	anim_obj ANIM_OBJ_FOCUS_BLAST, 56, 80, $6
+	anim_bgeffect ANIM_BG_SHAKE_SCREEN_X, $8, $2, $0
+	anim_wait 20
+	anim_loop 2, .loop
+	anim_bgeffect ANIM_BG_SHAKE_SCREEN_X, $38, $4, $0
+	anim_call BattleAnimSub_Explosions
+	anim_call BattleAnimSub_Explosions
+	anim_wait 24
+	anim_ret
+
+BattleAnim_WebWrecker:
+; A rapid burst of energy from the chest
+	anim_setobjpal PAL_BATTLE_OB_YELLOW, PAL_BTLCUSTOM_FIRE
+	anim_setobjpal PAL_BATTLE_OB_RED, PAL_BTLCUSTOM_FIRE
+	anim_2gfx ANIM_GFX_AURA_SPHERE, ANIM_GFX_EXPLOSION
+	anim_bgp $1b
+.loop
+	anim_sound 6, 2, SFX_ZAP_CANNON
+	anim_obj ANIM_OBJ_AURA_SPHERE, 60, 92, $8
+	anim_wait 7
+	anim_loop 6, .loop
+	anim_bgeffect ANIM_BG_SHAKE_SCREEN_X, $38, $4, $0
+	anim_call BattleAnimSub_Explosions
+	anim_call BattleAnimSub_Explosions
+	anim_wait 24
+	anim_ret
+
+BattleAnim_ShadowScythe:
+; A scythe appears over the target and swings
+	anim_setobjpal PAL_BATTLE_OB_GRAY, PAL_BTLCUSTOM_PURPLE
+	anim_2gfx ANIM_GFX_SCYTHE, ANIM_GFX_CUT
+	anim_bgp $1b
+	anim_sound 0, 1, SFX_CURSE
+	anim_obj ANIM_OBJ_SCYTHE, 144, 48, $0
+	anim_wait 32
+	anim_sound 0, 1, SFX_RAZOR_WIND
+	anim_obj ANIM_OBJ_CUT_LONG_DOWN_LEFT, 152, 40, $0
+	anim_bgeffect ANIM_BG_SHAKE_SCREEN_X, $18, $4, $0
+	anim_wait 48
+	anim_ret
+
+BattleAnim_DarknessZone:
+; Darkness closes in on the target
+	anim_setobjpal PAL_BATTLE_OB_BLUE, PAL_BTLCUSTOM_SHADOW_BALL
+	anim_setobjpal PAL_BATTLE_OB_YELLOW, PAL_BTLCUSTOM_PURPLE
+	anim_2gfx ANIM_GFX_GLOW_SHADOW, ANIM_GFX_CHARGE
+	anim_bgp $1b
+	anim_bgeffect ANIM_BG_SHAKE_SCREEN_X, $50, $2, $0
+	anim_sound 0, 1, SFX_CURSE
+	anim_obj ANIM_OBJ_GROWING_BALL, 136, 52, $0
+.loop
+	anim_sound 0, 1, SFX_SPITE
+	anim_obj ANIM_OBJ_ENERGY_ORB, 136, 52, $0
+	anim_wait 4
+	anim_obj ANIM_OBJ_ENERGY_ORB, 136, 52, $18
+	anim_wait 4
+	anim_obj ANIM_OBJ_ENERGY_ORB, 136, 52, $30
+	anim_wait 4
+	anim_obj ANIM_OBJ_ENERGY_ORB, 136, 52, $8
+	anim_wait 4
+	anim_obj ANIM_OBJ_ENERGY_ORB, 136, 52, $20
+	anim_wait 4
+	anim_loop 3, .loop
+	anim_wait 24
+	anim_ret
+
 BattleAnimSub_Explosions:
 	anim_sound 0, 1, SFX_EGG_BOMB
 	anim_obj ANIM_OBJ_EXPLOSION1, 120, 40, $0

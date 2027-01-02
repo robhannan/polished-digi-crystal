@@ -145,4 +145,31 @@ SignatureMoves:
 	signature_move BAIHUMON,   ICE_PUNCH,    METAL_CLAW,           "Tekkousou"
 	signature_move HANGLNGMON, DRAGON_PULSE, DRAGON_PULSE,         "Dragon Smash"
 
+	; Devimon and Myotismon
+	signature_move DMIDEVIMON, FEINT_ATTACK, ANIM_DEMI_DART,       "Demi Dart"
+	signature_move DEVIMON,    NIGHT_SLASH,  SHADOW_CLAW,          "Touch of Evil"
+	signature_move LADYDVIMON, NIGHT_SLASH,  ANIM_DARK_SPEAR,      "Darkness Spear"
+	signature_move MYOTISMON,  NIGHT_SLASH,  ANIM_GRISLY_WING,     "Grisly Wing"
+	signature_move PHANTOMON,  SHADOW_CLAW,  ANIM_SHADOW_SCYTHE,   "Shadow Scythe"
+	signature_move MAMMOTHMON, ICE_BEAM,     ANIM_FREEZING_BREATH, "Tundra Breath"
+	signature_move PARROTMON,  THUNDERBOLT,  THUNDER,              "Mjolnir Thunder"
+
+	; Etemon and Datamon
+	signature_move ETEMON,     DARK_PULSE,   SHADOW_BALL,          "Dark Network"
+	signature_move MTLETEMON,  IRON_HEAD,    BULLET_PUNCH,         "Metal Punch"
+	signature_move DATAMON,    THUNDERBOLT,  ZAP_CANNON,           "Digital Bomb"
+
+	; The Dark Masters, Skullgreymon and Apocalymon
+	signature_move SKLGREYMON, FLAMETHROWER, ANIM_GROUND_ZERO,     "Ground Zero"
+	signature_move MTLSEADRMN, HYDRO_PUMP,   HYDRO_PUMP,           "River of Power"
+	signature_move MCHNDRAMON, FLASH_CANNON, ANIM_GIGA_CANNON,     "Giga Cannon"
+	signature_move APOCALYMON, SHADOW_BALL,  ANIM_DARKNESS_ZONE,   "Darkness Zone"
+
+	; Keramon's line and Algomon
+	signature_move KERAMON,    HEX,          HEX,                  "Crazy Giggle"
+	signature_move KRYSALIMON, SHADOW_CLAW,  SHADOW_CLAW,          "Data Crusher"
+	signature_move INFERMON,   SHADOW_BALL,  SHADOW_BALL,          "Network Grenade"
+	signature_move DIABOROMON, SHADOW_BALL,  ANIM_WEB_WRECKER,     "Web Wrecker"
+	signature_move ALGOMON,    DARK_PULSE,   DARK_PULSE,           "Terabyte Disaster"
+
 	db 0 ; end

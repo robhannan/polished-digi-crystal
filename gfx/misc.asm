@@ -258,6 +258,10 @@ AnimObjDiamondGFX::      INCBIN "gfx/battle_anims/diamond.2bpp.lzp"
 AnimObjTalismanGFX::     INCBIN "gfx/battle_anims/talisman.2bpp.lzp"
 AnimObjMissileGFX::      INCBIN "gfx/battle_anims/missile.2bpp.lzp"
 AnimObjFoxSpiritGFX::    INCBIN "gfx/battle_anims/fox_spirit.2bpp.lzp"
+AnimObjSyringeGFX::      INCBIN "gfx/battle_anims/syringe.2bpp.lzp"
+AnimObjBatGFX::          INCBIN "gfx/battle_anims/bat.2bpp.lzp"
+AnimObjBoneMissileGFX::  INCBIN "gfx/battle_anims/bone_missile.2bpp.lzp"
+AnimObjScytheGFX::       INCBIN "gfx/battle_anims/scythe.2bpp.lzp"
 AnimObjPokeBallBGGFX::   INCBIN "gfx/battle_balls/background.2bpp.lzp"
 
 

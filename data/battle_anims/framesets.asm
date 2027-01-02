@@ -209,7 +209,6 @@ BattleAnimFrameData:
 	dw .Frameset_PulsingEnergyOrbBig ; cb
 	dw .Frameset_GyroBall                ; BATTLEANIMFRAMESET_GYRO_BALL
 	dw .Frameset_RedStar ; cc
-	dw .Frameset_Hail ; cd
 	dw .Frameset_UTurn_Fall ; ce
 	dw .Frameset_BigWhip                 ; BATTLEANIMFRAMESET_BIG_WHIP
 	dw .Frameset_SwirlShort ; d0
@@ -257,6 +256,8 @@ BattleAnimFrameData:
 	dw .Frameset_Gate                   ; BATTLEANIMFRAMESET_GATE
 	dw .Frameset_TwoPictures             ; BATTLEANIMFRAMESET_TWO_PICTURES
 	dw .Frameset_SpinningFeather         ; BATTLEANIMFRAMESET_SPINNING_FEATHER
+	dw .Frameset_BoneMissile            ; BATTLEANIMFRAMESET_BONE_MISSILE
+	dw .Frameset_Scythe                 ; BATTLEANIMFRAMESET_SCYTHE
 	assert_table_length NUM_BATTLEANIMFRAMESETS
 
 ; OAM index (see battle/objects/oam.asm), flip flags / duration
@@ -1499,10 +1500,6 @@ BattleAnimFrameData:
 	battleoamframe BATTLEANIMOAMSET_14, 30
 	battleoamdelete
 
-.Frameset_Hail:
-	battleoamframe BATTLEANIMOAMSET_0F,  2
-	battleoamrestart
-
 .Frameset_UTurn_Fall:
 	battleoamframe BATTLEANIMOAMSET_U_TURN_FALL, 32
 	battleoamend
@@ -1790,3 +1787,12 @@ BattleAnimFrameData:
 	battleoamframe BATTLEANIMOAMSET_7F,  2, B_OAM_YFLIP
 	battleoamframe BATTLEANIMOAMSET_21,  2, B_OAM_YFLIP
 	battleoamrestart
+
+.Frameset_BoneMissile:
+	battleoamframe BATTLEANIMOAMSET_BONE_MISSILE,  8
+	battleoamend
+
+.Frameset_Scythe:
+	battleoamframe BATTLEANIMOAMSET_SCYTHE_RAISED, 30
+	battleoamframe BATTLEANIMOAMSET_SCYTHE_SWUNG, 24
+	battleoamdelete
