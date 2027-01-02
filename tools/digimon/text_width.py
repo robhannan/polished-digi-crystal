@@ -30,7 +30,7 @@ NGRAMS = 'data/text/ngrams.asm'
 FONT = ('gfx/font/space.png', 'gfx/font/vwf.png')
 SCREEN_COLUMNS = 20
 MENU_FILES = {'engine/events/std_scripts.asm': 'MAP', 'engine/events/fossils.asm': 'ROOM', 'engine/events/mom.asm': 'MAP',
-	'engine/items/mart.asm': 'MAP', 'engine/pokemon/mail.asm': 'MAP', 'engine/overworld/decorations.asm': 'MAP',
+	'engine/items/mart.asm': 'MAP', 'engine/pokemon/mail.asm': 'MAP', 'engine/overworld/decorations.asm': 'DECO',
 	'engine/items/pack.asm': 'SCREEN', 'engine/pokemon/mon_menu.asm': 'PARTY',
 	'engine/pokemon/party_menu.asm': 'SCREEN', 'engine/battle/core.asm': 'SCREEN'}
 REGULAR_FONTS = [f'gfx/font/{name}.png' for name in
@@ -83,11 +83,30 @@ LABELS = (
 	('data/phone/non_trainer_names.asm', r'^\.(?!bikeshop)\w+: +db "([^"]*)@"', 5),
 	('data/phone/non_trainer_names.asm', r'^\.\w+: +db "[^"]*@", "([^"]*)@"', 9),
 	('engine/menus/trainer_card.asm', r'^\.(?:Money: +|Badges:\n\t)db "([^"]*)@"', 4),
+	('engine/menus/menu_2.asm', MENU, None),
+	('engine/menus/menu_2.asm', r'^MoneyString:\n\tdb "([^"]*)@"', 'MONEY_LABEL_CELLS'),
+	('engine/menus/menu_2.asm', r'^CoinString:\n\tdb "([^"]*)@"', 'COIN_LABEL_CELLS'),
+	('engine/menus/menu_2.asm', r'^\.None:\n\tdb "([^"]*)@"', 'CONTEST_NAME_CELLS'),
+	('engine/menus/menu_2.asm', r'^\.Level:\n\tdb "([^"]*)@"', 'CONTEST_LEVEL_CELLS'),
+	('engine/games/card_flip.asm', r'^\.CoinStr:\n\tdb "([^"]*)@"', 'COIN_LABEL_CELLS'),
+	('engine/events/mom.asm', r'^Mom_\w+String:\n\tdb "([^"]*)@"', 'MOM_LABEL_CELLS'),
+	('engine/events/elevator.asm', r'^Elevator_CurrentFloorText:\n\tdb "([^"]*)@"', 'FLOOR_LABEL_CELLS'),
+	('data/events/elevator_floors.asm', r'^\.\w+: +db "([^"]*)@"', 'FLOOR_CELLS'),
+	('engine/events/bug_contest/display_stats.asm', r'^\.Health:\n\tdb "([^"]*)@"', 'CONTEST_HEALTH_CELLS'),
+	('engine/events/bug_contest/display_stats.asm', r'^\.(?:Stock|This):\n\tdb "([^"]*)@"', 'CONTEST_TITLE_CELLS'),
+	('data/phone/non_trainer_names.asm', r'^\.\w+: +db "([^"]*)@"', 'CALLER_NAME_CELLS'),
+	('data/phone/non_trainer_names.asm', r'^\.\w+: +db "[^"]*@", "([^"]*)@"', 'CALLER_CLASS_CELLS'),
+	('data/items/names.asm', r'^\tli "([^"]*)"', 'ITEM_MANIAC_NAME_CELLS'),
+	('data/items/key_names.asm', r'^\tli "(?!Digimental|Crest)([^"]*)"', 'REGISTERED_ITEM_CELLS'),
+	('data/pc/theme_names.asm', r'db "([^"]*)@"', 'BOX_LIST_CELLS'),
 )
 # Bank 1 tiles for those on top of maps, and the tilesets of the maps (None for all of them)
 MAP_TILES = (('NARROW_TEXT_TILE', 36, None), ('NARROW_MAP_TILE', 16, None), ('NARROW_MAP_TILE_2', 9, None), ('NARROW_ROOM_TILE', 50, 'ROOM'),
 	('NARROW_MAIL_TILE', 35, 'PC'), 	('NARROW_PC_TILE', 26, 'PC'), ('NARROW_PC_TILE_2', 15, 'PC'),
-	('KURT_APRICORN_TILE', 54, 'TRADITIONAL_HOUSE'))
+	('KURT_APRICORN_TILE', 54, 'TRADITIONAL_HOUSE'),
+	('FLOOR_TILE', 27, 'MART'), ('FLOOR_TILE', 27, 'HIDEOUT'), ('FLOOR_TILE', 27, 'BATTLE_TOWER_INSIDE'),
+	('MONEY_LABEL_TILE', 7, 'GAME_CORNER'), ('MONEY_LABEL_TILE', 7, 'JOHTO_MODERN'), ('CONTEST_LABEL_TILE', 22, 'PARK'),
+	*((tile, 14, 'JOHTO_HOUSE') for tile in (0x59, 0x67, 0x80, 0x8e, 0x9c, 0xaa, 0xe1, 0xef)))
 
 # Texts where RAM only ever holds something shorter than a name
 SHORT = {
@@ -388,12 +407,13 @@ def check_labels(font):
 			read('constants/text_constants.asm'), re.M)[1])
 		if font.width(label) - 1 > cells * 8:
 			problems.append(f'{path}: {label} does not fit in {cells} cells')
+	numbers = read_numbers()
 	for path, pattern, cells in LABELS:
 		labels = re.findall(pattern, read(path), re.M)
 		if not labels:
 			problems.append(f'{path}: no labels like {pattern}')
 		for label in labels:
-			room, label = (cells, label) if cells else (int(label[0]), label[1])
+			room, label = (numbers.get(cells, cells), label) if cells else (int(label[0]), label[1])
 			if font.width(label) - 1 > room * 8:
 				problems.append(f'{path}: {label} does not fit in {room} cells')
 
@@ -521,13 +541,14 @@ def check_menus(font):
 	sets = re.findall(r'^\tconst MENU_TILES_(\w+)', constants, re.M)
 	table = re.search(r'^NarrowMenuTiles:\n(?:;.*\n)?\ttable_width 4\n((?:\tdb .*\n)+)', read('engine/gfx/narrow_text.asm'), re.M)[1]
 	room = {name: [int(size) for size in row.split(',')[1::2]] for name, row in zip(sets, table.splitlines())}
-	tiles = {name: int(value, 16) for name, value in re.findall(r'^DEF (NARROW_\w+TILE\w*) +EQU \$(\w+)', constants, re.M)}
-	line = {*range(tiles['NARROW_TEXT_TILE'], tiles['NARROW_TEXT_TILE'] + 36)}
+	tiles = read_numbers()
 	for name, row in zip(sets, table.splitlines()):
+		line = tiles['NARROW_PC_TEXT_TILE' if name == 'BILLS_PC' else 'NARROW_TEXT_TILE']
+		line = {*range(line, line + 36)}
 		used = []
 		for first, size in re.findall(r'(\w+), +(\d+)', row.removeprefix('\tdb ')):
 			used += range(tiles.get(first, 0), tiles.get(first, 0) + int(size))
-		if line & {*used} or len(used) != len({*used}) or max(used) > 0xff:
+		if font.ids[' '] in used or line & {*used} or len(used) != len({*used}) or max(used) > 0xff:
 			problems.append(f'the tiles of MENU_TILES_{name} are taken')
 
 	def check(where, kind, items):
@@ -567,6 +588,19 @@ def check_menus(font):
 	check('the PC', 'PC', top)
 	check('the PC of the player', 'PLAYER_PC', [item for item in own if item != 'Log Off'])
 	check('the decorations', 'PC', decorations[:8])
+	check('the stats', 'MAP', re.findall(r'^\tdb "([^"]*)@"', read('engine/pokemon/move_mon.asm').split('.MenuHeader:')[1], re.M)[:6])
+	words = re.findall(r'^\tdb "([^"]*)@"', read('maps/EarlsPokemonAcademy.asm').split('.Text:')[1], re.M)[:6]
+	check('the blackboard', 'ROOM', words)
+	if words[-1:] != ['Quit'] or any(font.width(word) - 1 > 4 * 8 for word in words):
+		problems.append('the words of the blackboard are too long, or were not found')
+	boxes = read('engine/pc/bills_pc_ui.asm')
+	entries = re.findall(r'^\tconst (BOXMENU_\w+)', boxes + read('constants/pc_constants.asm'), re.M)
+	names = re.findall(r'^\tdb "([^"]*)@"', boxes.split('\nBillsPC_MenuStrings:')[1].split('\n\n')[0], re.M)
+	menus = [re.findall(r'BOXMENU_\w+', menu) for menu in re.findall(r'^\.\w+\n\tdb \d+\n((?:\tdb BOXMENU_\w+\n)+)\tdb -1', boxes, re.M)]
+	if len(menus) != 6 or len(names) != len(entries):
+		problems.append(f'the menus of the boxes were not found: {len(menus)}, {names}, {entries}')
+	for menu in menus:
+		check('the boxes', 'BILLS_PC', [names[entries.index(entry)] for entry in menu])
 	lures = re.findall(r'^\tdb "([^"]+)@"', read('engine/menus/lure_menu.asm'), re.M)
 	check('the lures', 'MAP', lures)
 	if not (len(top), len(own), len(decorations), len(lures)) == (5, 7, 8, 3):
@@ -692,6 +726,47 @@ def check_move_screen(font):
 			problems.append(f'move screen: {text} does not fit in {cells} cells')
 
 
+def check_boxes(font, species):
+	"""Everything in Bill's PC has tiles of its own, and the longest names fit."""
+	path, size = "Bill's PC", lambda name: numbers['BOX_' + name]
+	numbers = read_numbers()
+	for text, cells in ((species, 'MON_NAME_CELLS'), ('/' + species, 'MON_NAME_CELLS'), ('W' * 10, 'MON_NAME_CELLS'),
+			('W' * 8, 'NAME_CELLS'), ('W' * 8, 'LIST_CELLS'), ('Cancel', 'LIST_CELLS')):
+		if font.width(text) - 1 > size(cells) * 8:
+			problems.append(f'{path}: {text} does not fit in {size(cells)} cells')
+	# Bank 0 has the frame of message boxes from $79 on, and the gender and shiny symbols up to $44.
+	title = range(size('NAME_TILE'), size('NAME_TILE') + size('NAME_CELLS'))
+	names = range(size('MON_NAME_TILE'), size('MON_NAME_TILE') + 2 * size('MON_NAME_CELLS'))
+	rows = range(size('LIST_TILE'), size('LIST_TILE') + (size('LIST_ROWS') + 1) * size('LIST_CELLS'))
+	for first, second in ((title, names), (title, rows), (range(0x45), title), (names, range(0x79, 0x80)), (rows, range(0x79, 0x80))):
+		if {*first} & {*second}:
+			problems.append(f'{path}: tiles from ${first[0]:02x} overlap those from ${second[0]:02x}')
+	if numbers['MAX_NARROW_LIST_NAMES'] <= size('LIST_ROWS'):
+		problems.append(f'{path}: there are not enough slots for the lists')
+
+
+def check_decorations(font, species):
+	"""Lists of decorations have room for any Digimon as a doll, and their tiles don't overlap."""
+	numbers, text = read_numbers(), read('engine/gfx/narrow_text.asm')
+	words = re.findall(r'^\tli "([^"]*)"', read('data/decorations/names.asm'), re.M)
+	names = [word for word in words if word[0] != ' '] + [word + end for word in words for end in (' Bed', ' Carpet')
+		if word[0] != ' ' and words.index(word) > words.index('Big ')]
+	for name in [*names, f'{species} Doll', f'Big {species}']:
+		if font.width(name) - 1 > numbers['DECO_LIST_CELLS'] * 8:
+			problems.append(f'decorations: {name} does not fit in {numbers["DECO_LIST_CELLS"]} cells')
+	slots = re.search(r'^\.DecorationTiles:\n(?:;.*\n)*\ttable_width 1\n((?:\tdb .*\n)+)', text, re.M)[1]
+	slots = [int(slot, 16) for slot in re.findall(r'\$(\w+)', slots)]  # without the one in bank 0
+	used = [tile for slot in slots for tile in range(slot, slot + numbers['DECO_LIST_CELLS'])]
+	used += [font.ids[' '], *range(numbers['NARROW_TEXT_TILE'], numbers['NARROW_TEXT_TILE'] + 36)]
+	used += [*range(numbers['DECO_MENU_TILE'], numbers['DECO_MENU_TILE'] + 10), *range(numbers['DECO_MENU_TILE_2'], numbers['DECO_MENU_TILE_2'] + 5)]
+	if len(slots) != numbers['DECO_LIST_SLOTS'] - 1 or len({*used}) < len(used) or max(used) > 0xff:
+		problems.append('decorations: the tiles of the names overlap each other, a menu, or a message')
+	names = re.findall(r'rawchar "([^"@]+)@*"', read('data/pokemon/names.asm'))
+	for name in [species, *names]:
+		if font.width(name) - 1 > numbers['CONTEST_NAME_CELLS'] * 8:
+			problems.append(f'contest: {name} does not fit in {numbers["CONTEST_NAME_CELLS"]} cells')
+
+
 def read_numbers():
 	"""The numbers in the constants for text."""
 	values = {'TEXTBOX_INNERW': 18}
@@ -761,7 +836,7 @@ def check_options(font):
 
 def check_map_tiles():
 	"""No map may show the tiles that boxes on top of it use."""
-	constants, shown, has_pc, rooms = read('constants/text_constants.asm'), {}, set(), set()
+	shown, has_pc, rooms = {}, set(), set()
 	files, names = {}, []  # some maps look the same
 	for name, file in re.findall(r'^(\w+)_BlockData:|INCBIN "(maps/\w+\.ablk)', read('data/maps/blocks.asm'), re.M):
 		names += [name] if name else []
@@ -780,8 +855,9 @@ def check_map_tiles():
 		if re.search(r'^\s*tilecoll .*\bPC\b', read(f'data/tilesets/{tileset.lower()}_collision.asm'), re.M):
 			has_pc.add(tileset)
 		shown.setdefault(tileset, {})[name] = set().union(*used.values())
+	numbers = read_numbers()
 	for name, count, where in MAP_TILES:
-		first = int(re.search(rf'^DEF {name} +EQU \$(\w+)', constants, re.M)[1], 16)
+		first = numbers.get(name, name)
 		for tileset in has_pc if where == 'PC' else [where] if where in shown else shown:
 			for place, tiles in shown[tileset].items():
 				if (where != 'ROOM' or place in rooms) and tiles & set(range(first, first + count)):
@@ -830,6 +906,8 @@ def find_problems(font, strict=False):
 	check_move_screen(font)
 	check_battle_menu(font)
 	check_options(font)
+	check_boxes(font, species)
+	check_decorations(font, species)
 	check_map_tiles()
 
 	widest = sorted(checker.done.items(), key=lambda item: (-item[1], item[0]))

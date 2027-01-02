@@ -558,6 +558,7 @@ BillsPC_DrawMonNames:
 	ld a, [wTempMonForm]
 	ld [wNamedObjectIndex+1], a
 	call GetPokemonName
+.got_species
 	hlcoord 8, 1
 	ld de, wStringBuffer1
 	rst PlaceString
@@ -994,9 +995,18 @@ _GetCursorMon:
 
 	call GetStorageBoxMon
 	jr nz, .not_clear
+	jr .hide_item
+.nothing
+	; The item goes away with everything else.
+	ld a, [wBillsPC_CursorPos]
+	cp $10
+	jr c, .hide_item
+	cp $21
+	jr nz, .clear_screen
+.hide_item
 	ld a, -1
 	ld [wShadowOAMSprite30], a
-.nothing
+.clear_screen
 	; If there's something on screen, take it off in a single frame.
 	lda_coord 8, 0
 	cp BOX_MON_NAME_TILE
@@ -1017,14 +1027,12 @@ _GetCursorMon:
 .cleared
 	ld a, [wBillsPC_CursorPos]
 	cp $10
-	jr c, .reset_item
+	jr c, .not_a_slot
 	cp $21
-	jr z, .reset_item
+	jr z, .not_a_slot
 	xor a
 	ret
-.reset_item
-	ld a, -1
-	ld [wShadowOAMSprite30], a
+.not_a_slot
 	or 1
 	ret
 

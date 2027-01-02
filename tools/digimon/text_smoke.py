@@ -310,12 +310,13 @@ class Smoke(Game):
 	def start_new_game(self):
 		self.fonts, self.record = Fonts(self), Record()
 		self.cells, self.drawing, self.names = {}, None, {}
-		self.wrong_cells, self.rows, self.blanks = {}, [], []
+		self.wrong_cells, self.rows, self.blanks, self.old_sprites = {}, [], [], []
 		self.on_card = False  # the trainer card has another border in the same tiles
 		self.on_pc = False  # Bill's PC has pictures in the tiles of blanks
 		for name, called in (('EnableNarrowCells', self.start_cells), ('PlaceNarrowCellChar', self.draw_cell_char),
 				('UploadNarrowCells', self.upload_cells), ('PlaceNarrowListName.got_name', self.rename),
 				('PlaceNarrowMoveList.got_name', self.rename), ('StartMenuString', self.rename),
+				('BillsPC_DrawMonNames.got_species', self.rename),
 				('UploadNarrowTiles', self.upload_line), ('BlankNarrowTiles', self.upload_line), ('DisableLCD', self.forget_cells),
 				('InitBattleDisplay', self.forget_cells)):
 			if name in self.sym:
@@ -529,6 +530,7 @@ class Smoke(Game):
 		if not self.cells or memory[0xff42] % 8 or memory[0xff43] % 8:
 			return
 		pixels, oam = screen.ndarray[:, :, :3], memory[0xfe00:0xfea0]
+		self.old_sprites, oam = oam, oam + (self.old_sprites if self.on_pc else [])  # the picture can be older than these
 		size = 16 if memory[0xff40] & 4 else 8
 		found, before, self.rows = {}, self.rows, [self.visible(row) for row in range(18)]
 		# The summary screen scrolls its last lines up in the middle of the frame.
@@ -549,6 +551,12 @@ class Smoke(Game):
 				light = box[:, :, 1]
 				if attr & 7 == LCD_INVERTED and self.get('wInPokegear'):
 					light = 255 - light
+				if self.on_pc:
+					# Names are on the background of the theme, which can be darker than they are.
+					found_colors, counts = numpy.unique(box.reshape(-1, 3), axis=0, return_counts=True)
+					if len(found_colors) > 2:
+						record.error('palettes', f'{text!r} at row {row} column {col}', screen.image)
+					light = numpy.where((box == found_colors[counts.argmax()]).all(axis=2), 255, 0)
 				paper = light.max()
 				if paper < 150 or paper - light.min() < 120:
 					continue  # the screen is fading
@@ -3325,8 +3333,204 @@ def screens(game):
 	return 'Choose a Digimon.', 'Back on the map, safe and sound.',
 
 
+def read_any(game, top, left, width, pixels=None):
+	"""Like read_at, but for text in any one color on any other."""
+	pixels = game.boy.screen.ndarray if pixels is None else pixels
+	box = pixels[top:top + 8, left:left + width, :3]
+	colors, counts = numpy.unique(box.reshape(-1, 3), axis=0, return_counts=True)
+	if len(colors) > 2:
+		return None
+	line = numpy.packbits((box != colors[counts.argmax()]).any(axis=2), axis=0, bitorder='little').tobytes()
+	codes = game.fonts.read_narrow(line) if any(line) else []
+	return None if codes is None else game.fonts.string(codes, False).strip()
+
+
+def store(game, box, slots, party=1):
+	"""Copy a member of the party into these slots of a box."""
+	def far_call(name):
+		bank, address = game.sym[name]
+		return [0x3e, bank, 0x21, address & 0xff, address >> 8, 0xcd, far & 0xff, far >> 8]
+	far, code, free = game.sym['FarCall_hl'][1], [], game.free
+	for slot in slots:
+		code += [0x06, 0, 0x0e, party, *far_call('GetStorageBoxMon')]
+		for name, value in ('wTempMonBox', box), ('wTempMonSlot', slot):
+			code += [0x3e, value, 0xea, game.sym[name][1] & 0xff, game.sym[name][1] >> 8]
+		code += far_call('UpdateStorageBoxMonFromTemp')
+	game.script(('callasm', (game.bank, game.write(code + [0xc9]))))
+	game.wait(game.ended, 3000, 'the box')
+	game.tick(10)
+	game.free = free
+
+
+def open_boxes(game):
+	game.script('opentext', ('callasm', game.sym['_BillsPC']), 'closetext')
+	game.on_pc = True
+	game.tick(200)
+
+
+def close_boxes(game):
+	for _ in range(8):
+		if game.cursor_at('Yes'):
+			break
+		game.press('b', after=60)
+	game.press('down', 'a', after=60)
+	game.wait(game.ended, 900, 'the map')
+	game.on_pc = False
+
+
+def mon_details(game):
+	"""The picture, the names, the item, and the level of the Digimon under the cursor."""
+	pixels = game.boy.screen.ndarray[:, :, :3].copy()
+	pixels[24:32, 96:120] = 0  # the cursor is here while it is on the title
+	return numpy.concatenate([part.reshape(-1, 3) for part in (pixels[:32, 56:], pixels[:56, :56], pixels[64:72, :56])])
+
+
+def mon_step(game, button, label, name='', species='', item='', level='', limit=None):
+	"""Everything about a Digimon has to change in the same frame, soon after moving the cursor."""
+	old, seen = mon_details(game), []
+	game.hit(button)
+	for _ in range(40):
+		game.tick()
+		seen.append((mon_details(game), game.boy.screen.image.copy()))
+	game.snap(label)
+	new = mon_details(game)
+	for frame, image in seen:
+		if (frame != old).any() and (frame != new).any():
+			game.record.error('half-drawn screen', f'the details of {label}', image)
+			break
+	if (old != new).any() and limit:
+		took = next(i for i, (frame, _) in enumerate(seen, 1) if (frame == new).all())
+		game.record.count('steps in boxes')
+		if took > limit:
+			game.record.error('slow', f'{took} frames until {label}', game.boy.screen.image)
+	check_mon(game, label, name, species, item, level)
+
+
+def check_mon(game, label, name='', species='', item='', level=''):
+	pixels = game.still_map()
+	found = read_any(game, 0, 64, 96, pixels), read_any(game, 8, 64, 96, pixels), read_any(game, 24, 80, 80, pixels)
+	if found != (name, species and '/' + species, item):
+		game.record.error('wrong text', f'{label}: {found} instead of {name}, {species}, {item}', game.boy.screen.image)
+	if level:
+		box = pixels[64:72, :32]
+		colors, counts = numpy.unique(box.reshape(-1, 3), axis=0, return_counts=True)
+		line = numpy.packbits((box != colors[counts.argmax()]).any(axis=2), axis=0, bitorder='little').tobytes()
+		shown = game.fonts.string(game.fonts.read_fixed(line))
+		if level not in shown:
+			game.record.error('wrong number', f'{label}: {shown!r} instead of level {level}', game.boy.screen.image)
+
+
+def box_title(game):
+	return read_any(game, 40, 72, 72, game.still_map())
+
+
+def check_title(game, title, label=''):
+	found = box_title(game)
+	if found != title:
+		game.record.error('wrong text', f'the box is called {found!r} instead of {title!r} {label}', game.boy.screen.image)
+	pixels = game.still_map()[40:48, 72:144]
+	ink = numpy.flatnonzero((pixels != pixels[0, 0]).any(axis=(0, 2)))
+	if len(ink) and abs(ink[0] - (71 - ink[-1])) > 1:
+		game.record.error('wrong text', f'{title!r} is not in the middle', game.boy.screen.image)
+
+
+def sprite_cells(game):
+	cells, oam = numpy.zeros((18, SCREEN_COLS), bool), game.boy.memory[0xfe00:0xfea0]
+	size = 16 if game.boy.memory[0xff40] & 4 else 8
+	for y, x in zip(oam[::4], oam[1::4]):
+		if 0 < y < 160 and 0 < x < 168:
+			cells[max(0, (y - 16) // 8):(y - 17 + size) // 8 + 1, max(0, (x - 8) // 8):(x - 1) // 8 + 1] = True
+	return cells
+
+
+def steady_step(game, button, label, frames=70, rows=18):
+	"""What looks the same before and after this has to look like that on every frame, such as the icons beside a menu."""
+	def cells():
+		return game.boy.screen.ndarray[:, :, :3].reshape(18, 8, SCREEN_COLS, 8, 3).swapaxes(1, 2).reshape(18, SCREEN_COLS, -1).copy()
+	before, seen, covered = cells(), [], sprite_cells(game)
+	game.hit(button)
+	for _ in range(frames):
+		game.tick()
+		seen.append((cells(), game.boy.screen.image.copy()))
+		covered |= sprite_cells(game)
+	same = (before == cells()).all(axis=2) & ~covered
+	same[rows:] = False
+	for frame, image in seen:
+		changed = (frame != before).any(axis=2) & same
+		if changed.any():
+			row, col = map(int, numpy.argwhere(changed)[0])
+			game.record.error('flicker', f'{changed.sum()} cells, first at row {row} column {col}, {label}', image)
+			break
+	game.snap(label)
+
+
+def box_details(game):
+	"""The details in Bill's PC: an empty and a full box, Eggs, items, and the longest names."""
+	longest, w = LONG_SPECIES, 'W' * 10
+	game.names['Magmortar'] = longest
+	game.add('MAGMORTAR', 100, ['CUT'], Item=ITEMS['BRIGHTPOWDER'])
+	game.poke('wPartyMon1Nickname', *encode(w + '@'))
+	game.add('CLODSIRE', 7, ['TACKLE'])
+	game.add('NYOKOMON', 1, Happiness=3)
+	game.poke('wPartyMon3IsEgg', game.get('wPartyMon3IsEgg') | 0x40)
+	game.poke('wPartyMon3Nickname', *encode('Egg@'))
+	store(game, 1, [1, 3, 5, 9], 1)
+	store(game, 1, [2, 6, 7], 2)
+	store(game, 1, [4], 3)
+	store(game, 3, range(1, 21), 2)
+	big, small, egg = (w, longest, 'BrightPowder', '100'), ('Clodsire', 'Clodsire', '', '7'), ('Egg',)
+	open_boxes(game)
+	check_title(game, 'Box 1')
+	check_mon(game, 'the first', *big)
+	for button, label, wanted in (('right', 'a short name', small), ('right', 'a long name', big), ('right', 'an egg', egg),
+			('left', 'after the egg', big), ('down', 'the second row', small), ('left', 'beside it', small), ('left', 'the same one', big),
+			('down', 'the third row', big), ('down', 'an empty slot', ()), ('up', 'a full slot', big),
+			('left', 'the party', small), ('left', 'the first in the party', big), ('down', 'an egg in the party', egg), ('up', 'above the egg', big)):
+		mon_step(game, button, label, *wanted, limit=12)
+	game.press('b', after=90)
+	game.press('a', after=90)
+	if not game.cursor_at('Yes'):
+		check_mon(game, 'after the question', *big)
+	# Nothing of a Digimon stays while the cursor is on the title
+	mon_step(game, 'start', 'the title', limit=12)
+	for box in 2, 3, 4:
+		old, title = box_title(game), f'Box {box}'
+		game.hit('right')
+		for _ in range(70):
+			game.tick()
+			found = read_any(game, 40, 72, 72)  # the side frames of box_title would use up the press
+			if found not in (old, title):
+				game.record.error('half-drawn screen', f'{found!r} between {old} and {title}', game.boy.screen.image)
+				break
+		check_title(game, title)
+		mon_step(game, 'down', f'the first of {title}', *(small if box == 3 else ()), limit=12)
+		mon_step(game, 'up', f'the title of {title}', limit=12)
+	# Going through boxes quickly ends with the same picture as going there slowly.
+	game.tick(60)
+	slow = game.boy.screen.ndarray[:, :, :3].copy()
+	for button, steps in ('left', 3), ('right', 3):
+		for _ in range(steps):
+			game.hit(button, 2)
+			game.tick(5)
+	for _ in range(12):
+		game.tick(90)
+		number = re.match(r'Box (\d+)$', box_title(game) or '')
+		if not number:
+			game.record.error('wrong text', f'{box_title(game)!r} is the name of a box', game.boy.screen.image)
+			break
+		if number[1] == '4':
+			break
+		game.press('right' if int(number[1]) < 4 else 'left', after=10)
+	game.tick(90)
+	game.snap('quickly')
+	if (game.boy.screen.ndarray[:, :, :3] != slow).any():
+		game.record.error('missing', 'the box is not the same after going through others quickly', game.boy.screen.image)
+	close_boxes(game)
+	return 'Continue Box operations?',
+
+
 SCENARIOS = [intro, speeds, paragraphs, sign, yes_no, mart, items, phone, pokegear, pc, save, start_menu, short_start_menu, script_menus, pc_menus, submenus, yes_no_screens, egg, bag, digimentals, crests, lists, long_lists, item_pc, long_item_pc, mailbox, main_menu, options, initial_options, reset_clock, clock, card, naming, cases, apricorns, fruit_trees, moves, signature_moves, party, long_party, summary, summary_pages, summary_elsewhere, move_screens, wild, win, faint, trainer, command_menus, tutorial, large_pictures, picture,
-	center, screens]
+	center, screens, box_details]
 
 
 def run(game, scenario, delay=0):
