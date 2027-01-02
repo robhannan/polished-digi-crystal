@@ -3420,6 +3420,8 @@ def check_mon(game, label, name='', species='', item='', level=''):
 	found = read_any(game, 0, 64, 96, pixels), read_any(game, 8, 64, 96, pixels), read_any(game, 24, 80, 80, pixels)
 	if found != (name, species and '/' + species, item):
 		game.record.error('wrong text', f'{label}: {found} instead of {name}, {species}, {item}', game.boy.screen.image)
+	if (0 < game.get('wShadowOAMSprite30') < 160) != bool(item):
+		game.record.error('sprite', f'{label}: the icon of an item, which is {item!r}', game.boy.screen.image)
 	if level:
 		box = pixels[64:72, :32]
 		colors, counts = numpy.unique(box.reshape(-1, 3), axis=0, return_counts=True)
@@ -3566,6 +3568,15 @@ def box_menus(game):
 		game.check_rows([rf'[│▶ ]{entry}( |│|$)' for entry in entries])
 		game.snap(label)
 	open_boxes(game)
+	# This comes before anything else loads the palettes, which would hide that they are missing. Whether
+	# wrong colors are on screen also depends on the line that is drawn just then.
+	game.press('start', after=60)
+	for phase in range(8):
+		game.press('a', after=60 + phase)
+		steady_step(game, 'a', 'opening the list of boxes', rows=12, cols=7)
+		game.press('b', after=90)
+	game.press('down', after=60)
+	game.press('left', after=60)
 	check_mon(game, 'the first', *big)
 	before = game.still_map()
 
@@ -3644,7 +3655,7 @@ def box_menus(game):
 	# The list of boxes, and back
 	before = game.still_map()
 	game.press('a', after=60)
-	steady_step(game, 'a', 'opening the list of boxes', rows=5)
+	steady_step(game, 'a', 'opening the list of boxes', rows=12, cols=7)
 	rows = ' '.join(game.screen_text())
 	if named not in rows or any(f'Box {number}' not in rows for number in range(2, 5)):
 		game.record.error('missing', f'the first boxes in {rows}', game.boy.screen.image)
@@ -4013,7 +4024,11 @@ def decorations(game):
 	expect_rows(game, 'the sides', [(2, 'Right side'), (4, 'Left side'), (6, 'Cancel')])
 	if narrow_rows(game)[8:12] != behind[8:12]:
 		game.record.error('wrong text', f'{narrow_rows(game)[8:12]} instead of {behind[8:12]} behind the sides', game.boy.screen.image)
-	game.press('b', after=90)
+	game.hit('b')
+	for _ in range(90):
+		game.tick()
+		if read_at(game, 112, 8, 120) == 'What do you want to do?':
+			game.record.error('flash', 'the question of the PC without its menus', game.boy.screen.image)
 	game.snap('after the sides')
 	if not in_list():
 		game.press('a', after=60)
@@ -4114,6 +4129,9 @@ def contest_boxes(game):
 			if label != 'Coin' and (label or (game.boy.screen.ndarray[128:136, 72:144, 1] < 100).any()):
 				game.record.error('wrong text', f'{label!r} beside the coins', game.boy.screen.image)
 			shown += label == 'Coin'
+			line = numpy.packbits(game.boy.screen.ndarray[128:136, 112:152, 1] < 100, axis=0, bitorder='little').tobytes()
+			if label == 'Coin' and not re.match(r'\d{5}$', game.fonts.string(game.fonts.read_fixed(line))):
+				game.record.error('wrong number', f'{game.fonts.string(game.fonts.read_fixed(line))!r} coins', game.boy.screen.image)
 	if shown < 400:
 		game.record.error('missing', f'the coins were only there for {shown} frames', game.boy.screen.image)
 	game.snap('cards')
