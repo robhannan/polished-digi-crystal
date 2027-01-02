@@ -1,3 +1,5 @@
+DEF PC_MENU_HALL_OF_FAME EQU 3
+
 PokemonCenterPC:
 	call PC_CheckPartyForPokemon
 	ret c
@@ -19,9 +21,14 @@ PokemonCenterPC:
 	call DoNthMenu
 	jr c, .shutdown
 	ld a, [wMenuSelection]
+	push af
 	ld hl, .JumpTable
 	call MenuJumptable
+	pop bc
 	jr c, .shutdown
+	ld a, b
+	cp PC_MENU_HALL_OF_FAME
+	jr z, .loop ; this has drawn everything before showing it
 	call PokemonCenterPC_DrawTiles
 	; The menu's text has been replaced by other messages.
 	ld hl, PokeCenterPCText_AccessWhosePC
@@ -50,7 +57,7 @@ PokemonCenterPC:
 	dw PlayersPC, .String_PlayersPC
 	dw BillsPC, .String_BillsPC
 	dw OaksPC, .String_OaksPC
-	dw HallOfFamePC, .String_HallOfFame
+	dw HallOfFamePC, .String_HallOfFame ; PC_MENU_HALL_OF_FAME
 	dw TurnOffPC, .String_TurnOff
 
 .String_PlayersPC:  db "<PLAYER>'s PC@"
@@ -104,19 +111,29 @@ PlayersPC_DrawEntries::
 	ld a, MENU_TILES_PLAYER_PC | 1 << MENU_TILES_ONLY_F
 	jr PC_DrawTiles
 
+PokemonCenterPC_DrawAll:
+; The pictures of the Hall of Fame can replace the question too.
+	call PokemonCenterPC_DrawTiles
+	ld hl, PokeCenterPCText_AccessWhosePC
+	jr PC_DrawQuestion
+
 PlayersPC_DrawTiles::
 	call PlayersPC_DrawEntries
+	ld hl, PlayersPCAskWhatDoText
+	; fallthrough
+PC_DrawQuestion:
 	; The other screen may have had text in the same place. This isn't on its own yet, so
 	; don't show it before the menus are.
 	ld a, [wOptions1]
 	push af
 	set NO_TEXT_SCROLL, a
 	ld [wOptions1], a
+	push hl
 	call ClearSpeechBox
 	farcall _StartNarrowText
 	ld a, TRUE
 	ld [wNarrowTextEnabled], a
-	ld hl, PlayersPCAskWhatDoText
+	pop hl
 	bccoord TEXTBOX_INNERX, TEXTBOX_INNERY
 	call PlaceWholeStringInBoxAtOnce
 	xor a
@@ -185,7 +202,7 @@ HallOfFamePC:
 	call PC_PlayChoosePCSound
 	call FadeToMenu
 	farcall _HallOfFamePC
-	ld hl, PokemonCenterPC_DrawTiles
+	ld hl, PokemonCenterPC_DrawAll
 	call CloseSubmenuWithMenu
 	and a
 	ret

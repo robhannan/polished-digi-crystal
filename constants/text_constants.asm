@@ -234,6 +234,22 @@ DEF HUD_PLAYER_TILE_2  EQU $f2 ; to $f6
 DEF HUD_PLAYER_X       EQU SCREEN_WIDTH - HUD_NAME_CELLS
 DEF HUD_PLAYER_INDENT  EQU 16 ; pixels, unless the name needs them
 
+; For the Hall of Fame. These are in bank 0, in place of letters of the regular font that it
+; has no use for, because messages and the animations of pictures need nearly all of bank 1.
+; "." is in between. The font has to be loaded again before anything else uses it.
+DEF FAME_HEADING_TILE   EQU $80 ; to $8a
+DEF FAME_HEADING_CELLS  EQU 11
+DEF FAME_SPECIES_TILE   EQU FAME_HEADING_TILE + FAME_HEADING_CELLS ; to $96
+DEF FAME_SPECIES_CELLS  EQU 12
+DEF FAME_SPECIES_INDENT EQU 8 ; pixels, unless the name needs them
+DEF FAME_SPECIES_GAP    EQU 3 ; pixels before the gender symbol, besides the blank column of the last letter
+	assert FAME_SPECIES_TILE + FAME_SPECIES_CELLS <= '.'
+DEF FAME_NICKNAME_TILE  EQU $a0 ; to $a7
+DEF FAME_NICKNAME_CELLS EQU 8
+; For the page of the player, with a label below the name
+DEF FAME_PLAYER_TILE    EQU $80 ; to $8b
+DEF FAME_PLAYER_CELLS   EQU 6
+
 ; Kinds of names in wNarrowListNames
 	const_def
 	const NARROW_LIST_ITEM
