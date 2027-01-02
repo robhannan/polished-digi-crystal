@@ -22,17 +22,17 @@ WHITE, LIGHT, DARK, BLACK = 255, 170, 85, 0
 # that the Digimon encloses can't be told apart, so it is listed here, as one
 # position in each gap. Look for new gaps after changing a front sprite.
 GAPS = {
-	'agumon': [(33, 17), (35, 14), (41, 14)], # around the raised arm
 	'greymon_plain': [(25, 44)], # between the legs
-	'wrgrowlmon': [(38, 13)], # inside the cable
+	'wrgrowlmon': [(38, 13), (28, 32)], # inside the cable, under the arm
 	'mseadramon': [(34, 50)], # inside the tail
 	'mtlseadrmn_plain': [(21, 45), (32, 45), (28, 34)], # between the coils
 	'numemon_plain': [(25, 26)], # between the eyes
 	'cherubimon': [(18, 29), (36, 29), (27, 45), (27, 52)], # beside the body, between the legs
 	'diaboromon_plain': [(45, 27), (31, 36)], # inside the arms
 }
-# Their limbs are black, so they would blend in with the gaps.
-OUTLINED_GAPS = {'diaboromon_plain'}
+# These need the outline in their gaps too: Numemon's eyestalks would only have
+# it on one side, and Diaboromon's black arms would blend in.
+OUTLINED_GAPS = {'numemon_plain', 'diaboromon_plain'}
 
 
 def pictures():
