@@ -294,6 +294,10 @@ BattleAnimOAMData:
 	battleanimoam $00, 14, .OAMData_Javelin    ; BATTLEANIMOAMSET_JAVELIN
 	battleanimoam $00, 36, .OAMData_GateClosed ; BATTLEANIMOAMSET_GATE_CLOSED
 	battleanimoam $00, 36, .OAMData_GateOpen   ; BATTLEANIMOAMSET_GATE_OPEN
+	battleanimoam $00, 17, .OAMData_BoneMissile    ; BATTLEANIMOAMSET_BONE_MISSILE
+	battleanimoam $00,  4, .OAMData_BoneMissileEye ; BATTLEANIMOAMSET_BONE_MISSILE_EYE
+	battleanimoam $00, 13, .OAMData_ScytheRaised; BATTLEANIMOAMSET_SCYTHE_RAISED
+	battleanimoam $00, 13, .OAMData_ScytheSwung; BATTLEANIMOAMSET_SCYTHE_SWUNG
 	assert_table_length NUM_BATTLEANIMOAMSETS
 
 .OAMData_11:
@@ -1925,3 +1929,58 @@ BattleAnimOAMData:
 	dbsprite   0,  -1,  0,  0, $0e, OAM_XFLIP
 	dbsprite  -1,   0,  0,  0, $0e, OAM_YFLIP
 	dbsprite   0,   0,  0,  0, $0e, OAM_XFLIP | OAM_YFLIP
+
+.OAMData_BoneMissile:
+	dbsprite  -3,  -2,  0,  0, $00, $0
+	dbsprite  -2,  -2,  0,  0, $01, $0
+	dbsprite  -1,  -2,  0,  0, $02, $0
+	dbsprite   0,  -2,  0,  0, $03, $0
+	dbsprite  -3,  -1,  0,  0, $04, $0
+	dbsprite  -2,  -1,  0,  0, $05, $0
+	dbsprite  -1,  -1,  0,  0, $06, $0
+	dbsprite   0,  -1,  0,  0, $07, $0
+	dbsprite   1,  -1,  0,  0, $08, $0
+	dbsprite  -2,   0,  0,  0, $09, $0
+	dbsprite  -1,   0,  0,  0, $0a, $0
+	dbsprite   0,   0,  0,  0, $0b, $0
+	dbsprite   1,   0,  0,  0, $0c, $0
+	dbsprite   2,   0,  0,  0, $0d, $0
+	dbsprite   0,   1,  0,  0, $0e, $0
+	dbsprite   1,   1,  0,  0, $0f, $0
+	dbsprite   2,   1,  0,  0, $10, $0
+
+.OAMData_BoneMissileEye:
+	dbsprite  -2,  -2,  0,  0, $11, $0
+	dbsprite  -1,  -2,  0,  0, $12, $0
+	dbsprite  -2,  -1,  0,  0, $13, $0
+	dbsprite  -1,  -1,  0,  0, $14, $0
+
+.OAMData_ScytheRaised:
+	dbsprite  -1,  -2,  0,  0, $00, $0
+	dbsprite   0,  -2,  0,  0, $01, $0
+	dbsprite   1,  -2,  0,  0, $02, $0
+	dbsprite  -2,  -1,  0,  0, $03, $0
+	dbsprite  -1,  -1,  0,  0, $04, $0
+	dbsprite   0,  -1,  0,  0, $05, $0
+	dbsprite   1,  -1,  0,  0, $06, $0
+	dbsprite  -2,   0,  0,  0, $07, $0
+	dbsprite  -1,   0,  0,  0, $08, $0
+	dbsprite   0,   0,  0,  0, $09, $0
+	dbsprite   1,   0,  0,  0, $06, $0
+	dbsprite   0,   1,  0,  0, $0a, $0
+	dbsprite   1,   1,  0,  0, $0b, $0
+
+.OAMData_ScytheSwung:
+	dbsprite  -2,  -2,  0,  0, $0c, $0
+	dbsprite  -1,  -2,  0,  0, $0d, $0
+	dbsprite   0,  -2,  0,  0, $0d, $0
+	dbsprite   1,  -2,  0,  0, $0e, $0
+	dbsprite  -2,  -1,  0,  0, $0f, $0
+	dbsprite  -1,  -1,  0,  0, $10, $0
+	dbsprite   0,  -1,  0,  0, $11, $0
+	dbsprite   1,  -1,  0,  0, $12, $0
+	dbsprite  -2,   0,  0,  0, $13, $0
+	dbsprite  -1,   0,  0,  0, $14, $0
+	dbsprite   0,   0,  0,  0, $15, $0
+	dbsprite  -1,   1,  0,  0, $16, $0
+	dbsprite   0,   1,  0,  0, $17, $0

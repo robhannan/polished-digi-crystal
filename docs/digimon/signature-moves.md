@@ -1,6 +1,6 @@
 # Planned signature moves
 
-None of these are in the game yet. Those that are, such as the partners of Digimon Adventure, Adventure 02 and Tamers, are in `data/moves/signature_moves.asm` and not listed here.
+None of these are in the game yet. Those that are, such as the partners of Digimon Adventure, Adventure 02 and Tamers and the villains, are in `data/moves/signature_moves.asm` and not listed here.
 
 - **Signature** names come from the dub names on [Wikimon](https://wikimon.net), except for the three marked below and WarPorymon's, which is made up.
 - **Base move** decides type, power, effect and PP, as on the standard version. Learnsets don't change, apart from Tentomon's Spark, which moved from level 13 to 14.
@@ -18,30 +18,6 @@ None of these are in the game yet. Those that are, such as the partners of Digim
 - **Fresh and In-Training Digimon** have none. Nearly all of them blow bubbles, and few have a move that fits.
 
 ## Map
-
-### Villains and rivals
-
-| Digimon | Signature | Base move | What it is | When you get it | Animation |
-|---|---|---|---|---|---|
-| Demidevimon | Demi Dart | Feint Attack | Dark, physical, 60 | Level 17 | Poison Sting |
-| Devimon | Touch of Evil | Night Slash | Dark, physical, 70 | On digivolving | Shadow Claw |
-| LadyDevimon | Darkness Spear | Night Slash | Dark, physical, 70 | On digivolving | same |
-| Myotismon | Grisly Wing | Night Slash | Dark, physical, 70 | Kept from Devimon, Wizardmon | Wing Attack |
-| Etemon | Dark Network | Dark Pulse | Dark, special, 80 | Level 38 | Shadow Ball |
-| Metaletemon | Metal Punch | Iron Head | Steel, physical, 80 | On digivolving | Bullet Punch |
-| Datamon | Digital Bomb | Thunderbolt | Electric, special, 90 | On digivolving | Zap Cannon |
-| Skullgreymon | Ground Zero | Flamethrower | Fire, special, 90 | On digivolving | Explosion |
-| Machinedramon | Giga Cannon | Flash Cannon | Steel, special, 80 | On digivolving | Hyper Beam |
-| MetalSeadramon | River of Power | Hydro Pump | Water, special, 110 | Level 57 | same |
-| Keramon | Crazy Giggle | Hex | Ghost, special, 65 | Level 17 | same |
-| Chrysalimon | Data Crusher | Shadow Claw | Ghost, physical, 70 | On digivolving | same |
-| Infermon | Network Grenade | Shadow Ball | Ghost, special, 80 | Level 44 | same |
-| Diaboromon | Web Wrecker | Shadow Ball | Ghost, special, 80 | On digivolving | Hyper Beam |
-| Phantomon | Shadow Scythe | Shadow Claw | Ghost, physical, 70 | On digivolving | Night Slash |
-| Mammothmon | Tundra Breath | Ice Beam | Ice, special, 90 | Level 44 | Icy Wind |
-| Parrotmon | Mjolnir Thunder | Thunderbolt | Electric, special, 90 | On digivolving | Thunder |
-| Apocalymon | Darkness Zone | Shadow Ball | Ghost, special, 80 | On digivolving | Dark Pulse |
-| Algomon | Terabyte Disaster | Dark Pulse | Dark, special, 80 | On digivolving | same |
 
 ### Everyone else
 
