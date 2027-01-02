@@ -2684,8 +2684,8 @@ _OakPCText3::
 	line ""
 	text_decimal wTempDexOwn, 2, 3
 	text " #mon owned"
-	wrap "Prof.Oak's"
-	wrap "Rating:"
+
+	para "Prof.Oak's Rating:"
 	done
 
 SECTION "_OakRating01", ROMX
