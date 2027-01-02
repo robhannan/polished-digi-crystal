@@ -1,6 +1,6 @@
 # Features
 
-These are some of the features of Digimon Crystal. The first two sections are new; most of the rest comes from Polished Crystal 3.3.0, adjusted where the Digimon changed it. It contains some spoilers.
+These are some of the features of Digimon Polished Crystal. The first two sections are new; most of the rest comes from Polished Crystal 3.3.0, adjusted where the Digimon changed it. It contains some spoilers.
 
 
 ## Digimon

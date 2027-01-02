@@ -1,4 +1,4 @@
-# Digimon Crystal
+# Digimon Polished Crystal
 
 A Digimon version of [Pokémon Polished Crystal](https://github.com/Rangi42/polishedcrystal), for the Game Boy Color. It keeps Polished Crystal's Johto, Kanto and modern mechanics, and adds 190 Digimon with their own evolutions, moves and Gym Leaders.
 

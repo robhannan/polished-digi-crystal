@@ -1,4 +1,4 @@
-# Digimon Crystal: plan
+# Digimon Polished Crystal: plan
 
 The roster comes from `Digidex.xlsx`. [`roster.csv`](roster.csv) holds each Digimon's slot, types, stage, stats and abilities. Its `status` and `notes` columns date from the import and don't show progress.
 
@@ -48,8 +48,7 @@ As of January 2, 2027 (#68). `python3 tools/digimon/validate.py` reports 190 of 
 ### Text and bugs
 
 13. **Narrow font** in the remaining places: the HP boxes in battle, what is still wide in the D-Terminal and Digivice, and the Hall of Fame, link, trade and naming screens.
-14. **The name.** The game is called Digimon Crystal, but the title screen says "Digimon Polished Crystal", and the ROM is still named `polishedcrystal`.
-15. **Garbled stat labels** when digivolving by Rare Candy with three or more party members (#63).
+14. **Garbled stat labels** when digivolving by Rare Candy with three or more party members (#63).
 
 ## Still open
 

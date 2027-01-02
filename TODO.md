@@ -1,6 +1,6 @@
 # To Do
 
-This is Polished Crystal's own list, kept for reference. For Digimon Crystal, see the [plan](docs/digimon/PLAN.md).
+This is Polished Crystal's own list, kept for reference. For Digimon Polished Crystal, see the [plan](docs/digimon/PLAN.md).
 
 > Of course, it is very difficult to make the game, so I hope people don't get their expectations up too high.
 >

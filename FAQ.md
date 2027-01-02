@@ -1,6 +1,6 @@
 # FAQ
 
-If you have a question about playing Digimon Crystal, or think you've found a bug, please read this first. The game is a work in progress, and the [plan](docs/digimon/PLAN.md) lists what is still missing.
+If you have a question about playing Digimon Polished Crystal, or think you've found a bug, please read this first. The game is a work in progress, and the [plan](docs/digimon/PLAN.md) lists what is still missing.
 
 ### Contents
 

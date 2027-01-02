@@ -1,6 +1,6 @@
 # Install Guide
 
-Digimon Crystal has no release to download yet, so you need to build the ROM from the source code. First install the tools for your operating system, then build the game.
+Digimon Polished Crystal has no release to download yet, so you need to build the ROM from the source code. First install the tools for your operating system, then build the game.
 
 Operating Systems:
 - [Windows 10 or newer](#windows-10-or-newer)
@@ -36,7 +36,7 @@ mkdir rgbds
 
 Then download [**rgbds 1.0.5**](https://rgbds.gbdev.io/). Extract the archive and put all the .exe and .dll files in polished-digi-crystal/rgbds.
 
-Now you're ready to [build **Digimon Crystal**](#build-digimon-crystal).
+Now you're ready to [build **Digimon Polished Crystal**](#build-digimon-polished-crystal).
 
 ## Linux
 
@@ -51,7 +51,7 @@ To do so, open **Terminal** and enter the following commands, depending on which
 
 ### Debian or Ubuntu
 
-To install the software required for **Digimon Crystal**:
+To install the software required for **Digimon Polished Crystal**:
 
 ```bash
 sudo apt install make gcc g++ git
@@ -61,7 +61,7 @@ Then follow the [**rgbds** instructions](https://rgbds.gbdev.io/install/linux) t
 
 ### OpenSUSE
 
-To install the software required for **Digimon Crystal**:
+To install the software required for **Digimon Polished Crystal**:
 
 ```bash
 sudo zypper install make gcc g++ git
@@ -71,7 +71,7 @@ Then follow the [**rgbds** instructions](https://rgbds.gbdev.io/install/linux) t
 
 ### Arch Linux
 
-To install the software required for **Digimon Crystal**:
+To install the software required for **Digimon Polished Crystal**:
 
 ```bash
 sudo pacman -S make gcc g++ git rgbds
@@ -79,7 +79,7 @@ sudo pacman -S make gcc g++ git rgbds
 
 ### Termux
 
-To install the software required for **Digimon Crystal**:
+To install the software required for **Digimon Polished Crystal**:
 
 ```bash
 pkg install make clang git sed rgbds
@@ -96,7 +96,7 @@ If your distro is not listed here, try to find the required software below in it
 
 If `rgbds` is not available, you'll need to follow the [**rgbds** instructions](https://rgbds.gbdev.io/install#building-from-source) to build **rgbds 1.0.5** from source.
 
-Now you're ready to [build **Digimon Crystal**](#build-digimon-crystal).
+Now you're ready to [build **Digimon Polished Crystal**](#build-digimon-polished-crystal).
 
 ## macOS
 
@@ -111,9 +111,9 @@ xcode-select --install
 brew install rgbds
 ```
 
-Now you're ready to [build **Digimon Crystal**](#build-digimon-crystal).
+Now you're ready to [build **Digimon Polished Crystal**](#build-digimon-polished-crystal).
 
-## Build Digimon Crystal
+## Build Digimon Polished Crystal
 
 Open your **Terminal** and enter the following commands.
 To download the source files:
