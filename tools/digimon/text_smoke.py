@@ -323,7 +323,7 @@ class Smoke(Game):
 		for name, called in (('EnableNarrowCells', self.start_cells), ('PlaceNarrowCellChar', self.draw_cell_char),
 				('UploadNarrowCells', self.upload_cells), ('PlaceNarrowListName.got_name', self.rename),
 				('PlaceNarrowMoveList.got_name', self.rename), ('StartMenuString', self.rename),
-				('BillsPC_DrawMonNames.got_species', self.rename),
+				('BillsPC_DrawMonNames.got_species', self.rename), ('PlaceFameSpecies', self.rename),
 				('UploadNarrowTiles', self.upload_line), ('BlankNarrowTiles', self.upload_line), ('DisableLCD', self.forget_cells),
 				('InitBattleDisplay', self.forget_cells), ('DrawPlayerHUDName.got_name', self.start_name),
 				('DrawEnemyHUDName.got_name', self.start_name), ('UploadHUDNameTiles', self.upload_name)):

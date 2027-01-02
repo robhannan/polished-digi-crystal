@@ -97,6 +97,8 @@ AnimateHallOfFame:
 	ld a, $4
 	ld [wMusicFade], a
 	farcall FadeOutPalettes
+	; The credits need the letters that the names have replaced.
+	call LoadStandardFont
 	ld c, 8
 	jmp DelayFrames
 
@@ -104,7 +106,8 @@ AnimateHallOfFame:
 	call DisplayHOFMon
 	ld de, .String_NewHallOfFamer
 	hlcoord 1, 2
-	rst PlaceString
+	lb bc, FAME_HEADING_TILE, FAME_HEADING_CELLS
+	call HOF_PlaceText
 	call ApplyTilemapInVBlank
 	decoord 6, 5
 	ld c, $6
@@ -345,31 +348,29 @@ _HallOfFamePC:
 
 .okay
 	push hl
-	call ClearBGPalettes
+	; There's no need to wait for the map too, because all of it is about to change.
+	call ClearPalettes
+	call DelayFrame
 	pop hl
 	call DisplayHOFMon
+	ld de, vTiles2
+	farcall GetFrontpic
 	ld a, [wHallOfFameTempWinCount]
 	cp HOF_MASTER_COUNT
 	jr c, .print_num_hof
 	ld de, .HOFMaster
-	hlcoord 1, 2
-	rst PlaceString
-	hlcoord 13, 2
-	jr .finish
+	jr .print_heading
 
 .print_num_hof
-	ld de, .TimeFamer
-	hlcoord 1, 2
-	rst PlaceString
 	hlcoord 2, 2
 	ld de, wHallOfFameTempWinCount
 	lb bc, 1, 3
 	call PrintNum
-	hlcoord 11, 2
-
-.finish
-	ld de, EmptyString
-	rst PlaceString
+	ld de, .TimeFamer
+.print_heading
+	hlcoord 5, 2
+	lb bc, FAME_HEADING_TILE, FAME_HEADING_CELLS
+	call HOF_PlaceText
 	call ApplyTilemapInVBlank
 	ld a, CGB_PLAYER_OR_MON_FRONTPIC_PALS
 	call GetCGBLayout
@@ -381,10 +382,10 @@ _HallOfFamePC:
 	ret
 
 .HOFMaster:
-	db "    HOF Master!@"
+	db "HOF Master!@"
 
 .TimeFamer:
-	db "    -Time Famer@"
+	db "-Time Famer@"
 
 LoadHOFTeam:
 	ld a, [wJumptableIndex]
@@ -413,6 +414,7 @@ LoadHOFTeam:
 	ret
 
 DisplayHOFMon:
+; Draw the page of the entry at hl, for a front picture that is loaded separately.
 	xor a
 	assert NO_BG_MAP_TRANSFER == 0
 	ldh [hBGMapMode], a
@@ -429,10 +431,13 @@ DisplayHOFMon:
 	ld a, [hli]
 	ld [wTempMonLevel], a
 	ld de, wStringBuffer2
+	ld a, '/'
+	ld [de], a
+	inc de
 	ld bc, MON_NAME_LENGTH - 1
 	rst CopyBytes
 	ld a, '@'
-	ld [wStringBuffer2 + 10], a
+	ld [de], a
 	hlcoord 0, 0
 	ld bc, SCREEN_AREA
 	ld a, ' '
@@ -451,9 +456,13 @@ DisplayHOFMon:
 	ld [wCurForm], a
 	ld [wNamedObjectIndex+1], a
 	ld b, a
+	xor a
+	ld [wBoxAlignment], a
+	ldh [hGraphicStartTile], a
 	hlcoord 6, 5
 	push bc
-	call PrepMonFrontpicFlipped
+	lb bc, 7, 7
+	farcall PlaceGraphic
 	pop bc
 	assert MON_IS_EGG == MON_FORM
 	ld a, b
@@ -470,8 +479,8 @@ DisplayHOFMon:
 	lb bc, PRINTNUM_LEADINGZEROS | 2, 3
 	call PrintNumFromReg
 	call GetBasePokemonName
-	hlcoord 7, 13
-	rst PlaceString
+	hlcoord 6, 13
+	farcall PlaceFameSpecies
 	ld a, TEMPMON
 	ld [wMonType], a
 	farcall GetGender
@@ -485,10 +494,9 @@ DisplayHOFMon:
 	hlcoord 18, 13
 	ld [hli], a
 	hlcoord 8, 14
-	ld a, '/'
-	ld [hli], a
 	ld de, wStringBuffer2
-	rst PlaceString
+	lb bc, FAME_NICKNAME_TILE, FAME_NICKNAME_CELLS
+	call HOF_PlaceText
 	hlcoord 1, 16
 	call PrintLevel
 
@@ -560,7 +568,8 @@ HOF_AnimatePlayerPic:
 	call Textbox
 	hlcoord 2, 4
 	ld de, wPlayerName
-	rst PlaceString
+	lb bc, FAME_PLAYER_TILE, FAME_PLAYER_CELLS
+	call HOF_PlaceText
 	hlcoord 1, 6
 	ld a, '<ID>'
 	ld [hli], a
@@ -573,7 +582,8 @@ HOF_AnimatePlayerPic:
 	call PrintNum
 	hlcoord 1, 8
 	ld de, .PlayTime
-	rst PlaceString
+	lb bc, FAME_PLAYER_TILE + FAME_PLAYER_CELLS, FAME_PLAYER_CELLS
+	call HOF_PlaceText
 	hlcoord 3, 9
 	ld de, wGameTimeHours
 	lb bc, 2, 3
@@ -590,3 +600,9 @@ HOF_AnimatePlayerPic:
 
 .PlayTime:
 	db "Play Time@"
+
+HOF_PlaceText:
+; Print string de in the narrow font in the c cells at hl, with bank 0 tiles from b onwards.
+; They have to be in a box, which resets their attributes.
+	farcall PlaceNarrowCells
+	jmp PlaceMenuString

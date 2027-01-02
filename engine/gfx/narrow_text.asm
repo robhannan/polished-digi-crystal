@@ -1894,9 +1894,22 @@ DrawPlayerHUDName:
 	ld [wPlayerHUDNameLost], a
 	ld de, wPlayerHUDName
 .got_name
-	; Names that are too long start further to the left. The last column of a letter is blank.
+	; The last column of a letter is blank.
+	lb bc, HUD_NAME_CELLS * TILE_WIDTH + 1, HUD_PLAYER_INDENT
+	call GetNarrowIndent
+	call DrawHUDName
+	ld a, HUD_PLAYER_TILE
+	ld c, HUD_PLAYER_TILES
+	call UploadHUDNameTiles
+	ld a, HUD_PLAYER_TILE_2
+	ld c, HUD_NAME_CELLS - HUD_PLAYER_TILES
+	ld de, wNarrowCellTiles + HUD_PLAYER_TILES * TILE_1BPP_SIZE
+	jr UploadHUDNameTiles
+
+GetNarrowIndent:
+; Return in a how many pixels to leave in front of string de, which has to end within b pixels.
+; This is c, or less for strings that are too long for that.
 	push de
-	ld b, HUD_NAME_CELLS * TILE_WIDTH + 1
 .loop
 	ld a, [de]
 	inc de
@@ -1911,18 +1924,10 @@ DrawPlayerHUDName:
 .got_width
 	pop de
 	ld a, b
-	cp HUD_PLAYER_INDENT
-	jr c, .got_indent
-	ld a, HUD_PLAYER_INDENT
-.got_indent
-	call DrawHUDName
-	ld a, HUD_PLAYER_TILE
-	ld c, HUD_PLAYER_TILES
-	call UploadHUDNameTiles
-	ld a, HUD_PLAYER_TILE_2
-	ld c, HUD_NAME_CELLS - HUD_PLAYER_TILES
-	ld de, wNarrowCellTiles + HUD_PLAYER_TILES * TILE_1BPP_SIZE
-	jr UploadHUDNameTiles
+	cp c
+	ret c
+	ld a, c
+	ret
 
 PlaceEnemyHUDName::
 ; Show the name of the enemy Pokémon above its HP bar.
@@ -2018,6 +2023,27 @@ DrawHUDName:
 	cp $88 - 24 - 8 * TILE_WIDTH
 	jr nc, .wait
 	ret
+
+PlaceFameSpecies::
+; Print species name de for the Hall of Fame, in cells from hl on. The longest ones start
+; further to the left, so that they don't touch the gender symbol.
+	lb bc, FAME_SPECIES_TILE, FAME_SPECIES_CELLS
+	call PlaceNarrowCells
+	lb bc, FAME_SPECIES_CELLS * TILE_WIDTH - FAME_SPECIES_GAP, FAME_SPECIES_INDENT
+	call GetNarrowIndent
+	ld c, FAME_SPECIES_CELLS
+	push hl
+	push bc
+	push de
+	push af
+	call EnableNarrowCells
+	pop af
+	ld [wNarrowCellX], a
+	pop de
+	rst PlaceString
+	pop bc
+	pop hl
+	jmp FinishMenuString
 
 PlacePartyMonHP::
 ; Print the HP and max HP at de, which are both big-endian, for party slot a.
