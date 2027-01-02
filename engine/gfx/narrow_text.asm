@@ -1906,6 +1906,23 @@ PlacePartyMonHP::
 	jr .loop
 
 .done
+	; HP can change while they are on screen, so don't copy tiles while they are drawn:
+	; slot a is on lines a * 16 + 8 to a * 16 + 15, and the tiles take up to 8 lines.
+	push hl
+	ld hl, sp + 11
+	ld a, [hl] ; party slot
+	pop hl
+	swap a
+	ld b, a
+	ldh a, [rLCDC]
+	bit B_LCDC_ENABLE, a
+	jr z, .not_drawn
+.wait
+	ldh a, [rLY]
+	and $f0
+	cp b
+	jr z, .wait
+.not_drawn
 	ld c, PARTY_HP_CELLS
 	call FinishMenuString
 	add sp, 8

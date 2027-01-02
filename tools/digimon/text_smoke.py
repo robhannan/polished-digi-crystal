@@ -3003,6 +3003,93 @@ def party(game):
 	return 'Made Kimeramon hold Nugget.', 'Took'
 
 
+def party_hp(game):
+	"""HP that change on the party screen: every frame has to show whole numbers, whatever line the screen is drawing."""
+	def numbers():
+		found = []
+		for slot in range(6):
+			ink = game.boy.screen.ndarray[16 * slot + 8:16 * slot + 16, 120:160, 1] < 100
+			codes = game.fonts.read_narrow(numpy.packbits(ink, axis=0, bitorder='little').tobytes()) if ink.any() else []
+			text = '?' if codes is None else ''.join(game.fonts.string(codes).split())
+			found.append(tuple(map(int, text.split('/'))) if re.fullmatch(r'\d+/\d+', text) else None)
+		return found
+
+	def change(label, frames, *slots):
+		"""Press A at several points in time, and read all HP on each frame."""
+		state, tries = io.BytesIO(), 6
+		game.boy.save_state(state)
+		known = copy.deepcopy((game.cells, game.drawing, game.cell_position))
+		for wait in range(tries):
+			game.load(state)
+			game.cells, game.drawing, game.cell_position = copy.deepcopy(known)
+			game.tick(wait + 1)
+			seen = [(numbers(), None)]
+			game.hit('a')
+			for _ in range(frames):
+				game.tick()
+				seen.append((numbers(), game.boy.screen.image.copy()))
+			game.snap(f'{label} {wait}')
+			old, new = seen[0][0], seen[-1][0]
+			if None in old + new or any((old[slot] != new[slot]) != (slot in slots) for slot in range(6)):
+				game.record.error('wrong number', f'{label} changes {old} to {new}', game.boy.screen.image)
+				continue
+			for slot in range(6):
+				last, goal = old[slot], new[slot]
+				for shown, image in seen:
+					now = shown[slot]
+					if now is None:
+						game.record.error('torn number', f'HP {slot + 1} while they change, {label}', image)
+						break
+					step = now[0] - last[0], goal[0] - now[0]
+					if min(step) < 0 < max(step) or now[1] not in (old[slot][1], goal[1]):
+						game.record.error('wrong number', f'HP {slot + 1} go from {last} to {now}, {label}', image)
+						break
+					last = now
+			game.record.count('changes of HP')
+
+	def use(item, slot):
+		game.press('start', after=60)
+		game.choose('Bag')
+		game.tick(90)
+		for _ in range(8):
+			if any(item in row for row in game.screen_text()):
+				break
+			game.press('right', after=60)
+		game.choose(item)
+		game.choose('Use')
+		game.tick(60)
+		game.press(*['down'] * slot, after=10)
+
+	for i in range(6):
+		game.add('KIMERAMON', 40, ['FRESH_SNACK'])
+	game.fill('Medicine', ('POTION', 9), ('HYPER_POTION', 9), ('REVIVE', 9), ('RARE_CANDY', 9))
+	for item, frames, slot, hp in (('Potion', 80, 0, 1), ('Potion', 80, 2, 1), ('Potion', 80, 5, 1),
+			('Hyper Potion', 170, 3, 1), ('Revive', 130, 3, 0), ('Rare Candy', 40, 1, 50), ('Rare Candy', 40, 4, 50)):
+		game.poke('wPartyMenuCursor', 1)
+		game.poke(f'wPartyMon{slot + 1}HP', 0, hp)
+		use(item, slot)
+		change(f'{item} for {slot + 1}', frames, slot)
+		game.tick(90)
+		game.leave()
+	game.poke('wPartyMon3HP', 0, 100)
+	game.poke('wPartyMon4HP', 0, 1)
+	game.poke('wPartyMenuCursor', 1)
+	game.press('start', after=60)
+	game.choose('Digimon')
+	game.tick(90)
+	game.press('down', 'down', after=10)
+	game.press('a', after=40)
+	game.choose('Fresh Snack')
+	game.tick(60)
+	game.press('down', after=10)
+	game.snap('for whom')
+	change('Fresh Snack', 160, 2, 3)
+	game.tick(60)
+	game.press('a', after=90)
+	game.leave()
+	return 'recovered', 'grew to level 41!'
+
+
 def wild(game):
 	"""Ability pop-ups, stat changes, switching and a catch."""
 	game.add('KIMERAMON', 43, ['GROWL', 'TACKLE', 'BITE', 'GUST'], Ability=0x20)
@@ -4161,7 +4248,7 @@ def contest_boxes(game):
 	return 'Play with three coins?', 'Choose a card.'
 
 
-SCENARIOS = [intro, speeds, paragraphs, sign, yes_no, mart, items, phone, pokegear, pc, save, start_menu, short_start_menu, script_menus, pc_menus, submenus, yes_no_screens, egg, bag, digimentals, crests, lists, long_lists, item_pc, long_item_pc, mailbox, main_menu, options, initial_options, reset_clock, clock, card, naming, cases, apricorns, fruit_trees, moves, signature_moves, party, long_party, summary, summary_pages, summary_elsewhere, move_screens, wild, win, faint, trainer, command_menus, tutorial, large_pictures, picture,
+SCENARIOS = [intro, speeds, paragraphs, sign, yes_no, mart, items, phone, pokegear, pc, save, start_menu, short_start_menu, script_menus, pc_menus, submenus, yes_no_screens, egg, bag, digimentals, crests, lists, long_lists, item_pc, long_item_pc, mailbox, main_menu, options, initial_options, reset_clock, clock, card, naming, cases, apricorns, fruit_trees, moves, signature_moves, party, party_hp, long_party, summary, summary_pages, summary_elsewhere, move_screens, wild, win, faint, trainer, command_menus, tutorial, large_pictures, picture,
 	center, screens, box_details, box_menus, box_moves, small_boxes, decorations, contest_boxes]
 
 
