@@ -288,6 +288,15 @@ endc
 	fardw BattleAnim_FeatherStrike
 	fardw BattleAnim_DoubleStars
 	fardw BattleAnim_GoldRush
+	fardw BattleAnim_AtomicBlaster
+	fardw BattleAnim_RoyalSaber
+	fardw BattleAnim_GoldenTriangle
+	fardw BattleAnim_MegaBarrage
+	fardw BattleAnim_CableCrusher
+	fardw BattleAnim_DarkSpear
+	fardw BattleAnim_DiamondStorm
+	fardw BattleAnim_TalismanOfLight
+	fardw BattleAnim_SpiritStrike
 	farbank "Battle Animations"
 	assert_table_length ANIM_SLP
 	fardw BattleAnim_Slp

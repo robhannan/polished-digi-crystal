@@ -96,6 +96,10 @@ AnimObjGFX:
 	battleanimgfx  8, AnimObjFishGFX
 	battleanimgfx 12, AnimObjFeatherGFX
 	battleanimgfx  8, AnimObjShurikenGFX
+	battleanimgfx  4, AnimObjDiamondGFX
+	battleanimgfx  8, AnimObjTalismanGFX
+	battleanimgfx  8, AnimObjMissileGFX
+	battleanimgfx  8, AnimObjFoxSpiritGFX
 	battleanimgfx  1 ; ANIM_GFX_PLAYERHEAD
 	battleanimgfx  1 ; ANIM_GFX_ENEMYFEET
 	battleanimgfx 10, AnimObjPokeBallBGGFX

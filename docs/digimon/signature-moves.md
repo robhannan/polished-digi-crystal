@@ -1,6 +1,6 @@
 # Planned signature moves
 
-None of these are in the game yet. Those that are, such as the partners of Digimon Adventure and Adventure 02, are in `data/moves/signature_moves.asm` and not listed here.
+None of these are in the game yet. Those that are, such as the partners of Digimon Adventure, Adventure 02 and Tamers, are in `data/moves/signature_moves.asm` and not listed here.
 
 - **Signature** names come from the dub names on [Wikimon](https://wikimon.net), except for the three marked below and WarPorymon's, which is made up.
 - **Base move** decides type, power, effect and PP, as on the standard version. Learnsets don't change, apart from Tentomon's Spark, which moved from level 13 to 14.
@@ -18,37 +18,6 @@ None of these are in the game yet. Those that are, such as the partners of Digim
 - **Fresh and In-Training Digimon** have none. Nearly all of them blow bubbles, and few have a move that fits.
 
 ## Map
-
-### Digimon Tamers
-
-| Digimon | Signature | Base move | What it is | When you get it | Animation |
-|---|---|---|---|---|---|
-| Guilmon | Pyro Sphere | Ember | Fire, special, 40 | Kept from Koromon | same |
-| Growlmon | Dragon Slash | Slash | Normal, physical, 70 | Kept from Guilmon, or level 32 | same |
-| Wargrowlmon | Atomic Blaster | Flash Cannon | Steel, special, 80 | On digivolving | Hyper Beam |
-| Megidramon | Megiddo Flame | Flamethrower | Fire, special, 90 | Kept from Megadramon, Skullgreymon and others | Fire Blast |
-| Gallantmon | Royal Saber | Iron Head | Steel, physical, 80 | On digivolving | Megahorn |
-| Terriermon | Terrier Tornado | Gust | Flying, special, 40 | Kept from Gummymon | same |
-| Gargomon | Bunny Pummel | Dizzy Punch | Normal, physical, 70 | Level 32 | same |
-| Rapidmon | Tri Beam | Tri Attack | Normal, special, 80 | On digivolving | same |
-| Rapidmon Armor | Golden Triangle | Flash Cannon | Steel, special, 80 | On digivolving | Tri Attack |
-| Megagargomon | Mega Barrage | Flash Cannon | Steel, special, 80 | On digivolving | Explosion |
-| Lopmon | Blazing Ice | Icy Wind | Ice, special, 55 | Kept from Kokomon | same |
-| Endigomon | Cable Crusher | Night Slash | Dark, physical, 70 | On digivolving | Strength |
-| Antylamon | Bunny Blades | Night Slash | Dark, physical, 70 | On digivolving | same |
-| Cherubimon | Dark Spear | Dark Pulse | Dark, special, 80 | On digivolving | Thunder |
-| Renamon | Diamond Storm | Psybeam | Psychic, special, 65 | Level 22 | Razor Leaf |
-| Kyubimon | Fox Tail Inferno | Extrasensory | Psychic, special, 80 | On digivolving | Will-O-Wisp |
-| Taomon | Talisman of Light | Extrasensory | Psychic, special, 80 | On digivolving | DazzlinGleam |
-| Sakuyamon | Spirit Strike | Extrasensory | Psychic, special, 80 | On digivolving | Shadow Ball |
-| Impmon | Bada Boom | Feint Attack | Dark, physical, 60 | Level 17 | Ember |
-| Cyberdramon | Desolation Claw | Dragon Claw | Dragon, physical, 80 | On digivolving | same |
-| Strikedramon | Strike Claw | Dragon Claw | Dragon, physical, 80 | On digivolving | same |
-| Azulongmon | Lightning Whip | Thunderbolt | Electric, special, 90 | On digivolving | Thunder |
-| Zhuqiaomon | Blazing Helix | Flamethrower | Fire, special, 90 | On digivolving | Fire Spin |
-| Ebonwumon | Black Hail | Earth Power | Ground, special, 90 | On digivolving | Power Gem |
-| Baihumon | Tekkousou | Ice Punch | Ice, physical, 75 | On digivolving | Metal Claw |
-| Huanglongmon | Dragon Smash | Dragon Pulse | Dragon, special, 85 | On digivolving | same |
 
 ### Villains and rivals
 

@@ -107,4 +107,42 @@ SignatureMoves:
 	signature_move PEGASUSMON, SWIFT,        SWIFT,                "Star Shower"
 	signature_move NEFERTIMON, EXTRASENSORY, PSYBEAM,              "Cat's Eye Beam"
 
+	; Guilmon's line
+	signature_move GUILMON,    EMBER,        ANIM_PEPPER_BREATH,   "Pyro Sphere"
+	signature_move GROWLMON,   SLASH,        SLASH,                "Dragon Slash"
+	signature_move WRGROWLMON, FLASH_CANNON, ANIM_ATOMIC_BLASTER,  "Atomic Blaster"
+	signature_move MEGIDRAMON, FLAMETHROWER, FIRE_BLAST,           "Megiddo Flame"
+	signature_move GALLANTMON, IRON_HEAD,    ANIM_ROYAL_SABER,     "Royal Saber"
+
+	; Terriermon's line
+	signature_move TERRIERMON, GUST,         GUST,                 "Terrier Tornado"
+	signature_move GARGOMON,   DIZZY_PUNCH,  DIZZY_PUNCH,          "Bunny Pummel"
+	signature_move RAPIDMON,   TRI_ATTACK,   TRI_ATTACK,           "Tri Beam"
+	signature_move RAPIDMON_A, FLASH_CANNON, ANIM_GOLDEN_TRIANGLE, "Golden Triangle"
+	signature_move MGARGOMON,  FLASH_CANNON, ANIM_MEGA_BARRAGE,    "Mega Barrage"
+
+	; Lopmon's line
+	signature_move LOPMON,     ICY_WIND,     ICY_WIND,             "Blazing Ice"
+	signature_move ENDIGOMON,  NIGHT_SLASH,  ANIM_CABLE_CRUSHER,   "Cable Crusher"
+	signature_move ANTYLAMON,  NIGHT_SLASH,  NIGHT_SLASH,          "Bunny Blades"
+	signature_move CHERUBIMON, DARK_PULSE,   ANIM_DARK_SPEAR,      "Dark Spear"
+
+	; Renamon's line
+	signature_move RENAMON,    PSYBEAM,      ANIM_DIAMOND_STORM,   "Diamond Storm"
+	signature_move KYUBIMON,   EXTRASENSORY, WILL_O_WISP,          "Fox Tail Inferno"
+	signature_move TAOMON,     EXTRASENSORY, ANIM_TALISMAN_OF_LIGHT, "Talisman of Light"
+	signature_move SAKUYAMON,  EXTRASENSORY, ANIM_SPIRIT_STRIKE,   "Spirit Strike"
+
+	; Impmon, and Cyberdramon's line
+	signature_move IMPMON,     FEINT_ATTACK, EMBER,                "Bada Boom"
+	signature_move STRKDRAMON, DRAGON_CLAW,  DRAGON_CLAW,          "Strike Claw"
+	signature_move CYBRDRAMON, DRAGON_CLAW,  DRAGON_CLAW,          "Desolation Claw"
+
+	; The Sovereigns
+	signature_move AZULONGMON, THUNDERBOLT,  THUNDER,              "Lightning Whip"
+	signature_move ZHUQIAOMON, FLAMETHROWER, FIRE_SPIN,            "Blazing Helix"
+	signature_move EBONWUMON,  EARTH_POWER,  POWER_GEM,            "Black Hail"
+	signature_move BAIHUMON,   ICE_PUNCH,    METAL_CLAW,           "Tekkousou"
+	signature_move HANGLNGMON, DRAGON_PULSE, DRAGON_PULSE,         "Dragon Smash"
+
 	db 0 ; end

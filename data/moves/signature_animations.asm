@@ -414,6 +414,218 @@ BattleAnim_GoldRush:
 	anim_wait 32
 	anim_ret
 
+BattleAnim_AtomicBlaster:
+; Two red beams side by side
+	anim_setobjpal PAL_BATTLE_OB_RED, PAL_BTLCUSTOM_FIRE
+	anim_setobjpal PAL_BATTLE_OB_YELLOW, PAL_BTLCUSTOM_RED
+	anim_2gfx ANIM_GFX_BEAM, ANIM_GFX_EXPLOSION
+	anim_sound 0, 1, SFX_MEGA_PUNCH
+	anim_bgeffect ANIM_BG_SHAKE_SCREEN_X, $48, $2, $0
+	anim_wait 8
+	anim_sound 0, 0, SFX_HYPER_BEAM
+	anim_obj ANIM_OBJ_BEAM, 64, 84, $0
+	anim_obj ANIM_OBJ_BEAM, 64, 96, $0
+	anim_wait 4
+	anim_obj ANIM_OBJ_BEAM, 80, 76, $0
+	anim_obj ANIM_OBJ_BEAM, 80, 88, $0
+	anim_wait 4
+	anim_sound 0, 1, SFX_HYPER_BEAM
+	anim_obj ANIM_OBJ_BEAM, 96, 68, $0
+	anim_obj ANIM_OBJ_BEAM, 96, 80, $0
+	anim_wait 4
+	anim_obj ANIM_OBJ_BEAM, 112, 60, $0
+	anim_obj ANIM_OBJ_BEAM, 112, 72, $0
+	anim_wait 48
+	anim_call BattleAnimSub_Explosions
+	anim_wait 24
+	anim_ret
+
+BattleAnim_RoyalSaber:
+; A charged lance, thrust at the target
+	anim_setobjpal PAL_BATTLE_OB_YELLOW, PAL_BTLCUSTOM_ICE
+	anim_setobjpal PAL_BATTLE_OB_GRAY, PAL_BTLCUSTOM_ICE
+	anim_3gfx ANIM_GFX_JAVELIN, ANIM_GFX_HIT, ANIM_GFX_GLOW
+	anim_bgp $1b
+	anim_sound 0, 1, SFX_ZAP_CANNON
+	anim_obj ANIM_OBJ_JAVELIN, 64, 88, $0
+.loop
+	anim_obj ANIM_OBJ_SHRINKING_GLOW, 76, 82, $0
+	anim_wait 16
+	anim_loop 2, .loop
+	anim_clearobjs
+	anim_sound 0, 1, SFX_HORN_ATTACK
+	anim_obj ANIM_OBJ_JAVELIN, 64, 88, $8
+	anim_wait 9
+	anim_bgeffect ANIM_BG_SHAKE_SCREEN_X, $28, $4, $0
+	anim_sound 0, 1, SFX_MEGA_PUNCH
+	anim_obj ANIM_OBJ_HIT_BIG_YFIX, 136, 52, $0
+	anim_wait 8
+	anim_sound 0, 1, SFX_THUNDER
+	anim_obj ANIM_OBJ_SHRINKING_GLOW_YFIX, 136, 52, $0
+	anim_wait 32
+	anim_ret
+
+BattleAnim_GoldenTriangle:
+; A golden triangle that flies off and blows up
+	anim_setobjpal PAL_BATTLE_OB_RED, PAL_BTLCUSTOM_FIRE
+	anim_setobjpal PAL_BATTLE_OB_GRAY, PAL_BTLCUSTOM_YELLOW
+	anim_2gfx ANIM_GFX_TRIANGLE, ANIM_GFX_EXPLOSION
+	anim_bgp $1b
+	anim_sound 0, 1, SFX_THIEF_2
+	anim_obj ANIM_OBJ_SPINNING_TRIANGLE, 48, 98, $0
+	anim_wait 40
+	anim_clearobjs
+	anim_sound 0, 1, SFX_HYDRO_PUMP
+	anim_obj ANIM_OBJ_SHOOTING_TRIANGLE, 48, 98, $4
+	anim_wait 22
+	anim_bgeffect ANIM_BG_SHAKE_SCREEN_X, $28, $4, $0
+	anim_call BattleAnimSub_Explosions
+	anim_wait 24
+	anim_ret
+
+BattleAnim_MegaBarrage:
+; A volley of missiles
+	anim_setobjpal PAL_BATTLE_OB_RED, PAL_BTLCUSTOM_FIRE
+	anim_2gfx ANIM_GFX_MISSILE, ANIM_GFX_EXPLOSION
+.loop
+	anim_sound 6, 2, SFX_RAZOR_WIND
+	anim_obj ANIM_OBJ_MISSILE, 64, 80, $4
+	anim_wait 5
+	anim_sound 6, 2, SFX_RAZOR_WIND
+	anim_obj ANIM_OBJ_MISSILE, 56, 100, $4
+	anim_wait 5
+	anim_sound 6, 2, SFX_RAZOR_WIND
+	anim_obj ANIM_OBJ_MISSILE, 60, 90, $4
+	anim_wait 5
+	anim_loop 2, .loop
+	anim_bgeffect ANIM_BG_SHAKE_SCREEN_X, $48, $4, $0
+	anim_call BattleAnimSub_Explosions
+	anim_call BattleAnimSub_Explosions
+	anim_wait 24
+	anim_ret
+
+BattleAnim_CableCrusher:
+; Steel cables wrap around the target and squeeze it
+	anim_setobjpal PAL_BATTLE_OB_GREEN, PAL_BTLCUSTOM_METALLIC
+	anim_2gfx ANIM_GFX_ROPE, ANIM_GFX_HIT
+	anim_sound 6, 2, SFX_RAZOR_WIND
+	anim_obj ANIM_OBJ_BIND1, 132, 64, $0
+	anim_wait 8
+	anim_sound 6, 2, SFX_RAZOR_WIND
+	anim_obj ANIM_OBJ_BIND1, 132, 56, $0
+	anim_wait 8
+	anim_sound 0, 1, SFX_BIND
+	anim_obj ANIM_OBJ_BIND1, 132, 48, $0
+	anim_wait 16
+	anim_incobj 1
+	anim_incobj 2
+	anim_incobj 3
+	anim_bgeffect ANIM_BG_SHAKE_SCREEN_X, $28, $2, $0
+	anim_sound 0, 1, SFX_MEGA_PUNCH
+	anim_obj ANIM_OBJ_HIT_BIG_YFIX, 136, 52, $0
+	anim_wait 48
+	anim_ret
+
+BattleAnim_DarkSpear:
+; Three dark spears
+	anim_setobjpal PAL_BATTLE_OB_YELLOW, PAL_BTLCUSTOM_PURPLE
+	anim_2gfx ANIM_GFX_JAVELIN, ANIM_GFX_HIT
+	anim_bgp $1b
+	anim_sound 0, 1, SFX_CURSE
+	anim_obj ANIM_OBJ_JAVELIN, 56, 92, $0
+	anim_wait 24
+	anim_clearobjs
+.loop
+	anim_sound 6, 2, SFX_RAZOR_WIND
+	anim_obj ANIM_OBJ_JAVELIN, 56, 92, $8
+	anim_wait 11
+	anim_bgeffect ANIM_BG_SHAKE_SCREEN_X, $8, $4, $0
+	anim_sound 0, 1, SFX_HORN_ATTACK
+	anim_obj ANIM_OBJ_HIT_YFIX, 136, 52, $0
+	anim_wait 5
+	anim_loop 3, .loop
+	anim_wait 32
+	anim_ret
+
+BattleAnim_DiamondStorm:
+; A cloud of diamonds that rains on the target
+	anim_setobjpal PAL_BATTLE_OB_BLUE, PAL_BTLCUSTOM_ICE
+	anim_1gfx ANIM_GFX_DIAMOND
+	anim_bgp $1b
+	anim_sound 0, 0, SFX_SHINE
+	anim_obj ANIM_OBJ_DIAMOND, 48, 80, $28
+	anim_obj ANIM_OBJ_DIAMOND, 48, 80, $5c
+	anim_obj ANIM_OBJ_DIAMOND, 48, 80, $10
+	anim_obj ANIM_OBJ_DIAMOND, 48, 80, $e8
+	anim_obj ANIM_OBJ_DIAMOND, 48, 80, $9c
+	anim_obj ANIM_OBJ_DIAMOND, 48, 80, $d0
+	anim_wait 6
+	anim_obj ANIM_OBJ_DIAMOND, 48, 80, $1c
+	anim_obj ANIM_OBJ_DIAMOND, 48, 80, $50
+	anim_obj ANIM_OBJ_DIAMOND, 48, 80, $dc
+	anim_obj ANIM_OBJ_DIAMOND, 48, 80, $90
+	anim_wait 64
+FOR x, 1, 11
+	anim_sound 16, 2, SFX_SHINE
+	anim_incobj x
+	anim_wait 2
+ENDR
+	anim_wait 56
+	anim_ret
+
+BattleAnim_TalismanOfLight:
+; Talismans stick to the target and light up
+	anim_setobjpal PAL_BATTLE_OB_GRAY, PAL_BTLCUSTOM_YELLOW
+	anim_3gfx ANIM_GFX_TALISMAN, ANIM_GFX_GLOW, ANIM_GFX_SHINE
+	anim_bgp $1b
+.loop
+	anim_sound 6, 2, SFX_RAZOR_WIND
+	anim_obj ANIM_OBJ_TALISMAN, 64, 92, $4
+	anim_wait 8
+	anim_sound 6, 2, SFX_RAZOR_WIND
+	anim_obj ANIM_OBJ_TALISMAN, 56, 84, $4
+	anim_wait 8
+	anim_loop 2, .loop
+	anim_wait 16
+	anim_call BattleAnimSub_HolyBurst
+	anim_ret
+
+BattleAnim_SpiritStrike:
+; Four fox spirits, one for each element
+	anim_2gfx ANIM_GFX_FOX_SPIRIT, ANIM_GFX_GLOW
+	anim_bgp $1b
+	anim_sound 0, 1, SFX_MOONLIGHT
+	anim_obj ANIM_OBJ_FOX_SPIRIT_RED, 48, 92, $0
+	anim_wait 10
+	anim_obj ANIM_OBJ_FOX_SPIRIT_YELLOW, 48, 92, $0
+	anim_wait 10
+	anim_sound 0, 1, SFX_MOONLIGHT
+	anim_obj ANIM_OBJ_FOX_SPIRIT_BLUE, 48, 92, $0
+	anim_wait 10
+	anim_obj ANIM_OBJ_FOX_SPIRIT_GREEN, 48, 92, $0
+	anim_wait 24
+	anim_bgeffect ANIM_BG_SHAKE_SCREEN_X, $30, $2, $0
+.loop
+	anim_sound 0, 1, SFX_EMBER
+	anim_obj ANIM_OBJ_SHRINKING_GLOW_YFIX, 136, 52, $0
+	anim_wait 12
+	anim_loop 4, .loop
+	anim_wait 16
+	anim_ret
+
+BattleAnimSub_Explosions:
+	anim_sound 0, 1, SFX_EGG_BOMB
+	anim_obj ANIM_OBJ_EXPLOSION1, 120, 40, $0
+	anim_wait 5
+	anim_obj ANIM_OBJ_EXPLOSION1, 148, 64, $0
+	anim_wait 5
+	anim_sound 0, 1, SFX_EGG_BOMB
+	anim_obj ANIM_OBJ_EXPLOSION1, 120, 64, $0
+	anim_wait 5
+	anim_obj ANIM_OBJ_EXPLOSION1, 148, 40, $0
+	anim_wait 5
+	anim_ret
+
 BattleAnimSub_HolyBurst:
 	anim_sound 0, 1, SFX_METRONOME
 	anim_obj ANIM_OBJ_SHRINKING_GLOW_YFIX, 136, 52, $0

@@ -255,7 +255,7 @@ BattleAnimFrameData:
 	dw .Frameset_ArrowOfLight           ; BATTLEANIMFRAMESET_ARROW_OF_LIGHT
 	dw .Frameset_Javelin                ; BATTLEANIMFRAMESET_JAVELIN
 	dw .Frameset_Gate                   ; BATTLEANIMFRAMESET_GATE
-	dw .Frameset_Fish                   ; BATTLEANIMFRAMESET_FISH
+	dw .Frameset_TwoPictures             ; BATTLEANIMFRAMESET_TWO_PICTURES
 	dw .Frameset_SpinningFeather         ; BATTLEANIMFRAMESET_SPINNING_FEATHER
 	assert_table_length NUM_BATTLEANIMFRAMESETS
 
@@ -1775,7 +1775,7 @@ BattleAnimFrameData:
 	battleoamframe BATTLEANIMOAMSET_GATE_CLOSED, 24
 	battleoamdelete
 
-.Frameset_Fish:
+.Frameset_TwoPictures:
 	battleoamframe BATTLEANIMOAMSET_1B,  4
 	battleoamframe BATTLEANIMOAMSET_21,  4
 	battleoamrestart
