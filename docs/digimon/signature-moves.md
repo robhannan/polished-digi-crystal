@@ -1,0 +1,119 @@
+# Planned signature moves
+
+None of these are in the game yet. Those that are, such as the partners of Digimon Adventure, Adventure 02 and Tamers, are in `data/moves/signature_moves.asm` and not listed here.
+
+- **Signature** names come from the dub names on [Wikimon](https://wikimon.net), except for the three marked below and WarPorymon's, which is made up.
+- **Base move** decides type, power, effect and PP, as on the standard version. Learnsets don't change, apart from Tentomon's Spark, which moved from level 13 to 14.
+- **When you get it** is for a Digimon raised from a lower stage. "Kept from" means that it has to know the base move already.
+- **Animation** is the existing one to borrow at first. "same" is that of the base move.
+
+## Decided
+
+- **Porymon** keeps the regular Tri Attack, without a signature.
+- **WarPorymon** has a souped-up Tri Attack. The name is a nod to WarGreymon's Terra Force. Its power stays at 80, so it needs a bigger animation of its own.
+- **Seadramon and Boarmon** keep theirs at level 38, though they can digivolve at 40.
+- **Volcanic Strike and Dark Side Attack** stay, though Monochromon's is a Rock move and Megadramon's a Dragon move.
+- **Floramon, Mushroommon and Numemon** have status moves, because those fit the attacks best.
+- **Swimmon's Brine Pistol, Ebonwumon's Black Hail and Marinekimeramon's Poseidon Vortex** are original or translated names, as they have no dub name.
+- **Fresh and In-Training Digimon** have none. Nearly all of them blow bubbles, and few have a move that fits.
+
+## Map
+
+### Villains and rivals
+
+| Digimon | Signature | Base move | What it is | When you get it | Animation |
+|---|---|---|---|---|---|
+| Demidevimon | Demi Dart | Feint Attack | Dark, physical, 60 | Level 17 | Poison Sting |
+| Devimon | Touch of Evil | Night Slash | Dark, physical, 70 | On digivolving | Shadow Claw |
+| LadyDevimon | Darkness Spear | Night Slash | Dark, physical, 70 | On digivolving | same |
+| Myotismon | Grisly Wing | Night Slash | Dark, physical, 70 | Kept from Devimon, Wizardmon | Wing Attack |
+| Etemon | Dark Network | Dark Pulse | Dark, special, 80 | Level 38 | Shadow Ball |
+| Metaletemon | Metal Punch | Iron Head | Steel, physical, 80 | On digivolving | Bullet Punch |
+| Datamon | Digital Bomb | Thunderbolt | Electric, special, 90 | On digivolving | Zap Cannon |
+| Skullgreymon | Ground Zero | Flamethrower | Fire, special, 90 | On digivolving | Explosion |
+| Machinedramon | Giga Cannon | Flash Cannon | Steel, special, 80 | On digivolving | Hyper Beam |
+| MetalSeadramon | River of Power | Hydro Pump | Water, special, 110 | Level 57 | same |
+| Keramon | Crazy Giggle | Hex | Ghost, special, 65 | Level 17 | same |
+| Chrysalimon | Data Crusher | Shadow Claw | Ghost, physical, 70 | On digivolving | same |
+| Infermon | Network Grenade | Shadow Ball | Ghost, special, 80 | Level 44 | same |
+| Diaboromon | Web Wrecker | Shadow Ball | Ghost, special, 80 | On digivolving | Hyper Beam |
+| Phantomon | Shadow Scythe | Shadow Claw | Ghost, physical, 70 | On digivolving | Night Slash |
+| Mammothmon | Tundra Breath | Ice Beam | Ice, special, 90 | Level 44 | Icy Wind |
+| Parrotmon | Mjolnir Thunder | Thunderbolt | Electric, special, 90 | On digivolving | Thunder |
+| Apocalymon | Darkness Zone | Shadow Ball | Ghost, special, 80 | On digivolving | Dark Pulse |
+| Algomon | Terabyte Disaster | Dark Pulse | Dark, special, 80 | On digivolving | same |
+
+### Everyone else
+
+| Digimon | Signature | Base move | What it is | When you get it | Animation |
+|---|---|---|---|---|---|
+| Mushroommon | Giggle Grenades | Spore | Grass, status | Level 17 | same |
+| Kunemon | Electric Thread | Spark | Electric, physical, 65 | Level 17 | String Shot |
+| Fanbeemon | Gear Stinger | Poison Jab | Poison, physical, 80 | Level 22 | Pin Missile |
+| Gazimon | Pitfall | Pursuit | Dark, physical, 40 | Kept from Pagumon | Dig |
+| Hagurumon | Cog Crusher | Gyro Ball | Steel, physical | Level 17 | same |
+| Elecmon | Sparkling Thunder | Spark | Electric, physical, 65 | Level 17 | Thunderbolt |
+| Candlemon | Lava Loogie | Ember | Fire, special, 40 | Kept from Koromon | same |
+| Floramon | Rain of Pollen | Sleep Powder | Grass, status | Level 22 | same |
+| Goblimon | Goblin Strike | Feint Attack | Dark, physical, 60 | Level 17 | Mach Punch |
+| Lalamon | Seed Blast | Razor Leaf | Grass, physical, 55 | Kept from Tanemon | Seed Bomb |
+| Tapirmon | Nightmare Syndrome | Psybeam | Psychic, special, 65 | Level 17 | Dream Eater |
+| Chuumon | Crunchy Munchy | Bite | Dark, physical, 60 | Kept from Koromon | same |
+| Kudamon | Blinding Ray | Psybeam | Psychic, special, 65 | Level 17 | DazzlinGleam |
+| Gotsumon | Angry Rock | Rock Blast | Rock, physical, 25 | Level 17 | same |
+| Betamon | Electric Shock | Spark | Electric, physical, 65 | Level 17 | ThunderShock |
+| Otamamon | Lullaby Bubble | Bubble Beam | Water, special, 65 | Kept from Bukamon | same |
+| Crabmon | Scissors Execution | Slash | Normal, physical, 70 | Level 22 | Cut |
+| Gizamon | Spiral Edge | Rapid Spin | Normal, physical, 50 | Level 17 | same |
+| Swimmon | Brine Pistol | Water Gun | Water, special, 40 | Kept from Bukamon | same |
+| Coralmon | Coral Pressure | Water Gun | Water, special, 40 | Kept from Bukamon | same |
+| WarPorymon | Terra Tri-Attack | Tri Attack | Normal, special, 80 | On digivolving | Tri Attack, then new |
+| Kuwagamon | Scissor Claw | X-Scissor | Bug, physical, 80 | On digivolving | same |
+| Okuwamon | Duo Scissor Claw | X-Scissor | Bug, physical, 80 | On digivolving | same |
+| Grankuwagamon | Dimension Scissor | X-Scissor | Bug, physical, 80 | On digivolving | same |
+| Waspmon | Turbo Stinger | Volt Switch | Electric, special, 70 | On digivolving | same |
+| Honeybeemon | Honey Stinger | Poison Jab | Poison, physical, 80 | Kept from Fanbeemon, or level 32 | same |
+| Tyrannomon | Slash Claw | Dragon Claw | Dragon, physical, 80 | On digivolving | same |
+| Metaltyranomon | Nuclear Laser | Flash Cannon | Steel, special, 80 | On digivolving | Hyper Beam |
+| Megadramon | Dark Side Attack | Dragon Pulse | Dragon, special, 85 | Level 44 | Pin Missile |
+| Leomon | Beast King's Fist | Brick Break | Fighting, physical, 75 | On digivolving | DynamicPunch |
+| Saberleomon | Howling Crusher | Brick Break | Fighting, physical, 75 | On digivolving | Fury Strikes |
+| Meramon | Burning Fist | Fire Punch | Fire, physical, 75 | On digivolving | same |
+| Kiwimon | Blast Shot | Seed Bomb | Grass, physical, 80 | On digivolving | same |
+| Ogremon | Pummel Whack | Night Slash | Dark, physical, 70 | On digivolving | DynamicPunch |
+| Woodmon | Branch Drain | Mega Drain | Grass, special, 40 | Kept from Floramon, Lalamon | same |
+| Cherrymon | Cherry Bomb | Seed Bomb | Grass, physical, 80 | On digivolving | same |
+| Boarmon | Nose Blaster | Flamethrower | Fire, special, 90 | Level 38 | same |
+| Monochromon | Volcanic Strike | Rock Slide | Rock, physical, 75 | On digivolving | Fire Blast |
+| Triceramon | Tri-Horn Attack | Iron Head | Steel, physical, 80 | Kept from Digmon, or level 44 | Megahorn |
+| Frigimon | Subzero Ice Punch | Ice Punch | Ice, physical, 75 | On digivolving | same |
+| Golemon | Rock Punch | Rock Slide | Rock, physical, 75 | On digivolving | Brick Break |
+| Guardromon | Guardian Barrage | Flash Cannon | Steel, special, 80 | On digivolving | Pin Missile |
+| Andromon | Gatling Attack | Flash Cannon | Steel, special, 80 | On digivolving | Pin Missile |
+| Numemon | Nume-Sludge | Toxic | Poison, status | Level 32 | Sludge Bomb |
+| Sukemon | Poop Toss | Poison Jab | Poison, physical, 80 | On digivolving | Sludge Bomb |
+| Raremon | Breath of Decay | Poison Jab | Poison, physical, 80 | On digivolving | Sludge Bomb |
+| Monzaemon | Hearts Attack | Dizzy Punch | Normal, physical, 70 | Level 38 | Attract |
+| Wizardmon | Thunder Blaster | Thunderbolt | Electric, special, 90 | Level 32 | same |
+| Shellmon | Hydro Blaster | Water Pulse | Water, special, 60 | On digivolving | Hydro Pump |
+| Gekomon | Symphony Crusher | Hyper Voice | Normal, special, 90 | Level 32 | same |
+| ShogunGekomon | Musical Fist | Hyper Voice | Normal, special, 90 | Kept from Gekomon | same |
+| Coelamon | Variable Darts | Iron Head | Steel, physical, 80 | On digivolving | Drill Peck |
+| Seadramon | Ice Blast | Ice Beam | Ice, special, 90 | Level 38 | same |
+| Megaseadramon | Mega Ice Blast | Ice Beam | Ice, special, 90 | Kept from Seadramon, Gesomon | Blizzard |
+| Whamon | Jet Arrow | Water Pulse | Water, special, 60 | On digivolving | Waterfall |
+| Submarimon | Oxygen Torpedo | Water Pulse | Water, special, 60 | On digivolving | Octazooka |
+| Gesomon | Deadly Shade | Octazooka | Water, special, 75 | On digivolving | same |
+| Marinekimeramon | Poseidon Vortex | Aqua Tail | Water, physical, 90 | On digivolving | Whirlpool |
+
+### Last: `???` Digimon
+
+These wait for the new `???` move, so only the names are planned.
+
+| Digimon | Signature |
+|---|---|
+| Kimeramon | Heat Viper |
+| Millenniummon | Time Unlimited |
+| Moon=Millenniummon | Death Crystal (no dub name) |
+| ZeedMilleniummon | Chrono Paradox |
+| Eater | Vanquish Drive |
