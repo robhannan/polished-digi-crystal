@@ -51,7 +51,7 @@ SignatureMoves:
 	signature_move ROSEMON,    PETAL_DANCE,  POWER_WHIP,           "Thorn Whip"
 
 	; Gomamon's line
-	signature_move GOMAMON,    BUBBLE_BEAM,  SURF,                 "Marching Fishes"
+	signature_move GOMAMON,    BUBBLE_BEAM,  ANIM_MARCHING_FISHES, "Marching Fishes"
 	signature_move IKKAKUMON,  AQUA_TAIL,    OCTAZOOKA,            "Harpoon Torpedo"
 	signature_move ZUDOMON,    THUNDERPUNCH, THUNDER,              "Vulcan's Hammer"
 	signature_move VIKEMON,    BLIZZARD,     BLIZZARD,             "Arctic Blizzard"
@@ -59,15 +59,15 @@ SignatureMoves:
 
 	; Patamon's line
 	signature_move PATAMON,    SWIFT,        AEROBLAST,            "Boom Bubble"
-	signature_move ANGEMON,    EXTRASENSORY, DAZZLINGLEAM,         "Hand of Fate"
-	signature_move MGNANGEMON, EXTRASENSORY, DAZZLINGLEAM,         "Gate of Destiny"
+	signature_move ANGEMON,    EXTRASENSORY, ANIM_HAND_OF_FATE,    "Hand of Fate"
+	signature_move MGNANGEMON, EXTRASENSORY, ANIM_GATE_OF_DESTINY, "Gate of Destiny"
 	signature_move SERAPHIMON, EXTRASENSORY, AURA_SPHERE,          "Seven Heavens"
 
 	; Salamon's line
 	signature_move SALAMON,    DISARM_VOICE, DISARM_VOICE,         "Puppy Howling"
 	signature_move GATOMON,    SLASH,        FURY_STRIKES,         "Lightning Paw"
-	signature_move ANGEWOMON,  EXTRASENSORY, DAZZLINGLEAM,         "Celestial Arrow"
-	signature_move OPHANIMON,  EXTRASENSORY, DAZZLINGLEAM,         "Eden's Javelin"
+	signature_move ANGEWOMON,  EXTRASENSORY, ANIM_CELESTIAL_ARROW, "Celestial Arrow"
+	signature_move OPHANIMON,  EXTRASENSORY, ANIM_EDENS_JAVELIN,   "Eden's Javelin"
 	signature_move HOLYDRAMON, DRAGON_PULSE, SACRED_FIRE,          "Holy Flame"
 
 	db 0 ; end

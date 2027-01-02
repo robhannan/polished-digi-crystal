@@ -248,6 +248,10 @@ AnimObjWaterBallGFX::    INCBIN "gfx/battle_anims/waterball.2bpp.lzp"
 AnimObjBeamSolarGFX::    INCBIN "gfx/battle_anims/beamsolar.2bpp.lzp"
 AnimObjGlowShadowGFX::   INCBIN "gfx/battle_anims/glow_shadow.2bpp.lzp"
 AnimObjPetalsGFX::       INCBIN "gfx/battle_anims/petals.2bpp.lzp"
+AnimObjArrowOfLightGFX:: INCBIN "gfx/battle_anims/arrow_of_light.2bpp.lzp"
+AnimObjJavelinGFX::      INCBIN "gfx/battle_anims/javelin.2bpp.lzp"
+AnimObjGateGFX::         INCBIN "gfx/battle_anims/gate.2bpp.lzp"
+AnimObjFishGFX::         INCBIN "gfx/battle_anims/fish.2bpp.lzp"
 AnimObjPokeBallBGGFX::   INCBIN "gfx/battle_balls/background.2bpp.lzp"
 
 

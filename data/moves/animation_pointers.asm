@@ -280,6 +280,11 @@ endc
 	fardw BattleAnim_WolfClaw
 	fardw BattleAnim_FreezingBreath
 	fardw BattleAnim_SupremeCannon
+	fardw BattleAnim_HandOfFate
+	fardw BattleAnim_GateOfDestiny
+	fardw BattleAnim_CelestialArrow
+	fardw BattleAnim_EdensJavelin
+	fardw BattleAnim_MarchingFishes
 	farbank "Battle Animations"
 	assert_table_length ANIM_SLP
 	fardw BattleAnim_Slp

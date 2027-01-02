@@ -252,6 +252,10 @@ BattleAnimFrameData:
 	dw .Frameset_PoisonJab               ; BATTLEANIMFRAMESET_POISON_JAB
 	dw .Frameset_CutHorizontal           ; BATTLEANIMFRAMESET_CUT_HORIZONTAL
 	dw .Frameset_SuckerPunch             ; BATTLEANIMFRAMESET_SUCKER_PUNCH
+	dw .Frameset_ArrowOfLight           ; BATTLEANIMFRAMESET_ARROW_OF_LIGHT
+	dw .Frameset_Javelin                ; BATTLEANIMFRAMESET_JAVELIN
+	dw .Frameset_Gate                   ; BATTLEANIMFRAMESET_GATE
+	dw .Frameset_Fish                   ; BATTLEANIMFRAMESET_FISH
 	assert_table_length NUM_BATTLEANIMFRAMESETS
 
 ; OAM index (see battle/objects/oam.asm), flip flags / duration
@@ -1754,4 +1758,23 @@ BattleAnimFrameData:
 	battleoamframe BATTLEANIMOAMSET_1B,  2
 	battleoamframe BATTLEANIMOAMSET_7F,  2
 	battleoamframe BATTLEANIMOAMSET_01,  2 ; HIT
+	battleoamrestart
+
+.Frameset_ArrowOfLight:
+	battleoamframe BATTLEANIMOAMSET_ARROW_OF_LIGHT,  8
+	battleoamend
+
+.Frameset_Javelin:
+	battleoamframe BATTLEANIMOAMSET_JAVELIN,  8
+	battleoamend
+
+.Frameset_Gate:
+	battleoamframe BATTLEANIMOAMSET_GATE_CLOSED, 24
+	battleoamframe BATTLEANIMOAMSET_GATE_OPEN, 63
+	battleoamframe BATTLEANIMOAMSET_GATE_CLOSED, 24
+	battleoamdelete
+
+.Frameset_Fish:
+	battleoamframe BATTLEANIMOAMSET_1B,  4
+	battleoamframe BATTLEANIMOAMSET_21,  4
 	battleoamrestart

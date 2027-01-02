@@ -234,6 +234,121 @@ BattleAnim_SupremeCannon:
 	anim_wait 24
 	anim_ret
 
+BattleAnim_HandOfFate:
+; Light gathers in the fist and shoots out as a beam
+	anim_setobjpal PAL_BATTLE_OB_GRAY, PAL_BTLCUSTOM_YELLOW
+	anim_3gfx ANIM_GFX_BEAM, ANIM_GFX_GLOW, ANIM_GFX_HIT_2
+	anim_bgp $1b
+	anim_sound 0, 1, SFX_MOONLIGHT
+.loop
+	anim_obj ANIM_OBJ_SHRINKING_GLOW, 64, 92, $0
+	anim_wait 14
+	anim_loop 3, .loop
+	anim_bgeffect ANIM_BG_SHAKE_SCREEN_X, $30, $2, $0
+	anim_sound 0, 0, SFX_HYPER_BEAM
+	anim_obj ANIM_OBJ_BEAM, 64, 92, $0
+	anim_wait 3
+	anim_obj ANIM_OBJ_BEAM, 80, 84, $0
+	anim_wait 3
+	anim_sound 0, 1, SFX_HYPER_BEAM
+	anim_obj ANIM_OBJ_BEAM, 96, 76, $0
+	anim_wait 3
+	anim_obj ANIM_OBJ_BEAM, 112, 68, $0
+	anim_obj ANIM_OBJ_BEAM_TIP, 126, 62, $0
+	anim_wait 8
+	anim_sound 0, 1, SFX_MEGA_PUNCH
+	anim_obj ANIM_OBJ_HIT_BIG_YFIX, 136, 56, $0
+	anim_wait 48
+	anim_ret
+
+BattleAnim_GateOfDestiny:
+; A gate opens, pulls the target in and closes
+	anim_1gfx ANIM_GFX_GATE
+	anim_bgp $1b
+	anim_sound 0, 1, SFX_MOONLIGHT
+	anim_obj ANIM_OBJ_GATE, 132, 50, $0
+	anim_wait 24
+	anim_sound 0, 1, SFX_WARP_TO
+	anim_bgeffect ANIM_BG_SHAKE_SCREEN_X, $38, $2, $0
+	anim_wait 63
+	anim_sound 0, 1, SFX_STRENGTH
+	anim_bgeffect ANIM_BG_SHAKE_SCREEN_Y, $10, $4, $0
+	anim_wait 40
+	anim_ret
+
+BattleAnim_CelestialArrow:
+; Draws an arrow of light and lets it fly
+	anim_setobjpal PAL_BATTLE_OB_GRAY, PAL_BTLCUSTOM_YELLOW
+	anim_3gfx ANIM_GFX_ARROW_OF_LIGHT, ANIM_GFX_GLOW, ANIM_GFX_SHINE
+	anim_bgp $1b
+	anim_sound 0, 1, SFX_MOONLIGHT
+	anim_obj ANIM_OBJ_ARROW_OF_LIGHT, 64, 88, $0
+.loop
+	anim_obj ANIM_OBJ_SHRINKING_GLOW, 64, 88, $0
+	anim_wait 16
+	anim_loop 3, .loop
+	anim_clearobjs
+	anim_sound 6, 2, SFX_RAZOR_WIND
+	anim_obj ANIM_OBJ_ARROW_OF_LIGHT, 64, 88, $8
+	anim_wait 10
+	anim_bgeffect ANIM_BG_SHAKE_SCREEN_X, $14, $2, $0
+	anim_call BattleAnimSub_HolyBurst
+	anim_ret
+
+BattleAnim_EdensJavelin:
+; A javelin of light, and the glow of where it strikes
+	anim_setobjpal PAL_BATTLE_OB_GRAY, PAL_BTLCUSTOM_YELLOW
+	anim_3gfx ANIM_GFX_JAVELIN, ANIM_GFX_GLOW, ANIM_GFX_SHINE
+	anim_bgp $1b
+	anim_sound 0, 1, SFX_MOONLIGHT
+	anim_obj ANIM_OBJ_JAVELIN, 56, 92, $0
+	anim_wait 32
+	anim_clearobjs
+	anim_sound 6, 2, SFX_RAZOR_WIND
+	anim_obj ANIM_OBJ_JAVELIN, 56, 92, $4
+	anim_wait 20
+	anim_bgeffect ANIM_BG_SHAKE_SCREEN_X, $28, $4, $0
+	anim_call BattleAnimSub_HolyBurst
+	anim_call BattleAnimSub_HolyBurst
+	anim_ret
+
+BattleAnim_MarchingFishes:
+; A school of colorful fish
+	anim_setobjpal PAL_BATTLE_OB_BLUE, PAL_BTLCUSTOM_WATER
+	anim_2gfx ANIM_GFX_FISH, ANIM_GFX_BUBBLE
+.loop
+	anim_sound 16, 2, SFX_BUBBLE_BEAM
+	anim_obj ANIM_OBJ_FISH_RED, 48, 92, $0
+	anim_wait 7
+	anim_obj ANIM_OBJ_FISH_YELLOW, 40, 104, $0
+	anim_wait 7
+	anim_obj ANIM_OBJ_FISH_BLUE, 56, 84, $0
+	anim_wait 7
+	anim_loop 3, .loop
+	anim_bgeffect ANIM_BG_SHAKE_SCREEN_X, $30, $2, $0
+.loop2
+	anim_sound 0, 1, SFX_BUBBLE_BEAM
+	anim_obj ANIM_OBJ_BUBBLE_SPLASH, 128, 64, $5c
+	anim_obj ANIM_OBJ_BUBBLE_SPLASH, 140, 64, $e8
+	anim_wait 12
+	anim_loop 4, .loop2
+	anim_wait 24
+	anim_ret
+
+BattleAnimSub_HolyBurst:
+	anim_sound 0, 1, SFX_METRONOME
+	anim_obj ANIM_OBJ_SHRINKING_GLOW_YFIX, 136, 52, $0
+	anim_wait 4
+	anim_obj ANIM_OBJ_GLIMMER_YFIX, 120, 36, $0
+	anim_wait 4
+	anim_obj ANIM_OBJ_GLIMMER_YFIX, 152, 64, $0
+	anim_wait 4
+	anim_obj ANIM_OBJ_GLIMMER_YFIX, 120, 64, $0
+	anim_wait 4
+	anim_obj ANIM_OBJ_GLIMMER_YFIX, 152, 36, $0
+	anim_wait 24
+	anim_ret
+
 BattleAnimSub_FlameBurst:
 	anim_obj ANIM_OBJ_FIRE_BLAST, 136, 56, $1
 	anim_obj ANIM_OBJ_FIRE_BLAST, 136, 56, $2

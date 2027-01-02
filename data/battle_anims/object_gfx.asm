@@ -90,6 +90,10 @@ AnimObjGFX:
 	battleanimgfx 10, AnimObjBeamSolarGFX
 	battleanimgfx  4, AnimObjPetalsGFX
 	battleanimgfx 10, AnimObjGlowShadowGFX
+	battleanimgfx  8, AnimObjArrowOfLightGFX
+	battleanimgfx 14, AnimObjJavelinGFX
+	battleanimgfx 15, AnimObjGateGFX
+	battleanimgfx  8, AnimObjFishGFX
 	battleanimgfx  1 ; ANIM_GFX_PLAYERHEAD
 	battleanimgfx  1 ; ANIM_GFX_ENEMYFEET
 	battleanimgfx 10, AnimObjPokeBallBGGFX
