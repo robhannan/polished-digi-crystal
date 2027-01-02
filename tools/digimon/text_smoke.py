@@ -1367,6 +1367,13 @@ def pc_menus(game):
 	entries(*top)
 	for entry in top[0], top[3]:
 		game.visit(entry)
+	game.choose(top[2])
+	game.mash('The link to Prof.')
+	asked = game.record.text().count('Access whose PC?')
+	game.mash(lambda: game.record.text().count('Access whose PC?') > asked, what='the PC menu after the rating')
+	game.tick(30)
+	entries(*top)
+	game.point_at(top[1], 'up')
 	game.choose(top[1])
 	game.mash(lambda: game.cursor_at('Withdraw Item'), what="the player's PC")
 	own = ['Withdraw Item', 'Deposit Item', 'Toss Item', 'Mail Box']
