@@ -293,8 +293,8 @@ TeacherKathrynBeatenText:
 	done
 
 BreederSophieSeenText:
-	text "Did you know that Gatomon is"
-	line "an evolved #mon?"
+	text "Did you know that Gatomon is a"
+	line "Digivolved #mon?"
 	done
 
 BreederSophieBeatenText:

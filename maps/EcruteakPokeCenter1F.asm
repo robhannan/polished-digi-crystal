@@ -119,7 +119,7 @@ EcruteakPokeCenter1FBillScript:
 
 .GoodbyeText:
 	text "Bill: Prof.Elm claims Eevee may"
-	line "evolve in new"
+	line "Digivolve in new"
 
 	para "and unknown ways."
 

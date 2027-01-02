@@ -74,7 +74,7 @@ BillsHouseBillScript:
 	line "legendary beasts of Johto"
 
 	para "were once three #mon that"
-	line "evolve from Eevee."
+	line "Digivolve from Eevee."
 
 	para "But that might be only a rumor."
 

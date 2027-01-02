@@ -88,7 +88,7 @@ MountMortarB1FKiyoScript:
 MountMortarB1FKiyoGotTyrogueText:
 	text "Kuramon is a Fighting-type."
 
-	para "It evolves into a tougher"
+	para "It Digivolves into a tougher"
 	line "#mon."
 
 	para "Keep up the hard work. I'll keep"

@@ -18,13 +18,13 @@ PlayersNeighborsHouse_MapScriptHeader:
 	object_event  5,  4, SPRITE_SCHOOLBOY, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, (1 << EVE) | (1 << NITE), 0, OBJECTTYPE_COMMAND, jumptextfaceplayer, PlayersNeighborsHusbandText, -1
 
 PlayersNeighborsDaughterText:
-	text "Gatomon is an evolved #mon."
+	text "Gatomon is a Digivolved #mon."
 
 	para "I was amazed by Prof.Elm's"
 	line "findings."
 
 	para "He's so famous for his research"
-	line "on #mon evolution."
+	line "on #mon Digivolution."
 
 	para "…sigh…"
 

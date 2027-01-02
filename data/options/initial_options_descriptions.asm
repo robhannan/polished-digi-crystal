@@ -105,8 +105,8 @@ InitialOptionDescriptions:
 	prompt
 
 .EvolveInBattle:
-	text "Your #mon can evolve during"
-	line "trainer battles."
+	text "Your #mon can Digivolve"
+	line "during trainer battles."
 
 	para "Inspired by anime battles."
 	prompt

@@ -255,12 +255,12 @@ Route13TrainerTips2Text:
 	text "Trainer Tips"
 
 	para "Some #mon need items"
-	line "to evolve."
+	line "to Digivolve."
 
 	para "If you're lucky,"
 
 	para "a wild #mon can be found"
-	line "holding its own evolution item!"
+	line "holding its Digivolution item!"
 	done
 
 Route13SignText:

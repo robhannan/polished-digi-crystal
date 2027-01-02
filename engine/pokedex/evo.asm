@@ -199,7 +199,7 @@ Pokedex_DrawEvoPage:
 	and a
 	jmp z, .no_routes
 
-	ld de, .EvolvesInto
+	ld de, .Digivolution
 	hlcoord 9, 2
 	lb bc, EVO_HEAD_TILE, EVO_NAME_CELLS
 	call PlaceMenuLabel
@@ -339,8 +339,8 @@ Pokedex_DrawEvoPage:
 	call PlaceMenuLabel
 	jmp Pokedex_ScheduleScreenUpdate
 
-.EvolvesInto:
-	db "Evolves into@"
+.Digivolution:
+	db "Digivolution@"
 
 Pokedex_GetEvoState:
 ; Return 2 in a if the result of the current route has been caught, 1 if it has

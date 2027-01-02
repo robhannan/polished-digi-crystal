@@ -159,18 +159,20 @@ ElmPhoneGiftText:
 
 ElmPhoneEvolutionQuestionText:
 	text "By the way, <PLAYER>, want to"
-	line "know how your #mon evolves?"
+	line "know how your #mon"
+
+	para "Digivolves?"
 	done
 
 ElmPhoneEvoText_None:
 	text "Well, "
 	text_ram wStringBuffer3
-	line "doesn't evolve!"
+	line "doesn't Digivolve!"
 	prompt
 
 ElmPhoneEvoText_Level:
 	text_ram wStringBuffer3
-	text " evolves"
+	text " Digivolves"
 	line "when it reaches level "
 	text_decimal wStringBuffer4, 1, 3
 	text "."
@@ -178,7 +180,7 @@ ElmPhoneEvoText_Level:
 
 ElmPhoneEvoText_Item:
 	text_ram wStringBuffer3
-	text " evolves"
+	text " Digivolves"
 
 	para "when it's exposed to a"
 	line ""
@@ -188,7 +190,7 @@ ElmPhoneEvoText_Item:
 
 ElmPhoneEvoText_TradeNoItem:
 	text_ram wStringBuffer3
-	text " evolves"
+	text " Digivolves"
 	line "by trade,"
 
 	para "or when exposed to a"
@@ -199,7 +201,7 @@ ElmPhoneEvoText_TradeNoItem:
 
 ElmPhoneEvoText_TradeWithItem:
 	text_ram wStringBuffer3
-	text " evolves"
+	text " Digivolves"
 	line "by trade,"
 
 	para "or when gaining a level with"
@@ -210,7 +212,7 @@ ElmPhoneEvoText_TradeWithItem:
 
 ElmPhoneEvoText_Holding:
 	text_ram wStringBuffer3
-	text " evolves"
+	text " Digivolves"
 	line "when it gains a level"
 
 	para "while holding a"
@@ -221,7 +223,7 @@ ElmPhoneEvoText_Holding:
 
 ElmPhoneEvoText_Holding_MornDay:
 	text_ram wStringBuffer3
-	text " evolves"
+	text " Digivolves"
 	line "when it gains a level"
 
 	para "while holding a"
@@ -235,7 +237,7 @@ ElmPhoneEvoText_Holding_MornDay:
 
 ElmPhoneEvoText_Holding_EveNite:
 	text_ram wStringBuffer3
-	text " evolves"
+	text " Digivolves"
 	line "when it gains a level"
 
 	para "while holding a"
@@ -249,13 +251,13 @@ ElmPhoneEvoText_Holding_EveNite:
 
 ElmPhoneEvoText_Happiness:
 	text_ram wStringBuffer3
-	text " evolves"
+	text " Digivolves"
 	line "when it's really happy!"
 	prompt
 
 ElmPhoneEvoText_Happiness_MornDay:
 	text_ram wStringBuffer3
-	text " evolves"
+	text " Digivolves"
 	line "when it's really happy,"
 
 	para "but only during the morning"
@@ -264,7 +266,7 @@ ElmPhoneEvoText_Happiness_MornDay:
 
 ElmPhoneEvoText_Happiness_EveNite:
 	text_ram wStringBuffer3
-	text " evolves"
+	text " Digivolves"
 	line "when it's really happy,"
 
 	para "but only during the evening"
@@ -273,18 +275,20 @@ ElmPhoneEvoText_Happiness_EveNite:
 
 ElmPhoneEvoText_Stat:
 	text_ram wStringBuffer3
-	text " evolves at"
-	line "level "
+	text " Digivolves"
+	line "at level "
 	text_decimal wStringBuffer4, 1, 3
-	text ", but what it evolves"
+	text ","
 
-	para "into depends on its Attack and"
-	line "Defense stats."
+	para "but what it Digivolves into"
+	line "depends on its Attack and"
+
+	para "Defense stats."
 	prompt
 
 ElmPhoneEvoText_Location:
 	text_ram wStringBuffer3
-	text " evolves"
+	text " Digivolves"
 
 	para "when it gains a level at"
 	line ""
@@ -294,7 +298,7 @@ ElmPhoneEvoText_Location:
 
 ElmPhoneEvoText_Move:
 	text_ram wStringBuffer3
-	text " evolves"
+	text " Digivolves"
 	line "when it gains a level"
 
 	para "while it knows how to"
@@ -305,7 +309,7 @@ ElmPhoneEvoText_Move:
 
 ElmPhoneEvoText_Crit:
 	text_ram wStringBuffer3
-	text " evolves"
+	text " Digivolves"
 	line "after it lands three critical"
 
 	para "hits in one battle."
@@ -313,7 +317,7 @@ ElmPhoneEvoText_Crit:
 
 ElmPhoneEvoText_Party:
 	text_ram wStringBuffer3
-	text " evolves"
+	text " Digivolves"
 	line "when it gains a level while you"
 
 	para "have a "
@@ -338,8 +342,8 @@ ElmPhoneEvoText_Fainted:
 
 ElmPhoneEvoText_Several:
 	text_ram wStringBuffer3
-	text " can evolve"
-	line "in more than one way!"
+	text " can"
+	line "Digivolve in more than one way!"
 
 	para "Its level matters, but so can"
 	line "the time of day,"
@@ -349,12 +353,12 @@ ElmPhoneEvoText_Several:
 	prompt
 
 ElmPhoneEvoText_Egg:
-	text "Eggs don't evolve, they hatch!"
+	text "Eggs don't Digivolve, they hatch!"
 	prompt
 
 ElmPhoneEvoText_Pikachu:
 	text_ram wStringBuffer3
-	text " evolves"
+	text " Digivolves"
 	line "when it's exposed"
 
 	para "to a Digimental of Friendship or"
@@ -363,7 +367,7 @@ ElmPhoneEvoText_Pikachu:
 
 ElmPhoneEvoText_Gloom:
 	text_ram wStringBuffer3
-	text " evolves"
+	text " Digivolves"
 	line "when it's exposed"
 
 	para "to a Digimental of Sincerity"
@@ -372,7 +376,7 @@ ElmPhoneEvoText_Gloom:
 
 ElmPhoneEvoText_Poliwhirl:
 	text_ram wStringBuffer3
-	text " evolves"
+	text " Digivolves"
 	line "when it's exposed"
 
 	para "to a Digimental of Reliability, or"
@@ -384,8 +388,8 @@ ElmPhoneEvoText_Poliwhirl:
 ElmPhoneEvoText_SlowpokePlain:
 ElmPhoneEvoText_SlowpokeGalarian:
 	text_ram wStringBuffer3
-	text " evolves at"
-	line "level 37,"
+	text " Digivolves"
+	line "at level 37,"
 
 	para "or when it holds King's Rock"
 	line "when traded or gaining a level."
@@ -393,7 +397,7 @@ ElmPhoneEvoText_SlowpokeGalarian:
 
 ElmPhoneEvoText_Magneton:
 	text_ram wStringBuffer3
-	text " evolves"
+	text " Digivolves"
 	line "when it's exposed"
 
 	para "to a Digimental of Friendship,"
@@ -407,7 +411,7 @@ ElmPhoneEvoText_Magneton:
 
 ElmPhoneEvoText_Exeggcute:
 	text_ram wStringBuffer3
-	text " evolves"
+	text " Digivolves"
 	line "when it's exposed"
 
 	para "to a Digimental of Sincerity or"
@@ -416,8 +420,8 @@ ElmPhoneEvoText_Exeggcute:
 
 ElmPhoneEvoText_Koffing:
 	text_ram wStringBuffer3
-	text " evolves at"
-	line "level 35,"
+	text " Digivolves"
+	line "at level 35,"
 
 	para "or when it holds Charcoal when"
 	line "traded or gaining a level."
@@ -425,8 +429,8 @@ ElmPhoneEvoText_Koffing:
 
 ElmPhoneEvoText_Cubone:
 	text_ram wStringBuffer3
-	text " evolves at"
-	line "level 28,"
+	text " Digivolves"
+	line "at level 28,"
 
 	para "or when it's exposed to an"
 	line "Odd Souvenir."
@@ -434,7 +438,7 @@ ElmPhoneEvoText_Cubone:
 
 ElmPhoneEvoText_Scyther:
 	text_ram wStringBuffer3
-	text " evolves"
+	text " Digivolves"
 	line "when it gains a level"
 
 	para "while holding a Metal Coat or a"
@@ -446,8 +450,8 @@ ElmPhoneEvoText_Scyther:
 
 ElmPhoneEvoText_Eevee:
 	text_ram wStringBuffer3
-	text " evolves in"
-	line "so many ways!"
+	text " Digivolves"
+	line "in so many ways!"
 
 	para "It can be exposed to any of"
 	line "eight Digimentals,"
@@ -460,13 +464,15 @@ ElmPhoneEvoText_Eevee:
 
 	para "But also,"
 
-	para "Eevee will evolve just from the"
-	line "sun or moon if it's very happy!"
+	para "Eevee will Digivolve just from"
+	line "the sun or moon"
+
+	para "if it's very happy!"
 	prompt
 
 ElmPhoneEvoText_MimeJr:
 	text_ram wStringBuffer3
-	text " evolves"
+	text " Digivolves"
 	line "when it's exposed"
 
 	para "to an Digimental of Miracles,"
@@ -480,7 +486,7 @@ ElmPhoneEvoText_MimeJr:
 
 ElmPhoneEvoText_Stantler:
 	text_ram wStringBuffer3
-	text " evolves"
+	text " Digivolves"
 	line "when it's exposed"
 
 	para "to harsh hail or sand."
@@ -493,7 +499,7 @@ ElmPhoneEvoText_Stantler:
 
 ElmPhoneEvoText_AncientSinnoh:
 	text "But based on its ancestry, it"
-	line "may also evolve"
+	line "may also Digivolve"
 
 	para "when reminded of ancient"
 	line "Sinnoh… somehow…"

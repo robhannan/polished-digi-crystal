@@ -32,6 +32,6 @@ InitialOptionNames:
 .TradedMon:
 	db "Traded Digimon obey@"
 .EvolveInBattle:
-	db "Evolve in battle@"
+	db "Digivolve in battle@"
 .ColorVariation:
 	db "Color variation@"

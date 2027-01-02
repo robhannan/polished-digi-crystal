@@ -347,7 +347,8 @@ LureBallDesc:
 	done
 
 MoonBallDesc:
-	text "A Ball for Moon Stone evolvers."
+	text "A Ball for #mon that"
+	next "Digivolve with a Moon Stone."
 	done
 
 FriendBallDesc:
@@ -682,17 +683,17 @@ KnowledgeDigimentalDesc:
 LightDigimentalDesc:
 MiraclesDigimentalDesc:
 FateDigimentalDesc:
-	text "A Digimental that evolves"
+	text "A Digimental that Digivolves"
 	next "#mon."
 	done
 
 LinkingCordDesc:
-	text "Evolves certain kinds of"
+	text "Digivolves certain kinds of"
 	next "#mon."
 	done
 
 EverstoneDesc:
-	text "Stops evolution. (Hold)"
+	text "Stops Digivolution. (Hold)"
 	done
 
 ExpShareDesc:
@@ -1192,7 +1193,8 @@ SweetHoneyDesc:
 	done
 
 EvioliteDesc:
-	text "Ups Def and Sp.Def of evolvers."
+	text "Ups Def and Sp.Def of #mon"
+	next "that can still Digivolve."
 	done
 
 MuscleBandDesc:

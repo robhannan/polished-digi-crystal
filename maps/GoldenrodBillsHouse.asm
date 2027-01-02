@@ -460,7 +460,7 @@ BillsGrandpaPichuText:
 	line "body and red cheeks."
 
 	para "I would love to see what it"
-	line "looks like before it evolves."
+	line "looks like before it Digivolves."
 	done
 
 

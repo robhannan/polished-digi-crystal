@@ -1635,12 +1635,12 @@ def bag(game):
 	game.forget('Leer')
 	game.back('Rare Candy')
 	game.use('Rare Candy', 'Nyokomon')
-	game.mash('is evolving!')
-	game.mash('evolved into')
+	game.mash('is Digivolving!')
+	game.mash('Digivolved into')
 	game.back('Rare Candy')
 	game.leave()
 	return ('Repels weak Digimon for 100 steps.', 'Kimeramon recovered', 'Kimeramon grew to level 44!',
-		'Kimeramon wants to learn Crunch!', 'forgot Leer.', 'Kimeramon learned Crunch!', 'What? Nyokomon is evolving!')
+		'Kimeramon wants to learn Crunch!', 'forgot Leer.', 'Kimeramon learned Crunch!', 'What? Nyokomon is Digivolving!')
 
 
 def digimentals(game):
@@ -1669,7 +1669,7 @@ def digimentals(game):
 			game.tick(60)
 			game.check_rows([rf'{name}.*'])
 			game.choose(name)
-			game.mash(f'evolved into {result}!')
+			game.mash(f'Digivolved into {result}!')
 		else:
 			seen = game.record.text().count('any effect')
 			game.use(item, name)
@@ -1682,13 +1682,13 @@ def digimentals(game):
 	game.choose('Bag')
 	game.tick(90)
 	game.use('Digimental of Miracles', 'Veemon')
-	game.mash(lambda: game.record.text().count('evolved into Magnamon!') == 2, what='the second Magnamon')
+	game.mash(lambda: game.record.text().count('Digivolved into Magnamon!') == 2, what='the second Magnamon')
 	game.back('Digimental of Miracles')
 	game.leave()
 	where = game.address('wKeyItems')
 	if [game.boy.memory[where[0], where[1] + i] for i in range(4)] != owned + [0]:
 		game.record.error('key items', 'a Digimental was used up')
-	return 'evolved into Shadramon!', 'evolved into Magnamon!'
+	return 'Digivolved into Shadramon!', 'Digivolved into Magnamon!'
 
 
 def crests(game):
@@ -1716,16 +1716,16 @@ def crests(game):
 		if name == 'Wargreymon':
 			game.mash(lambda: game.record.text().count('any effect') > seen, what='no effect')
 		elif name == 'Gomamon':
-			game.mash('evolved into Vikemon!')
+			game.mash('Digivolved into Vikemon!')
 		else:
 			done += 1
-			game.mash(lambda: game.record.text().count('evolved into Wargreymon!') == done, what=f'{name} to warp')
+			game.mash(lambda: game.record.text().count('Digivolved into Wargreymon!') == done, what=f'{name} to warp')
 		game.back(crest)
 	game.leave()
 	where = game.address('wKeyItems')
 	if 0 in [game.boy.memory[where[0], where[1] + i] for i in range(3)]:
 		game.record.error('key items', 'a crest was used up')
-	return 'evolved into Wargreymon!', 'evolved into Vikemon!'
+	return 'Digivolved into Wargreymon!', 'Digivolved into Vikemon!'
 
 
 def lists(game):
@@ -2234,7 +2234,7 @@ OPTIONS = (('Text Speed', ('Slow', 'Medium', 'Fast', 'Instant')), ('Text Autoscr
 INITIAL_OPTIONS = (('Natures', ('No', 'Yes')), ('Abilities', ('No', 'Yes')), ('Physical/Special split', ('No', 'Yes')),
 	('EV gain', ('No', 'All', '510')), ('Experience gain', ('Old', 'New', 'No')), ('Affection bonus', ('No', 'Yes')),
 	('Real-time clock', ('No', 'Yes')), ('Perfect stats', ('No', 'Yes')), ('Traded Digimon obey', ('No', 'Yes')),
-	('Evolve in battle', ('No', 'Yes')), ('Color variation', ('No', 'Yes')))
+	('Digivolve in battle', ('No', 'Yes')), ('Color variation', ('No', 'Yes')))
 
 
 class OptionsMenu:
@@ -3158,11 +3158,11 @@ def large_pictures(game):
 			break
 		game.press('right', after=40)
 	game.use('Rare Candy', 'Wooper')
-	game.mash('evolved into')
+	game.mash('Digivolved into')
 	game.back('Rare Candy')
 	game.leave()
 	return ('sent out Ditto!', 'Foe Ditto transformed into Magmortar!', 'sent out Magmortar!', 'made a substitute!',
-		'A wild Magmortar appeared!', 'Digimon', 'Your Wooper evolved into Clodsire!')
+		'A wild Magmortar appeared!', 'Digimon', 'Your Wooper Digivolved into Clodsire!')
 
 
 def intro(game):
