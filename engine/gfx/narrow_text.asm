@@ -220,6 +220,7 @@ UploadNarrowTilesToBank:
 	jr nz, .got_address
 	set 4, h ; tiles below $80 are at $9000
 .got_address
+	call WaitForNarrowTiles
 	ldh a, [hBGMapMode]
 	push af
 	xor a
@@ -235,6 +236,36 @@ UploadNarrowTilesToBank:
 	ldh [rVBK], a
 	pop af
 	ldh [hBGMapMode], a
+	ret
+
+WaitForNarrowTiles:
+; Interrupts are off while tiles are copied, but Bill's PC needs them for the palettes of
+; its icons, on three lines out of 16. Wait until there's time for c tiles before, between
+; or after those.
+	ld a, [wNarrowTextTile]
+	cp NARROW_PC_TEXT_TILE
+	ret nz
+	push bc
+	ld a, BOX_FIRST_PALETTE_LINE - 3
+	sub c
+	ld b, a
+.wait
+	ldh a, [rLY]
+	cp b
+	jr c, .done
+	cp SCREEN_HEIGHT_PX
+	jr nc, .wait
+	cp $88 ; Request1bpp leaves it to VBlank from here on
+	jr nc, .done
+	sub BOX_FIRST_PALETTE_LINE % 16
+	and 16 - 1
+	cp 4
+	jr c, .wait
+	add c
+	cp 16 - 3
+	jr nc, .wait
+.done
+	pop bc
 	ret
 
 NarrowTextBlankTiles:
@@ -1033,7 +1064,7 @@ StartNarrowCells:
 	ld [wNarrowCellX], a
 	ret
 
-UploadNarrowCells:
+UploadNarrowCells::
 ; Show what has been drawn for c cells at hl, including those on a second line.
 ; The cells tell which tiles to use, so they should already be in place.
 	ld a, [hl]
@@ -1400,12 +1431,18 @@ NarrowMenuTiles:
 	db NARROW_PC_TILE,     26, NARROW_PC_TILE_2, 15
 	db NARROW_SCREEN_TILE, 61, 0, 0
 	db NARROW_PARTY_TILE,  11, 0, 0
+	db BOX_MENU_TILE,      24, BOX_MENU_TILE_2, 22
 	assert_table_length NUM_MENU_TILE_SETS
 
 PlaceCenteredLabel::
 ; Print string de, which has to be in RAM, in the middle of the c cells at hl, with
 ; bank 1 tiles from b onwards.
 	call PlaceNarrowCellsInBank1
+	call DrawCenteredLabel
+	jmp FinishMenuString
+
+DrawCenteredLabel::
+; Draw that string for c cells at hl, but don't show it yet.
 	push hl
 	push bc
 	push de
@@ -1437,7 +1474,7 @@ PlaceCenteredLabel::
 	rst PlaceString
 	pop bc
 	pop hl
-	jmp FinishMenuString
+	ret
 
 PlaceNarrowCells::
 ; Place c cells at hl, with tiles from b onwards. Advances b.
@@ -1458,6 +1495,11 @@ InitNarrowListNames::
 ; Use the tiles from b onwards for a list with names in c slots. That has to be one
 ; more than can be on screen, so that a name which scrolls in has one to itself.
 	ld e, NARROW_LIST_NAME_TILES
+	jr _InitNarrowListNames
+
+InitBoxListNames::
+	lb bc, BOX_LIST_TILE, BOX_LIST_ROWS + 1
+	ld e, BOX_LIST_CELLS
 	jr _InitNarrowListNames
 
 InitNarrowListNamesInBank1::
@@ -1545,7 +1587,7 @@ PlaceNarrowListName::
 	ld a, [wNarrowListNames]
 	cp NARROW_LIST_MOVE
 	ld c, NARROW_LIST_MOVE_CELLS
-	jr z, PlaceNarrowCells
+	jmp z, PlaceNarrowCells
 	ld a, [wNarrowListNameCells]
 	ld c, a
 	res 7, c
@@ -1595,6 +1637,8 @@ PlaceNarrowListName::
 	dw GetMoveName
 	dw .GetMailAuthor
 	dw GetApricornName
+	dw .GetBoxName
+	dw .GetBoxThemeName
 	assert_table_length NUM_NARROW_LIST_KINDS
 
 .GetMailAuthor:
@@ -1602,6 +1646,13 @@ PlaceNarrowListName::
 	farcall MailboxPC_GetMailAuthor
 	ld hl, wStringBuffer1
 	jmp CopyName2
+
+.GetBoxName:
+	ld b, e
+	farjp GetBoxName
+
+.GetBoxThemeName:
+	farjp GetBoxThemeName
 
 .cancel
 	ld hl, .CancelString

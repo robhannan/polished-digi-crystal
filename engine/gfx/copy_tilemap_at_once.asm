@@ -281,9 +281,15 @@ CopyTextboxRowsAtOnce::
 	ldh a, [rLCDC]
 	bit B_LCDC_ENABLE, a
 	ret z
+	ld b, (TEXTBOX_Y - 3) * TILE_WIDTH
+	ld a, [wNarrowTextTile]
+	cp NARROW_PC_TEXT_TILE
+	jr nz, .wait
+	; Finish before Bill's PC needs interrupts for the palettes of its icons.
+	ld b, 3 * TILE_WIDTH
 .wait
 	ldh a, [rLY]
-	cp (TEXTBOX_Y - 3) * TILE_WIDTH
+	cp b
 	jr nc, .wait
 	di
 	ld b, TEXTBOX_INNERH + 1

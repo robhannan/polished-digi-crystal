@@ -42,7 +42,7 @@ _BillsPC:
 	push af
 	xor a
 	ldh [hMapAnims], a
-	ld a, 71
+	ld a, BOX_FIRST_PALETTE_LINE
 	ldh [rLYC], a
 	call LoadStandardMenuHeader
 	call UseBillsPC
@@ -507,36 +507,67 @@ BillsPC_SafeGet2bpp:
 
 BillsPC_PrintBoxName:
 ; Writes name of current Box to box name area in storage system
-	hlcoord 9, 5
-	ld a, ' '
-	ld bc, 9
-	rst ByteFill
-
-	; Write new box name
 	ld a, [wCurBox]
 	ld b, a
 	inc b
 	call GetBoxName
-	ld hl, wStringBuffer1
-	ld d, h
-	ld e, l
-
-	; Center the name
-	ld b, 0
-.loop
-	ld a, [hli]
-	inc b
-	cp '@'
-	jr nz, .loop
-	srl b
-	ld a, 5
-	sub b
-	ld c, a
-	ld b, 0
+	ld de, wStringBuffer1
 	hlcoord 9, 5
-	add hl, bc
+	lb bc, BOX_NAME_TILE, BOX_NAME_CELLS
+	farcall PlaceNarrowCells
+	farcall DrawCenteredLabel
+	; The last name might be on screen, so don't change it while it is drawn.
+	push bc
+	lb bc, 0, 5 * TILE_WIDTH - BOX_NAME_CELLS - 1
+	call BillsPC_WaitForLine
+	pop bc
+	farjp FinishMenuString
+
+BillsPC_WaitForLine:
+; Wait until the line that is drawn is at least b, and less than c.
+	ldh a, [rLY]
+	cp b
+	jr c, BillsPC_WaitForLine
+	cp c
+	ret c
+	cp SCREEN_HEIGHT_PX
+	jr nc, BillsPC_WaitForLine
+	call DelayFrame
+	jr BillsPC_WaitForLine
+
+BillsPC_DrawMonNames:
+; Draw the nickname, and the species below it, of the current Pokémon in wNarrowCellTiles,
+; and place their cells.
+	hlcoord 8, 0
+	lb bc, BOX_MON_NAME_TILE, BOX_MON_NAME_CELLS
+	farcall PlaceNarrowCells
+	push bc
+	farcall StartMenuString
+	ld de, wTempMonNickname
 	rst PlaceString
+	pop bc
+	ld a, [wTempMonIsEgg]
+	bit MON_IS_EGG_F, a
+	jr nz, .done
+	hlcoord 8, 1
+	farcall PlaceNarrowCells
+	ld de, .Slash
+	rst PlaceString
+	ld a, [wTempMonSpecies]
+	ld [wNamedObjectIndex], a
+	ld a, [wTempMonForm]
+	ld [wNamedObjectIndex+1], a
+	call GetPokemonName
+	hlcoord 8, 1
+	ld de, wStringBuffer1
+	rst PlaceString
+.done
+	xor a
+	ld [wNarrowTextEnabled], a
 	ret
+
+.Slash:
+	db "/@"
 
 SetPartyIcons:
 ; Writes party list
@@ -955,17 +986,48 @@ _GetCursorMon:
 
 	; Check if cursor is currently hovering over a mon.
 	call BillsPC_GetCursorSlot
-	jr c, .clear
+	jr c, .nothing
 	ld a, c
 	inc a
 	or b
-	jr z, .clear
+	jr z, .nothing
 
 	call GetStorageBoxMon
 	jr nz, .not_clear
 	ld a, -1
 	ld [wShadowOAMSprite30], a
-	; fallthrough
+.nothing
+	; If there's something on screen, take it off in a single frame.
+	lda_coord 8, 0
+	cp BOX_MON_NAME_TILE
+	push af
+	call nz, .clear
+	pop af
+	jr nz, .cleared
+	ldh a, [hBGMapMode]
+	push af
+	xor a
+	assert NO_BG_MAP_TRANSFER == 0
+	ldh [hBGMapMode], a
+	call .clear
+	ld b, MAPS_COPY_SKIP_PALS
+	call SafeCopyTilemapAtOnce
+	pop af
+	ldh [hBGMapMode], a
+.cleared
+	ld a, [wBillsPC_CursorPos]
+	cp $10
+	jr c, .reset_item
+	cp $21
+	jr z, .reset_item
+	xor a
+	ret
+.reset_item
+	ld a, -1
+	ld [wShadowOAMSprite30], a
+	or 1
+	ret
+
 .clear
 	; Clear existing data
 
@@ -981,19 +1043,7 @@ _GetCursorMon:
 	hlcoord 0, 0
 	lb bc, 9, 7
 	call ClearBox
-	call BillsPC_SetBoxArrows
-	ld a, [wBillsPC_CursorPos]
-	cp $10
-	jr c, .reset_item
-	cp $21
-	jr z, .reset_item
-	xor a
-	ret
-.reset_item
-	ld a, -1
-	ld [wShadowOAMSprite30], a
-	or 1
-	ret
+	jmp BillsPC_SetBoxArrows
 
 .not_clear
 	; Prepare frontpic. Split into decompression + loading to make sure we
@@ -1055,26 +1105,56 @@ _GetCursorMon:
 	ldh [rWBK], a
 	xor a
 	ldh [rVBK], a
+
+	; Draw and place everything else, but don't show it yet.
+	pop af
+	ld e, 2
+	jr nz, .got_new_tile_bank
+	ld e, 2 | OAM_BANK1
+.got_new_tile_bank
+	ldh a, [hBGMapMode]
+	push af
+	xor a
+	assert NO_BG_MAP_TRANSFER == 0
+	ldh [hBGMapMode], a
+	ld a, e
+	hlcoord 0, 0, wAttrmap
+	lb bc, 7, 7
+	call FillBoxWithByte
+	call .clear
+	hlcoord 0, 0
+	call PlaceFrontpicAtHL
+	call BillsPC_DrawMonNames
+
 	ld hl, wBillsPC_ItemVWF
 	ld bc, 10 tiles
 	xor a
 	push hl
 	rst ByteFill
 	pop hl
-	ld de, wStringBuffer1
+	ld de, wStringBuffer2
 	call GetMonItemUnlessCursor
-	push af
 	call nz, PlaceVWFString
-	call DelayFrame
 
+	; Eggs have nothing but a name.
+	ld a, [wTempMonIsEgg]
+	bit MON_IS_EGG_F, a
+	call z, .PlaceDetails
+
+	; The names and the item have to change between being drawn and the palettes of the
+	; icons, and everything else before the next frame.
+	lb bc, 2 * TILE_WIDTH, 3 * TILE_WIDTH
+	call BillsPC_WaitForLine
+	hlcoord 8, 0
+	ld c, BOX_MON_NAME_CELLS * 2
+	farcall UploadNarrowCells
 	ld a, 1
 	ldh [rVBK], a
 	ld hl, vTiles5 tile $31
 	ld de, wBillsPC_ItemVWF
 	ld c, 10
 	call Get2bpp
-	pop af
-	and a
+	call GetMonItemUnlessCursor
 	ld de, vTiles3 tile $00 ; no item
 	jr z, .got_item_tile
 	call BillsPC_GetItemIconOffset
@@ -1088,15 +1168,6 @@ _GetCursorMon:
 	call Get2bpp
 	xor a
 	ldh [rVBK], a
-
-	pop af
-	ld a, 2
-	jr nz, .got_new_tile_bank
-	ld a, 2 | OAM_BANK1
-.got_new_tile_bank
-	hlcoord 0, 0, wAttrmap
-	lb bc, 7, 7
-	call FillBoxWithByte
 
 	; Colors
 	ld bc, wTempMonPersonality
@@ -1138,36 +1209,12 @@ _GetCursorMon:
 
 	ld b, MAPS_COPY_SKIP_PALS
 	call SafeCopyTilemapAtOnce
+	pop af
+	ldh [hBGMapMode], a
+	or 1
+	ret
 
-	; Clear text
-	call .clear
-
-	; Poképic tilemap
-	hlcoord 0, 0
-	call PlaceFrontpicAtHL
-
-	; Nickname
-	hlcoord 8, 0
-	ld de, wTempMonNickname
-	rst PlaceString
-
-	; If we're dealing with an egg, we're done now.
-	ld a, [wTempMonIsEgg]
-	bit MON_IS_EGG_F, a
-	ret nz
-
-	; Species name
-	ld a, [wTempMonSpecies]
-	ld [wNamedObjectIndex], a
-	ld a, [wTempMonForm]
-	ld [wNamedObjectIndex+1], a
-	hlcoord 8, 1
-	ld a, '/'
-	ld [hli], a
-	call GetPokemonName
-	ld de, wStringBuffer1
-	rst PlaceString
-
+.PlaceDetails:
 	; Level
 	hlcoord 0, 8
 	call PrintLevel
@@ -1218,8 +1265,6 @@ _GetCursorMon:
 	hlcoord 10, 2
 	dec c
 	jr nz, .item_loop_begin
-.ret_nz
-	or 1
 	ret
 
 BillsPC_GetItemIconOffset:
@@ -1550,13 +1595,13 @@ BillsPC_MenuStrings:
 	db "Change@"
 	db "Rename@"
 	db "Theme@"
-	db "Release@"
+	db "Release All@"
 	; holding a mail
 	db "Take@"
 	db "Read@"
 	; holding an item
 	db "Move@"
-	db "Bag@"
+	db "Put in Bag@"
 	; doesn't hold an item
 	db "Give@"
 
@@ -2569,6 +2614,8 @@ BillsPC_Menu:
 	xor a
 	ld [wWhichIndexSet], a
 	ldh [hBGMapMode], a ; restored to 1 upon CloseWindow
+	ld a, MENU_TILES_BILLS_PC
+	ld [wMenuTileSet], a
 	call DoNthMenu
 	pop bc
 	push af
@@ -3008,6 +3055,7 @@ BillsPC_Theme:
 
 	ld hl, .ThemeMenuDataHeader
 	call CopyMenuHeader
+	farcall InitBoxListNames
 	call InitScrollingMenu
 	call GetBoxTheme
 	ld [wMenuScrollPosition], a
@@ -3027,7 +3075,9 @@ BillsPC_Theme:
 	jmp BillsPC_RefreshTheme
 
 .PickAThemeText:
-	text "Please pick a theme."
+	; The list covers the end of the first line.
+	text "Please pick"
+	line "a theme."
 	done
 
 .ThemeMenuDataHeader:
@@ -3053,20 +3103,8 @@ endr
 	db -1
 
 .GetThemeString:
-	ld a, [wMenuSelection]
-	dec a
-	push de
-	ld e, a
-	ld d, 0
-	ld hl, BillsPC_ThemeNames
-	add hl, de
-	ld e, [hl]
-	add hl, de
-	ld d, h
-	ld e, l
-	pop hl
-	rst PlaceString
-	ret
+	ld b, NARROW_LIST_BOX_THEME
+	jmp BillsPC_PlaceListName
 
 .PreviewTheme:
 	ld a, 1
@@ -3090,9 +3128,11 @@ BillsPC_Change:
 
 	ld hl, .ChangeMenuDataHeader
 	call CopyMenuHeader
+	farcall InitBoxListNames
 	call InitScrollingMenu
 	ld a, [wCurBox]
 	ld [wMenuScrollPosition], a
+	call BillsPC_ApplyPals ; the menu is going to reload them
 	call ScrollingMenu
 
 	call BillsPC_UpdateCursorLocation
@@ -3106,7 +3146,9 @@ BillsPC_Change:
 	jr BillsPC_ChangeBox
 
 .PickABoxToChangeToText:
-	text "Pick a Box to change to."
+	; The list covers the end of the first line.
+	text "Pick a Box"
+	line "to change to."
 	done
 
 .ChangeMenuDataHeader:
@@ -3131,22 +3173,35 @@ endr
 	db -1
 
 .GetBoxString:
+	ld b, NARROW_LIST_BOX
+	; fallthrough
+BillsPC_PlaceListName:
+; Place the name of kind b that is selected in a list at de.
+	ld h, d
+	ld l, e
+	ld d, b
 	ld a, [wMenuSelection]
-	ld b, a
-	push de
-	call GetBoxName
-	ld de, wStringBuffer1
-	pop hl
-	rst PlaceString
-	ret
+	ld e, a
+	farjp PlaceNarrowListName
+
+GetBoxThemeName:
+; Write name of theme e to string buffer 1.
+	dec e
+	ld d, 0
+	ld hl, BillsPC_ThemeNames
+	add hl, de
+	ld e, [hl]
+	add hl, de
+	ld d, h
+	ld e, l
+	ld hl, wStringBuffer1
+	jmp CopyName2
 
 BillsPC_ChangeBox:
 	ld [wCurBox], a
 	call BillsPC_RefreshTheme
 	call DelayFrame ; Avoid screen tearing
 	call BillsPC_PrintBoxName
-	ld b, MAPS_COPY_SKIP_PALS
-	call SafeCopyTilemapAtOnce
 	xor a
 	assert NO_BG_MAP_TRANSFER == 0
 	ldh [hBGMapMode], a
@@ -3643,7 +3698,7 @@ BillsPC_RestoreUI:
 	ld b, MAPS_COPY_SET_DEFAULT_PALS
 	call SafeCopyTilemapAtOnce
 
-	ld a, 71
+	ld a, BOX_FIRST_PALETTE_LINE
 	ldh [rLYC], a
 	ld hl, rIE
 	set B_IE_STAT, [hl]
