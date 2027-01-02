@@ -261,6 +261,7 @@ WRAMX $5
 	"Collisions"
 	org $d400
 	"Battle Animations RAM"
+	"HUD Names"
 	org $dd00
 	"GBC Video"
 

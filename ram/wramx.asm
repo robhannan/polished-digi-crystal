@@ -1900,6 +1900,15 @@ wBattleAnimsEnd::
 wSurfWaveBGEffectEnd::
 
 
+SECTION "HUD Names", WRAMX
+
+; The names beside the HP bars, or 0 if there has been none in this battle
+wEnemyHUDNameLost:: db ; whether the font has replaced its tiles
+wEnemyHUDName:: ds MON_NAME_LENGTH
+wPlayerHUDNameLost:: db
+wPlayerHUDName:: ds MON_NAME_LENGTH
+
+
 SECTION "GBC Video", WRAMX
 
 ; 8 4-color palettes

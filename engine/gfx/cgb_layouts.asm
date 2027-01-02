@@ -275,6 +275,11 @@ _CGB_FinishBattleScreenLayout:
 	ld a, PAL_BATTLE_BG_PLAYER_HP
 	call FillBoxWithByte
 
+	; the longest names go past the boxes
+	ldcoord_a HUD_PLAYER_X, 7, wAttrmap
+	ld a, PAL_BATTLE_BG_ENEMY_HP
+	ldcoord_a HUD_NAME_CELLS, 0, wAttrmap
+
 	hlcoord 12, 11, wAttrmap
 	lb bc, 1, 7
 	ld a, PAL_BATTLE_BG_EXP_GENDER

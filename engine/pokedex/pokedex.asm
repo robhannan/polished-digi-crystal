@@ -3573,6 +3573,7 @@ NewPokedexEntry:
 
 	call ClearPalettes
 	call DelayFrame
+	call LoadStandardFont ; the names beside the HP bars replaced some of it
 	call StackDexGraphics
 
 	ld a, DEXDISP_NEWDESC

@@ -1841,6 +1841,184 @@ PlaceNarrowCellsInBank1::
 DEF NARROW_DIGIT_WIDTH EQU 5
 DEF NARROW_SLASH_WIDTH EQU 4
 
+InitHUDNames::
+; There are no names beside the HP bars yet.
+	ld a, BANK("HUD Names")
+	call StackCallInWRAMBankA
+.Function:
+	xor a
+	ld [wEnemyHUDName], a
+	ld [wPlayerHUDName], a
+	ret
+
+RestoreHUDNames::
+; Draw the names beside the HP bars again if loading the font has replaced them. Do this
+; before their cells are back on screen.
+	ld a, BANK("HUD Names")
+	call StackCallInWRAMBankA
+.Function:
+	ld a, [wPlayerHUDName]
+	and a
+	ld a, [wPlayerHUDNameLost]
+	call nz, .RestorePlayer
+	ld a, [wEnemyHUDName]
+	and a
+	ret z
+	ld a, [wEnemyHUDNameLost]
+	and a
+	ret z
+	jr DrawEnemyHUDName
+
+.RestorePlayer:
+	and a
+	ret z
+	jr DrawPlayerHUDName
+
+PlacePlayerHUDName::
+; Show the name of the player's Pokémon above its HP bar.
+	hlcoord HUD_PLAYER_X, 7
+	lb bc, HUD_PLAYER_TILE, HUD_PLAYER_TILES
+	call PlaceNarrowCells
+	hlcoord HUD_PLAYER_X + HUD_PLAYER_TILES, 7
+	lb bc, HUD_PLAYER_TILE_2, HUD_NAME_CELLS - HUD_PLAYER_TILES
+	call PlaceNarrowCells
+	ld a, BANK("HUD Names")
+	call StackCallInWRAMBankA
+.Function:
+	ld hl, wPlayerHUDNameLost
+	ld de, wBattleMonNickname
+	call UpdateHUDName
+	ret z
+DrawPlayerHUDName:
+	xor a
+	ld [wPlayerHUDNameLost], a
+	ld de, wPlayerHUDName
+.got_name
+	; Names that are too long start further to the left. The last column of a letter is blank.
+	push de
+	ld b, HUD_NAME_CELLS * TILE_WIDTH + 1
+.loop
+	ld a, [de]
+	inc de
+	cp '@'
+	jr z, .got_width
+	call GetNarrowCharWidth
+	cpl
+	inc a
+	add b
+	ld b, a
+	jr .loop
+.got_width
+	pop de
+	ld a, b
+	cp HUD_PLAYER_INDENT
+	jr c, .got_indent
+	ld a, HUD_PLAYER_INDENT
+.got_indent
+	call DrawHUDName
+	ld a, HUD_PLAYER_TILE
+	ld c, HUD_PLAYER_TILES
+	call UploadHUDNameTiles
+	ld a, HUD_PLAYER_TILE_2
+	ld c, HUD_NAME_CELLS - HUD_PLAYER_TILES
+	ld de, wNarrowCellTiles + HUD_PLAYER_TILES * TILE_1BPP_SIZE
+	jr UploadHUDNameTiles
+
+PlaceEnemyHUDName::
+; Show the name of the enemy Pokémon above its HP bar.
+	hlcoord 1, 0
+	lb bc, HUD_ENEMY_TILE, HUD_NAME_CELLS
+	call PlaceNarrowCells
+	ld a, [wBattleType]
+	cp BATTLETYPE_GHOST
+	ld de, GhostNicknameText
+	jr z, .got_name
+	ld de, wEnemyMonNickname
+.got_name
+	ld a, BANK("HUD Names")
+	call StackCallInWRAMBankA
+.Function:
+	ld hl, wEnemyHUDNameLost
+	call UpdateHUDName
+	ret z
+DrawEnemyHUDName:
+	xor a
+	ld [wEnemyHUDNameLost], a
+	ld de, wEnemyHUDName
+.got_name
+	xor a
+	call DrawHUDName
+	ld a, HUD_ENEMY_TILE
+	ld c, HUD_NAME_CELLS
+	; fallthrough
+
+UploadHUDNameTiles:
+; Copy c tiles at de to those from a onwards.
+	ld h, a
+	ldh a, [rWBK]
+	push af
+	ld a, BANK(wNarrowCellTiles)
+	ldh [rWBK], a
+	ld a, h
+	ld b, 0
+	call UploadNarrowTilesToBank
+	pop af
+	ldh [rWBK], a
+	ret
+
+UpdateHUDName:
+; Return z if the tiles still show string de, which is then after hl. Otherwise copy it there.
+	ld a, [hli]
+	ld b, a
+	ld c, MON_NAME_LENGTH
+.loop
+	ld a, [de]
+	inc de
+	cp [hl]
+	jr z, .same
+	inc b
+.same
+	ld [hli], a
+	cp '@'
+	jr z, .done
+	dec c
+	jr nz, .loop
+	; always end the copy
+	dec hl
+	ld [hl], '@'
+.done
+	ld a, b
+	and a
+	ret
+
+DrawHUDName:
+; Draw string de, a pixels to the right of its first cell, and wait until neither name is being
+; drawn on screen. Return the tiles in de.
+	ld b, a
+	ld a, [wNarrowTextEnabled]
+	push af ; this can be in the middle of a message
+	push bc
+	ld c, HUD_NAME_CELLS
+	hlcoord 1, 0 ; only tells lines apart
+	call EnableNarrowCells
+	pop bc
+	ld a, b
+	ld [wNarrowCellX], a
+	rst PlaceString
+	pop af
+	ld [wNarrowTextEnabled], a
+	ld de, wNarrowCellTiles
+	ldh a, [rLCDC]
+	bit B_LCDC_ENABLE, a
+	ret z
+	; The tiles take less than 24 lines.
+.wait
+	ldh a, [rLY]
+	sub 8 * TILE_WIDTH
+	cp $88 - 24 - 8 * TILE_WIDTH
+	jr nc, .wait
+	ret
+
 PlacePartyMonHP::
 ; Print the HP and max HP at de, which are both big-endian, for party slot a.
 ; The string buffers can have a name for the message that comes next.
