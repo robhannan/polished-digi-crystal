@@ -1,6 +1,6 @@
 NAME := polishedcrystal
 MODIFIERS :=
-VERSION := 3.3.0
+VERSION := 0.0.1
 AUTHOR := GalacticNexus
 
 ROM_NAME = $(NAME)$(MODIFIERS)-$(VERSION)
@@ -12,7 +12,7 @@ ROMVERSION := 0x33
 
 FILLER := 0xff
 
-COPYRIGHT = @$(shell test -e .git && TZ=UTC0 git log -1 --no-show-signature --format=%cd --date=format-local:%Y HEAD 2>/dev/null || date '+%Y') $(AUTHOR) v$(VERSION)
+COPYRIGHT = @$(shell test -e .git && TZ=UTC0 git log -1 --no-show-signature --format=%cd --date=format-local:%Y HEAD 2>/dev/null || date '+%Y') $(AUTHOR) $(VERSION)
 
 ifneq ($(wildcard rgbds/.*),)
 RGBDS ?= rgbds/

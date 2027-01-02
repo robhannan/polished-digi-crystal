@@ -129,7 +129,7 @@ To build the game:
 make
 ```
 
-This makes `polishedcrystal-3.3.0.gbc`, which still has the name of the game it is based on. Open it in an emulator.
+This makes `polishedcrystal-0.0.1.gbc`, which still has the name of the game it is based on. Open it in an emulator.
 
 To build other versions:
 
