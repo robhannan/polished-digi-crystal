@@ -95,6 +95,7 @@ DEF NARROW_ROOM_TILE   EQU $8b ; to $bc
 	const MENU_TILES_SCREEN    ; over the party or the bag
 	const MENU_TILES_PARTY     ; over the party, right after one of those
 	const MENU_TILES_BILLS_PC  ; over the boxes
+	const MENU_TILES_DECO      ; over a list of decorations
 ; The same entries are still on screen, but not in those tiles anymore.
 DEF MENU_TILES_ONLY_F EQU 7
 DEF NUM_MENU_TILE_SETS EQU const_value - 1
@@ -148,6 +149,8 @@ DEF CALLER_CLASS_CELLS EQU 9
 DEF DECO_LIST_CELLS  EQU 14
 DEF DECO_LIST_SLOTS  EQU 9 ; one more than on screen
 DEF DECO_LIST_TILE_0 EQU $40 ; to $4d. This one is in bank 0.
+DEF DECO_MENU_TILE   EQU $75 ; to $7e, for a menu on top of a list, in between its tiles
+DEF DECO_MENU_TILE_2 EQU $b8 ; to $bc
 
 ; For the names of registered items. There are no messages along with them.
 DEF REGISTERED_ITEM_TILE  EQU NARROW_TEXT_TILE ; to $ec

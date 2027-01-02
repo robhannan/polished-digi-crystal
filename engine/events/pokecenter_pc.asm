@@ -98,11 +98,14 @@ PokemonCenterPC_DrawTiles::
 	ld a, MENU_TILES_PC | 1 << MENU_TILES_ONLY_F
 	jr PC_DrawTiles
 
-PlayersPC_DrawTiles::
+PlayersPC_DrawEntries::
 	ld hl, PlayersPCMenuData
 	call CopyMenuHeader
 	ld a, MENU_TILES_PLAYER_PC | 1 << MENU_TILES_ONLY_F
-	call PC_DrawTiles
+	jr PC_DrawTiles
+
+PlayersPC_DrawTiles::
+	call PlayersPC_DrawEntries
 	; The other screen may have had text in the same place.
 	ld hl, PlayersPCAskWhatDoText
 	; fallthrough

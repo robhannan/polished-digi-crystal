@@ -361,7 +361,9 @@ PopulateDecoCategoryMenu:
 	call DrawVariableLengthMenuBox
 	call ShowNarrowMenu ; cover the entries that have the same tiles
 	call DoNthMenu
+	push af
 	call nc, DoDecorationAction2
+	call MenuBox
 	jr .close
 
 .beyond_eight
@@ -385,16 +387,32 @@ PopulateDecoCategoryMenu:
 	ld [wMenuScrollPosition], a
 	call ScrollingMenu
 	ld a, [wMenuJoypad]
-	cp 2
-	call nz, DoDecorationAction2
-.close
-	; The list shares tiles with the menus behind it, so take its names off the screen and
-	; draw those again.
+	sub PAD_B
+	jr z, .canceled
+	call DoDecorationAction2
+	ld hl, .ScrollingMenuHeader
+	call CopyMenuHeader
+	xor a
+	jr .clear_list
+
+.canceled
+	scf
+.clear_list
+	push af
 	call ClearWholeMenuBox
+.close
+	; The list shares tiles with the menus behind it, so its names have to go off the
+	; screen before those get drawn again.
 	call ShowNarrowMenu
 	ld a, 1 ; the PC in this room
 	ld [wWhichIndexSet], a
-	farcall PlayersPC_DrawTiles
+	pop af ; carry if there hasn't been a message
+	ld hl, PlayersPC_DrawEntries
+	jr c, .got_function
+	ld hl, PlayersPC_DrawTiles
+.got_function
+	ld a, BANK(PlayersPC_DrawTiles)
+	call FarCall_hl
 	jmp ExitMenu
 
 .empty
@@ -434,6 +452,7 @@ PopulateDecoCategoryMenu:
 
 .ShowNames:
 	; One of the names has tiles in another bank, so attributes change with every step.
+	call Place2DMenuCursor
 	jmp ShowNarrowMenu
 
 GetDecorationData:
@@ -873,7 +892,7 @@ WhichSidePutAwayText:
 DecoAction_AskWhichSide:
 	call MenuTextbox
 	ld hl, WhichSideMenuHeader
-	ld a, MENU_TILES_MAP
+	ld a, MENU_TILES_DECO
 	ld [wMenuTileSet], a
 	call GetMenu2
 	call ExitMenu

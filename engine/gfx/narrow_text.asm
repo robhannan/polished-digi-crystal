@@ -1432,6 +1432,7 @@ NarrowMenuTiles:
 	db NARROW_SCREEN_TILE, 61, 0, 0
 	db NARROW_PARTY_TILE,  11, 0, 0
 	db BOX_MENU_TILE,      24, BOX_MENU_TILE_2, 22
+	db DECO_MENU_TILE,     10, DECO_MENU_TILE_2, 5
 	assert_table_length NUM_MENU_TILE_SETS
 
 PlaceCenteredLabel::
