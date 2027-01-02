@@ -106,9 +106,25 @@ PlayersPC_DrawEntries::
 
 PlayersPC_DrawTiles::
 	call PlayersPC_DrawEntries
-	; The other screen may have had text in the same place.
+	; The other screen may have had text in the same place. This isn't on its own yet, so
+	; don't show it before the menus are.
+	ld a, [wOptions1]
+	push af
+	set NO_TEXT_SCROLL, a
+	ld [wOptions1], a
+	call ClearSpeechBox
+	farcall _StartNarrowText
+	ld a, TRUE
+	ld [wNarrowTextEnabled], a
 	ld hl, PlayersPCAskWhatDoText
-	; fallthrough
+	bccoord TEXTBOX_INNERX, TEXTBOX_INNERY
+	call PlaceWholeStringInBoxAtOnce
+	xor a
+	ld [wNarrowTextEnabled], a
+	ld [wNarrowTextHidden], a
+	pop af
+	ld [wOptions1], a
+	ret
 
 PC_PrintQuestion:
 	ld a, [wOptions1]

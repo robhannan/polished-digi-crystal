@@ -4038,8 +4038,88 @@ def decorations(game):
 	return 'Which side do you want to put it on?', 'Set up the Koromon Doll.', 'Put away the Koromon Doll.'
 
 
+def contest_boxes(game):
+	"""The box of a contest behind the start menu, two Digimon side by side, and the coins at a card game."""
+	longest = LONG_SPECIES
+	flags = game.get('wStatusFlags2')
+	game.add('NYOKOMON', 12, ['GROWL'])
+	# Comparing the one that was caught with the one before. A battle loads the digits for this, which the
+	# sign with the name of a place replaces, so there's no warp before it.
+	game.names['Kimeramon'] = longest
+	game.poke('wContestMonSpecies', MONS['KIMERAMON'] & 255)
+	game.poke('wContestMonForm', 1)
+	game.poke('wContestMonLevel', 13)
+	game.poke('wContestMonMaxHP', 0, 42)
+	game.poke('wEnemyMonLevel', 100)
+	game.poke('wEnemyMonMaxHP', 1, 42)
+	game.poke('wEnemyMonNickname', *encode('Angewomon@'))
+	game.script(('callasm', game.sym['DisplayCaughtContestMonStats']))
+	game.mash('Switch', what='the question')
+	game.tick(40)
+	expect_rows(game, 'both Digimon', [(0, 'Stock Digimon'), (2, longest), (4, 'Health'), (6, 'This Digimon'), (8, 'Angewomon'), (10, 'Health')])
+	pixels = game.still_map()
+	for top, text in (24, '13'), (32, ' 42'), (72, '100'), (80, '298'):
+		shown = numpy.packbits(pixels[top:top + 8, 88:112, 1] < 100, axis=0, bitorder='little').tobytes()
+		if text not in game.fonts.string(game.fonts.read_fixed(shown), False):
+			game.record.error('wrong number', f'{game.fonts.string(game.fonts.read_fixed(shown), False)!r} instead of {text!r}', game.boy.screen.image)
+	game.wait(game.ended)
+	game.names.clear()
+
+	game.go('NATIONAL_PARK_BUG_CONTEST', 10, 40)
+	game.script(('callasm', game.sym['StartBugContestTimer']))
+	game.wait(game.ended)
+	game.set('wStatusFlags2', flags | 4)
+	game.poke('wParkBallsRemaining', 17)
+	for mon, rows in (0, [(1, 'Caught', 'None'), (5, 'Balls')]), (MONS['KIMERAMON'], [(1, 'Caught', 'Kimeramon'), (3, 'Level'), (5, 'Balls')]):
+		game.poke('wContestMon', mon & 255)
+		game.poke('wContestMonSpecies', mon & 255)
+		game.poke('wContestMonForm', 1)
+		game.poke('wContestMonLevel', 13)
+		game.press('start', after=60)
+		expect_rows(game, 'the box of the contest', rows)
+		game.check_rows(['Balls +17'] + ['Level +13'] * (mon > 0))
+		looks = game.menu_looks()
+		game.choose('Quit')
+		game.mash(lambda: game.cursor_at('Yes') or game.cursor_at('No'), what='the question')
+		expect_rows(game, 'below the question', rows)
+		game.press('b', after=60)
+		if not game.cursor_at('Quit'):
+			raise Failure('the menu is gone')
+		game.press('b', after=60)
+		game.press('start', after=60)
+		if [row[:10] for row in game.menu_looks()] != [row[:10] for row in looks]:
+			game.record.error('missing', f'the box of the contest is not the same: {game.menu_looks()}', game.boy.screen.image)
+		game.press('b', after=60)
+	game.set('wStatusFlags2', flags)
+	game.go('PLAYERS_HOUSE_2F', *game.home)
+
+	# Card Flip has the label in bank 0, through every step of a round.
+	game.poke('wCoins', 1, 2)
+	game.poke('wKeyItems', ITEMS['COIN_CASE'], 0)
+	game.script('opentext', game.special('Special_CardFlip'), 'closetext')
+	game.wait(lambda: game.cursor_at('Yes'), what='the card game')
+	game.tick(30)
+	shown = 0
+	for button in 'aaaaaa':
+		game.hit(button)
+		for _ in range(120):
+			game.tick()
+			label = read_at(game, 128, 72, 24)
+			# A new message goes over the whole box, until the coins are back.
+			if label != 'Coin' and (label or (game.boy.screen.ndarray[128:136, 72:144, 1] < 100).any()):
+				game.record.error('wrong text', f'{label!r} beside the coins', game.boy.screen.image)
+			shown += label == 'Coin'
+	if shown < 400:
+		game.record.error('missing', f'the coins were only there for {shown} frames', game.boy.screen.image)
+	game.snap('cards')
+	game.mash(lambda: game.cursor_at('Yes'), what='another round')
+	game.press('down', 'a')
+	game.mash(game.ended)
+	return 'Play with three coins?', 'Choose a card.'
+
+
 SCENARIOS = [intro, speeds, paragraphs, sign, yes_no, mart, items, phone, pokegear, pc, save, start_menu, short_start_menu, script_menus, pc_menus, submenus, yes_no_screens, egg, bag, digimentals, crests, lists, long_lists, item_pc, long_item_pc, mailbox, main_menu, options, initial_options, reset_clock, clock, card, naming, cases, apricorns, fruit_trees, moves, signature_moves, party, long_party, summary, summary_pages, summary_elsewhere, move_screens, wild, win, faint, trainer, command_menus, tutorial, large_pictures, picture,
-	center, screens, box_details, box_menus, box_moves, small_boxes, decorations]
+	center, screens, box_details, box_menus, box_moves, small_boxes, decorations, contest_boxes]
 
 
 def run(game, scenario, delay=0):
