@@ -185,6 +185,21 @@ def check_signature_moves(roster):
 	return len(rows)
 
 
+def check_signature_animations():
+	"""Signature animations load the graphics of all the objects that they use."""
+	objects = re.findall(r'^\tconst (ANIM_OBJ_\w+)', read('constants/battle_anim_constants.asm'), re.M)
+	graphics = dict(zip(objects, re.findall(r'^\tbattleanimobj .*?\b(ANIM_GFX_\w+)', read('data/battle_anims/objects.asm'), re.M)))
+	parts = dict(re.findall(r'^(BattleAnim\w+):\n(.*?)(?=^BattleAnim\w+:|\Z)', read('data/moves/signature_animations.asm'), re.M | re.S))
+	def used(name):
+		found = set(re.findall(r'^\tanim_obj (\w+)', parts[name], re.M))
+		return found.union(*(used(part) for part in re.findall(r'^\tanim_(?:call|jump) (\w+)', parts[name], re.M)))
+	for name in parts:
+		if not name.startswith('BattleAnimSub_'):
+			loaded = re.findall(r'ANIM_GFX_\w+', parts[name])
+			for item in sorted(used(name)):
+				check(graphics[item] in loaded, f'signature_animations.asm: {name} uses {item} without loading {graphics[item]}')
+
+
 def check_art():
 	for path in tracked('gfx/pokemon'):
 		if path.endswith('/back.png'):
@@ -210,6 +225,7 @@ if __name__ == '__main__':
 	check_stages(roster, species)
 	check_evo_texts()
 	signatures = check_signature_moves(roster)
+	check_signature_animations()
 	check_art()
 	for problem in problems:
 		print(problem)

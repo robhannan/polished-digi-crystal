@@ -237,7 +237,7 @@ BattleAnim_SupremeCannon:
 BattleAnim_HandOfFate:
 ; Light gathers in the fist and shoots out as a beam
 	anim_setobjpal PAL_BATTLE_OB_GRAY, PAL_BTLCUSTOM_YELLOW
-	anim_3gfx ANIM_GFX_BEAM, ANIM_GFX_GLOW, ANIM_GFX_HIT_2
+	anim_3gfx ANIM_GFX_BEAM, ANIM_GFX_GLOW, ANIM_GFX_HIT
 	anim_bgp $1b
 	anim_sound 0, 1, SFX_MOONLIGHT
 .loop
