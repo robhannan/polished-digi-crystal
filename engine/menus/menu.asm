@@ -5,7 +5,19 @@ _2DMenu_::
 
 	call Draw2DMenu
 	call UpdateSprites
+	ld a, [wBattleMode]
+	and a
+	jr nz, .battle
 	call ApplyTilemap
+	jr .shown
+
+.battle
+	; The words of the battle menu need their attributes at once. It only covers the message
+	; box, which is faster to copy than the whole screen.
+	farcall CopyTextboxAtOnce
+	ld a, TRANSFER_TILEMAP
+	ldh [hBGMapMode], a
+.shown
 
 	call Init2DMenuCursorPosition
 	call DoMenuJoypadLoop

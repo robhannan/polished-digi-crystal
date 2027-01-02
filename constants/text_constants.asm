@@ -138,6 +138,25 @@ DEF PARTY_LIST_LABEL_TILE EQU $80 ; to $b0
 DEF NARROW_SCREEN_TILE    EQU $80 ; to $bc
 DEF NARROW_PARTY_TILE     EQU $f5 ; to $ff
 
+; For both options menus. Every option keeps its own tiles, so they only have to be drawn
+; when the menu opens, or when a value changes. Names are in bank 1, and have the same
+; number of cells on every row. Values are in bank 0, so that some can use the regular font.
+DEF OPTIONS_NAME_X              EQU 2
+DEF OPTIONS_NAME_TILE           EQU $00 ; to $7d
+DEF OPTIONS_NAME_CELLS          EQU 9
+DEF OPTIONS_VALUE_X             EQU 12
+DEF OPTIONS_VALUE_TILE          EQU $03 ; to $43
+DEF OPTIONS_VALUE_CELLS         EQU 5
+DEF INITIAL_OPTIONS_NAME_TILE_2 EQU $78 ; where names go on at $80, to $97
+DEF INITIAL_OPTIONS_NAME_CELLS  EQU 12
+DEF INITIAL_OPTIONS_VALUE_X     EQU 15
+DEF INITIAL_OPTIONS_VALUE_CELLS EQU 3
+
+; For choosing an action in battle. These are above the lines of messages, so nothing else
+; uses them while pictures move and messages are printed.
+DEF BATTLE_MENU_TILE  EQU NARROW_PIC_TEXT_TILE + TEXTBOX_INNERW * 2 ; to $ff
+DEF BATTLE_MENU_TILES EQU $100 - BATTLE_MENU_TILE
+
 ; Kinds of names in wNarrowListNames
 	const_def
 	const NARROW_LIST_ITEM

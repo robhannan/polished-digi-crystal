@@ -101,9 +101,20 @@ EvolutionAnimation:
 	inc a ; $6d
 	ldcoord_a 10, 9
 
+	; Names in the party are in bank 1, but the spotlight isn't.
+	hlcoord 0, 0, wAttrmap
+	ld bc, SCREEN_WIDTH * TEXTBOX_Y
+.bank_loop
+	res B_BG_BANK1, [hl]
+	inc hl
+	dec bc
+	ld a, b
+	or c
+	jr nz, .bank_loop
+
 	xor a
 	ld [wLowHealthAlarm], a
-	call ApplyTilemapInVBlank
+	call ShowNarrowMenu
 	xor a
 	assert NO_BG_MAP_TRANSFER == 0
 	ldh [hBGMapMode], a

@@ -253,10 +253,11 @@ CopyTilemapInHBlank:
 
 CopyTextboxAttributesInHBlank:
 ; Copy the attributes of b rows from the top one inside the message box.
-	ld a, 1
-	ldh [rVBK], a
 	hlcoord 0, TEXTBOX_INNERY - 1, wAttrmap
 	ld de, TILEMAP_WIDTH * (TEXTBOX_INNERY - 1)
+.Copy:
+	ld a, 1
+	ldh [rVBK], a
 	call CopyTilemapInHBlank
 	xor a
 	ldh [rVBK], a
@@ -290,6 +291,29 @@ CopyTextboxRowsAtOnce::
 	hlcoord 0, TEXTBOX_INNERY - 1
 	ld de, TILEMAP_WIDTH * (TEXTBOX_INNERY - 1)
 	ld b, TEXTBOX_INNERH + 1
+	call CopyTilemapInHBlank
+	reti
+
+CopyTextboxAtOnce::
+; Do the same with the whole box, including its top border.
+	xor a
+	assert NO_BG_MAP_TRANSFER == 0
+	ldh [hBGMapMode], a
+.wait
+	ldh a, [rLY]
+	cp SCREEN_HEIGHT_PX
+	jr nc, .go
+	cp (TEXTBOX_Y - 4) * TILE_WIDTH
+	jr nc, .wait
+.go
+	di
+	hlcoord 0, TEXTBOX_Y, wAttrmap
+	ld de, TILEMAP_WIDTH * TEXTBOX_Y
+	ld b, TEXTBOX_HEIGHT
+	call CopyTextboxAttributesInHBlank.Copy
+	hlcoord 0, TEXTBOX_Y
+	ld de, TILEMAP_WIDTH * TEXTBOX_Y
+	ld b, TEXTBOX_HEIGHT
 	call CopyTilemapInHBlank
 	reti
 

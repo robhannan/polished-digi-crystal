@@ -27,9 +27,7 @@ OptionsMenu:
 	assert NO_BG_MAP_TRANSFER == 0
 	ldh [hBGMapMode], a
 
-	call InitScrollingMenu
-
-	xor a ; FALSE
+	assert FALSE == 0
 	ld [wOptionsMenuIsInitial], a
 	call OptionsShared_RunLoop
 
@@ -74,7 +72,7 @@ MenuDataHeader_Options:
 
 .MenuData2:
 	db SCROLLINGMENU_CALL_FUNCTION1_CANCEL | SCROLLINGMENU_ENABLE_LEFT | SCROLLINGMENU_ENABLE_RIGHT | SCROLLINGMENU_DISPLAY_ARROWS | SCROLLINGMENU_ENABLE_FUNCTION3 | SCROLLINGMENU_ENABLE_START ; flags
-	db 5, OPTIONS_SHARED_VALUE_OFFSET ; rows, columns
+	db OPTIONS_MENU_ROWS, OPTIONS_VALUE_X - OPTIONS_NAME_X ; rows, columns
 	db SCROLLINGMENU_ITEMS_NORMAL ; horizontal spacing
 	dba OptionsMenuItems ; text pointer
 	dba OptionsShared_PlaceOptionName
@@ -151,11 +149,11 @@ Options_TextSpeed:
 	assert_table_length TEXT_DELAY_MASK >> TZCOUNT(TEXT_DELAY_MASK) + 1
 
 .Slow:
-	db "Slow   @"
+	db "Slow@"
 .Medium:
-	db "Medium @"
+	db "Medium@"
 .Fast:
-	db "Fast   @"
+	db "Fast@"
 .Instant:
 	db "Instant@"
 
@@ -224,9 +222,9 @@ Options_BattleStyle:
 	jmp OptionsShared_PlaceStringAtValueCoord
 
 .Set:
-	db "Set    @"
+	db "Set@"
 .Switch:
-	db "Switch @"
+	db "Switch@"
 .Predict:
 	db "Predict@"
 
@@ -273,11 +271,11 @@ Options_Nicknames:
 	jmp OptionsShared_PlaceStringAtValueCoord
 
 .Ask:
-	db "Ask   @"
+	db "Ask@"
 .Always:
 	db "Always@"
 .Never:
-	db "Never @"
+	db "Never@"
 
 Options_RunningShoes:
 	ld hl, wOptions2
@@ -305,7 +303,7 @@ Options_RunningShoes:
 OffString:
 	db "Off@"
 OnString:
-	db "On @"
+	db "On@"
 
 Options_Frame:
 	ld hl, wTextboxFrame
@@ -369,7 +367,7 @@ Options_Sound:
 	jmp OptionsShared_PlaceStringAtValueCoord
 
 .Mono:
-	db "Mono  @"
+	db "Mono@"
 .Stereo:
 	db "Stereo@"
 
@@ -427,7 +425,7 @@ Options_PokedexUnits:
 .Imperial:
 	db "Imperial@"
 .Metric:
-	db "Metric  @"
+	db "Metric@"
 
 Options_TextAutoscroll:
 	ldh a, [hJoyPressed]
@@ -471,11 +469,11 @@ endr
 	assert_table_length (AUTOSCROLL_MASK >> TZCOUNT(AUTOSCROLL_MASK)) + 1
 
 .None:
-	db "None  @"
+	db "None@"
 .Start:
-	db "Start @"
+	db "Start@"
 .B:
-	db "B     @"
+	db "B@"
 .AorB:
 	db "A or B@"
 
@@ -559,7 +557,8 @@ Options_Typeface:
 	ld a, [hli]
 	ld d, [hl]
 	ld e, a
-	jmp OptionsShared_PlaceStringAtValueCoord
+	; This shows what the font looks like.
+	jmp OptionsShared_PlaceRegularStringAtValueCoord
 
 .Strings:
 	table_width 2

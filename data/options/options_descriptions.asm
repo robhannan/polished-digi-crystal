@@ -16,99 +16,80 @@ OptionsDescriptions:
 	assert_table_length NUM_OPTIONS
 
 .TextSpeed:
-	text "How fast text is"
-	line "displayed."
+	text "How fast text is displayed."
 	prompt
 
 .TextAutoscroll:
-	text "Auto-advance text"
-	line "by holding down"
-	cont "some button(s)."
+	text "Auto-advance text by holding"
+	line "down some button(s)."
 	prompt
 
 .Frame:
-	text "The frame around"
-	line "most text boxes."
+	text "The frame around most text"
+	line "boxes."
 	prompt
 
 .Typeface:
-	text "The font used for"
-	line "ordinary text."
+	text "The font used for ordinary text."
 	prompt
 
 .Keyboard:
-	text "The keyboard lay-"
-	line "out for entering"
-	cont "names and mail."
+	text "The keyboard layout for"
+	line "entering names and mail."
 	prompt
 
 .Sound:
-	text "Audio output:"
-	line "mono (one channel)"
-
-	para "or stereo (two,"
-	line "left and right)."
+	text "Audio output: mono (one channel)"
+	line "or stereo (two, left and right)."
 	prompt
 
 .BattleEffects:
-	text "Move and status"
-	line "animations."
+	text "Move and status animations."
 	prompt
 
 .BattleStyle:
-	text "After you KO an"
-	line "opponent:"
+	text "After you KO an opponent:"
 
-	para "Set: just sends"
-	line "out the next foe."
+	para "Set: just sends out the next"
+	line "foe."
 
-	para "Switch: tells you"
-	line "the next foe, then"
-	cont "lets you switch."
+	para "Switch: tells you the next foe,"
+	line "then lets you switch."
 
-	para "Predict: lets you"
-	line "switch without"
-	cont "naming the foe."
+	para "Predict: lets you switch without"
+	line "naming the foe."
 	prompt
 
 .Nicknames:
-	text "Whether to give"
-	line "nicknames to new"
-	cont "#mon."
+	text "Whether to give nicknames to"
+	line "new #mon."
 	prompt
 
 .RunningShoes:
-	text "Hold B to run if"
-	line "Running Shoes are"
-
-	para "Off, or to walk"
-	line "if they are On."
+	text "Hold B to run if Running Shoes"
+	line "are Off, or to walk if they are"
+	cont "On."
 	prompt
 
 .TurningSpeed:
-	text "How fast you can"
-	line "change direction"
-	cont "in the overworld."
+	text "How fast you can change"
+	line "direction in the overworld."
 	prompt
 
 .ClockFormat:
-	text "The clock display"
-	line "format:"
-	cont "12-hour has AM/PM."
+	text "The clock display format:"
+	line "12-hour has AM/PM."
 	prompt
 
 .PokedexUnits:
-	text "Digivice height"
-	line "and weight units:"
+	text "Digivice height and weight units:"
 
-	para "Imperial: feet,"
-	line "inches and pounds."
+	para "Imperial: feet, inches and"
+	line "pounds."
 
-	para "Metric: meters"
-	line "and kilograms."
+	para "Metric: meters and kilograms."
 	prompt
 
 OptionsDoneDescription:
-	text "Save options and"
-	line "exit the menu."
+	text "Save options and exit the menu."
 	prompt
