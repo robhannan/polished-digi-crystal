@@ -559,8 +559,7 @@ TryToEvolve:
 	; The new picture's animation frames can reach the usual line tiles.
 	ld a, NARROW_PIC_TEXT_TILE
 	ld [wNarrowTextTile], a
-	ld hl, EvolvingTexts
-	call PrintEvolutionText
+	call PrintDigivolveToText
 
 	ld c, 50
 	call DelayFrames
@@ -585,9 +584,6 @@ TryToEvolve:
 	pop af
 	ret c
 
-	ld hl, CongratulationsTexts
-	call PrintEvolutionText
-
 	ld hl, wEvolutionNewSpecies
 	ld a, [hli]
 	ld [wCurSpecies], a
@@ -600,13 +596,8 @@ TryToEvolve:
 	ld [wNamedObjectIndex+1], a
 
 	call GetPokemonName
-	ld hl, Text_EvolvedIntoPKMN
-	ld a, [wEvolutionPartnerCount]
-	and a
-	jr z, .got_evolved_text
-	ld hl, Text_DNADigivolvedIntoPKMN
-.got_evolved_text
-	call PrintTextboxText
+	ld hl, Text_DigivolvedPKMN
+	call PrintText
 
 	ld e, MUSIC_NONE
 	call PlayMusic
@@ -763,6 +754,20 @@ CancelEvolution:
 	call PrintEvolutionText
 	jmp ClearTileMap
 
+PrintDigivolveToText:
+; Digimentals make it an Armor Digivolution, and crests a Warp Digivolution.
+	ld hl, DigivolveToTexts
+	ld a, [wForceEvolution]
+	cp EVOLVE_ITEM
+	jr nz, PrintEvolutionText
+	ld a, [wCurKeyItem]
+	cp CRESTS_START
+	ld hl, Text_ArmorDigivolveTo
+	jr c, .got_text
+	ld hl, Text_WarpDigivolveTo
+.got_text
+	jmp PrintText
+
 PrintEvolutionText:
 ; Print one of the three texts at hl: for an ordinary evolution, or for a DNA
 ; Digivolution with one partner, or with several.
@@ -789,14 +794,10 @@ PrintEvolutionText:
 	ld l, a
 	jmp PrintText
 
-EvolvingTexts:
-	dw Text_WhatEvolving
-	dw Text_WhatDNADigivolving
-	dw Text_WhatSeveralDNADigivolving
-CongratulationsTexts:
-	dw Text_CongratulationsYourPokemon
-	dw Text_CongratulationsDNAPartner
-	dw Text_CongratulationsDNASeveral
+DigivolveToTexts:
+	dw Text_DigivolveTo
+	dw Text_DNADigivolveTo
+	dw Text_SeveralDNADigivolveTo
 StoppedEvolvingTexts:
 	dw Text_StoppedEvolving
 	dw Text_StoppedDNADigivolving
@@ -807,39 +808,34 @@ IsMonHoldingEverstone:
 	cp EVERSTONE
 	ret
 
-Text_CongratulationsYourPokemon:
-	; Congratulations! Your @ @
-	text_farend _CongratulationsYourPokemonText
-Text_EvolvedIntoPKMN:
-	; evolved into @ !
-	text_farend _EvolvedIntoText
+Text_DigivolveTo:
+	; @ digivolve to...
+	text_farend _DigivolveToText
+Text_DNADigivolveTo:
+	; @ and @ DNA digivolve to...
+	text_farend _DNADigivolveToText
+Text_SeveralDNADigivolveTo:
+	; @ and the others DNA digivolve to...
+	text_farend _DNADigivolveToSeveralText
+Text_ArmorDigivolveTo:
+	; @ armor digivolve to...
+	text_farend _ArmorDigivolveToText
+Text_WarpDigivolveTo:
+	; @ warp digivolve to...
+	text_farend _WarpDigivolveToText
+Text_DigivolvedPKMN:
+	; @ !
+	text_farend _DigivolvedText
 Text_StoppedEvolving:
 	; Huh? @ stopped evolving!
 	text_farend _StoppedEvolvingText
-Text_WhatEvolving:
-	; What? @ is evolving!
-	text_farend _EvolvingText
-Text_WhatDNADigivolving:
-	; What? @ and @ are DNA Digivolving!
-	text_farend _DNADigivolvingText
-Text_WhatSeveralDNADigivolving:
-	; What? @ and the others are DNA Digivolving!
-	text_farend _DNADigivolvingSeveralText
-Text_CongratulationsDNAPartner:
-	; Congratulations! Your @ and @
-	text_farend _CongratulationsDNAPartnerText
-Text_CongratulationsDNASeveral:
-	; Congratulations! Your @ and the others
-	text_farend _CongratulationsDNASeveralText
-Text_DNADigivolvedIntoPKMN:
-	; DNA Digivolved into @ !
-	text_farend _DNADigivolvedIntoText
 Text_StoppedDNADigivolving:
 	; Huh? @ and @ stopped DNA Digivolving!
 	text_farend _StoppedDNADigivolvingText
 Text_StoppedSeveralDNADigivolving:
 	; Huh? @ and the others stopped DNA Digivolving!
 	text_farend _StoppedDNADigivolvingSeveralText
+
 LearnEvolutionMove:
 	; c = species
 	ld a, [wTempSpecies]

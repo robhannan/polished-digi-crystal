@@ -3186,17 +3186,8 @@ _FoundWingsText::
 	text "."
 	done
 
-SECTION "_CongratulationsYourPokemonText", ROMX
-_CongratulationsYourPokemonText::
-	text "Congratulations!"
-	line "Your "
-	text_ram wStringBuffer2
-	text_end
-
-SECTION "_EvolvedIntoText", ROMX
-_EvolvedIntoText::
-	para "Digivolved into"
-	wrap ""
+SECTION "_DigivolvedText", ROMX
+_DigivolvedText::
 	text_ram wStringBuffer1
 	text "!"
 	done
@@ -3208,11 +3199,22 @@ _StoppedEvolvingText::
 	wrap "stopped Digivolving!"
 	prompt
 
-SECTION "_EvolvingText", ROMX
-_EvolvingText::
-	text "What? "
+SECTION "_DigivolveToText", ROMX
+_DigivolveToText::
 	text_ram wStringBuffer2
-	wrap "is Digivolving!"
+	wrap "digivolve to…"
+	done
+
+SECTION "_ArmorDigivolveToText", ROMX
+_ArmorDigivolveToText::
+	text_ram wStringBuffer2
+	wrap "armor digivolve to…"
+	done
+
+SECTION "_WarpDigivolveToText", ROMX
+_WarpDigivolveToText::
+	text_ram wStringBuffer2
+	wrap "warp digivolve to…"
 	done
 
 SECTION "_MartHowManyText", ROMX
@@ -4189,51 +4191,21 @@ _DNADigivolveSeveralText::
 	text "?"
 	done
 
-SECTION "_DNADigivolvingText", ROMX
-_DNADigivolvingText::
-	text "What? "
+SECTION "_DNADigivolveToText", ROMX
+_DNADigivolveToText::
 	text_ram wStringBuffer2
 	text " and"
 	wrap ""
 	text_ram wStringBuffer1
-	text " are"
-	wrap "DNA Digivolving!"
+	wrap "DNA digivolve to…"
 	done
 
-SECTION "_DNADigivolvingSeveralText", ROMX
-_DNADigivolvingSeveralText::
-	text "What? "
-	text_ram wStringBuffer2
-	text " and"
-	wrap "the others are"
-	wrap "DNA Digivolving!"
-	done
-
-SECTION "_CongratulationsDNAPartnerText", ROMX
-_CongratulationsDNAPartnerText::
-	text "Congratulations!"
-	line "Your "
-	text_ram wStringBuffer2
-	text " and"
-	wrap ""
-	text_ram wStringBuffer1
-	text_end
-
-SECTION "_CongratulationsDNASeveralText", ROMX
-_CongratulationsDNASeveralText::
-	text "Congratulations!"
-	line "Your "
+SECTION "_DNADigivolveToSeveralText", ROMX
+_DNADigivolveToSeveralText::
 	text_ram wStringBuffer2
 	text " and"
 	wrap "the others"
-	text_end
-
-SECTION "_DNADigivolvedIntoText", ROMX
-_DNADigivolvedIntoText::
-	para "DNA Digivolved into"
-	wrap ""
-	text_ram wStringBuffer1
-	text "!"
+	wrap "DNA digivolve to…"
 	done
 
 SECTION "_StoppedDNADigivolvingText", ROMX
