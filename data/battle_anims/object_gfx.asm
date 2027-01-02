@@ -104,6 +104,10 @@ AnimObjGFX:
 	battleanimgfx  8, AnimObjBatGFX
 	battleanimgfx 21, AnimObjBoneMissileGFX
 	battleanimgfx 24, AnimObjScytheGFX
+	battleanimgfx  8, AnimObjLionGFX
+	battleanimgfx  8, AnimObjDarkFistGFX
+	battleanimgfx  8, AnimObjCherryBombGFX
+	battleanimgfx  8, AnimObjPoopGFX
 	battleanimgfx  1 ; ANIM_GFX_PLAYERHEAD
 	battleanimgfx  1 ; ANIM_GFX_ENEMYFEET
 	battleanimgfx 10, AnimObjPokeBallBGGFX

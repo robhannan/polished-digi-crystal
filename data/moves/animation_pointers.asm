@@ -304,6 +304,18 @@ endc
 	fardw BattleAnim_WebWrecker
 	fardw BattleAnim_ShadowScythe
 	fardw BattleAnim_DarknessZone
+	fardw BattleAnim_ElectricThread
+	fardw BattleAnim_DuoScissor
+	fardw BattleAnim_DimensionScissor
+	fardw BattleAnim_DarkSideAttack
+	fardw BattleAnim_BeastKingsFist
+	fardw BattleAnim_PummelWhack
+	fardw BattleAnim_CherryBomb
+	fardw BattleAnim_RockPunch
+	fardw BattleAnim_GatlingAttack
+	fardw BattleAnim_PoopToss
+	fardw BattleAnim_OxygenTorpedo
+	fardw BattleAnim_TerraTriAttack
 	farbank "Battle Animations"
 	assert_table_length ANIM_SLP
 	fardw BattleAnim_Slp

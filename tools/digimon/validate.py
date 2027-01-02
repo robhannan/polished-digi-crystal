@@ -173,6 +173,8 @@ def check_signature_moves(roster):
 	font = text_width.Font()
 	rows = re.findall(r'^\tsignature_move (\w+), +(\w+), +\w+, +"([^"]*)"', read('data/moves/signature_moves.asm'), re.M)
 	check(rows, 'signature_moves.asm: no moves found')
+	lines = len(re.findall(r'^\tsignature_move\b', read('data/moves/signature_moves.asm'), re.M))
+	check(len(rows) == lines, f'signature_moves.asm: only {len(rows)} of {lines} rows can be read')
 	for (species, move), count in Counter(row[:2] for row in rows).items():
 		check(count == 1, f'signature_moves.asm: {species} has {count} names for {move}')
 	for species, move, name in rows:

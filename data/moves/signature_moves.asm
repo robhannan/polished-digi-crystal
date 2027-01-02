@@ -172,4 +172,74 @@ SignatureMoves:
 	signature_move DIABOROMON, SHADOW_BALL,  ANIM_WEB_WRECKER,     "Web Wrecker"
 	signature_move ALGOMON,    DARK_PULSE,   DARK_PULSE,           "Terabyte Disaster"
 
+	; Other Rookies
+	signature_move MUSHROOMON, SPORE,        SPORE,                "Giggle Grenades"
+	signature_move KUNEMON,    SPARK,        ANIM_ELECTRIC_THREAD, "Electric Thread"
+	signature_move FANBEEMON,  POISON_JAB,   PIN_MISSILE,          "Gear Stinger"
+	signature_move GAZIMON,    PURSUIT,      DIG,                  "Pitfall"
+	signature_move HAGURUMON,  GYRO_BALL,    GYRO_BALL,            "Cog Crusher"
+	signature_move ELECMON,    SPARK,        THUNDERBOLT,          "Sparkling Thunder"
+	signature_move CANDLEMON,  EMBER,        EMBER,                "Lava Loogie"
+	signature_move FLORAMON,   SLEEP_POWDER, SLEEP_POWDER,         "Rain of Pollen"
+	signature_move GOBLIMON,   FEINT_ATTACK, MACH_PUNCH,           "Goblin Strike"
+	signature_move LALAMON,    RAZOR_LEAF,   SEED_BOMB,            "Seed Blast"
+	signature_move TAPIRMON,   PSYBEAM,      DREAM_EATER,          "Nightmare Syndrome"
+	signature_move CHUUMON,    BITE,         BITE,                 "Crunchy Munchy"
+	signature_move KUDAMON,    PSYBEAM,      DAZZLINGLEAM,         "Blinding Ray"
+	signature_move GOTSUMON,   ROCK_BLAST,   ROCK_BLAST,           "Angry Rock"
+	signature_move BETAMON,    SPARK,        THUNDERSHOCK,         "Electric Shock"
+	signature_move OTAMAMON,   BUBBLE_BEAM,  BUBBLE_BEAM,          "Lullaby Bubble"
+	signature_move CRABMON,    SLASH,        CUT,                  "Scissors Execution"
+	signature_move GIZAMON,    RAPID_SPIN,   RAPID_SPIN,           "Spiral Edge"
+	signature_move SWIMMON,    WATER_GUN,    WATER_GUN,            "Brine Pistol"
+	signature_move CORALMON,   WATER_GUN,    WATER_GUN,            "Coral Pressure"
+
+	; Porymon
+	signature_move WARPORYMON, TRI_ATTACK,   ANIM_TERRA_TRI_ATTACK, "Terra Tri-Attack"
+
+	; Insects
+	signature_move KUWAGAMON,  X_SCISSOR,    X_SCISSOR,            "Scissor Claw"
+	signature_move OKUWAMON,   X_SCISSOR,    ANIM_DUO_SCISSOR,     "Duo Scissor Claw"
+	signature_move GKUWAGAMON, X_SCISSOR,    ANIM_DIMENSION_SCISSOR, "Dimension Scissor"
+	signature_move WASPMON,    VOLT_SWITCH,  VOLT_SWITCH,          "Turbo Stinger"
+	signature_move HUNYBEEMON, POISON_JAB,   POISON_JAB,           "Honey Stinger"
+
+	; Dragons, beasts and plants
+	signature_move TYRANNOMON, DRAGON_CLAW,  DRAGON_CLAW,          "Slash Claw"
+	signature_move MTLTYRNMON, FLASH_CANNON, HYPER_BEAM,           "Nuclear Laser"
+	signature_move MEGADRAMON, DRAGON_PULSE, ANIM_DARK_SIDE_ATTACK, "Dark Side Attack"
+	signature_move LEOMON,     ROCK_SMASH,   ANIM_BEAST_KINGS_FIST, "Beast King's Fist"
+	signature_move SABRLEOMON, ROCK_SMASH,   FURY_STRIKES,         "Howling Crusher"
+	signature_move MERAMON,    FIRE_PUNCH,   FIRE_PUNCH,           "Burning Fist"
+	signature_move KIWIMON,    SEED_BOMB,    SEED_BOMB,            "Blast Shot"
+	signature_move OGREMON,    NIGHT_SLASH,  ANIM_PUMMEL_WHACK,    "Pummel Whack"
+	signature_move WOODMON,    MEGA_DRAIN,   MEGA_DRAIN,           "Branch Drain"
+	signature_move CHERRYMON,  SEED_BOMB,    ANIM_CHERRY_BOMB,     "Cherry Bomb"
+	signature_move BOARMON,    FLAMETHROWER, FLAMETHROWER,         "Nose Blaster"
+	signature_move MONOCROMON, ROCK_SLIDE,   FIRE_BLAST,           "Volcanic Strike"
+	signature_move TRICERAMON, IRON_HEAD,    MEGAHORN,             "Tri-Horn Attack"
+	signature_move FRIGIMON,   ICE_PUNCH,    ICE_PUNCH,            "Subzero Ice Punch"
+	signature_move GOLEMON,    ROCK_SLIDE,   ANIM_ROCK_PUNCH,      "Rock Punch"
+
+	; Machines and the undead
+	signature_move GUARDROMON, FLASH_CANNON, ANIM_MEGA_BARRAGE,    "Guardian Barrage"
+	signature_move ANDROMON,   FLASH_CANNON, ANIM_GATLING_ATTACK,  "Gatling Attack"
+	signature_move NUMEMON,    TOXIC,        ANIM_POOP_TOSS,       "Nume-Sludge"
+	signature_move SUKEMON,    POISON_JAB,   ANIM_POOP_TOSS,       "Poop Toss"
+	signature_move RAREMON,    POISON_JAB,   SLUDGE_BOMB,          "Breath of Decay"
+	signature_move MONZAEMON,  DIZZY_PUNCH,  ATTRACT,              "Hearts Attack"
+	signature_move WIZARDMON,  THUNDERBOLT,  THUNDERBOLT,          "Thunder Blaster"
+
+	; Water
+	signature_move SHELLMON,   WATER_PULSE,  HYDRO_PUMP,           "Hydro Blaster"
+	signature_move GEKOMON,    HYPER_VOICE,  HYPER_VOICE,          "Symphony Crusher"
+	signature_move SHGNGKOMON, HYPER_VOICE,  HYPER_VOICE,          "Musical Fist"
+	signature_move COELAMON,   IRON_HEAD,    PIN_MISSILE,          "Variable Darts"
+	signature_move SEADRAMON,  ICE_BEAM,     ICE_BEAM,             "Ice Blast"
+	signature_move MSEADRAMON, ICE_BEAM,     BLIZZARD,             "Mega Ice Blast"
+	signature_move WHAMON,     WATER_PULSE,  WATERFALL,            "Jet Arrow"
+	signature_move SUBMARIMON, WATER_PULSE,  ANIM_OXYGEN_TORPEDO,  "Oxygen Torpedo"
+	signature_move GESOMON,    OCTAZOOKA,    OCTAZOOKA,            "Deadly Shade"
+	signature_move MRNKIMERAM, AQUA_TAIL,    WHIRLPOOL,            "Poseidon Vortex"
+
 	db 0 ; end
