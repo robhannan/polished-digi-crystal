@@ -4167,26 +4167,31 @@ def contest_boxes(game):
 	longest = LONG_SPECIES
 	flags = game.get('wStatusFlags2')
 	game.add('NYOKOMON', 12, ['GROWL'])
-	# Comparing the one that was caught with the one before. A battle loads the digits for this, which the
-	# sign with the name of a place replaces, so there's no warp before it.
+	# Comparing the one that is caught with the one before.
 	game.names['Kimeramon'] = longest
 	game.poke('wContestMonSpecies', MONS['KIMERAMON'] & 255)
 	game.poke('wContestMonForm', 1)
 	game.poke('wContestMonLevel', 13)
 	game.poke('wContestMonMaxHP', 0, 42)
-	game.poke('wEnemyMonLevel', 100)
-	game.poke('wEnemyMonMaxHP', 1, 42)
-	game.poke('wEnemyMonNickname', *encode('Angewomon@'))
-	game.script(('callasm', game.sym['DisplayCaughtContestMonStats']))
+	game.set('wParkBallsRemaining', 20)
+	game.fight('ANGEWOMON', 100, ['GROWL'], 'BATTLETYPE_CONTEST')
+	game.commands('in the contest')
+	where = game.sym['wEnemyMonMaxHP'][1]
+	health = int.from_bytes(game.boy.memory[where:where + 2], 'big')
+	game.poke('wEnemyMonCatchRate', 255)
+	game.poke('wEnemyMonHP', 0, 1)
+	game.press('down', 'left')
+	game.press('a')
 	game.mash('Switch', what='the question')
 	game.tick(40)
 	expect_rows(game, 'both Digimon', [(0, 'Stock Digimon'), (2, longest), (4, 'Health'), (6, 'This Digimon'), (8, 'Angewomon'), (10, 'Health')])
 	pixels = game.still_map()
-	for top, text in (24, '13'), (32, ' 42'), (72, '100'), (80, '298'):
+	for top, text in (24, '13'), (32, ' 42'), (72, '100'), (80, f'{health:3}'):
 		shown = numpy.packbits(pixels[top:top + 8, 88:112, 1] < 100, axis=0, bitorder='little').tobytes()
 		if text not in game.fonts.string(game.fonts.read_fixed(shown), False):
 			game.record.error('wrong number', f'{game.fonts.string(game.fonts.read_fixed(shown), False)!r} instead of {text!r}', game.boy.screen.image)
-	game.wait(game.ended)
+	game.mash(game.ended)
+	game.tick(60)
 	game.names.clear()
 
 	game.names['Kimeramon'] = longest
