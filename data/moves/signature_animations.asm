@@ -655,16 +655,20 @@ BattleAnim_GrislyWing:
 	anim_ret
 
 BattleAnim_GroundZero:
-; One big living missile
+; A living missile with a green eye, which takes off in a cloud of smoke
 	anim_setobjpal PAL_BATTLE_OB_RED, PAL_BTLCUSTOM_FIRE
-	anim_2gfx ANIM_GFX_BONE_MISSILE, ANIM_GFX_EXPLOSION
+	anim_3gfx ANIM_GFX_BONE_MISSILE, ANIM_GFX_EXPLOSION, ANIM_GFX_SMOKE
 	anim_sound 0, 1, SFX_MEGA_PUNCH
-	anim_obj ANIM_OBJ_BONE_MISSILE, 56, 88, $0
-	anim_wait 24
+	anim_obj ANIM_OBJ_BONE_MISSILE_EYE, 60, 88, $0
+	anim_obj ANIM_OBJ_BONE_MISSILE, 60, 88, $0
+	anim_wait 40
 	anim_clearobjs
 	anim_sound 0, 1, SFX_HYDRO_PUMP
-	anim_obj ANIM_OBJ_BONE_MISSILE, 56, 88, $3
-	anim_wait 27
+	anim_bgeffect ANIM_BG_SHAKE_SCREEN_X, $18, $2, $0
+	anim_obj ANIM_OBJ_BONE_MISSILE_EYE, 60, 88, $2
+	anim_obj ANIM_OBJ_BONE_MISSILE, 60, 88, $2
+	anim_obj ANIM_OBJ_BALL_POOF, 44, 96, $10
+	anim_wait 34
 	anim_bgeffect ANIM_BG_FLASH_INVERTED, $0, $8, $4
 	anim_bgeffect ANIM_BG_SHAKE_SCREEN_X, $58, $4, $0
 	anim_call BattleAnimSub_Explosions

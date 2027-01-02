@@ -155,7 +155,6 @@ BattleAnimFrameData:
 	dw .Frameset_Feather ; 98
 	dw .Frameset_99 ; 99
 	dw .Frameset_9a ; 9a
-	dw .Frameset_9b ; 9b
 	dw .Frameset_Imp                     ; BATTLEANIMFRAMESET_IMP
 	dw .Frameset_ImpFlipped              ; BATTLEANIMFRAMESET_IMP_FLIPPED
 	dw .Frameset_Cherub                  ; BATTLEANIMFRAMESET_CHERUB
@@ -257,6 +256,7 @@ BattleAnimFrameData:
 	dw .Frameset_TwoPictures             ; BATTLEANIMFRAMESET_TWO_PICTURES
 	dw .Frameset_SpinningFeather         ; BATTLEANIMFRAMESET_SPINNING_FEATHER
 	dw .Frameset_BoneMissile            ; BATTLEANIMFRAMESET_BONE_MISSILE
+	dw .Frameset_BoneMissileEye         ; BATTLEANIMFRAMESET_BONE_MISSILE_EYE
 	dw .Frameset_Scythe                 ; BATTLEANIMFRAMESET_SCYTHE
 	assert_table_length NUM_BATTLEANIMFRAMESETS
 
@@ -1176,10 +1176,6 @@ BattleAnimFrameData:
 	battleoamframe BATTLEANIMOAMSET_B7, 32
 	battleoamend
 
-.Frameset_9b:
-	battleoamframe BATTLEANIMOAMSET_1B, 32
-	battleoamend
-
 .Frameset_Imp:
 	battleoamframe BATTLEANIMOAMSET_B8, 32
 	battleoamend
@@ -1790,6 +1786,10 @@ BattleAnimFrameData:
 
 .Frameset_BoneMissile:
 	battleoamframe BATTLEANIMOAMSET_BONE_MISSILE,  8
+	battleoamend
+
+.Frameset_BoneMissileEye:
+	battleoamframe BATTLEANIMOAMSET_BONE_MISSILE_EYE,  8
 	battleoamend
 
 .Frameset_Scythe:
