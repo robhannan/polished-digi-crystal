@@ -325,7 +325,8 @@ class Smoke(Game):
 		self.crashed, self.marks = [], []
 		self.tiles, self.attrs, self.box = [[]] * 18, [[]] * 18, False
 		self.commands_shown = -9  # the last frame with the command menu of a battle
-		self.breaks_free = False
+		self.breaks_free = self.only_damage = False
+		self.boy.hook_register(*self.sym['_CheckEffectChance'], self.side_effect, None)
 		bank, start = self.sym['GetPokeBallWobble.checkwobble']
 		compare = start + 4  # after ld b, [hl] and call Random
 		if self.boy.memory[bank, compare] != 0xb8:
@@ -357,7 +358,7 @@ class Smoke(Game):
 		state.seek(0)
 		self.boy.load_state(state)
 		self.cells, self.wrong_cells, self.rows = {}, {}, []
-		self.breaks_free = False
+		self.breaks_free = self.only_damage = False
 
 	def tick(self, frames=1):
 		for _ in range(frames):
@@ -917,6 +918,14 @@ class Smoke(Game):
 		"""Let the next balls shake three times before the Digimon gets out. Even the lowest rate catches some."""
 		self.poke('wEnemyMonCatchRate', 1)
 		self.breaks_free = True
+
+	def no_side_effects(self):
+		"""Keep the moves of the foe from freezing and the like, which could end a battle before our turn."""
+		self.only_damage = True
+
+	def side_effect(self, _):
+		if self.only_damage:
+			self.poke('wEnemyMoveStructEffectChance', 0)
 
 	def wobble(self, _):
 		if self.breaks_free:
@@ -2699,6 +2708,7 @@ def signature_moves(game):
 	game.press('b', after=150)
 	game.leave()
 
+	game.no_side_effects()
 	game.fight('MTLGARURMN', 40, ['ICE_BEAM'])
 	game.poke('wEnemyMonHP', 0, 1)
 	game.attack('Nova Blast')
