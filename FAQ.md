@@ -1,61 +1,47 @@
-
 # FAQ
 
-If you have a question about playing Polished Crystal, or think you've found a bug, please read this FAQ first.
-
-> At the time, I was asking really obvious questions like: "So 'wireless' means you're getting rid of the wires, right?"
->
-> — Tsunekazu Ishihara, "[Iwata Asks – Pokémon HeartGold Version & SoulSilver Version](https://www.nintendo.co.uk/Iwata-Asks/Iwata-Asks-Pokemon-HeartGold-Version-SoulSilver-Version/Iwata-Asks-Pokemon-HeartGold-Version-SoulSilver-Version/4-The-Power-of-Science-is-Staggering-/4-The-Power-of-Science-is-Staggering--226003.html)"
-
+If you have a question about playing Digimon Polished Crystal, or think you've found a bug, please read this first. The game is a work in progress, and the [plan](docs/digimon/PLAN.md) lists what is still missing.
 
 ### Contents
 
-* [Which file do I need to play?](#which-file-do-i-need-to-play)
+* [Where can I download the game?](#where-can-i-download-the-game)
+* [Does my old save work?](#does-my-old-save-work)
 * [Which emulator should I use?](#which-emulator-should-i-use)
 * [Are there cheat codes?](#are-there-cheat-codes)
-* [Is there documentation for all the {Pokémon, items, moves, etc}?](#is-there-documentation-for-all-the-pokémon-items-moves-etc)
+* [Is there documentation for all the Digimon, items and moves?](#is-there-documentation-for-all-the-digimon-items-and-moves)
 * [What are the options at the start of a new game?](#what-are-the-options-at-the-start-of-a-new-game)
 * [How can I change the current time?](#how-can-i-change-the-current-time)
-* [What happened to Nuzlocke Mode?](#what-happened-to-nuzlocke-mode)
 * [I don't recognize this move, what is it?](#i-dont-recognize-this-move-what-is-it)
-* [How do I evolve my Pokémon?](#how-do-i-evolve-my-pokémon)
-* [Where do I get the legendary Pokémon?](#where-do-i-get-the-legendary-pokémon)
+* [How do I digivolve my Digimon?](#how-do-i-digivolve-my-digimon)
+* [Where do I get the legendary Digimon?](#where-do-i-get-the-legendary-digimon)
 * [Where do I get this item?](#where-do-i-get-this-item)
-* [My Pokémon is a different color, is it shiny?](#my-pokémon-is-a-different-color-is-it-shiny)
-* [Why is shiny Gyarados gold? Is the red Gyarados shiny?](#why-is-shiny-gyarados-gold-is-the-red-gyarados-shiny)
+* [My Digimon is a different color, is it shiny?](#my-digimon-is-a-different-color-is-it-shiny)
 * [Where do I get Silver/Gold Leaves?](#where-do-i-get-silvergold-leaves)
 * [Where do I get this TM/HM?](#where-do-i-get-this-tmhm)
 * [What do blessings and photographs do?](#what-do-blessings-and-photographs-do)
 * [What is the Judge Machine?](#what-is-the-judge-machine)
 * [What are the "door-shaped grooves" in the Ruins of Alph and Route 47?](#what-are-the-door-shaped-grooves-in-the-ruins-of-alph-and-route-47)
-* [I don't like non-canon Pokémon types!](#i-dont-like-non-canon-pokémon-types)
-* [How can I switch from the faithful to the non-faithful version of the game?](#how-can-i-switch-from-the-faithful-to-the-non-faithful-version-of-the-game)
+* [What is different in the faithful version?](#what-is-different-in-the-faithful-version)
+* [How can I switch between the faithful and the regular version?](#how-can-i-switch-between-the-faithful-and-the-regular-version)
 
+### Where can I download the game?
 
-### Which file do I need to play?
+There is no release yet. Build the ROM with the [install guide](INSTALL.md). You only need the .gbc file to play.
 
-The [3.3.0 release](https://github.com/Rangi42/polishedcrystal/releases/tag/v3.3.0) provides .gbc files and .sym files. You only need a .gbc file to play; they're ROMs, not patches. I recommend playing `polishedcrystal-3.3.0.gbc`, or `polishedcrystal-faithful-3.3.0.gbc` if you want a more faithful canon experience, without changes to Pokémon base stats or types.
+Don't use the debug version for a normal playthrough. It is for testing: talk to your room's radio to unlock many things, and hold A+B to walk through walls.
 
-Don't download the debug ROMs; they're for beta testing, not start-to-finish playthroughs. If you're aware of this and you want to help test for bugs, get a debug ROM, talk to your room's radio to unlock many things, and hold A+B to walk through walls.
+### Does my old save work?
 
-The [2.2.0 release](https://github.com/Rangi42/polishedcrystal/releases/tag/v2.2.0) is not recommended for general play (it is very old, not supported for bugfixes and not the latest stable release). Only make use of this if you have an existing 2.x save and don't want to start over, since 2.x saves are not compatible with version 3.0.0 and above and cannot be patched.
-
-This is the ROM you should use for patching 2.2.0:
-
-* Pokémon - Crystal Version (UE) (V1.0) [C][!].gbc
-  (`md5: 9f2922b235a5eeb78d65594e82ef5dde`)
-
-It's identical to the one built by the [pokecrystal](https://github.com/pret/pokecrystal) project.
-
+Saves from Polished Crystal don't load. Updates to this game can also stop older saves from loading, while it is in development. The game then says that the save doesn't match its version, and you need to start a new one.
 
 ### Which emulator should I use?
 
-Not every emulator is compatible with Polished Crystal. With the exception of the Virtual Console emulator, we do not offer any support if an emulator has a bug that isn't reproducible on official hardware. As such, we recommend the following emulators to limit compatibility issues:
+Not every emulator is compatible with this game. These recommendations come from Polished Crystal, which has the same engine:
 
 #### PC:
 * [mGBA](https://mgba.io/) - most popular emulator, no known incompatiblities, can also conveniently play GBA games
 * [SameBoy](https://sameboy.github.io/) - one of the most accurate emulators, also has an iOS release
-* [BGB](https://bgb.bircd.org/) - Polished Crystal developers use this emulator, more accurate than mGBA, powerful debugger
+* [BGB](https://bgb.bircd.org/) - more accurate than mGBA, powerful debugger
 
 #### Android:
 * [RetroArch](https://www.retroarch.com/) - use SameBoy, mGBA or Gambatte core, **do not use VBA-M core**
@@ -63,62 +49,62 @@ Not every emulator is compatible with Polished Crystal. With the exception of th
 #### iOS:
 * [SameBoy](https://sameboy.github.io/) - see PC section
 
-Conversely, the following emulators are known to have issues and **should not be used** to play Polished Crystal:
+Conversely, the following emulators are known to have issues and **should not be used** to play it:
 
 #### PC:
 * VBA - this emulator has not been updated since 2004, do not ever use
 * VBA-M - despite being actively updated, still is a very inaccurate emulator, use mGBA instead
 
 #### iOS:
-* Delta - while we have had a higher incidence rate of issues with Delta, there is presently no evidence that the emulator itself has any issues. We do still strongly recommend using SameBoy on iOS, as we still are awaiting evidence of any unusual issues with this emulator and save states
+* Delta - has had more reports of issues than other emulators, though none are confirmed to be its fault. SameBoy is the safer choice
 
 #### Android:
-* MyOldBoy - while most of the game is playable, it is incompatible with the Real-Time Clock in Polished Crystal.
-* Nostalgia.GBC - the save file structure that this emulator produces is incompatible with Polished Crystal's save patcher, which means that updating your save to a newer version in the future will be impossible.
+* MyOldBoy - while most of the game is playable, it is incompatible with the Real-Time Clock.
+* Nostalgia.GBC - uses a save file structure that other tools can't read
 * JohnGBC - is confirmed to cause rendering issues and possibly more.
 
 #### Other:
 * Goomba Color - used to play GB/C games from a GBA flashcart, this emulator can't even run vanilla Crystal
 
-If you have a preferred emulator that isn't listed above, using it should be fine. Most modern emulators can indeed run Polished Crystal just fine. Be aware, though, that if you're consistently having an issue that isn't reproduced on either official hardware or the most accurate emulators, you will not be provided any support.
-
+If your emulator isn't listed above, it is probably fine. If you run into a bug, check whether it also happens in SameBoy or BGB before you report it.
 
 ### Are there cheat codes?
 
-Cheat codes are *not* officially supported: new updates may change or break old codes, which can lead to irreversible save corruption. There is instead [**Polished Editor**](https://www.polishededitor.vercel.app/), an **unofficial** online save editor for *Pokémon Polished Crystal*, created and maintained by [Rev3lation (@rev3lation)](https://github.com/KohKaiSern).
+Cheat codes are not supported: updates may change or break them, and they can corrupt your save. Turn them off before you report a bug.
 
-If you decide to use cheat codes anyway, note that cheat codes are easily misused - as such, **please disable cheats before complaining that there's a bug in the game, and don't ask for pre-made cheat codes**. Should you wish to create your own cheats, you may refer to the .sym files. The .sym files are created when you build Polished Crystal. They list the memory address of every label in the source code. These can be useful for [discovering GameShark cheat codes](https://github.com/pret/pokecrystal/wiki/Discovering-GameShark-cheat-codes). You can compare the addresses for Polished Crystal with the same labels for [pokecrystal](https://github.com/pret/pokecrystal/tree/symbols) to find the equivalents of old Crystal cheats.
+To make your own, look up addresses in the .sym file, which is made when you build the game. It lists the memory address of every label in the source code. See [Discovering GameShark cheat codes](https://github.com/pret/pokecrystal/wiki/Discovering-GameShark-cheat-codes).
 
+Polished Crystal's save editor and save patcher are not made for this game. Don't use them on your save.
 
-### Is there documentation for all the {Pokémon, items, moves, etc}?
+### Is there documentation for all the Digimon, items and moves?
 
+Use the game itself first. The Digivice shows stats, abilities, where each Digimon lives and what it can turn into. Write to Prof. Elm to find out how the first Digimon in your party digivolves, and to Lyra to find out when it learns its next move.
 
-Make good use of the in-game features! The updated Pokédex has a lot more information, including base stats, abilities, detailed wild locations etc. In addition, call Professor Elm to find out how your Pokémon evolves, and call Lyra to find out when your Pokémon learns their next move.
+These files list the rest, and contain spoilers:
 
-Outside of the game, there exists a [wiki](https://github.com/Rangi42/polishedcrystal/wiki) that is provided with various info.
-Alternatively, you may consider [**PolishedDex**](https://www.polisheddex.app/), an **unofficial** online companion site for *Pokémon Polished Crystal*, created and maintained by [Cammy (@caomicc)](https://github.com/caomicc).  
-It provides a slew of searchable references, such as the Pokédex, move list, items, locations, abilities, wild encounters, special events and trainers, along with tools like a team builder, headbutt calculator, catch rate calculator and more.
-
-Note that the in-game reference is typically the most accurate, and online resources may not always reflect the game accurately. For the most accurate reference, the game's [data files](data/) do a fairly good job of listing things you'll want to know. Some highlights:
-
+* [Digivolutions](docs/digimon/evolutions.txt), except DNA Digivolution
+* [DNA Digivolutions](data/pokemon/dna_fusions.asm)
+* [Every Digimon's types, stats and abilities](docs/digimon/roster.csv)
+* [Signature moves](data/moves/signature_moves.asm)
 * [Move attributes](data/moves/moves.asm)
-* [Wild Pokémon](data/wild/)
+* [Wild encounters](data/wild/)
 * [Hidden Grottoes](data/events/hidden_grottoes/grottoes.asm)
 
+Websites about Polished Crystal, such as its wiki and PolishedDex, don't cover the Digimon.
 
 ### What are the options at the start of a new game?
 
 * **Natures:** Enables [natures](https://bulbapedia.bulbagarden.net/wiki/Nature) from Gen 3 onward.
 * **Abilities:** Enables [abilities](https://bulbapedia.bulbagarden.net/wiki/Ability) from Gen 3 onward.
-* **Phys/Spcl split:** Enables the [Physical/Special split](https://bulbapedia.bulbagarden.net/wiki/Damage_category) from Gen 4 onward.
-* **EV gain:** Changes how [EVs](https://bulbapedia.bulbagarden.net/wiki/Effort_values) behave. You can choose "All", which allows maxing every stat, "510" which features the modern 510 EV limit, or "No" which disables their effect completely, and will also cause Tyrogue's evolution to depend purely on its IVs.
-* **Exp. scaling:** Enables the [experience formula](https://bulbapedia.bulbagarden.net/wiki/Experience#Gain_formula) from Gen 5, 7 and 8, which scales experience by the ratio of the opponent's level to your level.
-* **Affection bonus:** Enables the modern Affection system, which can do things like make your Pokémon survive at 1 HP, cure themselves of status problems or evade attacks.
+* **Physical/Special split:** Enables the [Physical/Special split](https://bulbapedia.bulbagarden.net/wiki/Damage_category) from Gen 4 onward.
+* **EV gain:** Changes how [EVs](https://bulbapedia.bulbagarden.net/wiki/Effort_values) behave. You can choose "All", which allows maxing every stat, "510" which features the modern 510 EV limit, or "No" which disables their effect completely.
+* **Experience gain:** Enables the [experience formula](https://bulbapedia.bulbagarden.net/wiki/Experience#Gain_formula) from Gen 5, 7 and 8, which scales experience by the ratio of the opponent's level to your level. It can also be turned off, for a challenge.
+* **Affection bonus:** Enables the modern Affection system, which can do things like make your Digimon survive at 1 HP, cure themselves of status problems or evade attacks.
 * **Real-time clock:** Enables the game to keep track of time even when you are not playing. Some cartridges or emulators may not support this. Disabling it will cause time to only tick when you play, and a day will last 4 hours.
-* **Perfect stats:** All Pokémon stats, for you and the opponent, are calculated as if they had maximum IVs. The actual IVs are still random, so color variation and Hidden Power type are not affected. Note that this has no impact on EVs in any way.
-* **Traded PKMN obey:** All differences in traded Pokémon go away: they always obey you, don't gain boosted experience, and can be nicknamed.
-* **Evolve in battle:** Allows your Pokémon to evolve in the middle of a battle if their evolution conditions are met.
-* **Color variation:** Enables color variation [inspired by Stadium](https://bulbapedia.bulbagarden.net/wiki/List_of_alternately_colored_Pok%C3%A9mon_in_the_games#Pok.C3.A9mon_Stadium). IVs will subtly vary Pokémon colors. This applies to normal and shiny Pokémon.
+* **Perfect stats:** All Digimon stats, for you and the opponent, are calculated as if they had maximum IVs. The actual IVs are still random, so color variation and Hidden Power type are not affected. Note that this has no impact on EVs in any way.
+* **Traded Digimon obey:** All differences in traded Digimon go away: they always obey you, don't gain boosted experience, and can be nicknamed.
+* **Digivolve in battle:** Lets your Digimon digivolve in the middle of a trainer battle.
+* **Color variation:** Enables color variation [inspired by Stadium](https://bulbapedia.bulbagarden.net/wiki/List_of_alternately_colored_Pok%C3%A9mon_in_the_games#Pok.C3.A9mon_Stadium). Each Digimon gets slightly different colors. This applies to normal and shiny ones.
 
 If you need to change these options after starting a game, press Left+B at the title screen (the screen of the running Suicune) to reset them.
 
@@ -126,121 +112,92 @@ If you need to change these options after starting a game, press Left+B at the t
 
 Press Down+B at the title screen (the screen of the running Suicune) to reset the clock.
 
-### What happened to Nuzlocke Mode?
-
-Having a built-in Nuzlocke Mode led to assumptions that the game catered specifically to the Nuzlocke community, and was balanced accordingly. The problem is that this led to a lot of people complaining that we didn't, for example, offer a built-in level cap or infinite Rare Candies. In the end, we chose to remove the Nuzlocke Mode option to make it clear that, while we have nothing against people doing self-imposed challenges, we have no plans to specifically design the game around them.
-
-Polished Crystal also has no support for in-game level caps, popular in Nuzlockes and other challenge runs. If you'd like to set a challenge for yourself by using them, see [this Wiki page](https://github.com/Rangi42/polishedcrystal/wiki/Nuzlocke#list-of-highest-levels).
-
-
 ### I don't recognize this move, what is it?
 
-There's only room for 255 moves, including Struggle. I wanted to fit in as many useful new moves as possible, so some similar moves were combined to free up space.
+It may be a **signature move**. These are existing moves with another name and animation for one Digimon, such as Agumon's Pepper Breath, which is Ember. Type, power, effect and PP are those of the regular move. The name changes when the Digimon digivolves. The [list](data/moves/signature_moves.asm) shows which move each one is.
+
+Polished Crystal also combined some similar moves, because there is only room for 255:
 
 * "**Fury Strikes**" = Fury Swipes + Fury Attack
 * "**Healing Light**" = Morning Sun + Moonlight + Synthesis
 * "**Fresh Snack**" = Softboiled + Milk Drink
 
-Their animations in battle still depend on the Pokémon using them, e.g. Chansey's Fresh Snack looks like Softboiled, while Miltank's looks like Milk Drink. That's also the case for some moves that were consolidated: for example, Withdraw and Harden were removed, but Defense Curl has the animation of Withdraw for Squirtle, and of Harden for Geodude.
+### How do I digivolve my Digimon?
 
-### How do I evolve my Pokémon?
+Most Digimon have several Digivolutions, and the first one whose conditions are met is used. Open the Digivice's Evo page to see hints, or the exact way once you have caught the result.
 
-* Ask Professor Elm! Give him a call with the Pokémon you have a question about in the lead slot in your party!
-* Gen 1's trade evolutions now evolve by using the Linking Cord item.
-* Item trade evolutions (like Seadra into Kingdra while holding a Dragon Scale) now evolve when leveling up while holding the item.
-* Yanma, Tangela, and Piloswine evolve when leveling up while knowing AncientPower - a trip to the Move Relearner may prove useful here.
-* Eevee evolves into Leafeon either with a Leaf Stone or by leveling up in Ilex Forest, site of the Moss Rock.
-* Eevee evolves into Glaceon either with an Ice Stone or by leveling up in the Ice Path, site of the Ice Rock.
-* Eevee evolves into Sylveon with a Shiny Stone.
-* Magneton evolves into Magnezone when leveling up in Magnet Tunnel or Rock Tunnel, sites of the Lodestone.
+* **Level:** most need a level. Friendship, neglect, the time of day, Attack against Defense, or the number of battles won can change the result. Press B to cancel and wait for another one.
+* **Digimentals:** use one on a matching Rookie. They are never used up. Eight come from the Johto Gyms, and T.K. and Kari give you Hope and Light on Route 37.
+* **Crests:** use one on a matching Rookie, Champion or Ultimate to go straight to its Mega. They come from the Kanto Gyms and are never used up.
+* **DNA Digivolution:** choose DNA in the party menu when all partners are in your party and at the right level. This uses up the partners.
+* **Digicores:** let a matching Digimon gain a level while it holds the core of a holy beast. Wild holy beasts carry them.
+* **Millenniummon** has a way of its own: at level 60 or higher, win a battle in which it has fainted.
 
+The remaining Pokémon evolve as in Polished Crystal. Where that took an evolution stone, they now need the Digimental that replaced it.
 
-### Where do I get the legendary Pokémon?
+### Where do I get the legendary Digimon?
 
-* Articuno is in the Seafoam Islands.
-* Zapdos is on the roof of Rock Tunnel.
-* Moltres is inside Cinnabar Volcano.
-* Their Galarian counterparts can be found by summoning them to the great cherry tree in Cherrygrove Bay. In order to do this, you need Lures which you can obtain from battles in the old Rocket Hideout in Celadon City.
-* Raikou and Entei are roaming Johto after you awaken them.
-* Suicune is in the Bell Tower after you get the Clear Bell.
-* Lugia is in the Whirl Islands after you visit Shamouti Island and then get the Silver Wing there.
-* Ho-Oh is atop the Bell Tower after you catch all three legendary beasts and then get the Rainbow Wing in Bell Tower.
-* Mewtwo is in Cerulean Cave.
-* Mew is a secret; look around Cinnabar Island!
-* Celebi is a secret; try Wonder Trading after beating the Elite Four! (And after you catch it, take it to the Ilex Forest shrine!)
+* Azulongmon is in the Whirl Islands after you visit Shamouti Island and then get the Silver Wing there.
+* Baihumon is in the Bell Tower after you get the Clear Bell.
+* Zhuqiaomon is atop the Bell Tower after you catch Baihumon, Raikou and Entei, and then get the Rainbow Wing in the Bell Tower.
+* Ebonwumon lives deep in Silver Cave.
+* Huanglongmon is a DNA Digivolution of those four. There is also one in Ilex Forest; try Wonder Trading after beating the Elite Four!
+* Millenniummon is in the Seafoam Islands.
+* Valkyrimon is on the roof of Rock Tunnel.
+* Phoenixmon is inside Cinnabar Volcano.
+* Ophanimon, Seraphimon and Cherubimon can be summoned to the great cherry tree in Cherrygrove Bay. You need Lures, which you can get from battles in the old Rocket Hideout in Celadon City.
 
+Some Pokémon are still around too: Raikou and Entei roam Johto after you awaken them, Mewtwo is in Cerulean Cave, and Mew is a secret. Look around Cinnabar Island!
 
 ### Where do I get this item?
 
-* Exp Share is given by Elm's Aide in the Azalea Town/Ilex Forest gate house.
-* Linking Cord is given by Elm's Aide in the Ecruteak City west gate house. A second one in Johto can be found in the lower levels of Union Cave.
-* Macho Brace is given by Elm's Aide in Cliff Gate, accessible from Cianwood City.
-* Lucky Egg is given by Elm's Aide in Blackthorn City.
+* Exp. Share is given by Prof. Oak's aide in the gate between Azalea Town and Ilex Forest.
+* Linking Cord is given by Prof. Oak's aide in Ecruteak City's west gate. Another is in the lower levels of Union Cave.
+* Macho Brace is given by Prof. Oak's aide in Cliff Edge Gate, near Cianwood City.
+* Lucky Egg is given by Prof. Oak's aide in Blackthorn City.
 * Helix Fossil and Dome Fossil are in Mt. Moon, or may appear from breakable rocks.
 * Old Amber is in Pewter City, or may appear from breakable rocks.
-* Razor Claw is in Quiet Cave, or held by some wild Johto-form Sneasel.
-* Razor Fang is in Victory Road, or held by some wild Gligar.
-* Electirizer is in Rock Tunnel, or held by some wild Electabuzz family.
-* Magmarizer is on Cinnabar Island, or held by some wild Magmar family.
-* Protector is in Mt. Mortar, or held by some wild Rhyhorn/Rhydon.
-* Upgrade is given to you in Silph Co. after fixing the Power Plant generator.
-* Dubious Disc is in Celadon City.
-* King's Rock is in Slowpoke Well, or held by some wild Slowpoke family and Poliwhirl/Poliwrath/Politoed.
-* Metal Coat is in the Goldenrod Dept. Store basement (in a part accessible after 7 badges), or held by some wild Magnemite family and Steelix.
-* Hard Stone is given by Arthur on Route 36 on Thursdays, found by breaking rocks via Brick Break (Rock Smash in faithful) or held by some wild Happiny, Kantonian Corsola and Onix.
-* Dragon Scale is in Mt. Mortar, or held by some wild Horsea family and Dratini family.
-* Dusk Stones are in Cerulean Cave, Dark Cave, Dim Cave, Mt. Moon, Quiet Cave, Scary Cave or Union Cave. Bill's grandpa also gives you one, and you can win one in Bug-Catching Contest in the evening.
-* Shiny Stones are in Cherrygrove Bay, Mt. Moon or National Park. Bill's grandpa also gives you one, and you can win one in Bug-Catching Contest in the morning.
-* An Ice Stone is in Ice Path.
-* Bill's grandpa lives in Goldenrod City and gives you one of each evolution stone except for the Ice Stone. Also, certain trainers will call you up to give you stones, just like in regular Crystal. [Hidden Grottoes](https://github.com/Rangi42/polishedcrystal/blob/master/data/events/hidden_grottoes/grottoes.asm) often have an evolution stone as a rare item. The Celadon Dept. Store sells several evolution stones and the Linking Cord.
+* King's Rock is in Slowpoke Well.
+* Dragon Scale is in Mt. Mortar.
+* Electirizer is in Rock Tunnel.
+* Magmarizer is on Cinnabar Island.
+* Digimentals and crests are listed [above](#how-do-i-digivolve-my-digimon).
 
+### My Digimon is a different color, is it shiny?
 
-### My Pokémon is a different color, is it shiny?
+Shiny Digimon have a star next to their name. They are rare: usually 1 in 4,096, or more often with the Shiny Charm or the Masuda method. You're probably seeing the **Color variation** option (see [What are the options at the start of a new game?](#what-are-the-options-at-the-start-of-a-new-game)).
 
-There's usually only a 1 in 4,096 chance to encounter a shiny Pokémon (which can be raised with the Shiny Charm or using the Masuda method), and they'll be marked with a star next to their name. You're probably noticing the effect of the **IVs vary colors** option (see [What are the options at the start of a new game?](#what-are-the-options-at-the-start-of-a-new-game)).
-
-
-### Why is shiny Gyarados gold? Is the red Gyarados shiny?
-
-I like the anime explanation that red Gyarados was forced to rapidly evolve from a Magikarp and kept its previous red coloration. So here, red Gyarados is a variant form, with its own color and different sprite. It's shiny locked, meaning it can't be shiny. Shiny Gyarados are gold, like shiny Magikarp.
+Shiny colors are still those of the Pokémon that each Digimon replaced, so some look odd.
 
 ### Where do I get Silver/Gold Leaves?
 
-Silver Leaves are like Shards in future generations: they can be given to Move Tutors to learn moves. Wild Oddish and Gloom have a 55% chance of holding Silver Leaves, and there are some hidden on the ground in Ilex Forest.
+Silver Leaves can be given to Move Tutors to learn moves. Wild Goblimon and Ogremon often hold them, and some are hidden on the ground in Ilex Forest.
 
-Gold Leaves can be given to the Move Maniac in Cianwood City to relearn moves. Wild Bellsprout and Weepinbell have a 55% chance of holding Gold Leaves, and there are some hidden on the ground in Yellow Forest.
+Gold Leaves can be given to the Move Maniac in Cianwood City to relearn moves. Wild Lalamon and Woodmon often hold them, and some are hidden on the ground in Yellow Forest.
 
 ### Where do I get this TM/HM?
 
-* HM02 Fly is given to you after a certain battle in Yellow Forest, at the end of Route 47+48, which become accessible after beating Chuck.
+* HM02 Fly is given to you after a certain battle in Yellow Forest, at the end of Route 47+48, which become accessible after beating Michael in Cianwood City.
 * HM04 Strength is given to you by the Gym Guide hiding in Cianwood City's Pokémon Center.
-* HM06 Whirlpool is given to you after a battle with Lyra on Route 42, which becomes accessible after beating Jasmine.
+* HM06 Whirlpool is given to you after a battle with Lyra on Route 42, which becomes accessible after beating Ryo in Olivine City.
 * TM46 Thief is given to you by Lance after completing Team Rocket's Base in Mahogany Town.
-
 
 ### What do blessings and photographs do?
 
-Daily blessings in Ecruteak City and photographs in Cianwood City make your Pokémon happier, just like haircuts or grooming. Using enough of them will raise your Pokémon's affection, which works similarly to affection mechanics in modern generations.
-
+Daily blessings in Ecruteak City and photographs in Cianwood City make your Digimon happier, just like haircuts or grooming. Using enough of them will raise your Digimon's affection, which works similarly to affection mechanics in modern generations.
 
 ### What is the Judge Machine?
 
-The Judge Machine in Goldenrod City's PokéCom Center shows your Pokémon's EVs (effort) and IVs (potential). To unlock it, breed at least one Egg and then talk to the engineer working on it.
-
+The Judge Machine in Goldenrod City's PokéCom Center shows your Digimon's EVs (effort) and IVs (potential). To unlock it, breed at least one Digi-egg and then talk to the engineer working on it.
 
 ### What are the "door-shaped grooves" in the Ruins of Alph and Route 47?
 
 Those are opened up after you catch all 28 Unown and talk to the scientist who gave you the Unown Dex.
 
+### What is different in the faithful version?
 
-### I don't like non-canon Pokémon types!
+Build it with `make faithful`. It leaves out Polished Crystal's own changes to the types and stats of the remaining Pokémon, and to some moves. Digimon have the same types, stats and abilities in both versions.
 
-I was hesitant to make original changes like this, because the goal is to be an improved Crystal version, not a new game. In the end I made two versions, one regular and one "faithful".
+### How can I switch between the faithful and the regular version?
 
-The regular version makes creative changes to Pokémon base stats and types, and to some move properties, mostly inspired by [Drayano's Sacred Gold and Storm Silver](https://gbatemp.net/threads/pokemon-sacred-gold-storm-silver.327567/). It also improves some translated terms that [Nob Ogasawara](https://twitter.com/dougdinsdale) [complained about](https://lparchive.org/Pokemon-Blue/code.html).
-
-The faithful version does not change those things, besides updating stats to the latest canon generation.
-
-### How can I switch from the faithful to the non-faithful version of the game?
-
-There is no need to reset your progress. The save file for one is compatible with the other. Download the other version of the game (the .gbc file), and replace your current game file with the alternative version. Ensure that both your save file and new game file have the same file name. This completes the switch - load up your game in your emulator and continue playing.
+Both versions use the same save file. Replace your .gbc file with the other version, and give the save file the same name as the new .gbc file.

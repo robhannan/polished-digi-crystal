@@ -1,5 +1,7 @@
 # To Do
 
+This is Polished Crystal's own list, kept for reference. For Digimon Polished Crystal, see the [plan](docs/digimon/PLAN.md).
+
 > Of course, it is very difficult to make the game, so I hope people don't get their expectations up too high.
 >
 > — Shigeru Ohmori, "[Pokémon's Developers Talk About Their Console RPG Debut On Switch](http://www.gameinformer.com/b/features/archive/2017/08/08/pokemon-s-developers-talk-about-their-console-rpg-debut-on-switch.aspx)"
