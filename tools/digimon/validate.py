@@ -139,6 +139,13 @@ def check_signature_moves(roster):
 		check(len(name) < int(sizes['REGULAR_MOVE_NAME_LENGTH']), f'names.asm: {name} is too long for a regular move')
 	labels = {row['constant']: label(row['constant']) for row in roster}
 	learnsets = dict(re.findall(r'^\tevos_attacks (\w+)\n(.*?)(?=^\tevos_attacks |\Z)', read('data/pokemon/evos_attacks.asm'), re.M | re.S))
+	on_evolving = {species: move for move, species in re.findall(r'^\tdb (\w+) +; (\w+)$', read('data/pokemon/evolution_moves.asm'), re.M)}
+	# The levels that each Digimon evolves from and to others at, other than by special conditions
+	ends, starts = {}, {}
+	for name, text in learnsets.items():
+		for level, result in re.findall(r'^\tevo_data EVOLVE_LEVEL, (\d+), (\w+)', text, re.M):
+			ends[name] = int(level)
+			starts[result] = min(int(level), starts.get(result, 100))
 	font = text_width.Font()
 	rows = re.findall(r'^\tsignature_move (\w+), +(\w+), +\w+, +"([^"]*)"', read('data/moves/signature_moves.asm'), re.M)
 	check(rows, 'signature_moves.asm: no moves found')
@@ -148,8 +155,14 @@ def check_signature_moves(roster):
 		if species not in labels:
 			check(False, f'signature_moves.asm: {species} is not a Digimon')
 			continue
-		learnset = learnsets.get(labels[species]) or learnsets.get(labels[species] + 'Plain', '')
-		check(re.search(rf'^\tlearnset \d+, {move}\b', learnset, re.M), f'signature_moves.asm: {species} does not learn {move}')
+		key = labels[species] if labels[species] in learnsets else labels[species] + 'Plain'
+		levels = [int(level) for level in re.findall(rf'^\tlearnset (\d+), {move}\b', learnsets.get(key, ''), re.M)]
+		start, end = starts.get(species, 1), ends.get(key, 101)
+		# A move from before it evolved is fine too, if the one it evolves from has it by then
+		before = any(re.search(rf'EVOLVE_LEVEL, \d+, {species}\b', text) and any(int(level) < ends[name]
+			for level in re.findall(rf'^\tlearnset (\d+), {move}\b', text, re.M)) for name, text in learnsets.items())
+		check(before or on_evolving.get(species) == move or any(start <= level < end for level in levels),
+			f'signature_moves.asm: {species} does not learn {move} between levels {start} and {end - 1}')
 		# The other checks assume that no move has a wider name
 		check(font.width(name) <= font.width(text_width.MOVE), f'signature_moves.asm: {name} is wider than {text_width.MOVE}')
 	return len(rows)

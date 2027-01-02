@@ -2612,27 +2612,27 @@ def turn_page(game, button, label, *wanted):
 
 def signature_moves(game):
 	"""Moves have another name for some Digimon, which changes as they evolve. TMs and others keep the regular one."""
-	game.add('AGUMON', 40, ['SCRATCH', 'FLAMETHROWER'])
+	game.add('GREYMON', 40, ['SCRATCH', 'FIRE_PUNCH'])
 	game.add('GABUMON', 27, ['SCRATCH', 'ICY_WIND'])
-	game.add('GROWLMON', 40, ['SCRATCH', 'FLAMETHROWER'])
-	game.add('AGUMON', 40, ['SCRATCH'])
+	game.add('GROWLMON', 40, ['SCRATCH', 'FIRE_PUNCH'])
+	game.add('GREYMON', 40, ['SCRATCH'])
 	# Fewer than four moves are learned without questions, so the names come up in the messages.
 	game.fill('Medicine', ('RARE_CANDY', 5))
-	game.script('opentext', ('setval', MOVES['FLAMETHROWER']), game.special('Special_MoveTutor'), 'closetext')
-	game.wait(lambda: game.cursor_at('Agumon'), what='the party')
+	game.script('opentext', ('setval', MOVES['FIRE_PUNCH']), game.special('Special_MoveTutor'), 'closetext')
+	game.wait(lambda: game.cursor_at('Greymon'), what='the party')
 	game.tick(30)
 	game.press('a')
-	game.mash('knows Pepper Breath.')
-	game.mash(lambda: game.cursor_at('Agumon'), what='the party again')
+	game.mash('knows Nova Blast.')
+	game.mash(lambda: game.cursor_at('Greymon'), what='the party again')
 	game.tick(30)
 	game.press('down', 'down', after=20)
 	game.press('a')
-	game.mash('knows Flamethrower.')
+	game.mash('knows Fire Punch.')
 	game.mash(lambda: game.cursor_at('Growlmon'), what='the party again')
 	game.tick(30)
 	game.press('down', after=20)
 	game.press('a')
-	game.mash('learned Pepper Breath!')
+	game.mash('learned Nova Blast!')
 	game.mash(game.ended)
 	game.tick(60)
 
@@ -2676,10 +2676,11 @@ def signature_moves(game):
 	game.leave()
 
 	game.fight('MTLGARURMN', 40, ['ICE_BEAM'])
-	game.attack('Pepper Breath')
-	game.mash('Agumon used Pepper Breath!')
+	game.poke('wEnemyMonHP', 0, 1)
+	game.attack('Nova Blast')
+	game.mash('Greymon used Nova Blast!')
 	game.mash(game.on_map, what='the map')
-	return 'make it forget Howling Blaster?', 'used Metal Wolf Claw!', 'Agumon used Pepper Breath!'
+	return 'make it forget Howling Blaster?', 'used Metal Wolf Claw!', 'Greymon used Nova Blast!'
 
 
 def summary_pages(game):
