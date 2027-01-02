@@ -3095,7 +3095,7 @@ BillsPC_Theme:
 	db 1 ; default option
 
 .ThemeMenuData2:
-	db $30 ; flags
+	db SCROLLINGMENU_DISPLAY_ARROWS | SCROLLINGMENU_CALL_FUNCTION1_CANCEL | SCROLLINGMENU_ENABLE_FUNCTION3 ; flags
 	db 6, 0 ; rows, columns
 	db 1 ; horizontal spacing
 	dba .ThemeList
@@ -3166,7 +3166,7 @@ BillsPC_Change:
 	db 1 ; default option
 
 .ChangeMenuData2:
-	db $10 ; flags
+	db SCROLLINGMENU_DISPLAY_ARROWS | SCROLLINGMENU_CALL_FUNCTION1_CANCEL ; flags
 	db 6, 0 ; rows, columns
 	db 1 ; horizontal spacing
 	dba .BoxList
