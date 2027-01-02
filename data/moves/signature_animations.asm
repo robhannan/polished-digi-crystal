@@ -180,7 +180,7 @@ BattleAnim_WolfClaw:
 	anim_wait 32
 	anim_ret
 
-BattleAnim_MetalWolfClaw:
+BattleAnim_FreezingBreath:
 ; A freezing breath that encases the target
 	anim_setobjpal PAL_BATTLE_OB_BLUE, PAL_BTLCUSTOM_ICE
 	anim_1gfx ANIM_GFX_ICE

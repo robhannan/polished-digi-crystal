@@ -282,7 +282,7 @@ DEF FIRST_SIGNATURE_ANIM EQU const_value
 	const ANIM_BLUE_BLASTER       ; $108
 	const ANIM_HOWLING_BLASTER    ; $109
 	const ANIM_WOLF_CLAW          ; $10a
-	const ANIM_METAL_WOLF_CLAW    ; $10b
+	const ANIM_FREEZING_BREATH    ; $10b
 	const ANIM_SUPREME_CANNON     ; $10c
 
 	const ANIM_SLP                ; $10d

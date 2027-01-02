@@ -2680,7 +2680,7 @@ def signature_moves(game):
 	game.attack('Nova Blast')
 	game.mash('Greymon used Nova Blast!')
 	game.mash(game.on_map, what='the map')
-	return 'make it forget Howling Blaster?', 'used Metal Wolf Claw!', 'Greymon used Nova Blast!'
+	return 'make it forget Howling Blaster?', 'used Freezing Breath!', 'Greymon used Nova Blast!'
 
 
 def summary_pages(game):

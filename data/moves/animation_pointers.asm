@@ -278,7 +278,7 @@ endc
 	fardw BattleAnim_BlueBlaster
 	fardw BattleAnim_HowlingBlaster
 	fardw BattleAnim_WolfClaw
-	fardw BattleAnim_MetalWolfClaw
+	fardw BattleAnim_FreezingBreath
 	fardw BattleAnim_SupremeCannon
 	farbank "Battle Animations"
 	assert_table_length ANIM_SLP
