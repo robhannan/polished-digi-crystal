@@ -2,10 +2,15 @@
 
 A draft for review. Nothing here is in the game yet. The Agumon and Gabumon lines and Omnimon are done and not listed.
 
-- **Signature** names come from the dub names on [Wikimon](https://wikimon.net), except for the three marked below.
+- **Signature** names come from the dub names on [Wikimon](https://wikimon.net), except for the three marked below and WarPorymon's, which is made up.
 - **Base move** decides type, power, effect and PP, as on the standard version. Learnsets don't change.
 - **When you get it** is for a Digimon raised from a lower stage. "Kept from" means that it has to know the base move already.
 - **Animation** is the existing one to borrow at first. "same" is that of the base move.
+
+## Decided
+
+- **Porymon** keeps the regular Tri Attack, without a signature.
+- **WarPorymon** has a souped-up Tri Attack. The name is a nod to WarGreymon's Terra Force. Its power stays at 80, so it needs a bigger animation of its own.
 
 ## To decide
 
@@ -18,8 +23,7 @@ A draft for review. Nothing here is in the game yet. The Agumon and Gabumon line
    - Megadramon's Dark Side Attack is a Dragon move.
 4. **Status moves:** Floramon, Mushroommon and Numemon have one (Sleep Powder, Spore and Toxic), because it fits the attack best.
 5. **No dub name:** Swimmon's Brine Pistol, Ebonwumon's Black Hail and Marinekimeramon's Poseidon Vortex are the original or translated names.
-6. **Porymon and WarPorymon** have no page on Wikimon, so they need made-up names or none.
-7. **Fresh and In-Training Digimon** are left out. Nearly all of them blow bubbles, and have no move that fits.
+6. **Fresh and In-Training Digimon** are left out. Nearly all of them blow bubbles, and have no move that fits.
 
 ## Map
 
@@ -165,6 +169,7 @@ A draft for review. Nothing here is in the game yet. The Agumon and Gabumon line
 | Gizamon | Spiral Edge | Rapid Spin | Normal, physical, 50 | Level 17 | same |
 | Swimmon | Brine Pistol | Water Gun | Water, special, 40 | Kept from Bukamon | same |
 | Coralmon | Coral Pressure | Water Gun | Water, special, 40 | Kept from Bukamon | same |
+| WarPorymon | Terra Tri-Attack | Tri Attack | Normal, special, 80 | On digivolving | Tri Attack, then new |
 | Kuwagamon | Scissor Claw | X-Scissor | Bug, physical, 80 | On digivolving | same |
 | Okuwamon | Duo Scissor Claw | X-Scissor | Bug, physical, 80 | On digivolving | same |
 | Grankuwagamon | Dimension Scissor | X-Scissor | Bug, physical, 80 | On digivolving | same |
