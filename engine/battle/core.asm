@@ -2919,6 +2919,7 @@ OfferSwitch:
 	call ClearPalettes
 	call ClearSprites
 	call _LoadStatusIcons
+	call GetMonBackpic ; "Cancel" in the party menu overwrote its first tile
 	call DelayFrame
 	call GetMemCGBLayout
 	call SetDefaultBGPAndOBP
