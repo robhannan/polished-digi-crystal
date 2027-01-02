@@ -3518,7 +3518,7 @@ def box_details(game):
 		mon_step(game, 'up', f'the title of {title}', limit=12)
 	# Going through boxes quickly ends with the same picture as going there slowly.
 	game.tick(60)
-	slow = game.boy.screen.ndarray[:, :, :3].copy()
+	slow = game.still_map()  # without the cursor, which bobs
 	for button, steps in ('left', 3), ('right', 3):
 		for _ in range(steps):
 			game.hit(button, 2)
@@ -3534,7 +3534,7 @@ def box_details(game):
 		game.press('right' if int(number[1]) < 4 else 'left', after=10)
 	game.tick(90)
 	game.snap('quickly')
-	if (game.boy.screen.ndarray[:, :, :3] != slow).any():
+	if (game.still_map() != slow).any():
 		game.record.error('missing', 'the box is not the same after going through others quickly', game.boy.screen.image)
 	close_boxes(game)
 	return 'Continue Box operations?',
