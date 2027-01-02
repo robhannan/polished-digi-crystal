@@ -128,7 +128,7 @@ GenericTrainerFisherCarlos:
 	text "I'm sure my catch will be"
 	line "powerful once it's trained."
 
-	para "It might even evolve!"
+	para "It might even Digivolve!"
 	done
 
 .SeenText:

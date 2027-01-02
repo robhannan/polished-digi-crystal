@@ -40,7 +40,7 @@ CeladonDeptStoreRoofGameboyKid2Script:
 	line "could never get enough coins…"
 
 	para "I'll raise it well and see what it"
-	line "evolves into!"
+	line "Digivolves into!"
 	done
 
 CeladonDeptStoreRoofSuperNerdText:

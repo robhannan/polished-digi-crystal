@@ -313,7 +313,7 @@ VermilionMachokeOwnerText:
 	para "It was an Impmon three"
 	line "years ago,"
 
-	para "but the effort made it evolve!"
+	para "but the effort made it Digivolve!"
 	done
 
 VermilionMachokeText:

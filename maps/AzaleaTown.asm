@@ -322,7 +322,7 @@ AzaleaTownTeacherScript:
 
 .Text3:
 	text "In a sudden downpour, my"
-	line "Wooster evolved!"
+	line "Wooster Digivolved!"
 
 	para "Oh? You brought the Otamamon"
 	line "back?"

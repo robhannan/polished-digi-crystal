@@ -73,7 +73,9 @@ GenericTrainerBugManiacLou:
 	generictrainer BUG_MANIAC, LOU, EVENT_BEAT_BUG_MANIAC_LOU, BugManiacLouSeenText, BugManiacLouBeatenText
 
 	text "I used to be just a Bug Catcher,"
-	line "but I evolved into a Bug Maniac!"
+	line "but I Digivolved"
+
+	para "into a Bug Maniac!"
 	done
 
 GenericTrainerSchoolgirlEliza:

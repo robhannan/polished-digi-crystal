@@ -234,8 +234,8 @@ DanceTheatreGrannyText:
 	done
 
 DanceTheatreLadyText:
-	text "Eevee can evolve into Leafeon,"
-	line "Glaceon, or Sylveon,"
+	text "Eevee can Digivolve into"
+	line "Leafeon, Glaceon, or Sylveon,"
 
 	para "but I don't see any of"
 	line "them here."

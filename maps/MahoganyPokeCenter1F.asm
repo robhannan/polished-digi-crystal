@@ -44,16 +44,16 @@ MahoganyPokeCenter1FPokefanmText:
 	done
 
 MahoganyPokeCenter1FYoungsterText:
-	text "I stop my #mon from evolving"
-	line "too early."
+	text "I stop my #mon from"
+	line "Digivolving too early."
 
 	para "I make them learn certain moves"
-	line "before I let them evolve."
+	line "before I let them Digivolve."
 	done
 
 MahoganyPokeCenter1FCooltrainerfText:
 	text "#mon do become stronger"
-	line "when they evolve,"
+	line "when they Digivolve,"
 
 	para "but they also learn moves"
 	line "more slowly."

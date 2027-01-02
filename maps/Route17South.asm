@@ -125,7 +125,7 @@ GenericTrainerBikerAiden:
 	text "Gaon gaooon! Buwaribaribari…!"
 
 	para "There, my engine imitation"
-	line "has evolved!"
+	line "has Digivolved!"
 	done
 
 BikerAidenSeenText:

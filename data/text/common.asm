@@ -533,7 +533,7 @@ OPT_LooksInWater::
 
 SECTION "OPT_EvolutionMustBe", ROMX
 OPT_EvolutionMustBe::
-	line "evolution must be"
+	line "Digivolution must be"
 	done
 
 SECTION "OPT_Provocatively", ROMX
@@ -2724,8 +2724,8 @@ _OakRating05::
 
 SECTION "_OakRating06", ROMX
 _OakRating06::
-	text "To evolve, some #mon grow,"
-	line "others use the Digimentals."
+	text "To Digivolve, some #mon"
+	line "grow. Others use Digimentals."
 	done
 
 SECTION "_OakRating07", ROMX
@@ -2756,7 +2756,7 @@ _OakRating10::
 
 SECTION "_OakRating11", ROMX
 _OakRating11::
-	text "I'm impressed. You're evolving"
+	text "I'm impressed. You're Digivolving"
 	line "#mon, not just catching them."
 	done
 
@@ -3195,7 +3195,7 @@ _CongratulationsYourPokemonText::
 
 SECTION "_EvolvedIntoText", ROMX
 _EvolvedIntoText::
-	para "evolved into"
+	para "Digivolved into"
 	wrap ""
 	text_ram wStringBuffer1
 	text "!"
@@ -3205,14 +3205,14 @@ SECTION "_StoppedEvolvingText", ROMX
 _StoppedEvolvingText::
 	text "Huh? "
 	text_ram wStringBuffer2
-	wrap "stopped evolving!"
+	wrap "stopped Digivolving!"
 	prompt
 
 SECTION "_EvolvingText", ROMX
 _EvolvingText::
 	text "What? "
 	text_ram wStringBuffer2
-	wrap "is evolving!"
+	wrap "is Digivolving!"
 	done
 
 SECTION "_MartHowManyText", ROMX

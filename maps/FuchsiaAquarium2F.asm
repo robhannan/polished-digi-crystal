@@ -144,8 +144,8 @@ FuchsiaAquarium1FShellderOrKrabbySign:
 	para "It changes shape drastically"
 	line "when it bites an Otamamon"
 
-	para "to coevolve, but this is not"
-	line "considered a unique evolution."
+	para "to Digivolve, but this is not"
+	line "considered a unique Digivolution."
 	done
 
 .KrabbyText:

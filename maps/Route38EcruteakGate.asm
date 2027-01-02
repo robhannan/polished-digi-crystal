@@ -41,7 +41,7 @@ ProfOaksAide2Script:
 	text "That Linking Cord gives certain"
 	line "#mon a sense of connection"
 
-	para "that may help them evolve."
+	para "that may help them Digivolve."
 
 	para "Use it to complete the Digivice!"
 	done
