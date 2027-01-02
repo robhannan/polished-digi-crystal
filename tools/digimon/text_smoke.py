@@ -343,6 +343,7 @@ class Smoke(Game):
 		self.hud_names, self.hud_rows, self.hud_lag, self.old_hud_sprites = {}, {}, {}, []
 		self.hud_moved, self.hud_seen = False, {}
 		self.boy.hook_register(*self.sym['Crash'], self.crashed.append, 1)
+		self.boy.hook_register(*self.sym['_LoadStandardFont'], lambda _: self.forget_cells(0, CODES['A'], 0x80), None)
 		frames = []
 		self.boy.hook_register(*self.sym['HandleMap'], frames.append, None)
 		shown = 0  # presses since the first message box, which leads to the options
@@ -413,6 +414,7 @@ class Smoke(Game):
 		self.check_commands(record, screen)
 		self.check_hud_names(record, screen)
 		self.box = (tiles[16][0], tiles[17][0], tiles[17][19]) == tuple(map(CODES.get, '│└┘')) and not self.on_card
+		self.box &= tiles[13][1] != CODES['№']  # pages of the Hall of Fame have a box in the same place
 		on_lcd = self.get('wInPokegear')
 		self.box |= bool(on_lcd) and tiles[BOX_TOP][0] == LCD_CORNER == last[BOX_TOP][0]  # pages appear a frame after their tiles
 		pixels = screen.ndarray[BOX_TOP * 8:, :, 1]
@@ -837,11 +839,13 @@ class Smoke(Game):
 	def screen_text(self):
 		"""The whole screen as 18 strings, for finding a menu cursor."""
 		pixels, text = self.boy.screen.ndarray[:, :, 1], []
+		# Some screens put it in place of letters.
+		drawn = {tile for (bank, first), (width, *_) in self.cells.items() if not bank for tile in range(first, first + width)}
 		for row in range(18):
 			line = numpy.packbits(pixels[row * 8:row * 8 + 8] < 100, axis=0, bitorder='little').tobytes()
 			tiles, attrs = self.visible(row)
 			# The narrow font is in tiles that follow each other, and the regular one has its own.
-			runs = [None if tile >= SPACE and not attr & 8 else (tile - col, attr & 8)
+			runs = [None if tile >= SPACE and not attr & 8 and tile not in drawn else (tile - col, attr & 8)
 				for col, (tile, attr) in enumerate(zip(tiles, attrs))]
 			words, start = '', 0
 			for col in range(1, SCREEN_COLS + 1):
@@ -3302,6 +3306,239 @@ def faint(game):
 	return 'Nyokomon fainted!', 'Go! Kimeramon!', 'Got away safely!'
 
 
+FAME_TEAM = (  # species, level, form, nickname, and whether it's female
+	('Kimeramon', 50, 1, 'WWWWWWWWWW', False), ('Greymon', 100, 1, 'Greymon', True), ('Monocromon', 7, 2, 'WwMmWwMmWw', False),
+	('Magmortar', 62, 0x21, 'i', True), ('Garurumon', 36, 1, "Mimi's", False), ('Patamon', 5, 1, 'Patamon', True))
+assert all(MONS[species.upper()] >> 8 == form >> 5 for species, _, form, *_ in FAME_TEAM)
+FAME_ID = 12345
+FAME_LENGTH = 1 + 2 + 2 + 1 + 10  # species, ID, personality and form, level, nickname
+
+
+def fame_entry(count, team):
+	"""What the save has for a team."""
+	data = [count]
+	for species, level, form, nickname, female in team:
+		data += [MONS[species.upper()] & 0xff, FAME_ID >> 8, FAME_ID & 0xff, 0x40, form | female << 7, level,
+			*(encode(nickname) + encode('@') * 10)[:10]]
+	return (data + [0xff] + [0] * FAME_LENGTH * 6)[:2 + FAME_LENGTH * 6]
+
+
+def fame_font(game):
+	"""The letters of the regular font, some of which make room for names in the Hall of Fame."""
+	return bytes(game.boy.memory[0, 0x8000 + CODES['A'] * 16:0x8000 + (CODES['♀'] + 1) * 16])
+
+
+def check_fame_page(game, label, heading, member, number=''):
+	"""Everything on the page of a member of the team."""
+	species, level, _, nickname, female = member
+	name = game.names.get(species, species)
+	expect_rows(game, label, [(2, heading), (13, name), (14, '/' + nickname)])
+	if number:
+		check_page(game, label, (16, 16, 24, number, True))
+	check_page(game, label, (104, 144, 8, '♀' if female else '♂', True),
+		(128, 16 if level < 100 else 8, 24, str(level), True), (128, 80, 40, f'{FAME_ID:05}', True))
+	if not re.fullmatch(r'\d{3}', read_at(game, 104, 24, 24, True) or ''):
+		game.record.error('wrong number', f'{label}: no number before {name}', game.boy.screen.image)
+	columns = 48 + numpy.flatnonzero((game.boy.screen.ndarray[104:112, 48:144, 1] < 100).any(axis=0))
+	first, last = columns.min(), columns.max()
+	if last > 140 or first < 50 or first not in (56, 57) and last < 139:
+		game.record.error('wrong place', f'{name} goes from column {first} to {last}', game.boy.screen.image)
+
+
+def watch_fame(game, done, page, player=False, button=None):
+	"""Go on until done, and call page once for each new page. Their rows can't change until the whole page goes."""
+	memory, screen = game.boy.memory, game.boy.screen
+	pages, same, moved, pressed = 0, 0, True, 0
+	last = first_picture = picture = None
+
+	def check_picture():
+		"""The animation ends with the picture that it starts with."""
+		if picture is not None and not player and (picture != first_picture).any():
+			game.record.error('wrong picture', f'page {pages} appeared with another one', screen.image)
+
+	for _ in range(4000):
+		if done():
+			check_picture()
+			return pages
+		if button and same > 30 and game.record.still > 20 and game.record.frames - pressed > 30:
+			game.hit(button)
+			pressed = game.record.frames
+		game.tick()
+		moving = memory[0xff42] or memory[0xff43]
+		shown = screen.ndarray[:, :, 1].min() < 200
+		if moving or moved:
+			tiles = {tile for row in range(18) for tile in game.visible(row)[0]} - {SPACE}
+			if moving and moved and shown and tiles and max(tiles) >= SPACE:
+				game.record.error('text beside a moving picture', f'tile {max(tiles):02x}', screen.image)
+			moved = moving
+			continue
+		view = screen.ndarray[:, :, :3].copy()
+		if player:
+			view[:, 88:] = view[96:] = 255  # also the messages
+		else:
+			view[40:96, 48:104] = 255
+		if view.min() >= 200:
+			check_picture()
+			first_picture = picture = None
+		else:
+			picture = screen.ndarray[40:96, 48:104, :3].copy()
+			if first_picture is None:
+				first_picture = picture
+		look = [row.tobytes() if row.min() < 200 else b'' for row in view.reshape(18, 8, 160, 3)] if view.min() < 200 else None
+		same = same + 1 if look == last else 0
+		# The map is copied in parts, so some rows can be later than others.
+		if last and look and any(before and before != now for before, now in zip(last, look)):
+			game.record.error('unsteady page', 'it changed without going away first', screen.image)
+		if look and same == 20:
+			page(pages)
+			pages += 1
+		last = look
+	raise Failure('the Hall of Fame never ended')
+
+
+def induct(game, team, name):
+	"""Enter the Hall of Fame like after the last battle of the League, and go on until the credits."""
+	for slot, (species, level, form, nickname, female) in enumerate(team, 1):
+		game.add(species.upper(), level, ID=(FAME_ID >> 8, FAME_ID & 0xff), DVs=(0x99, 0x99, 0x99), Personality=0x40,
+			Form=form | female << 7)
+		bank, where = game.address('wPartyMonNicknames')
+		where += (slot - 1) * 11
+		game.boy.memory[bank, where:where + 11] = (encode(nickname) + encode('@') * 11)[:11]
+	game.poke('wPlayerName', *encode((name + '@' * 8)[:8]))
+	game.poke('wPlayerID', FAME_ID >> 8, FAME_ID & 0xff)
+	seen = []
+	places = 'AnimateHallOfFame', 'HOF_AnimatePlayerPic', 'FadeOutPalettes', 'Credits'
+	for place in places:
+		game.boy.hook_register(*game.sym[place], seen.append, place)
+	try:
+		# Lance leads the way to the machine, which takes over from there.
+		game.script(('warp', *MAPS['HALL_OF_FAME'], 4, 13))
+		game.mash(lambda: 'AnimateHallOfFame' in seen, 6000, what='the Hall of Fame')
+		font = fame_font(game)
+		bank, where = game.sym['sHallOfFame']
+		entry = fame_entry(1, team)
+		if [*game.boy.memory[bank, where:where + len(entry)]] != entry:
+			game.record.error('wrong save', f'{team}', game.boy.screen.image)
+		pages = watch_fame(game, lambda: 'HOF_AnimatePlayerPic' in seen,
+			lambda page: check_fame_page(game, f'induction {page + 1}', 'New Hall of Famer!', team[page]))
+		if pages != len(team):
+			game.record.error('missing', f'{pages} pages for a team of {len(team)}', game.boy.screen.image)
+		seen.clear()
+
+		def player(_):
+			expect_rows(game, 'the player', [(4, name), (8, 'Play Time')])
+			check_page(game, 'the player', (48, 32, 40, f'{FAME_ID:05}', True))
+			if not re.search(r'\d:\d\d', game.screen_text()[9]):
+				game.record.error('missing', 'the time', game.boy.screen.image)
+		if watch_fame(game, lambda: 'FadeOutPalettes' in seen, player, True, 'a') != 1:
+			game.record.error('missing', 'the page of the player', game.boy.screen.image)
+		game.wait(lambda: 'Credits' in seen, what='the credits')
+		game.tick(200)
+		game.snap('credits')
+		if fame_font(game) != font:
+			game.record.error('garbled letters', 'in the credits', game.boy.screen.image)
+	finally:
+		for place in places:
+			game.boy.hook_deregister(*game.sym[place])
+
+
+def hall_of_fame(game):
+	"""The Hall of Fame with a full team, then the credits, a reset, and the map again."""
+	game.names.update({'Kimeramon': LONG_SPECIES, 'Greymon': 'Moon=Millenniummon'})
+	game.poke('wStatusFlags', game.get('wStatusFlags') | 1)
+	induct(game, FAME_TEAM, 'WWWMWWW')
+	# The credits take minutes, so go straight to their end.
+	resets = []
+	game.boy.hook_register(*game.sym['MainMenu'], resets.append, 1)
+	game.set('wJumptableIndex', game.get('wJumptableIndex') | 0x80)
+	game.press('a', after=60)
+	game.wait(lambda: resets or game.press('start', after=40), what='the main menu')
+	game.boy.hook_deregister(*game.sym['MainMenu'])
+	game.tick(60)
+	game.check_rows(['Continue', 'New Game', 'Options'])
+	game.press('a', after=150)
+	game.press('a', after=400)
+	game.go('PLAYERS_HOUSE_2F', *game.home)
+	return ()
+
+
+def short_hall_of_fame(game):
+	"""The Hall of Fame with a team of one, and a short name. This goes back to the map by loading a state."""
+	induct(game, FAME_TEAM[5:], 'i')
+	game.load()
+	return ()
+
+
+def hall_of_fame_pc(game):
+	"""As many teams as there can be on the PC, with every heading."""
+	game.names.update({'Kimeramon': LONG_SPECIES, 'Greymon': 'Moon=Millenniummon'})
+	counts = (200, 123, 7, 1, *[200] * 6)
+	teams = [FAME_TEAM, FAME_TEAM[2:4], *[FAME_TEAM[slot % 6:slot % 6 + 1] for slot in range(8)]]
+	bank, where = game.sym['sHallOfFame']
+	for count, team in zip(counts, teams):
+		entry = fame_entry(count, team)
+		game.boy.memory[bank, where:where + len(entry)] = entry
+		where += len(entry)
+	game.add('PATAMON')
+	game.set('wHallOfFameCount', counts[0])
+	game.set('wStatusFlags', game.get('wStatusFlags') | 1)
+	game.go('CHERRYGROVE_POKECENTER_1F', 5, 6)
+	before = game.map_looks()
+	game.script('opentext', ('callasm', game.sym['PokemonCenterPC']), 'closetext')
+	game.mash(lambda: game.cursor_at('Bill'), what='the PC menu')
+	font = fame_font(game)
+
+	opened, ready = [], []
+	hooks = (game.sym['_HallOfFamePC'], opened), (game.sym['_HallOfFamePC.loop'], ready)  # which waits for a button
+
+	def turn(button, place=None):
+		"""Press a button, and check the page that it leads to, or that it leads back to the menu."""
+		start = game.record.frames
+		opened.clear()
+		if button == 'open':
+			game.point_at('Hall of Fame')
+			game.press('a', after=1)
+			game.wait(lambda: opened, what='the Hall of Fame')
+		else:
+			game.hit(button)
+		if place is None:
+			game.tick(200)
+			game.check_rows([rf'[│ ▶]{entry}( |│|$)' for entry in ("Bill's PC", "A's PC", "Prof.Oak's PC", 'Hall of Fame', 'Turn Off')])
+			if fame_font(game) != font or read_at(game, 112, 8, 144) != 'Access whose PC?':
+				game.record.error('menu changed', f'after {button}', game.boy.screen.image)
+			return
+		team, slot = place
+		heading, number = ('HOF Master!', '') if counts[team] == 200 else ('-Time Famer', str(counts[team]))
+		if watch_fame(game, lambda: game.record.frames > start + 60 and ready[-1:] > [game.record.frames - 3], lambda _: check_fame_page(game,
+				f'team {team + 1}, {slot + 1}', heading, teams[team][slot], number)) != 1:
+			game.record.error('missing', f'the page of {teams[team][slot]}', game.boy.screen.image)
+
+	for where, seen in hooks:
+		game.boy.hook_register(*where, lambda seen: seen.append(game.record.frames), seen)
+	try:
+		# A goes through all of the teams, and back to the menu after the last one.
+		button = 'open'
+		for team, members in enumerate(teams):
+			for slot in range(len(members)):
+				turn(button, (team, slot))
+				button = 'a'
+		turn('a')
+		# Start goes on to the next team, and B leaves.
+		turn('open', (0, 0))
+		turn('a', (0, 1))
+		turn('start', (1, 0))  # with the most tiles for its animation, which the menu has text in
+		turn('b')
+	finally:
+		for where, _ in hooks:
+			game.boy.hook_deregister(*where)
+	game.choose('Turn Off')
+	game.mash(game.ended)
+	game.tick(60)
+	game.same_map(before, 'the PC')
+	game.go('PLAYERS_HOUSE_2F', *game.home)
+	return ()
+
+
 def trainer(game):
 	# The speech has to be in the bank of the map's scripts.
 	speech = game.sym['InitialRadioText1'][1]
@@ -4633,7 +4870,7 @@ def contest_boxes(game):
 	return 'Play with three coins?', 'Choose a card.'
 
 
-SCENARIOS = [intro, speeds, paragraphs, sign, yes_no, mart, items, phone, pokegear, pc, save, start_menu, short_start_menu, script_menus, pc_menus, submenus, yes_no_screens, egg, bag, digimentals, crests, dna, lists, long_lists, item_pc, long_item_pc, mailbox, main_menu, options, initial_options, reset_clock, clock, card, naming, cases, apricorns, fruit_trees, moves, signature_moves, party, party_hp, long_party, summary, summary_pages, summary_elsewhere, move_screens, wild, win, faint, trainer, command_menus, battle_names, battle_kinds, tutorial, large_pictures, picture,
+SCENARIOS = [intro, speeds, paragraphs, sign, yes_no, mart, items, phone, pokegear, pc, save, start_menu, short_start_menu, script_menus, pc_menus, submenus, yes_no_screens, egg, bag, digimentals, crests, dna, lists, long_lists, item_pc, long_item_pc, mailbox, main_menu, options, initial_options, reset_clock, clock, card, naming, cases, apricorns, fruit_trees, moves, signature_moves, party, party_hp, long_party, summary, summary_pages, summary_elsewhere, move_screens, wild, win, faint, trainer, hall_of_fame, short_hall_of_fame, hall_of_fame_pc, command_menus, battle_names, battle_kinds, tutorial, large_pictures, picture,
 	center, screens, box_details, box_menus, box_moves, small_boxes, decorations, contest_boxes]
 
 
