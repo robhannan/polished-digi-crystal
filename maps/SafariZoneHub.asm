@@ -34,17 +34,17 @@ GenericTrainerBug_maniacKai:
 	para "Their weight, their eyes,"
 	line "their abilities…"
 
-	para "Evolution is weird sometimes."
+	para "Digivolution is weird sometimes."
 	done
 
 Bug_maniacKaiSeenText:
-	text "My Kunemon evolved into"
+	text "My Kunemon Digivolved into"
 	line "a Vikemon?!"
 	done
 
 Bug_maniacKaiBeatenText:
 	text "I thought it would for sure"
-	line "evolve into Stingmon!"
+	line "Digivolve into Stingmon!"
 	done
 
 SafariZoneHubAreaSignText:

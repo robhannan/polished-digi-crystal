@@ -107,7 +107,7 @@ FuchsiaAquarium1FMagikarpSign:
 	para "Legend has it that a Swimmon"
 	line "which climbs a waterfall will"
 
-	para "evolve into a powerful"
+	para "Digivolve into a powerful"
 	line "Gyarados."
 	done
 

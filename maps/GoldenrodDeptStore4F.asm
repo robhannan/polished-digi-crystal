@@ -33,7 +33,7 @@ GoldenrodDeptStore4FCooltrainerMText:
 
 GoldenrodDeptStore4FBugCatcherText:
 	text "There are four #mon that"
-	line "evolve if exposed"
+	line "Digivolve if exposed"
 
 	para "to a Linking Cord:"
 
@@ -42,8 +42,8 @@ GoldenrodDeptStore4FBugCatcherText:
 	done
 
 GoldenrodDeptStore4FGameboyKidText:
-	text "Some #mon evolve only when"
-	line "they hold a certain item."
+	text "Some #mon Digivolve only"
+	line "when they hold a certain item."
 
 	para "I know of four:"
 

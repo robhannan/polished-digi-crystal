@@ -67,7 +67,7 @@ Pokedex_EvoTexts:
 .Fuse2: db "both at level ", EVOTEXT_LEVEL, " or higher.@"
 .FuseGroup1: db "DNA at L", EVOTEXT_LEVEL, " with ", EVOTEXT_MEMBER, ",@"
 .FuseGroup2: db EVOTEXT_MEMBER, " and ", EVOTEXT_MEMBER, ".@"
-.NoRoutes1: db "It does not evolve@"
+.NoRoutes1: db "It does not Digivolve@"
 .NoRoutes2: db "any further.@"
 
 .GrowHint1: db "Hint: It only needs to@"

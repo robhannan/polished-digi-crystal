@@ -256,7 +256,7 @@ CeladonUniversityHyperTestRoomWestwoodScript:
 	text "Our students have the tenacity"
 	line "of a Swimmon struggling"
 
-	para "to evolve. And so do you!"
+	para "to Digivolve. And so do you!"
 	done
 
 .PartyAndBoxFullText:

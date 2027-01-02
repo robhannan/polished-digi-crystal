@@ -155,7 +155,7 @@ LakeOfRageLanceScript:
 	line "but nothing else…"
 
 	para "So the Swimmon are being forced"
-	line "to evolve…"
+	line "to Digivolve…"
 	done
 
 .IntroText:
@@ -184,7 +184,7 @@ LakeOfRageLanceScript:
 	para "It seems that the lake's"
 	line "Swimmon are being forced"
 
-	para "to evolve."
+	para "to Digivolve."
 
 	para "A mysterious radio broadcast"
 	line "coming"

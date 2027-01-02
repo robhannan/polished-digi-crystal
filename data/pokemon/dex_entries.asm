@@ -1081,7 +1081,7 @@ ApocalymonPokedexEntry::
 	db "Lost Soul@"
 	text "It is the grief of"
 	next "all Digimon that"
-	next "failed to evolve."
+	next "didn't Digivolve."
 	page "It wants the world"
 	next "to share its pain.@"
 
@@ -1285,10 +1285,10 @@ DittoPokedexEntry::
 
 SECTION "EeveePokedexEntry", ROMX
 EeveePokedexEntry::
-	db "Evolution@"
-	text "Its ability to"
-	next "evolve into many"
-	next "forms allows it to"
+	db "Digivolving@"
+	text "It can Digivolve"
+	next "into many forms,"
+	next "which allows it to"
 	page "adapt smoothly"
 	next "and perfectly to"
 	next "any environment.@"
@@ -2562,7 +2562,7 @@ WeavilePokedexEntry::
 SECTION "MagnezonePokedexEntry", ROMX
 MagnezonePokedexEntry::
 	db "Magnet Area@"
-	text "It evolved from"
+	text "It Digivolved from"
 	next "exposure to a"
 	next "special magnetic"
 	page "field. Three"
@@ -2831,9 +2831,9 @@ AnnihilapePokedexEntry::
 SECTION "GyaradosRedPokedexEntry", ROMX
 GyaradosRedPokedexEntry::
 	db "Atrocious@"
-	text "Due to how rapidly"
-	next "it was forced to"
-	next "undergo evolution,"
+	text "As it was forced"
+	next "to Digivolve so"
+	next "very rapidly,"
 	page "this Gyarados re-"
 	next "tained its red"
 	next "Swimmon scales.@"
@@ -3144,11 +3144,11 @@ ZmileniumnGalarianPokedexEntry::
 SECTION "SlowkingGalarianPokedexEntry", ROMX
 SlowkingGalarianPokedexEntry::
 	db "Hexpert@"
-	text "A combination of"
-	next "toxins and the"
-	next "shock of evolving"
-	page "has caused Datamon"
-	next "to take control of"
+	text "Toxins, along with"
+	next "the shock of its"
+	next "Digivolution,"
+	page "have let Datamon"
+	next "take control of"
 	next "Slowking.@"
 
 SECTION "CorsolaGalarianPokedexEntry", ROMX

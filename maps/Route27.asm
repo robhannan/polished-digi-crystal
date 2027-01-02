@@ -391,12 +391,12 @@ GenericTrainerCooltrainerfMegan:
 	generictrainer COOLTRAINERF, MEGAN, EVENT_BEAT_COOLTRAINERF_MEGAN, CooltrainerfMeganSeenText, CooltrainerfMeganBeatenText
 
 	text "I'm checking out pre- and"
-	line "post-evolution #mon."
+	line "post-Digivolution #mon."
 
-	para "Evolution really does make"
+	para "Digivolution really does make"
 	line "#mon stronger."
 
-	para "But evolved forms also learn"
+	para "But Digivolved forms also learn"
 	line "moves later on."
 	done
 

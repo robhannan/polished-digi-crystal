@@ -27,7 +27,7 @@ SlowpokeWellB2FGymGuideScript:
 
 SlowpokeWellB2FGymGuideText:
 	text "I'm waiting to see Otamamon's"
-	line "moment of evolution."
+	line "moment of Digivolution."
 
 	para "Through observation, I made a"
 	line "new discovery."
@@ -45,5 +45,5 @@ SlowpokeWellB2FGymGuideText_GotKingsRock:
 	text "I'm going to be like Otamamon."
 
 	para "I'll wait patiently, so I can see"
-	line "one evolve."
+	line "one Digivolve."
 	done

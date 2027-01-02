@@ -747,7 +747,7 @@ ElmsLabPC:
 	jumpthistext
 
 	text "Observations On"
-	line "#mon Evolution"
+	line "#mon Digivolution"
 
 	para "…It says on the screen…"
 	done
@@ -1164,7 +1164,7 @@ ElmAfterTheftText7:
 	text "And write to me sometimes too."
 
 	para "If you want to know how your"
-	line "#mon might evolve,"
+	line "#mon might Digivolve,"
 
 	para "then my research will be"
 	line "invaluable!"

@@ -361,14 +361,14 @@ Route38SignText:
 Route38TrainerTipsText:
 	text "Trainer Tips"
 
-	para "If a #mon is trying to evolve,"
-	line "you can stop it."
+	para "If a #mon is trying to"
+	line "Digivolve, you can stop it."
 
 	para "Press the B Button during"
-	line "evolution."
+	line "Digivolution."
 
 	para "That startles the #mon and"
-	line "stops its evolution."
+	line "stops its Digivolution."
 	done
 
 Route38AdvancedTipsText:

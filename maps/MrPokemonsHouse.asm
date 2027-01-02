@@ -208,8 +208,8 @@ MrPokemonIntroText3:
 	para "I was intrigued, so I sent mail"
 	line "to Prof.Elm."
 
-	para "For #mon evolution, Prof.Elm"
-	line "is the authority."
+	para "For #mon Digivolution,"
+	line "Prof.Elm is the authority."
 	done
 
 MrPokemonIntroText4:

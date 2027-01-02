@@ -180,18 +180,18 @@ GenericTrainerBug_catcherBenny:
 	generictrainer BUG_CATCHER, BENNY, EVENT_BEAT_BUG_CATCHER_BENNY, .SeenText, .BeatenText
 
 	text "#mon become stronger if they"
-	line "evolve. Really!"
+	line "Digivolve. Really!"
 	done
 
 .SeenText:
-	text "Bug #mon evolve young."
+	text "Bug #mon Digivolve young."
 
 	para "So they get stronger that"
 	line "much faster."
 	done
 
 .BeatenText:
-	text "Just evolving isn't enough!"
+	text "Just Digivolving isn't enough!"
 	done
 
 GenericTrainerBug_catcherAl:
