@@ -355,11 +355,14 @@ PopulateDecoCategoryMenu:
 	jr nc, .beyond_eight
 	xor a
 	ld [wWhichIndexSet], a
+	farcall InitDecorationListNames
 	ld hl, .NonscrollingMenuHeader
 	call LoadMenuHeader
+	call DrawVariableLengthMenuBox
+	call ShowNarrowMenu ; cover the entries that have the same tiles
 	call DoNthMenu
 	call nc, DoDecorationAction2
-	jmp ExitMenu
+	jr .close
 
 .beyond_eight
 	ld hl, wNumOwnedDecoCategories
@@ -374,6 +377,9 @@ PopulateDecoCategoryMenu:
 	xor a
 	assert NO_BG_MAP_TRANSFER == 0
 	ldh [hBGMapMode], a
+	farcall InitDecorationListNames
+	call ClearWholeMenuBox
+	call ShowNarrowMenu
 	call InitScrollingMenu
 	xor a
 	ld [wMenuScrollPosition], a
@@ -381,6 +387,14 @@ PopulateDecoCategoryMenu:
 	ld a, [wMenuJoypad]
 	cp 2
 	call nz, DoDecorationAction2
+.close
+	; The list shares tiles with the menus behind it, so take its names off the screen and
+	; draw those again.
+	call ClearWholeMenuBox
+	call ShowNarrowMenu
+	ld a, 1 ; the PC in this room
+	ld [wWhichIndexSet], a
+	farcall PlayersPC_DrawTiles
 	jmp ExitMenu
 
 .empty
@@ -410,13 +424,17 @@ PopulateDecoCategoryMenu:
 	db 1 ; default option
 
 .ScrollingMenuData:
-	db SCROLLINGMENU_DISPLAY_ARROWS ; flags
+	db SCROLLINGMENU_DISPLAY_ARROWS | SCROLLINGMENU_CALL_FUNCTION1_CANCEL | SCROLLINGMENU_ENABLE_FUNCTION3 ; flags
 	db 8, 0 ; rows, columns
 	db SCROLLINGMENU_ITEMS_NORMAL ; horizontal spacing
 	dbw 0, wDecoNameBuffer ; text pointer
 	dba DecorationMenuFunction
 	dbw 0, 0
-	dbw 0, 0
+	dba .ShowNames
+
+.ShowNames:
+	; One of the names has tiles in another bank, so attributes change with every step.
+	jmp ShowNarrowMenu
 
 GetDecorationData:
 	ld hl, DecorationAttributes
@@ -436,13 +454,18 @@ GetDecorationName:
 	jmp CopyName2
 
 DecorationMenuFunction:
+	ld h, d
+	ld l, e
 	ld a, [wMenuSelection]
-	push de
-	call GetDecorationData
-	call GetDecoName
-	pop hl
-	rst PlaceString
-	ret
+	ld e, a
+	ld d, NARROW_LIST_DECORATION
+	farjp PlaceNarrowListName
+
+GetDecorationListName::
+; Copy the name of decoration e to wStringBuffer1.
+	ld a, e
+	ld hl, wStringBuffer1
+	jr GetDecorationName
 
 DoDecorationAction2:
 	ld a, [wMenuSelection]

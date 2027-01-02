@@ -654,6 +654,8 @@ Special_HyperTrain:
 
 	ld hl, .MenuHeader
 	call LoadMenuHeader
+	ld a, MENU_TILES_MAP
+	ld [wMenuTileSet], a
 	call _2DMenu
 	push af
 	call CloseWindow

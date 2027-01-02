@@ -1088,7 +1088,7 @@ UploadNarrowCells::
 	ldh [rWBK], a
 	ret
 
-EnableNarrowCells:
+EnableNarrowCells::
 ; Draw strings in lines of up to c cells, the first of which is at hl.
 	ld a, c
 	ld [wNarrowCellCount], a
@@ -1502,6 +1502,37 @@ InitBoxListNames::
 	ld e, BOX_LIST_CELLS
 	jr _InitNarrowListNames
 
+InitFloorListNames::
+	lb bc, FLOOR_TILE, FLOOR_SLOTS
+	ld e, FLOOR_CELLS
+	jr InitNarrowListNamesInBank1
+
+InitDecorationListNames::
+	lb bc, 0, DECO_LIST_SLOTS
+	ld e, DECO_LIST_CELLS
+	call InitNarrowListNamesInBank1
+	ld hl, wNarrowListNames + 2
+	ld de, .DecorationTiles
+	ld c, DECO_LIST_SLOTS
+.decoration_loop
+	ld a, [de]
+	inc de
+	ld [hli], a
+	inc hl
+	inc hl
+	dec c
+	jr nz, .decoration_loop
+	ret
+
+.DecorationTiles:
+; These fit between the tiles of the map, those of a message, and the blank one at $7f.
+; They're used from the last one on, and the menus behind the list have the first five.
+; A list that's long enough to use those covers the entries that have the same tiles.
+	table_width 1
+	db $9c, $aa, $8e, $80, $67
+	db DECO_LIST_TILE_0, $59, $e1, $ef
+	assert_table_length DECO_LIST_SLOTS
+
 InitNarrowListNamesInBank1::
 ; The same for names of e cells each, with bank 1 tiles that don't go past $7f or $ff.
 	set 7, e
@@ -1593,6 +1624,25 @@ PlaceNarrowListName::
 	res 7, c
 	add a
 	jmp nc, PlaceNarrowCells
+	ld a, [wNarrowListNames]
+	cp NARROW_LIST_DECORATION
+	jmp nz, PlaceNarrowCellsInBank1
+	ld a, b
+	cp DECO_LIST_TILE_0
+	jmp nz, PlaceNarrowCellsInBank1
+	; The menu behind may have had bank 1 tiles in the same place.
+	push hl
+	push bc
+	ld de, NARROW_TILEMAP_TO_ATTRMAP
+	add hl, de
+.bank0_loop
+	res B_BG_BANK1, [hl]
+	inc hl
+	dec c
+	jr nz, .bank0_loop
+	pop bc
+	pop hl
+	jmp PlaceNarrowCells
 	jmp PlaceNarrowCellsInBank1
 
 .MoveToFront:
@@ -1639,6 +1689,8 @@ PlaceNarrowListName::
 	dw GetApricornName
 	dw .GetBoxName
 	dw .GetBoxThemeName
+	dw .GetFloorName
+	dw .GetDecorationName
 	assert_table_length NUM_NARROW_LIST_KINDS
 
 .GetMailAuthor:
@@ -1650,6 +1702,12 @@ PlaceNarrowListName::
 .GetBoxName:
 	ld b, e
 	farjp GetBoxName
+
+.GetFloorName:
+	farjp GetFloorName
+
+.GetDecorationName:
+	farjp GetDecorationListName
 
 .GetBoxThemeName:
 	farjp GetBoxThemeName

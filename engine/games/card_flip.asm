@@ -436,7 +436,8 @@ CardFlip_PrintCoinBalance:
 	call Textbox
 	hlcoord 9, 16
 	ld de, .CoinStr
-	rst PlaceString
+	lb bc, COIN_LABEL_TILE, COIN_LABEL_CELLS
+	call PlaceMenuLabel
 	hlcoord 14, 16
 	ld de, wCoins
 	lb bc, PRINTNUM_LEADINGZEROS | 2, 5

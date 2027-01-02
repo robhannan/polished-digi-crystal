@@ -43,7 +43,7 @@ DEF NARROW_LIST_X EQU 5
 DEF NARROW_LIST_NAME_TILES EQU SCREEN_WIDTH - NARROW_LIST_X - 1
 DEF NARROW_LIST_MOVE_CELLS EQU NARROW_LIST_NAME_TILES - 3 ; these come after a number
 DEF NARROW_LIST_NAME_ENTRY EQU 3 ; size of an entry of wNarrowListNames
-DEF MAX_NARROW_LIST_NAMES EQU 7 ; one more than the longest list has on screen
+DEF MAX_NARROW_LIST_NAMES EQU 9 ; one more than the longest list has on screen
 
 ; For the names of four moves during a battle, or when using an item on one of them.
 ; These are bank 1 tiles that moving pictures have while they play.
@@ -110,6 +110,48 @@ DEF NARROW_PC_TILE_2   EQU $70 ; to $7e
 DEF KURT_APRICORN_TILE  EQU $80 ; to $b5, the last 9 for the quantity box
 DEF KURT_APRICORN_CELLS EQU 9
 DEF KURT_APRICORN_SLOTS EQU 5 ; one more than on screen
+
+; For choosing a floor in an elevator
+DEF FLOOR_TILE        EQU $80 ; to $93
+DEF FLOOR_CELLS       EQU 4
+DEF FLOOR_SLOTS       EQU 5 ; one more than on screen
+DEF FLOOR_LABEL_TILE  EQU FLOOR_TILE + FLOOR_SLOTS * FLOOR_CELLS ; to $9b, for the current floor
+DEF FLOOR_LABEL_CELLS EQU 4
+
+; For the money and coins on top of a map. Menus share the other free tiles of the map.
+DEF MONEY_LABEL_TILE  EQU $4d ; to $53
+DEF MONEY_LABEL_CELLS EQU 4
+DEF COIN_LABEL_TILE   EQU MONEY_LABEL_TILE + MONEY_LABEL_CELLS
+DEF COIN_LABEL_CELLS  EQU 3
+
+; For the box of a contest, which can be behind a menu and a message
+DEF CONTEST_LABEL_TILE EQU $00 ; to $14
+DEF CONTEST_NAME_CELLS EQU 11
+DEF CONTEST_LEVEL_CELLS EQU 3
+; For comparing two Digimon, on a screen of its own
+DEF CONTEST_TITLE_CELLS  EQU 9
+DEF CONTEST_HEALTH_CELLS EQU 4
+
+; For the bank account at home
+DEF MOM_LABEL_TILE  EQU NARROW_ROOM_TILE ; to $99
+DEF MOM_LABEL_CELLS EQU 5
+
+; For choosing how many of an item to give
+DEF ITEM_MANIAC_NAME_CELLS EQU 12
+
+; For who sends a mail. The names are first names.
+DEF CALLER_NAME_CELLS  EQU 9
+DEF CALLER_CLASS_CELLS EQU 9
+
+; For the lists of decorations in the room of the player. The menus behind them have some of
+; these tiles too, so they get drawn again.
+DEF DECO_LIST_CELLS  EQU 14
+DEF DECO_LIST_SLOTS  EQU 9 ; one more than on screen
+DEF DECO_LIST_TILE_0 EQU $40 ; to $4d. This one is in bank 0.
+
+; For the names of registered items. There are no messages along with them.
+DEF REGISTERED_ITEM_TILE  EQU NARROW_TEXT_TILE ; to $ec
+DEF REGISTERED_ITEM_CELLS EQU 12
 
 ; Screens of their own have all of bank 1 below $80 for labels, except that the main
 ; menu comes back after the clock has been reset.
@@ -187,6 +229,8 @@ DEF BATTLE_MENU_TILES EQU $100 - BATTLE_MENU_TILE
 	const NARROW_LIST_APRICORN
 	const NARROW_LIST_BOX
 	const NARROW_LIST_BOX_THEME
+	const NARROW_LIST_FLOOR
+	const NARROW_LIST_DECORATION
 DEF NUM_NARROW_LIST_KINDS EQU const_value
 
 DEF NARROW_LINE_LENGTH      EQU TEXTBOX_INNERW * 8 / 3 ; most letters are at least 3 pixels wide

@@ -50,13 +50,22 @@ ItemManiac_SelectQuantity:
 	ld [wItemQuantityChangeBuffer], a
 	ld hl, .MenuDataHeader
 	call LoadMenuHeader
+	xor a
+	assert NO_BG_MAP_TRANSFER == 0
+	ldh [hBGMapMode], a
 	call MenuBox
+	ld a, [wCurItem]
+	ld [wNamedObjectIndex], a
+	call GetItemName
+	call .GetItemNameCells
+	call PlaceMenuLabel
 	call ApplyTilemap
 .loop
 	ld a, TRANSFER_TILEMAP
 	ldh [hBGMapMode], a
 	call MenuBox
-	call .PlaceItemName
+	call .GetItemNameCells
+	farcall PlaceNarrowCellsInBank1
 	call .PlaceItemQuantity
 	call UpdateSprites
 	farcall BuySellToss_InterpretJoypad
@@ -93,14 +102,13 @@ ItemManiac_SelectQuantity:
 	db MENU_BACKUP_TILES
 	menu_coords 6, 9, 19, 12
 
-.PlaceItemName:
+.GetItemNameCells:
+	push de
 	call MenuBoxCoord2Tile
 	ld de, SCREEN_WIDTH + 1
 	add hl, de
-	ld a, [wCurItem]
-	ld [wNamedObjectIndex], a
-	call GetItemName
-	rst PlaceString
+	pop de
+	lb bc, NARROW_MAP_TILE, ITEM_MANIAC_NAME_CELLS
 	ret
 
 .PlaceItemQuantity:

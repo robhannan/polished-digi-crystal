@@ -135,7 +135,6 @@ INCLUDE "engine/pokemon/mon_submenu.asm"
 INCLUDE "engine/battle/menu.asm"
 INCLUDE "engine/items/buy_sell_toss.asm"
 INCLUDE "engine/menus/trainer_card.asm"
-INCLUDE "engine/events/prof_oaks_pc.asm"
 INCLUDE "engine/overworld/decorations.asm"
 INCLUDE "engine/pokemon/level_up_happiness.asm"
 INCLUDE "engine/battle/read_trainer_dvs.asm"
@@ -347,6 +346,11 @@ SECTION "bank21", ROMX
 
 INCLUDE "engine/events/halloffame.asm"
 INCLUDE "engine/pokemon/abilities.asm"
+
+
+SECTION "Prof. Oak's PC", ROMX
+
+INCLUDE "engine/events/prof_oaks_pc.asm"
 
 
 SECTION "Crystal Features 2", ROMX
