@@ -195,7 +195,10 @@ ClearActorHUD:
 ClearEnemyHUD:
 	hlcoord 0, 0
 	lb bc, 3, 11
-	jmp ClearBox
+	call ClearBox
+	hlcoord HUD_NAME_CELLS, 0
+	ld [hl], ' '
+	ret
 
 BattleAnimCmd_ClearOpponentHUD:
 	ldh a, [hBattleTurn]
@@ -207,7 +210,8 @@ ClearPlayerHUD:
 	lb bc, 5, 9
 	call ClearBox
 	ld a, ' '
-	hlcoord 10, 7
+	hlcoord HUD_PLAYER_X, 7
+	ld [hli], a
 	ld [hl], a
 	hlcoord 10, 11
 	ld [hl], a

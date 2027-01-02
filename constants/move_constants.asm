@@ -8,7 +8,7 @@
 	const NO_MOVE       ; $00
 	const ACROBATICS    ; $01
 	const KARATE_CHOP   ; $02
-	const DOUBLE_SLAP   ; $03
+	const OBLIVION      ; $03
 	const AERIAL_ACE    ; $04
 	const DRAGON_CLAW   ; $05
 	const PAY_DAY       ; $06
@@ -320,34 +320,39 @@ DEF FIRST_SIGNATURE_ANIM EQU const_value
 	const ANIM_POOP_TOSS         ; $12e
 	const ANIM_OXYGEN_TORPEDO    ; $12f
 	const ANIM_TERRA_TRI_ATTACK  ; $130
+	const ANIM_HEAT_VIPER        ; $131
+	const ANIM_TIME_UNLIMITED    ; $132
+	const ANIM_DEATH_CRYSTAL     ; $133
+	const ANIM_CHRONO_PARADOX    ; $134
+	const ANIM_VANQUISH_DRIVE    ; $135
 
-	const ANIM_SLP                ; $131
-	const ANIM_BRN                ; $132
-	const ANIM_PSN                ; $133
-	const ANIM_SAP                ; $134
-	const ANIM_FRZ                ; $135
-	const ANIM_PAR                ; $136
-	const ANIM_IN_LOVE            ; $137
-	const ANIM_IN_SANDSTORM       ; $138
-	const ANIM_IN_HAIL            ; $139
-	const ANIM_UNDER_CURSE        ; $13a
-	const ANIM_CONFUSED           ; $13b
-	const ANIM_STAT_UP            ; $13c
-	const ANIM_STAT_DOWN          ; $13d
-	const ANIM_SHARPEN            ; $13e
+	const ANIM_SLP                ; $136
+	const ANIM_BRN                ; $137
+	const ANIM_PSN                ; $138
+	const ANIM_SAP                ; $139
+	const ANIM_FRZ                ; $13a
+	const ANIM_PAR                ; $13b
+	const ANIM_IN_LOVE            ; $13c
+	const ANIM_IN_SANDSTORM       ; $13d
+	const ANIM_IN_HAIL            ; $13e
+	const ANIM_UNDER_CURSE        ; $13f
+	const ANIM_CONFUSED           ; $140
+	const ANIM_STAT_UP            ; $141
+	const ANIM_STAT_DOWN          ; $142
+	const ANIM_SHARPEN            ; $143
 
 	; These animations play no matter the battle animation settings
-	const ANIM_THROW_POKE_BALL    ; $13f
-	const ANIM_SEND_OUT_MON       ; $140
-	const ANIM_RETURN_MON         ; $141
-	const ANIM_GHOST_TRANSFORM    ; $142
+	const ANIM_THROW_POKE_BALL    ; $144
+	const ANIM_SEND_OUT_MON       ; $145
+	const ANIM_RETURN_MON         ; $146
+	const ANIM_GHOST_TRANSFORM    ; $147
 
 	; Generic "hit" animations
-	const ANIM_MISS               ; $143
-	const ANIM_ENEMY_DAMAGE       ; $144
-	const ANIM_PLAYER_DAMAGE      ; $145
-	const ANIM_HIT_CONFUSION      ; $146
-	const ANIM_HELD_ITEM_TRIGGER  ; $147
+	const ANIM_MISS               ; $148
+	const ANIM_ENEMY_DAMAGE       ; $149
+	const ANIM_PLAYER_DAMAGE      ; $14a
+	const ANIM_HIT_CONFUSION      ; $14b
+	const ANIM_HELD_ITEM_TRIGGER  ; $14c
 
 DEF ANIM_AFFECTION EQU ANIM_IN_LOVE ; just an alias for now
 DEF NUM_BATTLE_ANIMS EQU const_value - 1

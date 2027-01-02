@@ -266,6 +266,8 @@ AnimObjLionGFX::         INCBIN "gfx/battle_anims/lion.2bpp.lzp"
 AnimObjDarkFistGFX::     INCBIN "gfx/battle_anims/dark_fist.2bpp.lzp"
 AnimObjCherryBombGFX::   INCBIN "gfx/battle_anims/cherry_bomb.2bpp.lzp"
 AnimObjPoopGFX::         INCBIN "gfx/battle_anims/poop.2bpp.lzp"
+AnimObjClockGFX::        INCBIN "gfx/battle_anims/clock.2bpp.lzp"
+AnimObjRiftGFX::         INCBIN "gfx/battle_anims/rift.2bpp.lzp"
 AnimObjPokeBallBGGFX::   INCBIN "gfx/battle_balls/background.2bpp.lzp"
 
 

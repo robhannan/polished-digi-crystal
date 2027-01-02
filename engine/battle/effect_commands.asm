@@ -4955,6 +4955,7 @@ UpdateMoveData:
 	pop hl
 
 	call GetFixedMoveStruct
+	farcall SetUserMoveCategory
 	farcall GetUserMoveName
 	jmp CopyName1
 

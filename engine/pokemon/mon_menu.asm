@@ -1704,7 +1704,7 @@ MoveScreen_ListMovesFast:
 	ld de, String_PowAcc
 	rst PlaceString
 
-	call GetCurMoveFixedCategory
+	farcall GetTempMonMoveCategory
 	ld b, a
 	push bc
 	ld hl, CategoryIconGFX

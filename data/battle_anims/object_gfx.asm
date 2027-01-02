@@ -108,6 +108,8 @@ AnimObjGFX:
 	battleanimgfx  8, AnimObjDarkFistGFX
 	battleanimgfx  8, AnimObjCherryBombGFX
 	battleanimgfx  8, AnimObjPoopGFX
+	battleanimgfx 10, AnimObjClockGFX
+	battleanimgfx 46, AnimObjRiftGFX
 	battleanimgfx  1 ; ANIM_GFX_PLAYERHEAD
 	battleanimgfx  1 ; ANIM_GFX_ENEMYFEET
 	battleanimgfx 10, AnimObjPokeBallBGGFX

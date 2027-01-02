@@ -14,6 +14,7 @@ Exits 1 on any problem.
 """
 
 import argparse
+import glob
 import re
 import subprocess
 from collections import Counter
@@ -769,6 +770,32 @@ def check_decorations(font, species):
 			problems.append(f'contest: {name} does not fit in {numbers["CONTEST_NAME_CELLS"]} cells')
 
 
+def check_hud_names(font, species):
+	"""The names beside the HP bars have room, and tiles that no text, menu or frame in a battle needs."""
+	numbers, size = read_numbers(), lambda name: numbers['HUD_' + name]
+	cells = size('NAME_CELLS')
+	names = re.findall(r'rawchar "([^"@]+)@*"', read('data/pokemon/names.asm'))
+	for name in [*names, species, 'Moon=Millenniummon', 'W' * (numbers['MON_NAME_LENGTH'] - 1)]:
+		if font.width(name) - 1 > cells * 8:
+			problems.append(f'battle: {name} does not fit in {cells} cells')
+	first, rest = size('PLAYER_TILES'), cells - size('PLAYER_TILES')
+	tiles = [*range(size('ENEMY_TILE'), size('ENEMY_TILE') + cells), *range(size('PLAYER_TILE'), size('PLAYER_TILE') + first),
+		*range(size('PLAYER_TILE_2'), size('PLAYER_TILE_2') + rest)]
+	chars = {font.ids[char]: char for char in font.ids if char not in ('<PLAYER>', '<RIVAL>')}
+	needed = {font.ids[char] for char in 'ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789.-/%+×!?▶▷▼▲◀…┌─┐│┃└━┘'}
+	needed |= {font.ids[char] for char in ('<LV>', '<BOLDH>', '<BOLDP>', '<BLACK>')}
+	needed |= {*range(numbers['YES_TILE'], numbers['NO_TILE'] + 2)}
+	if len({*tiles}) < 2 * cells or needed & {*tiles} or min(tiles) < 0x80:
+		problems.append('battle: the tiles of the names overlap each other or letters that a battle needs')
+	# Strings in the regular font. Everything in text commands is narrow.
+	for path in sorted(glob.glob('engine/battle/**/*.asm', recursive=True)) + ['home/battle.asm']:
+		for line in read(path).splitlines():
+			for string in re.findall(r'^(?:\.?\w+:+)?\s*(?:db|next1?|ld (?:a|\[hl\]),) .*?["\']([^"\']+)["\']', line.split(';')[0]):
+				for char in font.token.findall(string):
+					if font.ids.get(char) in tiles and path != 'engine/battle/battle_transition.asm':
+						problems.append(f'{path}: {char} is where the names beside the HP bars are')
+
+
 def read_numbers():
 	"""The numbers in the constants for text."""
 	values = {'TEXTBOX_INNERW': 18}
@@ -910,6 +937,7 @@ def find_problems(font, strict=False):
 	check_options(font)
 	check_boxes(font, species)
 	check_decorations(font, species)
+	check_hud_names(font, species)
 	check_map_tiles()
 
 	widest = sorted(checker.done.items(), key=lambda item: (-item[1], item[0]))

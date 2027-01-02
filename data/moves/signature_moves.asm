@@ -242,4 +242,11 @@ SignatureMoves:
 	signature_move GESOMON,    OCTAZOOKA,    OCTAZOOKA,            "Deadly Shade"
 	signature_move MRNKIMERAM, AQUA_TAIL,    WHIRLPOOL,            "Poseidon Vortex"
 
+	; The ??? Digimon
+	signature_move KIMERAMON,  OBLIVION,     ANIM_HEAT_VIPER,      "Heat Viper"
+	signature_move MILENIUMON, OBLIVION,     ANIM_TIME_UNLIMITED,  "Time Unlimited"
+	signature_move MMILENIUMN, OBLIVION,     ANIM_DEATH_CRYSTAL,   "Death Crystal"
+	signature_move ZMILENIUMN, OBLIVION,     ANIM_CHRONO_PARADOX,  "Chrono Paradox"
+	signature_move EATER,      OBLIVION,     ANIM_VANQUISH_DRIVE,  "Vanquish Drive"
+
 	db 0 ; end

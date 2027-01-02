@@ -222,6 +222,18 @@ DEF INITIAL_OPTIONS_VALUE_CELLS EQU 3
 DEF BATTLE_MENU_TILE  EQU NARROW_PIC_TEXT_TILE + TEXTBOX_INNERW * 2 ; to $ff
 DEF BATTLE_MENU_TILES EQU $100 - BATTLE_MENU_TILE
 
+; For the names beside the HP bars in battle. These are in bank 0, in place of letters of the
+; regular font that nothing shows during a battle: ":♂♀" and "'" with what comes after it,
+; "<PO><KE><PK><MN><ID>№", and "↑↓′″<MAIL>". Pictures and their animations never get there.
+; Loading the font replaces them, and RestoreHUDNames brings them back.
+DEF HUD_NAME_CELLS     EQU 11
+DEF HUD_ENEMY_TILE     EQU $bd ; to $c7
+DEF HUD_PLAYER_TILE    EQU $d0 ; to $d5
+DEF HUD_PLAYER_TILES   EQU 6
+DEF HUD_PLAYER_TILE_2  EQU $f2 ; to $f6
+DEF HUD_PLAYER_X       EQU SCREEN_WIDTH - HUD_NAME_CELLS
+DEF HUD_PLAYER_INDENT  EQU 16 ; pixels, unless the name needs them
+
 ; Kinds of names in wNarrowListNames
 	const_def
 	const NARROW_LIST_ITEM
