@@ -560,6 +560,14 @@ TryToEvolve:
 	ld a, NARROW_PIC_TEXT_TILE
 	ld [wNarrowTextTile], a
 	ld hl, Text_WhatEvolving
+	ld a, [wEvolutionPartnerCount]
+	and a
+	jr z, .got_text
+	ld hl, Text_WhatDNADigivolving
+	dec a
+	jr z, .got_text
+	ld hl, Text_WhatSeveralDNADigivolving
+.got_text
 	call PrintText
 
 	ld c, 50
@@ -775,6 +783,12 @@ Text_StoppedEvolving:
 Text_WhatEvolving:
 	; What? @ is evolving!
 	text_farend _EvolvingText
+Text_WhatDNADigivolving:
+	; What? @ and @ are DNA Digivolving!
+	text_farend _DNADigivolvingText
+Text_WhatSeveralDNADigivolving:
+	; What? @ and the others are DNA Digivolving!
+	text_farend _DNADigivolvingSeveralText
 LearnEvolutionMove:
 	; c = species
 	ld a, [wTempSpecies]

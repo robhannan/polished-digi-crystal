@@ -4182,6 +4182,26 @@ _DNADigivolveSeveralText::
 	text "?"
 	done
 
+SECTION "_DNADigivolvingText", ROMX
+_DNADigivolvingText::
+	text "What? "
+	text_ram wStringBuffer2
+	text " and"
+	wrap ""
+	text_ram wStringBuffer1
+	text " are"
+	wrap "DNA Digivolving!"
+	done
+
+SECTION "_DNADigivolvingSeveralText", ROMX
+_DNADigivolvingSeveralText::
+	text "What? "
+	text_ram wStringBuffer2
+	text " and"
+	wrap "the others are"
+	wrap "DNA Digivolving!"
+	done
+
 SECTION "_DNARemoveMailText", ROMX
 _DNARemoveMailText::
 	text "Take the Mail from"
