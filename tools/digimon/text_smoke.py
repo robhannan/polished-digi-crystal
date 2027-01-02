@@ -2644,7 +2644,7 @@ def signature_moves(game):
 			break
 		game.press('right', after=60)
 	game.use('Rare Candy', 'Gabumon')
-	game.mash('evolved into Garurumon!')
+	game.mash('Digivolved into Garurumon!')
 	game.back('Rare Candy')
 	game.leave()
 	game.script('opentext', game.special('MoveDeletion'), 'waitbutton', 'closetext')
