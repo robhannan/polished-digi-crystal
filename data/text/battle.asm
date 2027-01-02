@@ -427,7 +427,7 @@ BattleText_TheresNoWillToBattle:
 	prompt
 
 BattleText_AnEGGCantBattle:
-	text "An Egg can't battle!"
+	text "A Digi-egg can't battle!"
 	prompt
 
 BattleText_CantEscape:

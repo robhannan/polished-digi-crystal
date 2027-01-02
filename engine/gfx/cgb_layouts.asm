@@ -42,6 +42,7 @@ LoadCGBLayout::
 	dw _CGB_ReadMail
 	dw _CGB_FlyMap
 	dw _CGB_NewDiploma
+	dw _CGB_DNADigivolution
 	assert_table_length NUM_CGB_LAYOUTS - 1 ; discount CGB_RAM
 
 _CGB_BattleGrayscale:
@@ -678,32 +679,7 @@ _CGB_Evolution:
 	jr .got_palette
 
 .pokemon
-	ld hl, wTempMonPersonality
-	ld c, l
-	ld b, h
-	ld a, [wPlayerHPPal]
-	call GetPlayerOrMonPalettePointer
-	call LoadPalette_White_Col1_Col2_Black
-	; hl = DVs
-	ld hl, wPartyMon1DVs
-	ld bc, PARTYMON_STRUCT_LENGTH
-	ld a, [wCurPartyMon]
-	rst AddNTimes
-	; c = species
-	ld a, [wCurPartySpecies]
-	ld c, a
-	; b = form
-	ld a, [wCurForm]
-	ld b, a
-	; vary colors by DVs
-	call CopyDVsToColorVaryDVs
-	ld hl, wBGPals1 palette 0 + 2
-	call VaryColorsByDVs
-
-	ld hl, BattleObjectPals
-	ld de, wOBPals1 palette 2
-	ld c, 6 palettes
-	call LoadPalettes
+	call LoadEvolutionPalettes
 
 .got_palette
 	call WipeAttrMap
@@ -744,6 +720,104 @@ _CGB_Evolution:
 	ldcoord_a 15, 9, wAttrmap
 
 	jmp _CGB_FinishLayout
+
+LoadEvolutionPalettes:
+; Load the Digimon's palette to de, and the ones for the balls of light.
+	ld hl, wTempMonPersonality
+	ld c, l
+	ld b, h
+	ld a, [wPlayerHPPal]
+	call GetPlayerOrMonPalettePointer
+	call LoadPalette_White_Col1_Col2_Black
+	; hl = DVs
+	ld hl, wPartyMon1DVs
+	ld bc, PARTYMON_STRUCT_LENGTH
+	ld a, [wCurPartyMon]
+	rst AddNTimes
+	; c = species
+	ld a, [wCurPartySpecies]
+	ld c, a
+	; b = form
+	ld a, [wCurForm]
+	ld b, a
+	; vary colors by DVs
+	call CopyDVsToColorVaryDVs
+	ld hl, wBGPals1 palette 0 + 2
+	call VaryColorsByDVs
+
+	ld hl, BattleObjectPals
+	ld de, wOBPals1 palette 2
+	ld c, 6 palettes
+	jmp LoadPalettes
+
+_CGB_DNADigivolution:
+; Like _CGB_Evolution, with partner number n using palette n + 2.
+; The animation sets the attributes.
+	ld de, wBGPals1
+	dec c
+	jr nz, .pokemon
+	ld b, 2 + MAX_DNA_PARTNERS
+.dark_loop
+	ld hl, DarkGrayPalette
+	call LoadOnePalette
+	dec b
+	jr nz, .dark_loop
+	jr .got_palettes
+
+.pokemon
+	call LoadEvolutionPalettes
+	ld de, wBGPals1 palette 2
+	ld hl, wEvolutionPartnerSlots
+	ld a, [wEvolutionPartnerCount]
+.partner_loop
+	push af
+	ld a, [hli]
+	push hl
+	ld hl, wPartyMon1Species
+	call GetPartyLocation
+	ld a, [hl] ; species
+	ld bc, MON_PERSONALITY - MON_SPECIES
+	add hl, bc
+	ld c, l
+	ld b, h
+	push af
+	push bc
+	push de
+	call GetMonNormalOrShinyPalettePointer
+	pop de
+	push de
+	call LoadPalette_White_Col1_Col2_Black
+	pop hl
+	pop bc
+	pop af
+	push de
+	push hl
+	; vary colors by DVs
+	ld h, b
+	ld l, c
+	ld c, a
+	inc hl ; form
+	ld a, [hl]
+	and SPECIESFORM_MASK
+	ld b, a
+	ld de, MON_DVS - MON_FORM
+	add hl, de
+	call CopyDVsToColorVaryDVs
+	pop hl
+	inc hl
+	inc hl
+	call VaryColorsByDVs
+	pop de
+	pop hl
+	pop af
+	dec a
+	jr nz, .partner_loop
+
+.got_palettes
+	ld hl, SpotlightPalette
+	ld de, wBGPals1 palette 1
+	call LoadOnePalette
+	jmp _CGB_ForceUpdateLayout
 
 SpotlightPalette:
 INCLUDE "gfx/evo/spotlight.pal"

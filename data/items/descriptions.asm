@@ -1438,7 +1438,7 @@ ItemfinderDesc:
 	done
 
 MysteryEggDesc:
-	text "An Egg obtained from Mr.#mon."
+	text "A Digi-egg from Mr.#mon."
 	done
 
 SquirtBottleDesc:
@@ -1543,7 +1543,7 @@ ShinyCharmDesc:
 	done
 
 OvalCharmDesc:
-	text "A charm for finding Eggs."
+	text "A charm for finding Digi-eggs."
 	done
 
 CatchCharmDesc:

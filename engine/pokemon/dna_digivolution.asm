@@ -390,6 +390,19 @@ PrepareDNAFusion:
 ; not change until TryToEvolve succeeds.
 	push bc
 	push de
+	; List the partners for the animation.
+	ld hl, wEvolutionPartnerSlots
+	ld c, 0
+.list_loop
+	call NextDNAPartner
+	jr nc, .listed
+	ld a, e
+	ld [hli], a
+	inc c
+	jr .list_loop
+.listed
+	ld a, c
+	ld [wEvolutionPartnerCount], a
 	xor a
 	ld [wMonType], a
 	ld [wForceEvolution], a

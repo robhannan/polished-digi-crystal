@@ -588,6 +588,9 @@ wEvolutionNewSpecies:: db
 wEvolutionNewForm:: db
 wEvolutionPicOffset:: db
 wEvolutionCanceled:: db
+wEvolutionPartnerCount:: db ; 0 unless this is a DNA Digivolution
+wEvolutionPartnerSlots:: ds MAX_DNA_PARTNERS
+wEvolutionPartnerShown:: db ; index into wEvolutionPartnerSlots
 
 NEXTU
 ; Magikarp length

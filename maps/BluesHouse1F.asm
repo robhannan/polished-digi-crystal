@@ -116,5 +116,5 @@ DaisyScript:
 	jumpthistext
 
 	text "Daisy: Oh, sorry. I honestly can't"
-	line "groom an Egg."
+	line "groom a Digi-egg."
 	done

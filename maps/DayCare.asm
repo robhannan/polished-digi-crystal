@@ -271,16 +271,18 @@ Text_GrampsLookingForYou:
 DayCareManText_GiveOddEgg:
 	text "I'm the Day-Care Man."
 
-	para "Do you know about Eggs?"
+	para "Do you know about Digi-eggs?"
 
 	para "I was raising #mon with my"
 	line "wife, you see."
 
-	para "We were shocked to find an Egg!"
+	para "We were shocked to find a"
+	line "Digi-egg!"
 
 	para "How incredible is that?"
 
-	para "Well, wouldn't you like this Egg?"
+	para "Well, wouldn't you like this"
+	line "Digi-egg?"
 
 	para "Then fine, this is yours"
 	line "to keep!"
@@ -295,18 +297,18 @@ DayCareText_DescribeOddEgg:
 	line "for someone's #mon before."
 
 	para "But the trainer didn't want the"
-	line "Egg, so I'd kept it around."
+	line "Digi-egg, so I'd kept it around."
 	done
 
 DayCareLadyText_GiveLyrasEgg:
 	text "Hello, dear."
 
-	para "Lyra told me this Egg was a gift"
-	line "for you. Here you go!"
+	para "Lyra told me this Digi-egg was a"
+	line "gift for you. Here you go!"
 	done
 
 DayCareLadyText_DescribeLyrasEgg:
-	text "That Egg came from her"
+	text "That Digi-egg came from her"
 	line "first #mon."
 
 	para "She must really trust you as"

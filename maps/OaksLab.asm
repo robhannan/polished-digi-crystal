@@ -268,7 +268,7 @@ OakLabOvalCharmText:
 	text "Holding an Oval Charm will"
 	line "improve your chances of finding"
 
-	para "an Egg at the Day-Care."
+	para "a Digi-egg at the Day-Care."
 	done
 
 OakLabCaughtAllText:

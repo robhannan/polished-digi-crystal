@@ -868,7 +868,7 @@ TrademonStats_OTMonData:
 	next "<ID>№.@"
 
 TrademonStats_EggData:
-	db   "Egg"
+	db   "Digi-egg"
 	next "OT/?????"
 	next "<ID>№.?????@"
 

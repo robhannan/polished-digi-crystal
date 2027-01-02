@@ -203,7 +203,7 @@ MrPokemonIntroText3:
 	text "I know a couple who run a"
 	line "#mon Day-Care service."
 
-	para "They gave me that Egg."
+	para "They gave me that Digi-egg."
 
 	para "I was intrigued, so I sent mail"
 	line "to Prof.Elm."

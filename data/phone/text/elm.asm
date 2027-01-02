@@ -26,10 +26,10 @@ ElmPhonePokemonStolenText:
 ElmPhoneCheckingEggText:
 	text "Hello, <PLAYER>!"
 
-	para "We're checking the Egg now."
+	para "We're checking the Digi-egg now."
 
 	para "It does appear to be a"
-	line "#mon Egg."
+	line "Digi-egg."
 	prompt
 
 ElmPhoneAssistantText:
@@ -44,8 +44,8 @@ ElmPhoneAssistantText:
 ElmPhoneEggUnhatchedText:
 	text "Hello, <PLAYER>!"
 
-	para "How's the Egg? Has anything"
-	line "changed?"
+	para "How's the Digi-egg? Has"
+	line "anything changed?"
 
 	para "If anything happens, please"
 	line "write to me."
@@ -54,8 +54,8 @@ ElmPhoneEggUnhatchedText:
 ElmPhoneEggHatchedText:
 	text "Hello, <PLAYER>!"
 
-	para "What? The Egg hatched? Wow!"
-	line "What kind of #mon is it?"
+	para "What? The Digi-egg hatched?"
+	line "Wow! What kind of #mon is it?"
 
 	para "Please come show me now!"
 	prompt
@@ -65,8 +65,9 @@ ElmPhoneDiscovery1Text:
 
 	para "I just made a new discovery."
 
-	para "The time it takes for an Egg to"
-	line "hatch depends on the #mon."
+	para "The time it takes for a Digi-egg"
+	line "to hatch depends on the"
+	cont "#mon."
 	prompt
 
 ElmPhoneDiscovery2Text:
@@ -116,7 +117,7 @@ ElmPhoneDisasterText:
 
 ElmPhoneEggAssistantText:
 	text "Hello, <PLAYER>! We discovered"
-	line "something about the Egg!"
+	line "something about the Digi-egg!"
 
 	para "My assistant is at the #mon"
 	line "Center in Violet City."
@@ -349,7 +350,8 @@ ElmPhoneEvoText_Several:
 	prompt
 
 ElmPhoneEvoText_Egg:
-	text "Eggs don't evolve, they hatch!"
+	text "Digi-eggs don't evolve, they"
+	line "hatch!"
 	prompt
 
 ElmPhoneEvoText_Pikachu:
