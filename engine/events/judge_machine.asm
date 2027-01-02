@@ -79,7 +79,7 @@ NewsMachineCancelText:
 	done
 
 NewsMachineEggText:
-	text "An Egg doesn't"
+	text "A Digi-egg doesn't"
 	line "have any power"
 	cont "yet to judge!"
 	done

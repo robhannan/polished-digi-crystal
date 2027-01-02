@@ -347,7 +347,7 @@ Route35NationalParkGateOfficer1MakeRoomText:
 Route35NationalParkGateOfficer1EggAsFirstMonText:
 	text "Uh-oh…"
 
-	para "You have an Egg as the first"
+	para "You have a Digi-egg as the first"
 	line "#mon in your party."
 
 	para "Please switch it with the"

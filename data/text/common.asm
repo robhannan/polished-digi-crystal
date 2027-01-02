@@ -1410,12 +1410,13 @@ _DayCareManIntroText::
 SECTION "_DayCareManIntroEggText", ROMX
 _DayCareManIntroEggText::
 	text "I'm the Day-Care Man. Do you"
-	line "know about Eggs?"
+	line "know about Digi-eggs?"
 
 	para "I was raising #mon with my"
 	line "wife, you see."
 
-	para "We were shocked to find an Egg!"
+	para "We were shocked to find a"
+	line "Digi-egg!"
 
 	para "How incredible is that?"
 
@@ -1433,12 +1434,13 @@ _DayCareLadyIntroText::
 SECTION "_DayCareLadyIntroEggText", ROMX
 _DayCareLadyIntroEggText::
 	text "I'm the Day-Care Lady. Do you"
-	line "know about Eggs?"
+	line "know about Digi-eggs?"
 
 	para "My husband and I were raising"
 	line "some #mon, you see."
 
-	para "We were shocked to find an Egg!"
+	para "We were shocked to find a"
+	line "Digi-egg!"
 
 	para "How incredible could that be?"
 
@@ -1459,7 +1461,8 @@ _OnlyOneMonText::
 
 SECTION "_CantAcceptEggText", ROMX
 _CantAcceptEggText::
-	text "Sorry, but I can't accept an Egg."
+	text "Sorry, but I can't accept a"
+	line "Digi-egg."
 	prompt
 
 SECTION "_RemoveMailText", ROMX
@@ -1568,7 +1571,8 @@ SECTION "_FoundAnEggAgainText", ROMX
 _FoundAnEggAgainText::
 	text "Ah, it's you!"
 
-	para "Your #mon had another Egg!"
+	para "Your #mon had another"
+	line "Digi-egg!"
 
 	para "You want it?"
 	done
@@ -1582,7 +1586,7 @@ _FoundAnEggText::
 	para "and my goodness, were"
 	line "we surprised!"
 
-	para "Your #mon had an Egg!"
+	para "Your #mon had a Digi-egg!"
 
 	para "We don't know how it got there,"
 
@@ -1593,7 +1597,7 @@ _FoundAnEggText::
 SECTION "_ReceivedEggText", ROMX
 _ReceivedEggText::
 	text "<PLAYER> received"
-	wrap "the Egg!"
+	wrap "the Digi-egg!"
 	done
 
 SECTION "_TakeGoodCareOfEggText", ROMX
@@ -1678,7 +1682,7 @@ _NameRaterPerfectNameText::
 
 SECTION "_NameRaterEggText", ROMX
 _NameRaterEggText::
-	text "Whoa… That's just an Egg."
+	text "Whoa… That's just a Digi-egg."
 	done
 
 SECTION "_NameRaterSameNameText", ROMX
@@ -2189,7 +2193,7 @@ _UseSacredAshText::
 
 SECTION "Text_AnEGGCantHoldAnItem", ROMX
 Text_AnEGGCantHoldAnItem::
-	text "An Egg can't hold an item."
+	text "A Digi-egg can't hold an item."
 	prompt
 
 SECTION "_AskThrowAwayText", ROMX
@@ -2295,7 +2299,8 @@ SECTION "_BreedEggHatchText", ROMX
 _BreedEggHatchText::
 	text_ram wStringBuffer1
 	text " came"
-	wrap "out of its Egg!"
+	wrap "out of its"
+	wrap "Digi-egg!"
 	text_sound SFX_CAUGHT_MON
 	text_promptbutton
 	text_end
@@ -2384,7 +2389,7 @@ MailAlreadyHoldingItemText::
 
 SECTION "MailEggText", ROMX
 MailEggText::
-	text "An Egg can't hold any Mail."
+	text "A Digi-egg can't hold any Mail."
 	prompt
 
 SECTION "MailMovedFromBoxText", ROMX
@@ -2403,7 +2408,7 @@ _ReceivedGiftMonText::
 
 SECTION "_EggSentToPCText", ROMX
 _EggSentToPCText::
-	text "The Egg was sent"
+	text "The Digi-egg was sent"
 	wrap "to "
 	text_ram wStringBuffer1
 	text "."
@@ -3877,7 +3882,8 @@ _ItemLooksBitterText::
 
 SECTION "_ItemCantUseOnEggText", ROMX
 _ItemCantUseOnEggText::
-	text "That can't be used on an Egg."
+	text "That can't be used on a"
+	line "Digi-egg."
 	prompt
 
 SECTION "_ItemOakWarningText", ROMX
@@ -3963,7 +3969,8 @@ _DeleterForgotMoveText::
 
 SECTION "_DeleterEggText", ROMX
 _DeleterEggText::
-	text "An Egg doesn't know any moves!"
+	text "A Digi-egg doesn't know any"
+	line "moves!"
 	done
 
 SECTION "_DeleterNoComeAgainText", ROMX

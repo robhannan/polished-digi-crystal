@@ -362,7 +362,7 @@ endr
 	jmp PopAFBCDEHL
 
 .EggString:
-	rawchar "Digiegg@@@@"
+	rawchar "Digi-egg@@@"
 
 GetGSBallPichu:
 	ld a, 2

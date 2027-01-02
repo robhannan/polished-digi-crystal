@@ -348,7 +348,7 @@ JudgeMachineEngineerWorkingText:
 
 	para "Think of how useful it will be"
 	line "for Breeders who hatch"
-	cont "many Eggs!"
+	cont "many Digi-eggs!"
 
 	para "I'm almost done…"
 	done

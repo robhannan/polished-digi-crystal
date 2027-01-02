@@ -100,7 +100,7 @@ EcruteakShrineInsideReiScript:
 .EggBlessing
 	jumpthisopenedtext
 
-	text "Rei: I can't bless an Egg."
+	text "Rei: I can't bless a Digi-egg."
 	done
 
 .ReiMenuDataHeader:

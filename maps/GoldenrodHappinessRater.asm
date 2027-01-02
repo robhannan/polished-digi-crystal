@@ -50,7 +50,7 @@ GoldenrodHappinessRaterTeacherScript:
 .Egg:
 	jumpthisopenedtext
 
-	text "That's an Egg."
+	text "That's a Digi-egg."
 	line "It hasn't formed any feelings"
 	cont "yet."
 	done

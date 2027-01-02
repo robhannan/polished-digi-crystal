@@ -118,10 +118,11 @@ MystriStageBeatCynthiaScript:
 	pause 40
 	jumpthistextfaceplayer
 
-	text "Cynthia: Could it be… an Egg?"
+	text "Cynthia: Could it be… a"
+	line "Digi-egg?"
 
 	para "Did we just witness the very"
-	line "moment an Egg was brought"
+	line "moment a Digi-egg was brought"
 
 	para "to this world?"
 
@@ -265,21 +266,22 @@ MystriStageCynthiaAfterText:
 
 
 MystriStageCynthiaFinalText:
-	text "Cynthia: An Egg is the cradle of"
-	line "every being."
+	text "Cynthia: A Digi-egg is the cradle"
+	line "of every being."
 
-	para "The planet itself is an Egg in"
-	line "a sense…"
+	para "The planet itself is a Digi-egg"
+	line "in a sense…"
 
-	para "Life that comes from an Egg will"
-	line "come to an end in due course…"
+	para "Life that comes from a Digi-egg"
+	line "will come to an end in due"
+	cont "course…"
 
 	para "to begin anew…"
 	done
 
 MystriStageEggText:
 	text "<PLAYER> found a mysterious"
-	line "Egg!"
+	line "Digi-egg!"
 	done
 
 MystriStageNoRoomText:

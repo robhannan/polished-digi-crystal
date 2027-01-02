@@ -137,7 +137,7 @@ ENDM
 
 	rsset SUMMARY_TILE_SIDE_TEXT
 	summary_cells EGG_NUMBER, 5
-	summary_cells EGG_NAME, 2
+	summary_cells EGG_NAME, 5
 	summary_cells EGG_OT, 7
 	summary_cells EGG_ID, 8
 	end_summary_page SUMMARY_TILE_SIDE_TEXT + SUMMARY_SIDE_TEXT_TILES
