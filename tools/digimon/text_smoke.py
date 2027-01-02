@@ -531,7 +531,7 @@ class Smoke(Game):
 		if not self.cells or memory[0xff42] % 8 or memory[0xff43] % 8:
 			return
 		pixels, oam = screen.ndarray[:, :, :3], memory[0xfe00:0xfea0]
-		self.old_sprites, oam = oam, oam + (self.old_sprites if self.on_pc else [])  # the picture can be older than these
+		self.old_sprites, oam = oam, oam + self.old_sprites  # the picture can be older than these
 		size = 16 if memory[0xff40] & 4 else 8
 		found, before, self.rows = {}, self.rows, [self.visible(row) for row in range(18)]
 		# The summary screen scrolls its last lines up in the middle of the frame.
@@ -1316,8 +1316,10 @@ def script_menus(game):
 			# Scripts find their menus in their own bank, so copy each menu to the same place in the empty one.
 			bank, where = game.sym[menu]
 			free, size = game.free, min(0x200, 0x7fff - where)
+			if where <= game.mark:
+				raise Failure(f'{menu} is where the mark is')
 			if where < free + 0x100:
-				raise Failure(f'{menu} is where the script goes')
+				game.free = where + size  # the script goes after the menu then
 			game.boy.memory[game.bank, where:where + size] = list(game.boy.memory[bank, where:where + size])
 			text = game.text(('text', 'Which one would'), ('line', 'you like, Gennai?'), 'done')
 			game.script('opentext', ('writetext', text), ('loadmenu', where), 'verticalmenu', 'closewindow', 'closetext')
@@ -1605,11 +1607,14 @@ def short_start_menu(game):
 		gear = START_MENU[3:4] * gear
 		check(front + ['Bag'] + gear + rest)
 		if party:
+			# The box of a contest has tiles that only the park leaves free.
+			game.go('NATIONAL_PARK_BUG_CONTEST', 10, 40)
 			game.script(('callasm', game.sym['StartBugContestTimer']))
 			game.wait(game.ended)
 			game.set('wStatusFlags2', contest | 4)
 			check(front + gear + ['WwMmWwM', 'Quit', 'Options', 'Exit'], 4)
 			game.set('wStatusFlags2', contest)
+			game.go('PLAYERS_HOUSE_2F', *game.home)
 	return 'Would you like to save the game?',
 
 
