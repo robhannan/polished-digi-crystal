@@ -115,6 +115,7 @@ Elevator_AskWhichFloor:
 	call Elevator_GetCurrentFloorText
 	ld hl, Elevator_MenuDataHeader
 	call CopyMenuHeader
+	farcall InitFloorListNames
 	call InitScrollingMenu
 	call UpdateSprites
 	xor a
@@ -145,9 +146,15 @@ Elevator_GetCurrentFloorText:
 	call Textbox
 	hlcoord 1, 2
 	ld de, Elevator_CurrentFloorText
-	rst PlaceString
+	lb bc, FLOOR_LABEL_TILE, FLOOR_LABEL_CELLS
+	call PlaceMenuLabel
+	push bc
+	call Elevator_GetCurrentFloor
+	call GetFloorName
+	pop bc
 	hlcoord 4, 4
-	call Elevator_GetCurrentFloorString
+	ld c, FLOOR_CELLS
+	call PlaceMenuLabel
 	pop af
 	ld [wOptions1], a
 	ret
@@ -155,16 +162,15 @@ Elevator_GetCurrentFloorText:
 Elevator_CurrentFloorText:
 	db "Now on:@"
 
-Elevator_GetCurrentFloorString:
-	push hl
+Elevator_GetCurrentFloor:
+; Return the current floor in e.
 	ld a, [wElevatorOriginFloor]
 	ld e, a
 	ld d, 0
 	ld hl, wCurElevatorFloors
 	add hl, de
-	ld a, [hl]
-	pop de
-	jr GetFloorString
+	ld e, [hl]
+	ret
 
 Elevator_MenuDataHeader:
 	db MENU_BACKUP_TILES
@@ -173,7 +179,7 @@ Elevator_MenuDataHeader:
 	db 1 ; default option
 
 Elevator_MenuData2:
-	db $10 ; flags
+	db SCROLLINGMENU_DISPLAY_ARROWS | SCROLLINGMENU_CALL_FUNCTION1_CANCEL ; flags
 	db 4, 0 ; rows, columns
 	db 1 ; horizontal spacing
 	dbw 0, wCurElevator
@@ -182,25 +188,25 @@ Elevator_MenuData2:
 	dba NULL
 
 .GetElevatorFloorStrings:
+	ld h, d
+	ld l, e
 	ld a, [wMenuSelection]
-	; fallthrough
-GetFloorString:
-	push de
-	call FloorToString
-	ld d, h
-	ld e, l
-	pop hl
-	rst PlaceString
-	ret
-
-FloorToString:
-	push de
 	ld e, a
+	ld d, NARROW_LIST_FLOOR
+	farjp PlaceNarrowListName
+
+GetFloorName::
+; Copy the name of floor e to wStringBuffer1, and return it in de.
 	ld d, 0
 	ld hl, ElevatorFloorNames
 	add hl, de
 	ld e, [hl]
 	add hl, de
+	ld d, h
+	ld e, l
+	ld hl, wStringBuffer1
+	push hl
+	call CopyName2
 	pop de
 	ret
 

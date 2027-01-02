@@ -355,11 +355,16 @@ PopulateDecoCategoryMenu:
 	jr nc, .beyond_eight
 	xor a
 	ld [wWhichIndexSet], a
+	farcall InitDecorationListNames
 	ld hl, .NonscrollingMenuHeader
 	call LoadMenuHeader
+	call DrawVariableLengthMenuBox
+	call ShowNarrowMenu ; cover the entries that have the same tiles
 	call DoNthMenu
+	push af
 	call nc, DoDecorationAction2
-	jmp ExitMenu
+	call MenuBox
+	jr .close
 
 .beyond_eight
 	ld hl, wNumOwnedDecoCategories
@@ -374,13 +379,40 @@ PopulateDecoCategoryMenu:
 	xor a
 	assert NO_BG_MAP_TRANSFER == 0
 	ldh [hBGMapMode], a
+	farcall InitDecorationListNames
+	call ClearWholeMenuBox
+	call ShowNarrowMenu
 	call InitScrollingMenu
 	xor a
 	ld [wMenuScrollPosition], a
 	call ScrollingMenu
 	ld a, [wMenuJoypad]
-	cp 2
-	call nz, DoDecorationAction2
+	sub PAD_B
+	jr z, .canceled
+	call DoDecorationAction2
+	ld hl, .ScrollingMenuHeader
+	call CopyMenuHeader
+	xor a
+	jr .clear_list
+
+.canceled
+	scf
+.clear_list
+	push af
+	call ClearWholeMenuBox
+.close
+	; The list shares tiles with the menus behind it, so its names have to go off the
+	; screen before those get drawn again.
+	call ShowNarrowMenu
+	ld a, 1 ; the PC in this room
+	ld [wWhichIndexSet], a
+	pop af ; carry if there hasn't been a message
+	ld hl, PlayersPC_DrawEntries
+	jr c, .got_function
+	ld hl, PlayersPC_DrawTiles
+.got_function
+	ld a, BANK(PlayersPC_DrawTiles)
+	call FarCall_hl
 	jmp ExitMenu
 
 .empty
@@ -410,13 +442,18 @@ PopulateDecoCategoryMenu:
 	db 1 ; default option
 
 .ScrollingMenuData:
-	db SCROLLINGMENU_DISPLAY_ARROWS ; flags
+	db SCROLLINGMENU_DISPLAY_ARROWS | SCROLLINGMENU_CALL_FUNCTION1_CANCEL | SCROLLINGMENU_ENABLE_FUNCTION3 ; flags
 	db 8, 0 ; rows, columns
 	db SCROLLINGMENU_ITEMS_NORMAL ; horizontal spacing
 	dbw 0, wDecoNameBuffer ; text pointer
 	dba DecorationMenuFunction
 	dbw 0, 0
-	dbw 0, 0
+	dba .ShowNames
+
+.ShowNames:
+	; One of the names has tiles in another bank, so attributes change with every step.
+	call Place2DMenuCursor
+	jmp ShowNarrowMenu
 
 GetDecorationData:
 	ld hl, DecorationAttributes
@@ -436,13 +473,18 @@ GetDecorationName:
 	jmp CopyName2
 
 DecorationMenuFunction:
+	ld h, d
+	ld l, e
 	ld a, [wMenuSelection]
-	push de
-	call GetDecorationData
-	call GetDecoName
-	pop hl
-	rst PlaceString
-	ret
+	ld e, a
+	ld d, NARROW_LIST_DECORATION
+	farjp PlaceNarrowListName
+
+GetDecorationListName::
+; Copy the name of decoration e to wStringBuffer1.
+	ld a, e
+	ld hl, wStringBuffer1
+	jr GetDecorationName
 
 DoDecorationAction2:
 	ld a, [wMenuSelection]
@@ -850,7 +892,7 @@ WhichSidePutAwayText:
 DecoAction_AskWhichSide:
 	call MenuTextbox
 	ld hl, WhichSideMenuHeader
-	ld a, MENU_TILES_MAP
+	ld a, MENU_TILES_DECO
 	ld [wMenuTileSet], a
 	call GetMenu2
 	call ExitMenu

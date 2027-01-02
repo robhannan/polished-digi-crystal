@@ -220,6 +220,7 @@ UploadNarrowTilesToBank:
 	jr nz, .got_address
 	set 4, h ; tiles below $80 are at $9000
 .got_address
+	call WaitForNarrowTiles
 	ldh a, [hBGMapMode]
 	push af
 	xor a
@@ -235,6 +236,36 @@ UploadNarrowTilesToBank:
 	ldh [rVBK], a
 	pop af
 	ldh [hBGMapMode], a
+	ret
+
+WaitForNarrowTiles:
+; Interrupts are off while tiles are copied, but Bill's PC needs them for the palettes of
+; its icons, on three lines out of 16. Wait until there's time for c tiles before, between
+; or after those.
+	ld a, [wNarrowTextTile]
+	cp NARROW_PC_TEXT_TILE
+	ret nz
+	push bc
+	ld a, BOX_FIRST_PALETTE_LINE - 3
+	sub c
+	ld b, a
+.wait
+	ldh a, [rLY]
+	cp b
+	jr c, .done
+	cp SCREEN_HEIGHT_PX
+	jr nc, .wait
+	cp $88 ; Request1bpp leaves it to VBlank from here on
+	jr nc, .done
+	sub BOX_FIRST_PALETTE_LINE % 16
+	and 16 - 1
+	cp 4
+	jr c, .wait
+	add c
+	cp 16 - 3
+	jr nc, .wait
+.done
+	pop bc
 	ret
 
 NarrowTextBlankTiles:
@@ -1033,7 +1064,7 @@ StartNarrowCells:
 	ld [wNarrowCellX], a
 	ret
 
-UploadNarrowCells:
+UploadNarrowCells::
 ; Show what has been drawn for c cells at hl, including those on a second line.
 ; The cells tell which tiles to use, so they should already be in place.
 	ld a, [hl]
@@ -1057,7 +1088,7 @@ UploadNarrowCells:
 	ldh [rWBK], a
 	ret
 
-EnableNarrowCells:
+EnableNarrowCells::
 ; Draw strings in lines of up to c cells, the first of which is at hl.
 	ld a, c
 	ld [wNarrowCellCount], a
@@ -1400,12 +1431,19 @@ NarrowMenuTiles:
 	db NARROW_PC_TILE,     26, NARROW_PC_TILE_2, 15
 	db NARROW_SCREEN_TILE, 61, 0, 0
 	db NARROW_PARTY_TILE,  11, 0, 0
+	db BOX_MENU_TILE,      24, BOX_MENU_TILE_2, 22
+	db DECO_MENU_TILE,     10, DECO_MENU_TILE_2, 5
 	assert_table_length NUM_MENU_TILE_SETS
 
 PlaceCenteredLabel::
 ; Print string de, which has to be in RAM, in the middle of the c cells at hl, with
 ; bank 1 tiles from b onwards.
 	call PlaceNarrowCellsInBank1
+	call DrawCenteredLabel
+	jmp FinishMenuString
+
+DrawCenteredLabel::
+; Draw that string for c cells at hl, but don't show it yet.
 	push hl
 	push bc
 	push de
@@ -1437,7 +1475,7 @@ PlaceCenteredLabel::
 	rst PlaceString
 	pop bc
 	pop hl
-	jmp FinishMenuString
+	ret
 
 PlaceNarrowCells::
 ; Place c cells at hl, with tiles from b onwards. Advances b.
@@ -1459,6 +1497,42 @@ InitNarrowListNames::
 ; more than can be on screen, so that a name which scrolls in has one to itself.
 	ld e, NARROW_LIST_NAME_TILES
 	jr _InitNarrowListNames
+
+InitBoxListNames::
+	lb bc, BOX_LIST_TILE, BOX_LIST_ROWS + 1
+	ld e, BOX_LIST_CELLS
+	jr _InitNarrowListNames
+
+InitFloorListNames::
+	lb bc, FLOOR_TILE, FLOOR_SLOTS
+	ld e, FLOOR_CELLS
+	jr InitNarrowListNamesInBank1
+
+InitDecorationListNames::
+	lb bc, 0, DECO_LIST_SLOTS
+	ld e, DECO_LIST_CELLS
+	call InitNarrowListNamesInBank1
+	ld hl, wNarrowListNames + 2
+	ld de, .DecorationTiles
+	ld c, DECO_LIST_SLOTS
+.decoration_loop
+	ld a, [de]
+	inc de
+	ld [hli], a
+	inc hl
+	inc hl
+	dec c
+	jr nz, .decoration_loop
+	ret
+
+.DecorationTiles:
+; These fit between the tiles of the map, those of a message, and the blank one at $7f.
+; They're used from the last one on, and the menus behind the list have the first five.
+; A list that's long enough to use those covers the entries that have the same tiles.
+	table_width 1
+	db $9c, $aa, $8e, $80, $67
+	db DECO_LIST_TILE_0, $59, $e1, $ef
+	assert_table_length DECO_LIST_SLOTS
 
 InitNarrowListNamesInBank1::
 ; The same for names of e cells each, with bank 1 tiles that don't go past $7f or $ff.
@@ -1545,13 +1619,31 @@ PlaceNarrowListName::
 	ld a, [wNarrowListNames]
 	cp NARROW_LIST_MOVE
 	ld c, NARROW_LIST_MOVE_CELLS
-	jr z, PlaceNarrowCells
+	jmp z, PlaceNarrowCells
 	ld a, [wNarrowListNameCells]
 	ld c, a
 	res 7, c
 	add a
 	jmp nc, PlaceNarrowCells
-	jmp PlaceNarrowCellsInBank1
+	ld a, [wNarrowListNames]
+	cp NARROW_LIST_DECORATION
+	jmp nz, PlaceNarrowCellsInBank1
+	ld a, b
+	cp DECO_LIST_TILE_0
+	jmp nz, PlaceNarrowCellsInBank1
+	; The menu behind may have had bank 1 tiles in the same place.
+	push hl
+	push bc
+	ld de, NARROW_TILEMAP_TO_ATTRMAP
+	add hl, de
+.bank0_loop
+	res B_BG_BANK1, [hl]
+	inc hl
+	dec c
+	jr nz, .bank0_loop
+	pop bc
+	pop hl
+	jmp PlaceNarrowCells
 
 .MoveToFront:
 ; Put entry deb first, and the c bytes before the one that ends at hl after it.
@@ -1595,6 +1687,10 @@ PlaceNarrowListName::
 	dw GetMoveName
 	dw .GetMailAuthor
 	dw GetApricornName
+	dw .GetBoxName
+	dw .GetBoxThemeName
+	dw .GetFloorName
+	dw .GetDecorationName
 	assert_table_length NUM_NARROW_LIST_KINDS
 
 .GetMailAuthor:
@@ -1602,6 +1698,19 @@ PlaceNarrowListName::
 	farcall MailboxPC_GetMailAuthor
 	ld hl, wStringBuffer1
 	jmp CopyName2
+
+.GetBoxName:
+	ld b, e
+	farjp GetBoxName
+
+.GetFloorName:
+	farjp GetFloorName
+
+.GetDecorationName:
+	farjp GetDecorationListName
+
+.GetBoxThemeName:
+	farjp GetBoxThemeName
 
 .cancel
 	ld hl, .CancelString
@@ -1797,6 +1906,23 @@ PlacePartyMonHP::
 	jr .loop
 
 .done
+	; HP can change while they are on screen, so don't copy tiles while they are drawn:
+	; slot a is on lines a * 16 + 8 to a * 16 + 15, and the tiles take up to 8 lines.
+	push hl
+	ld hl, sp + 11
+	ld a, [hl] ; party slot
+	pop hl
+	swap a
+	ld b, a
+	ldh a, [rLCDC]
+	bit B_LCDC_ENABLE, a
+	jr z, .not_drawn
+.wait
+	ldh a, [rLY]
+	and $f0
+	cp b
+	jr z, .wait
+.not_drawn
 	ld c, PARTY_HP_CELLS
 	call FinishMenuString
 	add sp, 8

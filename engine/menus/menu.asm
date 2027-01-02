@@ -8,7 +8,8 @@ _2DMenu_::
 	ld a, [wBattleMode]
 	and a
 	jr nz, .battle
-	call ApplyTilemap
+	call ClearMenuTileSet
+	call ShowNarrowMenu
 	jr .shown
 
 .battle

@@ -173,8 +173,7 @@ Special_DisplayCoinCaseBalance:
 	lb bc, 1, 7
 	call Textbox
 	hlcoord 12, 0
-	ld de, CoinString
-	rst PlaceString
+	call PlaceCoinLabel
 	ld de, wCoins
 	lb bc, 2, 5
 	hlcoord 13, 1
@@ -186,18 +185,23 @@ Special_DisplayMoneyAndCoinBalance:
 	call Textbox
 	hlcoord 6, 1
 	ld de, MoneyString
-	rst PlaceString
+	lb bc, MONEY_LABEL_TILE, MONEY_LABEL_CELLS
+	call PlaceMenuLabel
 	hlcoord 11, 1
 	ld de, wMoney
 	lb bc, PRINTNUM_MONEY | 3, 7
 	call PrintNum
 	hlcoord 6, 3
-	ld de, CoinString
-	rst PlaceString
+	call PlaceCoinLabel
 	hlcoord 14, 3
 	ld de, wCoins
 	lb bc, 2, 5
 	jmp PrintNum
+
+PlaceCoinLabel:
+	ld de, CoinString
+	lb bc, COIN_LABEL_TILE, COIN_LABEL_CELLS
+	jmp PlaceMenuLabel
 
 MoneyString:
 	db "Money@"
@@ -215,16 +219,15 @@ StartMenu_PrintBugContestStatus:
 	push af
 	set NO_TEXT_SCROLL, [hl]
 	call StartMenu_DrawBugContestStatusBox
-	hlcoord 1, 5
-	ld de, .Balls
-	rst PlaceString
-	hlcoord 8, 5
+	hlcoord 1, 1
+	ld de, .Labels
+	ld b, CONTEST_LABEL_TILE
+	call PlaceMenuLabels
+	push bc
+	hlcoord CONTEST_VALUE_X, 5
 	ld de, wParkBallsRemaining
 	lb bc, PRINTNUM_LEFTALIGN | 1, 2
 	call PrintNum
-	hlcoord 1, 1
-	ld de, .Caught
-	rst PlaceString
 	ld a, [wContestMonSpecies]
 	and a
 	ld de, .None
@@ -235,30 +238,32 @@ StartMenu_PrintBugContestStatus:
 	call GetPokemonName
 
 .no_contest_mon
-	hlcoord 8, 1
-	rst PlaceString
+	pop bc
+	hlcoord CONTEST_VALUE_X, 1
+	ld c, CONTEST_NAME_CELLS
+	call PlaceMenuLabel
 	ld a, [wContestMon]
 	and a
 	jr z, .skip_level
 	hlcoord 1, 3
 	ld de, .Level
-	rst PlaceString
-	ld a, [wContestMonLevel]
-	ld h, b
-	ld l, c
-	inc hl
-	ld c, 3
-	call Print8BitNumRightAlign
+	ld c, CONTEST_LEVEL_CELLS
+	call PlaceMenuLabel
+	hlcoord CONTEST_VALUE_X, 3
+	ld de, wContestMonLevel
+	lb bc, PRINTNUM_LEFTALIGN | 1, 3
+	call PrintNum
 
 .skip_level
 	pop af
 	ld [wOptions1], a
 	ret
 
-.Caught:
-	db "Caught@"
-.Balls:
-	db "Balls:@"
+.Labels: ; the second row only has a label with a Digimon
+	db 4, "Caught@"
+	db 1, "@"
+	db 3, "Balls@"
+	db 0
 .None:
 	db "None@"
 .Level:

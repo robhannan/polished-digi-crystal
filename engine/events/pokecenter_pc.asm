@@ -98,14 +98,33 @@ PokemonCenterPC_DrawTiles::
 	ld a, MENU_TILES_PC | 1 << MENU_TILES_ONLY_F
 	jr PC_DrawTiles
 
-PlayersPC_DrawTiles::
+PlayersPC_DrawEntries::
 	ld hl, PlayersPCMenuData
 	call CopyMenuHeader
 	ld a, MENU_TILES_PLAYER_PC | 1 << MENU_TILES_ONLY_F
-	call PC_DrawTiles
-	; The other screen may have had text in the same place.
+	jr PC_DrawTiles
+
+PlayersPC_DrawTiles::
+	call PlayersPC_DrawEntries
+	; The other screen may have had text in the same place. This isn't on its own yet, so
+	; don't show it before the menus are.
+	ld a, [wOptions1]
+	push af
+	set NO_TEXT_SCROLL, a
+	ld [wOptions1], a
+	call ClearSpeechBox
+	farcall _StartNarrowText
+	ld a, TRUE
+	ld [wNarrowTextEnabled], a
 	ld hl, PlayersPCAskWhatDoText
-	; fallthrough
+	bccoord TEXTBOX_INNERX, TEXTBOX_INNERY
+	call PlaceWholeStringInBoxAtOnce
+	xor a
+	ld [wNarrowTextEnabled], a
+	ld [wNarrowTextHidden], a
+	pop af
+	ld [wOptions1], a
+	ret
 
 PC_PrintQuestion:
 	ld a, [wOptions1]
@@ -158,7 +177,7 @@ OaksPC:
 	call PC_PlayChoosePCSound
 	ld hl, PokeCenterPCText_AccessedOaksPC
 	call PC_DisplayText
-	farcall ProfOaksPC
+	call ProfOaksPC
 	and a
 	ret
 

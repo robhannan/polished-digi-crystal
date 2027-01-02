@@ -394,11 +394,13 @@ ShowSenderOfMail:
 	ld c, a
 	push bc
 	call GetCallerName
-	rst PlaceString
+	lb bc, NARROW_MAP_TILE_2, CALLER_NAME_CELLS
+	call PlaceMenuLabel
 	pop bc
 	call GetCallerClass
-	hlcoord 4, 2 ; "Digimon Trainer" just fits
-	rst PlaceString
+	hlcoord 4, 2
+	lb bc, NARROW_MAP_TILE, CALLER_CLASS_CELLS
+	call PlaceMenuLabel
 	call UpdateSprites
 	call ApplyTilemap
 	ld c, 40

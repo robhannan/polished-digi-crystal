@@ -143,7 +143,7 @@ GetRegisteredItem:
 	rst PlaceString
 	hlcoord 2, 0
 	ld de, wRegisteredItems
-	ld b, 4
+	lb bc, REGISTERED_ITEM_TILE, 4
 .loop
 	push bc
 	ld a, [de]
@@ -156,17 +156,17 @@ GetRegisteredItem:
 	call GetKeyItemName
 	pop af
 	pop hl
-	push hl
-	ld de, wStringBuffer1
-	rst PlaceString
-	pop hl
+	call .PlaceName
 	pop de
 .next
 	inc de
 	ld bc, SCREEN_WIDTH
 	add hl, bc
 	pop bc
-	dec b
+	ld a, b
+	add REGISTERED_ITEM_CELLS
+	ld b, a
+	dec c
 	jr nz, .loop
 
 	ld a, $70
@@ -232,6 +232,49 @@ endr
 	and a
 	jr nz, .got_item_a
 	jr .joy_loop
+
+.PlaceName:
+; Print wStringBuffer1 at hl with tiles from b onwards. Their background has to be opaque
+; too, as it covers sprites.
+	ld c, REGISTERED_ITEM_CELLS
+	farcall PlaceNarrowCellsInBank1
+	push hl
+	push bc
+	farcall EnableNarrowCells
+	ld de, wStringBuffer1
+	rst PlaceString
+	xor a
+	ld [wNarrowTextEnabled], a
+	pop bc
+	; The tiles are all above $80.
+	ld a, b
+	swap a
+	ld l, a
+	and $f
+	or HIGH(vTiles0)
+	ld h, a
+	ld a, l
+	and $f0
+	ld l, a
+	ldh a, [rVBK]
+	push af
+	ld a, 1
+	ldh [rVBK], a
+	ldh a, [rWBK]
+	push af
+	ld a, BANK(wNarrowCellTiles)
+	ldh [rWBK], a
+	ld a, TRUE
+	ldh [hRequestOpaque1bpp], a
+	ld de, wNarrowCellTiles
+	lb bc, BANK(@), REGISTERED_ITEM_CELLS
+	call GetMaybeOpaque1bpp
+	pop af
+	ldh [rWBK], a
+	pop af
+	ldh [rVBK], a
+	pop hl
+	ret
 
 .RegisteredItemText:
 	db "▲ -<LNBRK>"

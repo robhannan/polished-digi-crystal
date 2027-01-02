@@ -682,7 +682,7 @@ FarString::
 	push af
 	ld a, b
 	rst Bankswitch
-	rst PlaceString
+	call PlaceMenuItem
 	pop af
 	rst Bankswitch
 	ret

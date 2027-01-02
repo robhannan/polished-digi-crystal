@@ -394,21 +394,26 @@ Mom_ContinueMenuSetup:
 	call Textbox
 	hlcoord 1, 2
 	ld de, Mom_SavedString
-	rst PlaceString
+	lb bc, MOM_LABEL_TILE, MOM_LABEL_CELLS
+	call PlaceMenuLabel
+	push bc
 	hlcoord 11, 2
 	ld de, wMomsMoney
 	lb bc, PRINTNUM_MONEY | 3, 7
 	call PrintNum
+	pop bc
 	hlcoord 1, 4
 	ld de, Mom_HeldString
-	rst PlaceString
+	call PlaceMenuLabel
+	push bc
 	hlcoord 11, 4
 	ld de, wMoney
 	lb bc, PRINTNUM_MONEY | 3, 7
 	call PrintNum
+	pop bc
 	hlcoord 1, 6
 	pop de
-	rst PlaceString
+	call PlaceMenuLabel
 	hlcoord 11, 6
 	ld de, wStringBuffer2
 	lb bc, PRINTNUM_MONEY | PRINTNUM_LEADINGZEROS | 3, 7

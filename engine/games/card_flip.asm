@@ -1,5 +1,6 @@
 DEF CARDFLIP_LIGHT_OFF EQU $f3
 DEF CARDFLIP_LIGHT_ON  EQU $f4
+DEF CARDFLIP_COIN_TILE EQU 'A' ; wide letters aren't used here
 DEF CARDFLIP_DECK_SIZE EQU 4 * 6
 
 _CardFlip:
@@ -436,7 +437,9 @@ CardFlip_PrintCoinBalance:
 	call Textbox
 	hlcoord 9, 16
 	ld de, .CoinStr
-	rst PlaceString
+	lb bc, CARDFLIP_COIN_TILE, COIN_LABEL_CELLS
+	farcall PlaceNarrowCells
+	call PlaceMenuString
 	hlcoord 14, 16
 	ld de, wCoins
 	lb bc, PRINTNUM_LEADINGZEROS | 2, 5
