@@ -559,16 +559,8 @@ TryToEvolve:
 	; The new picture's animation frames can reach the usual line tiles.
 	ld a, NARROW_PIC_TEXT_TILE
 	ld [wNarrowTextTile], a
-	ld hl, Text_WhatEvolving
-	ld a, [wEvolutionPartnerCount]
-	and a
-	jr z, .got_text
-	ld hl, Text_WhatDNADigivolving
-	dec a
-	jr z, .got_text
-	ld hl, Text_WhatSeveralDNADigivolving
-.got_text
-	call PrintText
+	ld hl, EvolvingTexts
+	call PrintEvolutionText
 
 	ld c, 50
 	call DelayFrames
@@ -593,8 +585,8 @@ TryToEvolve:
 	pop af
 	ret c
 
-	ld hl, Text_CongratulationsYourPokemon
-	call PrintText
+	ld hl, CongratulationsTexts
+	call PrintEvolutionText
 
 	ld hl, wEvolutionNewSpecies
 	ld a, [hli]
@@ -609,6 +601,11 @@ TryToEvolve:
 
 	call GetPokemonName
 	ld hl, Text_EvolvedIntoPKMN
+	ld a, [wEvolutionPartnerCount]
+	and a
+	jr z, .got_evolved_text
+	ld hl, Text_DNADigivolvedIntoPKMN
+.got_evolved_text
 	call PrintTextboxText
 
 	ld e, MUSIC_NONE
@@ -762,9 +759,48 @@ UpdateSpeciesNameIfNotNicknamed:
 	ret
 
 CancelEvolution:
-	ld hl, Text_StoppedEvolving
-	call PrintText
+	ld hl, StoppedEvolvingTexts
+	call PrintEvolutionText
 	jmp ClearTileMap
+
+PrintEvolutionText:
+; Print one of the three texts at hl: for an ordinary evolution, or for a DNA
+; Digivolution with one partner, or with several.
+	ld a, [wEvolutionPartnerCount]
+	and a
+	jr z, .got_index
+	push hl
+	push af
+	ld a, [wEvolutionPartnerSlots]
+	ld hl, wPartyMonNicknames
+	call GetNickname ; to wStringBuffer1
+	pop af
+	pop hl
+	cp 2
+	jr c, .got_index
+	ld a, 2
+.got_index
+	add a
+	ld c, a
+	ld b, 0
+	add hl, bc
+	ld a, [hli]
+	ld h, [hl]
+	ld l, a
+	jmp PrintText
+
+EvolvingTexts:
+	dw Text_WhatEvolving
+	dw Text_WhatDNADigivolving
+	dw Text_WhatSeveralDNADigivolving
+CongratulationsTexts:
+	dw Text_CongratulationsYourPokemon
+	dw Text_CongratulationsDNAPartner
+	dw Text_CongratulationsDNASeveral
+StoppedEvolvingTexts:
+	dw Text_StoppedEvolving
+	dw Text_StoppedDNADigivolving
+	dw Text_StoppedSeveralDNADigivolving
 
 IsMonHoldingEverstone:
 	ld a, [wTempMonItem]
@@ -789,6 +825,21 @@ Text_WhatDNADigivolving:
 Text_WhatSeveralDNADigivolving:
 	; What? @ and the others are DNA Digivolving!
 	text_farend _DNADigivolvingSeveralText
+Text_CongratulationsDNAPartner:
+	; Congratulations! Your @ and @
+	text_farend _CongratulationsDNAPartnerText
+Text_CongratulationsDNASeveral:
+	; Congratulations! Your @ and the others
+	text_farend _CongratulationsDNASeveralText
+Text_DNADigivolvedIntoPKMN:
+	; DNA Digivolved into @ !
+	text_farend _DNADigivolvedIntoText
+Text_StoppedDNADigivolving:
+	; Huh? @ and @ stopped DNA Digivolving!
+	text_farend _StoppedDNADigivolvingText
+Text_StoppedSeveralDNADigivolving:
+	; Huh? @ and the others stopped DNA Digivolving!
+	text_farend _StoppedDNADigivolvingSeveralText
 LearnEvolutionMove:
 	; c = species
 	ld a, [wTempSpecies]

@@ -4202,6 +4202,53 @@ _DNADigivolvingSeveralText::
 	wrap "DNA Digivolving!"
 	done
 
+SECTION "_CongratulationsDNAPartnerText", ROMX
+_CongratulationsDNAPartnerText::
+	text "Congratulations!"
+	line "Your "
+	text_ram wStringBuffer2
+	text " and"
+	wrap ""
+	text_ram wStringBuffer1
+	text_end
+
+SECTION "_CongratulationsDNASeveralText", ROMX
+_CongratulationsDNASeveralText::
+	text "Congratulations!"
+	line "Your "
+	text_ram wStringBuffer2
+	text " and"
+	wrap "the others"
+	text_end
+
+SECTION "_DNADigivolvedIntoText", ROMX
+_DNADigivolvedIntoText::
+	para "DNA Digivolved into"
+	wrap ""
+	text_ram wStringBuffer1
+	text "!"
+	done
+
+SECTION "_StoppedDNADigivolvingText", ROMX
+_StoppedDNADigivolvingText::
+	text "Huh? "
+	text_ram wStringBuffer2
+	text " and"
+	wrap ""
+	text_ram wStringBuffer1
+	wrap "stopped"
+	wrap "DNA Digivolving!"
+	prompt
+
+SECTION "_StoppedDNADigivolvingSeveralText", ROMX
+_StoppedDNADigivolvingSeveralText::
+	text "Huh? "
+	text_ram wStringBuffer2
+	text " and"
+	wrap "the others stopped"
+	wrap "DNA Digivolving!"
+	prompt
+
 SECTION "_DNARemoveMailText", ROMX
 _DNARemoveMailText::
 	text "Take the Mail from"

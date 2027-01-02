@@ -498,15 +498,10 @@ PrepareDNAFusion:
 	ld [wCurForm], a
 	call GetBaseData
 
-	; The text before the animation has the leader in wStringBuffer2 and the
-	; partner in wStringBuffer1.
 	ld a, [wCurPartyMon]
 	ld hl, wPartyMonNicknames
 	call GetNickname
-	call CopyName1
-	ld a, [wEvolutionPartnerSlots]
-	ld hl, wPartyMonNicknames
-	jmp GetNickname
+	jmp CopyName1
 
 .BetterDV:
 ; Returns the higher of h & c and l & c in a.
