@@ -293,7 +293,7 @@ EvosAttacks::
 	learnset 1, THUNDERSHOCK
 	learnset 5, BUG_BITE
 	learnset 9, DEFENSE_CURL
-	learnset 13, SPARK
+	learnset 14, SPARK
 	learnset 17, LEECH_LIFE
 	learnset 22, U_TURN
 	learnset 27, THUNDERBOLT

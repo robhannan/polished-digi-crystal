@@ -132,6 +132,35 @@ def check_evo_texts():
 		check(key in texts, f'pokedex_evo.asm: no text for {method}, {value}, {condition}')
 
 
+def move_finder(roster, learnsets, on_evolving):
+	"""Return a function that tells when a Digimon raised from a lower stage has a move, as a level, or None."""
+	stages = {row['constant']: int(row['stage'][0]) for row in roster}
+	# In-Training Digimon are also given to the player and hatched. The others are for digivolutions that need no level.
+	usual = [1, 1, 14, 28, 40, 54, 60]
+	before, ends = {}, {}
+	for name, text in learnsets.items():
+		for method, first, result in re.findall(r'^\tevo_data EVOLVE_(\w+), (\w+),.*?(\w+)$', text, re.M):
+			if result in stages:
+				level = int(first) if first.isdigit() else None
+				before.setdefault(result, []).append((name, level))
+				ends[name] = max(level or 0, ends.get(name, 0))
+	def start(species):
+		levels = [level for _, level in before.get(species, []) if level]
+		return min(levels) if levels and stages[species] > 1 else usual[stages[species]]
+	def find(species, move, seen=()):
+		first, last = start(species), ends.get(species) or 101
+		found = [int(level) for level in re.findall(rf'^\tlearnset (\d+), {move}\b', learnsets[species], re.M) if first <= int(level) < last]
+		if on_evolving.get(species) == move:
+			found.append(first)
+		for name, level in before.get(species, []):
+			if name not in seen and stages[name] <= stages[species]:
+				had = find(name, move, (*seen, species))
+				if had and had < (level or first + 1):
+					found.append(first)
+		return min(found, default=None)
+	return find
+
+
 def check_signature_moves(roster):
 	"""Every signature move belongs to a Digimon that learns it, and its name fits."""
 	sizes = dict(re.findall(r'^DEF (\w*MOVE_NAME_LENGTH) +EQU (\d+)', read('constants/text_constants.asm'), re.M))
@@ -140,12 +169,7 @@ def check_signature_moves(roster):
 	labels = {row['constant']: label(row['constant']) for row in roster}
 	learnsets = dict(re.findall(r'^\tevos_attacks (\w+)\n(.*?)(?=^\tevos_attacks |\Z)', read('data/pokemon/evos_attacks.asm'), re.M | re.S))
 	on_evolving = {species: move for move, species in re.findall(r'^\tdb (\w+) +; (\w+)$', read('data/pokemon/evolution_moves.asm'), re.M)}
-	# The levels that each Digimon evolves from and to others at, other than by special conditions
-	ends, starts = {}, {}
-	for name, text in learnsets.items():
-		for level, result in re.findall(r'^\tevo_data EVOLVE_LEVEL, (\d+), (\w+)', text, re.M):
-			ends[name] = int(level)
-			starts[result] = min(int(level), starts.get(result, 100))
+	in_time = move_finder(roster, {name: learnsets.get(text) or learnsets.get(text + 'Plain', '') for name, text in labels.items()}, on_evolving)
 	font = text_width.Font()
 	rows = re.findall(r'^\tsignature_move (\w+), +(\w+), +\w+, +"([^"]*)"', read('data/moves/signature_moves.asm'), re.M)
 	check(rows, 'signature_moves.asm: no moves found')
@@ -155,14 +179,7 @@ def check_signature_moves(roster):
 		if species not in labels:
 			check(False, f'signature_moves.asm: {species} is not a Digimon')
 			continue
-		key = labels[species] if labels[species] in learnsets else labels[species] + 'Plain'
-		levels = [int(level) for level in re.findall(rf'^\tlearnset (\d+), {move}\b', learnsets.get(key, ''), re.M)]
-		start, end = starts.get(species, 1), ends.get(key, 101)
-		# A move from before it evolved is fine too, if the one it evolves from has it by then
-		before = any(re.search(rf'EVOLVE_LEVEL, \d+, {species}\b', text) and any(int(level) < ends[name]
-			for level in re.findall(rf'^\tlearnset (\d+), {move}\b', text, re.M)) for name, text in learnsets.items())
-		check(before or on_evolving.get(species) == move or any(start <= level < end for level in levels),
-			f'signature_moves.asm: {species} does not learn {move} between levels {start} and {end - 1}')
+		check(in_time(species, move), f'signature_moves.asm: {species} cannot learn {move} between getting to its stage and digivolving')
 		# The other checks assume that no move has a wider name
 		check(font.width(name) <= font.width(text_width.MOVE), f'signature_moves.asm: {name} is wider than {text_width.MOVE}')
 	return len(rows)

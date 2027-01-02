@@ -32,4 +32,42 @@ SignatureMoves:
 	; Both
 	signature_move OMNIMON,    HYPER_BEAM,   ANIM_SUPREME_CANNON,  "Supreme Cannon"
 
+	; Biyomon's line
+	signature_move BIYOMON,    FIRE_SPIN,    FIRE_SPIN,            "Spiral Twister"
+	signature_move BIRDRAMON,  FLAMETHROWER, FLAMETHROWER,         "Meteor Wing"
+	signature_move GARUDAMON,  AIR_SLASH,    SACRED_FIRE,          "Wing Blade"
+	signature_move PHOENIXMON, FLAMETHROWER, SACRED_FIRE,          "Crimson Flame"
+
+	; Tentomon's line
+	signature_move TENTOMON,   SPARK,        THUNDERSHOCK,         "Super Shocker"
+	signature_move KABUTRIMON, THUNDERPUNCH, ZAP_CANNON,           "Electro Shocker"
+	signature_move MKABUTRMON, X_SCISSOR,    MEGAHORN,             "Horn Buster"
+	signature_move HKABUTRMON, X_SCISSOR,    X_SCISSOR,            "Giga Scissor Claw"
+
+	; Palmon's line
+	signature_move PALMON,     ACID,         VINE_WHIP,            "Poison Ivy"
+	signature_move TOGEMON,    SEED_BOMB,    PIN_MISSILE,          "Needle Spray"
+	signature_move LILYMON,    ENERGY_BALL,  ENERGY_BALL,          "Flower Cannon"
+	signature_move ROSEMON,    PETAL_DANCE,  POWER_WHIP,           "Thorn Whip"
+
+	; Gomamon's line
+	signature_move GOMAMON,    BUBBLE_BEAM,  SURF,                 "Marching Fishes"
+	signature_move IKKAKUMON,  AQUA_TAIL,    OCTAZOOKA,            "Harpoon Torpedo"
+	signature_move ZUDOMON,    THUNDERPUNCH, THUNDER,              "Vulcan's Hammer"
+	signature_move VIKEMON,    BLIZZARD,     BLIZZARD,             "Arctic Blizzard"
+	signature_move PLESIOMON,  WATER_PULSE,  HYPER_VOICE,          "Sorrow Blue"
+
+	; Patamon's line
+	signature_move PATAMON,    SWIFT,        AEROBLAST,            "Boom Bubble"
+	signature_move ANGEMON,    EXTRASENSORY, DAZZLINGLEAM,         "Hand of Fate"
+	signature_move MGNANGEMON, EXTRASENSORY, DAZZLINGLEAM,         "Gate of Destiny"
+	signature_move SERAPHIMON, EXTRASENSORY, AURA_SPHERE,          "Seven Heavens"
+
+	; Salamon's line
+	signature_move SALAMON,    DISARM_VOICE, DISARM_VOICE,         "Puppy Howling"
+	signature_move GATOMON,    SLASH,        FURY_STRIKES,         "Lightning Paw"
+	signature_move ANGEWOMON,  EXTRASENSORY, DAZZLINGLEAM,         "Celestial Arrow"
+	signature_move OPHANIMON,  EXTRASENSORY, DAZZLINGLEAM,         "Eden's Javelin"
+	signature_move HOLYDRAMON, DRAGON_PULSE, SACRED_FIRE,          "Holy Flame"
+
 	db 0 ; end
