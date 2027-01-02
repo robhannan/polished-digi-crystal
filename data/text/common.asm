@@ -2299,7 +2299,8 @@ SECTION "_BreedEggHatchText", ROMX
 _BreedEggHatchText::
 	text_ram wStringBuffer1
 	text " came"
-	wrap "out of its Digi-egg!"
+	wrap "out of its"
+	wrap "Digi-egg!"
 	text_sound SFX_CAUGHT_MON
 	text_promptbutton
 	text_end
