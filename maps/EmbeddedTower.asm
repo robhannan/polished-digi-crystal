@@ -138,7 +138,7 @@ EmbeddedTowerSteven2YesText:
 EmbeddedTowerSteven1WinText:
 EmbeddedTowerSteven2WinText:
 	text "You are a truly noble #mon"
-	line "trainer!"
+	line "tamer!"
 	done
 
 EmbeddedTowerSteven1ItemText:

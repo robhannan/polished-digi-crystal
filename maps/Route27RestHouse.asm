@@ -37,7 +37,7 @@ Route27RestHouseGranny:
 	para "it could be tough going."
 
 	para "Trust is the tie that binds"
-	line "#mon and trainers."
+	line "#mon and tamers."
 	done
 
 .Loyal:
@@ -70,7 +70,7 @@ Route27RestHouseGranny:
 
 	para "with that of your opponent."
 
-	para "It's for advanced trainers only."
+	para "It's for advanced tamers only."
 
 	para "Use it if you dare. Good luck!"
 	done
@@ -95,7 +95,7 @@ Route27RestHouseGranny:
 	text "Ah! Your #mon trusts you"
 	line "very much."
 
-	para "It's nice to see a good trainer."
+	para "It's nice to see a good tamer."
 
 	para "I can teach it my secret"
 	line "technique,"

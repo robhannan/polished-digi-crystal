@@ -26,7 +26,8 @@ PokemonJournalChuckScript:
 
 	text "#mon Journal"
 
-	para "Special Feature: Leader Michael!"
+	para "Special Feature: Chosen Child"
+	line "Michael!"
 
 	para "Michael's father is a movie star,"
 	line "but Michael says he would"
@@ -54,14 +55,16 @@ CianwoodGymGuyScript:
 	waitendtext
 
 .Text:
-	text "The #mon Gym trainers here"
+	text "The #mon Gym tamers here"
 	line "are macho bullies."
 
 	para "If I stick around, they might"
 	line "come after me."
 
-	para "Here's some advice: the Gym"
-	line "Leader uses the Fighting-type."
+	para "Here's some advice: the"
+	line "Chosen Child uses the"
+
+	para "Fighting-type."
 
 	para "So you should confound him with"
 	line "Psychic #mon."
@@ -77,7 +80,8 @@ CianwoodGymGuyScript:
 	para "If you don't move them"
 	line "correctly,"
 
-	para "you won't reach the Gym Leader."
+	para "you won't reach the"
+	line "Chosen Child."
 
 	para "If you get stuck, go outside."
 	done

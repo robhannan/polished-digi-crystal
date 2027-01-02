@@ -182,7 +182,7 @@ AcademyEarlIntroText:
 	para "Wonderful are #mon, yes!"
 
 	para "Teach you I will to be a"
-	line "better trainer!"
+	line "better tamer!"
 
 	para "What you want to know? Want to"
 	line "be a winner is you?"
@@ -332,12 +332,12 @@ AcademyNotebookText3:
 	text "People who catch and use"
 	line "#mon"
 
-	para "in battle are #mon trainers."
+	para "in battle are #mon tamers."
 
 	para "They are expected to visit"
 	line "#mon Gyms"
 
-	para "and defeat other trainers."
+	para "and defeat other tamers."
 
 	para "The next page is… Blank!"
 

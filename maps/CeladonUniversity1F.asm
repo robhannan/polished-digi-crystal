@@ -63,7 +63,7 @@ CeladonUniversity1FLassText:
 
 CeladonUniversity1FCooltrainermText:
 	text "Everyone at this university is a"
-	line "#mon trainer."
+	line "#mon tamer."
 
 	para "To get offered a place here,"
 

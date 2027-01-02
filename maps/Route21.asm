@@ -70,7 +70,7 @@ GenericTrainerSwimmerfKendra:
 	done
 
 .SeenText:
-	text "Hey, trainer!"
+	text "Hey, tamer!"
 	line "How about you put on a"
 	cont "swimsuit too?"
 	done
@@ -138,7 +138,7 @@ GenericTrainerFisherMurphy:
 	done
 
 .SeenText:
-	text "Huh? I've caught a trainer"
+	text "Huh? I've caught a tamer"
 	line "instead of a #mon!"
 	done
 
@@ -186,7 +186,7 @@ GenericTrainerFisherGideon:
 	generictrainer FISHER, GIDEON, EVENT_BEAT_FISHER_GIDEON, .SeenText, .BeatenText
 
 	text "What's the reason you became a"
-	line "#mon trainer?"
+	line "#mon tamer?"
 	done
 
 .SeenText:

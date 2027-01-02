@@ -17,7 +17,7 @@ ViridianMart_MapScriptHeader:
 	object_event  1,  6, SPRITE_COOL_DUDE, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, 0, OBJECTTYPE_COMMAND, jumptextfaceplayer, ViridianMartCooltrainerMText, -1
 
 ViridianMartLassText:
-	text "The Gym Leader here is"
+	text "The Chosen Child here is"
 	line "totally cool."
 
 	para "He's the only one without a"

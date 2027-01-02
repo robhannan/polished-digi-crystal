@@ -313,8 +313,8 @@ PokemonJournalGiovanniScript:
 	para "When police searched the"
 	line "abandoned Viridian Gym,"
 
-	para "they discovered that its"
-	line "Leader, Giovanni,"
+	para "they discovered that the man"
+	line "in charge, Giovanni,"
 
 	para "had also been the Team"
 	line "Rocket Boss."

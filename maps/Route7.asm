@@ -77,7 +77,7 @@ Route7Snorlax:
 Route7UndergroundPathSignText:
 	text "What's this flyer?"
 
-	para "“Uncouth trainers have been"
+	para "“Uncouth tamers have been"
 	line "holding battles"
 
 	para "in the Underground Path."

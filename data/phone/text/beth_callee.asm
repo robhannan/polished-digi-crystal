@@ -61,5 +61,5 @@ BethGenericText:
 	line "the health of your #mon"
 
 	para "is a basic part of being a"
-	line "#mon trainer."
+	line "#mon tamer."
 	done

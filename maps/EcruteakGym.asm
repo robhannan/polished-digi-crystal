@@ -169,7 +169,7 @@ EcruteakGymGuyScript:
 	iftrue_jumptextfaceplayer EcruteakGymGuyWinText
 	jumpthistextfaceplayer
 
-	text "The trainers here have"
+	text "The tamers here have"
 	line "secret motives."
 
 	para "If you win,"
@@ -309,7 +309,7 @@ EcruteakGymGuyWinText:
 	done
 
 EcruteakGymClosedText:
-	text "Ken, the Gym Leader,"
+	text "Ken, the Chosen Child,"
 	line "is absent."
 
 	para "Sorry, but you'll have to leave."

@@ -69,7 +69,7 @@ BattleFactoryHallwayEnterScene:
 .WarnAboutHead:
 	writethistext
 		text "Congratulations on your winning"
-		line "streak, trainer!"
+		line "streak, tamer!"
 
 		para "The Factory Head has sent word"
 

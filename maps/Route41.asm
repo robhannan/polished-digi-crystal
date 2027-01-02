@@ -119,7 +119,7 @@ Route41MarlonScript:
 .BeatenText:
 	text "You totally rocked that!"
 
-	para "You got this Trainer thing"
+	para "You got this Tamer thing"
 	line "down!"
 	done
 

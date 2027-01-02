@@ -425,7 +425,7 @@ _BTLossF6Text:
 
 _BTWinF6Text:
 	text "Oh! My! You're a dreadful"
-	line "trainer!"
+	line "tamer!"
 	done
 
 _BTGreetingF7Text:
@@ -554,7 +554,7 @@ BattleTowerText_GreetingTycoon:
 	line "with your #mon."
 
 	para "Show me what you've learned"
-	line "through battles with trainers!"
+	line "through battles with tamers!"
 	done
 
 BattleTowerText_LossTycoon:
@@ -564,7 +564,7 @@ BattleTowerText_LossTycoon:
 
 BattleTowerText_WinTycoon:
 	text "I have no problem losing to a"
-	line "spectacular trainer like you!"
+	line "spectacular tamer like you!"
 	done
 
 BattleFactoryText_GreetingHead:

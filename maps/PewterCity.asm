@@ -208,7 +208,7 @@ PewterCitySignText:
 
 PewterGymSignText:
 	text "Pewter City #mon Gym"
-	line "Leader: Sora"
+	line "Chosen Child: Sora"
 
 	para "The Heart of the Team"
 	done
@@ -225,7 +225,7 @@ PewterCityMtMoonGiftShopSignText:
 	done
 
 PewterCityTrainerTipsText:
-	text "Trainer Tips"
+	text "Tamer Tips"
 
 	para "A #mon holding an Ability Cap"
 	line "is more likely to have a baby"

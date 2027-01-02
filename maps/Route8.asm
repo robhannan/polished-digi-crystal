@@ -112,7 +112,7 @@ GenericTrainerLassMeadow:
 
 Route8BikerDwayneProtestText:
 	text "We're the Kanto #mon"
-	line "Federation trainer group."
+	line "Federation tamer group."
 
 	para "We're holding a protest!"
 	done
@@ -127,7 +127,7 @@ Route8BikerZekeProtestText:
 
 BikerDwayneSeenText:
 	text "We're the Kanto #mon"
-	line "Federation trainer group."
+	line "Federation tamer group."
 
 	para "We'll drive you under our"
 	line "wheels!"

@@ -434,7 +434,7 @@ MoomooFarmSignText:
 	done
 
 Route39TrainerTipsText:
-	text "Trainer Tips"
+	text "Tamer Tips"
 
 	para "Use Headbutt on trees to shake"
 	line "#mon out."

@@ -17,16 +17,16 @@ CeruleanMart_MapScriptHeader:
 	object_event  7,  2, SPRITE_BATTLE_GIRL, SPRITEMOVEDATA_WALK_LEFT_RIGHT, 0, 2, -1, PAL_NPC_RED, OBJECTTYPE_COMMAND, jumptextfaceplayer, CeruleanMart_CooltrainerFText, -1
 
 CeruleanMart_CooltrainerMText:
-	text "You'll run into many trainers on"
+	text "You'll run into many tamers on"
 	line "the way to Cerulean Cape."
 
 	para "They want to see how they"
-	line "stack up against other trainers."
+	line "stack up against other tamers."
 	done
 
 CeruleanMart_CooltrainerFText:
 	text "Joe is about the only person in"
-	line "town who can beat the trainers"
+	line "town who can beat the tamers"
 
 	para "at Cerulean Cape."
 	done

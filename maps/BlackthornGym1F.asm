@@ -76,8 +76,8 @@ BlackthornGymClairScript:
 	end
 
 .IntroText:
-	text "Yo! I'm Davis, the best Gym"
-	line "Leader in Johto!"
+	text "Yo! I'm Davis, the best Chosen"
+	line "Child in Johto!"
 
 	para "OK, so maybe I'm the only one"
 	line "who says that."

@@ -52,7 +52,7 @@ GenericTrainerSupernerdMarkus:
 	para "but I got separated from"
 	line "my partner…"
 
-	para "Did you run into a trainer"
+	para "Did you run into a tamer"
 
 	para "who uses a Seadra that"
 	line "knows Waterfall?"

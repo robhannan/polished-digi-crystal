@@ -408,7 +408,7 @@ BugCatchingContestExplanationText:
 
 Route35NationalParkGatePokefanFText:
 	text "Many #mon come to National"
-	line "Park with their trainers,"
+	line "Park with their tamers,"
 
 	para "and they're all so, so cute!"
 

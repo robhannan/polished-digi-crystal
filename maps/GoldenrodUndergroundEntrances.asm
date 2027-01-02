@@ -56,7 +56,7 @@ GoldenrodUndergroundEntrances_TeacherText:
 	text "There are some shops"
 	line "downstairs…"
 
-	para "But there are also trainers."
+	para "But there are also tamers."
 
 	para "I'm scared to go down there."
 	done

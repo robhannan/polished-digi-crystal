@@ -156,7 +156,7 @@ Route3CableCarGatePokefanMText:
 	done
 
 Route3CableCarGateYoungsterText:
-	text "Many trainers are on the"
+	text "Many tamers are on the"
 	line "mountain."
 
 	para "Many wild #mon too."

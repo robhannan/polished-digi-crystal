@@ -37,10 +37,10 @@ GenericTrainerBird_keeperDenis:
 GenericTrainerSailorErnest:
 	generictrainer SAILOR, ERNEST, EVENT_BEAT_SAILOR_ERNEST, SailorErnestSeenText, SailorErnestBeatenText
 
-	text "A Gym Leader isn't just about"
+	text "A Chosen Child isn't just about"
 	line "being strong."
 
-	para "A Leader also needs to"
+	para "A Chosen Child also needs to"
 	line "be compassionate."
 	done
 

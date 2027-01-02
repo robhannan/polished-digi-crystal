@@ -246,7 +246,7 @@ SeafoamGymGuyWinText2:
 	text "A #mon Gym can be anywhere"
 	line "as long"
 
-	para "as the Gym Leader is there."
+	para "as the Chosen Child is there."
 
 	para "There's no need for a building."
 	done

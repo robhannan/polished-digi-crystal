@@ -25,7 +25,8 @@ PokemonJournalPryceScript:
 
 	text "#mon Journal"
 
-	para "Special Feature: Leader Willis!"
+	para "Special Feature: Chosen Child"
+	line "Willis!"
 
 	para "Willis is a whiz with computers."
 

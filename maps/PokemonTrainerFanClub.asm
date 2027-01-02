@@ -28,5 +28,5 @@ PokemonJournalBrunoScript:
 	line "Elite Four out of his burning"
 
 	para "ambition to battle the"
-	line "best trainers."
+	line "best tamers."
 	done

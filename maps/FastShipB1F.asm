@@ -162,7 +162,7 @@ GenericTrainerSailorKenneth:
 	text "Eight Badges!"
 
 	para "They must prove that you've"
-	line "beaten Gym Leaders."
+	line "beaten Chosen Children."
 
 	para "No wonder you're so good!"
 	done

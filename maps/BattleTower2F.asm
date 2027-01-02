@@ -85,7 +85,7 @@ BattleTower2FCherylScript:
 	jumpthistext
 
 .AfterText:
-	text "Being a trainer isn't easy."
+	text "Being a tamer isn't easy."
 
 	para "The more you battle, the more"
 	line "you discover."
@@ -159,7 +159,7 @@ BattleTower2FRileyScript:
 	text "At times we battle, and"
 	line "sometimes we team up."
 
-	para "It's great how trainers"
+	para "It's great how tamers"
 	line "can interact."
 	done
 
@@ -371,7 +371,7 @@ BattleTower2FCooltrainermText:
 
 BattleTower2FLadyText:
 	text "What makes me most happy"
-	line "being a trainer?"
+	line "being a tamer?"
 
 	para "The fact that #mon will bring"
 	line "me lots of friends!"
@@ -388,7 +388,7 @@ BattleTower2FTwinText:
 	done
 
 BattleTower2FSuperNerdText:
-	text "Hehe! All the trainers around us"
+	text "Hehe! All the tamers around us"
 	line "look so pathetic!"
 
 	para "…Actually, that mindset makes"

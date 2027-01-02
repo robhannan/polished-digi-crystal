@@ -208,7 +208,7 @@ UndergroundRivalBattleScript2:
 	para "I won't give up my dream"
 	line "of becoming"
 
-	para "the world's best #mon trainer!"
+	para "the world's best #mon tamer!"
 	done
 
 GenericTrainerGruntM11:

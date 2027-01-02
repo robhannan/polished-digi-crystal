@@ -212,7 +212,7 @@ GenericTrainerBird_keeperBert:
 	done
 
 .SeenText:
-	text "Found it! A trainer that I can"
+	text "Found it! A tamer that I can"
 	line "enjoy fighting!"
 	done
 
@@ -240,7 +240,7 @@ CinnabarGymSignText:
 	para "…What does this notice say?"
 
 	para "Cinnabar Gym"
-	line "Leader: Matt"
+	line "Chosen Child: Matt"
 	done
 
 SeafoamIslandsSignText:

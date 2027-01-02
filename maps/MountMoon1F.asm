@@ -192,7 +192,7 @@ MountMoonRivalTextAfter:
 	line "Dragon's Den…"
 
 	para "I'm going to be the greatest"
-	line "#mon trainer ever."
+	line "#mon tamer ever."
 
 	para "Because these guys are"
 	line "behind me."
@@ -214,7 +214,7 @@ MountMoonRivalTextLoss:
 	line "beat the Champion"
 
 	para "and become the world's"
-	line "greatest trainer."
+	line "greatest tamer."
 	done
 
 BugManiacKentaSeenText:

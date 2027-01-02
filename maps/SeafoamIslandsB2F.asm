@@ -40,7 +40,7 @@ GenericTrainerBoarderShaun:
 GenericTrainerBoarderBryce:
 	generictrainer BOARDER, BRYCE, EVENT_BEAT_BOARDER_BRYCE, BoarderBryceSeenText, BoarderBryceBeatenText
 
-	text "Trainers are everywhere."
+	text "Tamers are everywhere."
 	done
 
 SkierCadySeenText:

@@ -26,7 +26,8 @@ PokemonJournalBrockScript:
 
 	text "#mon Journal"
 
-	para "Special Feature: Leader Sora!"
+	para "Special Feature: Chosen Child"
+	line "Sora!"
 
 	para "Sora was a star soccer player"
 	line "as a child."

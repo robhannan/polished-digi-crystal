@@ -262,7 +262,7 @@ YellowForestSurfPikachuDoll:
 	done
 
 SchoolgirlSarahSeenText:
-	text "Ooh, a trainer!"
+	text "Ooh, a tamer!"
 	line "I want to battle!"
 	done
 
@@ -282,7 +282,7 @@ SchoolgirlIsabelBeatenText:
 
 TeacherKathrynSeenText:
 	text "You there!"
-	line "You're a trainer?"
+	line "You're a tamer?"
 
 	para "You had better not make my"
 	line "students cry!"
@@ -305,7 +305,7 @@ YellowForestWalkerSeenText:
 	text "Hello there!"
 	line "The name's Walker."
 
-	para "I was once the Gym Leader of"
+	para "I once ran the Gym in"
 	line "Violet City,"
 
 	para "but I left that to my son."
@@ -369,7 +369,7 @@ YellowForestYellowGreetingText:
 
 	para "Where I caught my first #mon."
 
-	para "The trainer who helped me catch"
+	para "The tamer who helped me catch"
 	line "it told me something."
 
 	para "That if you care for #mon"
@@ -390,7 +390,7 @@ YellowForestYellowWinLossText:
 
 YellowForestYellowAfterText:
 	text "Yellow: Wow!"
-	line "You really are a good trainer."
+	line "You really are a good tamer."
 
 	para "Here's something that your"
 	line "friends will appreciate!"

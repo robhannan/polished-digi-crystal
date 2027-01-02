@@ -133,7 +133,7 @@ Route24RocketSeenText:
 	line "member kind of guy!"
 
 	para "Come from another country, a"
-	line "trainer number one, me!"
+	line "tamer number one, me!"
 
 	para "Think I did, if stop the energy,"
 	line "be big panic for here people!"

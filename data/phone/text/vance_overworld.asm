@@ -11,7 +11,7 @@ VanceAskNumber1Text:
 	done
 
 VanceAskNumber2Text:
-	text "I want to battle tough trainers"
+	text "I want to battle tough tamers"
 	line "as often as I can!"
 
 	para "Could I get your mail address?"

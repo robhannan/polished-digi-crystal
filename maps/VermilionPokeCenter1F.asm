@@ -25,7 +25,8 @@ PokemonJournalLtSurgeScript:
 
 	text "#mon Journal"
 
-	para "Special Feature: Leader Izzy!"
+	para "Special Feature: Chosen Child"
+	line "Izzy!"
 
 	para "Izzy is said to carry his laptop"
 	line "everywhere,"
@@ -60,7 +61,7 @@ VermilionPokeCenter1FSightseerMScript:
 
 VermilionPokeCenter1FSailorText:
 	text "The Fast Ship is a great place"
-	line "to meet and battle trainers."
+	line "to meet and battle tamers."
 	done
 
 VermilionPokeCenter1FBugCatcherText:

@@ -116,8 +116,8 @@ AzaleaGymBugsyScript:
 	done
 
 .SeenText:
-	text "Good day. I am Cody, the Leader"
-	line "of the Azalea Gym."
+	text "Good day. I am Cody, the"
+	line "Chosen Child of the Azalea Gym."
 
 	para "My grandfather teaches me"
 	line "kendo."
@@ -170,7 +170,7 @@ AzaleaGymGuyScript:
 	text "Well done!"
 
 	para "That was a great clash of"
-	line "talented young trainers."
+	line "talented young tamers."
 
 	para "With people like you, the future"
 	line "of #mon is bright!"
@@ -240,7 +240,7 @@ GenericTrainerTwinsAmyandmimi1:
 
 .SeenText:
 	text "Amy: Hi! Are you challenging the"
-	line "Leader? No way!"
+	line "Chosen Child? No way!"
 	done
 
 GenericTrainerTwinsAmyandmimi2:
@@ -253,7 +253,7 @@ GenericTrainerTwinsAmyandmimi2:
 
 .SeenText:
 	text "May: You want to see"
-	line "the Leader?"
+	line "the Chosen Child?"
 	cont "We come first!"
 	done
 

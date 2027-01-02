@@ -64,7 +64,7 @@ CeladonUniversityPoolFergusScript:
 .IntroText1:
 	text "The name's Fergus!"
 
-	para "I'm one of top four trainers at"
+	para "I'm one of top four tamers at"
 	line "Celadon University."
 
 	para "They call us the Celadon Four!"

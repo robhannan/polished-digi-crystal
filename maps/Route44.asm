@@ -99,7 +99,7 @@ Route44VeteranmScript:
 	para "OK,"
 
 	para "then you've got to beat every"
-	line "trainer on this route first."
+	line "tamer on this route first."
 	done
 
 .QuestionText:
@@ -492,7 +492,7 @@ PokemaniacZachBeatenText:
 	done
 
 CooltrainermAllenSeenText:
-	text "I can tell you're a good trainer"
+	text "I can tell you're a good tamer"
 	line "by looking at you."
 
 	para "I'm good at #mon, and I can"
@@ -507,7 +507,7 @@ CooltrainermAllenBeatenText:
 CooltrainerfCybilSeenText:
 	text "You look strong."
 
-	para "Good trainers seek tough"
+	para "Good tamers seek tough"
 	line "opponents instinctively."
 	done
 

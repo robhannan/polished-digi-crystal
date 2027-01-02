@@ -26,7 +26,8 @@ PokemonJournalErikaScript:
 
 	text "#mon Journal"
 
-	para "Special Feature: Leader Mimi!"
+	para "Special Feature: Chosen Child"
+	line "Mimi!"
 
 	para "Mimi is said to love cooking."
 
@@ -56,7 +57,7 @@ CeladonPokeCenter1FCooltrainerfText:
 	done
 
 CeladonPokeCenter1FLassText:
-	text "Mimi isn't just a Gym Leader."
+	text "Mimi isn't just a Chosen Child."
 
 	para "She also teaches cooking at the"
 	line "university."

@@ -71,7 +71,7 @@ Script_BattleRoomLoop:
 .WarnAboutTycoon
 	writethistext
 		text "Congratulations on your winning"
-		line "streak, trainer!"
+		line "streak, tamer!"
 
 		para "The Tower Tycoon has"
 		line "sent word"

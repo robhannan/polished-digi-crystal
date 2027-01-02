@@ -27,7 +27,7 @@ GenericTrainerSupernerdHugh:
 	text "I'm investigating Mt.Mortar, but"
 	line "my pal's gone AWOL."
 
-	para "Have you seen a trainer who"
+	para "Have you seen a tamer who"
 	line "has a Otamamon"
 
 	para "that can use Strength?"

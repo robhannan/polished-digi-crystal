@@ -126,7 +126,7 @@ SaffronCityPokefanMText_ReturnedMachinePart:
 
 SaffronCityCooltrainerMText:
 	text "I went to the Gym, raring for"
-	line "battles against trainers…"
+	line "battles against tamers…"
 
 	para "It turns out, I stumbled into"
 	line "the Fighting Dojo next door."
@@ -161,10 +161,10 @@ SaffronCityYoungster1Text:
 	done
 
 SaffronCityYoungster2Text:
-	text "There's a place called Trainer"
+	text "There's a place called Tamer"
 	line "House in Viridian"
 
-	para "where trainers gather from all"
+	para "where tamers gather from all"
 	line "over the place."
 	done
 
@@ -232,7 +232,7 @@ SaffronCitySignText:
 
 SaffronGymSignText:
 	text "Saffron City #mon Gym"
-	line "Leader: Kari"
+	line "Chosen Child: Kari"
 
 	para "The Light in the Darkness!"
 	done
@@ -258,21 +258,21 @@ SaffronCityMagnetTrainStationSignText:
 	done
 
 PokemonTrainerFanClubSignText:
-	text "#mon Trainer Fan Club"
+	text "#mon Tamer Fan Club"
 
-	para "Many trainers have scribbled"
+	para "Many tamers have scribbled"
 	line "their names here…"
 	done
 
 SaffronTrainerTips1Text:
-	text "Trainer Tips"
+	text "Tamer Tips"
 
 	para "New SilphScope2 identifies even"
 	line "the most well-disguised #mon!"
 	done
 
 SaffronTrainerTips2Text:
-	text "Trainer Tips"
+	text "Tamer Tips"
 
 	para "Use Quick Balls early during a"
 	line "battle. Later, use Timer Balls."

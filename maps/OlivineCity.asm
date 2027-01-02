@@ -213,7 +213,7 @@ OlivineCityRivalGymText:
 	line "bother with wimps like you."
 
 	para "Speaking of weaklings, the city's"
-	line "Gym Leader isn't here."
+	line "Chosen Child isn't here."
 
 	para "Supposedly taking care of a sick"
 	line "#mon at the Lighthouse."
@@ -240,7 +240,7 @@ OlivineCityRivalLighthouseText:
 	line "bother with wimps like you."
 
 	para "Speaking of weaklings, the city's"
-	line "Gym Leader is taking care"
+	line "Chosen Child is taking care"
 
 	para "of a sick #mon in the"
 	line "Lighthouse."
@@ -306,8 +306,8 @@ OlivineCityFisherText:
 
 	para "The family moved away"
 
-	para "when their father became a Gym"
-	line "Leader in another region."
+	para "when their father took over a"
+	line "Gym in another region."
 	done
 
 OlivineCitySailor3Text:
@@ -324,7 +324,7 @@ OlivineCityPokefanFText:
 	done
 
 OlivineCityPokefanMText:
-	text "Most trainers who visit Olivine"
+	text "Most tamers who visit Olivine"
 	line "head straight"
 
 	para "for the Battle Tower."
@@ -370,7 +370,7 @@ OlivineCityYoungster2Text:
 	done
 
 OlivineCityLass2Text:
-	text "Ryo, our Gym Leader, is a real"
+	text "Ryo, our Chosen Child, is a real"
 	line "adventurer."
 
 	para "He's the coolest!"
@@ -390,7 +390,7 @@ OlivineCityPortSignText:
 
 OlivineGymSignText:
 	text "Olivine City #mon Gym"
-	line "Leader: Ryo"
+	line "Chosen Child: Ryo"
 
 	para "The Legendary Tamer"
 	done

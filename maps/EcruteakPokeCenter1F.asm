@@ -30,7 +30,8 @@ PokemonJournalMortyScript:
 
 	text "#mon Journal"
 
-	para "Special Feature: Leader Ken!"
+	para "Special Feature: Chosen Child"
+	line "Ken!"
 
 	para "Ken was famous as a boy"
 	line "genius."
@@ -187,7 +188,7 @@ EcruteakPokeCenter1FPokefanMScript:
 	line "more people, right?"
 
 	para "There's apparently some place"
-	line "where trainers gather."
+	line "where tamers gather."
 
 	para "Where, you ask?"
 
@@ -229,7 +230,7 @@ EcruteakPokeCenter1FLassScript:
 	done
 
 EcruteakPokeCenter1FCooltrainerFText:
-	text "Ken, the Gym Leader, is"
+	text "Ken, the Chosen Child, is"
 	line "soooo cool."
 
 	para "His #mon are really"

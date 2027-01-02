@@ -133,7 +133,7 @@ LyraPhoneSpecialText_LyrasEgg:
 	text "<PLAYER>! Hi! It's Lyra!"
 
 	para "Are you doing well against"
-	line "Kanto's Gym Leaders?"
+	line "Kanto's Chosen Children?"
 
 	para "I'm sure you are!"
 

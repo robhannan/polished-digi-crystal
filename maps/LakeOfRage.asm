@@ -163,7 +163,7 @@ LakeOfRageLanceScript:
 	line "the rumors?"
 
 	para "You're <PLAYER>?"
-	line "I'm Lance, a trainer like you."
+	line "I'm Lance, a tamer like you."
 
 	para "I heard some rumors, so I came"
 	line "to investigate…"
@@ -171,7 +171,7 @@ LakeOfRageLanceScript:
 	para "I saw the way you battled"
 	line "earlier, <PLAYER>."
 
-	para "I can tell that you're a trainer"
+	para "I can tell that you're a tamer"
 	line "with considerable skill."
 
 	para "If you don't mind, could you help"
@@ -298,15 +298,15 @@ WesleyScript:
 GenericTrainerCooltrainermAaron:
 	generictrainer COOLTRAINERM, AARON, EVENT_BEAT_COOLTRAINERM_AARON, .SeenText, .BeatenText
 
-	text "#mon and their trainer become"
+	text "#mon and their tamer become"
 
 	para "powerful through constant"
 	line "battling."
 	done
 
 .SeenText:
-	text "If a trainer spots another"
-	line "trainer,"
+	text "If a tamer spots another"
+	line "tamer,"
 
 	para "he has to make a challenge."
 
@@ -355,7 +355,7 @@ FisherAndreSeenText:
 
 FisherAndreBeatenText:
 	text "I might be an expert angler, but"
-	line "I stink as a #mon trainer…"
+	line "I stink as a #mon tamer…"
 	done
 
 GenericTrainerFisherRaymond:

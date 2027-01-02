@@ -190,7 +190,7 @@ CeladonCityGramps2Text:
 
 CeladonCityPicnickerText:
 	text "It's our responsibility as"
-	line "Gym trainers"
+	line "Gym tamers"
 
 	para "to tend to these flowers."
 
@@ -259,7 +259,7 @@ CeladonCitySignText:
 
 CeladonGymSignText:
 	text "Celadon City #mon Gym"
-	line "Leader: Mimi"
+	line "Chosen Child: Mimi"
 
 	para "The Princess of Honesty"
 	done
@@ -309,7 +309,7 @@ CeladonCityHotelSignText:
 	done
 
 CeladonCityTrainerTips1Text:
-	text "Trainer Tips"
+	text "Tamer Tips"
 
 if DEF(FAITHFUL)
 	para "Guard Spec."
@@ -325,7 +325,7 @@ endc
 	done
 
 CeladonCityTrainerTips2Text:
-	text "Trainer Tips"
+	text "Tamer Tips"
 
 	para "Eevee is a #mon full"
 	line "of potential."

@@ -129,7 +129,7 @@ DarkCaveVioletEntranceFalknerReturnText:
 	done
 
 DarkCaveVioletEntranceFalknerIntroText:
-	text "Oh! You must be a trainer."
+	text "Oh! You must be a tamer."
 	prompt
 
 DarkCaveVioletEntranceFalknerDarkIntroText:
@@ -138,13 +138,13 @@ DarkCaveVioletEntranceFalknerDarkIntroText:
 	prompt
 
 DarkCaveVioletEntranceFalknerExplanationText:
-	text "I'm Yolei, the Leader of the"
-	line "Violet Gym."
+	text "I'm Yolei, the Chosen Child"
+	line "of the Violet Gym."
 
 	para "Caves aren't my idea of fun, but"
 	line "that Monzaemon was attacking"
 
-	para "trainers who couldn't fight back."
+	para "tamers who couldn't fight back."
 
 	para "Somebody had to do something!"
 

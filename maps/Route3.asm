@@ -110,7 +110,7 @@ GenericTrainerFirebreatherBurt:
 	text "The greatest fire-breather in"
 	line "Kanto, that's me."
 
-	para "But not the best trainer…"
+	para "But not the best tamer…"
 	done
 
 .SeenText:
@@ -222,7 +222,7 @@ GenericTrainerAceDuoZacandjen2:
 	text "Jen: I'm looking forward"
 	line "to seeing"
 
-	para "what kind of trainer you'll"
+	para "what kind of tamer you'll"
 	line "become."
 	done
 

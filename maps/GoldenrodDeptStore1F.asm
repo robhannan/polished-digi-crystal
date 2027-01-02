@@ -48,7 +48,7 @@ GoldenrodDeptStore1FBugCatcherText:
 GoldenrodDeptStore1FDirectoryText:
 	text "1F Service Counter"
 
-	para "2F Trainer's Market"
+	para "2F Tamer's Market"
 
 	para "3F Battle Collection"
 

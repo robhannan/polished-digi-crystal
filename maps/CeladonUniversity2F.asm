@@ -125,7 +125,7 @@ CeladonUniversity2FBug_catcherText:
 
 CeladonUniversity2FLassText:
 	text "In addition to being the Celadon"
-	line "Gym Leader,"
+	line "Chosen Child,"
 
 	para "Mimi is the best cook at the"
 	line "university."

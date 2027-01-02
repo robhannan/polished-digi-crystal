@@ -34,7 +34,7 @@ GenericTrainerLassDuplica:
 	text "I'm really good at impressions!"
 
 	para "Someday I'll become a Fuchsia"
-	line "Gym Trainer and mimic T.K."
+	line "Gym Tamer and mimic T.K."
 	done
 
 GenericTrainerCamperAmos:
@@ -94,7 +94,7 @@ SafariZoneWestRestHouseSignText:
 	done
 
 SafariZoneWestTrainerTips1SignText:
-	text "Trainer Tips"
+	text "Tamer Tips"
 
 	para "Fire-type #mon cannot be"
 	line "burnt, Electric types can't be"
@@ -104,7 +104,7 @@ SafariZoneWestTrainerTips1SignText:
 	done
 
 SafariZoneWestTrainerTips2SignText:
-	text "Trainer Tips"
+	text "Tamer Tips"
 
 	para "In a sandstorm,"
 

@@ -1,6 +1,6 @@
 TullyAskNumber1Text:
 	text "Hey, you're trying to be the"
-	line "ultimate trainer too?"
+	line "ultimate tamer too?"
 
 	para "Then we're comrades!"
 

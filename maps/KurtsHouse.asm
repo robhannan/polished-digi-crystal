@@ -470,7 +470,7 @@ KurtsHouseKurtHonoredToMakeBallsText:
 	para "I like your style!"
 
 	para "I would be honored to make"
-	line "Balls for a trainer like you."
+	line "Balls for a tamer like you."
 
 	para "But first, you'll need Apricorns."
 

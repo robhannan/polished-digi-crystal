@@ -99,7 +99,7 @@ CooltrainerfEmmaSeenText:
 	text "If the #mon I liked were"
 	line "there, I'd go anywhere."
 
-	para "That's what a real trainer does."
+	para "That's what a real tamer does."
 	done
 
 CooltrainerfEmmaBeatenText:

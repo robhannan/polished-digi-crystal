@@ -56,11 +56,13 @@ ViridianCityGrampsNearGym:
 	iftrue_jumptextfaceplayer ViridianCityGrampsNearGymBlueReturnedText
 	jumpthistextfaceplayer
 
-	text "This Gym didn't have a Leader"
-	line "until recently."
+	text "This Gym didn't have a"
+	line "Chosen Child until recently."
 
 	para "A young man from Pallet became"
-	line "the Leader, but he's often away."
+	line "the Chosen Child,"
+
+	para "but he's often away."
 	done
 
 ViridianCityDreamEaterFisher:
@@ -131,7 +133,7 @@ ViridianCityCoffeeGrampsDoubtedText:
 
 ViridianCityGrampsNearGymBlueReturnedText:
 	text "Are you going to battle"
-	line "the Leader?"
+	line "the Chosen Child?"
 
 	para "Good luck to you. You'll need it."
 	done
@@ -180,7 +182,7 @@ ViridianCityYoungsterText:
 
 ViridianCityYoungster2Text:
 	text "The leader of Team Rocket was"
-	line "the Gym Leader here for a time,"
+	line "in charge here for a time,"
 
 	para "but one day three years ago"
 	line "he vanished."
@@ -197,14 +199,14 @@ ViridianCitySignText:
 
 ViridianGymSignText:
 	text "Viridian City #mon Gym"
-	line "Leader: …"
+	line "Chosen Child: …"
 
 	para "The rest of the text is"
 	line "illegible…"
 	done
 
 ViridianCityTrainerTips1Text:
-	text "Trainer Tips"
+	text "Tamer Tips"
 
 	para "Catch #mon and expand"
 	line "your collection!"
@@ -214,7 +216,7 @@ ViridianCityTrainerTips1Text:
 	done
 
 ViridianCityTrainerTips2Text:
-	text "Trainer Tips"
+	text "Tamer Tips"
 
 	para "The world is a big place!"
 
@@ -226,8 +228,8 @@ ViridianCityTrainerTips2Text:
 	done
 
 TrainerHouseSignText:
-	text "Trainer House"
+	text "Tamer House"
 
 	para "The Club for Top"
-	line "Trainer Battles"
+	line "Tamer Battles"
 	done

@@ -116,8 +116,8 @@ ErikaBeforeBattleText:
 	text "Mimi: Hi there! Welcome to my"
 	line "Gym! Isn't it pretty?"
 
-	para "I'm Mimi, the Leader of the"
-	line "Celadon Gym."
+	para "I'm Mimi, the Chosen Child"
+	line "of the Celadon Gym."
 
 	para "You came all the way from"
 	line "Johto? Wow! Your shoes must"

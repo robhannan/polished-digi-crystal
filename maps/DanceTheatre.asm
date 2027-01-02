@@ -63,7 +63,7 @@ GenericTrainerKimono_girlKuni:
 	jumpthistextfaceplayer
 
 	text "I trained a lot, so I thought I"
-	line "was a capable trainer."
+	line "was a capable tamer."
 
 	para "I guess I'm not."
 	done
@@ -160,7 +160,7 @@ Kimono_girlZukiBeatenText:
 	done
 
 Kimono_girlKuniSeenText:
-	text "Oh, you're a cute trainer. Would"
+	text "Oh, you're a cute tamer. Would"
 	line "you like to battle?"
 	done
 

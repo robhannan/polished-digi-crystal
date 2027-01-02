@@ -30,7 +30,7 @@ OlivineLighthouse1FSailorScript:
 	jumpthisopenedtext
 
 .Text2:
-	text "The trainers here are all keen"
+	text "The tamers here are all keen"
 	line "to battle."
 
 	para "Be prepared!"

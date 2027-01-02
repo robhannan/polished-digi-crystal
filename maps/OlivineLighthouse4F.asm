@@ -69,7 +69,7 @@ SailorKentFinalText:
 	done
 
 LassConnieSeenText:
-	text "Ryo is this city's Gym Leader."
+	text "Ryo is this city's Chosen Child."
 
 	para "I mean to bring him back with"
 	line "me."

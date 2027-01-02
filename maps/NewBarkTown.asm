@@ -348,7 +348,7 @@ Text_LyraGoodbye1:
 	para "How about one more battle?"
 
 	para "I want to see the kind of"
-	line "trainer you've become!"
+	line "tamer you've become!"
 	done
 
 Text_LyraGoodbyeWin:

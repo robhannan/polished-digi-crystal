@@ -189,7 +189,7 @@ endc
 
 MomPokegearText:
 	text "Your D-Terminal is essential if"
-	line "you want to be a good trainer."
+	line "you want to be a good tamer."
 
 	para "Oh, the day of the week"
 	line "isn't set."

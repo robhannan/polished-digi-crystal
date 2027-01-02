@@ -265,7 +265,7 @@ PokemonJournalWhitneyScript:
 
 	text "#mon Journal"
 
-	para "Special Feature: Leader"
+	para "Special Feature: Chosen Child"
 	line "Catherine!"
 
 	para "Catherine is said to have"

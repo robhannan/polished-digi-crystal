@@ -27,7 +27,7 @@ ValenciaIslandFlyPoint:
 	endcallback
 
 ValenciaIslandCooltrainermText:
-	text "A couple of strong trainers live"
+	text "A couple of strong tamers live"
 	line "in that house."
 
 	para "They're a mother and her"

@@ -186,10 +186,10 @@ endc
 	done
 
 CianwoodCityLassText:
-	text "Michael, the Gym Leader, trains"
-	line "in the waterfall with his"
+	text "Michael, the Chosen Child,"
+	line "trains in the waterfall"
 
-	para "Seadramon."
+	para "with his Seadramon."
 	done
 
 CianwoodCityRocketText:
@@ -235,7 +235,7 @@ EusineSuicuneText:
 
 	para "I've decided."
 
-	para "I'll battle you as a trainer to"
+	para "I'll battle you as a tamer to"
 	line "earn Baihumon's respect!"
 
 	para "Come on, <PLAYER>. Let's"
@@ -279,7 +279,7 @@ CianwoodCitySignText:
 
 CianwoodGymSignText:
 	text "Cianwood City #mon Gym"
-	line "Leader: Michael"
+	line "Chosen Child: Michael"
 
 	para "The Slugger of the Seas"
 	done

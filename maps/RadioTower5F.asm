@@ -243,7 +243,7 @@ RadioTower5FRocketBossBeforeText:
 	text "Oh? You managed to get"
 	line "this far?"
 
-	para "You must be quite the trainer."
+	para "You must be quite the tamer."
 
 	para "We intend to take over this"
 	line "Radio Station"

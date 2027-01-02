@@ -60,7 +60,7 @@ Route37KariScript:
 	jumpopenedtext Route37KariAfterText
 
 Route37TKText:
-	text "T.K.: Hey! You're the trainer"
+	text "T.K.: Hey! You're the tamer"
 	line "who's been beating all the Gyms,"
 
 	para "right?"
@@ -99,10 +99,10 @@ Route37KariAfterText:
 	text "Kari: The Digimental of Light"
 	line "turns a Salamon into Nefertimon."
 
-	para "My brother Tai is a Gym Leader"
-	line "in Kanto too. I hope you get to"
+	para "My brother Tai is a"
+	line "Chosen Child in Kanto too."
 
-	para "meet him!"
+	para "I hope you get to meet him!"
 	done
 
 GenericTrainerTwinsToriandtil1:
@@ -243,7 +243,7 @@ SunnySundayText:
 
 
 BeautyCallieSeenText:
-	text "Oh, you're a cute little trainer!"
+	text "Oh, you're a cute little tamer!"
 
 	para "Why don't you battle me?"
 	done
@@ -254,7 +254,7 @@ BeautyCallieBeatenText:
 
 BeautyCassandraSeenText:
 	text "Hey hey there, you young"
-	line "trainer!"
+	line "tamer!"
 
 	para "Won't you battle with me?"
 	done

@@ -63,7 +63,7 @@ ViridianGymBlueScript:
 
 	para "again."
 
-	para "They won't go easy on a trainer"
+	para "They won't go easy on a tamer"
 	line "who beat two regions."
 
 	para "You can practice with me at the"
@@ -71,8 +71,8 @@ ViridianGymBlueScript:
 
 	para "Wednesdays."
 
-	para "All of the Gym Leaders show up"
-	line "there to train."
+	para "All of the Chosen Children"
+	line "show up there to train."
 
 	para "We'll be ready for you, so don't"
 	line "slack off!"

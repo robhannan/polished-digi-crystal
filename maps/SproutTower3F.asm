@@ -99,9 +99,9 @@ GenericTrainerSageJin:
 	generictrainer SAGE, JIN, EVENT_BEAT_SAGE_JIN, SageJinSeenText, SageJinBeatenText
 
 	text "As #mon grow stronger, so"
-	line "does the trainer."
+	line "does the tamer."
 
-	para "No, wait. As the trainer grows"
+	para "No, wait. As the tamer grows"
 	line "stronger, so do the #mon."
 	done
 
@@ -132,7 +132,7 @@ SproutTower3FRivalLeavesElderMovement:
 
 SproutTowerElderLecturesRivalText:
 	text "Elder: You are indeed skilled as"
-	line "a trainer."
+	line "a tamer."
 
 	para "As promised, here is your TM."
 

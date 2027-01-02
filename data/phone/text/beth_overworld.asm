@@ -6,7 +6,7 @@ BethAskNumber1Text:
 	para "We should battle again"
 	line "sometime."
 
-	para "By challenging a tough trainer"
+	para "By challenging a tough tamer"
 	line "like you,"
 
 	para "I think I can get better too."
@@ -18,7 +18,7 @@ BethAskNumber1Text:
 	done
 
 BethAskNumber2Text:
-	text "By challenging a tough trainer"
+	text "By challenging a tough tamer"
 	line "like you,"
 
 	para "I think I can get better too."

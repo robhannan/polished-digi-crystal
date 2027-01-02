@@ -109,7 +109,7 @@ KimonoGirlAmiScript:
 	done
 
 .AfterText:
-	text "You are a well-balanced Trainer."
+	text "You are a well-balanced Tamer."
 
 	para "Please, make use of this item!"
 	done

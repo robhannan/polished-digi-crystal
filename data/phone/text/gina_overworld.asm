@@ -1,6 +1,6 @@
 GinaAskNumber1Text:
 	text "Whenever I see a strong"
-	line "trainer,"
+	line "tamer,"
 
 	para "I want to be their cheerleader."
 

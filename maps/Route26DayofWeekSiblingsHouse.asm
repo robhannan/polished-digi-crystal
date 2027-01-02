@@ -37,9 +37,9 @@ DayOfWeekSiblingsHousePokedexText2:
 	text "To my brothers and sisters:"
 
 	para "We take pride in serving"
-	line "#mon trainers."
+	line "#mon tamers."
 
-	para "When trainers talk to you, give"
+	para "When tamers talk to you, give"
 	line "them something useful."
 
 	para "Love,"

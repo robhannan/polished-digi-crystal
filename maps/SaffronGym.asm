@@ -185,8 +185,8 @@ SabrinaIntroText:
 	text "Kari: Hi! I had a feeling you"
 	line "would come today."
 
-	para "I'm Kari, the Leader of the"
-	line "Saffron Gym."
+	para "I'm Kari, the Chosen Child"
+	line "of the Saffron Gym."
 
 	para "I don't really like fighting. I"
 	line "hate to see anyone get hurt."

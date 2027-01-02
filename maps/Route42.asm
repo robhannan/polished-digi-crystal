@@ -355,7 +355,7 @@ Route42LyraPresentText:
 	line "strong, <PLAYER>!"
 
 	para "I'm sure you can beat the"
-	line "Mahogany Gym Leader."
+	line "Mahogany Chosen Child."
 
 	para "And then you can use this!"
 	done
@@ -382,7 +382,7 @@ FisherTully1BeatenText:
 	done
 
 FisherTullyAfterBattleText:
-	text "I want to become the trainer"
+	text "I want to become the tamer"
 	line "Champ using"
 
 	para "the #mon I caught."

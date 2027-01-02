@@ -280,7 +280,7 @@ JoWhitneyCriesText:
 
 BeautyVictoriaSeenText:
 	text "Oh, you are a cute little"
-	line "trainer! ♥"
+	line "tamer! ♥"
 
 	para "I like you, but I won't"
 	line "hold back!"

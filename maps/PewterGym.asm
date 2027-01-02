@@ -54,7 +54,7 @@ PewterGymBrockScript:
 GenericTrainerCamperJerry:
 	generictrainer CAMPER, JERRY, EVENT_BEAT_CAMPER_JERRY, CamperJerrySeenText, CamperJerryBeatenText
 
-	text "Hey, you! Trainer from Johto!"
+	text "Hey, you! Tamer from Johto!"
 	line "Sora is tough."
 
 	para "She's kind to everyone, but she"
@@ -75,10 +75,10 @@ PewterGymGuyScript:
 	text "Yo! Champ in making! You're"
 	line "really rocking."
 
-	para "Are you battling the Gym"
-	line "Leaders of Kanto?"
+	para "Are you battling the Chosen"
+	line "Children of Kanto?"
 
-	para "The trainers here use rocks,"
+	para "The tamers here use rocks,"
 	line "but Sora took over, and her"
 
 	para "partners fly."
@@ -104,8 +104,8 @@ BrockIntroText:
 
 	para "about everyone."
 
-	para "I'm Sora, the Leader of the"
-	line "Pewter Gym."
+	para "I'm Sora, the Chosen Child"
+	line "of the Pewter Gym."
 
 	para "My partners are all graceful,"
 	line "but don't think that means we're"
@@ -151,7 +151,7 @@ BrockFightDoneText:
 	done
 
 CamperJerrySeenText:
-	text "The trainers of this Gym use"
+	text "The tamers of this Gym use"
 	line "Rock-type #mon."
 
 	para "The Rock-type has high Defense."

@@ -30,7 +30,7 @@ PokemonJournalAgathaScript:
 	para "In their youth, Agatha and Prof."
 	line "Oak were rivals who vied"
 
-	para "for supremacy as trainers."
+	para "for supremacy as tamers."
 	done
 
 Route10PokeCenter1FGymGuyScript:
@@ -41,7 +41,7 @@ Route10PokeCenter1FGymGuyScript:
 	text "The Power Plant's Manager"
 	line "is looking"
 
-	para "for a strong #mon trainer."
+	para "for a strong #mon tamer."
 
 	para "He needs help getting back"
 	line "something that was stolen."

@@ -169,11 +169,11 @@ EcruteakCityGramps3Text:
 	para "It's a legend that has been"
 	line "passed down"
 
-	para "by Ecruteak Gym Leaders."
+	para "by Ecruteak Chosen Children."
 
 	para "Me?"
 
-	para "I was a trainer way back"
+	para "I was a tamer way back"
 	line "when. Hohoho!"
 	done
 
@@ -187,7 +187,7 @@ EcruteakCitySign:
 
 EcruteakGymSign:
 	text "Ecruteak City #mon Gym"
-	line "Leader: Ken"
+	line "Chosen Child: Ken"
 
 	para "The Gentle Genius"
 	done

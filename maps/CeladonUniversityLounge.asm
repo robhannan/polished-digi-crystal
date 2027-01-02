@@ -68,7 +68,7 @@ CeladonUniversityLoungeNeeshaScript:
 .IntroText1:
 	text "Hi! I'm Neesha!"
 
-	para "I'm one of top four trainers in"
+	para "I'm one of top four tamers in"
 	line "Celadon University."
 
 	para "We're known as the Celadon"
@@ -126,7 +126,7 @@ CeladonUniversityLoungeNeeshaScript:
 
 	para "Celadon Four a real challenge."
 
-	para "I won't forget you, trainer!"
+	para "I won't forget you, tamer!"
 	done
 
 CeladonUniversityLoungeLassText:

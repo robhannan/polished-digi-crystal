@@ -126,7 +126,7 @@ GoldenrodDeptStore5FPokefanMText:
 	line "get in a trade."
 
 	para "The name is a reflection of the"
-	line "original trainer's feelings for it."
+	line "original tamer's feelings for it."
 	done
 
 GoldenrodDeptStore5FDirectoryText:

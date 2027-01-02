@@ -145,7 +145,7 @@ VictoryRoadRivalDefeatText:
 
 VictoryRoadRivalAfterText:
 	text "…I haven't given up on becoming"
-	line "the greatest trainer…"
+	line "the greatest tamer…"
 
 	para "I'm going to find out why I can't"
 	line "win and become stronger…"
@@ -170,7 +170,7 @@ VictoryRoadRivalVictoryText:
 
 VeteranfJoanneSeenText:
 	text "Victory Road is the final test"
-	line "for trainers!"
+	line "for tamers!"
 	done
 
 VeteranfJoanneBeatenText:

@@ -30,7 +30,8 @@ PokemonJournalFalknerScript:
 
 	text "#mon Journal"
 
-	para "Special Feature: Leader Yolei!"
+	para "Special Feature: Chosen Child"
+	line "Yolei!"
 
 	para "Yolei is said to memorize the"
 	line "price of everything in her"
@@ -178,7 +179,7 @@ VioletPokeCenter1FSageText:
 VioletPokeCenter1FYoungsterText:
 	text "#mon are smart."
 
-	para "They won't obey a trainer they"
+	para "They won't obey a tamer they"
 	line "don't respect."
 
 	para "Without the right Gym Badges,"

@@ -47,7 +47,7 @@ CeladonDeptStore1FTeacherText:
 CeladonDeptStore1FDirectoryText:
 	text "1F: Service Counter"
 
-	para "2F: Trainer's Market"
+	para "2F: Tamer's Market"
 
 	para "3F: Tech Shop"
 

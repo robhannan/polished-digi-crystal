@@ -99,7 +99,7 @@ KarenScript:
 
 .BeatenText:
 	text "Well, aren't you good. I like that"
-	line "in a trainer."
+	line "in a tamer."
 	done
 
 .AfterText:
@@ -110,7 +110,7 @@ KarenScript:
 	para "That is only the selfish"
 	line "perception of people."
 
-	para "Truly skilled trainers should try"
+	para "Truly skilled tamers should try"
 	line "to win with their favorites."
 
 	para "I like your style. You"

@@ -95,7 +95,7 @@ GenericTrainerBird_keeperAbe:
 	generictrainer BIRD_KEEPER, ABE, EVENT_BEAT_BIRD_KEEPER_ABE, Bird_keeperAbeSeenText, Bird_keeperAbeBeatenText
 
 	text "This is pathetic, losing to some"
-	line "rookie trainer…"
+	line "rookie tamer…"
 	done
 
 VioletGymGuyScript:
@@ -103,7 +103,7 @@ VioletGymGuyScript:
 	iftrue_jumptextfaceplayer VioletGymGuyWinText
 	jumpthistextfaceplayer
 
-	text "Hey! I'm no trainer but I can"
+	text "Hey! I'm no tamer but I can"
 	line "give some advice!"
 
 	para "Believe me!"
@@ -133,8 +133,8 @@ VioletGymStatue:
 	jumpstd gymstatue3
 
 FalknerIntroText:
-	text "Hi there! I'm Yolei, the Leader"
-	line "of the Violet Gym!"
+	text "Hi there! I'm Yolei, the"
+	line "Chosen Child of the Violet Gym!"
 
 	para "My family runs a store, so I"
 	line "know a good deal when I see"
@@ -184,10 +184,10 @@ FalknerFightDoneText:
 	text "There are more Gyms in the"
 	line "cities and towns ahead."
 
-	para "The next Leader is Cody, in"
-	line "Azalea Town. He's the serious"
+	para "The next Chosen Child is Cody,"
+	line "in Azalea Town."
 
-	para "one!"
+	para "He's the serious one!"
 
 	para "Hawkmon and I will keep on"
 	line "training!"
@@ -232,7 +232,7 @@ VioletGymGuyFalknerAwayText:
 	para "She's in Dark Cave, calming down"
 	line "a Monzaemon that attacked a"
 
-	para "young trainer."
+	para "young tamer."
 
 	para "Come back later."
 	done

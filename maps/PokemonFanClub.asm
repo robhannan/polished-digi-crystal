@@ -80,11 +80,11 @@ PokemonJournalGreenScript:
 
 	text "#mon Journal"
 
-	para "Special Feature: <PK><MN> Trainer"
+	para "Special Feature: <PK><MN> Tamer"
 	line "Leaf!"
 
 	para "In addition to being a"
-	line "powerful trainer,"
+	line "powerful tamer,"
 
 	para "Leaf is said to be fascinated by"
 	line "legendary #mon."
@@ -207,7 +207,7 @@ FanClubOddishText:
 
 PokemonFanClubListenSignText:
 	text "Let's all listen politely to"
-	line "other trainers."
+	line "other tamers."
 	done
 
 PokemonFanClubBraggingSignText:

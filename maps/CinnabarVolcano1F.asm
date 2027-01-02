@@ -154,7 +154,7 @@ CinnabarVolcano1FBuckScript:
 	line "for me…"
 
 	para "But, hey, <PLAYER>! You're an"
-	line "amazing trainer!"
+	line "amazing tamer!"
 
 	para "You should like this!"
 	done

@@ -105,7 +105,7 @@ GenericTrainerYoungsterChaz:
 	done
 
 .SeenText:
-	text "Do I see a strong trainer?"
+	text "Do I see a strong tamer?"
 
 	para "Nope, there's only trash here!"
 	done

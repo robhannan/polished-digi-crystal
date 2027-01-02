@@ -49,7 +49,7 @@ GenericTrainerDragonTamerKazu:
 	para "I hear that the League's Elite"
 	line "Four are tougher"
 
-	para "than Gym Leaders."
+	para "than Chosen Children."
 	done
 
 TrainerCooltrainermGaven1:
@@ -140,8 +140,8 @@ TrainerCooltrainermGaven1:
 GenericTrainerCooltrainerfJoyce:
 	generictrainer COOLTRAINERF, JOYCE, EVENT_BEAT_COOLTRAINERF_JOYCE, CooltrainerfJoyceSeenText, CooltrainerfJoyceBeatenText
 
-	text "I've defeated eight Gym"
-	line "Leaders,"
+	text "I've defeated eight Chosen"
+	line "Children,"
 
 	para "so I was feeling confident."
 
@@ -249,7 +249,7 @@ GenericTrainerBattleGirlRonda:
 	text "You see some of the world's"
 	line "strongest"
 
-	para "trainers come through here."
+	para "tamers come through here."
 
 	para "And I get to fight them all!"
 	done
@@ -266,7 +266,7 @@ GenericTrainerDragonTamerErick:
 
 	text "Victory Road is harsh."
 
-	para "Every trainer must forge their"
+	para "Every tamer must forge their"
 	line "own way through it."
 	done
 
@@ -312,7 +312,7 @@ CooltrainerfJoyceBeatenText:
 	done
 
 CooltrainerfBeth1SeenText:
-	text "I lost to a trainer named"
+	text "I lost to a tamer named"
 	line "<RIVAL>."
 
 	para "He was really strong, but…"

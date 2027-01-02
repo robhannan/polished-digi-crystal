@@ -53,7 +53,7 @@ EcruteakDestinyKnotHouseCooltrainerFScript:
 	done
 
 .Text2:
-	text "What if a trainer were to catch"
+	text "What if a tamer were to catch"
 	line "all of them?"
 
 	para "What an unlikely destiny!"

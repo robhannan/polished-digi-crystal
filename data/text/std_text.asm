@@ -69,12 +69,12 @@ NurseTrainerStarText:
 
 	para "Shall we…"
 
-	para "Th-that Trainer Card!"
+	para "Th-that Tamer Card!"
 
 	para "That wonderful shade! And that"
 	line "shiny star!"
 
-	para "You're an impressive Trainer."
+	para "You're an impressive Tamer."
 
 	para "Please, <PLAYER>, may I heal"
 	line "your #mon?"
@@ -267,21 +267,22 @@ GymStatue_CityGymText:
 	text_ram wStringBuffer3
 	line "#mon Gym"
 
-	para "Leader: "
+	para "Chosen Child:"
+	line ""
 	text_ram wStringBuffer4
 	done
 
 GymStatue_WinningTrainersText:
-	text "Winning Trainers: <RIVAL>"
+	text "Winning Tamers: <RIVAL>"
 	done
 
 GymStatue_TwoWinningTrainersText:
-	text "Winning Trainers: <RIVAL>"
+	text "Winning Tamers: <RIVAL>"
 	line "<PLAYER>"
 	done
 
 GymStatue_ThreeWinningTrainersText:
-	text "Winning Trainers: <RIVAL>"
+	text "Winning Tamers: <RIVAL>"
 	line "<PLAYER>"
 	cont "Lyra"
 	done

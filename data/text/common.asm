@@ -2261,7 +2261,7 @@ _AskItemMoveText::
 SECTION "Text_AreYouABoyOrAreYouAGirl", ROMX
 Text_AreYouABoyOrAreYouAGirl::
 	text "Which photo is on your"
-	line "Trainer Card?"
+	line "Tamer Card?"
 	done
 
 SECTION "Text_SoThisIsYou", ROMX
@@ -3902,7 +3902,7 @@ _ItemWontHaveEffectText::
 
 SECTION "_BallBlockedText", ROMX
 _BallBlockedText::
-	text "The trainer blocked the Ball!"
+	text "The tamer blocked the Ball!"
 	prompt
 
 SECTION "_BallDontBeAThiefText", ROMX

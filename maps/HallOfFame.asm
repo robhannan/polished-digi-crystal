@@ -127,12 +127,12 @@ HallOfFameEnterScene:
 	text "Here today,"
 
 	para "we witnessed the rise of a new"
-	line "League Champion--a trainer"
+	line "League Champion--a tamer"
 
 	para "who feels compassion for, and"
 	line "trust toward, all #mon."
 
-	para "A trainer who succeeded through"
+	para "A tamer who succeeded through"
 	line "perseverance and determination."
 
 	para "The new League Champion"

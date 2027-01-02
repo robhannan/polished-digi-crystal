@@ -167,7 +167,7 @@ SchoolgirlImogenSeenText:
 	done
 
 SchoolgirlImogenBeatenText:
-	text "So there are better trainers…"
+	text "So there are better tamers…"
 	done
 
 Route33SignText:

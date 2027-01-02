@@ -236,7 +236,7 @@ Route17SouthNotice1Text:
 	done
 
 Route17SouthTrainerTips1Text:
-	text "Trainer Tips"
+	text "Tamer Tips"
 
 	para "All #mon are unique."
 
@@ -247,7 +247,7 @@ Route17SouthTrainerTips1Text:
 	done
 
 Route17SouthTrainerTips2Text:
-	text "Trainer Tips"
+	text "Tamer Tips"
 
 	para "Open the Start menu to stay in"
 	line "place while on a slope."

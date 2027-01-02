@@ -98,7 +98,7 @@ BugManiacStaceySeenText:
 	text "Wow, that's a HUGE #mon!"
 
 	para "…"
-	line "…What kind of trainer?!"
+	line "…What kind of tamer?!"
 	done
 
 BugManiacStaceyBeatenText:
@@ -133,7 +133,7 @@ ViridianForestSignText1:
 	done
 
 ViridianForestSignText2:
-	text "Trainer Tips"
+	text "Tamer Tips"
 
 	para "Hold on to that Big Mushroom!"
 
@@ -142,7 +142,7 @@ ViridianForestSignText2:
 	done
 
 ViridianForestSignText3:
-	text "Trainer Tips"
+	text "Tamer Tips"
 
 	para "Grass-type #mon are"
 	line "unaffected"
@@ -156,14 +156,14 @@ ViridianForestSignText4:
 	done
 
 ViridianForestSignText5:
-	text "Trainer Tips"
+	text "Tamer Tips"
 
 	para "Poison-type #mon can't be"
 	line "poisoned themselves!"
 	done
 
 ViridianForestSignText6:
-	text "Trainer Tips"
+	text "Tamer Tips"
 
 	para "Weaken #mon before"
 	line "attempting capture!"

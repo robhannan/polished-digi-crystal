@@ -170,7 +170,7 @@ LanceScript:
 	para "who is the stronger of the two"
 	line "of us."
 
-	para "As the most powerful trainer"
+	para "As the most powerful tamer"
 
 	para "and as the #mon League"
 	line "Champion…"
@@ -202,7 +202,7 @@ LanceScript:
 	para "to your strong and upstanding"
 	line "nature."
 
-	para "As a trainer,"
+	para "As a tamer,"
 
 	para "you will continue to grow strong"
 	line "with your #mon."
@@ -227,7 +227,7 @@ LanceScript:
 	para "You and your #mon make"
 	line "quite a team."
 
-	para "As a trainer,"
+	para "As a tamer,"
 
 	para "you will continue to grow strong"
 	line "with your #mon."
@@ -261,7 +261,7 @@ LanceScript:
 	line "too."
 
 	para "Because they believed in you as"
-	line "a trainer, they persevered."
+	line "a tamer, they persevered."
 
 	para "Congratulations, <PLAYER>!"
 	done

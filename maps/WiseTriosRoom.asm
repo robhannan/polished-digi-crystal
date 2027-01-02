@@ -215,12 +215,12 @@ WiseTriosRoomSage3Text:
 
 ElderGakuSeenText:
 	text "Legend has it that upon the"
-	line "emergence of a trainer"
+	line "emergence of a tamer"
 
 	para "who has the ability to touch the"
 	line "souls of #mon, a #mon will"
 
-	para "come forth to put that trainer"
+	para "come forth to put that tamer"
 	line "to test at the Bell Tower."
 
 	para "The legend has come true!"
@@ -259,7 +259,7 @@ ElderKojiBeatenText:
 	done
 
 SageKojiAfterBattleQuestionText:
-	text "You… Are you the trainer who"
+	text "You… Are you the tamer who"
 	line "is awaited"
 
 	para "by the legendary #mon?"

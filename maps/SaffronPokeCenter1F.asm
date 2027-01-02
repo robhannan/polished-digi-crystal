@@ -25,7 +25,8 @@ PokemonJournalSabrinaScript:
 
 	text "#mon Journal"
 
-	para "Special Feature: Leader Kari!"
+	para "Special Feature: Chosen Child"
+	line "Kari!"
 
 	para "Kari is rarely seen without her"
 	line "camera."

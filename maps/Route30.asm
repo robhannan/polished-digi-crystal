@@ -192,7 +192,7 @@ TrainerYoungsterJoey:
 GenericTrainerYoungsterMikey:
 	generictrainer YOUNGSTER, MIKEY, EVENT_BEAT_YOUNGSTER_MIKEY, YoungsterMikeySeenText, YoungsterMikeyBeatenText
 
-	text "Becoming a good trainer is"
+	text "Becoming a good tamer is"
 	line "really tough."
 
 	para "I'm going to battle other people"
@@ -250,7 +250,7 @@ YoungsterJoey1AfterText:
 	done
 
 YoungsterMikeySeenText:
-	text "You're a #mon trainer, right?"
+	text "You're a #mon tamer, right?"
 
 	para "Then you have to battle!"
 	done
@@ -262,7 +262,7 @@ YoungsterMikeyBeatenText:
 
 Bug_catcherDonSeenText:
 	text "Instead of a bug #mon, I"
-	line "found a trainer!"
+	line "found a tamer!"
 	done
 
 Bug_catcherDonBeatenText:
@@ -278,7 +278,7 @@ Route30YoungsterText:
 	done
 
 Route30CooltrainerFText:
-	text "I'm not a trainer."
+	text "I'm not a tamer."
 
 	para "But if you look one in the eyes,"
 	line "prepare to battle."
@@ -304,7 +304,7 @@ BerryMastersHouseSignText:
 	done
 
 Route30TrainerTipsText:
-	text "Trainer Tips"
+	text "Tamer Tips"
 
 	para "No stealing other people's"
 	line "#mon!"

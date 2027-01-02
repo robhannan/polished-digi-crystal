@@ -362,7 +362,7 @@ Route36CooltrainerfChiaraScript:
 .AfterText2:
 	text "With skill like yours,"
 
-	para "I'm not the only elite trainer"
+	para "I'm not the only elite tamer"
 	line "who'll want to test you."
 	done
 
@@ -377,7 +377,7 @@ Route36CooltrainerfChiaraScript:
 
 	para "How about this?"
 
-	para "Take out all the trainers on"
+	para "Take out all the tamers on"
 	line "Routes 36 and 37."
 
 	para "Then I'll fight you myself!"
@@ -537,7 +537,7 @@ FloriaTextAfterSquirtBottle:
 	para "Oh, she lent you her water"
 	line "bottle?"
 
-	para "You must be a good trainer"
+	para "You must be a good tamer"
 	line "then!"
 
 	para "I'll leave the weird tree to you."
@@ -643,7 +643,7 @@ RuinsOfAlphNorthSignText:
 	done
 
 Route36TrainerTips1Text:
-	text "Trainer Tips"
+	text "Tamer Tips"
 
 	para "#mon stats vary--even within"
 	line "the same species."
@@ -658,7 +658,7 @@ Route36TrainerTips1Text:
 	done
 
 Route36TrainerTips2Text:
-	text "Trainer Tips"
+	text "Tamer Tips"
 
 	para "Use Dig to return to the"
 	line "entrance of any place."

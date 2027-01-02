@@ -125,7 +125,7 @@ Text_IcePathB3FIceRock:
 	done
 
 LoreleiIntroText:
-	text "Lorelei: Hello there, trainer."
+	text "Lorelei: Hello there, tamer."
 	line "I am Lorelei."
 
 	para "See that icy rock over there?"

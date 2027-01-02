@@ -40,7 +40,7 @@ RadioTower3FGymGuideScript:
 	iftrue_jumptextfaceplayer RadioTower3FGymGuideText
 	jumpthistextfaceplayer
 
-	text "To trainers, #mon are their"
+	text "To tamers, #mon are their"
 	line "beloved partners."
 
 	para "It's terrible how Team Rocket is"

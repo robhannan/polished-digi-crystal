@@ -26,7 +26,7 @@ PokemonJournalRedScript:
 
 	text "#mon Journal"
 
-	para "Special Feature: <PK><MN> Trainer"
+	para "Special Feature: <PK><MN> Tamer"
 	line "Red!"
 
 	para "Red is said to have defeated"
@@ -62,7 +62,7 @@ CherrygrovePokeCenter1FFisherText:
 	done
 
 CherrygrovePokeCenter1FGentlemanText:
-	text "That PC is free for any trainer"
+	text "That PC is free for any tamer"
 	line "to use."
 	done
 

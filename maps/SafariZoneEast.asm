@@ -50,7 +50,7 @@ SafariZoneEastRestHouseSignText:
 	done
 
 SafariZoneEastTrainerTipsSignText:
-	text "Trainer Tips"
+	text "Tamer Tips"
 
 	para "Search for rare #mon at night"
 	line "or in the morning!"

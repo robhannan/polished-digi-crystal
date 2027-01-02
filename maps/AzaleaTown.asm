@@ -152,7 +152,7 @@ AzaleaTownRivalBattleTrigger2:
 .AfterText:
 	text "I hate the weak."
 
-	para "#mon, trainers. It doesn't"
+	para "#mon, tamers. It doesn't"
 	line "matter who or what."
 
 	para "I'm going to be strong and wipe"
@@ -235,7 +235,7 @@ KurtsHouseSignText:
 
 AzaleaGymSignText:
 	text "Azalea Town #mon Gym"
-	line "Leader: Cody"
+	line "Chosen Child: Cody"
 
 	para "The Young Master of Kendo"
 	done

@@ -6,7 +6,7 @@ These are some of the features of Digimon Polished Crystal. The first two sectio
 ## Digimon
 
 * **190 Digimon**, with their own types, stats, abilities, learnsets and Digivice entries. Stats and catch rates fit the stage, from Fresh to Ultra.
-* **99 Pokémon remain**, and still appear in the wild and on trainers' teams.
+* **99 Pokémon remain**, and still appear in the wild and on tamers' teams.
 * **Branching Digivolution.** Most Digimon have at least two. Level, friendship, neglect, time of day, Attack against Defense and battles won decide which.
 * **DNA Digivolution** fuses two Digimon in the party, such as ExVeemon and Stingmon into Paildramon. Kimeramon and Huanglongmon take four.
 * **Ten Digimentals** are reusable key items, and replace the evolution stones.
@@ -22,9 +22,9 @@ See the [evolution list](docs/digimon/evolutions.txt) for every Digivolution, an
 ## World
 
 * **The chosen children lead the Gyms.** Yolei, Cody, Catherine, Ken, Michael, Ryo, Willis and Davis lead Johto's. Izzy, Kari, Joe, Mimi, T.K., Sora, Matt and Tai lead Kanto's.
-* **Gyms reward Digimentals and crests**, which the Trainer Card shows in place of badges.
+* **Gyms reward Digimentals and crests**, which the Tamer Card shows in place of badges.
 * **The Digivice** replaces the Pokédex. It shows each Digimon's stage, and its Evo page lists what it can turn into.
-* **The D-Terminal** replaces the Pokégear. Trainers send mail that waits until you read it.
+* **The D-Terminal** replaces the Pokégear. Tamers send mail that waits until you read it.
 * **Eggs are Digi-eggs.** Most hatch into an In-Training Digimon.
 * **A narrow font** in message boxes and most menus.
 
@@ -111,12 +111,12 @@ See the [evolution list](docs/digimon/evolutions.txt) for every Digivolution, an
 
 * Team Rocket has another plan to thwart.
 * The old Rocket Hideout is repurposed and — by night — is occupied by three leaders (Candela, Spark, and Blanche) who work as teachers by day and are involved in a mysterious project in the hideout.
-* Random Wonder Trades in the Goldenrod PokéCom Center, including random held items and original trainers.
+* Random Wonder Trades in the Goldenrod PokéCom Center, including random held items and original tamers.
 * Wonder Trade improvements: post-Elite Four behaviour and bug fixes, Eggs can be Wonder Traded, and a small chance for Wonder Traded Digimon to have Pokérus.
 * Catching all 26 Unown is worthwhile…
 * Move Reminder in the same house as the Move Deleter. (Code borrowed from TPP Anniversary Crystal, thanks to its developers graciously making [their source code](https://github.com/TwitchPlaysPokemon/tppcrystal251pub/) public.)
 * Many move tutors throughout Johto and Kanto (about 48 locations).
-* Battle Tower and Battle Factory have dedicated events and NPCs (intros, open/closed state, and battle-room trainers such as Anabel, Riley, Buck, Cheryl, Marley, Mira, and others).
+* Battle Tower and Battle Factory have dedicated events and NPCs (intros, open/closed state, and battle-room tamers such as Anabel, Riley, Buck, Cheryl, Marley, Mira, and others).
 * Yolei is in Dark Cave, encouraging you to beat Sprout Tower first.
 * Photographing your Digimon at the Cianwood Photo Studio once a day now makes it happier, like haircuts or massages. (No more GameBoy Printer support.)
 * The Mystery Gift girl in Goldenrod Dept. Store gives you a random Berry once a day. (No more Mystery Gift support.)
@@ -132,17 +132,17 @@ See the [evolution list](docs/digimon/evolutions.txt) for every Digivolution, an
 * Fainted legendaries come back after you beat the Elite Four.
 
 
-## Trainers
+## Tamers
 
 * Lyra from HG/SS is your friendly rival. She battles you and gives you some items throughout the game.
 * The four Rocket Executives from HG/SS are introduced.
-* New trainer classes: Elder, Rich Boy, Schoolgirl, Cowgirl, Battle Girl, Hex Maniac, Guitarist♀, Officer♀, Sr. & Jr., Couple, Breeder, PI, Dragon Tamer, Ace Duo, and Roughneck.
+* New tamer classes: Elder, Rich Boy, Schoolgirl, Cowgirl, Battle Girl, Hex Maniac, Guitarist♀, Officer♀, Sr. & Jr., Couple, Breeder, PI, Dragon Tamer, Ace Duo, and Roughneck.
 * Battle Lorelei, Agatha, Bill, Valerie, and some other special characters.
-* Battle Cal in Viridian City's Trainer House if you're a girl, Kay if you're a boy.
+* Battle Cal in Viridian City's Tamer House if you're a girl, Kay if you're a boy.
 * Rematch the Elite Four at higher levels after earning all 16 badges.
-* Rematch Gym Leaders and other special trainers in the Fighting Dojo after earning all 16 badges.
-* Battle Tower has new trainers.
-* A few NPC trainers have shiny Digimon.
+* Rematch the chosen children and other special tamers in the Fighting Dojo after earning all 16 badges.
+* Battle Tower has new tamers.
+* A few NPC tamers have shiny Digimon.
 * Breeders can be rebattled like in B2/W2.
 
 
@@ -175,9 +175,9 @@ See the [evolution list](docs/digimon/evolutions.txt) for every Digivolution, an
 * Default Set battle style.
 * Enemy AI doesn't fail an extra 25% of the time with sleep or poison-inducing moves, or 40% of the time with stat drops.
 * No badge boosts to stats or types.
-* Improved some trainers' rosters, movesets, held items, and DVs (particularly Gym Leaders, the Elite Four, and other bosses).
+* Improved some tamers' rosters, movesets, held items, and DVs (particularly the chosen children, the Elite Four, and other bosses).
 * AI improvements, such as not trying to paralyze Electric types or burn Fire types.
-* A smoothly increasing level curve, with the final trainer of the game at level 100.
+* A smoothly increasing level curve, with the final tamer of the game at level 100.
 
 
 ## Changes and Buffs
@@ -238,13 +238,13 @@ The [faithful version](FAQ.md#what-is-different-in-the-faithful-version) keeps t
 * Lowercase Digimon, moves, items, types, names, etc.
 * Fast text by default.
 * Stereo sound by default.
-* Third Trainer Card page for Kanto badges.
+* Third Tamer Card page for Kanto badges.
 * Fourth stats page for capture data formerly told by the Poké Seer.
 * Move stats include type, category, power, and accuracy.
 * The Mineral Badge, not Storm Badge, makes Digimon up to L70 obey, like in HG/SS.
 * The Zephyr Badge lets you use traded Digimon up to level 20, like in HG/SS.
 * Flash does not require the Zephyr Badge.
-* Updated language (Pack → Bag, Enemy → Foe, Cooltrainer → Ace Trainer, Fisher → Fisherman, Elixer → Elixir, Pink Bow → Silk Scarf, new Berry names, etc).
+* Updated language (Pack → Bag, Enemy → Foe, Cooltrainer → Ace Tamer, Fisher → Fisherman, Elixer → Elixir, Pink Bow → Silk Scarf, new Berry names, etc).
 * Brass Tower → Gong Tower (かね *kane* can mean 金 "metal" or 鉦, a gong-like bell).
 * Fly to the Rock Tunnel/Power Plant Pokémon Center.
 * Fishing works 75% of the time, not 50%.

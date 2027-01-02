@@ -43,8 +43,8 @@ GenericTrainerPILooker:
 GenericTrainerCooltrainermSean:
 	generictrainer COOLTRAINERM, SEAN, EVENT_BEAT_COOLTRAINERM_SEAN, CooltrainermSeanSeenText, CooltrainermSeanBeatenText
 
-	text "Trainers from Johto can battle"
-	line "with Kanto Gym Leaders."
+	text "Tamers from Johto can battle"
+	line "with Kanto Chosen Children."
 	done
 
 GenericTrainerCooltrainerfCarol:

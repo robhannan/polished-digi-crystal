@@ -168,7 +168,7 @@ LizWhitneyGossipText:
 	para "while ago!"
 
 	para "But the #mon League chose"
-	line "her as a Gym Leader!"
+	line "her as a Chosen Child!"
 
 	para "I bet she must be totally"
 	line "talented."

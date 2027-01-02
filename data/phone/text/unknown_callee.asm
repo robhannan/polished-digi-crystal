@@ -8,7 +8,7 @@ UnknownGenericText:
 	text_ram wStringBuffer4
 	text ", especially."
 
-	para "Every time it spots a trainer, it"
+	para "Every time it spots a tamer, it"
 	line "has to battle."
 
 	para "It gets to be a bit much for me!"

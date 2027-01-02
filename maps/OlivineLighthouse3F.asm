@@ -88,7 +88,7 @@ OlivineLighthouse3FBattleGirlEmy:
 	para "There's something intense"
 	line "about you."
 
-	para "Can you beat all the trainers in"
+	para "Can you beat all the tamers in"
 	line "this Lighthouse?"
 
 	para "If you can, then I will"
@@ -162,7 +162,7 @@ GenericTrainerSailorTerrell:
 	text "Every time I come back to"
 	line "Olivine, I visit the Gym."
 
-	para "The Gym Leader's #mon type"
+	para "The Chosen Child's #mon type"
 	line "has changed without me noticing."
 	done
 

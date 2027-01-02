@@ -401,7 +401,7 @@ GoldenrodDeptStoreSignText:
 
 GoldenrodGymSignText:
 	text "Goldenrod City #mon Gym"
-	line "Leader: Catherine"
+	line "Chosen Child: Catherine"
 
 	para "The Flower of Paris!"
 	done
@@ -482,7 +482,7 @@ GoldenrodCityMoveTutorIfYouUnderstandYouveMadeItText:
 	text "If you understand what's so"
 	line "amazing about this move,"
 
-	para "you've made it as a trainer."
+	para "you've made it as a tamer."
 	done
 
 

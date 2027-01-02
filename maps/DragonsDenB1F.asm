@@ -235,7 +235,7 @@ DragonsDenB1FRivalScript:
 	para "I have to be disciplined"
 
 	para "to become the greatest"
-	line "#mon trainer…"
+	line "#mon tamer…"
 	done
 
 .Training2Text:
@@ -270,7 +270,7 @@ GenericTrainerDragonTamerAdam:
 	text "Not even the power of dragons"
 	line "could stop you."
 
-	para "You may be the kind of trainer"
+	para "You may be the kind of tamer"
 	line "our Master is looking for."
 	done
 
@@ -289,7 +289,7 @@ GenericTrainerAceDuoDanandcara1:
 	line "from our Master to use dragons."
 
 	para "When I do, I'm going to become"
-	line "an admirable dragon trainer"
+	line "an admirable dragon tamer"
 
 	para "and gain our Master's approval."
 	done

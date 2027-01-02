@@ -164,7 +164,7 @@ SafariZoneNorthRestHouseSignText:
 	done
 
 SafariZoneNorthTrainerTips1SignText:
-	text "Trainer Tips"
+	text "Tamer Tips"
 
 	para "Moves of the same type can be"
 	line "physical, special, or"
@@ -172,7 +172,7 @@ SafariZoneNorthTrainerTips1SignText:
 	done
 
 SafariZoneNorthTrainerTips2SignText:
-	text "Trainer Tips"
+	text "Tamer Tips"
 
 	para "#mon hide in tall grass!"
 
@@ -181,7 +181,7 @@ SafariZoneNorthTrainerTips2SignText:
 	done
 
 SafariZoneNorthTrainerTips3SignText:
-	text "Trainer Tips"
+	text "Tamer Tips"
 
 	para "The rest of the sign has been"
 	line "torn away…"

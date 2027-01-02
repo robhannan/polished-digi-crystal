@@ -83,8 +83,8 @@ FuchsiaCityYoungsterText:
 	done
 
 FuchsiaCityPokefanMText:
-	text "T.K. took over as the Gym"
-	line "Leader after Koga joined the"
+	text "T.K. took over as the Chosen"
+	line "Child after Koga joined the"
 
 	para "Elite Four."
 	done
@@ -118,7 +118,7 @@ FuchsiaCitySignText:
 
 FuchsiaGymSignText:
 	text "Fuchsia City #mon Gym"
-	line "Leader: T.K."
+	line "Chosen Child: T.K."
 
 	para "The Boy Who Never Loses Hope"
 	done

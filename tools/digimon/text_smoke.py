@@ -3472,6 +3472,7 @@ def short_hall_of_fame(game):
 def hall_of_fame_pc(game):
 	"""As many teams as there can be on the PC, with every heading."""
 	game.names.update({'Kimeramon': LONG_SPECIES, 'Greymon': 'Moon=Millenniummon'})
+	game.poke('wPlayerName', *encode('A@'))  # the length of the intro decides what the player types
 	counts = (200, 123, 7, 1, *[200] * 6)
 	teams = [FAME_TEAM, FAME_TEAM[2:4], *[FAME_TEAM[slot % 6:slot % 6 + 1] for slot in range(8)]]
 	bank, where = game.sym['sHallOfFame']

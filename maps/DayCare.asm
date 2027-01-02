@@ -258,7 +258,7 @@ DayCareLyraEmbarassedText:
 
 	para "Don't you say anything."
 
-	para "We're both trainers,"
+	para "We're both tamers,"
 
 	para "and we're supposed to exchange"
 	line "addresses. That's all."
@@ -296,7 +296,7 @@ DayCareText_DescribeOddEgg:
 	text "I found that when I was caring"
 	line "for someone's #mon before."
 
-	para "But the trainer didn't want the"
+	para "But the tamer didn't want the"
 	line "Digi-egg, so I'd kept it around."
 	done
 
@@ -312,7 +312,7 @@ DayCareLadyText_DescribeLyrasEgg:
 	line "first #mon."
 
 	para "She must really trust you as"
-	line "a trainer."
+	line "a tamer."
 	done
 
 DayCareText_PartyAndBoxFull:

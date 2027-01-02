@@ -313,7 +313,7 @@ NationalParkTeacher1Text:
 	para "…Oops, I have to quit thinking"
 	line "like a teacher all the time."
 
-	para "You must be a #mon trainer."
+	para "You must be a #mon tamer."
 
 	para "Since you're working so hard, I"
 	line "want you to have this."
@@ -476,7 +476,7 @@ NationalParkBattleNoticeText:
 	done
 
 NationalParkTrainerTipsText:
-	text "Trainer Tips"
+	text "Tamer Tips"
 
 	para "#mon become happier from"
 	line "haircuts, blessings,"

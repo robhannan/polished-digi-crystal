@@ -237,7 +237,7 @@ GenericTrainerAceDuoThomandkae2:
 	generictrainer ACE_DUO, THOMANDKAE2, EVENT_BEAT_ACE_DUO_THOM_AND_KAE, AceDuoThomandkae2SeenText, AceDuoThomandkae2BeatenText
 
 	text "Kae: I figured you were an"
-	line "ordinary lone trainer."
+	line "ordinary lone tamer."
 
 	para "Boy, was I wrong!"
 	done
@@ -356,7 +356,7 @@ CowgirlDanielaBeatenText:
 
 GruntF6SeenText:
 	text "Why should we raise #mon"
-	line "like ordinary trainers?"
+	line "like ordinary tamers?"
 
 	para "We're Team Rocket!"
 	done

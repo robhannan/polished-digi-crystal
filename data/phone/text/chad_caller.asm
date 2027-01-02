@@ -67,7 +67,7 @@ ChadBlueGossipText:
 	para "and a former #mon League"
 	line "Champion!"
 
-	para "He's one super #mon trainer!"
+	para "He's one super #mon tamer!"
 	done
 
 ChadDaisyGossipText:
@@ -112,7 +112,7 @@ ChadKurtGossipText:
 
 ChadLeagueGossipText:
 	text "#mon League is the great"
-	line "gathering place for all trainers"
+	line "gathering place for all tamers"
 
 	para "who wish to become Champ."
 
@@ -139,7 +139,7 @@ ChadPokemonTalkGossipText:
 	done
 
 ChadProfOakTrainerGossipText:
-	text "Prof.Oak used to be a trainer a"
+	text "Prof.Oak used to be a tamer a"
 	line "long time ago."
 
 	para "But rather than battling,"

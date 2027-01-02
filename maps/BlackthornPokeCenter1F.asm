@@ -26,7 +26,8 @@ PokemonJournalClairScript:
 
 	text "#mon Journal"
 
-	para "Special Feature: Leader Davis!"
+	para "Special Feature: Chosen Child"
+	line "Davis!"
 
 	para "Davis says that his dream is to"
 	line "run a noodle cart."
@@ -107,7 +108,7 @@ BlackthornPokeCenter1FGentlemanText:
 	text "Deep inside far-off Indigo"
 	line "Plateau is the #mon League."
 
-	para "I hear the best trainers gather"
+	para "I hear the best tamers gather"
 	line "there from around the country."
 	done
 

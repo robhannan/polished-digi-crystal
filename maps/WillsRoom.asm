@@ -108,7 +108,7 @@ WillScript:
 	line "won't change my course."
 
 	para "I will continue battling until I"
-	line "stand above all trainers!"
+	line "stand above all tamers!"
 
 	para "Now, <PLAYER>,"
 

@@ -161,7 +161,7 @@ Movement_TrainerHouseTurnBack:
 TrainerHouseB1FIntroText:
 	text "Hi. Welcome to our Training Hall."
 
-	para "You may battle a trainer once"
+	para "You may battle a tamer once"
 	line "per day."
 	done
 
@@ -184,7 +184,7 @@ TrainerHouseB1FGoRightInText:
 TrainerHouseB1FPleaseComeAgainText:
 	text "Sorry."
 
-	para "Only those trainers who will be"
+	para "Only those tamers who will be"
 	line "battling are allowed to go in."
 	done
 

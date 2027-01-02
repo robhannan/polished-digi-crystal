@@ -210,7 +210,7 @@ LtSurgeIntroText:
 	line "save this."
 
 	para "Sorry. I'm Izzy. You must be the"
-	line "trainer from Johto."
+	line "tamer from Johto."
 
 	para "I've been reading about your"
 	line "battles. Your results are"

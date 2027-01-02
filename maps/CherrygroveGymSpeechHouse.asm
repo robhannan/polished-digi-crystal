@@ -17,7 +17,7 @@ CherrygroveGymSpeechHouse_MapScriptHeader:
 
 CherrygroveGymSpeechHousePokefanMText:
 	text "You're trying to see how good"
-	line "you are as a #mon trainer?"
+	line "you are as a #mon tamer?"
 
 	para "You better visit the #mon"
 	line "Gyms all over Johto"
@@ -27,7 +27,7 @@ CherrygroveGymSpeechHousePokefanMText:
 
 CherrygroveGymSpeechHouseBugCatcherText:
 	text "When I get older, I'm going to"
-	line "be a Gym Leader!"
+	line "be a Chosen Child!"
 
 	para "I make my #mon battle with"
 	line "my friend's"

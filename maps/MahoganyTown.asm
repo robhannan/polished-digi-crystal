@@ -183,7 +183,7 @@ MahoganyTownSouvenirShopSignText1:
 
 MahoganyGymSignText:
 	text "Mahogany Town #mon Gym"
-	line "Leader: Willis"
+	line "Chosen Child: Willis"
 
 	para "The Boy with Twin Partners"
 	done

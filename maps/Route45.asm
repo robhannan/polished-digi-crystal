@@ -97,7 +97,7 @@ Route45Dragon_tamerScript:
 	para "I want a good one, so prove to"
 	line "me that you're strong."
 
-	para "Win against every trainer on"
+	para "Win against every tamer on"
 	line "this route and I'll battle you."
 	done
 

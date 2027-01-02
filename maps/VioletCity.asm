@@ -164,9 +164,10 @@ VioletCitySpinningEarl_MovementData:
 
 Text_EarlAsksIfYouBeatFalkner:
 	text "Hello!"
-	line "You are trainer?"
+	line "You are tamer?"
 
-	para "Battle Gym Leader, win you did?"
+	para "Battle Chosen Child,"
+	line "win you did?"
 	done
 
 
@@ -199,9 +200,9 @@ VioletCityLassText:
 	done
 
 VioletCityCooltrainerM1Text:
-	text "Hey, you're a #mon trainer?"
+	text "Hey, you're a #mon tamer?"
 
-	para "If you beat the Gym Leader"
+	para "If you beat the Chosen Child"
 	line "here,"
 
 	para "you'll be ready for prime time!"
@@ -212,12 +213,12 @@ VioletCityCooltrainerFText:
 	line "this town."
 
 	para "It doesn't do well against our"
-	line "Gym Leader, though…"
+	line "Chosen Child, though…"
 	done
 
 VioletCityGrampsText:
 	text "Yolei, from the Violet #mon"
-	line "Gym, is a fine trainer!"
+	line "Gym, is a fine tamer!"
 
 	para "She took over the Gym from"
 	line "Walker and has done a great job"
@@ -257,7 +258,7 @@ VioletCitySignText:
 
 VioletGymSignText:
 	text "Violet City #mon Gym"
-	line "Leader: Yolei"
+	line "Chosen Child: Yolei"
 
 	para "The Girl Who Rules the Sky"
 	done

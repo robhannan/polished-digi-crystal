@@ -49,7 +49,7 @@ GenericTrainerScientistDexter:
 
 .SeenText:
 	text "I'm a hydrologist first, and a"
-	line "trainer second."
+	line "tamer second."
 	done
 
 .BeatenText:

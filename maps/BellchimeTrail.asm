@@ -161,7 +161,7 @@ BellchimeTrailValerieScript:
 	sjump .Depart
 
 .IntroText:
-	text "If it isn't the trainer who"
+	text "If it isn't the tamer who"
 	line "faced Baihumon…"
 
 	para "I am Valerie."
@@ -239,7 +239,7 @@ BellchimeTrailValerieScript:
 
 .RematchText:
 	text "Valerie: Oh, if it isn't my"
-	line "young trainer…"
+	line "young tamer…"
 
 	para "It is lovely to meet you again"
 	line "like this."

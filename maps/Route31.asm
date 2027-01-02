@@ -82,7 +82,7 @@ TrainerCooltrainermFinch:
 	text "You saw the effect of an Air"
 	line "Balloon in our battle."
 
-	para "You may find other trainers like"
+	para "You may find other tamers like"
 	line "me wandering Johto."
 
 	para "Searching for strength."
@@ -92,20 +92,20 @@ TrainerCooltrainermFinch:
 	done
 
 .IntroText:
-	text "I am a trainer who uses Air"
+	text "I am a tamer who uses Air"
 	line "Balloons in battle."
 
 	para "I want to be swayed by"
 	line "your strength…"
 
-	para "If you can defeat every trainer"
+	para "If you can defeat every tamer"
 	line "on Route 30 and 31, then come"
 	cont "face me."
 	done
 
 .QuestionText:
 	text "So you've defeated all of the"
-	line "trainers here!"
+	line "tamers here!"
 
 	para "Then you're fit to challenge me!"
 
@@ -134,7 +134,7 @@ TrainerCooltrainermFinch:
 	text "A fine battle!"
 
 	para "You are a rising star among"
-	line "trainers!"
+	line "tamers!"
 
 	para "Here is proof of our battle."
 	line "An Air Balloon!"
@@ -444,7 +444,7 @@ Route31YoungsterText:
 	para "I'm going to raise it to take"
 	line "on Yolei."
 
-	para "He's the leader of Violet"
+	para "He's the Chosen Child of Violet"
 	line "City's Gym."
 	done
 

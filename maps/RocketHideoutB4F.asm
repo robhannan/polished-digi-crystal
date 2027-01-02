@@ -143,7 +143,7 @@ RocketHideoutB4FMeetLeadersScript:
 	text "Candela: Instinct? That's"
 	line "just guesswork!"
 
-	para "Real trainers rely on strength!"
+	para "Real tamers rely on strength!"
 	done
 
 .BlancheIntro2Text:

@@ -32,6 +32,6 @@ SaffronOrreSpeechHouseCooltrainerMText:
 	para "They had a lot of trouble from"
 	line "two criminal gangs,"
 
-	para "but a talented trainer stepped"
+	para "but a talented tamer stepped"
 	line "up to save them."
 	done

@@ -25,7 +25,8 @@ PokemonJournalBlueScript:
 
 	text "#mon Journal"
 
-	para "Special Feature: Leader Tai!"
+	para "Special Feature: Chosen Child"
+	line "Tai!"
 
 	para "Tai was known for his goggles"
 	line "as a child."
@@ -40,13 +41,13 @@ ViridianPokeCenter1FCooltrainermScript:
 	jumpthistextfaceplayer
 
 	text "Where in the world is Viridian's"
-	line "Gym Leader?"
+	line "Chosen Child?"
 
 	para "I wanted to challenge him."
 	done
 
 .BlueText:
-	text "There are strong Gym Trainers"
+	text "There are strong Gym Tamers"
 	line "at the Viridian Gym."
 
 	para "Someday I'm going to join them!"
@@ -57,10 +58,10 @@ ViridianPokeCenter1FCooltrainerfText:
 	line "Cinnabar is gone."
 
 	para "I wonder what became of Matt,"
-	line "the Gym Leader."
+	line "the Chosen Child."
 	done
 
 ViridianPokeCenter1FBugCatcherText:
 	text "My dream is to become a"
-	line "Gym Leader."
+	line "Chosen Child."
 	done

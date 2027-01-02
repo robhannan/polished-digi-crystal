@@ -202,7 +202,7 @@ OakWelcomeKantoText:
 	line "way to Kanto."
 
 	para "What do you think of the"
-	line "trainers out here?"
+	line "tamers out here?"
 
 	para "Pretty tough, huh?"
 	done
@@ -313,7 +313,7 @@ OakChallengeText:
 	para "to many wild #mon."
 
 	para "It's too dangerous for your"
-	line "average trainer,"
+	line "average tamer,"
 
 	para "so it's off limits."
 
@@ -366,8 +366,8 @@ OakNoKantoBadgesText:
 	text "Oak: Hmm? You're not collecting"
 	line "the Crests of Kanto?"
 
-	para "The Gym Leaders in Kanto are"
-	line "as tough"
+	para "The Chosen Children in Kanto"
+	line "are as tough"
 
 	para "as any you battled in Johto."
 

@@ -28,7 +28,8 @@ PokemonJournalJanineScript:
 
 	text "#mon Journal"
 
-	para "Special Feature: Leader T.K.!"
+	para "Special Feature: Chosen Child"
+	line "T.K.!"
 
 	para "T.K. is said to be writing a book"
 

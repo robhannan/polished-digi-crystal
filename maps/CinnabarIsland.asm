@@ -66,7 +66,7 @@ CinnabarIslandBlueText:
 	text "Hey there!"
 
 if !DEF(DEBUG)
-	para "You're a trainer, right? I can"
+	para "You're a tamer, right? I can"
 	line "tell."
 
 	para "I'm Tai. I lead the Viridian Gym."
@@ -97,7 +97,7 @@ if !DEF(DEBUG)
 	para "Sorry! That got heavy. I'm not in"
 	line "the mood for a battle right now."
 
-	para "But, anyway, I'm still a trainer."
+	para "But, anyway, I'm still a tamer."
 endc
 	done
 

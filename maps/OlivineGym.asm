@@ -110,7 +110,7 @@ OlivineGymGentlemanPreston:
 	text "I knew you'd come here."
 
 	para "Thank you for helping the"
-	line "Gym Leader,"
+	line "Chosen Child,"
 
 	para "but battle is a separate matter."
 
@@ -198,12 +198,12 @@ OlivineGymGuyWinText:
 	done
 
 OlivineGymGuyPreText:
-	text "Ryo, the Gym Leader, is at the"
+	text "Ryo, the Chosen Child, is at the"
 	line "Lighthouse."
 
 	para "He's been tending to a sick"
 	line "#mon."
 
-	para "A strong trainer has to be"
+	para "A strong tamer has to be"
 	line "compassionate."
 	done

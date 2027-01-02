@@ -86,7 +86,7 @@ DimCave5FRileyScript:
 
 	para "OK, you're <PLAYER>."
 
-	para "I'm Riley. I'm a trainer, yes."
+	para "I'm Riley. I'm a tamer, yes."
 
 	para "I own a mine like this one, so"
 	line "it's a good training spot for me."
@@ -109,7 +109,7 @@ DimCave5FRileyScript:
 	text "At times we battle, and"
 	line "sometimes we team up."
 
-	para "It's great how trainers"
+	para "It's great how tamers"
 	line "can interact."
 	done
 
@@ -145,7 +145,7 @@ GenericTrainerSuper_nerdFoote:
 
 	text "Save one life or save five?"
 
-	para "As a #mon trainer, you may"
+	para "As a #mon tamer, you may"
 	line "have the power to save all six!"
 	done
 

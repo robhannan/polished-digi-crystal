@@ -80,7 +80,7 @@ BattleTowerOutsidePanUpHelperScript:
 BattleTowerOutsideSignText:
 	text "Battle Tower"
 
-	para "Take the Ultimate Trainer"
+	para "Take the Ultimate Tamer"
 	line "Challenge!"
 	done
 

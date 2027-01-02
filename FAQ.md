@@ -103,7 +103,7 @@ Websites about Polished Crystal, such as its wiki and PolishedDex, don't cover t
 * **Real-time clock:** Enables the game to keep track of time even when you are not playing. Some cartridges or emulators may not support this. Disabling it will cause time to only tick when you play, and a day will last 4 hours.
 * **Perfect stats:** All Digimon stats, for you and the opponent, are calculated as if they had maximum IVs. The actual IVs are still random, so color variation and Hidden Power type are not affected. Note that this has no impact on EVs in any way.
 * **Traded Digimon obey:** All differences in traded Digimon go away: they always obey you, don't gain boosted experience, and can be nicknamed.
-* **Digivolve in battle:** Lets your Digimon digivolve in the middle of a trainer battle.
+* **Digivolve in battle:** Lets your Digimon digivolve in the middle of a tamer battle.
 * **Color variation:** Enables color variation [inspired by Stadium](https://bulbapedia.bulbagarden.net/wiki/List_of_alternately_colored_Pok%C3%A9mon_in_the_games#Pok.C3.A9mon_Stadium). Each Digimon gets slightly different colors. This applies to normal and shiny ones.
 
 If you need to change these options after starting a game, press Left+B at the title screen (the screen of the running Suicune) to reset them.

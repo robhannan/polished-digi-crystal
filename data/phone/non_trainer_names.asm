@@ -16,5 +16,5 @@ NonTrainerCallerNames:
 .bill:     db "Bill@", "#maniac@"
 .elm:      db "Prof.Elm@", "#mon Prof.@"
 .bikeshop: db "Miracle Cycle@", "@" ; too long for the list of contacts, but it's never in there
-.lyra:     db "Lyra@", "#mon Trainer@"
+.lyra:     db "Lyra@", "#mon Tamer@"
 .buena:    db "Buena@", "Disc Jockey@"

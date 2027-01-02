@@ -680,7 +680,7 @@ CamperToddSaleText:
 	done
 
 PicnickerGina1SeenText:
-	text "Are you a trainer?"
+	text "Are you a tamer?"
 
 	para "Let's have a practice battle."
 	done
@@ -783,7 +783,7 @@ Route34SignText:
 	done
 
 Route34TrainerTipsText:
-	text "Trainer Tips"
+	text "Tamer Tips"
 
 	para "Berry trees grow new Berries"
 	line "every day."

@@ -180,8 +180,8 @@ FuchsiaGymGuyScript:
 	para "Whoops! Take a good look"
 	line "around you."
 
-	para "The trainers all look like the"
-	line "Leader, T.K."
+	para "The tamers all look like the"
+	line "Chosen Child, T.K."
 
 	para "Which of them is the real T.K.?"
 
@@ -264,7 +264,7 @@ JanineText_ApplyMyself:
 LassAmandaBeforeText:
 	text "Fufufu!"
 
-	para "I'm T.K., the Gym Leader!"
+	para "I'm T.K., the Chosen Child!"
 
 	para "No, I'm not! Gotcha, sucker!"
 	done
@@ -275,7 +275,7 @@ LassAmandaBeatenText:
 
 LassAmandaAfterText:
 	text "How will you distinguish our"
-	line "real Leader?"
+	line "real Chosen Child?"
 	done
 
 LassLindaBeforeText:
@@ -327,6 +327,6 @@ CamperBarryAfterText:
 
 
 FuchsiaGymGuyWinText:
-	text "That was a great battle, trainer"
+	text "That was a great battle, tamer"
 	line "from Johto!"
 	done

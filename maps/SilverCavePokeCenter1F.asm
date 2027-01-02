@@ -78,7 +78,7 @@ SilverCavePokeCenterGrampsScript:
 
 .GreetingText:
 	text "In my youth I was a talented"
-	line "trainer myself."
+	line "tamer myself."
 
 	para "Now I just read about others in"
 	line "#mon Journal."
@@ -94,7 +94,7 @@ SilverCavePokeCenterGrampsScript:
 	done
 
 SilverCavePokeCenter1FGrannyText:
-	text "Trainers who seek power climb"
+	text "Tamers who seek power climb"
 	line "Mt. Silver"
 
 	para "despite its many dangers…"

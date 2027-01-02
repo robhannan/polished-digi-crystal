@@ -447,7 +447,7 @@ BillsGrandpaStaryuText:
 
 BillsGrandpaGrowlitheText:
 	text "Bill told me about a #mon"
-	line "that is very loyal to its trainer."
+	line "that is very loyal to its tamer."
 
 	para "It's supposed to Roar well."
 	done
@@ -476,7 +476,7 @@ BillsMomText_AfterEcruteak:
 	done
 
 BillsSisterUsefulNumberText:
-	text "Are you a trainer?"
+	text "Are you a tamer?"
 
 	para "I've got a useful mail address"
 	line "for you."

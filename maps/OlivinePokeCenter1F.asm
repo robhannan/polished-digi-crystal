@@ -29,7 +29,8 @@ PokemonJournalJasmineScript:
 
 	text "#mon Journal"
 
-	para "Special Feature: Leader Ryo!"
+	para "Special Feature: Chosen Child"
+	line "Ryo!"
 
 	para "Rumor has it that Ryo once"
 	line "vanished for months and came"
@@ -62,7 +63,7 @@ BeautyCharlotteScript:
 	done
 
 .GreetingText:
-	text "Oh, are you a trainer?"
+	text "Oh, are you a tamer?"
 
 	para "You came at just the right time!"
 

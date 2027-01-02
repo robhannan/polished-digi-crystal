@@ -72,7 +72,7 @@ BlackthornCitySignText:
 
 BlackthornGymSignText:
 	text "Blackthorn City #mon Gym"
-	line "Leader: Davis"
+	line "Chosen Child: Davis"
 
 	para "The Kid Who Never Gives Up!"
 	done
@@ -87,7 +87,7 @@ DragonDensSignText:
 	done
 
 BlackthornCityTrainerTipsText:
-	text "Trainer Tips"
+	text "Tamer Tips"
 
 	para "A #mon holding a Lum Berry"
 	line "will cure itself"
@@ -159,23 +159,23 @@ BlackthornDragonTamer1Script:
 
 	text "I am sorry."
 
-	para "Davis, our Gym Leader,"
+	para "Davis, our Chosen Child,"
 
 	para "entered the Dragon's Den behind"
 	line "the Gym."
 
-	para "I have no idea when our Leader"
-	line "will return."
+	para "I have no idea when our"
+	line "Chosen Child will return."
 	done
 
 .ClairIsInText:
-	text "Davis, our Gym Leader, is"
+	text "Davis, our Chosen Child, is"
 	line "waiting for you."
 
 	para "However,"
 
 	para "it would be impossible for a"
-	line "run-of-the-mill trainer to win."
+	line "run-of-the-mill tamer to win."
 	done
 
 .ClairIsBeatenText:
@@ -205,7 +205,7 @@ BlackthornBlackbeltScript:
 	done
 
 BlackthornGramps1Text:
-	text "No. Only chosen trainers may"
+	text "No. Only chosen tamers may"
 	line "train here."
 
 	para "Please leave."
@@ -233,7 +233,7 @@ BlackthornCooltrainerF1Text:
 	line "Ice Path?"
 
 	para "You must be a real hotshot"
-	line "trainer!"
+	line "tamer!"
 	done
 
 BlackthornCooltrainerF2Text:
@@ -245,7 +245,7 @@ BlackthornCooltrainerF2Text:
 	done
 
 BlackthornDragonTamer2Text:
-	text "When our Gym Leader was a"
+	text "When our Chosen Child was a"
 	line "young girl,"
 
 	para "she used to train in the"
@@ -258,6 +258,6 @@ BlackthornDragonTamer3Text:
 
 	para "including Lance."
 
-	para "He's our Gym Leader's cousin,"
+	para "He's our Chosen Child's cousin,"
 	line "you know!"
 	done

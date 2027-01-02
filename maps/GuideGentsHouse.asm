@@ -16,7 +16,7 @@ GuideGentsHouse_MapScriptHeader:
 
 GuideGentsHouseGuideGentText:
 	text "When I was a wee lad, I was a"
-	line "hotshot trainer!"
+	line "hotshot tamer!"
 
 	para "Here's a word of advice: Catch"
 	line "lots of #mon!"

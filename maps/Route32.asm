@@ -145,7 +145,7 @@ Route32CooltrainerMTrigger:
 	para "You should have no trouble"
 	line "beating all"
 
-	para "the trainers on this route."
+	para "the tamers on this route."
 
 	para "If you can do that, I'll face"
 	line "you myself."
@@ -755,7 +755,7 @@ Route32CooltrainerMText_VioletGym:
 	line "yourself there."
 
 	para "It's a rite of passage for"
-	line "all trainers!"
+	line "all tamers!"
 	done
 
 Text_MillionDollarSlowpokeTail:
@@ -937,7 +937,7 @@ Route32AdvancedTips2Text:
 	text "Advanced Tips!"
 
 	para "If you lose a battle with"
-	line "another trainer,"
+	line "another tamer,"
 
 	para "you pay them money based on"
 	line "how many Badges you own!"

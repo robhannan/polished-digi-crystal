@@ -138,7 +138,7 @@ GenericTrainerSwimmermRomeo:
 	generictrainer SWIMMERM, ROMEO, EVENT_BEAT_SWIMMERM_ROMEO, .SeenText, .BeatenText
 
 	text "Being a good Swimmer doesn't"
-	line "make me a good trainer…"
+	line "make me a good tamer…"
 	done
 
 .SeenText:
@@ -229,7 +229,7 @@ GenericTrainerBeautyVeronica:
 GenericTrainerGentlemanCamus:
 	generictrainer GENTLEMAN, CAMUS, EVENT_BEAT_GENTLEMAN_CAMUS, .SeenText, .BeatenText
 
-	text "I was once a talented trainer,"
+	text "I was once a talented tamer,"
 
 	para "but now I'm just an old"
 	line "has-been."
@@ -396,8 +396,8 @@ Route25MistyDateText:
 	para "OK. Studying can wait. Please"
 	line "come to the Cerulean Gym."
 
-	para "I'm Joe, the Gym Leader there. I"
-	line "won't let you down!"
+	para "I'm Joe, the Chosen Child there."
+	line "I won't let you down!"
 	done
 
 BillsHouseSignText:

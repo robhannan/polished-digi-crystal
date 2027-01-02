@@ -60,7 +60,7 @@ SinjohRuinsHouseCynthiaAfterText:
 	text "Cynthia: What an incredible"
 	line "battle!"
 
-	para "You're a great trainer,"
+	para "You're a great tamer,"
 
 	para "and it would make me happy to"
 	line "see you again sometime."

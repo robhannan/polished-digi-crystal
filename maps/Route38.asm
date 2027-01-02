@@ -324,7 +324,7 @@ LassDanaMoomooMilkText:
 	done
 
 BeautyValenciaSeenText:
-	text "Hi! Aren't you a cute trainer!"
+	text "Hi! Aren't you a cute tamer!"
 
 	para "May I see your #mon?"
 	done
@@ -359,7 +359,7 @@ Route38SignText:
 	done
 
 Route38TrainerTipsText:
-	text "Trainer Tips"
+	text "Tamer Tips"
 
 	para "If a #mon is trying to"
 	line "Digivolve, you can stop it."

@@ -61,7 +61,7 @@ GenericTrainerLassAlice:
 GenericTrainerCosplayerKuroko:
 	generictrainer COSPLAYER, KUROKO, EVENT_BEAT_COSPLAYER_KUROKO, .SeenText, .BeatenText
 
-	text "One time a trainer threw a #"
+	text "One time a tamer threw a #"
 	line "Ball at me!"
 	done
 
@@ -78,7 +78,7 @@ GenericTrainerCooltrainerfSera:
 
 	text "I've gone out as a Cosplayer,"
 
-	para "but an Ace Trainer's outfit is"
+	para "but an Ace Tamer's outfit is"
 	line "more intimidating."
 	done
 

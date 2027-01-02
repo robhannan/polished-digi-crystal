@@ -38,7 +38,7 @@ CeladonUniversityPrincipalsOfficeMatsumotoScript:
 	done
 
 .Text1:
-	text "Hello there, young trainer!"
+	text "Hello there, young tamer!"
 
 	para "I am Professor Matsumoto."
 

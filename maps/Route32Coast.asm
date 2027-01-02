@@ -255,7 +255,7 @@ Route32CoastLassText:
 	done
 
 Route32CoastTrainerTipsText:
-	text "Trainer Tips"
+	text "Tamer Tips"
 
 	para "A #mon with the Pickup ability"
 	line "might hold"

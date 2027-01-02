@@ -1134,7 +1134,7 @@ if !DEF(DEBUG)
 	line "Th-that's incredible!"
 
 	para "He is superb at seeing the"
-	line "potential of people as trainers."
+	line "potential of people as tamers."
 
 	para "Wow, <PLAYER>."
 
@@ -1395,7 +1395,7 @@ ElmAskBattleText:
 	text "I could use some practice"
 	line "battling"
 
-	para "a talented trainer like yourself."
+	para "a talented tamer like yourself."
 
 	para "How about it, <PLAYER>?"
 	done
@@ -1462,7 +1462,7 @@ ElmsLabOfficerText1:
 ElmsLabOfficerText2:
 	text "What?"
 
-	para "You battled a trainer like that?"
+	para "You battled a tamer like that?"
 
 	para "Did you happen to get"
 	line "his name?"

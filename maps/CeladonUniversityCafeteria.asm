@@ -74,7 +74,7 @@ CeladonUniversityCafeteriaCoreyScript:
 
 .IntroText1:
 	text "I'm Corey! I'm one of top four"
-	line "trainers at Celadon University."
+	line "tamers at Celadon University."
 
 	para "We're known as the Celadon"
 	line "Four!"
@@ -108,7 +108,7 @@ CeladonUniversityCafeteriaCoreyScript:
 	done
 
 .AfterText1:
-	text "You're a strong trainer!"
+	text "You're a strong tamer!"
 
 	para "But I'm just one of the"
 	line "Celadon Four."

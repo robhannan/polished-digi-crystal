@@ -219,7 +219,7 @@ FastShip1FSailor2Text:
 	done
 
 FastShip1FSailor3Text:
-	text "The passengers are all trainers."
+	text "The passengers are all tamers."
 
 	para "They're all itching to battle in"
 	line "their cabins."

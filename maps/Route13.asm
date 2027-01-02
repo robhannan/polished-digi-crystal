@@ -245,14 +245,14 @@ HikerKennyBeatenText:
 	done
 
 Route13TrainerTips1Text:
-	text "Trainer Tips"
+	text "Tamer Tips"
 
 	para "Look! Right there, at the left"
 	line "side of the post."
 	done
 
 Route13TrainerTips2Text:
-	text "Trainer Tips"
+	text "Tamer Tips"
 
 	para "Some #mon need items"
 	line "to Digivolve."

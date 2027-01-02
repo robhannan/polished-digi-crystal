@@ -94,7 +94,7 @@ BillCallMeToSwitch:
 	prompt
 
 BillPhoneSecondBadgeText:
-	text "Hey there, trainers! It's"
+	text "Hey there, tamers! It's"
 	line "me, Bill!"
 
 	para "I'm just writing to warn y'all"

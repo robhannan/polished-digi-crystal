@@ -235,7 +235,7 @@ TrainerCoupleJoeandjo1:
 	done
 
 .BeatenText:
-	text "Joe: Oh. It was just a trainer."
+	text "Joe: Oh. It was just a tamer."
 	done
 
 TrainerCoupleJoeandjo2:

@@ -210,7 +210,7 @@ CeruleanCaveGuardText:
 	para "Only those who have defeated"
 	line "all eight"
 
-	para "Kanto Gym Leaders are"
+	para "Kanto Chosen Children are"
 	line "allowed inside."
 	done
 
@@ -223,7 +223,7 @@ CeruleanCitySignText:
 
 CeruleanGymSignText:
 	text "Cerulean City #mon Gym"
-	line "Leader: Joe"
+	line "Chosen Child: Joe"
 
 	para "The Most Reliable Man in Town"
 	done
@@ -254,7 +254,7 @@ CeruleanBubblerText:
 	done
 
 CeruleanTrainerTipsText:
-	text "Trainer Tips"
+	text "Tamer Tips"
 
 	para "Even without an Itemfinder, you"
 	line "can find useful items in trees,"

@@ -21,7 +21,7 @@ Route1_MapScriptHeader:
 GenericTrainerSchoolboyDanny:
 	generictrainer SCHOOLBOY, DANNY, EVENT_BEAT_SCHOOLBOY_DANNY, SchoolboyDannySeenText, SchoolboyDannyBeatenText
 
-	text "For trainers, it's a given that"
+	text "For tamers, it's a given that"
 	line "we'll battle whenever we meet."
 	done
 
@@ -49,7 +49,7 @@ GenericTrainerCooltrainerfQuinn:
 	done
 
 SchoolboyDannySeenText:
-	text "If trainers meet, the first thing"
+	text "If tamers meet, the first thing"
 	line "to do is battle."
 	done
 

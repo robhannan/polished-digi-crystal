@@ -120,7 +120,7 @@ Route25CooltrainerMovementData:
 	step_end
 
 SchoolboyDudleySeenText:
-	text "Beat the six of us trainers to"
+	text "Beat the six of us tamers to"
 	line "win a fabulous prize!"
 
 	para "Think you've got what it takes?"
@@ -179,7 +179,7 @@ SupernerdPatSeenText:
 	text "Mufufufu…"
 
 	para "I have nothing to do with the"
-	line "six-pack trainers."
+	line "six-pack tamers."
 
 	para "I waited here to beat you when"
 	line "you were tired out"
@@ -241,7 +241,7 @@ CooltrainermKevinAfterBattleText:
 NuggetBridgeNotClearedText:
 	text "Hey there!"
 
-	para "Six trainers and I are hosting a"
+	para "Six tamers and I are hosting a"
 	line "battle challenge on this route."
 
 	para "You can't skip ahead of them!"

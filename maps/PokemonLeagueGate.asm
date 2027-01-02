@@ -45,7 +45,7 @@ VictoryRoadGateBadgeCheckScript:
 	end
 
 VictoryRoadGateOfficerText:
-	text "Only trainers who have proven"
+	text "Only tamers who have proven"
 	line "themselves may pass."
 
 	para "You took the Johto Gym"

@@ -91,7 +91,7 @@ BattleTower1FContinueChallenge:
 	writethistext
 		text "Congratulations!"
 
-		para "You've beaten all the trainers!"
+		para "You've beaten all the tamers!"
 
 		para "For that, you get this"
 		line "great prize!"
@@ -168,7 +168,7 @@ BattleTower1FReceptionistScript:
 		text "Battle Tower is a facility made"
 		line "for #mon battles."
 
-		para "Countless #mon trainers"
+		para "Countless #mon tamers"
 		line "gather from all over"
 
 		para "to hold battles in specially"
@@ -177,7 +177,7 @@ BattleTower1FReceptionistScript:
 		para "There are many Battle Rooms in"
 		line "the Battle Tower."
 
-		para "Each Room holds seven trainers."
+		para "Each Room holds seven tamers."
 
 		para "Beat them all to get Battle"
 		line "Points."
@@ -281,7 +281,7 @@ BattleTowerPharmacistScript:
 	checkevent EVENT_LISTENED_TO_TRICK_INTRO
 	iftruefwd BattleTowerTutorTrickScript
 	writethistext
-		text "The trainers here strategically"
+		text "The tamers here strategically"
 		line "use held items."
 
 		para "But I've got a trick up my"
@@ -363,6 +363,6 @@ PokemonJournalPalmerScript:
 	para "Palmer is reported to have a"
 	line "son in the Sinnoh region"
 
-	para "who wants to be a trainer"
+	para "who wants to be a tamer"
 	line "like him."
 	done

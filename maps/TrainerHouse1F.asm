@@ -43,12 +43,12 @@ PokemonJournalKarenScript:
 	done
 
 TrainerHouse1FReceptionistText:
-	text "Welcome to Trainer House,"
+	text "Welcome to Tamer House,"
 
 	para "the newest and most happening"
 	line "place in Viridian."
 
-	para "We're open to trainers only."
+	para "We're open to tamers only."
 
 	para "You can battle against the best"
 	line "of the best right downstairs."
@@ -62,7 +62,7 @@ TrainerHouse1FCooltrainerMText:
 	line "Indigo Plateau!"
 
 	para "They built this place because so"
-	line "many trainers pass"
+	line "many tamers pass"
 
 	para "through on their way up to the"
 	line "#mon League."
@@ -73,7 +73,7 @@ TrainerHouse1FCooltrainerFText:
 	line "downstairs here."
 
 	para "I would love to see how well a"
-	line "trainer from Johto battles."
+	line "tamer from Johto battles."
 	done
 
 TrainerHouse1FYoungsterText:
@@ -98,7 +98,7 @@ TrainerHouseSign1Text:
 	text "Practice battles are held in the"
 	line "Training Hall downstairs."
 
-	para "Skilled trainers are invited"
+	para "Skilled tamers are invited"
 	line "to participate."
 	done
 

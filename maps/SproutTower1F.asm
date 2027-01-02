@@ -126,7 +126,7 @@ KimonoGirlMakoScript:
 	done
 
 .IntroText:
-	text "Hello, trainer."
+	text "Hello, tamer."
 
 	para "I am a Kimono Girl."
 

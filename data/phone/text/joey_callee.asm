@@ -62,5 +62,5 @@ JoeyGenericText:
 	para "It's the only one I have."
 
 	para "I'm going to become a great"
-	line "trainer with it!"
+	line "tamer with it!"
 	done

@@ -84,7 +84,7 @@ BattleFactory1FContinueChallenge:
 	writethistext
 		text "Congratulations!"
 
-		para "You've beaten all the trainers!"
+		para "You've beaten all the tamers!"
 
 		para "For that, you get this"
 		line "great prize!"
@@ -168,13 +168,13 @@ BattleFactory1FReceptionistScript:
 		line "where you battle using"
 		cont "rental #mon."
 
-		para "Countless #mon trainers"
+		para "Countless #mon tamers"
 		line "gather from all over"
 
 		para "to hold battles on the"
 		line "Battle Floor."
 
-		para "Each challenge has 7 trainers."
+		para "Each challenge has 7 tamers."
 
 		para "Beat them all to get Battle"
 		line "Points."

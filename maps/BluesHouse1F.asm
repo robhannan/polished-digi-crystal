@@ -24,13 +24,13 @@ DaisyScript:
 	jumpthistextfaceplayer
 
 	text "Daisy: Hi! My kid brother is the"
-	line "Gym Leader in Viridian City."
+	line "Chosen Child in Viridian City."
 
 	para "But he goes out of town"
 	line "so often,"
 
 	para "it causes problems for"
-	line "the trainers."
+	line "the tamers."
 	done
 
 .Massage:

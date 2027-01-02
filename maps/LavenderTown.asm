@@ -226,7 +226,7 @@ LavenderTownYoungsterText:
 	text "You need a # Flute to wake"
 	line "sleeping #mon."
 
-	para "Every trainer has to know that!"
+	para "Every tamer has to know that!"
 	done
 
 LavenderTownSuperNerdText:

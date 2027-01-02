@@ -1,37 +1,37 @@
 TrainerClassNames::
 	list_start
-	li "<PK><MN> Trainer" ; CAL
-	li "<PK><MN> Trainer" ; CARRIE
-	li "<PK><MN> Trainer" ; JACKY
-	li "<PK><MN> Trainer" ; EUNA
-	li "Leader"           ; FALKNER
-	li "Leader"           ; BUGSY
-	li "Leader"           ; WHITNEY
-	li "Leader"           ; MORTY
-	li "Leader"           ; CHUCK
-	li "Leader"           ; JASMINE
-	li "Leader"           ; PRYCE
-	li "Leader"           ; CLAIR
+	li "<PK><MN> Tamer"   ; CAL
+	li "<PK><MN> Tamer"   ; CARRIE
+	li "<PK><MN> Tamer"   ; JACKY
+	li "<PK><MN> Tamer"   ; EUNA
+	li "Chosen Child"     ; FALKNER
+	li "Chosen Child"     ; BUGSY
+	li "Chosen Child"     ; WHITNEY
+	li "Chosen Child"     ; MORTY
+	li "Chosen Child"     ; CHUCK
+	li "Chosen Child"     ; JASMINE
+	li "Chosen Child"     ; PRYCE
+	li "Chosen Child"     ; CLAIR
 	li "Elite Four"       ; WILL
 	li "Elite Four"       ; KOGA
 	li "Elite Four"       ; BRUNO
 	li "Elite Four"       ; KAREN
 	li "Champion"         ; CHAMPION
-	li "Leader"           ; BROCK
-	li "Leader"           ; MISTY
-	li "Leader"           ; LT_SURGE
-	li "Leader"           ; ERIKA
-	li "Leader"           ; JANINE
-	li "Leader"           ; SABRINA
-	li "Leader"           ; BLAINE
-	li "Leader"           ; BLUE
-	li "<PK><MN> Trainer" ; RED
-	li "<PK><MN> Trainer" ; LEAF
+	li "Chosen Child"     ; BROCK
+	li "Chosen Child"     ; MISTY
+	li "Chosen Child"     ; LT_SURGE
+	li "Chosen Child"     ; ERIKA
+	li "Chosen Child"     ; JANINE
+	li "Chosen Child"     ; SABRINA
+	li "Chosen Child"     ; BLAINE
+	li "Chosen Child"     ; BLUE
+	li "<PK><MN> Tamer"   ; RED
+	li "<PK><MN> Tamer"   ; LEAF
 	li "Strange"          ; RIVAL0
 	li "Rival"            ; RIVAL1
 	li "Rival"            ; RIVAL2
-	li "<PK><MN> Trainer" ; LYRA1
-	li "<PK><MN> Trainer" ; LYRA2
+	li "<PK><MN> Tamer"   ; LYRA1
+	li "<PK><MN> Tamer"   ; LYRA2
 	li "Youngster"        ; YOUNGSTER
 	li "Bug Catcher"      ; BUG_CATCHER
 	li "Camper"           ; CAMPER
@@ -100,8 +100,8 @@ TrainerClassNames::
 	li "Sightseer"        ; SIGHTSEERM
 	li "Sightseer"        ; SIGHTSEERF
 	li "Sightseers"       ; SIGHTSEERS
-	li "Ace Trainer"      ; COOLTRAINERM
-	li "Ace Trainer"      ; COOLTRAINERF
+	li "Ace Tamer"        ; COOLTRAINERM
+	li "Ace Tamer"        ; COOLTRAINERF
 	li "Ace Duo"          ; ACE_DUO
 	li "Veteran"          ; VETERANM
 	li "Veteran"          ; VETERANF
@@ -123,27 +123,27 @@ TrainerClassNames::
 	li "Rock Hound"       ; STEVEN
 	li "Researcher"       ; CYNTHIA
 	li "Psychic"          ; INVER
-	li "<PK><MN> Trainer" ; CHERYL
-	li "<PK><MN> Trainer" ; RILEY
-	li "<PK><MN> Trainer" ; BUCK
-	li "<PK><MN> Trainer" ; MARLEY
-	li "<PK><MN> Trainer" ; MIRA
-	li "<PK><MN> Trainer" ; ANABEL
+	li "<PK><MN> Tamer"   ; CHERYL
+	li "<PK><MN> Tamer"   ; RILEY
+	li "<PK><MN> Tamer"   ; BUCK
+	li "<PK><MN> Tamer"   ; MARLEY
+	li "<PK><MN> Tamer"   ; MIRA
+	li "<PK><MN> Tamer"   ; ANABEL
 	li "Valet"            ; DARACH
 	li "Lady"             ; CAITLIN
 	li "Leader"           ; CANDELA
 	li "Leader"           ; BLANCHE
 	li "Leader"           ; SPARK_T
-	li "Trainer"          ; FLANNERY
+	li "Tamer"            ; FLANNERY
 	li "Fighter"          ; MAYLENE
 	li "Swimmer"          ; MARLON
 	li "Designer"         ; VALERIE
-	li "<PK><MN> Trainer" ; KUKUI
+	li "<PK><MN> Tamer"   ; KUKUI
 	li "Vocalist"         ; PIERS
 	li "Businessman"      ; LARRY
 	li "Surfer"           ; VICTOR
 	li "#Maniac"          ; BILL_T
-	li "<PK><MN> Trainer" ; YELLOW
+	li "<PK><MN> Tamer"   ; YELLOW
 	li "Ex-Leader"        ; WALKER
 	li "Student"          ; IMAKUNI
 	li "Collector"        ; LAWRENCE

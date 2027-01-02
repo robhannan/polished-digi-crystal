@@ -24,7 +24,8 @@ PokemonJournalBlaineScript:
 
 	text "#mon Journal"
 
-	para "Special Feature: Leader Matt!"
+	para "Special Feature: Chosen Child"
+	line "Matt!"
 
 	para "Matt is said to play the"
 	line "harmonica when he thinks"

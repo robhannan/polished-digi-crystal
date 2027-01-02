@@ -265,7 +265,7 @@ CherrygroveCity_RivalComesBack:
 	step_end
 
 GuideGentIntroText:
-	text "You're a rookie trainer, aren't"
+	text "You're a rookie tamer, aren't"
 	line "you? I can tell!"
 
 	para "That's OK! Everyone is a rookie"
@@ -296,7 +296,7 @@ GuideGentMartText:
 GuideGentRoute30Text:
 	text "Route 30 is out this way."
 
-	para "Trainers will be battling their"
+	para "Tamers will be battling their"
 	line "prized #mon there."
 	done
 
@@ -366,11 +366,11 @@ CherrygroveRivalTextAfter1:
 	para "You want to know who I am?"
 
 	para "I'm going to be the world's"
-	line "greatest #mon trainer."
+	line "greatest #mon tamer."
 	done
 
 CherrygroveRivalTextAfter2:
-	text "I dropped my Trainer Card…"
+	text "I dropped my Tamer Card…"
 
 	para "Hey! Give it back!"
 
@@ -383,7 +383,7 @@ CherrygroveTeacherText_HaveMapCard:
 	done
 
 CherrygroveYoungsterText_HavePokedex:
-	text "I battled the trainers on"
+	text "I battled the tamers on"
 	line "the road."
 
 	para "My #mon lost. They're a mess!"

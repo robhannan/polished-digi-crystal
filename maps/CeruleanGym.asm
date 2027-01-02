@@ -183,7 +183,7 @@ CeruleanGymStatue1:
 	jumpthistext
 
 	text "Sorry, I'll be out for a while."
-	line "Joe, Gym Leader"
+	line "Joe, Chosen Child"
 	done
 
 CeruleanGymStatue2:
@@ -192,7 +192,7 @@ CeruleanGymStatue2:
 	jumpthistext
 
 	text "Since Joe's out, we'll be away"
-	line "too. Gym Trainers"
+	line "too. Gym Tamers"
 	done
 
 CeruleanGymStatue:
@@ -266,7 +266,7 @@ MistyIntroText:
 	text "Joe: Ah! You're here already?"
 
 	para "Sorry about running off before."
-	line "I'm Joe, the Leader of the"
+	line "I'm Joe, the Chosen Child of the"
 
 	para "Cerulean Gym."
 

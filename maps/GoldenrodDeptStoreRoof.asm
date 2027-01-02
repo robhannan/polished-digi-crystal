@@ -93,7 +93,7 @@ Binoculars1:
 Binoculars2:
 	jumpthistext
 
-	text "Hey! Some trainers are battling"
+	text "Hey! Some tamers are battling"
 	line "on the road!"
 
 	para "A #mon fired a flurry"

@@ -150,7 +150,7 @@ MystriStageEggScript:
 
 MystriStageCynthiaIntroText:
 	text "My name is Cynthia. I am a"
-	line "#mon trainer."
+	line "#mon tamer."
 
 	para "And you are?"
 
@@ -209,7 +209,7 @@ MystriStageCynthiaLeadText2:
 
 MystriStageCynthiaIdeaText:
 	text "Cynthia: …I have an idea. Call it"
-	line "a trainer's intuition."
+	line "a tamer's intuition."
 
 	para "When you and I battle on this"
 	line "stage, something will happen."

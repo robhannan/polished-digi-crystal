@@ -1,6 +1,6 @@
 # Digimon Polished Crystal
 
-A Digimon version of [Pokémon Polished Crystal](https://github.com/Rangi42/polishedcrystal), for the Game Boy Color. It keeps Polished Crystal's Johto, Kanto and modern mechanics, and adds 190 Digimon with their own evolutions, moves and Gym Leaders.
+A Digimon version of [Pokémon Polished Crystal](https://github.com/Rangi42/polishedcrystal), for the Game Boy Color. It keeps Polished Crystal's Johto, Kanto and modern mechanics, and adds 190 Digimon with their own evolutions, moves and chosen children as Gym bosses.
 
 It is **a work in progress**. The game builds, but some art is missing and it hasn't been played from start to finish. See [what's left](#whats-left).
 
@@ -15,7 +15,7 @@ It is **a work in progress**. The game builds, but some art is missing and it ha
 - **The chosen children lead the Gyms**, from Yolei in Violet City to Tai in Viridian City.
 - **165 signature moves**, such as Agumon's Pepper Breath, with names from the English dub.
 - **The Digivice** replaces the Pokédex, and shows what each Digimon can turn into.
-- **The D-Terminal** replaces the Pokégear. Trainers send mail instead of calling.
+- **The D-Terminal** replaces the Pokégear. Tamers send mail instead of calling.
 - **Wild Digimon fit their stage**, so you won't meet a Mega on an early route.
 - **A narrow font** in dialogue and most menus, so long names fit.
 
@@ -39,8 +39,8 @@ There is no release to download yet. Follow the [install guide](INSTALL.md) to b
 
 - Front sprites for eight Digimon, which show a `?` for now, and back sprites for nearly all of them.
 - Menu icons, cries and shiny colors, which are still those of the old Pokémon.
-- Sprites and portraits for the new Gym Leaders.
-- Better teams for the other trainers.
+- Sprites and portraits for the chosen children.
+- Better teams for the other tamers.
 - A `???`-type move, and signature moves for the five Digimon of that type.
 - 99 Pokémon still appear alongside the Digimon.
 

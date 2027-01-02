@@ -234,8 +234,8 @@ BoarderDouglasBeatenText:
 	done
 
 SkierRoxanneSeenText:
-	text "To get to Willis, our Gym"
-	line "Leader,"
+	text "To get to Willis, our Chosen"
+	line "Child,"
 
 	para "you need to think before"
 	line "you skate."

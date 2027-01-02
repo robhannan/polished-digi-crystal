@@ -179,9 +179,9 @@ VermilionGymBadgeGuy:
 	ifgreater 9, .SomeBadges
 	jumpthistextfaceplayer
 
-	text "Skilled trainers gather in Kanto."
+	text "Skilled tamers gather in Kanto."
 
-	para "Gym Leaders are especially"
+	para "Chosen Children are especially"
 	line "strong."
 
 	para "They won't be easy to defeat."
@@ -194,7 +194,7 @@ VermilionGymBadgeGuy:
 	line "Gym Badges?"
 
 	para "Don't you agree that the"
-	line "trainers here are tough?"
+	line "tamers here are tough?"
 	done
 
 .MostBadges:
@@ -329,7 +329,7 @@ VermilionCitySuperNerdText:
 
 VermilionCitySuperNerd2Text:
 	text "The Battle Factory is brand-"
-	line "new, but trainers are already"
+	line "new, but tamers are already"
 
 	para "arriving from distant regions to"
 	line "take its challenge!"
@@ -373,7 +373,7 @@ VermilionCitySignText:
 
 VermilionGymSignText:
 	text "Vermilion City #mon Gym"
-	line "Leader: Izzy"
+	line "Chosen Child: Izzy"
 
 	para "The Curious Computer Whiz"
 	done
@@ -401,7 +401,7 @@ VermilionCityPierSignText:
 VermilionCityAdvancedTipsSignText:
 	text "Advanced Tips!"
 
-	para "Your Trainer Card has room to"
+	para "Your Tamer Card has room to"
 	line "show sixteen Badges!"
 	done
 

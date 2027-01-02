@@ -26,7 +26,8 @@ PokemonJournalBugsyScript:
 
 	text "#mon Journal"
 
-	para "Special Feature: Leader Cody!"
+	para "Special Feature: Chosen Child"
+	line "Cody!"
 
 	para "Cody trains at kendo with his"
 	line "grandfather every morning"
@@ -40,7 +41,7 @@ AzaleaPokeCenter1FCooltrainermScript:
 	jumpthistextfaceplayer
 
 	text "For a guy who makes # Balls,"
-	line "Kurt isn't much of a trainer."
+	line "Kurt isn't much of a tamer."
 
 	para "He does have a #mon, but he"
 	line "doesn't use it much."

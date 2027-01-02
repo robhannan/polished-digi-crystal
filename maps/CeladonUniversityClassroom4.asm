@@ -72,7 +72,7 @@ CeladonUniversityClassroom4RaymondScript:
 	text "Hey! I'm Raymond! Just call"
 	line "me Ray."
 
-	para "I'm one of top four trainers at"
+	para "I'm one of top four tamers at"
 	line "Celadon University."
 
 	para "We're known as the Celadon"

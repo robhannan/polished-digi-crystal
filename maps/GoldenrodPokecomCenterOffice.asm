@@ -108,7 +108,7 @@ EmiComputerScript:
 
 AdminAizawaText:
 	text "Aizawa: Dialog, map designs,"
-	line "character sprites, trainer"
+	line "character sprites, tamer"
 	cont "parties…"
 
 	para "Game Freak over in Kanto"

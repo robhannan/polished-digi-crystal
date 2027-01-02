@@ -244,7 +244,7 @@ MapFightingDojoSignpost2Script:
 	done
 
 BlackBeltText_ExplainsRematches:
-	text "Gym Leaders from Kanto and"
+	text "Chosen Children from Kanto and"
 	line "Johto come"
 
 	para "to this Fighting Dojo to train."
@@ -492,7 +492,7 @@ PalmerText_Greeting:
 	para "As the Tower Tycoon, I'll have"
 	line "to give you my best effort."
 
-	para "That's how the best trainers"
+	para "That's how the best tamers"
 	line "show respect to each other."
 
 	para "By battling all-out as dedicated"
@@ -516,7 +516,7 @@ AgathaText_Greeting:
 	para "#mon are for battling!"
 
 	para "Show me your real talent as"
-	line "a trainer!"
+	line "a tamer!"
 	done
 
 WalkerText_Greeting:

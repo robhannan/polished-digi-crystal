@@ -87,7 +87,7 @@ GenericTrainerCooltrainerfFran:
 	done
 
 .SeenText:
-	text "I can't allow a nameless trainer"
+	text "I can't allow a nameless tamer"
 	line "past me!"
 
 	para "Davis is counting on me!"

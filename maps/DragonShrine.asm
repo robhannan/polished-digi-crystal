@@ -366,7 +366,7 @@ DragonShrineQuestion2Text:
 	done
 
 DragonShrineQuestion3Text:
-	text "What kind of trainer do you"
+	text "What kind of tamer do you"
 	line "wish to battle?"
 	done
 
@@ -470,7 +470,7 @@ DragonShrineRightAnswerText:
 
 DragonShrineElder2Text:
 	text "It's been quite some time since"
-	line "a trainer has gained"
+	line "a tamer has gained"
 
 	para "our Master's rare approval."
 
@@ -523,7 +523,7 @@ DragonShrineRisingBadgeExplanationText:
 	line "waterfalls."
 
 	para "Also, all #mon will recognize"
-	line "you as a trainer"
+	line "you as a tamer"
 
 	para "and obey your every command"
 	line "without question."
@@ -599,7 +599,7 @@ KimonoGirlMinaScript:
 	done
 
 .AfterText:
-	text "You are quite the Trainer."
+	text "You are quite the Tamer."
 
 	para "You are worthy of this item!"
 	done

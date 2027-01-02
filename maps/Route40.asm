@@ -89,7 +89,7 @@ Route40BeachGuyScript:
 	text "The Battle Tower is almost"
 	line "ready!"
 
-	para "Trainers are heading to Olivine"
+	para "Tamers are heading to Olivine"
 	line "from all over the world"
 
 	para "to test their strength."
@@ -248,7 +248,7 @@ Route40BeachGirlText:
 
 Route40PokefanMText2:
 	text "Hm! Look at all those serious-"
-	line "looking trainers streaming in."
+	line "looking tamers streaming in."
 
 	para "What? What?"
 	done
@@ -268,7 +268,7 @@ Route40BeachGuyText2:
 	text "Have you gone to the Battle"
 	line "Tower?"
 
-	para "I think a lot of tough trainers"
+	para "I think a lot of tough tamers"
 	line "have gathered there already."
 
 	para "But since you have so"

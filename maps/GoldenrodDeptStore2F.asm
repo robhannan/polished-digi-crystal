@@ -56,5 +56,5 @@ GoldenrodDeptStore2FGentlemanText:
 GoldenrodDeptStore2FDirectoryText:
 	text "Your Travel Companion"
 
-	para "2F Trainer's Market"
+	para "2F Tamer's Market"
 	done

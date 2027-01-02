@@ -103,14 +103,14 @@ Route43SightseerfScript:
 
 .AfterText2:
 	text "I love visiting new places and"
-	line "challenging every trainer there."
+	line "challenging every tamer there."
 
 	para "I'll keep looking for strong"
-	line "trainers like you."
+	line "tamers like you."
 	done
 
 .IntroText:
-	text "I'm seeking out strong trainers"
+	text "I'm seeking out strong tamers"
 	line "in Johto,"
 
 	para "but I haven't found any."
@@ -140,7 +140,7 @@ Route43SightseerfScript:
 
 .SeenText:
 	text "Let's see how strong Johto's"
-	line "trainers can be."
+	line "tamers can be."
 
 	para "Face my Flame Orb strategy!"
 	done
@@ -542,7 +542,7 @@ SrandjrIvyandamy1BeatenText:
 	done
 
 SrandjrIvyandamy2SeenText:
-	text "Amy: A trainer! Senior, please"
+	text "Amy: A tamer! Senior, please"
 	line "help me win!"
 	done
 
@@ -563,7 +563,7 @@ Route43Sign2Text:
 	done
 
 Route43TrainerTipsText:
-	text "Trainer Tips"
+	text "Tamer Tips"
 
 	para "All #mon have pros and cons"
 	line "depending on their types."

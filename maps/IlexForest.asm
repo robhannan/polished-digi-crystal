@@ -963,7 +963,7 @@ IlexForestSignpost:
 	done
 
 IlexForestTrainerTips:
-	text "Trainer Tips"
+	text "Tamer Tips"
 
 	para "As long as you have an HM in"
 	line "your Bag,"

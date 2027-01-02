@@ -151,7 +151,7 @@ AgathaSeenText:
 	para "You clearly understand me."
 
 	para "I'll show you what a powerful"
-	line "trainer can do!"
+	line "tamer can do!"
 	done
 
 AgathaBeatenText:
@@ -161,7 +161,7 @@ AgathaBeatenText:
 AgathaRewardText:
 	text "You're quite something, child."
 
-	para "A strong trainer with a deep"
+	para "A strong tamer with a deep"
 	line "connection to your #mon."
 
 	para "Here, take this TM!"

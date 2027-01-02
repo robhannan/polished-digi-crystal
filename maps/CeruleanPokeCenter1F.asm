@@ -24,7 +24,8 @@ PokemonJournalMistyScript:
 
 	text "#mon Journal"
 
-	para "Special Feature: Leader Joe!"
+	para "Special Feature: Chosen Child"
+	line "Joe!"
 
 	para "Joe is said to carry a bag of"
 	line "first-aid supplies"
