@@ -10,6 +10,73 @@ GetFrontpic:
 	ldh [rWBK], a
 	ret
 
+GetFrontpicAtTile:
+; Load a frontpic to the background tiles from e onwards in VRAM bank d.
+	ld a, [wCurPartySpecies]
+	ld [wCurSpecies], a
+	and a
+	ret z
+	ldh a, [rWBK]
+	push af
+	call _PrepareFrontpic ; moves de to hl
+	ld a, h
+	ldh [rVBK], a
+	call GetPaddedFrontpicAddress
+	ld a, l
+	ld c, 7 * 7
+	cp $80 - 7 * 7 + 1
+	jr c, .last_part
+	cp $80
+	jr nc, .last_part
+
+	; Tiles from $80 onwards are not after the ones below it in VRAM.
+	ld b, a
+	cpl
+	add $80 + 1 ; $80 - a
+	ld c, a
+	ld a, b
+	push bc
+	push de
+	call .Load
+	pop hl
+	pop bc
+	push bc
+	ld a, c
+	ld bc, 1 tiles
+	rst AddNTimes
+	ld d, h
+	ld e, l
+	pop bc
+	ld a, 7 * 7
+	sub c
+	ld c, a
+	ld a, $80
+.last_part
+	call .Load
+	xor a
+	ldh [rVBK], a
+	pop af
+	ldh [rWBK], a
+	ret
+
+.Load:
+; Copy c tiles at de to the tiles from a onwards.
+	; hl = a * TILE_SIZE
+	swap a
+	ld l, a
+	and $f
+	ld h, a
+	xor l
+	ld l, a
+	set 7, h ; $8000 + a tiles
+	bit 3, h
+	jr nz, .got_address
+	set 4, h ; tiles below $80 are at $9000
+.got_address
+	ldh a, [hROMBank]
+	ld b, a
+	jmp Get2bpp
+
 PrepareFrontpic:
 	ld a, [wCurPartySpecies]
 	ld [wCurSpecies], a

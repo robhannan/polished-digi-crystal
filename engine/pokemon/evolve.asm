@@ -249,6 +249,7 @@ CheckEvolutionCondition:
 CheckHowToEvolve:
 	xor a
 	ld [wMonType], a
+	ld [wEvolutionPartnerCount], a
 	farcall CopyPkmnToTempMon
 
 	ld a, [wEvolutionOldSpecies]
