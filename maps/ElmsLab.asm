@@ -176,7 +176,7 @@ ElmEggHatchedScript:
 	jumpthisopenedtext
 
 	text "<PLAYER>? I thought the"
-	line "Egg hatched."
+	line "Digi-egg hatched."
 
 	para "Where is the #mon?"
 	done
@@ -1111,7 +1111,7 @@ ElmAfterTheftText1:
 
 ElmAfterTheftText2:
 	text "<PLAYER> handed the Mystery"
-	line "Egg to Prof.Elm."
+	line "Digi-egg to Prof.Elm."
 	done
 
 ElmAfterTheftText3:
@@ -1119,7 +1119,7 @@ ElmAfterTheftText3:
 	done
 
 ElmAfterTheftText4:
-	text "But… Is it a #mon Egg?"
+	text "But… Is it a Digi-egg?"
 
 	para "If it is, it is a great discovery!"
 	done
@@ -1172,7 +1172,8 @@ ElmAfterTheftText7:
 
 ElmStudyingEggText:
 	text "Elm: Don't give up! I'll write if I"
-	line "learn anything about that Egg!"
+	line "learn anything about that"
+	cont "Digi-egg!"
 	done
 
 ElmAideHasEggText:
@@ -1181,15 +1182,15 @@ ElmAideHasEggText:
 
 	para "He should have met you"
 
-	para "with the Egg at Violet City's"
-	line "#mon Center."
+	para "with the Digi-egg at Violet"
+	line "City's #mon Center."
 
 	para "You must have just missed him."
 	line "Try to catch him there."
 	done
 
 ElmWaitingEggHatchText:
-	text "Elm: Hey, has that Egg"
+	text "Elm: Hey, has that Digi-egg"
 	line "changed any?"
 	done
 
@@ -1204,8 +1205,9 @@ ShowElmDemiveemonText2:
 	done
 
 ShowElmDemiveemonText3:
-	text "The Egg hatched! So, #mon"
-	line "are born from Eggs…"
+	text "The Digi-egg hatched! So,"
+	line "#mon are born from"
+	cont "Digi-eggs…"
 
 	para "No, perhaps not all #mon are."
 

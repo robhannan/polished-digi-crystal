@@ -136,7 +136,7 @@ GenericTrainerSightseersLiandsu1:
 .SeenText:
 	text "Li: What came first?"
 
-	para "The #mon or the Egg?"
+	para "The #mon or the Digi-egg?"
 	done
 
 .BeatenText:
@@ -147,17 +147,18 @@ GenericTrainerSightseersLiandsu2:
 	generictrainer SIGHTSEERS, LIANDSU2, EVENT_BEAT_SIGHTSEERS_LI_AND_SU, .SeenText, .BeatenText
 
 	text "Su: Are there any #mon that"
-	line "don't come from Eggs?"
+	line "don't come from Digi-eggs?"
 	done
 
 .SeenText:
 	text "Su: What came first?"
 
-	para "The #mon or the Egg?"
+	para "The #mon or the Digi-egg?"
 	done
 
 .BeatenText:
-	text "Su: I think the Egg came first!"
+	text "Su: I think the Digi-egg came"
+	line "first!"
 	done
 
 LuckyIslandLuckyEgg:

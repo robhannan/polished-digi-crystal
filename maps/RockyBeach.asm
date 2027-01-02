@@ -118,8 +118,8 @@ GenericTrainerAromaLadyHeather:
 GenericTrainerBreederBrenda:
 	generictrainer BREEDER, BRENDA, EVENT_BEAT_BREEDER_BRENDA, .SeenText, .BeatenText
 
-	text "To hatch an Egg, you have to"
-	line "walk a lot."
+	text "To hatch a Digi-egg, you have"
+	line "to walk a lot."
 
 	para "Where better than sunny"
 	line "Shamouti?"

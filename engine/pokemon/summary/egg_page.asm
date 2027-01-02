@@ -93,7 +93,7 @@ INCLUDE "gfx/stats/egg_page.pal"
 	db "No. ???@"
 
 .EggString:
-	db "Egg@"
+	db "Digi-egg@"
 
 .OTString:
 	db "OT/ ?????@"
@@ -114,7 +114,7 @@ INCLUDE "gfx/stats/egg_page.pal"
 	next "It needs more time, though.@"
 
 .ALotMoreTimeString:
-	db   "This Egg needs a lot more"
+	db   "This Digi-egg needs a lot more"
 	next "time to hatch.@"
 
 .AnimateEgg:

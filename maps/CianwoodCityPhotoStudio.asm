@@ -63,7 +63,7 @@ CianwoodPhotoStudioFishingGuruScript:
 .EggPicture:
 	jumpthisopenedtext
 
-	text "An Egg? My talent is worth"
+	text "A Digi-egg? My talent is worth"
 	line "more…"
 	done
 

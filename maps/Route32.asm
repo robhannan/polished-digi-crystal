@@ -292,7 +292,7 @@ Route32LyraIntroducesHiddenGrottoesMainScript:
 	line "Hi there!"
 
 	para "Prof.Elm said his aide was"
-	line "delivering an Egg to you."
+	line "delivering a Digi-egg to you."
 	done
 
 .NoEggText:

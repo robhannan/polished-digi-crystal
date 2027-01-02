@@ -74,7 +74,7 @@ LyraPhoneNoNextMoveText:
 	prompt
 
 LyraPhoneNoEggMovesText:
-	text "Eggs don't learn moves!"
+	text "Digi-eggs don't learn moves!"
 	line "…Do they?"
 	prompt
 
@@ -144,7 +144,7 @@ LyraPhoneSpecialText_LyrasEgg:
 	line "at the Day-Care with Grandma"
 
 	para "and Grandpa, and they found"
-	line "an Egg!"
+	line "a Digi-egg!"
 
 	para "Isn't that neat?"
 
@@ -153,8 +153,9 @@ LyraPhoneSpecialText_LyrasEgg:
 
 	para "if you'd like to have it…"
 
-	para "That is… Anyway, I left the Egg"
-	line "at the Day-Care if you want it!"
+	para "That is… Anyway, I left the"
+	line "Digi-egg at the Day-Care if you"
+	cont "want it!"
 
 	para "I know you'll take good care of"
 	line "it, <PLAYER>."

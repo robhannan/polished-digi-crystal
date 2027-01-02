@@ -749,7 +749,7 @@ Special_HyperTrain:
 	done
 
 .TextCantTrainEgg:
-	text "An Egg? I get that"
+	text "A Digi-egg? I get that"
 	line "you're hyped to have it,"
 	cont "but I can't train it yet!"
 	prompt
@@ -1297,7 +1297,7 @@ GiftEggSentToPCText:
 	; The Egg was sent to <BOX>.
 	text_farend _EggSentToPCText
 String_Egg:
-	rawchar "Digiegg@"
+	rawchar "Digi-egg@"
 
 InitNickname:
 	push de

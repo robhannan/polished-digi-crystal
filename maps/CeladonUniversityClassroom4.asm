@@ -204,7 +204,7 @@ CeladonUniversityClassroom4Rich_boyScript:
 	para "that an Ability Cap can't change."
 
 	para "But! If a #mon holding an"
-	line "Ability Cap has an Egg,"
+	line "Ability Cap has a Digi-egg,"
 
 	para "its baby might have a"
 	line "hidden ability!"

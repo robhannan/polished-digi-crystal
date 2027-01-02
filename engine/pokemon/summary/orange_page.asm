@@ -138,7 +138,7 @@ INCLUDE "gfx/stats/orange_page.pal"
 	db " at @"
 
 .str_hatched
-	db " from an Egg@"
+	db " from a Digi-egg@"
 
 .str_traded
 	db " by trade@"

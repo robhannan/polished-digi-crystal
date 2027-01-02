@@ -137,7 +137,7 @@ BSODErrorStrings:
 .Rst0:             text "rst 00h@"
 .Rst38:            text "rst 38h@"
 .DivZero:          text "Division by zero@"
-.EggSpecies:       text "<PK><MN> species is Egg@"
+.EggSpecies:       text "<PK><MN> species is Digi-egg@"
 .ExecutingRAM:     text "Executing RAM@"
 .StackOverflow:    text "Stack overflow@"
 .StackUnderflow:   text "Stack underflow@"
