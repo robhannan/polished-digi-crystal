@@ -354,6 +354,8 @@ DEF BATTLEANIM_BASE_TILE EQU 7 * 7  ; Maximum size of a pokemon picture
 	const ANIM_OBJ_FISH_RED
 	const ANIM_OBJ_FISH_YELLOW
 	const ANIM_OBJ_FISH_BLUE
+	const ANIM_OBJ_FEATHER
+	const ANIM_OBJ_SHURIKEN
 DEF NUM_ANIM_OBJS EQU const_value
 
 ; DoBattleAnimFrame arguments (see engine/battle_anims/functions.asm)
@@ -721,6 +723,7 @@ DEF FIRST_DYNAMIC_FRAMESET EQU const_value
 	const BATTLEANIMFRAMESET_JAVELIN
 	const BATTLEANIMFRAMESET_GATE
 	const BATTLEANIMFRAMESET_FISH
+	const BATTLEANIMFRAMESET_SPINNING_FEATHER
 DEF NUM_BATTLEANIMFRAMESETS EQU const_value
 
 ; BattleAnimOAMData indexes (see data/battle_anims/oam.asm)
@@ -1159,6 +1162,8 @@ DEF NUM_ANIM_BGS EQU const_value - 1
 	const ANIM_GFX_JAVELIN
 	const ANIM_GFX_GATE
 	const ANIM_GFX_FISH
+	const ANIM_GFX_FEATHER
+	const ANIM_GFX_SHURIKEN
 	const ANIM_GFX_PLAYERHEAD
 	const ANIM_GFX_ENEMYFEET
 	const ANIM_GFX_POKE_BALL_BG

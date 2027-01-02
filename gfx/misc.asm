@@ -252,6 +252,8 @@ AnimObjArrowOfLightGFX:: INCBIN "gfx/battle_anims/arrow_of_light.2bpp.lzp"
 AnimObjJavelinGFX::      INCBIN "gfx/battle_anims/javelin.2bpp.lzp"
 AnimObjGateGFX::         INCBIN "gfx/battle_anims/gate.2bpp.lzp"
 AnimObjFishGFX::         INCBIN "gfx/battle_anims/fish.2bpp.lzp"
+AnimObjFeatherGFX::      INCBIN "gfx/battle_anims/feather.2bpp.lzp"
+AnimObjShurikenGFX::     INCBIN "gfx/battle_anims/shuriken.2bpp.lzp"
 AnimObjPokeBallBGGFX::   INCBIN "gfx/battle_balls/background.2bpp.lzp"
 
 

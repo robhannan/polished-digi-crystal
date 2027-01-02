@@ -289,34 +289,37 @@ DEF FIRST_SIGNATURE_ANIM EQU const_value
 	const ANIM_CELESTIAL_ARROW    ; $10f
 	const ANIM_EDENS_JAVELIN      ; $110
 	const ANIM_MARCHING_FISHES    ; $111
+	const ANIM_FEATHER_STRIKE     ; $112
+	const ANIM_DOUBLE_STARS       ; $113
+	const ANIM_GOLD_RUSH          ; $114
 
-	const ANIM_SLP                ; $112
-	const ANIM_BRN                ; $113
-	const ANIM_PSN                ; $114
-	const ANIM_SAP                ; $115
-	const ANIM_FRZ                ; $116
-	const ANIM_PAR                ; $117
-	const ANIM_IN_LOVE            ; $118
-	const ANIM_IN_SANDSTORM       ; $119
-	const ANIM_IN_HAIL            ; $11a
-	const ANIM_UNDER_CURSE        ; $11b
-	const ANIM_CONFUSED           ; $11c
-	const ANIM_STAT_UP            ; $11d
-	const ANIM_STAT_DOWN          ; $11e
-	const ANIM_SHARPEN            ; $11f
+	const ANIM_SLP                ; $115
+	const ANIM_BRN                ; $116
+	const ANIM_PSN                ; $117
+	const ANIM_SAP                ; $118
+	const ANIM_FRZ                ; $119
+	const ANIM_PAR                ; $11a
+	const ANIM_IN_LOVE            ; $11b
+	const ANIM_IN_SANDSTORM       ; $11c
+	const ANIM_IN_HAIL            ; $11d
+	const ANIM_UNDER_CURSE        ; $11e
+	const ANIM_CONFUSED           ; $11f
+	const ANIM_STAT_UP            ; $120
+	const ANIM_STAT_DOWN          ; $121
+	const ANIM_SHARPEN            ; $122
 
 	; These animations play no matter the battle animation settings
-	const ANIM_THROW_POKE_BALL    ; $120
-	const ANIM_SEND_OUT_MON       ; $121
-	const ANIM_RETURN_MON         ; $122
-	const ANIM_GHOST_TRANSFORM    ; $123
+	const ANIM_THROW_POKE_BALL    ; $123
+	const ANIM_SEND_OUT_MON       ; $124
+	const ANIM_RETURN_MON         ; $125
+	const ANIM_GHOST_TRANSFORM    ; $126
 
 	; Generic "hit" animations
-	const ANIM_MISS               ; $124
-	const ANIM_ENEMY_DAMAGE       ; $125
-	const ANIM_PLAYER_DAMAGE      ; $126
-	const ANIM_HIT_CONFUSION      ; $127
-	const ANIM_HELD_ITEM_TRIGGER  ; $128
+	const ANIM_MISS               ; $127
+	const ANIM_ENEMY_DAMAGE       ; $128
+	const ANIM_PLAYER_DAMAGE      ; $129
+	const ANIM_HIT_CONFUSION      ; $12a
+	const ANIM_HELD_ITEM_TRIGGER  ; $12b
 
 DEF ANIM_AFFECTION EQU ANIM_IN_LOVE ; just an alias for now
 DEF NUM_BATTLE_ANIMS EQU const_value - 1

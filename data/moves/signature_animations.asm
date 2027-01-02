@@ -335,6 +335,85 @@ BattleAnim_MarchingFishes:
 	anim_wait 24
 	anim_ret
 
+BattleAnim_FeatherStrike:
+; The feather flies at the target and comes back
+	anim_2gfx ANIM_GFX_FEATHER, ANIM_GFX_HIT
+	anim_sound 6, 2, SFX_RAZOR_WIND
+	anim_obj ANIM_OBJ_FEATHER, 88, 56, $1c
+	anim_wait 24
+	anim_sound 0, 1, SFX_CUT
+	anim_obj ANIM_OBJ_HIT_YFIX, 136, 56, $0
+	anim_wait 32
+	anim_ret
+
+BattleAnim_DoubleStars:
+; Two big shuriken
+	anim_2gfx ANIM_GFX_SHURIKEN, ANIM_GFX_HIT
+	anim_sound 6, 2, SFX_RAZOR_WIND
+	anim_obj ANIM_OBJ_SHURIKEN, 64, 92, $4
+	anim_wait 12
+	anim_sound 6, 2, SFX_RAZOR_WIND
+	anim_obj ANIM_OBJ_SHURIKEN, 56, 84, $4
+	anim_wait 8
+	anim_bgeffect ANIM_BG_SHAKE_SCREEN_X, $10, $2, $0
+	anim_sound 0, 1, SFX_CUT
+	anim_obj ANIM_OBJ_HIT_YFIX, 136, 60, $0
+	anim_wait 12
+	anim_sound 0, 1, SFX_CUT
+	anim_obj ANIM_OBJ_HIT_YFIX, 128, 48, $0
+	anim_wait 24
+	anim_ret
+
+BattleAnim_GoldRush:
+; Digs in like Dig, and comes up drilling
+	anim_2gfx ANIM_GFX_SAND, ANIM_GFX_HIT
+	anim_jumpif $0, .hit
+	anim_jumpif $2, .fail
+	anim_battlergfx_1row
+	anim_bgeffect ANIM_BG_BATTLEROBJ_2ROW, $0, $0, $0
+	anim_wait 6
+	anim_bgeffect ANIM_BG_DIG, $0, $1, $1
+	anim_obj ANIM_OBJ_DIG_PILE, 72, 104, $0
+.loop
+	anim_sound 0, 0, SFX_RAZOR_WIND
+	anim_obj ANIM_OBJ_DIG_SAND, 56, 104, $0
+	anim_wait 16
+	anim_loop 6, .loop
+	anim_wait 32
+	anim_bgeffect ANIM_BG_HIDE_MON, $0, $1, $0
+	anim_wait 8
+	anim_incbgeffect ANIM_BG_DIG
+	anim_wait 1
+	anim_bgeffect ANIM_BG_SHOW_MON, $0, $0, $0
+	anim_wait 5
+	anim_incobj 1
+	anim_wait 1
+	anim_ret
+
+.hit
+	anim_bgeffect ANIM_BG_SHAKE_SCREEN_X, $48, $2, $0
+.loop2
+	anim_sound 0, 1, SFX_HORN_ATTACK
+	anim_obj ANIM_OBJ_HIT_SMALL_YFIX, 128, 64, $0
+	anim_wait 4
+	anim_sound 0, 1, SFX_HORN_ATTACK
+	anim_obj ANIM_OBJ_HIT_SMALL_YFIX, 144, 56, $0
+	anim_wait 4
+	anim_sound 0, 1, SFX_HORN_ATTACK
+	anim_obj ANIM_OBJ_HIT_SMALL_YFIX, 128, 48, $0
+	anim_wait 4
+	anim_sound 0, 1, SFX_HORN_ATTACK
+	anim_obj ANIM_OBJ_HIT_SMALL_YFIX, 144, 40, $0
+	anim_wait 4
+	anim_loop 3, .loop2
+	anim_sound 0, 1, SFX_MEGA_PUNCH
+	anim_obj ANIM_OBJ_HIT_BIG_YFIX, 136, 52, $0
+	anim_wait 24
+.fail
+	anim_bgeffect ANIM_BG_ENTER_MON, $0, $1, $0
+	anim_wait 32
+	anim_ret
+
 BattleAnimSub_HolyBurst:
 	anim_sound 0, 1, SFX_METRONOME
 	anim_obj ANIM_OBJ_SHRINKING_GLOW_YFIX, 136, 52, $0

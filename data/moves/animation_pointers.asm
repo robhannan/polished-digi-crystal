@@ -285,6 +285,9 @@ endc
 	fardw BattleAnim_CelestialArrow
 	fardw BattleAnim_EdensJavelin
 	fardw BattleAnim_MarchingFishes
+	fardw BattleAnim_FeatherStrike
+	fardw BattleAnim_DoubleStars
+	fardw BattleAnim_GoldRush
 	farbank "Battle Animations"
 	assert_table_length ANIM_SLP
 	fardw BattleAnim_Slp

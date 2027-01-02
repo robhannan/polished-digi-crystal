@@ -70,4 +70,41 @@ SignatureMoves:
 	signature_move OPHANIMON,  EXTRASENSORY, ANIM_EDENS_JAVELIN,   "Eden's Javelin"
 	signature_move HOLYDRAMON, DRAGON_PULSE, SACRED_FIRE,          "Holy Flame"
 
+	; Veemon's line
+	signature_move VEEMON,     TACKLE,       HEADBUTT,             "Vee Headbutt"
+	signature_move EXVEEMON,   DRAGONBREATH, HYPER_BEAM,           "Vee Laser"
+	signature_move VEEDRAMON,  DRAGONBREATH, FLAMETHROWER,         "V-Nova Blast"
+	signature_move AEROVDRMON, DRAGON_PULSE, AIR_SLASH,            "V-Wing Blade"
+	signature_move UVEEDRAMON, DRAGON_CLAW,  DRAGON_CLAW,          "Victory Sword"
+	signature_move FLAMEDRMON, FIRE_PUNCH,   FIRE_PUNCH,           "Flaming Fist"
+	signature_move RAIDRAMON,  THUNDERBOLT,  THUNDERBOLT,          "Barrage Jack"
+	signature_move MAGNAMON,   FLASH_CANNON, EXPLOSION,            "Magna Explosion"
+
+	; Wormmon's line
+	signature_move WORMMON,    BUG_BITE,     STRING_SHOT,          "Silk Thread"
+	signature_move STINGMON,   POISON_JAB,   POISON_JAB,           "Spiking Strike"
+	signature_move SHADRAMON,  FIRE_PUNCH,   FLAMETHROWER,         "Flare Buster"
+	signature_move DINOBEEMON, X_SCISSOR,    X_SCISSOR,            "Hell Masquerade"
+	signature_move PAILDRAMON, DRAGON_PULSE, FLASH_CANNON,         "Desperado Blaster"
+	signature_move IMPDRMONDM, DRAGON_PULSE, HYPER_BEAM,           "Positron Laser"
+	signature_move IMPDRMONFM, DRAGON_PULSE, HYPER_BEAM,           "Giga Crusher"
+
+	; Hawkmon's line
+	signature_move HAWKMON,    AERIAL_ACE,   ANIM_FEATHER_STRIKE,  "Feather Strike"
+	signature_move AQUILAMON,  WING_ATTACK,  MEGAHORN,             "Grand Horn"
+	signature_move HALSEMON,   AIR_SLASH,    HURRICANE,            "Tempest Wing"
+	signature_move SHURIMON,   NIGHT_SLASH,  ANIM_DOUBLE_STARS,    "Double Stars"
+	signature_move SILPHYMON,  AIR_SLASH,    AEROBLAST,            "Dual Sonic"
+	signature_move VALKYRIMON, AIR_SLASH,    AIR_SLASH,            "Fenrir Sword"
+
+	; Armadillomon's line
+	signature_move ARMDILOMON, RAPID_SPIN,   ROLLOUT,              "Diamond Shell"
+	signature_move ANKYLOMON,  BULLDOZE,     BODY_SLAM,            "Megaton Press"
+	signature_move DIGMON,     DIG,          ANIM_GOLD_RUSH,       "Gold Rush"
+	signature_move SHAKKOUMON, EARTH_POWER,  ROCK_THROW,           "Clay Bomb"
+
+	; Patamon's and Salamon's Armor forms
+	signature_move PEGASUSMON, SWIFT,        SWIFT,                "Star Shower"
+	signature_move NEFERTIMON, EXTRASENSORY, PSYBEAM,              "Cat's Eye Beam"
+
 	db 0 ; end

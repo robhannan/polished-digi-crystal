@@ -1,6 +1,6 @@
 # Planned signature moves
 
-None of these are in the game yet. Those that are, such as the Digimon Adventure partners, are in `data/moves/signature_moves.asm` and not listed here.
+None of these are in the game yet. Those that are, such as the partners of Digimon Adventure and Adventure 02, are in `data/moves/signature_moves.asm` and not listed here.
 
 - **Signature** names come from the dub names on [Wikimon](https://wikimon.net), except for the three marked below and WarPorymon's, which is made up.
 - **Base move** decides type, power, effect and PP, as on the standard version. Learnsets don't change, apart from Tentomon's Spark, which moved from level 13 to 14.
@@ -18,38 +18,6 @@ None of these are in the game yet. Those that are, such as the Digimon Adventure
 - **Fresh and In-Training Digimon** have none. Nearly all of them blow bubbles, and few have a move that fits.
 
 ## Map
-
-### Digimon Adventure 02 partners
-
-| Digimon | Signature | Base move | What it is | When you get it | Animation |
-|---|---|---|---|---|---|
-| Veemon | Vee Headbutt | Tackle | Normal, physical, 40 | Kept from DemiVeemon | Headbutt |
-| ExVeemon | Vee Laser | DragonBreath | Dragon, special, 60 | Kept from Veemon | Hyper Beam |
-| Veedramon | V-Nova Blast | DragonBreath | Dragon, special, 60 | Kept from Veemon | Flamethrower |
-| Aeroveedramon | V-Wing Blade | Dragon Pulse | Dragon, special, 85 | Level 44 | Air Slash |
-| Ulforceveedramon | Victory Sword | Dragon Claw | Dragon, physical, 80 | On digivolving | same |
-| Flamedramon | Flaming Fist | Fire Punch | Fire, physical, 75 | On digivolving | same |
-| Raidramon | Barrage Jack | Thunderbolt | Electric, special, 90 | On digivolving | same |
-| Magnamon | Magna Explosion | Flash Cannon | Steel, special, 80 | On digivolving | Explosion |
-| Wormmon | Silk Thread | Bug Bite | Bug, physical, 60 | Kept from Minomon | String Shot |
-| Stingmon | Spiking Strike | Poison Jab | Poison, physical, 80 | Kept from Fanbeemon, or level 32 | same |
-| Shadramon | Flare Buster | Fire Punch | Fire, physical, 75 | On digivolving | Flamethrower |
-| Dinobeemon | Hell Masquerade | X-Scissor | Bug, physical, 80 | On digivolving | same |
-| Paildramon | Desperado Blaster | Dragon Pulse | Dragon, special, 85 | Level 44 | Flash Cannon |
-| Imperialdramon DM | Positron Laser | Dragon Pulse | Dragon, special, 85 | Kept from Paildramon | Hyper Beam |
-| Imperialdramon FM | Giga Crusher | Dragon Pulse | Dragon, special, 85 | Kept from Imperialdramon DM | Hyper Beam |
-| Hawkmon | Feather Strike | Aerial Ace | Flying, physical, 60 | Kept from Poromon, or level 17 | Razor Leaf |
-| Aquilamon | Grand Horn | Wing Attack | Flying, physical, 60 | On digivolving | Brave Bird |
-| Halsemon | Tempest Wing | Air Slash | Flying, special, 75 | Level 32 | Hurricane |
-| Shurimon | Double Stars | Night Slash | Dark, physical, 70 | On digivolving | Razor Leaf |
-| Silphymon | Dual Sonic | Air Slash | Flying, special, 75 | On digivolving | Aeroblast |
-| Valkyriemon | Fenrir Sword | Air Slash | Flying, special, 75 | On digivolving | same |
-| Armadillomon | Diamond Shell | Rapid Spin | Normal, physical, 50 | Level 17 | Rollout |
-| Ankylomon | Megaton Press | Bulldoze | Ground, physical, 60 | On digivolving | Body Slam |
-| Digmon | Gold Rush | Dig | Ground, physical, 90 | On digivolving | Drill Peck |
-| Shakkoumon | Clay Bomb | Earth Power | Ground, special, 90 | On digivolving | Rock Throw |
-| Pegasusmon | Star Shower | Swift | Normal, special, 60 | Kept from Patamon, Kudamon | same |
-| Nefertimon | Cat's Eye Beam | Extrasensory | Psychic, special, 80 | On digivolving | Psybeam |
 
 ### Digimon Tamers
 

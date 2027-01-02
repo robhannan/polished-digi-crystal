@@ -256,6 +256,7 @@ BattleAnimFrameData:
 	dw .Frameset_Javelin                ; BATTLEANIMFRAMESET_JAVELIN
 	dw .Frameset_Gate                   ; BATTLEANIMFRAMESET_GATE
 	dw .Frameset_Fish                   ; BATTLEANIMFRAMESET_FISH
+	dw .Frameset_SpinningFeather         ; BATTLEANIMFRAMESET_SPINNING_FEATHER
 	assert_table_length NUM_BATTLEANIMFRAMESETS
 
 ; OAM index (see battle/objects/oam.asm), flip flags / duration
@@ -1777,4 +1778,15 @@ BattleAnimFrameData:
 .Frameset_Fish:
 	battleoamframe BATTLEANIMOAMSET_1B,  4
 	battleoamframe BATTLEANIMOAMSET_21,  4
+	battleoamrestart
+
+.Frameset_SpinningFeather:
+	battleoamframe BATTLEANIMOAMSET_1B,  2
+	battleoamframe BATTLEANIMOAMSET_21,  2
+	battleoamframe BATTLEANIMOAMSET_7F,  2
+	battleoamframe BATTLEANIMOAMSET_21,  2, B_OAM_XFLIP
+	battleoamframe BATTLEANIMOAMSET_1B,  2, B_OAM_XFLIP
+	battleoamframe BATTLEANIMOAMSET_21,  2, B_OAM_XFLIP, B_OAM_YFLIP
+	battleoamframe BATTLEANIMOAMSET_7F,  2, B_OAM_YFLIP
+	battleoamframe BATTLEANIMOAMSET_21,  2, B_OAM_YFLIP
 	battleoamrestart
