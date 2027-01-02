@@ -368,6 +368,10 @@ DEF BATTLEANIM_BASE_TILE EQU 7 * 7  ; Maximum size of a pokemon picture
 	const ANIM_OBJ_BONE_MISSILE
 	const ANIM_OBJ_BONE_MISSILE_EYE
 	const ANIM_OBJ_SCYTHE
+	const ANIM_OBJ_LION
+	const ANIM_OBJ_DARK_FIST
+	const ANIM_OBJ_CHERRY_BOMB
+	const ANIM_OBJ_POOP
 DEF NUM_ANIM_OBJS EQU const_value
 
 ; DoBattleAnimFrame arguments (see engine/battle_anims/functions.asm)
@@ -1190,6 +1194,10 @@ DEF NUM_ANIM_BGS EQU const_value - 1
 	const ANIM_GFX_BAT
 	const ANIM_GFX_BONE_MISSILE
 	const ANIM_GFX_SCYTHE
+	const ANIM_GFX_LION
+	const ANIM_GFX_DARK_FIST
+	const ANIM_GFX_CHERRY_BOMB
+	const ANIM_GFX_POOP
 	const ANIM_GFX_PLAYERHEAD
 	const ANIM_GFX_ENEMYFEET
 	const ANIM_GFX_POKE_BALL_BG

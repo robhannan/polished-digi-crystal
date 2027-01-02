@@ -750,6 +750,255 @@ BattleAnim_DarknessZone:
 	anim_wait 24
 	anim_ret
 
+BattleAnim_ElectricThread:
+; Silk, which then carries a shock
+	anim_2gfx ANIM_GFX_WEB, ANIM_GFX_LIGHTNING
+	anim_bgeffect ANIM_BG_CYCLE_OBPALS_GRAY_AND_YELLOW, $0, $2, $0
+	anim_sound 6, 2, SFX_MENU
+	anim_obj ANIM_OBJ_STRING_SHOT, 64, 80, $0
+	anim_wait 4
+	anim_obj ANIM_OBJ_STRING_SHOT, 132, 48, $1
+	anim_wait 4
+	anim_sound 6, 2, SFX_MENU
+	anim_obj ANIM_OBJ_STRING_SHOT, 64, 88, $0
+	anim_wait 4
+	anim_obj ANIM_OBJ_STRING_SHOT, 132, 64, $1
+	anim_wait 44
+	anim_bgeffect ANIM_BG_FLASH_INVERTED, $0, $4, $4
+	anim_sound 0, 1, SFX_THUNDERSHOCK
+	anim_obj ANIM_OBJ_SPARKS_CIRCLE_BIG, 136, 56, $0
+	anim_wait 72
+	anim_ret
+
+BattleAnim_DuoScissor:
+; Two pairs of scissors, one after the other
+	anim_1gfx ANIM_GFX_CUT
+	anim_sound 0, 1, SFX_CUT
+	anim_bgeffect ANIM_BG_SHAKE_SCREEN_X, $30, $2, $0
+	anim_obj ANIM_OBJ_CUT_LONG_DOWN_LEFT, 142, 36, $0
+	anim_obj ANIM_OBJ_CUT_LONG_DOWN_RIGHT, 110, 36, $0
+	anim_wait 20
+	anim_sound 0, 1, SFX_CUT
+	anim_obj ANIM_OBJ_CUT_LONG_DOWN_LEFT, 160, 44, $0
+	anim_obj ANIM_OBJ_CUT_LONG_DOWN_RIGHT, 128, 44, $0
+	anim_wait 40
+	anim_ret
+
+BattleAnim_DimensionScissor:
+; Cuts through space itself
+	anim_setobjpal PAL_BATTLE_OB_GRAY, PAL_BTLCUSTOM_PURPLE
+	anim_1gfx ANIM_GFX_CUT
+	anim_bgp $1b
+	anim_sound 0, 1, SFX_SPITE
+	anim_wait 16
+.loop
+	anim_sound 0, 1, SFX_RAZOR_WIND
+	anim_obj ANIM_OBJ_CUT_LONG_DOWN_LEFT, 142, 36, $0
+	anim_obj ANIM_OBJ_CUT_LONG_DOWN_RIGHT, 110, 36, $0
+	anim_wait 8
+	anim_sound 0, 1, SFX_RAZOR_WIND
+	anim_obj ANIM_OBJ_CUT_LONG_DOWN_LEFT, 160, 44, $0
+	anim_obj ANIM_OBJ_CUT_LONG_DOWN_RIGHT, 128, 44, $0
+	anim_wait 24
+	anim_loop 2, .loop
+	anim_bgeffect ANIM_BG_FLASH_INVERTED, $0, $4, $6
+	anim_bgeffect ANIM_BG_SHAKE_SCREEN_X, $28, $4, $0
+	anim_sound 0, 1, SFX_CUT
+	anim_obj ANIM_OBJ_CUT_LONG_DOWN_LEFT, 150, 40, $0
+	anim_obj ANIM_OBJ_CUT_LONG_DOWN_RIGHT, 118, 40, $0
+	anim_wait 48
+	anim_ret
+
+BattleAnim_DarkSideAttack:
+; Missiles in the dark
+	anim_setobjpal PAL_BATTLE_OB_GRAY, PAL_BTLCUSTOM_PURPLE
+	anim_setobjpal PAL_BATTLE_OB_RED, PAL_BTLCUSTOM_PURPLE
+	anim_2gfx ANIM_GFX_MISSILE, ANIM_GFX_EXPLOSION
+	anim_bgp $1b
+.loop
+	anim_sound 6, 2, SFX_RAZOR_WIND
+	anim_obj ANIM_OBJ_MISSILE, 64, 76, $4
+	anim_obj ANIM_OBJ_MISSILE, 56, 104, $4
+	anim_wait 16
+	anim_loop 2, .loop
+	anim_bgeffect ANIM_BG_SHAKE_SCREEN_X, $48, $4, $0
+	anim_call BattleAnimSub_Explosions
+	anim_call BattleAnimSub_Explosions
+	anim_wait 24
+	anim_ret
+
+BattleAnim_BeastKingsFist:
+; The spirit of a roaring lion, thrown with a punch
+	anim_setobjpal PAL_BATTLE_OB_YELLOW, PAL_BTLCUSTOM_FIRE
+	anim_3gfx ANIM_GFX_LION, ANIM_GFX_FIRE, ANIM_GFX_HIT
+	anim_bgp $1b
+	anim_sound 0, 1, SFX_OUTRAGE
+	anim_obj ANIM_OBJ_LION, 60, 88, $0
+	anim_wait 40
+	anim_clearobjs
+	anim_sound 0, 1, SFX_MEGA_PUNCH
+	anim_obj ANIM_OBJ_LION, 60, 88, $4
+	anim_wait 20
+	anim_bgeffect ANIM_BG_SHAKE_SCREEN_X, $28, $4, $0
+	anim_sound 0, 1, SFX_EMBER
+	anim_obj ANIM_OBJ_HIT_BIG_YFIX, 136, 52, $0
+	anim_call BattleAnimSub_FlameBurst
+	anim_wait 40
+	anim_ret
+
+BattleAnim_PummelWhack:
+; A fist of dark energy
+	anim_setobjpal PAL_BATTLE_OB_GRAY, PAL_BTLCUSTOM_PURPLE
+	anim_2gfx ANIM_GFX_DARK_FIST, ANIM_GFX_HIT
+	anim_bgp $1b
+	anim_sound 0, 1, SFX_CURSE
+	anim_obj ANIM_OBJ_DARK_FIST, 60, 88, $0
+	anim_wait 32
+	anim_clearobjs
+	anim_sound 6, 2, SFX_COMET_PUNCH
+	anim_obj ANIM_OBJ_DARK_FIST, 60, 88, $6
+	anim_wait 14
+	anim_bgeffect ANIM_BG_SHAKE_SCREEN_X, $28, $4, $0
+	anim_sound 0, 1, SFX_MEGA_PUNCH
+	anim_obj ANIM_OBJ_HIT_BIG_YFIX, 136, 52, $0
+	anim_wait 8
+	anim_sound 0, 1, SFX_MEGA_PUNCH
+	anim_obj ANIM_OBJ_HIT_YFIX, 124, 62, $0
+	anim_wait 32
+	anim_ret
+
+BattleAnim_CherryBomb:
+; Throws cherries which explode
+	anim_3gfx ANIM_GFX_CHERRY_BOMB, ANIM_GFX_EXPLOSION, ANIM_GFX_SMOKE
+.loop
+	anim_sound 16, 2, SFX_VINE_WHIP
+	anim_obj ANIM_OBJ_CHERRY_BOMB, 56, 80, $20
+	anim_wait 10
+	anim_loop 3, .loop
+	anim_wait 10
+	anim_bgeffect ANIM_BG_SHAKE_SCREEN_X, $30, $2, $0
+	anim_call BattleAnimSub_Explosions
+	anim_call BattleAnimSub_Explosions
+	anim_wait 24
+	anim_ret
+
+BattleAnim_RockPunch:
+; Three punches, which make pieces of rock fly off
+	anim_2gfx ANIM_GFX_ROCKS, ANIM_GFX_HIT
+	anim_bgeffect ANIM_BG_SHAKE_SCREEN_X, $30, $2, $0
+.loop
+	anim_sound 0, 1, SFX_MEGA_PUNCH
+	anim_obj ANIM_OBJ_PUNCH, 136, 52, $0
+	anim_wait 6
+	anim_sound 0, 1, SFX_STRENGTH
+	anim_obj ANIM_OBJ_HIT_YFIX, 136, 52, $0
+	anim_obj ANIM_OBJ_ROCK_SMASH, 136, 64, $5c
+	anim_obj ANIM_OBJ_ROCK_SMASH, 136, 64, $e8
+	anim_wait 14
+	anim_loop 3, .loop
+	anim_wait 32
+	anim_ret
+
+BattleAnim_GatlingAttack:
+; A hail of bullets
+	anim_2gfx ANIM_GFX_GLOW, ANIM_GFX_HIT
+	anim_bgeffect ANIM_BG_SHAKE_SCREEN_X, $48, $1, $0
+.loop
+	anim_sound 6, 2, SFX_VICEGRIP
+	anim_obj ANIM_OBJ_FLASH_CANNON, 64, 84, $4
+	anim_wait 4
+	anim_obj ANIM_OBJ_FLASH_CANNON, 64, 90, $4
+	anim_wait 4
+	anim_obj ANIM_OBJ_HIT_SMALL_YFIX, 128, 56, $0
+	anim_sound 0, 1, SFX_VICEGRIP
+	anim_obj ANIM_OBJ_FLASH_CANNON, 64, 87, $4
+	anim_wait 4
+	anim_obj ANIM_OBJ_HIT_SMALL_YFIX, 144, 48, $0
+	anim_loop 6, .loop
+	anim_wait 24
+	anim_ret
+
+BattleAnim_PoopToss:
+; Exactly that
+	anim_2gfx ANIM_GFX_POOP, ANIM_GFX_HIT
+.loop
+	anim_sound 6, 2, SFX_SLUDGE_BOMB
+	anim_obj ANIM_OBJ_POOP, 56, 88, $18
+	anim_wait 30
+	anim_sound 0, 1, SFX_TOXIC
+	anim_obj ANIM_OBJ_HIT_SMALL_YFIX, 136, 52, $0
+	anim_bgeffect ANIM_BG_SHAKE_SCREEN_X, $8, $2, $0
+	anim_loop 3, .loop
+	anim_wait 24
+	anim_ret
+
+BattleAnim_OxygenTorpedo:
+; Two torpedoes, which burst into bubbles
+	anim_setobjpal PAL_BATTLE_OB_GRAY, PAL_BTLCUSTOM_WATER
+	anim_2gfx ANIM_GFX_MISSILE, ANIM_GFX_BUBBLE
+.loop
+	anim_sound 6, 2, SFX_BUBBLE_BEAM
+	anim_obj ANIM_OBJ_MISSILE, 64, 84, $4
+	anim_wait 10
+	anim_loop 2, .loop
+	anim_wait 10
+	anim_bgeffect ANIM_BG_SHAKE_SCREEN_X, $28, $4, $0
+	anim_sound 0, 1, SFX_EGG_BOMB
+	anim_obj ANIM_OBJ_BUBBLE_SPLASH, 136, 64, $28
+	anim_obj ANIM_OBJ_BUBBLE_SPLASH, 136, 64, $5c
+	anim_obj ANIM_OBJ_BUBBLE_SPLASH, 136, 64, $10
+	anim_obj ANIM_OBJ_BUBBLE_SPLASH, 136, 64, $e8
+	anim_obj ANIM_OBJ_BUBBLE_SPLASH, 136, 64, $9c
+	anim_obj ANIM_OBJ_BUBBLE_SPLASH, 136, 64, $d0
+	anim_wait 48
+	anim_ret
+
+BattleAnim_TerraTriAttack:
+; Tri Attack with three triangles, which explode
+	anim_setobjpal PAL_BATTLE_OB_GRAY, PAL_BTLCUSTOM_FIRE
+	anim_setobjpal PAL_BATTLE_OB_RED, PAL_BTLCUSTOM_FIRE
+	anim_3gfx ANIM_GFX_TRIANGLE, ANIM_GFX_EXPLOSION, ANIM_GFX_LIGHTNING
+	anim_bgp $1b
+	anim_sound 0, 1, SFX_THIEF_2
+	anim_obj ANIM_OBJ_SPINNING_TRIANGLE, 48, 72, $0
+	anim_wait 12
+	anim_sound 0, 1, SFX_THIEF_2
+	anim_obj ANIM_OBJ_SPINNING_TRIANGLE, 28, 104, $0
+	anim_wait 12
+	anim_sound 0, 1, SFX_THIEF_2
+	anim_obj ANIM_OBJ_SPINNING_TRIANGLE, 68, 104, $0
+.loop
+	anim_setobjpal PAL_BATTLE_OB_GRAY, PAL_BTLCUSTOM_ICE
+	anim_wait 6
+	anim_setobjpal PAL_BATTLE_OB_GRAY, PAL_BTLCUSTOM_YELLOW
+	anim_wait 6
+	anim_setobjpal PAL_BATTLE_OB_GRAY, PAL_BTLCUSTOM_FIRE
+	anim_wait 6
+	anim_loop 2, .loop
+	anim_clearobjs
+	anim_bgeffect ANIM_BG_SHAKE_SCREEN_X, $30, $2, $0
+	anim_sound 0, 1, SFX_HYDRO_PUMP
+	anim_obj ANIM_OBJ_SHOOTING_TRIANGLE, 48, 72, $4
+	anim_setobjpal PAL_BATTLE_OB_GRAY, PAL_BTLCUSTOM_ICE
+	anim_wait 8
+	anim_sound 0, 1, SFX_HYDRO_PUMP
+	anim_obj ANIM_OBJ_SHOOTING_TRIANGLE, 44, 104, $4
+	anim_setobjpal PAL_BATTLE_OB_GRAY, PAL_BTLCUSTOM_YELLOW
+	anim_wait 8
+	anim_sound 0, 1, SFX_HYDRO_PUMP
+	anim_obj ANIM_OBJ_SHOOTING_TRIANGLE, 68, 96, $4
+	anim_setobjpal PAL_BATTLE_OB_GRAY, PAL_BTLCUSTOM_FIRE
+	anim_wait 24
+	anim_bgeffect ANIM_BG_FLASH_INVERTED, $0, $8, $4
+	anim_bgeffect ANIM_BG_SHAKE_SCREEN_X, $48, $4, $0
+	anim_sound 0, 1, SFX_THUNDER
+	anim_obj ANIM_OBJ_SPARKS_CIRCLE_BIG, 136, 56, $0
+	anim_call BattleAnimSub_Explosions
+	anim_call BattleAnimSub_Explosions
+	anim_call BattleAnimSub_Explosions
+	anim_wait 24
+	anim_ret
+
 BattleAnimSub_Explosions:
 	anim_sound 0, 1, SFX_EGG_BOMB
 	anim_obj ANIM_OBJ_EXPLOSION1, 120, 40, $0
