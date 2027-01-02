@@ -1644,7 +1644,6 @@ PlaceNarrowListName::
 	pop bc
 	pop hl
 	jmp PlaceNarrowCells
-	jmp PlaceNarrowCellsInBank1
 
 .MoveToFront:
 ; Put entry deb first, and the c bytes before the one that ends at hl after it.

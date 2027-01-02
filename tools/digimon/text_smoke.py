@@ -22,6 +22,7 @@ Needs Pillow and PyBoy, and the .sym file next to the ROM.
 """
 
 import argparse
+import copy
 import functools
 import io
 import os
@@ -309,7 +310,7 @@ class Smoke(Game):
 
 	def start_new_game(self):
 		self.fonts, self.record = Fonts(self), Record()
-		self.cells, self.drawing, self.names = {}, None, {}
+		self.cells, self.drawing, self.cell_position, self.names = {}, None, None, {}
 		self.wrong_cells, self.rows, self.blanks, self.old_sprites = {}, [], [], []
 		self.on_card = False  # the trainer card has another border in the same tiles
 		self.on_pc = False  # Bill's PC has pictures in the tiles of blanks
@@ -842,10 +843,13 @@ class Smoke(Game):
 		"""The screen without sprites, taken on the side so the game never notices."""
 		state = io.BytesIO()
 		self.boy.save_state(state)
+		# A string can be half drawn at this point, so what is known about it has to be the same too.
+		known = dict(self.cells), copy.deepcopy(self.drawing), self.cell_position
 		self.boy.memory[0xff40] &= ~2
 		self.boy.tick(1, True)
 		pixels = self.boy.screen.ndarray[:, :, :3].copy()
 		self.load(state)
+		self.cells, self.drawing, self.cell_position = known
 		return pixels
 
 	def map_looks(self):
@@ -3800,8 +3804,242 @@ def box_moves(game):
 	return 'Held Mail must be removed first.', 'Really release Wargreymon?', 'released outside. Bye, Wargreymon!'
 
 
+def narrow_rows(game):
+	"""The narrow text on each row in any colors, which are often light on dark, without the sprites."""
+	pixels, rows = game.still_map(), []
+	drawn = {tile for (bank, first), (width, *_) in game.cells.items() if not bank for tile in range(first, first + width)}
+	for row in range(18):
+		tiles, attrs = game.visible(row)
+		start, words = None, []
+		for col in range(SCREEN_COLS + 1):
+			# One of the blank tiles can also be a letter, if it isn't beside another.
+			narrow = col < SCREEN_COLS and (attrs[col] & 8 or tiles[col] in drawn) and tiles[col] != SPACE and tiles[col:col + 2] != [BLANKS[1]] * 2
+			if start is not None and (not narrow or tiles[col] != tiles[start] + col - start):
+				words.append(read_any(game, row * 8, start * 8, (col - start) * 8, pixels) or UNKNOWN)
+				start = None
+			if narrow and start is None:
+				start = col
+		rows.append(words)
+	return rows
+
+
+def expect_rows(game, label, wanted):
+	"""These narrow strings have to be on these rows."""
+	game.snap(label)
+	rows = narrow_rows(game)
+	for row, *words in wanted:
+		if any(word not in rows[row] for word in words):
+			game.record.error('wrong text', f'{label}: {rows[row]} instead of {words} on row {row}', game.boy.screen.image)
+
+
+def small_boxes(game):
+	"""Labels beside floors, money, coins, and items, and the small menus on some maps."""
+	question = ('writetext', game.text(('text', 'Which one?'), 'done'))
+	def leave(button='a'):
+		game.mash(game.ended, button=button)
+		game.tick(30)
+	game.add('NYOKOMON', 12, ['GROWL'])
+
+	# The elevator of a department store
+	game.go('CELADON_DEPT_STORE_ELEVATOR', 1, 3)
+	bank, where = game.sym['CeladonDeptStoreElevatorButton.Floors']
+	game.poke('wBackupMapGroup', *MAPS['CELADON_DEPT_STORE_3F'][:2])
+	floors = game.write(list(game.boy.memory[bank, where:where + 40]))
+	game.script('opentext', ('elevator', floors), 'closetext')
+	game.wait(lambda: game.cursor_at('1F'), what='the floors')
+	game.tick(20)
+	expect_rows(game, 'the elevator', [(2, 'Now on:', '1F'), (4, '3F', '2F')])
+	for i in range(2, 6):
+		game.press('down', after=10)
+		if not game.cursor_at(f'{i}F'):
+			game.record.error('missing', f'{i}F in {game.screen_text()[:6]}', game.boy.screen.image)
+	game.press('down', after=10)
+	expect_rows(game, 'the last floors', [(2, 'Now on:', '3F'), (4, '3F', '4F'), (6, '5F'), (8, 'Cancel')])
+	game.press('b')
+	leave()
+
+	# Money and coins
+	game.poke('wCoins', 20, 2)
+	game.poke('wMoney', 0, 11, 184)
+	for place, x, y in ('CELADON_GAME_CORNER', 5, 8), ('GOLDENROD_CITY', 10, 20):
+		game.go(place, x, y)
+		for special, rows, patterns in (('Special_DisplayMoneyAndCoinBalance', [(1, 'Money'), (3, 'Coin')], ['^│?.*Money +¥3000', 'Coin +5122']),
+				('Special_DisplayCoinCaseBalance', [(0, 'Coin')], ['5122'])):
+			game.script('opentext', game.special(special), question, 'promptbutton', 'closetext')
+			game.mash('Which one?')
+			game.tick(20)
+			expect_rows(game, f'{place.lower()} {special[15:]}', rows)
+			game.check_rows(patterns)
+			leave()
+
+	# Mom's savings
+	game.go('PLAYERS_HOUSE_1F', 5, 5)
+	game.poke('wMomsMoney', 1, 2, 3)
+	game.poke('wMomSavingMoney', 0x81)
+	for entry, label in ('Get', 'Withdraw'), ('Save', 'Deposit'):
+		game.script('opentext', game.special('Special_BankOfMom'), 'closetext')
+		game.mash(lambda: game.cursor_at('Get'), what="Mom's menu")
+		game.choose(entry)
+		game.mash(lambda: any(words[:1] == ['Saved'] for words in narrow_rows(game)[2:3]), what='the savings')
+		game.tick(20)
+		expect_rows(game, label, [(2, 'Saved'), (4, 'Held'), (6, label)])
+		game.check_rows(['Saved +¥66051', 'Held +¥3000', f'{label} +¥0'])
+		leave('b')
+
+	# Someone who buys items, with the longest name
+	game.fill('Items', ('REPEL', 12))
+	game.poke('wCurItem', ITEMS['REPEL'])
+	game.names['Repel'] = 'KingHerakles Powder'
+	game.go('DIGLETTS_CAVE', 17, 31)
+	game.script('opentext', game.special('ItemManiac_SelectQuantity'), 'closetext')
+	game.mash(lambda: any(['×01' in row for row in game.screen_text()[:12]]), what='the count')
+	game.tick(20)
+	expect_rows(game, 'an item to sell', [(10, game.names['Repel'])])
+	game.press('up', 'up')
+	expect_rows(game, 'three to sell', [(10, game.names['Repel'])])
+	game.check_rows(['×03'])
+	game.press('b')
+	leave('b')
+
+	# The blackboard, which has to be in the same bank as the script
+	game.go('EARLS_POKEMON_ACADEMY', 3, 8)
+	bank, where = game.sym['AcademyBlackboard.MenuHeader']
+	free = game.free
+	if where < free + 0x100:
+		raise Failure('the blackboard is where the script goes')
+	game.boy.memory[game.bank, where:where + 0x80] = list(game.boy.memory[bank, where:where + 0x80])
+	game.script('opentext', question, ('loadmenu', where), '_2dmenu', 'closewindow', 'closetext')
+	game.wait(lambda: game.cursor_at('Psn'), what='the blackboard')
+	game.tick(20)
+	expect_rows(game, 'the blackboard', [(2, 'Psn', 'Par'), (4, 'Slp', 'Brn'), (6, 'Frz', 'Quit')])
+	game.press('down', 'right')
+	game.check_rows(['Slp +▶Brn'])
+	game.press('b')
+	leave()
+
+	game.go('PLAYERS_HOUSE_2F', *game.home)
+	# The stats of a Digimon to train
+	game.script('opentext', game.special('Special_HyperTrain'), 'closetext')
+	game.mash(lambda: game.cursor_at('HP'), what='the stats')
+	game.tick(20)
+	expect_rows(game, 'the stats', [(6, 'HP', 'Speed'), (8, 'Attack', 'Sp.Atk'), (10, 'Defense', 'Sp.Def')])
+	game.press('b')
+	leave('b')
+
+	# The sender of mail
+	game.poke('wCurCaller', 4)
+	game.script('opentext', ('callasm', game.sym['ShowSenderOfMail']), question, 'promptbutton', 'closetext')
+	game.mash('Which one?')
+	game.tick(20)
+	expect_rows(game, 'the sender', [(1, 'Prof.Elm'), (2, 'Digimon Prof.')])
+	leave()
+
+	# Items on the select button
+	keys = [ITEMS[name] for name in ('BICYCLE', 'OLD_ROD', 'ITEMFINDER', 'SECRETPOTION')]
+	game.poke('wKeyItems', *keys, 0)
+	game.poke('wRegisteredItems', *keys)
+	game.cells.clear()  # these are going to have the same tiles, but get there in another way
+	game.press('select', after=60)
+	expect_rows(game, 'registered items', [(14, 'Bicycle'), (15, 'Old Rod'), (16, 'Itemfinder'), (17, 'SecretPotion')])
+	game.press('b', after=60)
+	return 'Which floor?', 'Which one?'
+
+
+def decorations(game):
+	"""Lists of every decoration in the room, with a longer doll, above the menus that open them."""
+	own = 'Bed', 'Carpet', 'Plant', 'Poster', 'Game Console', 'Ornament', 'Big Doll', 'Exit'
+	game.names['Koromon Doll'] = long_doll = 'HerculesKabuterimon Doll'
+	events = [('setevent', value) for name, value in EVENTS.items() if name.startswith('EVENT_DECO_')]
+	for start in range(0, len(events), 16):
+		game.script(*events[start:start + 16])
+		game.wait(game.ended)
+	game.script('opentext', game.special('Special_PlayersHousePC'), 'closetext')
+	game.mash(lambda: game.cursor_at('Withdraw'), what='the PC')
+	game.tick(20)
+	game.choose('Decoration')
+	game.tick(60)
+	kinds = game.menu_looks()
+	game.check_rows([f'[│▶ ]{entry}( |│|$)' for entry in own])
+	def listed():
+		return [' '.join(words) for words in narrow_rows(game)[2:17:2]]
+	def in_list():
+		return any('Cancel' in words or len(words) == 1 and words[0].endswith(' Doll') for words in narrow_rows(game))
+	for kind, first in (('Bed', 'Feathery Bed'), ('Carpet', 'Red Carpet'), ('Plant', 'Magna Plant'), ('Poster', 'Town Map'), ('Game Console', None),
+			('Big Doll', None)):
+		game.point_at(kind)
+		game.press('a', after=60)
+		game.snap(kind)
+		rows = [words for words in narrow_rows(game)[2:16:2] if words]
+		if first and rows[0] != [first] or not any('Cancel' in words for words in rows) or not any('Put it away' in words for words in rows):
+			game.record.error('wrong text', f'{rows} for {kind}', game.boy.screen.image)
+		game.press('b', after=60)
+		if game.menu_looks() != kinds:
+			game.record.error('missing', f'the menu is not the same after {kind}: {game.menu_looks()}', game.boy.screen.image)
+
+	# The long list, one step at a time, and then quickly
+	game.point_at('Ornament')
+	game.press('a', after=60)
+	names = listed()
+	for _ in range(40):
+		rows = narrow_rows(game)[2:17:2]
+		if any(len(words) != 1 or UNKNOWN in words[0] for words in rows):
+			game.record.error('wrong text', f'{rows} in the list of dolls', game.boy.screen.image)
+			break
+		names += [words[0] for words in rows if words[0] not in names]
+		if game.cursor_at('Cancel'):
+			break
+		game.press('down', after=10)
+	game.snap('the last dolls')
+	if len(names) < 20 or long_doll not in names or names[-2:] != ['Put it away', 'Cancel']:
+		game.record.error('missing', f'dolls in {names}', game.boy.screen.image)
+	for _ in range(len(names) + 4):
+		game.hit('up', 2)
+		game.tick(4)
+	game.tick(30)
+	game.point_at(names[0], 'up', 40)
+	rows = listed()
+	if rows != names[:8]:
+		game.record.error('wrong text', f'{rows} instead of {names[:8]}', game.boy.screen.image)
+
+	# The side and the message are on top of it.
+	game.point_at(long_doll, tries=40)
+	behind = narrow_rows(game)
+	game.press('a', after=90)
+	expect_rows(game, 'the sides', [(2, 'Right side'), (4, 'Left side'), (6, 'Cancel')])
+	if narrow_rows(game)[8:12] != behind[8:12]:
+		game.record.error('wrong text', f'{narrow_rows(game)[8:12]} instead of {behind[8:12]} behind the sides', game.boy.screen.image)
+	game.press('b', after=90)
+	game.snap('after the sides')
+	if not in_list():
+		game.press('a', after=60)
+		game.point_at(long_doll, tries=40)
+	game.choose(long_doll)
+	game.tick(90)
+	game.choose('Left side')
+	game.tick(60)
+	game.snap('the message')
+	game.mash(lambda: game.cursor_at('Ornament'), what='the menu after the message')
+	game.tick(60)
+	game.snap('after the message')
+	if game.menu_looks() != kinds:
+		game.record.error('missing', f'the menu is not the same after the message: {game.menu_looks()}', game.boy.screen.image)
+
+	# Put it away again. The room is the same afterwards, and the PC turns itself off.
+	game.choose('Ornament')
+	game.tick(60)
+	game.point_at('Put it away', tries=40)
+	game.press('a', after=90)
+	game.choose('Left side')
+	game.mash(lambda: game.cursor_at('Ornament'), what='the menu after putting it away')
+	game.tick(60)
+	game.press('b')
+	game.mash(game.ended, button='b')
+	game.go('PLAYERS_HOUSE_2F', *game.home)  # the script of the room does this after changes
+	return 'Which side do you want to put it on?', 'Set up the Koromon Doll.', 'Put away the Koromon Doll.'
+
+
 SCENARIOS = [intro, speeds, paragraphs, sign, yes_no, mart, items, phone, pokegear, pc, save, start_menu, short_start_menu, script_menus, pc_menus, submenus, yes_no_screens, egg, bag, digimentals, crests, lists, long_lists, item_pc, long_item_pc, mailbox, main_menu, options, initial_options, reset_clock, clock, card, naming, cases, apricorns, fruit_trees, moves, signature_moves, party, long_party, summary, summary_pages, summary_elsewhere, move_screens, wild, win, faint, trainer, command_menus, tutorial, large_pictures, picture,
-	center, screens, box_details, box_menus, box_moves]
+	center, screens, box_details, box_menus, box_moves, small_boxes, decorations]
 
 
 def run(game, scenario, delay=0):
@@ -3822,6 +4060,8 @@ def run(game, scenario, delay=0):
 	try:
 		expected = scenario(game)
 		game.tick(60)
+		if game.get('wMenuTileSet'):
+			record.error('missing', 'wMenuTileSet was left on', game.boy.screen.image)
 		game.same_map(before, f'{scenario.__name__}')
 		if not game.walk_looks() <= walk:
 			record.error('sprite', 'the player looks different when walking')
