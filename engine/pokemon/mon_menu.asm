@@ -1551,7 +1551,7 @@ MoveScreen_ListMoves:
 	ld [wNamedObjectIndex], a
 	push hl
 	push bc
-	call GetMoveName
+	farcall GetTempMonMoveName
 	pop bc
 	pop hl
 .got_name

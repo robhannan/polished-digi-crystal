@@ -893,7 +893,9 @@ GetBattleAnimPointer::
 	ret
 
 GetBattleAnimByte::
-	anonbankpush "Battle Animations"
+	homecall .Function, [wBattleAnimBank]
+	ld a, [wBattleAnimByte]
+	ret
 
 .Function:
 	push hl
@@ -914,8 +916,6 @@ GetBattleAnimByte::
 
 	pop de
 	pop hl
-
-	ld a, [wBattleAnimByte]
 	ret
 
 PushLYOverrides::

@@ -387,7 +387,7 @@ AskTeachTMHM:
 ChooseMonToLearnTMHM:
 	ld hl, wStringBuffer2
 	ld de, wTMHMMoveNameBackup
-	ld bc, 12
+	ld bc, REGULAR_MOVE_NAME_LENGTH
 	rst CopyBytes
 	call ClearBGPalettes
 ChooseMonToLearnTMHM_NoRefresh:
@@ -418,7 +418,7 @@ ChooseMonToLearnTMHM_NoRefresh:
 	push bc
 	ld hl, wTMHMMoveNameBackup
 	ld de, wStringBuffer2
-	ld bc, 12
+	ld bc, REGULAR_MOVE_NAME_LENGTH
 	rst CopyBytes
 	pop af ; now contains the original contents of af
 	ret
@@ -596,6 +596,13 @@ KnowsMove:
 	ret
 
 .knows_move
+	ld a, b
+	ld [wNamedObjectIndex], a
+	farcall GetPartyMoveName
+	call CopyName1
+	ld a, [wCurPartyMon]
+	ld hl, wPartyMonNicknames
+	call GetNickname
 	ld hl, .Text_knows
 	call PrintText
 	scf

@@ -1665,7 +1665,7 @@ LeppaRestorePP:
 	add hl, bc
 	ld a, [hl]
 	ld [wNamedObjectIndex], a
-	call GetMoveName
+	farcall GetUserMoveName
 	ld hl, wStringBuffer1
 	ld de, wStringBuffer2
 	ld bc, MOVE_NAME_LENGTH
@@ -5180,7 +5180,7 @@ _MoveSelectionScreen:
 .encore_or_gorilla_tactics
 	ld a, [wPlayerSelectedMove]
 	ld [wNamedObjectIndex], a
-	call GetMoveName
+	farcall GetUserMoveName
 
 	ld hl, BattleText_MonCanOnlyUseMove
 	jr .place_textbox_start_over
@@ -5189,7 +5189,7 @@ _MoveSelectionScreen:
 	; Load item into wStringBuffer1, move into wStringBuffer2
 	ld a, [wPlayerSelectedMove]
 	ld [wNamedObjectIndex], a
-	call GetMoveName
+	farcall GetUserMoveName
 
 	; The above places move name into buffer 1, now copy into 2
 	ld hl, wStringBuffer1

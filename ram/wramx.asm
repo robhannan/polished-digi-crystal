@@ -280,7 +280,7 @@ wBattleKeyItemsPocketScrollPosition:: db
 
 	assert (wBattleItemsPocketScrollPosition - wBattleItemsPocketCursor) == (wItemsPocketScrollPosition - wItemsPocketCursor)
 
-wTMHMMoveNameBackup:: ds MOVE_NAME_LENGTH
+wTMHMMoveNameBackup:: ds REGULAR_MOVE_NAME_LENGTH
 
 wStringBuffer1:: ds STRING_BUFFER_LENGTH
 wStringBuffer2:: ds STRING_BUFFER_LENGTH
@@ -1872,6 +1872,7 @@ wBattleAnimParent:: dw
 wBattleAnimLoops:: db
 wBattleAnimVar:: db
 wBattleAnimByte:: db
+wBattleAnimBank:: db ; of the script
 wBattleAnimOAMPointerLo:: db
 wBattleAnimTempOAMFlags::
 wBattleAnimTemp0:: db

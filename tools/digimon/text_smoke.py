@@ -2610,6 +2610,78 @@ def turn_page(game, button, label, *wanted):
 				game.record.error('half-drawn screen', f'the {name} panel, before {label}', image)
 
 
+def signature_moves(game):
+	"""Moves have another name for some Digimon, which changes as they evolve. TMs and others keep the regular one."""
+	game.add('AGUMON', 40, ['SCRATCH', 'FLAMETHROWER'])
+	game.add('GABUMON', 27, ['SCRATCH', 'ICY_WIND'])
+	game.add('GROWLMON', 40, ['SCRATCH', 'FLAMETHROWER'])
+	game.add('AGUMON', 40, ['SCRATCH'])
+	# Fewer than four moves are learned without questions, so the names come up in the messages.
+	game.fill('Medicine', ('RARE_CANDY', 5))
+	game.script('opentext', ('setval', MOVES['FLAMETHROWER']), game.special('Special_MoveTutor'), 'closetext')
+	game.wait(lambda: game.cursor_at('Agumon'), what='the party')
+	game.tick(30)
+	game.press('a')
+	game.mash('knows Pepper Breath.')
+	game.mash(lambda: game.cursor_at('Agumon'), what='the party again')
+	game.tick(30)
+	game.press('down', 'down', after=20)
+	game.press('a')
+	game.mash('knows Flamethrower.')
+	game.mash(lambda: game.cursor_at('Growlmon'), what='the party again')
+	game.tick(30)
+	game.press('down', after=20)
+	game.press('a')
+	game.mash('learned Pepper Breath!')
+	game.mash(game.ended)
+	game.tick(60)
+
+	game.press('start', after=60)
+	game.choose('Bag')
+	game.tick(90)
+	for _ in range(8):
+		if any('Rare Candy' in row for row in game.screen_text()):
+			break
+		game.press('right', after=60)
+	game.use('Rare Candy', 'Gabumon')
+	game.mash('evolved into Garurumon!')
+	game.back('Rare Candy')
+	game.leave()
+	game.script('opentext', game.special('MoveDeletion'), 'waitbutton', 'closetext')
+	game.mash(lambda: game.cursor_at('Garurumon'), what='the party')
+	game.tick(30)
+	game.choose('Garurumon')
+	game.mash('should it forget')
+	game.wait(lambda: game.cursor_at('Scratch') or game.press('a', after=60), what='the moves to delete')
+	game.tick(30)
+	game.snap('to delete')
+	game.choose('Howling Blaster')
+	game.wait(lambda: game.cursor_at('Yes'), what='the question')
+	game.press('b')
+	game.mash(game.ended)
+	game.tick(60)
+
+	game.press('start', after=60)
+	game.choose('Digimon')
+	game.tick(60)
+	game.choose('Garurumon')
+	game.choose('Summary')
+	game.tick(300)
+	game.press('right', after=60)
+	game.press('right', after=60)
+	game.snap('summary')
+	if read_at(game, 36, 64, 96) != 'Howling Blaster':
+		game.record.error('wrong text', 'Howling Blaster is not on the summary screen', game.boy.screen.image)
+	game.press('b', after=150)
+	game.leave()
+
+	game.fight('MTLGARURMN', 40, ['ICE_BEAM'])
+	game.attack('Pepper Breath')
+	game.mash('Agumon used Pepper Breath!')
+	game.mash(game.on_map, what='the map')
+	return 'make it forget Howling Blaster?', 'used Metal Wolf Claw!', 'Agumon used Pepper Breath!'
+
+
 def summary_pages(game):
 	"""Every text on every page, with the longest names, and every frame while the page changes."""
 	vital_spirit, water_absorb = ('Prevents it from falling asleep.',), ('Restores HP if hit by Water', 'moves.')
@@ -3252,7 +3324,7 @@ def screens(game):
 	return 'Choose a Digimon.', 'Back on the map, safe and sound.',
 
 
-SCENARIOS = [intro, speeds, paragraphs, sign, yes_no, mart, items, phone, pokegear, pc, save, start_menu, short_start_menu, script_menus, pc_menus, submenus, yes_no_screens, egg, bag, digimentals, crests, lists, long_lists, item_pc, long_item_pc, mailbox, main_menu, options, initial_options, reset_clock, clock, card, naming, cases, apricorns, fruit_trees, moves, party, long_party, summary, summary_pages, summary_elsewhere, move_screens, wild, win, faint, trainer, command_menus, tutorial, large_pictures, picture,
+SCENARIOS = [intro, speeds, paragraphs, sign, yes_no, mart, items, phone, pokegear, pc, save, start_menu, short_start_menu, script_menus, pc_menus, submenus, yes_no_screens, egg, bag, digimentals, crests, lists, long_lists, item_pc, long_item_pc, mailbox, main_menu, options, initial_options, reset_clock, clock, card, naming, cases, apricorns, fruit_trees, moves, signature_moves, party, long_party, summary, summary_pages, summary_elsewhere, move_screens, wild, win, faint, trainer, command_menus, tutorial, large_pictures, picture,
 	center, screens]
 
 

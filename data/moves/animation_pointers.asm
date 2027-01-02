@@ -269,6 +269,19 @@ endc
 	fardw BattleAnim_MilkDrink
 	fardw BattleAnim_Withdraw
 	fardw BattleAnim_Harden
+	farbank "Signature Animations"
+	assert_table_length FIRST_SIGNATURE_ANIM
+	fardw BattleAnim_PepperBreath
+	fardw BattleAnim_NovaBlast
+	fardw BattleAnim_GigaBlaster
+	fardw BattleAnim_TerraForce
+	fardw BattleAnim_BlueBlaster
+	fardw BattleAnim_HowlingBlaster
+	fardw BattleAnim_WolfClaw
+	fardw BattleAnim_MetalWolfClaw
+	fardw BattleAnim_SupremeCannon
+	farbank "Battle Animations"
+	assert_table_length ANIM_SLP
 	fardw BattleAnim_Slp
 	fardw BattleAnim_Brn
 	fardw BattleAnim_Psn

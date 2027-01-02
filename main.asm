@@ -490,6 +490,11 @@ SECTION "Battle Animations", ROMX
 INCLUDE "data/moves/animations.asm"
 
 
+SECTION "Signature Animations", ROMX
+
+INCLUDE "data/moves/signature_animations.asm"
+
+
 SECTION "Sine", ROMX
 
 INCLUDE "engine/math/sine.asm"
@@ -699,6 +704,7 @@ INCLUDE "data/events/badge_names.asm"
 SECTION "Move Names", ROMX
 
 INCLUDE "data/moves/names.asm"
+INCLUDE "engine/pokemon/signature_moves.asm"
 
 
 SECTION "Crystal Events", ROMX

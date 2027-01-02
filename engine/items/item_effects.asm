@@ -2487,7 +2487,7 @@ RestorePPEffect:
 	push hl
 	ld a, [hl]
 	ld [wNamedObjectIndex], a
-	call GetMoveName
+	farcall GetPartyMoveName
 	call CopyName1
 	pop hl
 

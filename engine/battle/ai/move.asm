@@ -388,7 +388,7 @@ AIDebug:
 	rst PlaceString
 	pop hl
 .get_score
-	ld bc, MOVE_NAME_LENGTH
+	ld bc, REGULAR_MOVE_NAME_LENGTH
 	add hl, bc
 	pop bc
 	push bc
@@ -404,7 +404,7 @@ AIDebug:
 	push hl
 	call PrintNum
 	pop hl
-	ld bc, SCREEN_WIDTH - MOVE_NAME_LENGTH
+	ld bc, SCREEN_WIDTH - REGULAR_MOVE_NAME_LENGTH
 	add hl, bc
 	pop bc
 	pop de
