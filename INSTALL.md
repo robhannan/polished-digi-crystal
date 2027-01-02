@@ -1,13 +1,6 @@
 # Install Guide
 
-> You know it's sitting back and looking at it that you realize that Gamefreak are actually really good devs.  
-> Like you have Pokemon and it's a simple formula "How can you fuck it up?" and then all of these Romhacks basically go "Like this."
->
-> — Anonymous, [/vp/](https://boards.4channel.org/vp/)
-
-If you just want to play Polished Crystal, download the **.gbc** file directly from the [latest release](https://github.com/Rangi42/polishedcrystal/releases/latest).
-
-To build a ROM yourself from the source code, follow the instructions below. They first provide installation guides for the tools required to build the ROM, then provide the actual ROM building instructions.
+Digimon Crystal has no release to download yet, so you need to build the ROM from the source code. First install the tools for your operating system, then build the game.
 
 Operating Systems:
 - [Windows 10 or newer](#windows-10-or-newer)
@@ -36,14 +29,14 @@ In the installer, select the following packages: `git`, `make`, and `gcc-core`.
 In the **Cygwin terminal**:
 
 ```bash
-git clone https://github.com/Rangi42/polishedcrystal.git
-cd polishedcrystal
+git clone https://github.com/robhannan/polished-digi-crystal.git
+cd polished-digi-crystal
 mkdir rgbds
 ```
 
-Then download [**rgbds 1.0.5**](https://rgbds.gbdev.io/). (If you're building an older release of Polished Crystal, you may need an older version of RGBDS.) Extract the archive and put all the .exe and .dll files in polishedcrystal/rgbds.
+Then download [**rgbds 1.0.5**](https://rgbds.gbdev.io/). Extract the archive and put all the .exe and .dll files in polished-digi-crystal/rgbds.
 
-Now you're ready to [build **polishedcrystal**](#build-polishedcrystal).
+Now you're ready to [build **Digimon Crystal**](#build-digimon-crystal).
 
 ## Linux
 
@@ -58,7 +51,7 @@ To do so, open **Terminal** and enter the following commands, depending on which
 
 ### Debian or Ubuntu
 
-To install the software required for **polishedcrystal**:
+To install the software required for **Digimon Crystal**:
 
 ```bash
 sudo apt install make gcc g++ git
@@ -68,7 +61,7 @@ Then follow the [**rgbds** instructions](https://rgbds.gbdev.io/install/linux) t
 
 ### OpenSUSE
 
-To install the software required for **polishedcrystal**:
+To install the software required for **Digimon Crystal**:
 
 ```bash
 sudo zypper install make gcc g++ git
@@ -78,7 +71,7 @@ Then follow the [**rgbds** instructions](https://rgbds.gbdev.io/install/linux) t
 
 ### Arch Linux
 
-To install the software required for **polishedcrystal**:
+To install the software required for **Digimon Crystal**:
 
 ```bash
 sudo pacman -S make gcc g++ git rgbds
@@ -86,7 +79,7 @@ sudo pacman -S make gcc g++ git rgbds
 
 ### Termux
 
-To install the software required for **pokecrystal**:
+To install the software required for **Digimon Crystal**:
 
 ```bash
 pkg install make clang git sed rgbds
@@ -103,7 +96,7 @@ If your distro is not listed here, try to find the required software below in it
 
 If `rgbds` is not available, you'll need to follow the [**rgbds** instructions](https://rgbds.gbdev.io/install#building-from-source) to build **rgbds 1.0.5** from source.
 
-Now you're ready to [build **polishedcrystal**](#build-polishedcrystal).
+Now you're ready to [build **Digimon Crystal**](#build-digimon-crystal).
 
 ## macOS
 
@@ -118,23 +111,25 @@ xcode-select --install
 brew install rgbds
 ```
 
-Now you're ready to [build **polishedcrystal**](#build-polishedcrystal).
+Now you're ready to [build **Digimon Crystal**](#build-digimon-crystal).
 
-## Build polishedcrystal
+## Build Digimon Crystal
 
 Open your **Terminal** and enter the following commands.
-To download the **polishedcrystal** source files:
+To download the source files:
 
 ```bash
-git clone https://github.com/Rangi42/polishedcrystal.git  
-cd polishedcrystal  
+git clone https://github.com/robhannan/polished-digi-crystal.git  
+cd polished-digi-crystal  
 ```
 
-To build **polishedcrystal.gbc**:
+To build the game:
 
 ```bash
 make
 ```
+
+This makes `polishedcrystal-3.3.0.gbc`, which still has the name of the game it is based on. Open it in an emulator.
 
 To build other versions:
 
@@ -142,7 +137,7 @@ To build other versions:
 make [faithful] [hgss|monochrome|noir] [debug]
 ```
 
-For example, to build a mononchrome faithful version:
+For example, to build a monochrome faithful version:
 
 ```bash
 make faithful monochrome

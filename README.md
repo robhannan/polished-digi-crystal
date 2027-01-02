@@ -1,10 +1,10 @@
-# Polished Digi-Crystal
+# Digimon Crystal
 
 A Digimon version of [Pokémon Polished Crystal](https://github.com/Rangi42/polishedcrystal), for the Game Boy Color. It keeps Polished Crystal's Johto, Kanto and modern mechanics, and adds 190 Digimon with their own evolutions, moves and Gym Leaders.
 
 It is **a work in progress**. The game builds, but some art is missing and it hasn't been played from start to finish. See [what's left](#whats-left).
 
-![ExVeemon and Stingmon DNA Digivolve into Paildramon](https://raw.githubusercontent.com/robhannan/polished-digi-crystal/e90b55fe46be07365ad2f721d3f7b113ba30a4b7/docs/digimon/pr/dna_pair.gif)
+![ExVeemon and Stingmon DNA Digivolve into Paildramon](screenshots/dna-digivolution.gif)
 
 ## Features
 
@@ -19,30 +19,21 @@ It is **a work in progress**. The game builds, but some art is missing and it ha
 - **Wild Digimon fit their stage**, so you won't meet a Mega on an early route.
 - **A narrow font** in dialogue and most menus, so long names fit.
 
-Everything else comes from Polished Crystal, such as the Physical/Special split, Natures, unlimited TMs and Running Shoes. Its [feature list](FEATURES.md), [FAQ](FAQ.md) and [changelog](CHANGELOG.md) are still here. They describe the original game, so species, evolutions, Gyms and encounters differ.
+Everything else comes from Polished Crystal, such as the Physical/Special split, Natures, unlimited TMs and Running Shoes. See the [feature list](FEATURES.md) and the [FAQ](FAQ.md). The [changelog](CHANGELOG.md) is Polished Crystal's own, up to the version this game is based on.
 
 ## Play
 
-There is no release to download yet, so build the ROM yourself:
-
-1. Install the tools listed in the [install guide](INSTALL.md), including RGBDS 1.0.5.
-2. Run:
-
-   ```bash
-   git clone https://github.com/robhannan/polished-digi-crystal.git
-   cd polished-digi-crystal
-   make
-   ```
-
-3. Open `polishedcrystal-3.3.0.gbc` in an emulator.
+There is no release to download yet. Follow the [install guide](INSTALL.md) to build the ROM, then open it in one of the [recommended emulators](FAQ.md#which-emulator-should-i-use).
 
 **Start a new save.** Saves from Polished Crystal don't work, and updates to this game can also stop older saves from loading.
 
 ## Screenshots
 
-![Agumon, Gabumon and their Digivolutions use their signature moves](https://raw.githubusercontent.com/robhannan/polished-digi-crystal/f2f874a9be4d681a3b70f53a5026763551f532c7/docs/digimon/pr/signature_moves.gif)
-
-![Mail from Joey arrives and is read in the D-Terminal](https://raw.githubusercontent.com/robhannan/polished-digi-crystal/b11a84ed9d285777143a2e2ccf11c93b475dfbd5/docs/digimon/pr/mail.gif)
+| | |
+|---|---|
+| ![Agumon uses Pepper Breath on a wild Palmon](screenshots/signature-move.gif) | ![The Crest of Courage warps Agumon straight to WarGreymon](screenshots/crest.gif) |
+| ![The Digivice's list, with Greymon selected](screenshots/digivice.png) | ![The Digivice lists what Greymon can turn into](screenshots/digivice-evo.png) |
+| ![New mail in the D-Terminal](screenshots/d-terminal.png) | ![Digimentals and crests in the Bag](screenshots/key-items.png) |
 
 ## What's left
 

@@ -1,5 +1,7 @@
 # Changelog
 
+This is the changelog of Polished Crystal, which Digimon Crystal is based on. It ends at version 3.3.0 and doesn't cover the Digimon.
+
 
 > What's the point of going through all the trouble of the debug process if you're going to go and fiddle with the game afterwards…?
 >

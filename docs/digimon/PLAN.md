@@ -1,4 +1,4 @@
-# Plan: remaining Digimon work
+# Digimon Crystal: plan
 
 The roster comes from `Digidex.xlsx`. [`roster.csv`](roster.csv) holds each Digimon's slot, types, stage, stats and abilities. Its `status` and `notes` columns date from the import and don't show progress.
 
@@ -29,7 +29,7 @@ As of January 2, 2027 (#68). `python3 tools/digimon/validate.py` reports 190 of 
 1. **Trainers.** Replace the stand-ins in `data/trainers` and the Battle Tower with deliberate teams. About 230 of the 1,860 Digimon in `data/trainers/parties.asm` are below the lowest wild level of their stage, such as a level 10 Garurumon. This includes the rival.
 2. **Gym themes.** Gym trainers and dialogue that still fit the old leaders, such as the Ecruteak trainer who only uses Ghost types.
 3. **Gifts and trades.** Place these deliberately too. The Kanto starter gifts are Nyokomon, Guilmon and Garurumon at level 10. Garurumon is a Champion, so replace it, for example with Betamon.
-4. **Species-specific events.** Decide what happens to the ones made for a Pokémon: the Magikarp size contest (now for Swimmon), the Shuckle gift (now Shakkoumon, which is a fusion) and the roaming beasts.
+4. **Species-specific events.** Decide what happens to the ones made for a Pokémon: the Magikarp size contest (now for Swimmon), the Shuckle gift (now Shakkoumon, which is a fusion) and the roaming beasts. The GS Ball event in Ilex Forest also gives a level 30 Huanglongmon, though it should only come from DNA Digivolution.
 5. **Playtest.** Play from the start to the first Gym, then through the Gym battles, whose difficulty is untested.
 
 ### Moves
@@ -48,7 +48,8 @@ As of January 2, 2027 (#68). `python3 tools/digimon/validate.py` reports 190 of 
 ### Text and bugs
 
 13. **Narrow font** in the remaining places: the HP boxes in battle, what is still wide in the D-Terminal and Digivice, and the Hall of Fame, link, trade and naming screens.
-14. **Garbled stat labels** when digivolving by Rare Candy with three or more party members (#63).
+14. **The name.** The game is called Digimon Crystal, but the title screen says "Digimon Polished Crystal", and the ROM is still named `polishedcrystal`.
+15. **Garbled stat labels** when digivolving by Rare Candy with three or more party members (#63).
 
 ## Still open
 
