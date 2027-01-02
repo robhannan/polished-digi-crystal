@@ -104,8 +104,8 @@ _TitleScreen:
 	ld de, vTiles2
 	call Decompress
 
-; Decompress background crystal
-	ld hl, TitleCrystalGFX
+; Decompress background Digivice
+	ld hl, TitleDigiviceGFX
 	ld de, vTiles0
 	call Decompress
 
@@ -127,8 +127,8 @@ _TitleScreen:
 	lb de, $00, 0
 	call DrawTitleGraphic
 
-; Initialize background crystal
-	call InitializeCrystalSprites
+; Initialize background Digivice
+	call InitializeDigiviceSprites
 
 ; Save WRAM bank
 	ldh a, [rWBK]
@@ -297,52 +297,69 @@ DrawTitleBGBox:
 	jr nz, .row
 	ret
 
-InitializeCrystalSprites:
+; The Digivice is made of 8x16 sprites. A row can't be wider than 10 of them.
+DEF DIGIVICE_ROWS EQU 4
+DEF DIGIVICE_COLS EQU 9
+DEF DIGIVICE_X EQU $34 ; OAM X coord of the left column
+DEF DIGIVICE_Y EQU 4 + $10 ; OAM Y coord of the top row, once fully visible
+; The Digivice moves by 2 pixels while the logo's hSCX goes from 112 to 0 by 4
+DEF DIGIVICE_START_Y EQU DIGIVICE_Y - 112 / 4 * 2
+
+InitializeDigiviceSprites:
 	ld hl, wShadowOAM
-	lb de, -$22, $00 ; initial top-left Y coord, top-left tile ID
-	ld c, 5 ; column height
-.loop
-	push bc
-	call .InitRow
-	pop bc
-	ld a, $10 ; increment Y coord
-	add d
-	ld d, a
-	dec c
-	jr nz, .loop
-	ret
-
-.InitRow:
-	lb bc, $40, 6 ; left X coord, row width
-.loop2
-	ld a, d
-	ld [hli], a ; Y coord
+	ld de, .Palettes
+	lb bc, LOW(DIGIVICE_START_Y), 0 ; Y coord, tile ID
+.row
+	ld a, DIGIVICE_X
+.col
+	push af
 	ld a, b
+	ld [hli], a ; Y coord
+	pop af
+	push af
 	ld [hli], a ; X coord
-	add 8 ; increment X coord
-	ld b, a
-	ld a, e
+	ld a, c
 	ld [hli], a ; tile ID
-	inc e ; increment tile ID
-	inc e
-	ld a, 0 | OAM_PRIO
+	inc c
+	inc c
+	ld a, [de]
+	inc de
 	ld [hli], a ; attribute
-	dec c
-	jr nz, .loop2
+	pop af
+	add 8 ; increment X coord
+	cp DIGIVICE_X + DIGIVICE_COLS * 8
+	jr nz, .col
+	ld a, $10 ; increment Y coord
+	add b
+	ld b, a
+	cp LOW(DIGIVICE_START_Y + DIGIVICE_ROWS * $10)
+	jr nz, .row
 	ret
 
-AnimateTitleCrystal:
-; Move the title screen crystal downward until it's fully visible
+.Palettes:
+; 0: body, 1: buttons, 2: screen
+	table_width DIGIVICE_COLS
+for y, DIGIVICE_ROWS
+	if y == 1 || y == 2
+		db 1 | OAM_PRIO, 1 | OAM_PRIO, 0 | OAM_PRIO
+		db 2 | OAM_PRIO, 2 | OAM_PRIO, 2 | OAM_PRIO
+		db 1 | OAM_PRIO, 1 | OAM_PRIO, 1 | OAM_PRIO
+	else
+		ds DIGIVICE_COLS, 0 | OAM_PRIO
+	endc
+endr
+	assert_table_length DIGIVICE_ROWS
 
-; Stop at y=6
-; y is really from the bottom of the sprite, which is two tiles high
+AnimateTitleDigivice:
+; Move the title screen Digivice downward until it's fully visible
+
 	ld hl, wShadowOAM
 	ld a, [hl]
-	cp 6 + $10
+	cp DIGIVICE_Y
 	ret z
 
-; Move all 30 parts of the crystal down by 2
-	ld c, 30
+; Move all parts of the Digivice down by 2
+	ld c, DIGIVICE_ROWS * DIGIVICE_COLS
 .loop
 	ld a, [hl]
 	add 2
@@ -372,8 +389,8 @@ INCBIN "gfx/title/logo.2bpp.lzp"
 TitleVersionGFX:
 INCBIN "gfx/title/version.2bpp.lzp"
 
-TitleCrystalGFX:
-INCBIN "gfx/title/crystal.2bpp.lzp"
+TitleDigiviceGFX:
+INCBIN "gfx/title/digivice.2bpp.lzp"
 
 TitleScreenPalettes:
 INCLUDE "gfx/title/title.pal"

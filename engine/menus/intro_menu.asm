@@ -1264,7 +1264,7 @@ TitleScreenEntrance:
 	dec b
 	jr nz, .loop
 
-	farjp AnimateTitleCrystal
+	farjp AnimateTitleDigivice
 
 .done
 ; Next scene
