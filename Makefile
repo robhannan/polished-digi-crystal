@@ -1,7 +1,7 @@
 NAME := polishedcrystal
 MODIFIERS :=
 VERSION := 3.3.0
-AUTHOR := RANGI42
+AUTHOR := GalacticNexus
 
 ROM_NAME = $(NAME)$(MODIFIERS)-$(VERSION)
 EXTENSION := gbc
@@ -57,7 +57,7 @@ endif
 ifeq ($(filter debug,$(MAKECMDGOALS)),debug)
 MODIFIERS := $(MODIFIERS)-debug
 RGBASMFLAGS += -DDEBUG
-COPYRIGHT += dbg
+COPYRIGHT += D
 endif
 ifeq ($(filter pocket,$(MAKECMDGOALS)),pocket)
 MODIFIERS :=
