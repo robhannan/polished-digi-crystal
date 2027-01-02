@@ -301,7 +301,7 @@ DrawTitleBGBox:
 DEF DIGIVICE_ROWS EQU 4
 DEF DIGIVICE_COLS EQU 9
 DEF DIGIVICE_X EQU $34 ; OAM X coord of the left column
-DEF DIGIVICE_Y EQU 4 + $10 ; OAM Y coord of the top row, once fully visible
+DEF DIGIVICE_Y EQU 13 + $10 ; OAM Y coord of the top row, which centers the screen behind the logo
 ; The Digivice moves by 2 pixels while the logo's hSCX goes from 112 to 0 by 4
 DEF DIGIVICE_START_Y EQU DIGIVICE_Y - 112 / 4 * 2
 
