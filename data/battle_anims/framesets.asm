@@ -224,8 +224,6 @@ BattleAnimFrameData:
 	dw .Frameset_PulsingGlow             ; BATTLEANIMFRAMESET_PULSING_SPARKLE
 	dw .Frameset_OctazookaSmoke          ; BATTLEANIMFRAMESET_OCTAZOOKA_SMOKE
 	dw .Frameset_InkSplash               ; BATTLEANIMFRAMESET_INK_SPLASH
-	dw .Frameset_SmokePuff               ; BATTLEANIMFRAMESET_SMOKE_PUFF
-	dw .Frameset_BubbleSplash            ; BATTLEANIMFRAMESET_BUBBLE_SPLASH
 	dw .Frameset_DropletR                ; BATTLEANIMFRAMESET_DROPLET_R
 	dw .Frameset_DropletL                ; BATTLEANIMFRAMESET_DROPLET_L
 	dw .Frameset_SmellingSalt_Surprised  ; BATTLEANIMFRAMESET_SMELLINGSALT_SURPRISED
@@ -258,6 +256,8 @@ BattleAnimFrameData:
 	dw .Frameset_BoneMissile            ; BATTLEANIMFRAMESET_BONE_MISSILE
 	dw .Frameset_BoneMissileEye         ; BATTLEANIMFRAMESET_BONE_MISSILE_EYE
 	dw .Frameset_Scythe                 ; BATTLEANIMFRAMESET_SCYTHE
+	dw .Frameset_Clock                  ; BATTLEANIMFRAMESET_CLOCK
+	dw .Frameset_Rift                   ; BATTLEANIMFRAMESET_RIFT
 	assert_table_length NUM_BATTLEANIMFRAMESETS
 
 ; OAM index (see battle/objects/oam.asm), flip flags / duration
@@ -1593,16 +1593,6 @@ BattleAnimFrameData:
 	battleoamframe BATTLEANIMOAMSET_1F,  8
 	battleoamend
 
-.Frameset_SmokePuff:
-	battleoamframe BATTLEANIMOAMSET_20,  2
-	battleoamframe BATTLEANIMOAMSET_21,  2
-	battleoamframe BATTLEANIMOAMSET_1B,  2
-	battleoamdelete
-
-.Frameset_BubbleSplash:
-	battleoamframe BATTLEANIMOAMSET_20,  8
-	battleoamend
-
 .Frameset_DropletR:
 	battleoamframe BATTLEANIMOAMSET_E0,  16
 	battleoamdelete
@@ -1795,4 +1785,41 @@ BattleAnimFrameData:
 .Frameset_Scythe:
 	battleoamframe BATTLEANIMOAMSET_SCYTHE_RAISED, 30
 	battleoamframe BATTLEANIMOAMSET_SCYTHE_SWUNG, 24
+	battleoamdelete
+
+.Frameset_Clock:
+; The hands go round faster and faster, and then stop
+	battleoamframe BATTLEANIMOAMSET_CLOCK_0,  6
+	battleoamframe BATTLEANIMOAMSET_CLOCK_1,  6
+	battleoamframe BATTLEANIMOAMSET_CLOCK_2,  6
+	battleoamframe BATTLEANIMOAMSET_CLOCK_3,  6
+	battleoamframe BATTLEANIMOAMSET_CLOCK_4,  6
+	battleoamframe BATTLEANIMOAMSET_CLOCK_3,  6, B_OAM_XFLIP
+	battleoamframe BATTLEANIMOAMSET_CLOCK_2,  6, B_OAM_XFLIP
+	battleoamframe BATTLEANIMOAMSET_CLOCK_1,  6, B_OAM_XFLIP
+	battleoamframe BATTLEANIMOAMSET_CLOCK_0,  3
+	battleoamframe BATTLEANIMOAMSET_CLOCK_1,  3
+	battleoamframe BATTLEANIMOAMSET_CLOCK_2,  3
+	battleoamframe BATTLEANIMOAMSET_CLOCK_3,  3
+	battleoamframe BATTLEANIMOAMSET_CLOCK_4,  3
+	battleoamframe BATTLEANIMOAMSET_CLOCK_3,  3, B_OAM_XFLIP
+	battleoamframe BATTLEANIMOAMSET_CLOCK_2,  3, B_OAM_XFLIP
+	battleoamframe BATTLEANIMOAMSET_CLOCK_1,  3, B_OAM_XFLIP
+	battleoamframe BATTLEANIMOAMSET_CLOCK_0,  2
+	battleoamframe BATTLEANIMOAMSET_CLOCK_1,  2
+	battleoamframe BATTLEANIMOAMSET_CLOCK_2,  2
+	battleoamframe BATTLEANIMOAMSET_CLOCK_3,  2
+	battleoamframe BATTLEANIMOAMSET_CLOCK_4,  2
+	battleoamframe BATTLEANIMOAMSET_CLOCK_3,  2, B_OAM_XFLIP
+	battleoamframe BATTLEANIMOAMSET_CLOCK_2,  2, B_OAM_XFLIP
+	battleoamframe BATTLEANIMOAMSET_CLOCK_1,  2, B_OAM_XFLIP
+	battleoamframe BATTLEANIMOAMSET_CLOCK_0,  8
+	battleoamend
+
+.Frameset_Rift:
+	battleoamframe BATTLEANIMOAMSET_RIFT_0, 12
+	battleoamframe BATTLEANIMOAMSET_RIFT_1,  6
+	battleoamframe BATTLEANIMOAMSET_RIFT_2, 63
+	battleoamframe BATTLEANIMOAMSET_RIFT_1,  6
+	battleoamframe BATTLEANIMOAMSET_RIFT_0,  8
 	battleoamdelete

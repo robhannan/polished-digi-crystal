@@ -5,7 +5,7 @@ BattleAnimations::
 	fardw BattleAnim_0
 	fardw BattleAnim_Acrobatics
 	fardw BattleAnim_KarateChop
-	fardw BattleAnim_DoubleSlap
+	fardw BattleAnim_DarkPulse ; OBLIVION
 	fardw BattleAnim_AerialAce
 	fardw BattleAnim_DragonClaw
 	fardw BattleAnim_PayDay
@@ -316,6 +316,11 @@ endc
 	fardw BattleAnim_PoopToss
 	fardw BattleAnim_OxygenTorpedo
 	fardw BattleAnim_TerraTriAttack
+	fardw BattleAnim_HeatViper
+	fardw BattleAnim_TimeUnlimited
+	fardw BattleAnim_DeathCrystal
+	fardw BattleAnim_ChronoParadox
+	fardw BattleAnim_VanquishDrive
 	farbank "Battle Animations"
 	assert_table_length ANIM_SLP
 	fardw BattleAnim_Slp

@@ -191,7 +191,7 @@ endr
 	ld de, .String_PowAcc
 	rst PlaceString
 
-	call GetCurMoveFixedCategory
+	farcall GetTempMonMoveCategory
 	add a
 	push af ; keep doubled category for later
 	add a

@@ -123,3 +123,64 @@ FindSignatureMove:
 	pop de ; the start of the entry
 	scf
 	ret
+
+SetUserMoveCategory::
+; Oblivion uses the higher of Attack and Sp.Atk. Call this after loading the user's move struct.
+	ld a, BATTLE_VARS_MOVE_ANIM
+	call GetBattleVar
+	cp OBLIVION
+	ret nz
+	assert wBattleMonSpAtk - wBattleMonAttack == MON_SAT - MON_ATK
+	assert wEnemyMonSpAtk - wEnemyMonAttack == MON_SAT - MON_ATK
+	ld hl, wBattleMonAttack
+	call GetUserMonAttr
+	call GetHigherStatCategory
+	ld b, a
+	ld a, BATTLE_VARS_MOVE_CATEGORY
+	call GetBattleVarAddr
+	ld [hl], b
+	ret
+
+SetEnemyMoveCategory::
+; The same for the enemy's move struct, no matter whose turn it is
+	ld a, [wEnemyMoveStruct + MOVE_ANIM]
+	cp OBLIVION
+	ret nz
+	ld hl, wEnemyMonAttack
+	call GetHigherStatCategory
+	ld [wEnemyMoveStruct + MOVE_CATEGORY], a
+	ret
+
+GetTempMonMoveCategory::
+; Return the category of [wCurMove] in a, for the Digimon in wTempMon.
+	ld a, [wCurMove]
+	cp OBLIVION
+	jmp nz, GetCurMoveFixedCategory
+	ld hl, wTempMonAttack
+	; fallthrough
+
+GetHigherStatCategory:
+; hl = Attack in a battle or party struct
+; Return PHYSICAL in a if it is higher than Sp.Atk, or else SPECIAL. This ignores
+; stat stages, so that the move has the category that the menus show.
+	ld a, [hli]
+	ld d, a
+	ld a, [hli]
+	ld e, a
+	assert MON_SAT - MON_ATK == 6
+	ld bc, 4
+	add hl, bc
+	ld a, [hli]
+	cp d
+	jr c, .physical
+	jr nz, .special
+	ld a, [hl]
+	cp e
+	jr c, .physical
+.special
+	ld a, SPECIAL
+	ret
+.physical
+	assert PHYSICAL == 0
+	xor a
+	ret

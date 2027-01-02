@@ -575,8 +575,8 @@ KokomonEggSpeciesMoves:
 MtlgreymonEggSpeciesMoves:
 	dp MTLGREYMON, PLAIN_FORM
 	db DISARM_VOICE
-	db DOUBLE_SLAP
 	db ENCORE
+	db FURY_STRIKES
 	db REVERSAL
 	db $ff
 

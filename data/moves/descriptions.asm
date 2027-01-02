@@ -3,7 +3,7 @@ MoveDescriptions::
 	table_width 2
 	dw AcrobaticsDescription
 	dw KarateChopDescription
-	dw DoubleSlapDescription
+	dw OblivionDescription
 	dw AerialAceDescription
 	dw DragonClawDescription
 	dw PayDayDescription
@@ -306,8 +306,9 @@ DrainKissDescription:
 	next "inflicted."
 	done
 
-DoubleSlapDescription:
-	text "Repeatedly slaps 2-5 times."
+OblivionDescription:
+	text "Uses the higher of"
+	next "Attack and Sp.Atk."
 	done
 
 FuryStrikesDescription:
