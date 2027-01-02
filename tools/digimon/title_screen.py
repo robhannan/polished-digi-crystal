@@ -31,9 +31,14 @@ GAPS = {
 	'cherubimon': [(18, 29), (36, 29), (27, 45), (27, 52)], # beside the body, between the legs
 	'diaboromon_plain': [(45, 27), (31, 36)], # inside the arms
 }
-# These need the outline in their gaps too: Numemon's eyestalks would only have
-# it on one side, and Diaboromon's black arms would blend in.
-OUTLINED_GAPS = {'numemon_plain', 'diaboromon_plain'}
+# These need the outline in their gaps too: Agumon's shoulder and Numemon's
+# eyestalks would only have it on one side, and Diaboromon's black arms would
+# blend in.
+OUTLINED_GAPS = {'agumon', 'numemon_plain', 'diaboromon_plain'}
+# The outline would fill small gaps, so it leaves out these positions.
+NOT_OUTLINED = {
+	'agumon': [(33, 16), (33, 17), (35, 17)], # next to the claws
+}
 
 
 def pictures():
@@ -46,7 +51,7 @@ def neighbors(x, y):
 	return (x - 1, y), (x + 1, y), (x, y - 1), (x, y + 1)
 
 
-def draw(front, gaps, outline_gaps):
+def draw(front, gaps, outline_gaps, not_outlined):
 	"""A 64x112 picture from a front sprite: the Digimon, then its silhouette."""
 	sprite = {(x + MARGIN, y): front.getpixel((x, y)) for x in range(SIZE) for y in range(SIZE)}
 	width = SIZE + 2 * MARGIN
@@ -69,7 +74,7 @@ def draw(front, gaps, outline_gaps):
 		holes |= hole
 	if outline_gaps:
 		background |= holes
-		holes = set()
+		holes = {(x + MARGIN, y) for x, y in not_outlined}
 	picture = Image.new('L', (width, SIZE * 2), BLACK)
 	for y in range(SIZE):
 		for x in range(width):
@@ -89,7 +94,7 @@ def main():
 	for name in pictures():
 		front = Image.open(f'gfx/pokemon/{name}/front.png').convert('L').crop((0, 0, SIZE, SIZE))
 		# Save grays with 2 bits per pixel, like the other graphics.
-		gray = draw(front, GAPS.get(name, ()), name in OUTLINED_GAPS)
+		gray = draw(front, GAPS.get(name, ()), name in OUTLINED_GAPS, NOT_OUTLINED.get(name, ()))
 		picture = Image.new('P', gray.size)
 		picture.putpalette([v for level in (BLACK, DARK, LIGHT, WHITE) for v in (level,) * 3])
 		picture.putdata([level // 85 for level in gray.tobytes()])
