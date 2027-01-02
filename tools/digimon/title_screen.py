@@ -22,8 +22,9 @@ WHITE, LIGHT, DARK, BLACK = 255, 170, 85, 0
 # that the Digimon encloses can't be told apart, so it is listed here, as one
 # position in each gap. Look for new gaps after changing a front sprite.
 GAPS = {
+	'agumon': [(33, 17)], # below the claws of the raised arm
 	'greymon_plain': [(25, 44)], # between the legs
-	'wrgrowlmon': [(38, 13), (28, 32)], # inside the cable, under the arm
+	'wrgrowlmon': [(38, 13), (19, 30), (18, 32), (17, 33)], # inside the cable, under the arm
 	'mseadramon': [(34, 50)], # inside the tail
 	'mtlseadrmn_plain': [(21, 45), (32, 45), (28, 34)], # between the coils
 	'numemon_plain': [(25, 26)], # between the eyes
