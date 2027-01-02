@@ -670,6 +670,8 @@ Hatch_UpdateFrontpicBGMapCenter:
 	ld bc, SCREEN_AREA
 	ld a, ' '
 	rst ByteFill
+	; Hide the old picture, so that it isn't seen in the new one's colors.
+	call ApplyTilemapInVBlank
 	pop bc
 	pop hl
 	ld a, b
@@ -725,6 +727,7 @@ EggHatch_AnimationSequence:
 	lb bc, HIGH(vBGMap0), $31 ; Egg tiles start at c
 	ld a, EGG
 	call Hatch_UpdateFrontpicBGMapCenter
+	call Hatch_LoadShellPal
 	ld c, 80
 	call DelayFrames
 	xor a
@@ -790,6 +793,24 @@ Hatch_LoadFrontpicPal:
 	ld a, CGB_EVOLUTION
 	jmp GetCGBLayout
 
+Hatch_LoadShellPal:
+; The cracks and shell fragments use the egg's white, stripes and outline.
+; Color 0 is transparent in sprites, so white goes in color 1.
+	ldh a, [rWBK]
+	push af
+	ld a, BANK(wBGPals1)
+	ldh [rWBK], a
+	ld hl, wBGPals1 palette 0
+	ld de, wOBPals1 palette 0 + 2
+	ld bc, 1 colors
+	rst CopyBytes
+	ld hl, wBGPals1 palette 0 + 4
+	ld bc, 2 colors
+	rst CopyBytes
+	pop af
+	ldh [rWBK], a
+	jmp SetDefaultBGPAndOBP
+
 EggHatch_CrackShell:
 	ld a, [wFrameCounter]
 	dec a
@@ -800,9 +821,9 @@ EggHatch_CrackShell:
 	ret nc
 	swap a
 	srl a
-	add 9 * 8 + 4
+	add 9 * 8 + 7
 	ld d, a
-	ld e, 11 * 8
+	ld e, 11 * 8 + 4
 	ld a, SPRITE_ANIM_INDEX_EGG_CRACK
 	call InitSpriteAnimStruct
 	ld hl, SPRITEANIMSTRUCT_TILE_ID
@@ -855,16 +876,16 @@ Hatch_InitShellFragments:
 
 .SpriteData:
 ; Probably OAM.
-	dsprite 10, 4,  9, 0, $00, $4 | OAM_XFLIP
-	dsprite 11, 4,  9, 0, $01, $4
-	dsprite 10, 4, 10, 0, $00, $0 | OAM_XFLIP
-	dsprite 11, 4, 10, 0, $01, $0
-	dsprite 10, 4, 11, 0, $02, $4 | OAM_XFLIP
-	dsprite 11, 4, 11, 0, $03, $4
-	dsprite 10, 0,  9, 4, $00, $6 | OAM_XFLIP
-	dsprite 12, 0,  9, 4, $01, $2
-	dsprite 10, 0, 10, 4, $02, $2 | OAM_XFLIP
-	dsprite 12, 0, 10, 4, $03, $6
+	dsprite 11, 0,  9, 3, $00, $4 | OAM_XFLIP
+	dsprite 12, 0,  9, 3, $01, $4
+	dsprite 11, 0, 10, 3, $00, $0 | OAM_XFLIP
+	dsprite 12, 0, 10, 3, $01, $0
+	dsprite 11, 0, 11, 3, $02, $4 | OAM_XFLIP
+	dsprite 12, 0, 11, 3, $03, $4
+	dsprite 10, 4,  9, 7, $00, $6 | OAM_XFLIP
+	dsprite 12, 4,  9, 7, $01, $2
+	dsprite 10, 4, 10, 7, $02, $2 | OAM_XFLIP
+	dsprite 12, 4, 10, 7, $03, $6
 	db -1
 
 Hatch_ShellFragmentLoop:
