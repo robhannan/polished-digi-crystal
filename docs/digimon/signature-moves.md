@@ -1,9 +1,9 @@
 # Signature moves
 
-Every Digimon from the Rookie stage up has its signature in `data/moves/signature_moves.asm`, except Porymon and the five `???` Digimon below.
+Every Digimon from the Rookie stage up has its signature in `data/moves/signature_moves.asm`, except Porymon.
 
 - **Names** come from the dub names on [Wikimon](https://wikimon.net), except for the three marked below and WarPorymon's, which is made up.
-- **The base move** decides type, power, effect and PP, as on the standard version. Learnsets don't change, apart from Tentomon's Spark, which moved from level 13 to 14.
+- **The base move** decides type, power, effect and PP, as on the standard version. Learnsets don't change, apart from Tentomon's Spark, which moved from level 13 to 14, and the new move of the `???` Digimon.
 
 ## Decided
 
@@ -15,14 +15,17 @@ Every Digimon from the Rookie stage up has its signature in `data/moves/signatur
 - **Swimmon's Brine Pistol, Ebonwumon's Black Hail and Marinekimeramon's Poseidon Vortex** are original or translated names, as they have no dub name.
 - **Fresh and In-Training Digimon** have none. Nearly all of them blow bubbles, and few have a move that fits.
 
-## Still to do: `???` Digimon
+## The `???` Digimon
 
-These wait for the new `???` move, so only the names are planned.
+They share a new move, Oblivion, which took the place of Double Slap. It is of the `???` type, with 100 power, 100% accuracy and 10 PP, and does neutral damage to every type.
 
-| Digimon | Signature |
-|---|---|
-| Kimeramon | Heat Viper |
-| Millenniummon | Time Unlimited |
-| Moon=Millenniummon | Death Crystal (no dub name) |
-| ZeedMilleniummon | Chrono Paradox |
-| Eater | Vanquish Drive |
+- **It uses the higher of Attack and Sp. Atk**, and is physical or special to match. Stat stages don't count, so the menus always show what it will be in battle.
+- **Only these five learn it**: when they digivolve, and again at level 57 (50 for Kimeramon). There is no TM, and Metronome can't pick it.
+
+| Digimon | Signature | Animation |
+|---|---|---|
+| Kimeramon | Heat Viper | Heat rays from all four arms |
+| Millenniummon | Time Unlimited | A clock speeds up, stops and is cut apart |
+| Moon=Millenniummon | Death Crystal (no dub name) | Dark crystals fly at the target and grow around it |
+| ZeedMilleniummon | Chrono Paradox | A rift in space-time opens |
+| Eater | Vanquish Drive | Takes in energy and releases it. This is a guess, as no source describes it |

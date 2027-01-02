@@ -999,6 +999,148 @@ BattleAnim_TerraTriAttack:
 	anim_wait 24
 	anim_ret
 
+BattleAnim_HeatViper:
+; Heat rays from all four arms
+	anim_setobjpal PAL_BATTLE_OB_BLUE, PAL_BTLCUSTOM_FIRE
+	anim_setobjpal PAL_BATTLE_OB_RED, PAL_BTLCUSTOM_FIRE
+	anim_2gfx ANIM_GFX_CHARGE, ANIM_GFX_EXPLOSION
+	anim_bgp $1b
+	anim_bgeffect ANIM_BG_SHAKE_SCREEN_X, $40, $1, $0
+.loop
+	anim_sound 6, 2, SFX_EMBER
+	anim_obj ANIM_OBJ_DRAGON_PULSE, 48, 72, $6
+	anim_wait 2
+	anim_obj ANIM_OBJ_DRAGON_PULSE, 72, 80, $6
+	anim_wait 2
+	anim_obj ANIM_OBJ_DRAGON_PULSE, 40, 96, $6
+	anim_wait 2
+	anim_obj ANIM_OBJ_DRAGON_PULSE, 64, 104, $6
+	anim_wait 2
+	anim_loop 7, .loop
+	anim_bgeffect ANIM_BG_SHAKE_SCREEN_X, $48, $4, $0
+	anim_call BattleAnimSub_Explosions
+	anim_call BattleAnimSub_Explosions
+	anim_wait 24
+	anim_ret
+
+BattleAnim_TimeUnlimited:
+; A clock runs faster and faster until time stops, and then shatters
+	anim_2gfx ANIM_GFX_CLOCK, ANIM_GFX_CUT
+	anim_bgp $1b
+	anim_obj ANIM_OBJ_CLOCK, 136, 52, $0
+.loop
+	anim_sound 0, 1, SFX_MENU
+	anim_wait 12
+	anim_loop 4, .loop
+.loop2
+	anim_sound 0, 1, SFX_MENU
+	anim_wait 6
+	anim_loop 4, .loop2
+.loop3
+	anim_sound 0, 1, SFX_MENU
+	anim_wait 4
+	anim_loop 4, .loop3
+	anim_bgp $e4
+	anim_sound 0, 1, SFX_GRAVITY
+	anim_wait 40
+	anim_bgeffect ANIM_BG_FLASH_INVERTED, $0, $4, $6
+	anim_bgeffect ANIM_BG_SHAKE_SCREEN_X, $30, $4, $0
+	anim_sound 0, 1, SFX_RAZOR_WIND
+	anim_obj ANIM_OBJ_CUT_LONG_DOWN_LEFT, 152, 36, $0
+	anim_obj ANIM_OBJ_CUT_LONG_DOWN_RIGHT, 116, 40, $0
+	anim_wait 10
+	anim_sound 0, 1, SFX_RAZOR_WIND
+	anim_obj ANIM_OBJ_CUT_LONG_DOWN_LEFT, 164, 48, $0
+	anim_obj ANIM_OBJ_CUT_LONG_DOWN_RIGHT, 124, 28, $0
+	anim_wait 20
+	anim_clearobjs
+	anim_wait 24
+	anim_ret
+
+BattleAnim_DeathCrystal:
+; Dark crystals fly at the target and encase it
+	anim_setobjpal PAL_BATTLE_OB_BLUE, PAL_BTLCUSTOM_PURPLE
+	anim_2gfx ANIM_GFX_DIAMOND, ANIM_GFX_ICE
+	anim_bgp $1b
+	anim_sound 0, 0, SFX_CURSE
+	anim_obj ANIM_OBJ_DIAMOND, 48, 80, $28
+	anim_obj ANIM_OBJ_DIAMOND, 48, 80, $5c
+	anim_obj ANIM_OBJ_DIAMOND, 48, 80, $10
+	anim_obj ANIM_OBJ_DIAMOND, 48, 80, $e8
+	anim_obj ANIM_OBJ_DIAMOND, 48, 80, $9c
+	anim_obj ANIM_OBJ_DIAMOND, 48, 80, $d0
+	anim_wait 64
+FOR x, 1, 7
+	anim_sound 16, 2, SFX_SHINE
+	anim_incobj x
+	anim_wait 4
+ENDR
+	anim_wait 30
+	anim_sound 0, 1, SFX_SPITE
+	anim_bgeffect ANIM_BG_SHAKE_SCREEN_X, $30, $2, $0
+	anim_obj ANIM_OBJ_ICE_BUILDUP, 136, 74, $10
+	anim_wait 72
+	anim_ret
+
+BattleAnim_ChronoParadox:
+; Opens a rift in space-time
+	anim_setobjpal PAL_BATTLE_OB_GRAY, PAL_BTLCUSTOM_PURPLE
+	anim_setobjpal PAL_BATTLE_OB_YELLOW, PAL_BTLCUSTOM_PURPLE
+	anim_2gfx ANIM_GFX_RIFT, ANIM_GFX_CHARGE
+	anim_bgp $1b
+	anim_sound 0, 1, SFX_RAZOR_WIND
+	anim_obj ANIM_OBJ_RIFT, 136, 52, $0
+	anim_wait 18
+	anim_bgeffect ANIM_BG_PSYCHIC, $0, $0, $0
+	anim_sound 0, 1, SFX_GRAVITY
+.loop
+	anim_obj ANIM_OBJ_ENERGY_ORB, 136, 52, $0
+	anim_wait 6
+	anim_obj ANIM_OBJ_ENERGY_ORB, 136, 52, $18
+	anim_wait 6
+	anim_obj ANIM_OBJ_ENERGY_ORB, 136, 52, $30
+	anim_wait 6
+	anim_obj ANIM_OBJ_ENERGY_ORB, 136, 52, $10
+	anim_wait 6
+	anim_loop 2, .loop
+	anim_wait 24
+	anim_incbgeffect ANIM_BG_PSYCHIC
+	anim_sound 0, 1, SFX_SPITE
+	anim_bgeffect ANIM_BG_FLASH_INVERTED, $0, $4, $4
+	anim_wait 40
+	anim_ret
+
+BattleAnim_VanquishDrive:
+; Devours energy, and releases it all at once
+	anim_setobjpal PAL_BATTLE_OB_YELLOW, PAL_BTLCUSTOM_PURPLE
+	anim_setobjpal PAL_BATTLE_OB_RED, PAL_BTLCUSTOM_PURPLE
+	anim_3gfx ANIM_GFX_CHARGE, ANIM_GFX_FOCUS_BLAST, ANIM_GFX_EXPLOSION
+	anim_bgp $1b
+.loop
+	anim_sound 0, 0, SFX_CURSE
+	anim_obj ANIM_OBJ_ENERGY_ORB, 48, 88, $0
+	anim_wait 4
+	anim_obj ANIM_OBJ_ENERGY_ORB, 48, 88, $18
+	anim_wait 4
+	anim_obj ANIM_OBJ_ENERGY_ORB, 48, 88, $30
+	anim_wait 4
+	anim_obj ANIM_OBJ_ENERGY_ORB, 48, 88, $8
+	anim_wait 4
+	anim_loop 4, .loop
+	anim_wait 16
+	anim_clearobjs
+	anim_sound 6, 2, SFX_ZAP_CANNON
+	anim_bgeffect ANIM_BG_SHAKE_SCREEN_X, $10, $2, $0
+	anim_obj ANIM_OBJ_FOCUS_BLAST, 56, 88, $4
+	anim_wait 26
+	anim_bgeffect ANIM_BG_FLASH_INVERTED, $0, $4, $6
+	anim_bgeffect ANIM_BG_SHAKE_SCREEN_X, $50, $4, $0
+	anim_call BattleAnimSub_Explosions
+	anim_call BattleAnimSub_Explosions
+	anim_call BattleAnimSub_Explosions
+	anim_wait 24
+	anim_ret
+
 BattleAnimSub_Explosions:
 	anim_sound 0, 1, SFX_EGG_BOMB
 	anim_obj ANIM_OBJ_EXPLOSION1, 120, 40, $0

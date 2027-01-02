@@ -2743,6 +2743,7 @@ AIGetEnemyMove:
 	push bc
 	ld de, wEnemyMoveStruct
 	call GetFixedMoveStruct
+	farcall SetEnemyMoveCategory
 	jmp PopBCDEHL
 
 AI_80_20:

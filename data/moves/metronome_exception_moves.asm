@@ -7,6 +7,7 @@ MetronomeExcepts:
 	db ENDURE
 	db METRONOME
 	db MIRROR_COAT
+	db OBLIVION
 	db PROTECT
 	db SKETCH
 	db SLEEP_TALK

@@ -2336,7 +2336,7 @@ endc
 	learnset 38, RECOVER
 	learnset 44, SHADOW_BALL
 	learnset 50, NASTY_PLOT
-	learnset 57, HYPER_BEAM
+	learnset 57, OBLIVION
 
 	evos_attacks Shurimon
 	evo_data EVOLVE_LEVEL_IF, 40, EVO_NIGHT, TAOMON
@@ -2468,7 +2468,7 @@ endc
 	learnset 1, CONFUSION
 	learnset 4, HYPNOSIS ; Copycat → egg move
 	learnset 8, CALM_MIND ; Meditate → TM move
-	learnset 11, DOUBLE_SLAP
+	learnset 11, FURY_STRIKES ; Double Slap → similar move
 	learnset 13, PROTECT ; Mimic → event move
 	learnset 15, METRONOME ; Psywave → RBY TM move
 	learnset 18, ENCORE
@@ -2509,7 +2509,7 @@ endc
 	learnset 5, SING ; Lovely Kiss → Floramon move
 	learnset 8, SCREECH ; Lovely Kiss → LGPE move
 	learnset 11, ICY_WIND ; Powder Snow → TM move
-	learnset 15, DOUBLE_SLAP
+	learnset 15, FURY_STRIKES ; Double Slap → similar move
 	learnset 18, ICE_PUNCH
 	learnset 21, METRONOME ; Heart Stamp → RBY TM move
 	learnset 25, MEAN_LOOK
@@ -2916,7 +2916,7 @@ endc
 	learnset 38, FLASH_CANNON
 	learnset 44, CRUNCH
 	learnset 50, RECOVER
-	learnset 57, HYPER_BEAM
+	learnset 57, OBLIVION
 
 	evos_attacks MileniumonGalarian
 	learnset 1, GUST
@@ -2950,7 +2950,7 @@ endc
 	learnset 38, BARRIER
 	learnset 44, DARK_PULSE
 	learnset 50, PSYCHIC_M
-	learnset 57, FUTURE_SIGHT
+	learnset 57, OBLIVION
 
 	evos_attacks MmileniumnGalarian
 	learnset 1, PECK
@@ -2983,7 +2983,7 @@ endc
 	learnset 38, RECOVER
 	learnset 44, FLASH_CANNON
 	learnset 50, OUTRAGE
-	learnset 57, HYPER_BEAM
+	learnset 57, OBLIVION
 
 	evos_attacks ZmileniumnGalarian
 	learnset 1, GUST
@@ -3049,7 +3049,7 @@ endc
 	learnset 32, SLASH
 	learnset 38, X_SCISSOR
 	learnset 44, CRUNCH
-	learnset 50, DARK_PULSE
+	learnset 50, OBLIVION
 	learnset 57, OUTRAGE
 
 	evos_attacks Mewtwo
@@ -4721,7 +4721,7 @@ endc
 	learnset 1, GROWL
 	learnset 5, LEER ; Tail Whip → similar move
 	learnset 9, SWEET_KISS ; Refresh → Happiny move
-	learnset 12, DOUBLE_SLAP
+	learnset 12, FURY_STRIKES ; Double Slap → similar move
 	learnset 16, FRESH_SNACK ; Soft-Boiled → similar move
 	learnset 20, METRONOME ; Bestow → egg move
 	learnset 23, MINIMIZE
@@ -4915,7 +4915,6 @@ endc
 	learnset 22, SWIFT
 	learnset 25, SCREECH
 	learnset 29, AGILITY
-	learnset 32, DOUBLE_SLAP ; Double Hit → egg move
 	learnset 36, ACROBATICS ; Fling → TM move
 	learnset 39, NASTY_PLOT
 	learnset 43, DOUBLE_EDGE ; Last Resort → tutor move
@@ -4968,7 +4967,7 @@ endc
 	learnset 1, TACKLE  ; Pound → similar move
 	learnset 4, HYPNOSIS ; Copycat → egg move
 	learnset 8, CALM_MIND ; Meditate → TM move
-	learnset 11, DOUBLE_SLAP
+	learnset 11, FURY_STRIKES ; Double Slap → similar move
 	learnset 13, PROTECT ; Mimic → event move
 	learnset 15, METRONOME ; Psywave → RBY TM move
 	learnset 18, ENCORE

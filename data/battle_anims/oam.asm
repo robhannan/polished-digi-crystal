@@ -298,6 +298,14 @@ BattleAnimOAMData:
 	battleanimoam $00,  4, .OAMData_BoneMissileEye ; BATTLEANIMOAMSET_BONE_MISSILE_EYE
 	battleanimoam $00, 13, .OAMData_ScytheRaised; BATTLEANIMOAMSET_SCYTHE_RAISED
 	battleanimoam $00, 13, .OAMData_ScytheSwung; BATTLEANIMOAMSET_SCYTHE_SWUNG
+	battleanimoam $00, 16, .OAMData_Clock0 ; BATTLEANIMOAMSET_CLOCK_0
+	battleanimoam $00, 16, .OAMData_Clock1 ; BATTLEANIMOAMSET_CLOCK_1
+	battleanimoam $00, 16, .OAMData_Clock2 ; BATTLEANIMOAMSET_CLOCK_2
+	battleanimoam $00, 16, .OAMData_Clock3 ; BATTLEANIMOAMSET_CLOCK_3
+	battleanimoam $00, 16, .OAMData_Clock4 ; BATTLEANIMOAMSET_CLOCK_4
+	battleanimoam $00, 12, .OAMData_Rift0  ; BATTLEANIMOAMSET_RIFT_0
+	battleanimoam $00, 16, .OAMData_Rift1  ; BATTLEANIMOAMSET_RIFT_1
+	battleanimoam $00, 20, .OAMData_Rift2  ; BATTLEANIMOAMSET_RIFT_2
 	assert_table_length NUM_BATTLEANIMOAMSETS
 
 .OAMData_11:
@@ -1984,3 +1992,147 @@ BattleAnimOAMData:
 	dbsprite   0,   0,  0,  0, $15, $0
 	dbsprite  -1,   1,  0,  0, $16, $0
 	dbsprite   0,   1,  0,  0, $17, $0
+
+.OAMData_Clock0:
+	dbsprite  -2,  -2,  0,  0, $00, $0
+	dbsprite  -1,  -2,  0,  0, $01, $0
+	dbsprite   0,  -2,  0,  0, $01, OAM_XFLIP
+	dbsprite   1,  -2,  0,  0, $00, OAM_XFLIP
+	dbsprite  -2,  -1,  0,  0, $02, $0
+	dbsprite  -1,  -1,  0,  0, $03, $0
+	dbsprite   0,  -1,  0,  0, $03, OAM_XFLIP
+	dbsprite   1,  -1,  0,  0, $02, OAM_XFLIP
+	dbsprite  -2,   0,  0,  0, $02, OAM_YFLIP
+	dbsprite  -1,   0,  0,  0, $04, $0
+	dbsprite   0,   0,  0,  0, $04, OAM_XFLIP
+	dbsprite   1,   0,  0,  0, $02, OAM_XFLIP | OAM_YFLIP
+	dbsprite  -2,   1,  0,  0, $00, OAM_YFLIP
+	dbsprite  -1,   1,  0,  0, $01, OAM_YFLIP
+	dbsprite   0,   1,  0,  0, $01, OAM_XFLIP | OAM_YFLIP
+	dbsprite   1,   1,  0,  0, $00, OAM_XFLIP | OAM_YFLIP
+
+.OAMData_Clock1:
+	dbsprite  -2,  -2,  0,  0, $00, $0
+	dbsprite  -1,  -2,  0,  0, $01, $0
+	dbsprite   0,  -2,  0,  0, $01, OAM_XFLIP
+	dbsprite   1,  -2,  0,  0, $00, OAM_XFLIP
+	dbsprite  -2,  -1,  0,  0, $02, $0
+	dbsprite  -1,  -1,  0,  0, $05, $0
+	dbsprite   0,  -1,  0,  0, $06, $0
+	dbsprite   1,  -1,  0,  0, $02, OAM_XFLIP
+	dbsprite  -2,   0,  0,  0, $02, OAM_YFLIP
+	dbsprite  -1,   0,  0,  0, $04, $0
+	dbsprite   0,   0,  0,  0, $04, OAM_XFLIP
+	dbsprite   1,   0,  0,  0, $02, OAM_XFLIP | OAM_YFLIP
+	dbsprite  -2,   1,  0,  0, $00, OAM_YFLIP
+	dbsprite  -1,   1,  0,  0, $01, OAM_YFLIP
+	dbsprite   0,   1,  0,  0, $01, OAM_XFLIP | OAM_YFLIP
+	dbsprite   1,   1,  0,  0, $00, OAM_XFLIP | OAM_YFLIP
+
+.OAMData_Clock2:
+	dbsprite  -2,  -2,  0,  0, $00, $0
+	dbsprite  -1,  -2,  0,  0, $01, $0
+	dbsprite   0,  -2,  0,  0, $01, OAM_XFLIP
+	dbsprite   1,  -2,  0,  0, $00, OAM_XFLIP
+	dbsprite  -2,  -1,  0,  0, $02, $0
+	dbsprite  -1,  -1,  0,  0, $05, $0
+	dbsprite   0,  -1,  0,  0, $07, $0
+	dbsprite   1,  -1,  0,  0, $02, OAM_XFLIP
+	dbsprite  -2,   0,  0,  0, $02, OAM_YFLIP
+	dbsprite  -1,   0,  0,  0, $04, $0
+	dbsprite   0,   0,  0,  0, $08, $0
+	dbsprite   1,   0,  0,  0, $02, OAM_XFLIP | OAM_YFLIP
+	dbsprite  -2,   1,  0,  0, $00, OAM_YFLIP
+	dbsprite  -1,   1,  0,  0, $01, OAM_YFLIP
+	dbsprite   0,   1,  0,  0, $01, OAM_XFLIP | OAM_YFLIP
+	dbsprite   1,   1,  0,  0, $00, OAM_XFLIP | OAM_YFLIP
+
+.OAMData_Clock3:
+	dbsprite  -2,  -2,  0,  0, $00, $0
+	dbsprite  -1,  -2,  0,  0, $01, $0
+	dbsprite   0,  -2,  0,  0, $01, OAM_XFLIP
+	dbsprite   1,  -2,  0,  0, $00, OAM_XFLIP
+	dbsprite  -2,  -1,  0,  0, $02, $0
+	dbsprite  -1,  -1,  0,  0, $05, $0
+	dbsprite   0,  -1,  0,  0, $05, OAM_XFLIP
+	dbsprite   1,  -1,  0,  0, $02, OAM_XFLIP
+	dbsprite  -2,   0,  0,  0, $02, OAM_YFLIP
+	dbsprite  -1,   0,  0,  0, $04, $0
+	dbsprite   0,   0,  0,  0, $09, $0
+	dbsprite   1,   0,  0,  0, $02, OAM_XFLIP | OAM_YFLIP
+	dbsprite  -2,   1,  0,  0, $00, OAM_YFLIP
+	dbsprite  -1,   1,  0,  0, $01, OAM_YFLIP
+	dbsprite   0,   1,  0,  0, $01, OAM_XFLIP | OAM_YFLIP
+	dbsprite   1,   1,  0,  0, $00, OAM_XFLIP | OAM_YFLIP
+
+.OAMData_Clock4:
+	dbsprite  -2,  -2,  0,  0, $00, $0
+	dbsprite  -1,  -2,  0,  0, $01, $0
+	dbsprite   0,  -2,  0,  0, $01, OAM_XFLIP
+	dbsprite   1,  -2,  0,  0, $00, OAM_XFLIP
+	dbsprite  -2,  -1,  0,  0, $02, $0
+	dbsprite  -1,  -1,  0,  0, $05, $0
+	dbsprite   0,  -1,  0,  0, $05, OAM_XFLIP
+	dbsprite   1,  -1,  0,  0, $02, OAM_XFLIP
+	dbsprite  -2,   0,  0,  0, $02, OAM_YFLIP
+	dbsprite  -1,   0,  0,  0, $03, OAM_YFLIP
+	dbsprite   0,   0,  0,  0, $03, OAM_XFLIP | OAM_YFLIP
+	dbsprite   1,   0,  0,  0, $02, OAM_XFLIP | OAM_YFLIP
+	dbsprite  -2,   1,  0,  0, $00, OAM_YFLIP
+	dbsprite  -1,   1,  0,  0, $01, OAM_YFLIP
+	dbsprite   0,   1,  0,  0, $01, OAM_XFLIP | OAM_YFLIP
+	dbsprite   1,   1,  0,  0, $00, OAM_XFLIP | OAM_YFLIP
+
+.OAMData_Rift0:
+	dbsprite  -1,  -3,  0,  0, $00, $0
+	dbsprite   0,  -3,  0,  0, $01, $0
+	dbsprite  -1,  -2,  0,  0, $02, $0
+	dbsprite   0,  -2,  0,  0, $03, $0
+	dbsprite  -1,  -1,  0,  0, $04, $0
+	dbsprite   0,  -1,  0,  0, $05, $0
+	dbsprite  -1,   0,  0,  0, $06, $0
+	dbsprite   0,   0,  0,  0, $07, $0
+	dbsprite  -1,   1,  0,  0, $08, $0
+	dbsprite   0,   1,  0,  0, $09, $0
+	dbsprite  -1,   2,  0,  0, $0a, $0
+	dbsprite   0,   2,  0,  0, $0b, $0
+
+.OAMData_Rift1:
+	dbsprite  -1,  -3,  0,  0, $0c, $0
+	dbsprite   0,  -3,  0,  0, $0d, $0
+	dbsprite  -1,  -2,  0,  0, $0e, $0
+	dbsprite   0,  -2,  0,  0, $0f, $0
+	dbsprite   1,  -2,  0,  0, $0a, OAM_XFLIP | OAM_YFLIP
+	dbsprite  -1,  -1,  0,  0, $10, $0
+	dbsprite   0,  -1,  0,  0, $11, $0
+	dbsprite   1,  -1,  0,  0, $0a, OAM_XFLIP | OAM_YFLIP
+	dbsprite  -2,   0,  0,  0, $12, $0
+	dbsprite  -1,   0,  0,  0, $13, $0
+	dbsprite   0,   0,  0,  0, $14, $0
+	dbsprite  -1,   1,  0,  0, $15, $0
+	dbsprite   0,   1,  0,  0, $16, $0
+	dbsprite   1,   1,  0,  0, $17, $0
+	dbsprite  -1,   2,  0,  0, $18, $0
+	dbsprite   0,   2,  0,  0, $19, $0
+
+.OAMData_Rift2:
+	dbsprite  -1,  -3,  0,  0, $1a, $0
+	dbsprite   0,  -3,  0,  0, $1b, $0
+	dbsprite  -2,  -2,  0,  0, $1c, $0
+	dbsprite  -1,  -2,  0,  0, $1d, $0
+	dbsprite   0,  -2,  0,  0, $1e, $0
+	dbsprite   1,  -2,  0,  0, $1f, $0
+	dbsprite  -2,  -1,  0,  0, $20, $0
+	dbsprite  -1,  -1,  0,  0, $21, $0
+	dbsprite   0,  -1,  0,  0, $22, $0
+	dbsprite   1,  -1,  0,  0, $23, $0
+	dbsprite  -2,   0,  0,  0, $24, $0
+	dbsprite  -1,   0,  0,  0, $25, $0
+	dbsprite   0,   0,  0,  0, $26, $0
+	dbsprite   1,   0,  0,  0, $27, $0
+	dbsprite  -2,   1,  0,  0, $28, $0
+	dbsprite  -1,   1,  0,  0, $29, $0
+	dbsprite   0,   1,  0,  0, $2a, $0
+	dbsprite   1,   1,  0,  0, $2b, $0
+	dbsprite  -1,   2,  0,  0, $2c, $0
+	dbsprite   0,   2,  0,  0, $2d, $0
