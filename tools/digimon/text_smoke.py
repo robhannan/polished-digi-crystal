@@ -1793,12 +1793,12 @@ def bag(game):
 	game.forget('Leer')
 	game.back('Rare Candy')
 	game.use('Rare Candy', 'Nyokomon')
-	game.mash('is Digivolving!')
-	game.mash('Digivolved into')
+	game.mash('Nyokomon digivolve to…')
+	game.mash('Yokomon!')
 	game.back('Rare Candy')
 	game.leave()
 	return ('Repels weak Digimon for 100 steps.', 'Kimeramon recovered', 'Kimeramon grew to level 44!',
-		'Kimeramon wants to learn Crunch!', 'forgot Leer.', 'Kimeramon learned Crunch!', 'What? Nyokomon is Digivolving!')
+		'Kimeramon wants to learn Crunch!', 'forgot Leer.', 'Kimeramon learned Crunch!', 'Nyokomon digivolve to… Yokomon!')
 
 
 def digimentals(game):
@@ -1827,7 +1827,7 @@ def digimentals(game):
 			game.tick(60)
 			game.check_rows([rf'{name}.*'])
 			game.choose(name)
-			game.mash(f'Digivolved into {result}!')
+			game.mash(f'{result}!')
 		else:
 			seen = game.record.text().count('any effect')
 			game.use(item, name)
@@ -1840,13 +1840,13 @@ def digimentals(game):
 	game.choose('Bag')
 	game.tick(90)
 	game.use('Digimental of Miracles', 'Veemon')
-	game.mash(lambda: game.record.text().count('Digivolved into Magnamon!') == 2, what='the second Magnamon')
+	game.mash(lambda: game.record.text().count('Magnamon!') == 2, what='the second Magnamon')
 	game.back('Digimental of Miracles')
 	game.leave()
 	where = game.address('wKeyItems')
 	if [game.boy.memory[where[0], where[1] + i] for i in range(4)] != owned + [0]:
 		game.record.error('key items', 'a Digimental was used up')
-	return 'Digivolved into Shadramon!', 'Digivolved into Magnamon!'
+	return 'Wormmon armor digivolve to… Shadramon!', 'Veemon armor digivolve to… Magnamon!'
 
 
 def crests(game):
@@ -1874,16 +1874,49 @@ def crests(game):
 		if name == 'Wargreymon':
 			game.mash(lambda: game.record.text().count('any effect') > seen, what='no effect')
 		elif name == 'Gomamon':
-			game.mash('Digivolved into Vikemon!')
+			game.mash('Vikemon!')
 		else:
 			done += 1
-			game.mash(lambda: game.record.text().count('Digivolved into Wargreymon!') == done, what=f'{name} to warp')
+			game.mash(lambda: game.record.text().count('Wargreymon!') == done, what=f'{name} to warp')
 		game.back(crest)
 	game.leave()
 	where = game.address('wKeyItems')
 	if 0 in [game.boy.memory[where[0], where[1] + i] for i in range(3)]:
 		game.record.error('key items', 'a crest was used up')
-	return 'Digivolved into Wargreymon!', 'Digivolved into Vikemon!'
+	return 'Agumon warp digivolve to… Wargreymon!', 'Gomamon warp digivolve to… Vikemon!'
+
+
+def dna(game):
+	"""DNA Digivolutions with one partner and with several, and one that the player cancels."""
+	def fuse(leader):
+		game.press('start', after=60)
+		game.choose('Digimon')
+		game.tick(60)
+		game.choose(leader)
+		game.tick(30)
+		game.choose('DNA')
+		game.mash(lambda: game.cursor_at('Yes'), what='the question')
+		game.choose('Yes')
+
+	game.add('EXVEEMON', 40)
+	game.add('STINGMON', 40)
+	fuse('Ex-Veemon')
+	game.mash('DNA digivolve to…')
+	game.wait(lambda: 'Huh?' in game.record.text() or game.press('b', after=10), 900, 'it to stop')
+	game.mash(lambda: game.cursor_at('Ex-Veemon'), what='the party')
+	game.leave()
+	fuse('Ex-Veemon')
+	game.mash('Paildramon!')
+	game.mash(lambda: game.cursor_at('Paildramon'), what='the party')
+	game.leave()
+	for name in 'DEVIMON', 'GREYMON', 'GARURUMON', 'KABUTRIMON':
+		game.add(name, 40, ['SCRATCH'])  # room for Kimeramon's move
+	fuse('Devimon')
+	game.mash('Kimeramon!')
+	game.mash(lambda: game.cursor_at('Kimeramon'), what='the party')
+	game.leave()
+	return ('Huh? Ex-Veemon and Stingmon stopped DNA Digivolving!', 'Ex-Veemon and Stingmon DNA digivolve to… Paildramon!',
+		'Devimon, Greymon, Garurumon and Kabutrimon DNA digivolve to… Kimeramon!')
 
 
 def lists(game):
@@ -2802,7 +2835,7 @@ def signature_moves(game):
 			break
 		game.press('right', after=60)
 	game.use('Rare Candy', 'Gabumon')
-	game.mash('Digivolved into Garurumon!')
+	game.mash('Garurumon!')
 	game.back('Rare Candy')
 	game.leave()
 	game.script('opentext', game.special('MoveDeletion'), 'waitbutton', 'closetext')
@@ -3604,7 +3637,7 @@ def battle_kinds(game):
 			'startbattle', 'reloadmapafterbattle')
 		game.turn('before the new species', foe, LONG_SPECIES)
 		game.attack('Tackle')
-		game.mash('Digivolved into')
+		game.mash('digivolve to…')
 		game.mash(lambda: game.cursor_at('Yes') or game.cursor_at('Fight'), what='the next turn')
 		if game.cursor_at('Yes'):
 			game.press('b')
@@ -3699,11 +3732,11 @@ def large_pictures(game):
 			break
 		game.press('right', after=40)
 	game.use('Rare Candy', 'Wooper')
-	game.mash('Digivolved into')
+	game.mash('Clodsire!')
 	game.back('Rare Candy')
 	game.leave()
 	return ('sent out Ditto!', 'Foe Ditto transformed into Magmortar!', 'sent out Magmortar!', 'made a substitute!',
-		'A wild Magmortar appeared!', 'Digimon', 'Your Wooper Digivolved into Clodsire!')
+		'A wild Magmortar appeared!', 'Digimon', 'Wooper digivolve to… Clodsire!')
 
 
 def intro(game):
@@ -4600,7 +4633,7 @@ def contest_boxes(game):
 	return 'Play with three coins?', 'Choose a card.'
 
 
-SCENARIOS = [intro, speeds, paragraphs, sign, yes_no, mart, items, phone, pokegear, pc, save, start_menu, short_start_menu, script_menus, pc_menus, submenus, yes_no_screens, egg, bag, digimentals, crests, lists, long_lists, item_pc, long_item_pc, mailbox, main_menu, options, initial_options, reset_clock, clock, card, naming, cases, apricorns, fruit_trees, moves, signature_moves, party, party_hp, long_party, summary, summary_pages, summary_elsewhere, move_screens, wild, win, faint, trainer, command_menus, battle_names, battle_kinds, tutorial, large_pictures, picture,
+SCENARIOS = [intro, speeds, paragraphs, sign, yes_no, mart, items, phone, pokegear, pc, save, start_menu, short_start_menu, script_menus, pc_menus, submenus, yes_no_screens, egg, bag, digimentals, crests, dna, lists, long_lists, item_pc, long_item_pc, mailbox, main_menu, options, initial_options, reset_clock, clock, card, naming, cases, apricorns, fruit_trees, moves, signature_moves, party, party_hp, long_party, summary, summary_pages, summary_elsewhere, move_screens, wild, win, faint, trainer, command_menus, battle_names, battle_kinds, tutorial, large_pictures, picture,
 	center, screens, box_details, box_menus, box_moves, small_boxes, decorations, contest_boxes]
 
 
