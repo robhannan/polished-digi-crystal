@@ -464,7 +464,7 @@ ForewarnAbility:
 	call BeginAndShowUserAbility
 	pop af
 	ld [wNamedObjectIndex], a
-	call GetMoveName
+	farcall GetOpponentMoveName
 	ld hl, ForewarnText
 	call StdBattleTextbox
 	jmp EndAbility
@@ -1041,7 +1041,7 @@ CannotUseTextAbility:
 	ld a, BATTLE_VARS_MOVE_OPP
 	call GetBattleVar
 	ld [wNamedObjectIndex], a
-	call GetMoveName
+	farcall GetOpponentMoveName
 	call BeginAndShowUserAbility
 	ld hl, CannotUseText
 	call StdBattleTextbox

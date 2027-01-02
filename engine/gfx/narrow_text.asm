@@ -1634,7 +1634,14 @@ PlaceNarrowMoveList::
 	ld a, c
 	ld [wNumMoves], a
 	push bc
-	call GetMoveName
+	ld a, [wMoveSelectionMenuType]
+	and a
+	jr nz, .party
+	farcall GetUserMoveName
+	jr .named
+.party
+	farcall GetPartyMoveName
+.named
 	pop bc
 .got_name
 	ld c, NARROW_MOVE_CELLS

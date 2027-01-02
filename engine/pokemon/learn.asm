@@ -7,6 +7,11 @@ LearnMove:
 	ld de, wMonOrItemNameBuffer
 	ld bc, MON_NAME_LENGTH
 	rst CopyBytes
+	; The caller only knows the regular name of the move.
+	ld a, [wPutativeTMHMMove]
+	ld [wNamedObjectIndex], a
+	farcall GetPartyMoveName
+	call CopyName1
 
 .loop
 	ld hl, wForgettingMove
@@ -63,7 +68,7 @@ LearnMove:
 	ld [wPlayerEncoreCount], a
 
 .not_encored
-	call GetMoveName
+	farcall GetPartyMoveName
 	ld hl, Text_1_2_and_Poof ; 1, 2 and…
 	call PrintText
 

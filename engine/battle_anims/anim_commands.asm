@@ -1171,6 +1171,19 @@ ClearBattleAnims:
 	add hl, de
 	add hl, de
 	call GetBattleAnimPointer
+
+	; Signature moves have a bank of their own.
+	ld hl, -ANIM_SLP
+	add hl, de
+	jr c, .regular
+	ld hl, -FIRST_SIGNATURE_ANIM
+	add hl, de
+	ld a, BANK("Signature Animations")
+	jr c, .got_bank
+.regular
+	ld a, BANK("Battle Animations")
+.got_bank
+	ld [wBattleAnimBank], a
 	call BattleAnimAssignPals
 	jmp DelayFrame
 

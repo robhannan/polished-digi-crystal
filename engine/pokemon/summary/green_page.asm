@@ -110,7 +110,7 @@ INCLUDE "gfx/stats/green_page.pal"
 	ld [wNumMoves], a ; for ListMovePP
 	push hl
 	push bc
-	call GetMoveName
+	farcall GetTempMonMoveName
 	pop bc
 	pop hl
 	jr .got_name

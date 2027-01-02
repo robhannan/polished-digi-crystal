@@ -104,7 +104,7 @@ BattleCommand_sketch:
 	ld [hl], c
 
 .finished_overwriting_sketch
-	call GetMoveName
+	farcall GetUserMoveName
 	call AnimateCurrentMove
 	pop de
 	farcall SetDisableEncoreMoves

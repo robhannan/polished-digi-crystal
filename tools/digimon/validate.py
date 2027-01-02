@@ -132,6 +132,42 @@ def check_evo_texts():
 		check(key in texts, f'pokedex_evo.asm: no text for {method}, {value}, {condition}')
 
 
+def check_signature_moves(roster):
+	"""Every signature move belongs to a Digimon that learns it, and its name fits."""
+	sizes = dict(re.findall(r'^DEF (\w*MOVE_NAME_LENGTH) +EQU (\d+)', read('constants/text_constants.asm'), re.M))
+	for name in re.findall(r'^\tli "([^"]*)"', read('data/moves/names.asm'), re.M):
+		check(len(name) < int(sizes['REGULAR_MOVE_NAME_LENGTH']), f'names.asm: {name} is too long for a regular move')
+	labels = {row['constant']: label(row['constant']) for row in roster}
+	learnsets = dict(re.findall(r'^\tevos_attacks (\w+)\n(.*?)(?=^\tevos_attacks |\Z)', read('data/pokemon/evos_attacks.asm'), re.M | re.S))
+	on_evolving = {species: move for move, species in re.findall(r'^\tdb (\w+) +; (\w+)$', read('data/pokemon/evolution_moves.asm'), re.M)}
+	# The levels that each Digimon evolves from and to others at, other than by special conditions
+	ends, starts = {}, {}
+	for name, text in learnsets.items():
+		for level, result in re.findall(r'^\tevo_data EVOLVE_LEVEL, (\d+), (\w+)', text, re.M):
+			ends[name] = int(level)
+			starts[result] = min(int(level), starts.get(result, 100))
+	font = text_width.Font()
+	rows = re.findall(r'^\tsignature_move (\w+), +(\w+), +\w+, +"([^"]*)"', read('data/moves/signature_moves.asm'), re.M)
+	check(rows, 'signature_moves.asm: no moves found')
+	for (species, move), count in Counter(row[:2] for row in rows).items():
+		check(count == 1, f'signature_moves.asm: {species} has {count} names for {move}')
+	for species, move, name in rows:
+		if species not in labels:
+			check(False, f'signature_moves.asm: {species} is not a Digimon')
+			continue
+		key = labels[species] if labels[species] in learnsets else labels[species] + 'Plain'
+		levels = [int(level) for level in re.findall(rf'^\tlearnset (\d+), {move}\b', learnsets.get(key, ''), re.M)]
+		start, end = starts.get(species, 1), ends.get(key, 101)
+		# A move from before it evolved is fine too, if the one it evolves from has it by then
+		before = any(re.search(rf'EVOLVE_LEVEL, \d+, {species}\b', text) and any(int(level) < ends[name]
+			for level in re.findall(rf'^\tlearnset (\d+), {move}\b', text, re.M)) for name, text in learnsets.items())
+		check(before or on_evolving.get(species) == move or any(start <= level < end for level in levels),
+			f'signature_moves.asm: {species} does not learn {move} between levels {start} and {end - 1}')
+		# The other checks assume that no move has a wider name
+		check(font.width(name) <= font.width(text_width.MOVE), f'signature_moves.asm: {name} is wider than {text_width.MOVE}')
+	return len(rows)
+
+
 def check_art():
 	for path in tracked('gfx/pokemon'):
 		if path.endswith('/back.png'):
@@ -156,8 +192,9 @@ if __name__ == '__main__':
 	check_species_data(roster)
 	check_stages(roster, species)
 	check_evo_texts()
+	signatures = check_signature_moves(roster)
 	check_art()
 	for problem in problems:
 		print(problem)
-	print(f'{done} of {len(roster)} Digimon in place, {links} evolutions, {len(problems)} problems')
+	print(f'{done} of {len(roster)} Digimon in place, {links} evolutions, {signatures} signature moves, {len(problems)} problems')
 	raise SystemExit(bool(problems))

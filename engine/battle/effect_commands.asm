@@ -651,7 +651,7 @@ MoveDisabled:
 	ld a, BATTLE_VARS_MOVE
 	call GetBattleVar
 	ld [wNamedObjectIndex], a
-	call GetMoveName
+	farcall GetUserMoveName
 
 	ld hl, DisabledMoveText
 	jmp StdBattleTextbox
@@ -4955,7 +4955,7 @@ UpdateMoveData:
 	pop hl
 
 	call GetFixedMoveStruct
-	call GetMoveName
+	farcall GetUserMoveName
 	jmp CopyName1
 
 IsOpponentLeafGuardActive:
@@ -6875,6 +6875,9 @@ CheckBattleAnimSubstitution:
 	and a
 	ret nz
 
+	farcall GetUserSignatureAnim
+	jr c, .got_anim
+
 	ld a, [wFXAnimIDLo]
 	cp FRESH_SNACK
 	ld de, ANIM_MILK_DRINK
@@ -6906,6 +6909,7 @@ CheckBattleAnimSubstitution:
 	pop hl
 	call GetSpeciesAndFormIndexFromHL
 	ret nc
+.got_anim
 	ld a, e
 	ld [wFXAnimIDLo], a
 	ld a, d

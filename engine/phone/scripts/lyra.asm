@@ -52,13 +52,15 @@ LyraPhone_GetFirstMonNextMove:
 	; [wStringBuffer3] = species name
 	call EvolutionPhone_GetFirstNonEggPartyMon
 	; a = move level, d = move name
+	push bc ; species and form
 	farcall GetNextMove
+	pop bc
 	; [hScriptVar] = move level
 	ldh [hScriptVar], a
 	; [wStringBuffer1] = move name
 	ld a, d
 	ld [wNamedObjectIndex], a
-	jmp GetMoveName
+	farjp GetMonMoveName
 
 LyraPhoneScript_GreetingsTable:
 	table_width 2

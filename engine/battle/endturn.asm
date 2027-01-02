@@ -746,7 +746,7 @@ HandleWrap:
 	pop de
 	ld a, [de]
 	ld [wNamedObjectIndex], a
-	call GetMoveName
+	farcall GetOpponentMoveName
 	jmp StdBattleTextbox
 
 HandleEncore:
