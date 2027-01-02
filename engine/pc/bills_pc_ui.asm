@@ -531,8 +531,7 @@ BillsPC_WaitForLine:
 	cp c
 	ret c
 	cp SCREEN_HEIGHT_PX
-	jr nc, BillsPC_WaitForLine
-	call DelayFrame
+	call c, DelayFrame
 	jr BillsPC_WaitForLine
 
 BillsPC_DrawMonNames:
