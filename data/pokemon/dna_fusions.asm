@@ -24,6 +24,7 @@ DNAFusions:
 
 MACRO dna_group
 ; level, result, members...
+	assert _NARG - 2 <= MAX_DNA_PARTNERS + 1, "too many Digimon to fuse"
 	db \1
 	db _NARG - 2
 	for i, 3, _NARG + 1

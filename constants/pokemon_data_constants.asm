@@ -446,3 +446,6 @@ DEF PP_MASK    EQU %00111111
 
 ; party menu minis
 DEF MINI_OAM_COUNT EQU 5
+
+; DNA Digivolution
+DEF MAX_DNA_PARTNERS EQU 3 ; not counting the leader
