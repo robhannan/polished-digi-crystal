@@ -127,6 +127,7 @@ DEF COIN_LABEL_CELLS  EQU 3
 
 ; For the box of a contest, which can be behind a menu and a message
 DEF CONTEST_LABEL_TILE EQU $00 ; to $14
+DEF CONTEST_VALUE_X    EQU 7
 DEF CONTEST_NAME_CELLS EQU 11
 DEF CONTEST_LEVEL_CELLS EQU 3
 ; For comparing two Digimon, on a screen of its own

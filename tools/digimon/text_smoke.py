@@ -4085,12 +4085,13 @@ def contest_boxes(game):
 	game.wait(game.ended)
 	game.names.clear()
 
+	game.names['Kimeramon'] = longest
 	game.go('NATIONAL_PARK_BUG_CONTEST', 10, 40)
 	game.script(('callasm', game.sym['StartBugContestTimer']))
 	game.wait(game.ended)
 	game.set('wStatusFlags2', flags | 4)
 	game.poke('wParkBallsRemaining', 17)
-	for mon, rows in (0, [(1, 'Caught', 'None'), (5, 'Balls')]), (MONS['KIMERAMON'], [(1, 'Caught', 'Kimeramon'), (3, 'Level'), (5, 'Balls')]):
+	for mon, rows in (0, [(1, 'Caught', 'None'), (5, 'Balls')]), (MONS['KIMERAMON'], [(1, 'Caught', longest), (3, 'Level'), (5, 'Balls')]):
 		game.poke('wContestMon', mon & 255)
 		game.poke('wContestMonSpecies', mon & 255)
 		game.poke('wContestMonForm', 1)
@@ -4098,6 +4099,8 @@ def contest_boxes(game):
 		game.press('start', after=60)
 		expect_rows(game, 'the box of the contest', rows)
 		game.check_rows(['Balls +17'] + ['Level +13'] * (mon > 0))
+		if game.visible(1)[1][18] & 8:  # where names are, and no border
+			game.record.error('wrong text', 'the name is on top of the border', game.boy.screen.image)
 		looks = game.menu_looks()
 		game.choose('Quit')
 		game.mash(lambda: game.cursor_at('Yes') or game.cursor_at('No'), what='the question')

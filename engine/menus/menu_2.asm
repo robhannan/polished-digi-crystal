@@ -224,7 +224,7 @@ StartMenu_PrintBugContestStatus:
 	ld b, CONTEST_LABEL_TILE
 	call PlaceMenuLabels
 	push bc
-	hlcoord 8, 5
+	hlcoord CONTEST_VALUE_X, 5
 	ld de, wParkBallsRemaining
 	lb bc, PRINTNUM_LEFTALIGN | 1, 2
 	call PrintNum
@@ -239,7 +239,7 @@ StartMenu_PrintBugContestStatus:
 
 .no_contest_mon
 	pop bc
-	hlcoord 8, 1
+	hlcoord CONTEST_VALUE_X, 1
 	ld c, CONTEST_NAME_CELLS
 	call PlaceMenuLabel
 	ld a, [wContestMon]
@@ -249,7 +249,7 @@ StartMenu_PrintBugContestStatus:
 	ld de, .Level
 	ld c, CONTEST_LEVEL_CELLS
 	call PlaceMenuLabel
-	hlcoord 8, 3
+	hlcoord CONTEST_VALUE_X, 3
 	ld de, wContestMonLevel
 	lb bc, PRINTNUM_LEFTALIGN | 1, 3
 	call PrintNum

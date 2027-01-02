@@ -761,6 +761,8 @@ def check_decorations(font, species):
 	used += [*range(numbers['DECO_MENU_TILE'], numbers['DECO_MENU_TILE'] + 10), *range(numbers['DECO_MENU_TILE_2'], numbers['DECO_MENU_TILE_2'] + 5)]
 	if len(slots) != numbers['DECO_LIST_SLOTS'] - 1 or len({*used}) < len(used) or max(used) > 0xff:
 		problems.append('decorations: the tiles of the names overlap each other, a menu, or a message')
+	if numbers['CONTEST_VALUE_X'] + numbers['CONTEST_NAME_CELLS'] > 18:
+		problems.append('contest: the name is on top of the border')
 	names = re.findall(r'rawchar "([^"@]+)@*"', read('data/pokemon/names.asm'))
 	for name in [species, *names]:
 		if font.width(name) - 1 > numbers['CONTEST_NAME_CELLS'] * 8:
