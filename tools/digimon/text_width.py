@@ -796,6 +796,36 @@ def check_hud_names(font, species):
 						problems.append(f'{path}: {char} is where the names beside the HP bars are')
 
 
+def check_hall_of_fame(font, species):
+	"""The names and headings in the Hall of Fame have room, and tiles that nothing else there needs."""
+	path, numbers = 'engine/events/halloffame.asm', read_numbers()
+	size = lambda name: numbers['FAME_' + name]
+	code = read(path)
+	names = re.findall(r'rawchar "([^"@]+)@*"', read('data/pokemon/names.asm'))
+	strings = [(name, 'SPECIES', size('SPECIES_GAP')) for name in [*names, species, 'Moon=Millenniummon']]
+	strings += [('/' + 'W' * (numbers['MON_NAME_LENGTH'] - 1), 'NICKNAME', 0), ('W' * TYPED_LENGTH, 'PLAYER', 0)]
+	labels = re.findall(r'^\.(\w+):\n\tdb "([^"@]+)@"', code, re.M)
+	strings += [(text, 'PLAYER' if label == 'PlayTime' else 'HEADING', 0) for label, text in labels]
+	if len(labels) != 4:
+		problems.append(f'{path}: {len(labels)} labels instead of 4')
+	for text, place, gap in strings:
+		if font.width(text) - 1 > size(place + '_CELLS') * 8 - gap:
+			problems.append(f'{path}: {text} does not fit in {size(place + "_CELLS")} cells')
+	needed = {font.ids[char] for char in '0123456789.:♂♀┌─┐│┃└━┘'} | {font.ids[char] for char in ('№', '<ID>', '<LV>', '▼')}
+	# The page of the player is never on screen together with the others.
+	for places in ('HEADING', 'SPECIES', 'NICKNAME'), ('PLAYER', 'PLAYER'):
+		tiles, used = [], {}
+		for place in places:
+			first = size(place + '_TILE') + used.get(place, 0)
+			used[place] = used.get(place, 0) + size(place + '_CELLS')
+			tiles += range(first, first + size(place + '_CELLS'))
+		if len({*tiles}) < len(tiles) or needed & {*tiles} or min(tiles) < 0x80:
+			problems.append(f'{path}: the tiles of {", ".join(places)} overlap each other or regular letters')
+	for string in re.findall(r"ld (?:a|\[hl\]), '([^']+)'", code):
+		if string not in (' ', '@', '/') and font.ids[string] not in needed:
+			problems.append(f'{path}: {string} may be where the names are')
+
+
 def read_numbers():
 	"""The numbers in the constants for text."""
 	values = {'TEXTBOX_INNERW': 18}
@@ -938,6 +968,7 @@ def find_problems(font, strict=False):
 	check_boxes(font, species)
 	check_decorations(font, species)
 	check_hud_names(font, species)
+	check_hall_of_fame(font, species)
 	check_map_tiles()
 
 	widest = sorted(checker.done.items(), key=lambda item: (-item[1], item[0]))
