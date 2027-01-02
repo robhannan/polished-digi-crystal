@@ -280,7 +280,7 @@ gfx/splash/copyright.2bpp: gfx/splash/copyright.txt tools/fine_print.c
 gfx/stats/%.bin: gfx/stats/%.tilemap gfx/stats/%.attrmap ; $Qcat $^ > $@
 gfx/stats/judge.2bpp: tools/gfx += --trim-whitespace
 
-gfx/title/crystal.2bpp: tools/gfx += --interleave --png=$<
+gfx/title/digivice.2bpp: tools/gfx += --interleave --png=$<
 
 gfx/title/version.2bpp: Makefile tools/fine_print.c
 	$Qtools/fine_print -e 20 '$(COPYRIGHT)' $@
