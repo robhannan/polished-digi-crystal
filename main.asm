@@ -104,6 +104,7 @@ INCLUDE "engine/menus/save.asm"
 INCLUDE "engine/overworld/spawn_points.asm"
 INCLUDE "engine/overworld/map_setup.asm"
 INCLUDE "engine/events/pokecenter_pc.asm"
+INCLUDE "engine/events/prof_oaks_pc.asm"
 INCLUDE "engine/items/mart.asm"
 INCLUDE "engine/events/money.asm"
 INCLUDE "data/items/marts.asm"
@@ -346,11 +347,6 @@ SECTION "bank21", ROMX
 
 INCLUDE "engine/events/halloffame.asm"
 INCLUDE "engine/pokemon/abilities.asm"
-
-
-SECTION "Prof. Oak's PC", ROMX
-
-INCLUDE "engine/events/prof_oaks_pc.asm"
 
 
 SECTION "Crystal Features 2", ROMX

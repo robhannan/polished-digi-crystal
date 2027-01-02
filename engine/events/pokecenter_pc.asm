@@ -177,7 +177,7 @@ OaksPC:
 	call PC_PlayChoosePCSound
 	ld hl, PokeCenterPCText_AccessedOaksPC
 	call PC_DisplayText
-	farcall ProfOaksPC
+	call ProfOaksPC
 	and a
 	ret
 
