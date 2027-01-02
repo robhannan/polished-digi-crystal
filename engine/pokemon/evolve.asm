@@ -769,21 +769,34 @@ PrintDigivolveToText:
 	jmp PrintText
 
 PrintEvolutionText:
-; Print one of the three texts at hl: for an ordinary evolution, or for a DNA
-; Digivolution with one partner, or with several.
+; Print one of the texts at hl: for an ordinary evolution, or for a DNA
+; Digivolution with one, two or three partners. The partners are listed from the
+; end of the party, so the last one is in wStringBuffer1, and the ones before it
+; are in wStringBuffer3 and wStringBuffer4.
+	assert MAX_DNA_PARTNERS == 3
 	ld a, [wEvolutionPartnerCount]
 	and a
 	jr z, .got_index
 	push hl
 	push af
+	cp 2
+	jr c, .last_partner
+	push af
+	ld a, [wEvolutionPartnerSlots + 1]
+	ld hl, wStringBuffer3
+	call .CopyPartnerName
+	pop af
+	cp 3
+	jr c, .last_partner
+	ld a, [wEvolutionPartnerSlots + 2]
+	ld hl, wStringBuffer4
+	call .CopyPartnerName
+.last_partner
 	ld a, [wEvolutionPartnerSlots]
 	ld hl, wPartyMonNicknames
 	call GetNickname ; to wStringBuffer1
 	pop af
 	pop hl
-	cp 2
-	jr c, .got_index
-	ld a, 2
 .got_index
 	add a
 	ld c, a
@@ -794,13 +807,22 @@ PrintEvolutionText:
 	ld l, a
 	jmp PrintText
 
+.CopyPartnerName:
+	push hl
+	ld hl, wPartyMonNicknames
+	call GetNickname
+	pop hl
+	jmp CopyName2
+
 DigivolveToTexts:
 	dw Text_DigivolveTo
 	dw Text_DNADigivolveTo
-	dw Text_SeveralDNADigivolveTo
+	dw Text_ThreeDNADigivolveTo
+	dw Text_FourDNADigivolveTo
 StoppedEvolvingTexts:
 	dw Text_StoppedEvolving
 	dw Text_StoppedDNADigivolving
+	dw Text_StoppedSeveralDNADigivolving
 	dw Text_StoppedSeveralDNADigivolving
 
 IsMonHoldingEverstone:
@@ -814,9 +836,12 @@ Text_DigivolveTo:
 Text_DNADigivolveTo:
 	; @ and @ DNA digivolve to...
 	text_farend _DNADigivolveToText
-Text_SeveralDNADigivolveTo:
-	; @ and the others DNA digivolve to...
-	text_farend _DNADigivolveToSeveralText
+Text_ThreeDNADigivolveTo:
+	; @, @ and @ DNA digivolve to...
+	text_farend _DNADigivolveToThreeText
+Text_FourDNADigivolveTo:
+	; @, @, @ and @ DNA digivolve to...
+	text_farend _DNADigivolveToFourText
 Text_ArmorDigivolveTo:
 	; @ armor digivolve to...
 	text_farend _ArmorDigivolveToText

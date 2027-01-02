@@ -1791,7 +1791,7 @@ def dna(game):
 	game.mash(lambda: game.cursor_at('Kimeramon'), what='the party')
 	game.leave()
 	return ('Huh? Ex-Veemon and Stingmon stopped DNA Digivolving!', 'Ex-Veemon and Stingmon DNA digivolve to… Paildramon!',
-		'Devimon and the others DNA digivolve to… Kimeramon!')
+		'Devimon, Greymon, Garurumon and Kabutrimon DNA digivolve to… Kimeramon!')
 
 
 def lists(game):

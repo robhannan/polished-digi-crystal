@@ -4200,11 +4200,30 @@ _DNADigivolveToText::
 	wrap "DNA digivolve to…"
 	done
 
-SECTION "_DNADigivolveToSeveralText", ROMX
-_DNADigivolveToSeveralText::
+SECTION "_DNADigivolveToThreeText", ROMX
+_DNADigivolveToThreeText::
 	text_ram wStringBuffer2
+	text ","
+	wrap ""
+	text_ram wStringBuffer3
 	text " and"
-	wrap "the others"
+	wrap ""
+	text_ram wStringBuffer1
+	wrap "DNA digivolve to…"
+	done
+
+SECTION "_DNADigivolveToFourText", ROMX
+_DNADigivolveToFourText::
+	text_ram wStringBuffer2
+	text ","
+	wrap ""
+	text_ram wStringBuffer4
+	text ","
+	wrap ""
+	text_ram wStringBuffer3
+	text " and"
+	wrap ""
+	text_ram wStringBuffer1
 	wrap "DNA digivolve to…"
 	done
 
