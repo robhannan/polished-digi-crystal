@@ -18,6 +18,22 @@ SIZE = 56
 MARGIN = 4 # 7 tiles can't be centered on the screen, but 8 can
 WHITE, LIGHT, DARK, BLACK = 255, 170, 85, 0
 
+# Front sprites use white for the background and for white parts. Background
+# that the Digimon encloses can't be told apart, so it is listed here, as one
+# position in each gap. Look for new gaps after changing a front sprite.
+GAPS = {
+	'agumon': [(33, 17), (35, 14), (41, 14)], # around the raised arm
+	'greymon_plain': [(25, 44)], # between the legs
+	'wrgrowlmon': [(38, 13)], # inside the cable
+	'mseadramon': [(34, 50)], # inside the tail
+	'mtlseadrmn_plain': [(21, 45), (32, 45), (28, 34)], # between the coils
+	'numemon_plain': [(25, 26)], # between the eyes
+	'cherubimon': [(18, 29), (36, 29), (27, 45), (27, 52)], # beside the body, between the legs
+	'diaboromon_plain': [(45, 27), (31, 36)], # inside the arms
+}
+# Their limbs are black, so they would blend in with the gaps.
+OUTLINED_GAPS = {'diaboromon_plain'}
+
 
 def pictures():
 	"""The pictures that the title screen uses."""
@@ -29,24 +45,35 @@ def neighbors(x, y):
 	return (x - 1, y), (x + 1, y), (x, y - 1), (x, y + 1)
 
 
-def draw(front):
+def draw(front, gaps, outline_gaps):
 	"""A 64x112 picture from a front sprite: the Digimon, then its silhouette."""
 	sprite = {(x + MARGIN, y): front.getpixel((x, y)) for x in range(SIZE) for y in range(SIZE)}
 	width = SIZE + 2 * MARGIN
-	# The background is all the white that can be reached from the edges.
-	background = set()
-	queue = [(x, y) for x in range(-1, width + 1) for y in range(-1, SIZE + 1)
-		if x in (-1, width) or y in (-1, SIZE)]
-	while queue:
-		x, y = queue.pop()
-		if (x, y) in background or not (-1 <= x <= width and -1 <= y <= SIZE):
-			continue
-		if sprite.get((x, y), WHITE) == WHITE:
-			background.add((x, y))
-			queue += neighbors(x, y)
+
+	def fill(queue):
+		"""All the white that can be reached from the positions in queue."""
+		found = set()
+		while queue:
+			x, y = queue.pop()
+			if (x, y) not in found and -1 <= x <= width and -1 <= y <= SIZE and sprite.get((x, y), WHITE) == WHITE:
+				found.add((x, y))
+				queue += neighbors(x, y)
+		return found
+
+	background = fill([(-1, -1)])
+	holes = set()
+	for x, y in gaps:
+		hole = fill([(x + MARGIN, y)])
+		assert hole and not hole & background, f'({x}, {y}) is not in a gap'
+		holes |= hole
+	if outline_gaps:
+		background |= holes
+		holes = set()
 	picture = Image.new('L', (width, SIZE * 2), BLACK)
 	for y in range(SIZE):
 		for x in range(width):
+			if (x, y) in holes:
+				continue
 			if (x, y) not in background:
 				picture.putpixel((x, y), sprite[x, y])
 				picture.putpixel((x, y + SIZE), WHITE)
@@ -61,7 +88,7 @@ def main():
 	for name in pictures():
 		front = Image.open(f'gfx/pokemon/{name}/front.png').convert('L').crop((0, 0, SIZE, SIZE))
 		# Save grays with 2 bits per pixel, like the other graphics.
-		gray = draw(front)
+		gray = draw(front, GAPS.get(name, ()), name in OUTLINED_GAPS)
 		picture = Image.new('P', gray.size)
 		picture.putpalette([v for level in (BLACK, DARK, LIGHT, WHITE) for v in (level,) * 3])
 		picture.putdata([level // 85 for level in gray.tobytes()])
