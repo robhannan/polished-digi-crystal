@@ -206,7 +206,7 @@ DragonsDenB1FRivalScript:
 	para "The #mon I… took from"
 	line "the Lab…"
 
-	para "It had an Egg."
+	para "It had a Digi-egg."
 	line "I don't need it. Here. Take it."
 	done
 

@@ -1610,7 +1610,7 @@ def egg(game):
 	game.snap('nickname')
 	game.press('b')
 	game.wait(game.ended, 900, 'the map')
-	return 'Huh?', 'Nyokomon came out of its Egg!'
+	return 'Huh?', 'Nyokomon came out of its Digi-egg!'
 
 
 def bag(game):
@@ -2640,10 +2640,10 @@ def summary_pages(game):
 	green = (*moves(*first), *ability(LONG_ITEM, leftovers))
 	green_2 = (*moves(('Tackle', 5), ('-', 0), ('-', 0), ('-', 0)), *ability('No held item', no_item))
 	orange = ((16, 64, 88, 'Nature/'), (28, 72, 88, 'Hardy'), (48, 64, 88, 'Character/'), (60, 72, 88, 'Takes plenty of'), (72, 72, 88, 'siestas'),
-		(112, 8, 144, 'Morning from an Egg'), (132, 8, 144, 'Celadon University'))
+		(112, 8, 144, 'Morning from a Digi-egg'), (132, 8, 144, 'Celadon University'))
 	orange_2 = ((28, 72, 88, 'Hardy'), (60, 72, 88, 'Mischievous'), (72, 72, 88, ''), (112, 8, 40, 'Night at'), (112, 56, 16, '98', True),
 		(132, 8, 144, 'New Bark Town'))
-	egg = ((16, 64, 96, 'No. ???'), (32, 64, 96, 'Egg'), (72, 64, 96, 'OT/ ?????'), (84, 64, 96, 'ID No. ?????'),
+	egg = ((16, 64, 96, 'No. ???'), (32, 64, 96, 'Digi-egg'), (72, 64, 96, 'OT/ ?????'), (84, 64, 96, 'ID No. ?????'),
 		(104, 8, 144, "It's making sounds inside."), (116, 8, 144, "It's going to hatch soon!"))
 
 	game.press('start', after=60)

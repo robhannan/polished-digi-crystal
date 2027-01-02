@@ -82,7 +82,7 @@ VioletPokeCenter1FElmsAideScript:
 	line "Box, too."
 
 	para "I'll wait here while you make"
-	line "room for the Egg."
+	line "room for the Digi-egg."
 	done
 
 .RefusedEgg:
@@ -104,19 +104,19 @@ VioletPokeCenter1FElmsAideScript:
 	line "favor to ask you."
 
 	para "Would you take the #mon"
-	line "Egg?"
+	line "Digi-egg?"
 	done
 
 .QuestionText:
 	text "<PLAYER>, will you take"
-	line "the Egg?"
+	line "the Digi-egg?"
 	done
 
 .GoodbyeText:
 	text "We discovered that a #mon"
 	line "will not hatch until it"
 
-	para "grows in the Egg."
+	para "grows in the Digi-egg."
 
 	para "It also has to be with other"
 	line "active #mon to hatch."
@@ -125,7 +125,7 @@ VioletPokeCenter1FElmsAideScript:
 	line "person we can rely on."
 
 	para "Please write to Prof. Elm when"
-	line "that Egg hatches!"
+	line "that Digi-egg hatches!"
 	done
 
 .WalkAroundMovement:

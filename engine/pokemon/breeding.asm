@@ -352,7 +352,7 @@ HatchEggs:
 .notdemiveemon
 	call GetPartyPokemonName
 
-	; Write the species name to replace "Egg" (or "Bad Egg" I suppose...).
+	; Write the species name to replace "Digi-egg" (or "Bad Egg" I suppose...).
 	ld a, [wCurPartyMon]
 	ld hl, wPartyMonNicknames
 	call SkipNames

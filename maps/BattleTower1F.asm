@@ -129,7 +129,7 @@ BattleTower1FRulesScript:
 		para "The items they hold must also"
 		line "be different."
 
-		para "Eggs or certain Legendary"
+		para "Digi-eggs or certain Legendary"
 		line "#mon aren't eligible to battle."
 		done
 

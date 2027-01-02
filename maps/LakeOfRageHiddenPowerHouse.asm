@@ -57,8 +57,8 @@ HiddenPowerGuy:
 .Egg:
 	jumpthisopenedtext
 
-	text "An Egg has not yet developed a"
-	line "Hidden Power…"
+	text "A Digi-egg has not yet"
+	line "developed a Hidden Power…"
 	done
 
 .Text1:

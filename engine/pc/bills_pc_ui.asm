@@ -2691,7 +2691,7 @@ BillsPC_Item:
 	db -1
 
 BillsPC_EggsCantHoldItemsText:
-	text "Eggs can't hold items."
+	text "Digi-eggs can't hold items."
 	prompt
 
 BillsPC_CanReleaseMon:
@@ -2730,7 +2730,7 @@ BillsPC_CanReleaseMon:
 .is_egg
 	; Allow release of Bad Eggs.
 	ld a, [wTempMonNickname]
-	cp 'B' ; Assume "Bad Egg" (since the only alternative is "Egg").
+	cp 'B' ; Assume "Bad Egg" (since the only alternative is "Digi-egg").
 	ld a, RELEASE_EGG
 	ret z
 
@@ -2884,7 +2884,7 @@ BillsPC_ReleaseAll:
 ; so they're accurate.
 
 .NothingReleased:
-	text "You can't release Eggs."
+	text "You can't release Digi-eggs."
 	prompt
 
 .ReleasedXMon:
@@ -2894,7 +2894,7 @@ BillsPC_ReleaseAll:
 	prompt
 
 .TheRestWasnt:
-	text "The rest are Eggs."
+	text "The rest are Digi-eggs."
 	prompt
 
 BillsPC_Release:
@@ -2958,7 +2958,8 @@ BillsPC_Release:
 	jmp CloseWindow
 
 .ReleasedEgg:
-	text "The Egg was sent to Prof.Elm."
+	text "The Digi-egg was sent to"
+	line "Prof.Elm."
 	prompt
 
 .ReallyReleaseMon:
@@ -3457,7 +3458,7 @@ BillsPC_LastPartyMon:
 	prompt
 
 BillsPC_MysteriousEgg:
-	text "That's a mysterious #mon Egg!"
+	text "That's a mysterious Digi-egg!"
 	prompt
 
 BillsPC_MustSaveToContinue:

@@ -113,6 +113,6 @@ endr
 	ret
 
 .EggName:
-	rawchar "Digiegg@"
+	rawchar "Digi-egg@"
 
 INCLUDE "data/events/odd_eggs.asm"
