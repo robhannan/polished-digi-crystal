@@ -202,6 +202,19 @@ def check_signature_animations():
 				check(graphics[item] in loaded, f'signature_animations.asm: {name} uses {item} without loading {graphics[item]}')
 
 
+def check_title_screen():
+	"""Each Digivolution on the title screen must be possible in the game."""
+	links = {(old.upper(), new.upper()) for old, _, new in evolutions.load_evolutions()}
+	digimon = {label(row['constant']).upper(): row['digimon'].upper() for row in load_roster()}
+	table = read('engine/movie/title.asm').split('TitleDigivolutions:')[1].split('assert_table_length')[0]
+	routes = re.findall(r'^\tdb (TITLE_.*)', table, re.M)
+	check(routes, 'title screen: no Digivolutions found')
+	for route in routes:
+		stages = [digimon.get(name.replace('TITLE_', ''), name) for name in route.split(', ')]
+		for old, new in zip(stages, stages[1:]):
+			check((old, new) in links, f'title screen: {old} can not digivolve to {new}')
+
+
 def check_art():
 	for path in tracked('gfx/pokemon'):
 		if path.endswith('/back.png'):
@@ -229,6 +242,7 @@ if __name__ == '__main__':
 	signatures = check_signature_moves(roster)
 	check_signature_animations()
 	check_art()
+	check_title_screen()
 	for problem in problems:
 		print(problem)
 	print(f'{done} of {len(roster)} Digimon in place, {links} evolutions, {signatures} signature moves, {len(problems)} problems')

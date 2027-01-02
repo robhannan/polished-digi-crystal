@@ -580,6 +580,11 @@ SECTION "Title", ROMX
 INCLUDE "engine/movie/title.asm"
 
 
+SECTION "Title Digimon", ROMX
+
+INCLUDE "gfx/title/digimon.asm"
+
+
 SECTION "Standard Text", ROMX
 
 INCLUDE "data/text/std_text.asm"

@@ -1,7 +1,7 @@
 NAME := polishedcrystal
 MODIFIERS :=
-VERSION := 3.3.0
-AUTHOR := RANGI42
+VERSION := 0.0.1
+AUTHOR := GalacticNexus
 
 ROM_NAME = $(NAME)$(MODIFIERS)-$(VERSION)
 EXTENSION := gbc
@@ -12,7 +12,7 @@ ROMVERSION := 0x33
 
 FILLER := 0xff
 
-COPYRIGHT = @$(shell test -e .git && TZ=UTC0 git log -1 --no-show-signature --format=%cd --date=format-local:%Y HEAD 2>/dev/null || date '+%Y') $(AUTHOR) v$(VERSION)
+COPYRIGHT = @$(shell test -e .git && TZ=UTC0 git log -1 --no-show-signature --format=%cd --date=format-local:%Y HEAD 2>/dev/null || date '+%Y') $(AUTHOR) $(VERSION)
 
 ifneq ($(wildcard rgbds/.*),)
 RGBDS ?= rgbds/
@@ -57,7 +57,7 @@ endif
 ifeq ($(filter debug,$(MAKECMDGOALS)),debug)
 MODIFIERS := $(MODIFIERS)-debug
 RGBASMFLAGS += -DDEBUG
-COPYRIGHT += dbg
+COPYRIGHT += D
 endif
 ifeq ($(filter pocket,$(MAKECMDGOALS)),pocket)
 MODIFIERS :=
@@ -284,11 +284,6 @@ gfx/title/digivice.2bpp: tools/gfx += --interleave --png=$<
 
 gfx/title/version.2bpp: Makefile tools/fine_print.c
 	$Qtools/fine_print -e 20 '$(COPYRIGHT)' $@
-
-gfx/title/suicune_unowns.2bpp: RGBGFXFLAGS += --unique-tiles --nb-tiles 127,127 --base-tiles 0,128
-gfx/title/suicune_unowns.tilemap: RGBGFXFLAGS += --unique-tiles --nb-tiles 127,127 --base-tiles 0,128
-gfx/title/suicune_unowns.tilemap: gfx/title/suicune_unowns.png
-	$Q$(RGBGFX) -c dmg $(RGBGFXFLAGS) -t $@ $<
 
 gfx/town_map/town_map.2bpp: tools/gfx += --trim-whitespace
 

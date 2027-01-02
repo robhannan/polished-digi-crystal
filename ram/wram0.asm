@@ -1160,6 +1160,14 @@ NEXTU
 ; title data
 	ds 1
 wTitleScreenTimer:: dw
+wTitleDigivolution:: db ; which of TitleDigivolutions
+wTitleDigivolutionStage:: db
+wTitleDigivolutionStep:: db ; offset in TitleDigivolutionSteps of the next step, or 0
+wTitleDigivolutionTimer:: db
+wTitleDigimonTile:: db ; first tile of the Digimon on screen
+wTitleDigiCodeTimer:: db
+wTitleDigiCodePosition:: db
+wTitleDigiCodeTopRow:: db
 
 NEXTU
 ; credits data
