@@ -1,0 +1,19 @@
+if !DEF(MONOCHROME)
+; normal
+	RGB 01, 04, 08
+	RGB 02, 08, 14
+	RGB 04, 15, 22
+; during a Digivolution
+	RGB 02, 08, 14
+	RGB 04, 15, 22
+	RGB 18, 29, 31
+else
+; normal
+	RGB_MONOCHROME_DARK
+	RGB_MONOCHROME_DARK
+	RGB_MONOCHROME_DARK
+; during a Digivolution
+	RGB_MONOCHROME_DARK
+	RGB_MONOCHROME_DARK
+	RGB_MONOCHROME_LIGHT
+endc

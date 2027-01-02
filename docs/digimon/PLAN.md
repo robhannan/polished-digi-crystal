@@ -95,6 +95,7 @@ Run these from the repository's root. They are in `tools/digimon/`.
 | `encounters.py` | Lists where each Digimon is wild |
 | `species.py` | Copies types, stats, rewards and abilities from the roster |
 | `sprites.py` | Imports art from `Digidex.xlsx` |
+| `title_screen.py` | Makes the title screen's pictures from the front sprites |
 | `forms.py` | Gives every form the art and data of its plain form |
 | `text_width.py`, `rewrap.py` | Check that text fits, and rewrap dialogue |
 | `smoke.py`, `text_smoke.py` | Play battles and menus in an emulator (need PyBoy) |

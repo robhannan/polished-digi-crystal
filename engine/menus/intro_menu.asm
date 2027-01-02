@@ -1216,7 +1216,7 @@ RunTitleScreen:
 	bit 7, a
 	jr nz, .done_title
 	call TitleScreenScene
-	farcall SuicuneFrameIterator
+	farcall UpdateTitleDigivolution
 	call DelayFrame
 	and a
 	ret
